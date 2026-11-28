@@ -1189,9 +1189,9 @@ window.EDGE_STATUS = {
     {
      "name": "Maps: pins on the Hong Kong map (MN1)",
      "steps": 8,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "Three pins by script (fast travel, vendor, quest marker). Deployed through EDGEdeck 2026-11-28 (hong-kong-map-6). docs/maps.md, \"MN1 test\""
+     "note": "2026-11-28: the first build crashed at the screen's opening (fixed: pins told apart by id); the second passed, with one fault, Night City's hidden pins still giving tooltips. A third build (that fault, and the GPS lines hidden) is in EDGEdeck's library (hong-kong-map-8), to deploy with the game closed. docs/maps.md, \"MN1 test: second run\""
     }
    ],
    "ownerSpotTests": [],
@@ -1292,7 +1292,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, one fix to check; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
