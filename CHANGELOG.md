@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Wiki: three more screenshots taken in the game. REDnode's Keys panel (key endings blurred) and the UI Workbench's Projects tab; EDGEbuilder importing a model: https://edgemodders.ai/wiki/rednode/settings.html
 - Wiki and platform page: 22 screenshots taken in the game. REDnode's Console, Pins window, Connect window, Task Manager, Tools Manager, Sound Tracer and UI Workbench; EDGEbuilder's Sector drawer, world edits, asset search and gizmo; EDGEchat's money widget; EDGEfab's prop in Night City: https://edgemodders.ai/wiki/rednode/ui-tools.html
 - EDGEfab, the asset maker, has a card on the landing page and a section and a benefits row on the platform page: https://edgemodders.ai/platform.html#edgefab
 - Platform page: nineteen empty picture slots now show screenshots from the wiki, for REDcode, EDGEdeck, REDbridge, EDGEwave, EDGEmat, EDGEquest, EDGEhack and EDGEkit: https://edgemodders.ai/platform.html

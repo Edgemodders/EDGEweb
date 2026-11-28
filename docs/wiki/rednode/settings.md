@@ -80,7 +80,7 @@ Don't have a key yet? [Get an Anthropic API key](../redagent/install.html#1-get-
 
 Open the Settings drawer and press **Open** on the **Keys** line: the Keys panel slides out beside it.
 
-{% include shot.html caption="The Keys panel" shows="The launcher's Settings drawer with the Keys panel open beside it: an Anthropic line showing four dots and the key's last four characters with Used by REDagent, other services Not set with Set, and Other service id at the bottom." %}
+{% include shot.html caption="The Keys panel" src="/assets/shots/rednode/settings-the-keys-panel.png" alt="The launcher with the Settings drawer and the Keys panel open beside it: Anthropic, Google Gemini, OpenAI, ElevenLabs and Tripo each with four dots and the key's ending, blurred here, the tools that use it, and Replace and Remove." shows="The launcher's Settings drawer with the Keys panel open beside it: an Anthropic line showing four dots and the key's last four characters with Used by REDagent, other services Not set with Set, and Other service id at the bottom." %}
 
 The panel has a line for each service EDGE tools know: Anthropic, Google Gemini, OpenAI, ElevenLabs and Tripo (a 3D service EDGEmat uses). You can set a key before any tool asks for it.
 

@@ -31,7 +31,7 @@ The Workbench edits only the markup and the script. To change `rednode-app.json`
 
 ## The Projects tab
 
-{% include shot.html caption="The Projects tab" shows="The UI Workbench's Projects tab: the name box and New at the top, two projects listed with their ids and dates, one marked running, each with Open, Export, Rename and Delete, and the folder line at the bottom." %}
+{% include shot.html caption="The Projects tab" src="/assets/shots/rednode/ui-tools-projects-the-projects-tab.png" alt="The UI Workbench's Projects tab: the name box and New at the top, three projects listed with their ids and dates, each with Open, Export, Rename and Delete, and the folder line at the bottom." shows="The UI Workbench's Projects tab: the name box and New at the top, two projects listed with their ids and dates, one marked running, each with Open, Export, Rename and Delete, and the folder line at the bottom." %}
 
 | Part | Does |
 |---|---|

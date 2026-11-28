@@ -74,7 +74,7 @@ Press **Import**. The busy bar shows each step:
 
 **Stop** on the busy bar ends an Import within one texture. The project then holds part of the model; import it again to finish.
 
-{% include shot.html src="/assets/shots/edgebuilder/import.webp" caption="Importing a model" shows="The Library tab with a prop on EDGEfab's Desk picked, the Import box below with Name, Height and the three solid choices, and the busy bar making textures." %}
+{% include shot.html src="/assets/shots/edgebuilder/import.png" caption="Importing a model" alt="EDGEbuilder's Library tab while importing: the busy bar reading Import: making the materials and their textures, the box for a .glb's path with Pick, and the selected prop neon_vending_box2 with its Name, Height of 2.2 m, the project buttons, the Solid, Solid, a box and Not solid choices and Import." shows="The Library tab with a prop on EDGEfab's Desk picked, the Import box below with Name, Height and the three solid choices, and the busy bar making textures." %}
 
 ## After the import
 
