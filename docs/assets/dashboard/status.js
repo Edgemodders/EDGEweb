@@ -942,8 +942,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "MP",
-      "title": "Maps: new 3D city maps (spikes MP1 and MP5 done: Hong Kong on a map screen of its own from the hub; next its districts and pins, then the maps API)",
-      "status": "in progress"
+      "title": "Maps: new 3D city maps (MP1 and MP5 done: Hong Kong on a map screen of its own from the hub; MD1 districts built; then pins and the maps API; the tool goes to EDGEmap)",
+      "status": "built, tests pending"
      }
     ]
    },
@@ -1164,6 +1164,13 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "owner",
      "note": "Passed in game 2026-11-28 (dev PC), all 8 steps: the hub's HONG KONG button opens the map on Hong Kong; Night City's map unchanged. docs/maps.md, \"MP5 test: results\""
+    },
+    {
+     "name": "Maps: districts on the Hong Kong map (MD1)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Six placeholder sectors. In EDGEdeck's library (hong-kong-map-2), to deploy with the game closed. docs/maps.md, \"MD1 test\""
     }
    ],
    "ownerSpotTests": [],
@@ -1264,7 +1271,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, MD1 districts built, its test not run; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
