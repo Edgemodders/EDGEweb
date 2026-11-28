@@ -942,7 +942,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "MP",
-      "title": "Maps: new 3D city maps (done: Hong Kong on a map screen of its own from the hub, with districts; MD2 district shapes built; then pins and the maps API; the tool goes to EDGEmap)",
+      "title": "Maps: new 3D city maps (done: Hong Kong on a map screen of its own from the hub, with five shaped districts; MD3 district icons built; gangs wait for the owner's names; then pins and the maps API; the tool goes to EDGEmap)",
       "status": "built, tests pending"
      }
     ]
@@ -1175,9 +1175,16 @@ window.EDGE_STATUS = {
     {
      "name": "Maps: district shapes from the Blender scene (MD2)",
      "steps": null,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "Looked at in game 2026-11-28 (dev PC): the five irregular outlines look good. docs/maps.md, \"MD2\""
+    },
+    {
+     "name": "Maps: district icons on the Hong Kong map (MD3)",
+     "steps": null,
      "status": "not run",
      "ranBy": "owner",
-     "note": "A look at the five irregular outlines. In EDGEdeck's library (hong-kong-map-4), to deploy with the game closed. docs/maps.md, \"MD2\""
+     "note": "A look at the five icons on the outlines and beside the name. In EDGEdeck's library (hong-kong-map-5), to deploy with the game closed. docs/maps.md, \"MD3\""
     }
    ],
    "ownerSpotTests": [],
@@ -1278,7 +1285,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, MD1 districts passed, MD2 shapes built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
