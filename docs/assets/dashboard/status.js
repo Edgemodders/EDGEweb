@@ -1493,7 +1493,7 @@ window.EDGE_STATUS = {
      "name": "A modder's report: copies, metres, proxies (the sector tree and view)",
      "steps": 9,
      "status": "not run",
-     "note": "Built 2026-11-29 from a modder's report on the Discord: an instanced entry's copies listed on it, world positions in metres, the entry's other copies paler round a picked one, hide distances for Streamed and proxy roles. R1 to R3 checked in Chrome over the real REDbridge, the rest by script; not run in VS Code. R6 to R8 need a REDbridge newer than 0.20.0 (docs/testing.md)"
+     "note": "Built 2026-11-29 from a modder's report on the Discord: an instanced entry's copies listed on it, world positions in metres, the entry's other copies paler round a picked one, hide distances for Streamed and proxy roles. R1 to R3 checked in Chrome over the real REDbridge, the rest by script; not run in VS Code. R6 to R8 need REDbridge 0.21.0, released 2026-11-29 (docs/testing.md)"
     },
     {
      "name": "Body deformation graph (Muscles on the base bodies)",
@@ -1815,11 +1815,6 @@ window.EDGE_STATUS = {
      "who": "REDbridge",
      "what": "#22 window.*: built on REDbridge's main, awaiting its test; REDcode's game tab then moves from the interim helper script to it (G1, G2)",
      "ref": "https://github.com/Edgemodders/REDbridge/issues/22"
-    },
-    {
-     "who": "REDbridge",
-     "what": "A release after 0.20.0 with sector.nodes' hide distances (on its main, f3b77e1, with #25): until then Streamed and proxy roles are as before",
-     "ref": "https://github.com/Edgemodders/REDbridge/blob/main/CHANGELOG.md"
     }
    ],
    "ownerActions": [
@@ -1901,14 +1896,14 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC14",
-     "what": "Run the hand test A modder's report: copies, metres, proxies, R1 to R9 (docs/testing.md); R6 to R8 on a REDbridge built from its main. And ask the modder which sector and entry showed the \"node buffer overflow\": REDcode's probe found none",
+     "what": "Run the hand test A modder's report: copies, metres, proxies, R1 to R9 (docs/testing.md); R6 to R8 need REDbridge 0.21.0 (REDcode: Update REDbridge). And ask the modder which sector and entry showed the \"node buffer overflow\": REDcode's probe found none",
      "since": "2026-11-29"
     }
    ],
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (a modder's report on the sector tree and view built: copies on their entry, metres, paler copies, hide distances from REDbridge's main; R1 to R3 in Chrome, the rest not run. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-29 (REDbridge 0.21.0 released with the hide distances the modder's report needs; the report's fixes built, R1 to R3 in Chrome, the rest not run. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
@@ -1917,7 +1912,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
-   "version": "0.20.0",
+   "version": "0.21.0",
    "lastTag": "v0.20.0",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-28",
@@ -2012,7 +2007,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#25",
-      "title": "sector.nodes: occluder copies from their buffer, a box per copy (instanceBounds) and where each box came from (boundsFrom), for REDcode's sector overlaps; built on main 2026-11-26 (6dc5dce), not released",
+      "title": "sector.nodes: occluder copies from their buffer, a box per copy (instanceBounds) and where each box came from (boundsFrom), for REDcode's sector overlaps; and hide distances per mesh (hide: near and far), for REDcode's sector view; released in 0.21.0 on 2026-11-29",
       "status": "built, tests pending"
      }
     ]
@@ -2020,7 +2015,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The owner's word to release #25 (built on main, probe passed)"
+     "Nothing waiting: 0.21.0 (2026-11-29) took everything on main, #25 and sector.nodes' hide distances"
     ]
    },
    "handTests": [
@@ -2162,7 +2157,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "Use #25's occluder copies, instanceBounds and boundsFrom in its sector overlaps once a release carries them, raising its minimum; the issue closes once that passes",
+     "what": "Use #25's occluder copies, instanceBounds and boundsFrom in its sector overlaps, now that 0.21.0 carries them, raising its minimum; the issue closes once that passes",
      "ref": "REDbridge #25"
     }
    ],
@@ -2205,7 +2200,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-26 (window-check.mjs passed on the 0.20.0 release in EDGEweb's nightly run; #25 built on main, not released)"
+   "checkedBy": "REDcode session, 2026-11-29 (released 0.21.0 at the owner's word: #25 and sector.nodes' hide distances; the probe with its new check, keys-check.mjs and REDcode's smoke test passed on its build; wiki and site brought to 0.21.0)"
   },
   {
    "name": "EDGEdeck",
