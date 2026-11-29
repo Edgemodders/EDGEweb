@@ -1451,7 +1451,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "AT",
-      "title": "Animation Tools: AT1 anim-core and AT2 Make in REDcode done (released in 0.10.16); AT3 the REDnode pack built and passed in the game (2026-11-24); AT3r the pack release (own Nexus page); takes for made clips agreed; AT4 V",
+      "title": "Animation Tools: AT1 anim-core and AT2 Make in REDcode done (released in 0.10.16); AT3 the REDnode pack built and passed in the game (2026-11-24); AT3r the pack release (own Nexus page); takes for made clips agreed; AT4 V built 2026-11-29 (clips for V on V's skeleton, converted from the NPC rig with V's control bones; the Clip tab's For list; the pack plays them on V through REDnode 0.78.0), tests pending",
       "status": "in progress"
      },
      {
@@ -1614,6 +1614,12 @@ window.EDGE_STATUS = {
      "status": "passed",
      "note": "S1 to S7 pass; closing the question saves nothing (docs/testing.md, Key status)",
      "ranBy": "owner, 2026-11-22"
+    },
+    {
+     "name": "Clips for V (AT4)",
+     "steps": 11,
+     "status": "not run",
+     "note": "Built 2026-11-29; check-v.mjs and the pack's check pass by script. Steps 1 to 7 in REDcode (the For list, V's bodies, Edit); 8 to 11 in the game with REDnode 0.78.0 or later (REDnode's own #47 test passed V's part on 0.78.0 the same day; 0.78.1 retest pending). First person for now (docs/testing.md, Clips for V)"
     },
     {
      "name": "Animation Tools pack (AT3)",
@@ -1795,7 +1801,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "#47 V as an actor: the V actor spike (REDnode 0.70.0, spike 0.2.0 with REDcode's written-workspot test) waits for the owner's game session; Animation Tools AT4 (V) needs it",
+     "what": "#47 V as an actor: world.useWorkspot(\"player\") passed REDnode's test on 0.78.0 (2026-11-29); the pack's V entries use it. 0.78.1 (tier read, give-back order) retest pending. Still to come: a third-person view as a call (a spawned camera gave one in the test)",
      "ref": "https://github.com/Edgemodders/REDnode/issues/47"
     },
     {
@@ -1885,7 +1891,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (EDGEweb's night run recorded: #38 and #39 passed, Saved as you go D1 to D7 passed, O1 to step 11; five fixes from it, not run)"
+   "checkedBy": "REDcode session, 2026-11-29 (AT4 built: clips for V, the Clip tab's For list, the pack plays them on V through REDnode 0.78.0; not run in VS Code or the game; lines put back after d6f4395 dropped them. Earlier: EDGEweb's night run recorded, five fixes not run)"
   },
   {
    "name": "REDbridge",
