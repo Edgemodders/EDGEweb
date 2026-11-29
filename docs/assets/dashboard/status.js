@@ -2633,10 +2633,18 @@ window.EDGE_STATUS = {
      "Scene id's test (6 steps, in game)",
      "One row for a packed project file's test (3 steps, in game)",
      "Delete a scene's test (7 steps, in game)",
-     "Import's tooltip with no project's test (2 steps, in game; EDGEbuilder #12)"
+     "Import's tooltip with no project's test (2 steps, in game; EDGEbuilder #12)",
+     "Close, and solo mode ending under Edit's test (5 steps, in game)"
     ]
    },
    "handTests": [
+    {
+     "name": "Close, and solo mode ending under Edit (0.14.1, in game)",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-11-29 (6fb88d8) at the owner's ask: a close button that turns Edit and solo mode off before the window goes (REDnode closes only the page; the mod runs on), and a message when solo ends while Edit is on, since other packages' windows come back below EDGEbuilder's Edit layer (found with UI Workbench; REDnode #65 asks that they come back above). Checked in REDnode's host: the close button shows and closes the window."
+    },
     {
      "name": "Scene id (0.14.1, in game; EDGEbuilder #6 ask 2)",
      "steps": 6,
