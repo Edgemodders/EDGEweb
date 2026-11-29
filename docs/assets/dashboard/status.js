@@ -1325,7 +1325,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 14,
+   "ownerSeq": 15,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
@@ -1349,7 +1349,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SO",
-      "title": "Sector overlaps and the world index (a modder's report; docs/design/sector-overlaps.md, agreed 2026-11-26): O1 thing-to-thing matching (built 2026-11-26), then O2 draw only matches, O3 proxies, W0 to W3 a local world index (built after asking, with progress)",
+      "title": "Sector overlaps and the world index (a modder's report; docs/design/sector-overlaps.md, agreed 2026-11-26): O1 thing-to-thing matching (built 2026-11-26), then O2 draw only matches, O3 proxies, W0 to W3 a local world index (built after asking, with progress); O2 built 2026-11-29 (a layer draws only what matched, Full), hand test pending",
       "status": "in progress"
      },
      {
@@ -1488,10 +1488,17 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "Hand tests of what is built since 0.10.17: Sector layers L4 and Sector Tools L1 (H1 to H9, with the game and EDGEbuilder), the Animation Timeline TL2 to TL4 (T1 to T10 passed by script; the look of T2 to T4 and T11 in the game are the owner's). Sector scripts known by their text and Sector layers L2 and L3 passed by script on 2026-11-25. Next, agreed: sector materials M2, Lip Sync L2's design page",
-     "The modder's report of 2026-11-29 (copies on their entry, metres, paler copies, hide distances): hand test R1 to R9; @edgemodders/world-view needs a new version (the package changed)"
+     "The modder's report of 2026-11-29 (copies on their entry, metres, paler copies, hide distances): hand test R1 to R9; @edgemodders/world-view needs a new version (the package changed)",
+     "Sector overlaps O2 (a layer draws only what matched): hand test O2-1 to O2-9"
     ]
    },
    "handTests": [
+    {
+     "name": "Sector overlaps O2 (a layer draws only what matched, Full)",
+     "steps": 9,
+     "status": "not run",
+     "note": "Built 2026-11-29: a layer turned on draws only its matching things, Full draws its whole sector, a script over layers visits what is drawn. Checked by script and by a probe against the game (114 layers: 20,490 places against 146,801 whole); not run in VS Code, the Full checkbox never on a screen (docs/testing.md, O2-1 to O2-9)"
+    },
     {
      "name": "A modder's report: copies, metres, proxies (the sector tree and view)",
      "steps": 9,
@@ -1901,12 +1908,17 @@ window.EDGE_STATUS = {
      "ref": "RC14",
      "what": "Run the hand test A modder's report: copies, metres, proxies, R1 to R9 (docs/testing.md); R6 to R8 need REDbridge 0.21.0 (REDcode: Update REDbridge). And ask the modder which sector and entry showed the \"node buffer overflow\": REDcode's probe found none",
      "since": "2026-11-29"
+    },
+    {
+     "ref": "RC15",
+     "what": "Run the hand test Sector overlaps O2, O2-1 to O2-9 (docs/testing.md): layers drawing only what matched, and Full",
+     "since": "2026-11-29"
     }
    ],
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (REDbridge 0.21.0 released with the hide distances the modder's report needs; the report's fixes built, R1 to R3 in Chrome, the rest not run. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-29 (Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
