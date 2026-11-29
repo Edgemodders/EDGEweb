@@ -89,7 +89,7 @@ Four of the Workbench's jobs need REDnode's **admin** permission, shown in the M
 
 To allow it: in the Mod Manager, select **UI Workbench**, scroll its details down to **Permissions**, read the warning there, and switch **Allowed** on for **managing REDnode**. Then open the tab you wanted again. Without it, Edit and Projects say: "Edit and Projects need the admin permission: allow it for UI Workbench in the Mod Manager (Permissions), then open this tab again."
 
-{% include shot.html caption="The admin permission in the Mod Manager" shows="The Mod Manager with UI Workbench selected and its details scrolled down to the Permissions part: managing REDnode with the red warning under it, and its Allowed switch on." %}
+{% include shot.html caption="The admin permission in the Mod Manager" src="/assets/shots/rednode/ui-tools-the-admin-permission-in-the-mod-manager.png" alt="The Mod Manager with UI Workbench selected and its details scrolled down to Permissions: Asks for managing REDnode, the red warning to allow it only for a package you trust, and the Allowed switch on." shows="The Mod Manager with UI Workbench selected and its details scrolled down to the Permissions part: managing REDnode with the red warning under it, and its Allowed switch on." %}
 
 It is a strong permission: a package that has it can stop or start any other package. The Workbench uses it only to run your projects and for Try. Allow it for tools you trust. You can switch it off again at any time, and Inspect keeps working.
 

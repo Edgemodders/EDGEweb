@@ -3,7 +3,7 @@ title: Remove Doors
 section: EDGEbuilder
 order: 7.6
 description: "Remove Doors, a small REDnode app beside EDGEbuilder: find the doors near V, remove the one you pick from the world with its stand-in, keep it removed in every save, and bring it back. No REDbridge or project needed."
-reviewed: 2026-11-19
+reviewed: 2026-11-29
 ---
 
 # Remove <span class="y">Doors</span>
@@ -42,7 +42,7 @@ Get it on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39060) or fr
 | **Remove** | Removes the picked door from the world, with its stand-in, so V walks through |
 | **Removed doors** | Every door you've removed, also far away ones, each with **Bring back**. **Bring all back** returns them all |
 
-{% include shot.html caption="Remove Doors" shows="The Remove Doors window: the Doors and Painted-on doors switches, Scan Doors and Show all, a numbered list of doors near V with Jump and Pick buttons and an eye on the door V looks at, the Picked section with Remove, and the Removed doors list with Bring back." %}
+{% include shot.html caption="Remove Doors" src="/assets/shots/edgebuilder/remove-doors-remove-doors.png" alt="The Remove Doors window: the Doors and Painted-on doors switches on, Scan Doors and Show all, seven numbered doors near V with their distance and state and Jump and Pick buttons, the second one picked with an eye under it, the Picked part with Remove, and Removed doors (1) with Bring back." shows="The Remove Doors window: the Doors and Painted-on doors switches, Scan Doors and Show all, a numbered list of doors near V with Jump and Pick buttons and an eye on the door V looks at, the Picked section with Remove, and the Removed doors list with Bring back." %}
 
 ## Try it: open a doorway
 
