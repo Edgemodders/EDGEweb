@@ -1219,7 +1219,7 @@ window.EDGE_STATUS = {
      "steps": 7,
      "status": "failed",
      "ranBy": "owner",
-     "note": "Third run 2026-11-29 (hong-kong-map-12, Map place spike 0.4.0): every step passed but the arrival. The map opens on the city, a click on Star Ferry Pier takes V in, V's marker and the weather behave. Fault: V arrived in haze, unable to move, until the hub menu was opened and closed (the hub left half open, likely). A script fix (hong-kong-map-13) waits for a game restart. docs/maps.md, \"MS1 e and f: third run\""
+     "note": "Third run 2026-11-29 (hong-kong-map-12, Map place spike 0.4.0): every step passed but the arrival. The map opens on the city, a click on Star Ferry Pier takes V in, V's marker and the weather behave. Fault: V arrived in haze, unable to move, until the hub menu was opened and closed (the hub left half open, likely). Fourth run the same day (hong-kong-map-15): the arrival is fixed and the district badges pass. Left: the hub still shows for a moment before the teleport, both maps open on the wrong place with V in Hong Kong, and the map gives no way back to Night City. Script fixes (hong-kong-map-16) wait for a game restart. docs/maps.md, \"MS1 e and f: fourth run\""
     }
    ],
    "ownerSpotTests": [],
