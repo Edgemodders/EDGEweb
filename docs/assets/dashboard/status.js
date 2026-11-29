@@ -137,6 +137,16 @@ window.EDGE_STATUS = {
    "updated": "2026-11-28"
   },
   {
+   "repo": "EDGEbuilder",
+   "number": 12,
+   "title": "Import on the Library tab: say why it's disabled when no REDcode project is open",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-28",
+   "updated": "2026-11-29"
+  },
+  {
    "repo": "EDGEfab",
    "number": 3,
    "title": "Fit a generated mesh onto a game garment, replacing it (Wardrobe Designer's Reshape)",
@@ -147,14 +157,6 @@ window.EDGE_STATUS = {
    "updated": "2026-11-27"
   },
   {
-   "repo": "EDGEguide",
-   "number": 1,
-   "title": "Update EDGEweb's wiki pages about the tool at each release (convention for every Edgemodders repo)",
-   "labels": [],
-   "created": "2026-11-21",
-   "updated": "2026-11-28"
-  },
-  {
    "repo": "EDGEkit",
    "number": 1,
    "title": "EDGE extensions: status",
@@ -162,7 +164,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "repo": "EDGEkit",
@@ -170,7 +172,7 @@ window.EDGE_STATUS = {
    "title": "Let Claude Code show the EDGE tools in the editor: a local 'show me' MCP server",
    "labels": [],
    "created": "2026-10-26",
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   },
   {
    "repo": "EDGEkit",
@@ -180,26 +182,6 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-04",
-   "updated": "2026-11-28"
-  },
-  {
-   "repo": "EDGEkit",
-   "number": 9,
-   "title": "Update EDGEweb's wiki pages about the tool at each release (convention for every Edgemodders repo)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-21",
-   "updated": "2026-11-28"
-  },
-  {
-   "repo": "EDGEmat",
-   "number": 15,
-   "title": "Messages name EDGEmat and offer Reveal in REDcode; its Add to Project is easy to mistake for EDGEfab's",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-19",
    "updated": "2026-11-28"
   },
   {
@@ -286,7 +268,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-21",
-   "updated": "2026-11-27"
+   "updated": "2026-11-29"
   },
   {
    "repo": "EDGEwave",
@@ -306,7 +288,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-21",
-   "updated": "2026-11-27"
+   "updated": "2026-11-29"
   },
   {
    "repo": "EDGEweb",
@@ -419,6 +401,16 @@ window.EDGE_STATUS = {
    "updated": "2026-11-27"
   },
   {
+   "repo": "REDcode",
+   "number": 38,
+   "title": "3D view: open a mesh on a given look (for EDGEmat's View in 3D)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-28",
+   "updated": "2026-11-29"
+  },
+  {
    "repo": "REDnode",
    "number": 24,
    "title": "World node registry: which sector and node a world object comes from, outline, hide, stream around a point (for EDGEbuilder's inspector)",
@@ -466,7 +458,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-18",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "repo": "REDnode",
@@ -709,8 +701,8 @@ window.EDGE_STATUS = {
    "version": "0.75.0",
    "lastTag": "v0.75.0",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-27",
-   "commitsSinceTag": 13,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 41,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1318,8 +1310,8 @@ window.EDGE_STATUS = {
    "version": "0.10.17",
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 59,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 63,
    "sessions": [
     "REDcode"
    ],
@@ -2177,8 +2169,8 @@ window.EDGE_STATUS = {
    "version": "0.34.4",
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 2,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 3,
    "sessions": [
     "EDGEdeck"
    ],
@@ -2416,8 +2408,8 @@ window.EDGE_STATUS = {
    "version": "0.14.0",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-11-27",
-   "commitsSinceTag": 2,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 13,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3063,8 +3055,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-11-27",
-   "commitsSinceTag": 14,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 17,
    "sessions": [
     "EDGEmat"
    ],
@@ -3704,8 +3696,8 @@ window.EDGE_STATUS = {
    "version": "1.143.2",
    "lastTag": "v1.143.2",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 6,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -3844,8 +3836,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 10,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 12,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4065,8 +4057,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-27",
-   "commitsSinceTag": 11,
+   "lastCommit": "2026-11-28",
+   "commitsSinceTag": 15,
    "sessions": [
     "EDGEfab"
    ],
@@ -4846,7 +4838,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-28",
+   "lastCommit": "2026-11-29",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -5493,8 +5485,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 582,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 622,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
