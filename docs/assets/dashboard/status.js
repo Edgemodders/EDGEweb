@@ -1205,9 +1205,9 @@ window.EDGE_STATUS = {
     {
      "name": "Maps: the map at the city's place, and a way in (MS1 e and f)",
      "steps": 7,
-     "status": "not run",
+     "status": "failed",
      "ranBy": "owner",
-     "note": "Deployed 2026-11-28 (hong-kong-map-10, Map place spike 0.3.0): the Hong Kong map's model at the city's place in the world, V's marker on it when V is there, fast travel in from its Star Ferry pin. docs/maps.md, \"MS1 e and f: test\""
+     "note": "Third run 2026-11-29 (hong-kong-map-12, Map place spike 0.4.0): every step passed but the arrival. The map opens on the city, a click on Star Ferry Pier takes V in, V's marker and the weather behave. Fault: V arrived in haze, unable to move, until the hub menu was opened and closed (the hub left half open, likely). A script fix (hong-kong-map-13) waits for a game restart. docs/maps.md, \"MS1 e and f: third run\""
     }
    ],
    "ownerSpotTests": [],
@@ -1308,7 +1308,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-29 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
