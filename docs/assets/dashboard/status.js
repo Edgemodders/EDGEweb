@@ -3165,8 +3165,8 @@ window.EDGE_STATUS = {
      "name": "Game materials on a Desk mesh",
      "steps": 12,
      "status": "partly run",
-     "ranBy": "EDGEweb session, by script, 2026-11-27",
-     "note": "Steps 1 to 10 by script on e5ab604: as expected but step 3 (the eye opened REDcode's 3D view on the mesh's first look; REDcode #38's openMesh, built on REDcode main 2026-11-28, is used since, so step 3 runs again with that REDcode). Step 7's notice fixed 2026-11-28. Steps 11 and 12 are in the game, the owner's. For 0.3.5"
+     "ranBy": "EDGEweb session, by script, 2026-11-27 and 2026-11-28",
+     "note": "Steps 1 to 10 by script, all as expected: steps 3, 6 and 7 again on 9eb2f5d with REDcode main 178ca04 (the eye opens the look clicked through openMesh, REDcode #38, not released). Steps 11 and 12 are in the game, the owner's. For 0.3.5"
     },
     {
      "name": "Glow and tint in the 3D view",
@@ -3303,7 +3303,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view shows color only: car paint looks flat and glass shows REDcode's swatch there. Shine (roughness, metal) is next, at the owner's request"
    ],
-   "checkedBy": "EDGEmat session, 2026-11-28 (View in 3D opens on the look through REDcode #38's openMesh, REDcode main 178ca04; Wardrobe Designer's Clothing list follows V again after a close, with Refresh the list, in the open window fixes test; README checked; next: shine in the 3D view)"
+   "checkedBy": "EDGEmat session, 2026-11-29 (EDGEweb's nightly run of 2026-11-28 recorded: Game materials on a Desk mesh steps 1 to 10 as expected by script, 11 and 12 the owner's in the game; Use a Game Material's Enter race fixed; waiting on REDcode's release of openMesh; next: shine in the 3D view)"
   },
   {
    "name": "EDGEquest",
