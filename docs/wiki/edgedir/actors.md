@@ -4,7 +4,7 @@ nav_title: Actors and animations
 section: EDGEdir
 order: 4
 description: "Choosing who acts on a track from the game's characters or V, the Animations view with its search and filters, putting an animation on a track, why an animation must fit the actor's rig, and animations made in REDcode."
-reviewed: 2026-11-28
+reviewed: 2026-11-29
 ---
 
 # Actors and <span class="y">animations</span>
@@ -85,4 +85,4 @@ Turning on **Only What Fits the Selected Actor** keeps unfit animations out of s
 
 [REDcode](../redcode/) is the EDGE tool that makes and edits single animations, from a file or from words. A clip it stores in the open project shows here under **Project**, and goes onto a lane with **+** like the game's; one kept in your EDGE Library is meant to show under **Library**.
 
-Two limits for now. A clip REDcode made in a project was read and put on a track in a test by script on 2026-11-27; **a clip REDcode puts in the Library does not show here yet** (found on 2026-11-28: REDcode stores it in another shape than EDGEdir reads; the two tools are settling it), so keep the project open to use a made clip. And **a made animation does not play in the game from EDGEdir yet**: EDGEdir leaves such a clip out of the game and says so, and the clip before it goes on.
+Two limits for now. A clip REDcode made in a project was read and put on a track in a test by script on 2026-11-27; **a clip REDcode puts in the Library does not show here with the REDcode that is released now** (it stores it in another shape than EDGEdir reads). REDcode's next release stores it in the shape EDGEdir reads: in a test by script on 2026-11-29 with that unreleased REDcode, a Library clip was listed with no project open, went onto a track and played in the preview. Until then, keep the project open to use a made clip. And **a made animation does not play in the game from EDGEdir yet**: EDGEdir leaves such a clip out of the game and says so, and the clip before it goes on.
