@@ -1532,6 +1532,12 @@ window.EDGE_STATUS = {
      "note": "T1 to T10 pass (EDGEweb by script, 2026-11-25); T2 and T3 pass (the owner, 2026-11-26); retests R1 to R13 and trimming a move's end pass (EDGEweb by script, 2026-11-27), with one fix from it not run again (the Fist slider back to 0 after Undo). Saved as you go (unapplied steps kept in the clip's record, the owner's choice of 2026-11-28) built, D1 to D7 not run. The looks are the owner's; G1 to G6 not run; T11 needs the game (docs/testing.md)"
     },
     {
+     "name": "A mesh on a given look (#38)",
+     "steps": 6,
+     "status": "not run",
+     "note": "Built 2026-11-28 for EDGEmat's View in 3D: REDcodeApi.openMesh(path, { appearance }), which also switches an open tab; type check, build and 96 unit checks pass; M1 to M6 through Opens Test not run (docs/testing.md, A mesh on a given look)"
+    },
+    {
      "name": "Sector layers L4 and Sector Tools L1",
      "steps": 9,
      "status": "not run",
@@ -1862,7 +1868,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-28"
+   "checkedBy": "REDcode session, 2026-11-28 (#38 openMesh built; the wiki's test table brought up to the test record)"
   },
   {
    "name": "REDbridge",
