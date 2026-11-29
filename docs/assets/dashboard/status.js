@@ -1530,6 +1530,12 @@ window.EDGE_STATUS = {
      "note": "Built 2026-11-28 for EDGEmat's View in 3D: REDcodeApi.openMesh(path, { appearance }), which also switches an open tab; type check, build and 96 unit checks pass; M1 to M6 through Opens Test not run (docs/testing.md, A mesh on a given look)"
     },
     {
+     "name": "Made clips in the Library (#39)",
+     "steps": 6,
+     "status": "not run",
+     "note": "Built 2026-11-28 for EDGEdir: Add to Library on a made clip writes <name>.anim.asset (kind anim, the record's id, the anim facts, main the clip's .glb), as EDGEfab #7 agreed; updated by id; Add to Project brings it back as a made clip; 98 unit checks pass; L1 to L6 not run, L6 in EDGEdir (docs/testing.md, Made clips in the Library)"
+    },
+    {
      "name": "Sector layers L4 and Sector Tools L1",
      "steps": 9,
      "status": "not run",
@@ -1860,7 +1866,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-28 (#38 openMesh built; the wiki's test table brought up to the test record)"
+   "checkedBy": "REDcode session, 2026-11-29 (#38 openMesh and #39 made clips in the Library built; the wiki's test table brought up to the test record)"
   },
   {
    "name": "REDbridge",
