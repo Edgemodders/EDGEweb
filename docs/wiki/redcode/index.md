@@ -4,7 +4,7 @@ nav_title: Overview
 section: REDcode
 order: 0
 description: "REDcode, the EDGE platform's Cyberpunk 2077 modding workspace in VS Code: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-11-25
+reviewed: 2026-11-28
 ---
 
 # RED<span class="y">code</span>
@@ -102,9 +102,9 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](v
 | | Editing made clips: pins, keys, layers, trim and loop, with Undo and Redo, and Edit in Blender. An assistant's edits played in the game |
 | | The Lip Sync editor: a character's lines, played on their head with the curves, and its links from the audio player and the animation view |
 | | Streaming sectors in 3D, with Coarser levels and Show in Tree, Materials on a picked thing, the camera row and controls, and selecting many things (Ctrl+click, a box, a Volume, Isolate, Only, Back and Forward, Add Meshes to Project, Copy) |
-| | The sector view's Overlaps (the sectors that reach in, as layers) and Properties (changing what the selection shares), and sector scripts, Debug included |
+| | The sector view's Overlaps (the sectors that reach in, as layers) and Properties (changing what the selection shares), its search box selecting what it finds, and sector scripts, Debug included |
 | | The Keys view, with each tool's permission, and the key API other EDGE tools use |
-| | Find Items and Open in EDGEmat in the 3D view |
+| | Find Items, Open in EDGEmat and EDGEmat's materials in the 3D view |
 | | The TweakDB view, the record page, New Tweak from This Record and the hover |
 | | The LocKeys view: the game's texts, hovers, Add to Project Onscreens |
 | | Export and import, Edit in Blender (with Blender 5.3, skinned meshes included), and replacing a sound effect from a WAV file, heard in the game |
@@ -120,7 +120,6 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](v
 | | TweakDB on a game without Phantom Liberty |
 | | A made clip that travels across the floor (**In place** off) |
 | | Adding a line in the Lip Sync editor, spoken through EDGEwave: shipped untested |
-| | The sector view's search box selecting what it finds: built after the sector tests |
 | **Planned** | Importing voice lines |
 | | Lip sync: editing a line's curves, another head, and writing a new line, its voice and its subtitle into a mod |
 | | Animations: a timeline with moves on tracks, hand poses, joining clips, and the editor in the game |

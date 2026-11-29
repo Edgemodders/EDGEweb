@@ -2607,10 +2607,41 @@ window.EDGE_STATUS = {
     "needs": [
      "Open in REDcode's test (5 steps, in game with REDcode 0.10.18, not out yet), then switch it on (Features in src/protocol.ts and the manifest's calls)",
      "T0 Tools probe's test (10 steps, in game), then switch Tools on",
-     "Scene id's test (6 steps, in game)"
+     "Scene id's test (6 steps, in game)",
+     "One row for a packed project file's test (3 steps, in game)",
+     "Delete a scene's test (7 steps, in game)",
+     "Import's tooltip with no project's test (2 steps, in game; EDGEbuilder #12)"
     ]
    },
    "handTests": [
+    {
+     "name": "Scene id (0.14.1, in game; EDGEbuilder #6 ask 2)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-11-28 on main (3a897e8): a scene file's own id, kept through a rename and a move, new for Save as; in the service's scenes(), scene-changed and refs(id), and a Library bake's bake.json. The file, the schemas, check and the Library list are in the smoke test. Steps 1 to 4 need only a loaded save."
+    },
+    {
+     "name": "One row for a packed project file (0.14.1, in game)",
+     "steps": 3,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-11-28 at the owner's ask: a project file its packed archive put in the game is one Assets row, 'project <name> · in game'. The merge is in the smoke test."
+    },
+    {
+     "name": "Delete a scene (0.14.1, in game)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-11-28 at the owner's ask (31a69c3), the question as a modal dialog at the screen's centre the same day (3074224): the file to Windows' Recycle Bin, an open scene closed first, a shown one hidden first. Checked in REDnode's host with real clicks. Test 29 in the game has the earlier in-panel question; the dialog is not deployed yet."
+    },
+    {
+     "name": "Import's tooltip with no project (0.14.1, in game; EDGEbuilder #12)",
+     "steps": 2,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-11-28 (5f58cab) for EDGEfab's ask: a disabled Import says 'Open a REDcode Project to receive the import'. Checked in REDnode's host: REDnode's tooltip shows on a disabled button."
+    },
     {
      "name": "Previews, Explorer, Pick under the cursor, Library drawer, Drop at click outline, Import file picker, About guide (0.14.0, in game)",
      "steps": 66,
