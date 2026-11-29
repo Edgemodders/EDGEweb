@@ -4141,7 +4141,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "F3",
-      "title": "Blender sources: F3a .blend, FBX and OBJ onto the Desk (built 2026-11-26), F3b Fix Mesh (built 2026-11-28), F3c Edit in Blender, F3d assistants in Blender",
+      "title": "Blender sources: F3a .blend, FBX and OBJ onto the Desk (built 2026-11-26), F3b Fix Mesh (built 2026-11-28), F3c Edit in Blender (built 2026-11-29), F3d assistants in Blender",
       "status": "in progress"
      },
      {
@@ -4194,11 +4194,18 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.2.2",
     "needs": [
-     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, and Fix Mesh with Undo (F3b, fab_fix). F3a's and F3b's VS Code steps must pass before a release",
-     "Next work: F3c Edit in Blender, F3d assistants in Blender, then clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26; 1.0 is props, clothing and NPC looks); a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
+     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), and Edit in Blender with Undo (F3c, fab_edit). F3a's, F3b's and F3c's VS Code steps must pass before a release",
+     "Next work: F3d assistants in Blender, then clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26; 1.0 is props, clothing and NPC looks); a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
     ]
    },
    "handTests": [
+    {
+     "name": "F3c Edit in Blender (a Desk prop opened in Blender by hand, each save back on the Desk, Undo Blender Edits)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner (Blender's window by hand; step 6 in the game)",
+     "note": "Part A offline by Claude passed 2026-11-29 (51 checks: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Build 9bd95a9 (dist/edgefab-0.2.1-9bd95a9.vsix). Part B not run"
+    },
     {
      "name": "F3b Fix Mesh (Fix Mesh and Undo Fix Mesh on a Desk prop, Blender in the background)",
      "steps": 5,
@@ -4314,7 +4321,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF5",
-     "what": "In the game: F3a's step 5 (testing.md, \"F3a: Blender files onto the Desk\": the crate added, its front the way the entity faces) and F3b's step 5 (\"F3b: Fix Mesh\": a fixed Tripo prop added, no worse than before)",
+     "what": "In the game: F3a's step 5 (testing.md, \"F3a: Blender files onto the Desk\": the crate added, its front the way the entity faces) and F3b's step 5 (\"F3b: Fix Mesh\": a fixed Tripo prop added, no worse than before); F3c's six steps (\"F3c: Edit in Blender\": in Blender's window by hand, the last in the game)",
      "since": "2026-11-26"
     }
    ],
