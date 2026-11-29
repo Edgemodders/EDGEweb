@@ -943,7 +943,7 @@ window.EDGE_STATUS = {
      {
       "id": "MP",
       "title": "Maps: new 3D city maps (done: Hong Kong on a map screen of its own from the hub, with five shaped districts and its own pins; V stands in a full-size Hong Kong 12 km west of Night City, MS1 a to c; next the map at that place with a fast travel point in, then real sectors; district icons wait for the owner's art, gangs for their names; the tool goes to EDGEmap)",
-      "status": "in progress"
+      "status": "built, tests pending"
      }
     ]
    },
@@ -1199,6 +1199,13 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "owner",
      "note": "Passed in game 2026-11-28 (dev PC, app 0.2.1, fourth run): V walks at street level in a full-size Hong Kong 12 km west of Night City, on ground that follows the terrain in 100 m steps; the buildings are the right size. docs/maps.md, \"MS1 a to c: fourth run, passed\""
+    },
+    {
+     "name": "Maps: the map at the city's place, and a way in (MS1 e and f)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Deployed 2026-11-28 (hong-kong-map-10, Map place spike 0.3.0): the Hong Kong map's model at the city's place in the world, V's marker on it when V is there, fast travel in from its Star Ferry pin. docs/maps.md, \"MS1 e and f: test\""
     }
    ],
    "ownerSpotTests": [],
@@ -1299,7 +1306,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, MS1 a to c passed: V stands in Hong Kong; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
