@@ -1640,6 +1640,19 @@ window.EDGE_STATUS = {
      "note": "All five pass. Seen: a pick from Size sometimes took a few tries before the game drew at that size (cause unverified; perhaps REDbridge window.* #22); closing the tab leaves the game running, where the owner expected it to close (docs/testing.md, Run Game in Tab, the size selector)"
     },
     {
+     "name": "Game tools for assistants (T1 to T5)",
+     "steps": 5,
+     "status": "passed",
+     "ranBy": "owner, 2026-11-29",
+     "note": "game_start, game_status, game_stop with the game; game_stop closed it at the first ask. Offered without REDCODE_MCP_GAME_TOOLS since (unreleased) (docs/testing.md, The game tools for assistants)"
+    },
+    {
+     "name": "Game tab and game tools retests (R3 to R5)",
+     "steps": 3,
+     "status": "not run",
+     "note": "Fixes from 2026-11-29: a tab whose game closed starts it again, and game_start says started only once the process is there (R3); the helper at per-monitor scaling, so the readings no longer flip 2x on a desk with mixed scales (R4); a Size pick takes at once (R5)"
+    },
+    {
      "name": "Clips for V (AT4)",
      "steps": 11,
      "status": "not run",
@@ -1882,8 +1895,10 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC6",
-     "what": "Run the hand test T1 to T5 (the game tools for assistants) in docs/testing.md (S1 to S5, the Size selector, passed 2026-11-29)",
-     "since": "2026-11-23"
+     "what": "Run the hand tests S1 to S5 (the game tab's Size selector) and T1 to T5 (the game tools for assistants) in docs/testing.md",
+     "since": "2026-11-23",
+     "done": "2026-11-29",
+     "outcome": "Both passed; three retests (R3 to R5) for the fixes they raised"
     },
     {
      "ref": "RC4",
@@ -1925,7 +1940,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (the game tab's Size selector S1 to S5 passed, two observations; Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-29 (the game tools T1 to T5 passed, and the Size selector S1 to S5; fixes from both built, retests R3 to R5 not run; Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
