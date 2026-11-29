@@ -942,7 +942,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "MP",
-      "title": "Maps: new 3D city maps (done: Hong Kong on a map screen of its own from the hub, with five shaped districts; district icons wait for the owner's art, gangs for their names; MN1 pins built; then road pathing and the maps API; the tool goes to EDGEmap)",
+      "title": "Maps: new 3D city maps (done: Hong Kong on a map screen of its own from the hub, with five shaped districts and its own pins; district icons wait for the owner's art, gangs for their names; agreed: one world, each city at its own place; MS1 a place V can stand, spike built; the tool goes to EDGEmap)",
       "status": "built, tests pending"
      }
     ]
@@ -1191,7 +1191,14 @@ window.EDGE_STATUS = {
      "steps": 8,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-28: the first build crashed at the screen's opening (fixed: pins told apart by id); the second passed, with one fault, Night City's hidden pins still giving tooltips. A third build (that fault, and the GPS lines hidden) is in EDGEdeck's library (hong-kong-map-8), to deploy with the game closed. docs/maps.md, \"MN1 test: second run\""
+     "note": "2026-11-28: the first build crashed at the screen's opening (fixed: pins told apart by id); the second passed, with one fault, Night City's hidden pins still giving tooltips. The third build (that fault, and the GPS lines hidden) is deployed (hong-kong-map-8); two checks left. docs/maps.md, \"MN1 test: second run\""
+    },
+    {
+     "name": "Maps: a place V can stand in Hong Kong (MS1 a to c)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "The Map place spike app, in the dev PC's game apps folder: V out in the western sea, a platform, the Hong Kong model at full size. docs/maps.md, \"MS1 a to c: test\""
     }
    ],
    "ownerSpotTests": [],
@@ -1292,7 +1299,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, one fix to check; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-28 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, MS1 place spike built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
