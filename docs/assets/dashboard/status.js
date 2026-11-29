@@ -1656,7 +1656,8 @@ window.EDGE_STATUS = {
     {
      "name": "Game tab Size picks (R6)",
      "steps": 1,
-     "status": "not run",
+     "status": "passed",
+     "ranBy": "owner, 2026-11-29",
      "note": "Built 2026-11-29: the game hidden and shown again before each size change, as a tab switch does (a short blink). Five picks in a row should each take at once (docs/testing.md, The game tools for assistants)"
     },
     {
@@ -1947,7 +1948,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (the game tools T1 to T5 passed, and the Size selector S1 to S5; retests R3 and R4 passed, R5 failed, its new fix waits on R6; Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-29 (the game tools T1 to T5 passed, and the Size selector S1 to S5; retests R3, R4 and R6 passed (R5 failed, fixed for R6); Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
