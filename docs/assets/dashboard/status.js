@@ -5033,10 +5033,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "An assistant (an agent in VS Code, or Claude Code) finds the test mod, its details and its install plan through the EDGEmods MCP server (R4d, first part)",
-     "steps": "docs/design.md, after R4d's first part (\"Scripted run, 2026-11-25\" and \"Scripted run, 2026-11-27\")",
+     "steps": "docs/design.md, after R4d's first part (\"Scripted run\", 2026-11-25, 2026-11-27 and 2026-11-28)",
      "status": "partly run",
      "ranBy": "script",
-     "note": "Scripted runs by EDGEweb's session with its own MCP client: 2026-11-25 (six checks) and 2026-11-27 at e07c678 (the six again with four tools, mods_install's annotations, a rednode search, mods_install refusing an unknown mod and sending the test mod's link, the editor asking to sign in). Not seen: the entry in VS Code's MCP servers list, a real assistant's run, the case without EDGEdeck"
+     "note": "Scripted runs by EDGEweb's session with its own MCP client: 2026-11-25 (six checks) and 2026-11-27 at e07c678 (the six again with four tools, mods_install's annotations, a rednode search, mods_install refusing an unknown mod and sending the test mod's link, the editor asking to sign in) and 2026-11-28 at d7ff00a (the link handed to a scratch window with --open-url: with EDGEdeck it asks to sign in; without EDGEdeck it offers Get EDGEdeck or Download the files first, as meant). Not seen: the entry in VS Code's MCP servers list, a real assistant's run, anything after the sign-in"
     },
     {
      "name": "Install the test mod through EDGEdeck from the website's Mod manager button, deploy it and see it in the game; install it again (already there); ask Claude Code to install it with mods_install (R4c)",
