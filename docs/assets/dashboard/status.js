@@ -1474,7 +1474,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "GV",
-      "title": "The game in an editor tab (docs/design/game-view.md, agreed 2026-11-22): spikes done with the owner; G2 Run Game in Tab built on REDcode's side against an interim script, hand test passed by the owner on 2026-11-23 (steps 1 to 8), two fixes wait on retests R1 and R2; a Size selector through the redcode REDnode package 0.3.0 built the same day, passed by the owner on 2026-11-29 (S1 to S5; a size sometimes took a few picks, and closing the tab leaves the game running); next the swap to REDbridge window.* (built on its main, not released)",
+      "title": "The game in an editor tab (docs/design/game-view.md, agreed 2026-11-22): spikes done with the owner; G2 Run Game in Tab built on REDcode's side against an interim script, hand test passed by the owner on 2026-11-23 (steps 1 to 8), its two fixes passed retests R1 and R2 (2026-11-29); a Size selector through the redcode REDnode package 0.3.0 built the same day, passed by the owner on 2026-11-29 (S1 to S5; a size sometimes took a few picks, and closing the tab leaves the game running); next the swap to REDbridge window.* (built on its main, not released)",
       "status": "built, tests pending"
      },
      {
@@ -1899,7 +1899,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RC5",
      "what": "Run retests R1 and R2 of Run Game in Tab (docs/testing.md): the release key while the game loads and in the main menu, and the status line below the game",
-     "since": "2026-11-23"
+     "since": "2026-11-23",
+     "done": "2026-11-29",
+     "outcome": "Both passed"
     },
     {
      "ref": "RC6",
@@ -1948,7 +1950,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (the game tools T1 to T5 passed, and the Size selector S1 to S5; retests R3, R4 and R6 passed (R5 failed, fixed for R6); Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-29 (Run Game in Tab R1 and R2 passed, RC5 done; the game tools T1 to T5 passed, and the Size selector S1 to S5; retests R3, R4 and R6 passed (R5 failed, fixed for R6); Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
