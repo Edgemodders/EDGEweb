@@ -3030,7 +3030,7 @@ window.EDGE_STATUS = {
      "steps": 8,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner"
+     "note": "2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 7 rewritten 2026-11-29 (the owner's new rule: the game's audio is sent once the modder confirms the right, not refused; built on main c8b8d50), to run again; step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner"
     },
     {
      "name": "Shared keys (#12, #14)",
@@ -3068,7 +3068,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-11-28 (EDGEweb's retest of V2 15 and 16 recorded: as expected, and a PCM .wem finding fixed on main de9f28c, its retest as expected)"
+   "checkedBy": "EDGEwave session, 2026-11-29 (game audio to ElevenLabs once confirmed, the owner's rule: built on main, #13 step 7 to run again)"
   },
   {
    "name": "EDGEmat",
