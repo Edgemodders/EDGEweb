@@ -77,7 +77,7 @@ Install it after REDnode: it goes into REDnode's apps folder. To remove it, remo
 
 The Workbench window opens. Its **Inspect** tab works straight away; the other tabs need a permission first (next section).
 
-{% include shot.html caption="The UI Workbench in the Mod Manager" shows="The Mod Manager with UI Workbench selected in the list: the top of its details on the right, with the Open switch on and Pin to launcher under it." %}
+{% include shot.html caption="The UI Workbench in the Mod Manager" src="/assets/shots/rednode/ui-tools-the-ui-workbench-in-the-mod-manager.png" alt="The Mod Manager with UI Workbench selected in the list and marked Running: its description at the top of the details, then the switches, with Open on and Pin to launcher and Pin to HUD under it." shows="The Mod Manager with UI Workbench selected in the list: the top of its details on the right, with the Open switch on and Pin to launcher under it." %}
 
 ### The admin permission
 

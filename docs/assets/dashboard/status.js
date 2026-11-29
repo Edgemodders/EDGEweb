@@ -17,9 +17,9 @@ window.EDGE_STATUS = {
  "shots": {
   "asOf": "2026-11-29",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 267,
-  "missing": 63,
-  "game": 34,
+  "taken": 268,
+  "missing": 62,
+  "game": 33,
   "editor": 29,
   "byTool": [
    {
@@ -29,7 +29,7 @@ window.EDGE_STATUS = {
    },
    {
     "tool": "REDnode",
-    "game": 10,
+    "game": 9,
     "editor": 1
    },
    {
