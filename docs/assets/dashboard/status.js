@@ -5211,7 +5211,7 @@ window.EDGE_STATUS = {
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-11-28"
+   "checkedBy": "EDGEmods session, 2026-11-29"
   },
   {
    "name": "EDGEguide",
