@@ -5041,6 +5041,11 @@ window.EDGE_STATUS = {
       "status": "planned"
      },
      {
+      "id": "RV",
+      "title": "Mod reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (designed 2026-11-29, RV1 to RV5)",
+      "status": "planned"
+     },
+     {
       "id": "R5",
       "title": "Publish from REDcode",
       "status": "planned"
@@ -5193,8 +5198,13 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD9",
-     "what": "Say yes to a public REDnode test mod repository, then run the RN4 hand test in the game (docs/design.md, \"RN4 hand test\")",
+     "what": "Run the RN4 hand test in the game (docs/design.md, \"RN4 hand test\"). The REDnode test mod is published (PR #4, 2026-11-29); the PC's site still needs a release check record for it, so first decide whether EDGEmods builds release-check now",
      "since": "2026-11-27"
+    },
+    {
+     "ref": "MD10",
+     "what": "Review the mod reviews design and prototype and answer its six open questions (docs/design.md, \"Mod reviews\"; docs/prototype.md, \"Mod reviews\")",
+     "since": "2026-11-29"
     }
    ],
    "risks": [
