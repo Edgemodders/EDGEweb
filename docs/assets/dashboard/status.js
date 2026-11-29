@@ -2401,11 +2401,6 @@ window.EDGE_STATUS = {
    ],
    "waitingOn": [
     {
-     "who": "upstream",
-     "what": "Nexus has not issued an OAuth client id; it asked to meet first",
-     "ref": "CLAUDE.md, Nexus OAuth"
-    },
-    {
      "who": "owner",
      "what": "The end-to-end hand test of EDGEmods' Install (R4c, built on installMods and edgemodsMods: EDGEmods 1d9fa7a) with a real EDGEdeck; EDGEdeck#16 closed 2026-11-26, parts 1 to 3 released (0.33.0, 0.34.0)",
      "ref": "EDGEdeck#16"
@@ -2415,11 +2410,6 @@ window.EDGE_STATUS = {
     {
      "ref": "ED1",
      "what": "Run the FOMOD hand tests 31 to 35",
-     "since": "2026-11-16"
-    },
-    {
-     "ref": "ED2",
-     "what": "Meet Nexus, so the OAuth client id can become the default",
      "since": "2026-11-16"
     },
     {
@@ -2442,7 +2432,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "The FOMOD installer (a contributor's PR) was released before the owner ran any of tests 31 to 35"
    ],
-   "checkedBy": "EDGEdeck session, 2026-11-28"
+   "checkedBy": "EDGEdeck session, 2026-11-29"
   },
   {
    "name": "EDGEbuilder",
