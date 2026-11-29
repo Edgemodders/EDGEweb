@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-11-27",
+ "asOf": "2026-11-29",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -15,7 +15,7 @@ window.EDGE_STATUS = {
   ]
  },
  "shots": {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
   "taken": 263,
   "missing": 66,
@@ -408,6 +408,16 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-28",
+   "updated": "2026-11-29"
+  },
+  {
+   "repo": "REDcode",
+   "number": 39,
+   "title": "A made clip added to the Library is not the agreed anim item (EDGEdir cannot list it)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-29",
    "updated": "2026-11-29"
   },
   {
@@ -1311,7 +1321,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
    "lastCommit": "2026-11-29",
-   "commitsSinceTag": 63,
+   "commitsSinceTag": 64,
    "sessions": [
     "REDcode"
    ],
@@ -2884,8 +2894,8 @@ window.EDGE_STATUS = {
    "version": "0.3.0",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 15,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 17,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3062,7 +3072,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-11-29",
-   "commitsSinceTag": 17,
+   "commitsSinceTag": 20,
    "sessions": [
     "EDGEmat"
    ],
@@ -4063,8 +4073,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 15,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 16,
    "sessions": [
     "EDGEfab"
    ],
@@ -4278,7 +4288,7 @@ window.EDGE_STATUS = {
    "version": "0.0.35",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-28",
+   "lastCommit": "2026-11-29",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -5492,7 +5502,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-11-29",
-   "commitsSinceTag": 622,
+   "commitsSinceTag": 631,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
