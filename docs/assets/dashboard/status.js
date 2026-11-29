@@ -1042,6 +1042,13 @@ window.EDGE_STATUS = {
      "note": "Run 2026-11-23 with spike 0.2.1: the real V plays the game's player workspots in first person; NPC clips give a T pose; Spawn the copy (the photo mode puppet as a plain entity) crashed the game, so steps 9 to 11 and 16 were not run. The spike is not in the player zip"
     },
     {
+     "name": "V as an actor: the call (#47), REDnode 0.78.0",
+     "steps": 14,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/world.md, 'V as an actor: test (0.78.0)'. Built 2026-11-29 at the owner's ask: world.useWorkspot(\"player\") with jumps, stop and an experimental scene tier, V given back when the package stops; the V acting test app (not in the player zip) also tries a third-person camera (a spawned camera component switched on facing V). For REDcode's Animation Tools and EDGEdir's V track"
+    },
+    {
      "name": "The WL build, REDnode 0.70.0",
      "steps": 8,
      "status": "passed",
