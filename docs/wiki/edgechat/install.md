@@ -4,7 +4,7 @@ nav_title: Install and connect
 section: EDGEchat
 order: 1
 description: "Install EDGEchat in Claude Code (EDGEkit, VS Code or a terminal), fill in its settings, let Claude into the game, and check it all with /edge:setup."
-reviewed: 2026-11-25
+reviewed: 2026-11-28
 ---
 
 # Install and <span class="y">connect</span>
@@ -135,7 +135,7 @@ The `rednode` connection works only while the game runs. You allow it once, from
 2. Press **F10** to open REDnode's launcher. On the **REDNODE** tab, at the bottom left, press the gear at the right of the **Theme** row: the [Settings drawer](../rednode/settings.html) opens.
 3. Switch **MCP server** on. This lets assistants on your PC reach the game. Switch **Hot reload** on too: [Your first mod](first-mod.html) uses it. Close the launcher with **F10**.
 4. Switch to Claude Code (**Alt+Tab**). Type `/mcp`, pick `plugin:edge:rednode` and choose **Authenticate**.
-5. Your browser opens a page titled **Approve in Cyberpunk 2077**, with a code. In the game, a **Connect** window shows a code too. Check that the two codes match, so you know the request you are about to allow is your own.
+5. Your browser opens a page titled **Approve in Cyberpunk 2077**, with a code. In the game, REDnode's **Connect** window, titled **An assistant asks to connect**, names Claude Code and shows a code too. Check that the two codes match, so you know the request you are about to allow is your own.
 6. In the game, press **F10** to get the mouse cursor, then press **Allow** in the Connect window. You have two minutes.
 
 {% include shot.html caption="Allow Claude Code in the game" src="/assets/shots/edgechat/install-allow-claude-code-in-the-game.png" alt="The game with REDnode's window An assistant asks to connect: Claude Code (plugin:edge:rednode), the code XBA-6192 to compare with the browser's, and the Deny and Allow buttons." shows="The game with REDnode's Connect window asking to allow Claude Code, its code matching the code on the Approve in Cyberpunk 2077 page in the browser beside it." %}

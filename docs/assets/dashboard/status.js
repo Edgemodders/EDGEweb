@@ -3848,9 +3848,9 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "needs": [
-     "Built: edgedeck-mcp 0.34.3, its wrapper probe passed 2026-11-26; released when the owner asks",
+     "Built: edgedeck-mcp 0.34.4, its wrapper probe passed 2026-11-28; released when the owner asks",
      "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist"
     ]
    },
@@ -3938,7 +3938,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-11-27 (Update from GitHub: the CLI half run again in a scratch config, pass; the VS Code half handed to EDGEweb's nightly run)"
+   "checkedBy": "EDGEchat session, 2026-11-28 (0.2.3 built: edgedeck-mcp 0.34.4, probe passed; the wiki's first-mod and install pages matched to their new screenshots)"
   },
   {
    "name": "REDsave",
