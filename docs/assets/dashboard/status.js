@@ -1649,8 +1649,15 @@ window.EDGE_STATUS = {
     {
      "name": "Game tab and game tools retests (R3 to R5)",
      "steps": 3,
+     "status": "failed",
+     "ranBy": "owner, 2026-11-29",
+     "note": "Fixes from 2026-11-29: a tab whose game closed starts it again, and game_start says started only once the process is there (R3); the helper at per-monitor scaling, so the readings no longer flip 2x on a desk with mixed scales (R4); a Size pick takes at once (R5). R3 and R4 pass; R5 fails as before, but switching away from the tab and back before a pick makes it take every time, so REDcode now does that itself (retest R6)"
+    },
+    {
+     "name": "Game tab Size picks (R6)",
+     "steps": 1,
      "status": "not run",
-     "note": "Fixes from 2026-11-29: a tab whose game closed starts it again, and game_start says started only once the process is there (R3); the helper at per-monitor scaling, so the readings no longer flip 2x on a desk with mixed scales (R4); a Size pick takes at once (R5)"
+     "note": "Built 2026-11-29: the game hidden and shown again before each size change, as a tab switch does (a short blink). Five picks in a row should each take at once (docs/testing.md, The game tools for assistants)"
     },
     {
      "name": "Clips for V (AT4)",
@@ -1940,7 +1947,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (the game tools T1 to T5 passed, and the Size selector S1 to S5; fixes from both built, retests R3 to R5 not run; Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-29 (the game tools T1 to T5 passed, and the Size selector S1 to S5; retests R3 and R4 passed, R5 failed, its new fix waits on R6; Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
