@@ -3160,7 +3160,7 @@ window.EDGE_STATUS = {
      "steps": 12,
      "status": "partly run",
      "ranBy": "EDGEweb session, by script, 2026-11-27",
-     "note": "Steps 1 to 10 by script on e5ab604: as expected but step 3 (the eye opens REDcode's 3D view on the mesh's first look; EDGEmat can't name the look, asked as REDcode #38; the step now says to pick it). Step 7's notice fixed 2026-11-28. Steps 11 and 12 are in the game, the owner's. For 0.3.5"
+     "note": "Steps 1 to 10 by script on e5ab604: as expected but step 3 (the eye opened REDcode's 3D view on the mesh's first look; REDcode #38's openMesh, built on REDcode main 2026-11-28, is used since, so step 3 runs again with that REDcode). Step 7's notice fixed 2026-11-28. Steps 11 and 12 are in the game, the owner's. For 0.3.5"
     },
     {
      "name": "Glow and tint in the 3D view",
@@ -3251,7 +3251,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "REDcode",
-     "what": "Open the 3D view on a given look, so View in 3D shows the look clicked (until then a status-bar hint)",
+     "what": "Release openMesh (built on REDcode main 178ca04, 2026-11-28): EDGEmat's View in 3D uses it already, so the look clicked opens; older REDcodes keep the status-bar hint",
      "ref": "REDcode #38"
     }
    ],
@@ -3297,7 +3297,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view shows color only: car paint looks flat and glass shows REDcode's swatch there. Shine (roughness, metal) is next, at the owner's request"
    ],
-   "checkedBy": "EDGEmat session, 2026-11-28 (Wardrobe Designer: the Clothing list follows V again after the window is closed and shown with F11, and a Refresh the list button, both in the open window fixes test; earlier the same day EDGEweb's nightly run recorded, #15 closed, Desk mesh test partly run, step 3 waits on REDcode #38; next: shine in the 3D view)"
+   "checkedBy": "EDGEmat session, 2026-11-28 (View in 3D opens on the look through REDcode #38's openMesh, REDcode main 178ca04; Wardrobe Designer's Clothing list follows V again after a close, with Refresh the list, in the open window fixes test; README checked; next: shine in the 3D view)"
   },
   {
    "name": "EDGEquest",
