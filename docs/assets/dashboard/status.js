@@ -4745,7 +4745,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "C3",
-      "title": "Chooms!: people, corporations and gangs post by themselves through REDagent, and gangs remember fights with V (content reviewed by the owner and code built 2026-11-25, Chooms! 0.2.0, 157 offline checks; the owner's test in the game next)",
+      "title": "Chooms!: people, corporations and gangs post by themselves through REDagent, and gangs remember fights with V (content reviewed by the owner and code built 2026-11-25, Chooms! 0.2.0; Johnny Silverhand added 2026-11-29: comments only V sees, from the relic point, his cards reviewed by the owner; 180 offline checks; the owner's test in the game next)",
       "status": "built, tests pending"
      },
      {
@@ -4791,7 +4791,7 @@ window.EDGE_STATUS = {
      "steps": 12,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28"
+     "note": "docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (his code not yet deployed to the PC; a save past Playing for Time needed)"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -4896,7 +4896,7 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "checkedBy": "EDGEmobile session, 2026-11-28 (the latest Chooms! deployed to the PC; the C3 test is next)"
+   "checkedBy": "EDGEmobile session, 2026-11-29 (Johnny Silverhand built, 180 offline checks; the C3 test is next)"
   },
   {
    "name": "EDGEmods",
