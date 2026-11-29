@@ -4145,16 +4145,16 @@ window.EDGE_STATUS = {
     {
      "name": "F3b Fix Mesh (Fix Mesh and Undo Fix Mesh on a Desk prop, Blender in the background)",
      "steps": 5,
-     "status": "not run",
-     "ranBy": "owner, or steps 1 to 4 by EDGEweb script",
-     "note": "Part A offline by Claude passed 2026-11-28 (34 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge, fab_fix through the MCP server), after a fix found by drawing it: the model's own normals are kept. Build 903b317 (dist/edgefab-0.2.1-903b317.vsix). Part B not run; step 5 is in the game"
+     "status": "partly run",
+     "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
+     "note": "Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail (ea6364e, dist/edgefab-0.2.1-ea6364e.vsix), so step 1's message is to see again; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run"
     },
     {
      "name": "F3a Blender files onto the Desk (.blend, FBX, OBJ through Blender in the background)",
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
-     "note": "Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 to see again on that build; step 5 (in the game) not run"
+     "note": "Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run"
     },
     {
      "name": "Keys in REDcode's Keys (EDGEfab #10): moved, asked, read over MCP, changed, cleared, Don't Allow",
@@ -4266,7 +4266,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-11-28"
+   "checkedBy": "EDGEfab session, 2026-11-29"
   },
   {
    "name": "EDGEdir",
