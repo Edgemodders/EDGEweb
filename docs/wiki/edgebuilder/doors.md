@@ -3,7 +3,7 @@ title: Removing the game's doors
 section: EDGEbuilder
 order: 7.5
 description: "Pick the game's own doors and meshes with EDGEbuilder, remove them from the world as part of a scene, bring them back, bake the removals into a mod so the doors stay gone, and open, close or lock a door: the World tab, Pick under the cursor, Show tooltip, Remove from world, stand-ins, door states, and walkthroughs."
-reviewed: 2026-11-27
+reviewed: 2026-11-29
 ---
 
 # Removing the game's <span class="y">doors</span>
@@ -58,7 +58,7 @@ The **Selected Node** panel on the World tab says what you picked (before 0.14.0
 - **Solid: Yes** or **No**, and for a mesh **Collision data: Yes** or **No** (0.14.0; see [Pick under the cursor](#pick-under-the-cursor));
 - **warnings**: a door a quest uses (V's own apartment door is one), a door in one of the game's quest areas, or a mesh that holds several models as one, so removing it removes them all.
 
-{% include shot.html caption="The World tab" shows="EDGEbuilder's World tab at V's apartment: the Doors, Painted-on doors and Meshes switches, the list of doors near V with their state and distance, and the Selected Node panel for V's door with its quest warning and the Remove from world button." %}
+{% include shot.html caption="The World tab" src="/assets/shots/edgebuilder/doors-the-world-tab.png" alt="V's apartment door outlined in the game, with EDGEbuilder's World tab beside it: the Doors, Painted-on doors and Meshes switches on, Scan Doors, four doors listed with their state and distance, and the Selected Node panel for the door with its quest warning and the Remove from world, Open, Close, Lock and Go to buttons." shows="EDGEbuilder's World tab at V's apartment: the Doors, Painted-on doors and Meshes switches, the list of doors near V with their state and distance, and the Selected Node panel for V's door with its quest warning and the Remove from world button." %}
 
 ## Pick under the cursor
 

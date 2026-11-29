@@ -4,7 +4,7 @@ nav_title: "UI Tools: Try"
 section: REDnode
 order: 10.3
 description: "Change one of the game's own UI widgets live with the UI Workbench's Try: every field, Reset and Reset all, why nothing is ever kept, and a walkthrough on a HUD text."
-reviewed: 2026-11-13
+reviewed: 2026-11-29
 ---
 
 # UI Workbench: <span class="y">Try</span>
@@ -20,7 +20,7 @@ Nothing Try does is kept. Each change remembers the value the widget had, **Rese
 1. In the **Inspect** tab, select a widget: pick it on screen with **Pick**, or click its row in the tree. See [Inspect](ui-tools-inspect.html).
 2. In the details, open **Try**. It is folded at first; once you open it, it stays open for the next widget.
 
-{% include shot.html caption="The Try part" shows="The details of a picked HUD text with the Try part open: the visible switch, the opacity slider, the tint, text, font size, size, margin and x y fields filled with the widget's values, the line saying the value now and before, and Reset, Reset all and the count of changes tried." %}
+{% include shot.html caption="The Try part" src="/assets/shots/rednode/ui-tools-try-the-try-part.png" alt="The UI Workbench with the quest tracker's objective text picked and outlined on the HUD, and the Try part open in its details: the visible switch, the opacity slider at 100%, and the tint, text, font size, size, margin and x y fields filled with the text's values, above Reset, Reset all and the words nothing tried." shows="The details of a picked HUD text with the Try part open: the visible switch, the opacity slider, the tint, text, font size, size, margin and x y fields filled with the widget's values, the line saying the value now and before, and Reset, Reset all and the count of changes tried." %}
 
 ## The fields
 

@@ -94,6 +94,7 @@ How to keep it:
 
 **Changed**
 
+- Wiki: screenshots of EDGEbuilder's World tab on a door and of the UI Workbench's Try part: https://edgemodders.ai/wiki/edgebuilder/doors.html and https://edgemodders.ai/wiki/rednode/ui-tools-try.html
 - Dashboard: each item waiting on the owner has an ID (the tool's two letters and a number, such as RA1) and the date it was first listed. A finished item stays in the list, struck through, with the day it was done.
 - Wiki: REDagent's section is rewritten for newcomers: what it can and can't make, a first-mod walkthrough that covers typing in the game, approving files, testing, and keeping or removing the mod, and every control in one table: https://edgemodders.ai/wiki/redagent/
 - Getting started tells the three ways in apart (the EDGEkit app, REDagent, EDGEchat) and says how each tool installs today: https://edgemodders.ai/wiki/getting-started.html
