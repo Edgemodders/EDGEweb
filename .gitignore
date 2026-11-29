@@ -3,3 +3,5 @@ _site/
 .sass-cache/
 Gemfile.lock
 .env
+# The screenshot inbox's retake list: a working file of the PC that checks the inbox.
+docs/assets/shots/inbox/retakes.json
