@@ -2954,7 +2954,7 @@ window.EDGE_STATUS = {
      "#13 speakLine with timings: step 3 ran by script 2026-11-27 (EDGEweb), every part as expected; what is heard (sound, mouth) waits for the owner",
      "Pack and Play's new name in Add to Project's message (#10), on main",
      "Add to Project's Pick a game sound to replace… row: agreed 2026-11-06, not built",
-     "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28, 15 and 16 to retest; 17 (heard in the game) waits for EDGEquest's voice-over map writer"
+     "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c, 15 to retest with such a project; 17 (heard in the game) waits for EDGEquest's voice-over map writer"
     ]
    },
    "handTests": [
@@ -3043,7 +3043,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-11-28 (EDGEweb's script run recorded: #13 step 3 as expected but unheard; V2 14 to 16 with two findings, fixed on main)"
+   "checkedBy": "EDGEwave session, 2026-11-28 (EDGEweb's retest of V2 15 and 16 recorded: as expected, and a PCM .wem finding fixed on main de9f28c)"
   },
   {
    "name": "EDGEmat",
