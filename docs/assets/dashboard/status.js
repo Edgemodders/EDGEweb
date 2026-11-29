@@ -1322,7 +1322,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 13,
+   "ownerSeq": 14,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
@@ -1484,10 +1484,17 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Hand tests of what is built since 0.10.17: Sector layers L4 and Sector Tools L1 (H1 to H9, with the game and EDGEbuilder), the Animation Timeline TL2 to TL4 (T1 to T10 passed by script; the look of T2 to T4 and T11 in the game are the owner's). Sector scripts known by their text and Sector layers L2 and L3 passed by script on 2026-11-25. Next, agreed: sector materials M2, Lip Sync L2's design page"
+     "Hand tests of what is built since 0.10.17: Sector layers L4 and Sector Tools L1 (H1 to H9, with the game and EDGEbuilder), the Animation Timeline TL2 to TL4 (T1 to T10 passed by script; the look of T2 to T4 and T11 in the game are the owner's). Sector scripts known by their text and Sector layers L2 and L3 passed by script on 2026-11-25. Next, agreed: sector materials M2, Lip Sync L2's design page",
+     "The modder's report of 2026-11-29 (copies on their entry, metres, paler copies, hide distances): hand test R1 to R9; @edgemodders/world-view needs a new version (the package changed)"
     ]
    },
    "handTests": [
+    {
+     "name": "A modder's report: copies, metres, proxies (the sector tree and view)",
+     "steps": 9,
+     "status": "not run",
+     "note": "Built 2026-11-29 from a modder's report on the Discord: an instanced entry's copies listed on it, world positions in metres, the entry's other copies paler round a picked one, hide distances for Streamed and proxy roles. R1 to R3 checked in Chrome over the real REDbridge, the rest by script; not run in VS Code. R6 to R8 need a REDbridge newer than 0.20.0 (docs/testing.md)"
+    },
     {
      "name": "Body deformation graph (Muscles on the base bodies)",
      "steps": 5,
@@ -1808,6 +1815,11 @@ window.EDGE_STATUS = {
      "who": "REDbridge",
      "what": "#22 window.*: built on REDbridge's main, awaiting its test; REDcode's game tab then moves from the interim helper script to it (G1, G2)",
      "ref": "https://github.com/Edgemodders/REDbridge/issues/22"
+    },
+    {
+     "who": "REDbridge",
+     "what": "A release after 0.20.0 with sector.nodes' hide distances (on its main, f3b77e1, with #25): until then Streamed and proxy roles are as before",
+     "ref": "https://github.com/Edgemodders/REDbridge/blob/main/CHANGELOG.md"
     }
    ],
    "ownerActions": [
@@ -1886,12 +1898,17 @@ window.EDGE_STATUS = {
      "what": "Finish the Sector scripts hand test: run 1 stopped at step 3, which was fixed, so step 3 again, then steps 4 to 15 (docs/testing.md, Sector scripts); step 15 is new, a script an assistant writes with script_write showing in the Scripts menu",
      "since": "2026-11-24",
      "done": "2026-11-24"
+    },
+    {
+     "ref": "RC14",
+     "what": "Run the hand test A modder's report: copies, metres, proxies, R1 to R9 (docs/testing.md); R6 to R8 on a REDbridge built from its main. And ask the modder which sector and entry showed the \"node buffer overflow\": REDcode's probe found none",
+     "since": "2026-11-29"
     }
    ],
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (AT4 built: clips for V, the Clip tab's For list, the pack plays them on V through REDnode 0.78.0; not run in VS Code or the game; lines put back after d6f4395 dropped them. Earlier: EDGEweb's night run recorded, five fixes not run)"
+   "checkedBy": "REDcode session, 2026-11-29 (a modder's report on the sector tree and view built: copies on their entry, metres, paler copies, hide distances from REDbridge's main; R1 to R3 in Chrome, the rest not run. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
