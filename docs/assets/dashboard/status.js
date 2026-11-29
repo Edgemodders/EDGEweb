@@ -1044,9 +1044,16 @@ window.EDGE_STATUS = {
     {
      "name": "V as an actor: the call (#47), REDnode 0.78.0",
      "steps": 14,
+     "status": "partly run",
+     "ranBy": "owner",
+     "note": "docs/world.md, 'V as an actor: test results (0.78.0)'. Run 2026-11-29: steps 1 to 8 and 12 to 14 passed; the spawned camera with V's third-person body gives a third-person view (it can become a call). The tier read said 1 at every tier (wrong blackboard entry) and a mod's stop removed the device before V was given back: both fixed in 0.78.1, retest below. Step 15 runs in REDcode's hand tests"
+    },
+    {
+     "name": "V as an actor: retest (#47), REDnode 0.78.1",
+     "steps": 6,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/world.md, 'V as an actor: test (0.78.0)'. Built 2026-11-29 at the owner's ask: world.useWorkspot(\"player\") with jumps, stop and an experimental scene tier, V given back when the package stops; the V acting test app (not in the player zip) also tries a third-person camera (a spawned camera component switched on facing V). For REDcode's Animation Tools and EDGEdir's V track"
+     "note": "docs/world.md, 'V as an actor: retest (0.78.1)': the scene tier read back at tiers 2 to 5, what tier 3 lets V do, and V given back before the device goes when the app is switched off. Built 2026-11-29, not deployed yet (the game was running)"
     },
     {
      "name": "The WL build, REDnode 0.70.0",
@@ -1315,7 +1322,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-29 (#47 built in 0.78.0: V acts out a workspot through world.useWorkspot(\"player\"), its test not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-29 (#47's test on 0.78.0 partly passed: V acts out a written workspot and a spawned camera gives a third-person view; the tier read and the give-back order fixed in 0.78.1, retest not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
@@ -1449,7 +1456,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "AT",
-      "title": "Animation Tools: AT1 anim-core and AT2 Make in REDcode done (released in 0.10.16); AT3 the REDnode pack built and passed in the game (2026-11-24); AT3r the pack release (own Nexus page); takes for made clips agreed; AT4 V built 2026-11-29 (clips for V on V's skeleton, converted from the NPC rig with V's control bones; the Clip tab's For list; the pack plays them on V through REDnode 0.78.0), tests pending",
+      "title": "Animation Tools: AT1 anim-core and AT2 Make in REDcode done (released in 0.10.16); AT3 the REDnode pack built and passed in the game (2026-11-24); AT3r the pack release (own Nexus page); takes for made clips agreed; AT4 V",
       "status": "in progress"
      },
      {
@@ -1612,12 +1619,6 @@ window.EDGE_STATUS = {
      "status": "passed",
      "note": "S1 to S7 pass; closing the question saves nothing (docs/testing.md, Key status)",
      "ranBy": "owner, 2026-11-22"
-    },
-    {
-     "name": "Clips for V (AT4)",
-     "steps": 11,
-     "status": "not run",
-     "note": "Built 2026-11-29; check-v.mjs and the pack's check pass by script. Steps 1 to 7 in REDcode (the For list, V's bodies, Edit); 8 to 11 in the game need REDnode 0.78.0 deployed (built, waiting on the owner's OK). No third-person view yet (docs/testing.md, Clips for V)"
     },
     {
      "name": "Animation Tools pack (AT3)",
@@ -1799,7 +1800,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "#47 V as an actor: world.useWorkspot(\"player\") built in REDnode 0.78.0 (2026-11-29), not yet in the game; the pack's V entries use it. Still to come: a third-person view (REDnode's camera spike)",
+     "what": "#47 V as an actor: the V actor spike (REDnode 0.70.0, spike 0.2.0 with REDcode's written-workspot test) waits for the owner's game session; Animation Tools AT4 (V) needs it",
      "ref": "https://github.com/Edgemodders/REDnode/issues/47"
     },
     {
@@ -1889,7 +1890,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (AT4 built: clips for V, the Clip tab's For list, the pack plays them on V through REDnode 0.78.0; not run in VS Code or the game. Earlier: EDGEweb's night run recorded, five fixes not run)"
+   "checkedBy": "REDcode session, 2026-11-29 (EDGEweb's night run recorded: #38 and #39 passed, Saved as you go D1 to D7 passed, O1 to step 11; five fixes from it, not run)"
   },
   {
    "name": "REDbridge",
