@@ -1474,7 +1474,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "GV",
-      "title": "The game in an editor tab (docs/design/game-view.md, agreed 2026-11-22): spikes done with the owner; G2 Run Game in Tab built on REDcode's side against an interim script, hand test passed by the owner on 2026-11-23 (steps 1 to 8), two fixes wait on retests R1 and R2; a Size selector through the redcode REDnode package 0.3.0 built the same day, not run (S1 to S5); next the swap to REDbridge window.* (built on its main, not released)",
+      "title": "The game in an editor tab (docs/design/game-view.md, agreed 2026-11-22): spikes done with the owner; G2 Run Game in Tab built on REDcode's side against an interim script, hand test passed by the owner on 2026-11-23 (steps 1 to 8), two fixes wait on retests R1 and R2; a Size selector through the redcode REDnode package 0.3.0 built the same day, passed by the owner on 2026-11-29 (S1 to S5; a size sometimes took a few picks, and closing the tab leaves the game running); next the swap to REDbridge window.* (built on its main, not released)",
       "status": "built, tests pending"
      },
      {
@@ -1631,6 +1631,13 @@ window.EDGE_STATUS = {
      "status": "passed",
      "note": "S1 to S7 pass; closing the question saves nothing (docs/testing.md, Key status)",
      "ranBy": "owner, 2026-11-22"
+    },
+    {
+     "name": "Game tab Size selector (S1 to S5)",
+     "steps": 5,
+     "status": "passed",
+     "ranBy": "owner, 2026-11-29",
+     "note": "All five pass. Seen: a pick from Size sometimes took a few tries before the game drew at that size (cause unverified; perhaps REDbridge window.* #22); closing the tab leaves the game running, where the owner expected it to close (docs/testing.md, Run Game in Tab, the size selector)"
     },
     {
      "name": "Clips for V (AT4)",
@@ -1875,7 +1882,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC6",
-     "what": "Run the hand tests S1 to S5 (the game tab's Size selector) and T1 to T5 (the game tools for assistants) in docs/testing.md",
+     "what": "Run the hand test T1 to T5 (the game tools for assistants) in docs/testing.md (S1 to S5, the Size selector, passed 2026-11-29)",
      "since": "2026-11-23"
     },
     {
@@ -1918,7 +1925,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-29 (the game tab's Size selector S1 to S5 passed, two observations; Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
   },
   {
    "name": "REDbridge",
