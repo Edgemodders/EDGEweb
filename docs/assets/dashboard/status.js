@@ -1308,7 +1308,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-29 (maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-29 (#47 built in 0.78.0: V acts out a workspot through world.useWorkspot(\"player\"), its test not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
