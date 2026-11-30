@@ -1008,7 +1008,10 @@ window.EDGE_STATUS = {
       "what": "REDnode 0.80.1: window_places' panels and drawn boxes, and the Mod Editor's Debug wait. Passed in game on the dev PC with 0.81.0 (Mod Editor 0.1.3 after fixes: the admin note in the middle, the empty text's spaces, the editor shrinking with the window)",
       "done": "2026-11-30"
      },
-     "REDnode 0.81.0: fewer processes under Proton (pages share one renderer, Node mods shared by default; 6 steps, docs/linux.md 'Fewer processes: test'), on the Linux laptop, with a Windows start. Step 6, the Windows start, passed on the dev PC on 2026-11-30; steps 1 to 5 left"
+     {
+      "what": "REDnode 0.81.0: fewer processes under Proton. Every step passed on 2026-11-30: under Proton on the Linux laptop, 4 Electron processes and 2.6 GB against 16 and 8.7 GB; the Windows start on the dev PC",
+      "done": "2026-11-30"
+     }
     ]
    },
    "handTests": [
@@ -1022,9 +1025,9 @@ window.EDGE_STATUS = {
     {
      "name": "Fewer processes under Proton, REDnode 0.81.0",
      "steps": 6,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/linux.md, 'Fewer processes: test'. Outside the game passed (2026-11-30, by Claude, 17 checks on Windows with the setting forced on and off, dev and packaged host). Steps 1 to 5 on the Linux laptop under Proton, step 6 on Windows. 2026-11-30, dev PC: step 6 (Windows start) passed, 'A process per app page and per Node mod' in the host log. Steps 1 to 5 on the Linux laptop to run"
+     "note": "docs/linux.md, 'Fewer processes: test' and 'Fewer processes: results'. Outside the game passed (2026-11-30, by Claude, 17 checks). 2026-11-30, dev PC: step 6 (Windows start) passed. 2026-11-30, Linux laptop under Proton: steps 1 to 5 passed; one shared mod process for the three mods, 4 Electron processes and 2.6 GB (PSS) against 16 and 8.7 GB on 0.75.0, overlay 0.10 ms a frame. Every test of 0.81.0 has passed: it meets the release gate"
     },
     {
      "name": "Get REDbridge after the Proton merge (#66), REDnode main",
