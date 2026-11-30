@@ -28,7 +28,7 @@ reviewed: 2026-11-26
 
 ## Open the window
 
-EDGEdirector must be in the game and switched on: see [Install and set up](install.html#edge-director-in-the-game). Load a save, press **F10** for REDnode's overlay, and open **EDGEdirector** from the launcher.
+EDGEdirector must be in the game and switched on: see [Install and set up](install.html#edgedirector-in-the-game). Load a save, press **F10** for REDnode's overlay, and open **EDGEdirector** from the launcher.
 
 It opens on **Scenes**: the scenes on your Desk, the last changed first. A scene that is in the game right now is marked **In the game**.
 

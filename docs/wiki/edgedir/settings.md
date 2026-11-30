@@ -19,7 +19,7 @@ A reference for EDGEdir 0.0.36 and EDGEdirector 0.7.2.
 | [Views](#views) | |
 | [Commands](#commands) | |
 | [Keys in the scene editor](#keys-in-the-scene-editor) | |
-| [EDGEdirector's window](#edge-directors-window) | |
+| [EDGEdirector's window](#edgedirectors-window) | |
 | [Where things are kept](#where-things-are-kept) | |
 
 ## Settings
@@ -109,7 +109,7 @@ It asks for two of REDnode's permissions, **bridge** and **archives**, to write 
 | A scene's sound files | A folder named `audio`, beside the scene's file. On the Desk it is inside the scene's own folder |
 | What was read from the game, and bodies and animations for the preview | `%LOCALAPPDATA%\EDGEdir\cache`. Safe to delete: EDGEdir reads it again |
 | The folder EDGEdir and EDGEdirector talk through | `%LOCALAPPDATA%\EDGEdir\play` |
-| EDGEdirector, in the game | `red4ext\plugins\REDnode\apps\edge-director` |
+| EDGEdirector, in the game | `red4ext\plugins\REDnode\apps\edgedirector` |
 | Your own pin sets from REDnode's Pins window | `%APPDATA%\@rednode\overlay\pins`. EDGEdir reads them and never changes them |
 
 EDGEdir changes nothing in the game's own files, and keeps no game data in a scene: a scene names animations by where they are in your game.

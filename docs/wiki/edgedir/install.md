@@ -19,7 +19,7 @@ EDGEdir has two parts. The **extension** runs in VS Code and is where you build 
 | [Build and run the extension](#build-and-run-the-extension) | From its source |
 | [Where it shows](#where-it-shows) | Its icon and four views |
 | [Read the game](#read-the-game) | Once, a few minutes |
-| [EDGEdirector in the game](#edge-director-in-the-game) | Building its file and switching it on |
+| [EDGEdirector in the game](#edgedirector-in-the-game) | Building its file and switching it on |
 | [Updating](#updating), [Uninstalling](#uninstalling) | |
 
 ## What you need
@@ -40,7 +40,7 @@ For playing in the game, also:
 | [REDnode](../rednode/) 0.67.2 or later, in the game | With RED4ext, which REDnode needs. Earlier REDnode versions lack the weather calls, and EDGEdirector will not load on them |
 | Codeware 1.14 or later | REDnode needs it to spawn people |
 | REDbridge for REDnode | REDnode's Mod Manager has **Get REDbridge**. One install serves REDnode and REDcode |
-| EDGEdirector | [Below](#edge-director-in-the-game) |
+| EDGEdirector | [Below](#edgedirector-in-the-game) |
 
 ## Build and run the extension
 
@@ -81,7 +81,7 @@ EDGEdir finds the game by itself when REDcode or EDGEdeck knows where it is. Oth
 EDGEdirector is its own file, as REDnode's app packs are. When EDGEdir is released, each release will have `EDGEdirector-<version>.zip` beside the extension. For now you build it:
 
 1. In the EDGEdir folder run `npm run build`, then `npm run director-zip -- --draft`. It writes `dist/EDGEdirector-<version>-draft.zip`.
-2. Install the zip with [EDGEdeck](../edgedeck/) or Vortex, or extract it into the game's folder. It puts one folder into REDnode's apps: `red4ext/plugins/REDnode/apps/edge-director`. Nothing of the game's own is changed.
+2. Install the zip with [EDGEdeck](../edgedeck/) or Vortex, or extract it into the game's folder. It puts one folder into REDnode's apps: `red4ext/plugins/REDnode/apps/edgedirector`. Nothing of the game's own is changed.
 3. Start the game and load a save. Press **F10**, open REDnode's **Mod Manager**, and switch **EDGEdirector** on. Allow its two permissions, **bridge** and **archives**: it uses them to write each actor's animations into a form the game plays.
 4. Pin it to the launcher, so its window is one click away.
 
