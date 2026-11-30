@@ -920,8 +920,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "CON",
-      "title": "The Console resizable, and a warning before it closes with TweakDB changes in place; half a day",
-      "status": "planned"
+      "title": "The Console resizable, and its ✕ asks before closing while TweakDB changes made from it are in place (tweakdb.changes() in the package): built in REDnode 0.79.0 on 2026-11-30",
+      "status": "built, tests pending"
      },
      {
       "id": "#54a",
@@ -978,7 +978,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Solo's end and window places (#65, #64), REDnode 0.79.0: its in-game test (docs/testing.md, 5 steps), not deployed yet",
+     "REDnode 0.79.0 (not deployed yet): the in-game tests of solo's end and window places (#65, #64; 5 steps) and the Console's resize and close question (5 steps)",
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
      "The launcher closes after a name click and an app opened from it takes the keyboard, REDnode 0.77.0: its in-game test (docs/testing.md, 5 steps), not deployed yet",
      "V as an actor (#47): the 0.78.1 retest (docs/world.md, 6 steps)",
@@ -992,6 +992,13 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "owner",
      "note": "docs/testing.md, 'Get REDbridge after the Proton merge (#66)'. Outside the game passed (2026-11-29, by Claude, 12 checks: the usual zip by tar.exe, started on the machine's .NET; a self-contained copy started with its own; the Wine path names the missing zip). Left: the Mod Manager's button in the game on Windows, and under Proton once REDbridge 0.22.0 is out"
+    },
+    {
+     "name": "The Console: resizable, and its question before closing, REDnode 0.79.0",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/testing.md, 'The Console: resizable, and its question before closing (0.79.0)'. Mock game 11 checks passed; not deployed"
     },
     {
      "name": "Solo's end and window places (#65, #64), REDnode 0.79.0",
