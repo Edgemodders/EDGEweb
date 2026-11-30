@@ -1015,9 +1015,9 @@ window.EDGE_STATUS = {
     {
      "name": "The launcher closes, the Mod Manager's search, REDnode 0.77.0",
      "steps": 5,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'The launcher closes, the Mod Manager's search (0.77.0)'. Asked for by the owner 2026-11-28: a click on a package's name closes the launcher and clears its filter; a package switched on from the launcher or the Mod Manager takes the keyboard when its window opens; the Mod Manager's search box has it at start. Built and pushed, not packaged or deployed"
+     "note": "docs/testing.md, 'The launcher closes, the Mod Manager's search (0.77.0)'. Asked for by the owner 2026-11-28: a click on a package's name closes the launcher and clears its filter; a package switched on from the launcher or the Mod Manager takes the keyboard when its window opens; the Mod Manager's search box has it at start. Built and pushed, not packaged or deployed Passed 2026-11-30 on the laptop with REDnode 0.80.0, all 5 steps"
     },
     {
      "name": "Bones (#62), REDnode 0.76.0 and 0.76.1",
@@ -1406,7 +1406,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (the Console test and #47's 0.78.1 retest passed on the laptop with 0.80.0; REDnode 0.80.0 deployed to the dev PC and sent to the laptop as an update zip; Mod Editor ME1 built, its test not run)"
+   "checkedBy": "REDnode session, 2026-11-30 (the launcher test (0.77.0), the Console test and #47's 0.78.1 retest passed on the laptop with 0.80.0; REDnode 0.80.0 deployed to the dev PC and sent to the laptop as an update zip; Mod Editor ME1 built, its test not run)"
   },
   {
    "name": "REDcode",
