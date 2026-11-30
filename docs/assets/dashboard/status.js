@@ -724,7 +724,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
-   "version": "0.81.0",
+   "version": "0.82.0",
    "lastTag": "v0.75.0",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-30",
@@ -1012,6 +1012,13 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "Places by name (#63), REDnode 0.82.0",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/world.md, '#63 test' (Claude drives steps 1 to 5 through MCP). Outside the game passed (2026-11-30, by Claude, 13 checks against the real pin files). Not needed for the 0.81.0 release, which is cut from a release/0.81.0 branch"
+    },
     {
      "name": "Fewer processes under Proton, REDnode 0.81.0",
      "steps": 6,
