@@ -4239,7 +4239,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 4,
+   "ownerSeq": 6,
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
    "stage": "released",
@@ -4449,6 +4449,11 @@ window.EDGE_STATUS = {
      "ref": "EF5",
      "what": "In the game: F3a's step 5 (testing.md, \"F3a: Blender files onto the Desk\": the crate added, its front the way the entity faces) and F3b's step 5 (\"F3b: Fix Mesh\": a fixed Tripo prop added, no worse than before); F3c's step 6 (\"F3c: Edit in Blender\": a cube added in Blender, then the prop in the game with every part's own material)",
      "since": "2026-11-26"
+    },
+    {
+     "ref": "EF6",
+     "what": "Say go for F3d, assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server, then fab_edit takes it back), the last stage of F3; FM (looks, weathering, live in the game) follows. Design: plan.md, \"F3 Blender sources, in stages\"",
+     "since": "2026-11-29"
     }
    ],
    "risks": [
