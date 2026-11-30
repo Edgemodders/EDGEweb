@@ -1997,12 +1997,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC14",
-     "what": "Run the hand test A modder's report: copies, metres, proxies, R1 to R9 (docs/testing.md); R6 to R8 need REDbridge 0.21.0 (REDcode: Update REDbridge). And ask the modder which sector and entry showed the \"node buffer overflow\": REDcode's probe found none",
+     "what": "Finish the hand test A modder's report (docs/testing.md): R1 to R3, R5, R6 and R9 ran as expected by script (EDGEweb, 2026-11-29). Left for you: judge two looks, R4's paler copies and R7's Streamed, which need REDbridge 0.21.0 (REDcode: Update REDbridge). And ask the modder which sector and entry showed the \"node buffer overflow\": REDcode's probe found none. R8's count and the search retest RC14-S1 are EDGEweb's to run by script",
      "since": "2026-11-29"
     },
     {
      "ref": "RC15",
-     "what": "Run the hand test Sector overlaps O2, O2-1 to O2-9 (docs/testing.md): layers drawing only what matched, and Full",
+     "what": "Finish the hand test Sector overlaps O2 (docs/testing.md): O2-1 to O2-4 and O2-6 to O2-8 ran as expected by script (EDGEweb, 2026-11-29). Left for you: judge one look, O2-5's Ghost layer. O2-9 is not confirmed yet and is EDGEweb's to run again by script",
      "since": "2026-11-29"
     },
     {
