@@ -1106,9 +1106,9 @@ window.EDGE_STATUS = {
     {
      "name": "V as an actor: retest (#47), REDnode 0.78.1",
      "steps": 6,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/world.md, 'V as an actor: retest (0.78.1)': the scene tier read back at tiers 2 to 5, what tier 3 lets V do, and V given back before the device goes when the app is switched off. Built 2026-11-29, not deployed yet (the game was running)"
+     "note": "docs/world.md, 'V as an actor: retest (0.78.1)'. Passed 2026-11-30 on the laptop with REDnode 0.80.0, all 6 steps: the tier read follows tiers 2 to 5, tier 3 holds V while the player looks round, tiers 4 and 5 only shift the first-person view, and V is given back before the device goes"
     },
     {
      "name": "The WL build, REDnode 0.70.0",
@@ -1404,7 +1404,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (Mod Editor for REDnode: plan agreed with the owner, ME1 built in REDnode 0.80.0 with Mod Editor 0.1.0, 24 mock checks passed; REDnode 0.80.0 and the Mod Editor deployed to the dev PC; owner actions RN10 and RN11 for 0.79.0's two tests, RN12 for ME1's test, RN13 for the pack's Nexus page; earlier the same day: #64 and #65 built in 0.79.0, the Console resizable, REDbridge 0.22.0 prepared, the Proton branches merged)"
+   "checkedBy": "REDnode session, 2026-11-30 (#47's 0.78.1 retest passed on the laptop with 0.80.0; REDnode 0.80.0 deployed to the dev PC and sent to the laptop as an update zip; Mod Editor ME1 built, 24 mock checks, its test not run; RN10 to RN13 added)"
   },
   {
    "name": "REDcode",
