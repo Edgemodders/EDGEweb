@@ -266,7 +266,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-21",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "EDGEweb",
@@ -316,7 +316,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-11-26"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDbridge",
@@ -354,7 +354,7 @@ window.EDGE_STATUS = {
    "title": "window.*: log a failed per-monitor-v2 DPI call, and set it per thread around each call's reads",
    "labels": [],
    "created": "2026-11-29",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDcode",
@@ -364,7 +364,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-11-26"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDcode",
@@ -514,7 +514,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-29",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDnode",
@@ -524,7 +524,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-29",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDsave",
@@ -728,7 +728,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.75.0",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 54,
+   "commitsSinceTag": 58,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1384,8 +1384,8 @@ window.EDGE_STATUS = {
    "version": "0.10.17",
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 79,
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 83,
    "sessions": [
     "REDcode"
    ],
@@ -1616,19 +1616,19 @@ window.EDGE_STATUS = {
      "name": "Animation Timeline TL2 to TL4",
      "steps": 11,
      "status": "partly run",
-     "note": "T1 to T10 pass (EDGEweb by script, 2026-11-25); T2 and T3 pass (the owner, 2026-11-26); retests R1 to R13 and trimming a move's end pass (EDGEweb by script, 2026-11-27); Use in Timeline U1 to U5 and Clip search S1 to S7 pass. Saved as you go (unapplied steps kept in the clip's record, the owner's choice of 2026-11-28): D1 to D7 pass (EDGEweb by script, 2026-11-28), with one fix (the status line after Revert), retest not run. R4 (the Fist slider at Undo) and S8 (Cancel on Read Clips) still differed; fixed again 2026-11-29, not run. The looks are the owner's; G1 to G6 not run; T11 needs the game (docs/testing.md)"
+     "note": "T1 to T10 pass (EDGEweb by script, 2026-11-25); T2 and T3 pass (the owner, 2026-11-26); retests R1 to R13 and trimming a move's end pass (EDGEweb by script, 2026-11-27); Use in Timeline U1 to U5 and Clip search S1 to S7 pass. Saved as you go (unapplied steps kept in the clip's record, the owner's choice of 2026-11-28): D1 to D7 pass (EDGEweb by script, 2026-11-28), with one fix (the status line after Revert), retest not run. R4 (the Fist slider at Undo) and S8 (Cancel on Read Clips) still differed; fixed again 2026-11-29, not run. The looks are the owner's; G1 to G6 not run; T11 needs the game (docs/testing.md) EDGEweb by script, 2026-11-29: the retests D-R1, D-R2, R4's Fist after Undo, S8's Cancel and D7 with overDraft all as expected. Left: the looks (the owner's) and T11 (the game)."
     },
     {
      "name": "A mesh on a given look (#38)",
      "steps": 6,
      "status": "passed",
-     "note": "Passed 2026-11-28 by EDGEweb's session by script (M1 to M6, with and without EDGEmat): REDcodeApi.openMesh(path, { appearance }) for EDGEmat's View in 3D, which also switches an open tab; the test page's colours corrected after it (docs/testing.md, A mesh on a given look)"
+     "note": "Passed 2026-11-28 by EDGEweb's session by script (M1 to M6, with and without EDGEmat): REDcodeApi.openMesh(path, { appearance }) for EDGEmat's View in 3D, which also switches an open tab; the test page's colours corrected after it (docs/testing.md, A mesh on a given look) M6 with white from the command as expected (EDGEweb, 2026-11-29); the dark patches on the white look are the owner's or EDGEmat's to judge."
     },
     {
      "name": "Made clips in the Library (#39)",
      "steps": 6,
      "status": "passed",
-     "note": "Passed 2026-11-28 by EDGEweb's session by script (L1 to L6, L6 in EDGEdir 0.0.35 with no project open; its same-id half not run): Add to Library on a made clip writes <name>.anim.asset as EDGEfab #7 agreed, updated by id, Add to Project brings it back as a made clip. Changed after it: Add Another's item gets a UUID and its own name, unit-checked, not run (docs/testing.md, Made clips in the Library)"
+     "note": "Passed 2026-11-28 by EDGEweb's session by script (L1 to L6, L6 in EDGEdir 0.0.35 with no project open; its same-id half not run): Add to Library on a made clip writes <name>.anim.asset as EDGEfab #7 agreed, updated by id, Add to Project brings it back as a made clip. Changed after it: Add Another's item gets a UUID and its own name, unit-checked, not run (docs/testing.md, Made clips in the Library) L4 again after its id and name change, and L6's same-id half, as expected (EDGEweb, 2026-11-29)."
     },
     {
      "name": "Sector layers L4 and Sector Tools L1",
@@ -2014,7 +2014,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-30 (sector materials M2 built, not run; EDGEweb's nightly results for the modder's report, O2 and O1-R1 recorded, the search fix it raised; the Timeline retests, L4, M6 and D7 still to come)"
+   "checkedBy": "REDcode session, 2026-11-30 (EDGEweb's nightly run of 2026-11-29 recorded in full: the modder's report, O2, O1-R1, the Timeline retests, D7, L4, L6, M6; the search fix it raised; sector materials M2 built, not run)"
   },
   {
    "name": "REDbridge",
@@ -2027,7 +2027,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.21.0",
    "lastTagDate": "2026-11-29",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 8,
+   "commitsSinceTag": 11,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -2323,8 +2323,8 @@ window.EDGE_STATUS = {
    "version": "0.34.4",
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 5,
    "sessions": [
     "EDGEdeck"
    ],
@@ -3031,7 +3031,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 21,
+   "commitsSinceTag": 24,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3207,8 +3207,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 20,
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 22,
    "sessions": [
     "EDGEmat"
    ],
@@ -4216,8 +4216,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 18,
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 19,
    "sessions": [
     "EDGEfab"
    ],
@@ -4790,7 +4790,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-29",
+   "lastCommit": "2026-11-30",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -5004,7 +5004,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-29",
+   "lastCommit": "2026-11-30",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -5662,7 +5662,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 667,
+   "commitsSinceTag": 683,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
