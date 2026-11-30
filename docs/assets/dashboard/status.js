@@ -4960,7 +4960,7 @@ window.EDGE_STATUS = {
    "code": "MD",
    "ownerSeq": 9,
    "group": "In development",
-   "role": "The EDGE mod registry: mods in their authors' own git repos, a website and a planned extension",
+   "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
    "version": "0.1.0",
    "lastTag": null,
@@ -5181,7 +5181,7 @@ window.EDGE_STATUS = {
      "steps": "docs/design.md, \"RN4 hand test\"",
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Needs Auth0 step 10 and a REDnode test mod on the registry"
+     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). Still needs a release check record on the PC's site (release-check, not built)"
     }
    ],
    "ownerSpotTests": [],
