@@ -1000,7 +1000,10 @@ window.EDGE_STATUS = {
       "what": "Get REDbridge after the Proton merge (#66), on Windows in the game. Passed on the laptop with 0.80.0",
       "done": "2026-11-30"
      },
-     "Get REDbridge under Proton end to end (#66): needs REDbridge 0.22.0, prepared, waiting for the owner's go; the owner runs it on the Linux laptop",
+     {
+      "what": "Get REDbridge under Proton end to end (#66). Passed on the Linux laptop with REDnode 0.80.0 and REDbridge 0.22.0",
+      "done": "2026-11-30"
+     },
      "REDnode 0.80.1: window_places' new panels and drawn boxes, checked in a game (a Claude Code session beside it); and Mod Editor 0.1.1's Debug wait. Both checked in the mock game only"
     ]
    },
@@ -1008,9 +1011,9 @@ window.EDGE_STATUS = {
     {
      "name": "Get REDbridge after the Proton merge (#66), REDnode main",
      "steps": 3,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'Get REDbridge after the Proton merge (#66)'. Outside the game passed (2026-11-29, by Claude, 12 checks: the usual zip by tar.exe, started on the machine's .NET; a self-contained copy started with its own; the Wine path names the missing zip). Left: the Mod Manager's button in the game on Windows, and under Proton once REDbridge 0.22.0 is out On Windows in the game: passed 2026-11-30 on the laptop with 0.80.0 (REDbridge 0.21.0, .NET for the Windows user). Under Proton: not run (needs REDbridge 0.22.0; the owner runs it on the Linux laptop)"
+     "note": "docs/testing.md, 'Get REDbridge after the Proton merge (#66)'. Outside the game passed (2026-11-29, by Claude, 12 checks). On Windows in the game: passed 2026-11-30 on the laptop with 0.80.0 (REDbridge 0.21.0, .NET for the Windows user). Under Proton: passed 2026-11-30 on the Linux laptop with 0.80.0 and REDbridge 0.22.0 (the self-contained zip, its SHA-256 matched, unpacked by REDnode's own zip reader, ready with .NET 10 inside it)"
     },
     {
      "name": "The Console: resizable, and its question before closing, REDnode 0.79.0",
@@ -1424,7 +1427,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher, the Console, #47's 0.78.1 retest, Get REDbridge on Windows, window places steps 1 to 4 and the Mod Editor's ME1 passed; the release needs struck through as done; SC1 and Get REDbridge under Proton still to run)"
+   "checkedBy": "REDnode session (Claude), 2026-11-30"
   },
   {
    "name": "REDcode",
@@ -2080,7 +2083,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
-   "version": "0.21.0",
+   "version": "0.22.0",
    "lastTag": "v0.21.0",
    "lastTagDate": "2026-11-29",
    "lastCommit": "2026-11-30",
@@ -2181,10 +2184,8 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.22.0",
-    "needs": [
-     "The owner's go: 0.22.0 is prepared (the self-contained build for Proton, merged from #27, and #26's window.reclip with per-monitor DPI on every window call; the probe, REDcode's smoke test and window-check.mjs, 36 checks, passed on a Windows build of main, 2026-11-29). Its run is the first of the new selfcontained and release jobs"
-    ]
+    "version": null,
+    "needs": []
    },
    "handTests": [
     {
@@ -2298,6 +2299,20 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "script",
      "note": "2026-11-26 23:51, EDGEweb's nightly run on the dev PC with the release zip: All passed. A run earlier that day failed at 'the webview is found by UI Automation' (0.19.0's code too), so the failure comes and goes on this PC; cause open"
+    },
+    {
+     "name": "Probe, keys-check and REDcode's smoke test on the 0.22.0 build",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-11-30, game 2.5, before release run 46441836597"
+    },
+    {
+     "name": "REDnode's Get REDbridge under Proton takes the self-contained zip",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "2026-11-30, the Linux laptop, REDnode 0.80.0: REDbridge 0.22.0 installed and ready with .NET 10 inside it"
     }
    ],
    "ownerSpotTests": [],
@@ -2368,7 +2383,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (released 0.21.0 at the owner's word: #25 and sector.nodes' hide distances; the probe with its new check, keys-check.mjs and REDcode's smoke test passed on its build; wiki and site brought to 0.21.0)"
+   "checkedBy": "REDnode session (Claude), 2026-11-30"
   },
   {
    "name": "EDGEdeck",
