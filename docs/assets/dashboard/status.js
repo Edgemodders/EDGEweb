@@ -975,7 +975,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 built, tests pending; ME2 API Docs, ME3 completion, ME4 release planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; ME2 API Docs, ME3 completion, ME4 release planned)",
       "status": "in progress"
      }
     ]
@@ -1281,9 +1281,9 @@ window.EDGE_STATUS = {
     {
      "name": "Mod Editor: ME1, REDnode 0.80.0",
      "steps": 9,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/mod-editor.md, 'ME1 test'. Mock game 24 checks passed; deployed with REDnode 0.80.0 on 2026-11-30"
+     "note": "docs/mod-editor.md, 'ME1 test'. Passed 2026-11-30 on the laptop with REDnode 0.80.0 and Mod Editor 0.1.0, all 9 steps"
     }
    ],
    "ownerSpotTests": [],
@@ -1378,7 +1378,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RN12",
      "what": "Run the Mod Editor's ME1 test, 9 steps, in docs/mod-editor.md 'ME1 test'. Deploy REDnode 0.80.0 and copy the pack's mod-editor app into the game first (Claude does both once the game is closed)",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-11-30",
+     "outcome": "Passed on the laptop, all 9 steps (step 8 reworded to name the Mod Editor's own Debug button)"
     },
     {
      "ref": "RN13",
@@ -1406,7 +1408,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher, the Console, #47's 0.78.1 retest and Get REDbridge on Windows passed; window places step 4 passed, its findings fixed in 0.80.1; Mod Editor ME1 and SC1 still to run)"
+   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher, the Console, #47's 0.78.1 retest, Get REDbridge on Windows and the Mod Editor's ME1 passed; window places step 4 passed, its findings fixed in 0.80.1; SC1 still to run)"
   },
   {
    "name": "REDcode",
