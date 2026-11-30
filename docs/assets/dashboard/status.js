@@ -3028,7 +3028,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEwave",
    "code": "EW",
-   "ownerSeq": 2,
+   "ownerSeq": 6,
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
@@ -3195,6 +3195,26 @@ window.EDGE_STATUS = {
      "ref": "EW2",
      "what": "Say whether to file requests: REDcode's Library view buttons for sounds; Reveal in File Explorer wording for EDGEdeck and EDGEmat",
      "since": "2026-11-16"
+    },
+    {
+     "ref": "EW3",
+     "what": "Set the PC's vscode: link handler back to your own VS Code. EDGEwave's smoke, reload and packaged tests started a downloaded VS Code that made itself the handler at each start (fixed in f800b17: it now runs portable), so vscode: links (Sign in, Open in VS Code buttons on web pages) open the test copy under %TEMP%\\ewsmoke\\vsc\\...-1.148.0. Check: reg query HKCU\\Software\\Classes\\vscode\\shell\\open\\command /ve, which should name %LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe. Fix: close every VS Code window and start your own VS Code (it makes itself the handler at every start; not checked by starting it). If the check still names the test copy, run the VS Code installer again over your install (keeps settings and extensions)",
+     "since": "2026-11-29"
+    },
+    {
+     "ref": "EW4",
+     "what": "EDGEwave #13 hand test (docs/testing.md, Speaking a line with timings): step 7's half that sends game audio, which a script must not press: on a game line, Speak in the line's voice > I have the right to send it (makes a clone on your ElevenLabs account, spends credits; Re-Voice on the same line then asks nothing; another game line asks once), and Read ElevenLabs' terms (opens your browser, then asks again). Also step 3's sound and mouth (EDGEweb ran it by script 2026-11-27; a script cannot judge them)",
+     "since": "2026-11-29"
+    },
+    {
+     "ref": "EW5",
+     "what": "Say whether speakLine's voice picker (Character Voices, REDcode's Lip Sync) should offer a clone of a character's game lines again, behind the same confirm question as the studio's voice tools (removed 2026-11-21; the studio's tools ask and send since 2026-11-29)",
+     "since": "2026-11-29"
+    },
+    {
+     "ref": "EW6",
+     "what": "Say whether to delete four voice clones on your ElevenLabs account named after game lines (aaron_mccarlson, v_arroyo, jacob q302, aaron_waines mq306), seen by EDGEweb 2026-11-30 and made before the 2026-11-21 decision, when only the Panam clones were deleted. EDGEwave: ElevenLabs Voices Made by EDGEwave lists them with Delete",
+     "since": "2026-11-30"
     }
    ],
    "risks": [
