@@ -3322,6 +3322,13 @@ window.EDGE_STATUS = {
      "note": "Passed 2026-11-22 (owner, all 4 steps). Built 2026-11-22 (owner's ask): View in 3D draws a textured material's BaseColorScale tint and its glow's color (z emissive blue is blue, the sneakers' lights amber), until REDcode draws glow"
     },
     {
+     "name": "Shine in the 3D view",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "",
+     "note": "Built 2026-11-30: View in 3D sends roughness and metal maps with the colors (layered baked through each layer's presets, textured from its own maps). npm run shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
+    },
+    {
      "name": "Shared keys",
      "steps": 7,
      "status": "passed",
@@ -3449,7 +3456,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view shows color only: car paint looks flat and glass shows REDcode's swatch there. Shine (roughness, metal) is next, at the owner's request"
    ],
-   "checkedBy": "EDGEmat session, 2026-11-30 (EDGEweb's nightly run of 2026-11-29 recorded: Use a Game Material's Enter at once as expected; the no-match row kept under the path box, fixed; waiting on REDcode's release of openMesh; next: shine in the 3D view)"
+   "checkedBy": "EDGEmat session, 2026-11-30 (shine in View in 3D built, hand test open; EDGEweb's nightly run of 2026-11-29 recorded; input on REDcode #35; waiting on REDcode's release of openMesh; next: glass and glow drawn by REDcode, then bumps)"
   },
   {
    "name": "EDGEquest",
