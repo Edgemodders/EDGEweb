@@ -162,7 +162,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   },
   {
    "repo": "EDGEkit",
@@ -191,26 +191,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-10-26",
    "updated": "2026-10-26"
-  },
-  {
-   "repo": "EDGEquest",
-   "number": 3,
-   "title": "Quest index: read sector nodeData with REDbridge 0.11.0's field names (game 2.5)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-10-26",
-   "updated": "2026-10-26"
-  },
-  {
-   "repo": "EDGEquest",
-   "number": 4,
-   "title": "REDcode's Pack and Try is now Pack and Play",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-10-27",
-   "updated": "2026-10-27"
   },
   {
    "repo": "EDGEquest",
@@ -369,6 +349,14 @@ window.EDGE_STATUS = {
    "updated": "2026-11-28"
   },
   {
+   "repo": "REDbridge",
+   "number": 26,
+   "title": "window.*: log a failed per-monitor-v2 DPI call, and set it per thread around each call's reads",
+   "labels": [],
+   "created": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
    "repo": "REDcode",
    "number": 35,
    "title": "Sector view: a plugin contract, so EDGEbuilder (and other tools) can add features to it",
@@ -446,7 +434,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-16",
-   "updated": "2026-11-27"
+   "updated": "2026-11-29"
   },
   {
    "repo": "REDnode",
@@ -507,6 +495,36 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-11-25",
    "updated": "2026-11-25"
+  },
+  {
+   "repo": "REDnode",
+   "number": 63,
+   "title": "A NodeRef from a string, and a place's position by its name (teleport to a node)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "repo": "REDnode",
+   "number": 64,
+   "title": "Window places for a package: where each open window is on screen (EDGEweb's Screenshot Dossier)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "repo": "REDnode",
+   "number": 65,
+   "title": "Windows hidden by solo mode should come back above the solo package when it ends",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-29",
+   "updated": "2026-11-29"
   },
   {
    "repo": "REDsave",
@@ -709,8 +727,8 @@ window.EDGE_STATUS = {
    "version": "0.75.0",
    "lastTag": "v0.75.0",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 41,
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 54,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1347,7 +1365,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
    "lastCommit": "2026-11-29",
-   "commitsSinceTag": 64,
+   "commitsSinceTag": 79,
    "sessions": [
     "REDcode"
    ],
@@ -1974,10 +1992,10 @@ window.EDGE_STATUS = {
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
    "version": "0.21.0",
-   "lastTag": "v0.20.0",
-   "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-28",
-   "commitsSinceTag": 6,
+   "lastTag": "v0.21.0",
+   "lastTagDate": "2026-11-29",
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 8,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -2274,7 +2292,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-11-29",
-   "commitsSinceTag": 3,
+   "commitsSinceTag": 4,
    "sessions": [
     "EDGEdeck"
    ],
@@ -2503,7 +2521,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-11-29",
-   "commitsSinceTag": 13,
+   "commitsSinceTag": 14,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -2980,8 +2998,8 @@ window.EDGE_STATUS = {
    "version": "0.3.0",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 17,
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 21,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3411,8 +3429,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-11-27",
-   "commitsSinceTag": 8,
+   "lastCommit": "2026-11-29",
+   "commitsSinceTag": 9,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -4160,7 +4178,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-29",
-   "commitsSinceTag": 16,
+   "commitsSinceTag": 18,
    "sessions": [
     "EDGEfab"
    ],
@@ -4381,7 +4399,7 @@ window.EDGE_STATUS = {
    "version": "0.0.35",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-29",
+   "lastCommit": "2026-11-30",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -4733,7 +4751,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-27",
+   "lastCommit": "2026-11-29",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -5604,8 +5622,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 631,
+   "lastCommit": "2026-11-30",
+   "commitsSinceTag": 667,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
