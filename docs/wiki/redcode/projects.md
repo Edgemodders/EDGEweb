@@ -4,7 +4,7 @@ nav_title: Projects
 section: REDcode
 order: 3
 description: "Make or open a WolvenKit project in REDcode, find your way around the Project view and its buttons, make new game files with New File, and learn what goes in each folder."
-reviewed: 2026-11-22
+reviewed: 2026-11-29
 ---
 
 # <span class="y">Projects</span>
@@ -40,7 +40,7 @@ Two more folders show only when a project has them:
 | `source/scenes` | **Scenes** | [EDGEbuilder](../edgebuilder/)'s scenes. They aren't packed |
 | `source/customSounds` | **Custom Sounds** | Only in REDmod projects that add new sounds: the WAV files the mod's `info.json` lists. See [Packing as a REDmod](pack-install.html#packing-as-a-redmod) |
 
-REDcode adds one folder of its own, `.redcode`, only when it installs a mod without EDGEdeck. It records which files it put in the game.
+REDcode adds one folder of its own, `.redcode`, only when it has something to keep there: which files it put in the game when it installs a mod without EDGEdeck, and the project's [sector scripts](sectors.html) under `.redcode\scripts`, with their requests to an assistant under `.redcode\requests`. It isn't packed.
 
 ## Make a new project
 

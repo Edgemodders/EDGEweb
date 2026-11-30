@@ -3,7 +3,7 @@ title: TweakDB and tweaks
 section: REDcode
 order: 8
 description: "Look up the game's TweakDB records in REDcode, start a TweakXL tweak from any record, see what the tweak file looks like, and write .tweak and YAML tweak files with help from the editor."
-reviewed: 2026-11-13
+reviewed: 2026-11-29
 ---
 
 # TweakDB and <span class="y">tweaks</span>
@@ -46,6 +46,7 @@ The record page shows every flat of a record, with its type and value.
 - **Resource paths** open the game file they point to.
 - Click a flat's **name** to copy its full path, such as `Items.money.quality`.
 - The **filter box** narrows the flats by name or value.
+- When another tool claims the record, the page has an **Open in** button with that tool's name, such as EDGEhack for a quickhack.
 
 {% include shot.html caption="The record page" src="/assets/shots/redcode/tweakdb-view-record.png" alt="The record page for the weapon Items.Preset_Dian_Yinglong with name typed in its filter box, 29 of 141 flats: each flat with its type and value, and displayName showing LocKey#40613 with its text, Yinglong." shows="A weapon record open on its record page: flats with types and values, a record link, a LocKey with its text, and the filter box." %}
 

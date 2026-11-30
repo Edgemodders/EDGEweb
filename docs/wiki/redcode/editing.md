@@ -3,7 +3,7 @@ title: Editing game files
 section: REDcode
 order: 6
 description: "Change game files in REDcode's CR2W editor: reading the tree, the property grid, search and going to a path, the table and atlas views, a sector's nodeData and instanced meshes, the Properties view, undo and save, and editing as JSON."
-reviewed: 2026-11-25
+reviewed: 2026-11-29
 ---
 
 # Editing game <span class="y">files</span>
@@ -109,7 +109,7 @@ The game's text files, such as `onscreens.json` and the subtitle files, open as 
 
 - Type in the filter box to narrow the rows by key or text.
 - Click a text to edit it in place. Most entries keep their text in `femaleVariant` and leave `maleVariant` empty.
-- Drag the edge of a column header to resize a column. Double-click it to fit the column to its keys.
+- Drag the edge of a column header to resize a column. Double-click it to fit the column to its keys. The key columns start as wide as their widest key, and REDcode keeps the widths you set for every localization file.
 - **Add row** adds a new entry and scrolls to it. Each row has a delete button.
 - **Tree** shows the same file as the normal tree.
 
