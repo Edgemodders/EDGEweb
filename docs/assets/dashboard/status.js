@@ -720,11 +720,11 @@ window.EDGE_STATUS = {
   {
    "name": "REDnode",
    "code": "RN",
-   "ownerSeq": 9,
+   "ownerSeq": 13,
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
-   "version": "0.75.0",
+   "version": "0.80.0",
    "lastTag": "v0.75.0",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-30",
@@ -972,6 +972,11 @@ window.EDGE_STATUS = {
       "id": "#64-#65",
       "title": "Window places for a package (MCP window_places, for EDGEweb's Screenshot Dossier) and solo's end putting its package behind the windows it hid (for EDGEbuilder): built in REDnode 0.79.0 on 2026-11-29",
       "status": "built, tests pending"
+     },
+     {
+      "id": "ME1-ME4",
+      "title": "Mod Editor for REDnode app pack (ME1 built, tests pending; ME2 API Docs, ME3 completion, ME4 release planned)",
+      "status": "in progress"
      }
     ]
    },
@@ -1272,6 +1277,13 @@ window.EDGE_STATUS = {
      "status": "failed",
      "ranBy": "owner",
      "note": "Third run 2026-11-29 (hong-kong-map-12, Map place spike 0.4.0): every step passed but the arrival. The map opens on the city, a click on Star Ferry Pier takes V in, V's marker and the weather behave. Fault: V arrived in haze, unable to move, until the hub menu was opened and closed (the hub left half open, likely). Fourth run the same day (hong-kong-map-15): the arrival is fixed and the district badges pass. Left: the hub still shows for a moment before the teleport, both maps open on the wrong place with V in Hong Kong, and the map gives no way back to Night City. Script fixes (hong-kong-map-16) wait for a game restart. docs/maps.md, \"MS1 e and f: fourth run\""
+    },
+    {
+     "name": "Mod Editor: ME1, REDnode 0.80.0",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/mod-editor.md, 'ME1 test'. Mock game 24 checks passed; not deployed"
     }
    ],
    "ownerSpotTests": [],
@@ -1350,6 +1362,26 @@ window.EDGE_STATUS = {
      "since": "2026-11-25",
      "done": "2026-11-26",
      "outcome": "Deployed 0.74.0, then 0.75.0; the Saves spike, Scene format 3 and the new Load modded saves switch passed in game. SC1 still to run"
+    },
+    {
+     "ref": "RN10",
+     "what": "Run the Console test, 5 steps, in docs/testing.md 'The Console: resizable, and its question before closing (0.79.0)'. Deploy 0.79.0 or later first (Claude deploys it once the game is closed)",
+     "since": "2026-11-30"
+    },
+    {
+     "ref": "RN11",
+     "what": "Run the solo's end and window places test (#65, #64), 5 steps, in docs/testing.md 'Solo's end and window places (#65, #64; 0.79.0)'; Claude drives step 4. Deploy 0.79.0 or later first (Claude deploys it once the game is closed)",
+     "since": "2026-11-30"
+    },
+    {
+     "ref": "RN12",
+     "what": "Run the Mod Editor's ME1 test, 9 steps, in docs/mod-editor.md 'ME1 test'. Deploy REDnode 0.80.0 and copy the pack's mod-editor app into the game first (Claude does both once the game is closed)",
+     "since": "2026-11-30"
+    },
+    {
+     "ref": "RN13",
+     "what": "Make the Nexus page for Mod Editor for REDnode (the new app pack, released with Proton Tools) and give Claude its mod id",
+     "since": "2026-11-30"
     }
    ],
    "risks": [
@@ -1372,7 +1404,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (EDGEweb's nightly: #64 and #65 built in 0.79.0, REDbridge #26 built into the prepared 0.22.0, Get REDbridge checked outside the game; the Proton branches merged, #66 and REDbridge #27; REDbridge 0.22.0 prepared; REDnode's release waits on its open tests; #47's test on 0.78.0 partly passed: V acts out a written workspot and a spawned camera gives a third-person view; the tier read and the give-back order fixed in 0.78.1, retest not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-30 (Mod Editor for REDnode: plan agreed with the owner, ME1 built in REDnode 0.80.0 with Mod Editor 0.1.0, 24 mock checks passed, not deployed; owner actions RN10 and RN11 for 0.79.0's two tests, RN12 for ME1's test, RN13 for the pack's Nexus page; earlier the same day: #64 and #65 built in 0.79.0, the Console resizable, REDbridge 0.22.0 prepared, the Proton branches merged)"
   },
   {
    "name": "REDcode",
