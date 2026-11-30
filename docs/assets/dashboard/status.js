@@ -1370,7 +1370,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 15,
+   "ownerSeq": 16,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
@@ -1484,7 +1484,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SM",
-      "title": "Sector materials: M1 done (released in 0.10.16, with the camera row and selection); M2 live from EDGEmat's Desk next (EDGEmat #17 passed); M3a, M3b; every copy of a mesh agreed",
+      "title": "Sector materials: M1 done (released in 0.10.16, with the camera row and selection); M2 live from EDGEmat's Desk next (EDGEmat #17 passed); M3a, M3b; every copy of a mesh agreed; M2 built 2026-11-30 (the picked thing from EDGEmat's Desk copy), hand test pending",
       "status": "in progress"
      },
      {
@@ -1534,10 +1534,17 @@ window.EDGE_STATUS = {
     "needs": [
      "Hand tests of what is built since 0.10.17: Sector layers L4 and Sector Tools L1 (H1 to H9, with the game and EDGEbuilder), the Animation Timeline TL2 to TL4 (T1 to T10 passed by script; the look of T2 to T4 and T11 in the game are the owner's). Sector scripts known by their text and Sector layers L2 and L3 passed by script on 2026-11-25. Next, agreed: sector materials M2, Lip Sync L2's design page",
      "The modder's report of 2026-11-29 (copies on their entry, metres, paler copies, hide distances): hand test R1 to R9; @edgemodders/world-view needs a new version (the package changed)",
-     "Sector overlaps O2 (a layer draws only what matched): hand test O2-1 to O2-9"
+     "Sector overlaps O2 (a layer draws only what matched): hand test O2-1 to O2-9",
+     "Sector materials M2: hand test M2-1 to M2-8"
     ]
    },
    "handTests": [
+    {
+     "name": "Sector materials M2 (EDGEmat's Desk edits on the picked thing)",
+     "steps": 8,
+     "status": "not run",
+     "note": "Built 2026-11-30: Open in EDGEmat puts the picked thing's mesh on the Desk and the sector view draws it from the Desk's copy, redrawn as it changes. Type check and build only, not run in VS Code; needs EDGEmat 0.3.4, no game (docs/testing.md, M2-1 to M2-8)"
+    },
     {
      "name": "Sector overlaps O2 (a layer draws only what matched, Full)",
      "steps": 9,
@@ -1990,12 +1997,17 @@ window.EDGE_STATUS = {
      "ref": "RC15",
      "what": "Run the hand test Sector overlaps O2, O2-1 to O2-9 (docs/testing.md): layers drawing only what matched, and Full",
      "since": "2026-11-29"
+    },
+    {
+     "ref": "RC16",
+     "what": "Run the hand test Sector materials M2, M2-1 to M2-8 (docs/testing.md), or let EDGEweb run it by script: EDGEmat's Desk edits in the sector view",
+     "since": "2026-11-30"
     }
    ],
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-30 (EDGEweb's nightly results for the modder's report, O2 and O1-R1 recorded, the search fix it raised; the Timeline retests, L4, M6 and D7 still to come)"
+   "checkedBy": "REDcode session, 2026-11-30 (sector materials M2 built, not run; EDGEweb's nightly results for the modder's report, O2 and O1-R1 recorded, the search fix it raised; the Timeline retests, L4, M6 and D7 still to come)"
   },
   {
    "name": "REDbridge",
