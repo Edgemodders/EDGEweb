@@ -1541,14 +1541,14 @@ window.EDGE_STATUS = {
     {
      "name": "Sector overlaps O2 (a layer draws only what matched, Full)",
      "steps": 9,
-     "status": "not run",
-     "note": "Built 2026-11-29: a layer turned on draws only its matching things, Full draws its whole sector, a script over layers visits what is drawn. Checked by script and by a probe against the game (114 layers: 20,490 places against 146,801 whole); not run in VS Code, the Full checkbox never on a screen (docs/testing.md, O2-1 to O2-9)"
+     "status": "partly run",
+     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): O2-1 to O2-4 and O2-6 to O2-8 as expected (a layer's 6 matches draw 1 mesh copy more, Full 2,946 more; a search run again redraws the layers). Left: O2-5's Ghost look (the owner's), O2-9 not confirmed (47 min of exports). A layer's markers are not drawn, as before (docs/testing.md, Sector overlaps O2)"
     },
     {
      "name": "A modder's report: copies, metres, proxies (the sector tree and view)",
      "steps": 9,
-     "status": "not run",
-     "note": "Built 2026-11-29 from a modder's report on the Discord: an instanced entry's copies listed on it, world positions in metres, the entry's other copies paler round a picked one, hide distances for Streamed and proxy roles. R1 to R3 checked in Chrome over the real REDbridge, the rest by script; not run in VS Code. R6 to R8 need REDbridge 0.21.0, released 2026-11-29 (docs/testing.md)"
+     "status": "partly run",
+     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): R1, R2, R3, R5, R6 and R9 as expected. Left: R4's paler copies and R7's Streamed look (the owner's), R8's count of 5 more not checked. Found: the 3D search selected every thing of a cooked node for a mesh name inside it; fixed 2026-11-30 (32b6410), retest RC14-S1 not run (docs/testing.md, A modder's report)"
     },
     {
      "name": "Body deformation graph (Muscles on the base bodies)",
@@ -1578,7 +1578,7 @@ window.EDGE_STATUS = {
      "name": "Sector overlaps O1 (thing-to-thing matching, Why, Area)",
      "steps": 12,
      "status": "partly run",
-     "note": "EDGEweb by script, 2026-11-27 and 28: steps 1 to 11 pass (the modder's example no longer listed; Why, Helpers, Proxies, Nearby, Area by Camera, numbers and handles, a layer still listed staying on); step 12 partly: Coarser levels could not be turned off while loading (26 min), fixed 2026-11-29, retest O1-R1 not run (docs/testing.md)"
+     "note": "EDGEweb by script, 2026-11-27 and 28: steps 1 to 11 pass (the modder's example no longer listed; Why, Helpers, Proxies, Nearby, Area by Camera, numbers and handles, a layer still listed staying on); step 12 partly: Coarser levels could not be turned off while loading (26 min), fixed 2026-11-29, retest O1-R1 not run (docs/testing.md) O1-R1 as expected (EDGEweb, 2026-11-29: a click stops the coarser load) but for the button's label, changed 2026-11-30, not run; Coarser levels to the end not run"
     },
     {
      "name": "The tree in its own tab (To Tab, the Sector view)",
@@ -1995,7 +1995,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-29 (Run Game in Tab R1 and R2 passed, RC5 done; the game tools T1 to T5 passed, and the Size selector S1 to S5; retests R3, R4 and R6 passed (R5 failed, fixed for R6); Sector overlaps O2 built, checked by script and a probe, not run in VS Code; REDbridge 0.21.0 released; the modder's report built, EDGEweb runs its test R1 to R9 tonight. Earlier the same day: AT4 built, clips for V)"
+   "checkedBy": "REDcode session, 2026-11-30 (EDGEweb's nightly results for the modder's report, O2 and O1-R1 recorded, the search fix it raised; the Timeline retests, L4, M6 and D7 still to come)"
   },
   {
    "name": "REDbridge",
