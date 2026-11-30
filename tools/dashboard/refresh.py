@@ -54,6 +54,11 @@ def owner_refs(data, today, first_seen=None):
         seq = int(tool.get("ownerSeq") or 0)
         actions = [a if isinstance(a, dict) else {"what": a} for a in tool.get("ownerActions") or []]
         spots = [s for s in tool.get("ownerSpotTests") or [] if str(s.get("status", "")).lower() not in PASSED]
+        # A ref added by hand without moving ownerSeq must not be handed out again.
+        for item in actions + list(tool.get("ownerSpotTests") or []):
+            ref = str(item.get("ref") or "")
+            if ref.startswith(code) and ref[len(code):].isdigit():
+                seq = max(seq, int(ref[len(code):]))
         for item, text in [(a, a.get("what")) for a in actions] + [(s, s.get("feature")) for s in spots]:
             if not item.get("ref"):
                 seq += 1
