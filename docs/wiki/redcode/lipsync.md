@@ -4,7 +4,7 @@ nav_title: Lip Sync
 section: REDcode
 order: 7.6
 description: "REDcode's Lip Sync editor: a character's lip synced lines scene by scene, each played on the character's own head in 3D with its curves under the voice, opened from the Command Palette, a voice line or a lip sync set, and new lines spoken through EDGEwave."
-reviewed: 2026-11-25
+reviewed: 2026-11-29
 ---
 
 # The Lip Sync <span class="y">editor</span>
@@ -22,7 +22,7 @@ The **Lip Sync editor** shows those lines the way they play. Pick a character, p
 | [What it doesn't do yet](#what-it-doesnt-do-yet) | And what is planned |
 | [For assistants and other tools](#for-assistants-and-other-tools) | The MCP tools and the API |
 
-{% include shot.html caption="The Lip Sync editor" shows="A Lip Sync tab on Judy: her scenes and lines on the left with the scene filter, one line open on the right with its words, the voice as a waveform, the curves in lanes under it (jaw, lips, tongue, brows, eyes) with the marker part way along, and Judy's head in 3D speaking the line." %}
+{% include shot.html caption="The Lip Sync editor" src="/assets/shots/redcode/lipsync-the-lip-sync-editor.png" alt="A Lip Sync tab on Judy: her scenes and lines on the left under the scene filter, the line So, uh, ahem, what the hell, I figured I'd just tell you here open on the right, paused at 3.12 s of 6.37 s, her head in 3D with the mouth open, and beside it the voice as a waveform with the curves in lanes under it: jaw, lips, tongue, brows, eyes and blinks, the marker part way along." shows="A Lip Sync tab on Judy: her scenes and lines on the left with the scene filter, one line open on the right with its words, the voice as a waveform, the curves in lanes under it (jaw, lips, tongue, brows, eyes) with the marker part way along, and Judy's head in 3D speaking the line." %}
 
 ## Opening it
 

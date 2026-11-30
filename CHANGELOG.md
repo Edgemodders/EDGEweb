@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Wiki: REDcode's Lip Sync editor and the sector view's Properties tab have their screenshots: https://edgemodders.ai/wiki/redcode/lipsync.html
 - Wiki: three more screenshots taken in the game. REDnode's Keys panel (key endings blurred) and the UI Workbench's Projects tab; EDGEbuilder importing a model: https://edgemodders.ai/wiki/rednode/settings.html
 - Wiki and platform page: 22 screenshots taken in the game. REDnode's Console, Pins window, Connect window, Task Manager, Tools Manager, Sound Tracer and UI Workbench; EDGEbuilder's Sector drawer, world edits, asset search and gizmo; EDGEchat's money widget; EDGEfab's prop in Night City: https://edgemodders.ai/wiki/rednode/ui-tools.html
 - EDGEfab, the asset maker, has a card on the landing page and a section and a benefits row on the platform page: https://edgemodders.ai/platform.html#edgefab

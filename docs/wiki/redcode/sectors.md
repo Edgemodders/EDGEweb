@@ -166,7 +166,7 @@ Several placements can share one node, such as the copies of an instanced mesh: 
 
 Tested by REDcode's developer and by script.
 
-{% include shot.html caption="The Properties tab" shows="A sector's 3D view with soda cans selected and the Properties tab open: the heading naming how many node data entries and nodes are selected, the Node data and Node sections with their values, one reading mixed, and the question after a change: how many values change, with Apply and Show List." %}
+{% include shot.html caption="The Properties tab" src="/assets/shots/redcode/sectors-the-properties-tab.png" alt="A project's copy of a sector in the 3D view with four soda cans selected and the Properties tab open: the Node data and Node sections with their values, several reading mixed, streamingPriority set to 5, and the question saying the change would set 4 values, with Apply, Show List and Cancel." shows="A sector's 3D view with soda cans selected and the Properties tab open: the heading naming how many node data entries and nodes are selected, the Node data and Node sections with their values, one reading mixed, and the question after a change: how many values change, with Apply and Show List." %}
 
 ## Sector scripts
 
