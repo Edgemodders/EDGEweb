@@ -3,7 +3,7 @@ title: Using the overlay
 section: REDnode
 order: 2
 description: "REDnode's overlay in the game: F10 and the three modes, the pause menu, the launcher, moving and closing windows, app keys, HUD widgets, the Pins window, themes, the Console and keyboard shortcuts."
-reviewed: 2026-11-25
+reviewed: 2026-11-30
 ---
 
 # Using the <span class="y">overlay</span>
@@ -71,7 +71,7 @@ The launcher is REDnode's home. Its tab sits at the lower left of the screen: **
 | The list | The **Mod Manager** first, then REDnode's own tools, such as the Mod log, the Console and Pins, and every package pinned to the launcher. A package that crashed is listed even if it isn't pinned, so an error never hides |
 | **Filter mods...** | Type part of a name to find any installed package, pinned to the launcher or not. Names that start with what you typed come first. The box has the keyboard as soon as the launcher opens, so you can type at once |
 | **Open**, beside the filter | Opens the [Mod Manager](mod-manager.html), which lists every package. Its tooltip says how many packages are not in the launcher, and how many are new |
-| A package's name | A link. A click switches the package on if it is off, shows the windows you closed, or brings it into this [space](spaces.html) from another |
+| A package's name | A link. A click switches the package on if it is off, shows the windows you closed, or brings it into this [space](spaces.html) from another. Then the launcher closes and its filter clears (since 0.81.0) |
 | A package's switch | Turns it on or off: opens or closes an app, starts or stops a mod |
 | A line starting **Asks for**, with an **Allowed** switch | A permission the package wants. The feature that needs it waits until you allow it. See [Permissions](mod-manager.html#permissions) |
 | A line starting "Needs" | A mod the package requires that your game doesn't have. See [Requirements](mod-manager.html#requirements) |
@@ -89,7 +89,7 @@ In interactive mode:
 |---|---|
 | Move a window | Drag its title bar, or the handle the app marks (for example a striped grip) |
 | Resize it | Drag the grip in its bottom-right corner, if it has one. Not every window can be resized |
-| Bring it to the front | Click it. Only the front window gets keyboard input |
+| Bring it to the front | Click it. Only the front window gets keyboard input. A package you switch on in the launcher or the Mod Manager takes the keyboard when its window opens, so you can type in it at once (since 0.81.0) |
 | Click what's behind a window | Click where the window is see-through: the click passes to the window behind, or to the game |
 | Close it | Its **✕**. For a Node mod's window, the mod keeps running; **Show** in the launcher or Mod Manager brings the window back |
 | See what a button does | Hover over it: a tooltip names it. The **Tooltips** setting switches them off |
@@ -271,7 +271,9 @@ Every item has an id in **TweakDB**, the game's database of items and stats, suc
 | **Ctrl+L** | Empties the window, like `clear()` |
 | **Stop** (a button) | Ends a line that never finishes, such as an endless loop. The Console starts again; the game and your other mods carry on |
 
-Closing the Console's window ends the Console. What you typed before is kept for next time.
+The Console's window can be resized: drag the grip in its bottom-right corner (since 0.81.0).
+
+Closing the Console's window ends the Console. What you typed before is kept for next time. Closing it also undoes any TweakDB changes made from it, so while some are in place its **✕** asks first: **Close and undo**, or **Keep open** (since 0.81.0). The Console's switch in the launcher closes it at once, without asking.
 
 **For mod makers:** any JavaScript works in the Console, with the whole `rednode` package ready and no imports. Try a call from the [game API](game-api.html) here before you put it in a package.
 
@@ -298,4 +300,4 @@ The F10 key can't be changed yet.
 - **Alt+Tab** to the desktop and back keeps interactive mode.
 - **Open at start** is a switch in the Settings drawer, on by default. On, the REDNODE tab and your HUD-pinned windows show as soon as the game starts. Off, the game starts with only HUD widgets showing: the tab and the pinned windows wait for your first F10.
 - **Where the windows come from.** A separate program beside the game, the overlay host, makes the windows' pictures, and the game draws them. That is why a window can crash without the game noticing.
-- **Not yet handled:** HDR brightness matching, frame generation, resolution and window-mode changes and ultrawide screens are planned work. Steam Deck is untested.
+- **Not yet handled:** HDR brightness matching, frame generation, resolution and window-mode changes and ultrawide screens are planned work. Steam Deck is untested. On a Linux PC under Proton the overlay passed its test: see [Proton Tools](proton-tools.html).

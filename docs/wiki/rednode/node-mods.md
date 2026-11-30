@@ -3,7 +3,7 @@ title: Node mods
 section: REDnode
 order: 6
 description: "Write REDnode mods in JavaScript that run in Node beside the game: a first mod step by step, windows without HTML, game events, logs, crashes, hot reload, saving data and secrets, a page and a mod together, npm packages and TypeScript."
-reviewed: 2026-11-25
+reviewed: 2026-11-30
 ---
 
 # Node <span class="y">mods</span>
@@ -286,7 +286,7 @@ Each mod runs apart from the game, from REDnode's overlay and from other mods. B
 | `process.exit()` | Only your mod stops |
 | A crash in compiled code, or running out of memory | The whole process ends. REDnode starts it again, up to 3 times a minute |
 
-Players can group mods into one **shared process** to save memory (a switch per mod in the launcher and the Mod Manager). A mod there still stops alone on a JavaScript error. But a crash in compiled code ends every mod in the group. If your mod uses native addons (npm packages with compiled parts), add `"isolation": "process"` to the manifest: your mod then always gets its own process.
+Players can group mods into one **shared process** to save memory (a switch per mod in the launcher and the Mod Manager). Under Proton on Linux, since 0.81.0, mods are in the shared process unless the player sets one apart. A mod there still stops alone on a JavaScript error. But a crash in compiled code ends every mod in the group. If your mod uses native addons (npm packages with compiled parts), add `"isolation": "process"` to the manifest: your mod then always gets its own process.
 
 ## Hot reload
 

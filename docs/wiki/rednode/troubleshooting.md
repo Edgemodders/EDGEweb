@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: REDnode
 order: 12
 description: "Fixes for common REDnode problems: no launcher tab, missing windows, crashed mods, the Console, archive swaps, Claude Code not connecting, the logs, and the UI Tools pack's UI Workbench."
-reviewed: 2026-11-25
+reviewed: 2026-11-30
 ---
 
 # Troubleshooting <span class="y">REDnode</span>
@@ -13,7 +13,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 
 | Where you are stuck | |
 |---|---|
-| [Starting up](#starting-up) | No REDNODE tab, GAME OFF, the game won't start, Vortex's "Invalid package" |
+| [Starting up](#starting-up) | No REDNODE tab, GAME OFF, the game won't start, Vortex's "Invalid package", Linux under Proton |
 | [Windows and the overlay](#windows-and-the-overlay) | A window is missing, flicker, the cursor, the pause menu, app keys, slow game, F9 |
 | [Packages and mods](#packages-and-mods) | Not in the launcher, CRASHED, NEEDS, a feature does nothing, a call that is not allowed |
 | [The Console](#the-console) | Errors, and commands that do nothing |
@@ -21,7 +21,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 | [Claude Code](#claude-code) | It can't reach REDnode, or shows it twice |
 | [Making mods](#making-mods) | Hot reload, and two errors mods run into |
 | [The logs](#the-logs) | Which log is which, and what to send when you ask for help |
-| [UI Tools](#ui-tools) | The optional pack's UI Workbench |
+| [UI Tools](#ui-tools) | The optional pack's UI Workbench. The [Mod Editor](mod-editor.html#good-to-know) and [Proton Tools](proton-tools.html#questions) packs have their own notes on their pages |
 | [Building from source](#building-from-source) | For developers working on REDnode itself |
 
 ## Starting up
@@ -52,6 +52,8 @@ The tab sits at the lower left of the screen. Work down this list:
 | REDnode is gone after a game update | A game update needs a REDnode, and a RED4ext, made for the new game version. Check [REDnode's Status](index.html#status) for the game version it supports, and update all three together |
 | I want to see the Welcome window again | Switch on **Welcome** in the launcher |
 | A mod manager can't update REDnode: files are in use | The game is still running, or stuck while closing. End it in Windows' Task Manager, then deploy again |
+| On Linux: "RED4ext (error 998)", or "REDscript compilation has failed" naming `Codeware.Global.reds` | The game's Proton prefix needs Visual C++ 2022, and redscript must be 0.5.32 for now. See [Set up REDnode under Proton](proton-tools.html#set-up-rednode-under-proton) |
+| On Linux: REDnode uses a lot of memory | Under Proton every overlay process costs about 600 MB. Update to REDnode 0.81.0 or later, which uses far fewer of them there. See [Shared process](mod-manager.html#node-mods-restart-and-shared-process) |
 
 ## Windows and the overlay
 

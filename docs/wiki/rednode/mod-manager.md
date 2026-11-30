@@ -4,7 +4,7 @@ nav_title: Mod Manager
 section: REDnode
 order: 3
 description: "REDnode's built-in Mod Manager: every package in one table, switching them on and off, Pin to launcher and Pin to HUD, app keys, permissions, calls between mods, requirements and restarts."
-reviewed: 2026-11-18
+reviewed: 2026-11-30
 ---
 
 # The Mod <span class="y">Manager</span>
@@ -75,7 +75,7 @@ REDnode keeps the window's size, the column widths and whether the details panel
 
 ### Finding a package
 
-- **Search** looks in the name, id, author and description, and puts the closest name matches first. The **✕** at the right of the box clears it.
+- **Search** looks in the name, id, author and description, and puts the closest name matches first. It has the keyboard as soon as the Mod Manager opens, so you can type at once (since 0.81.0). The **✕** at the right of the box clears it.
 - The kind chips: **All**, **Apps**, **Mods**, **HUD**.
 - The state chips: **Any**, **On**, **Off**, **Errors**, **New**.
 
@@ -105,6 +105,7 @@ Select a row to see its details on the right.
 | **Service** | For mod makers. For a package that offers [mod services](making-mods.html): the functions other packages can call, and which are tools for AI assistants |
 | **Provides** | For mod makers. The roles a package answers, such as `voice`. When two installed packages provide the same role, choose here which one answers |
 | **Window debugger**, **Debug (Node inspector)** | For mod makers: see [Debugging](debugging.html) |
+| **Edit** | For mod makers, when an editor is installed, such as the [Mod Editor](mod-editor.html) pack: opens the package in it. An installed package is copied to `Documents\REDnode\Mods` first, after asking, and the copy runs instead (since 0.81.0). REDnode's own built-in windows have no Edit |
 
 {% include shot.html caption="A package's details" src="/assets/shots/rednode/mod-manager-a-package-s-details.png" alt="The Mod Manager with the Hello mod selected: its details panel with the Running, Pin to launcher, Pin to HUD and Shared process switches, the Space buttons, RUNNING with its memory, Restart, the Debug switch and its last lines." shows="The Mod Manager's details panel for the Hello mod: the Switches section with Pin to launcher and Pin to HUD, its RUNNING status, memory, Shared process and Restart, and its last lines." %}
 
@@ -182,6 +183,7 @@ A package can also require a newer REDnode, or another REDnode package.
 |---|---|
 | REDnode downloads REDbridge from GitHub | It goes into `%LOCALAPPDATA%\REDnode\bridge`. The button shows only when REDnode finds no REDbridge: a copy that EDGEdeck or REDcode downloaded counts |
 | REDbridge needs Microsoft's .NET 10 | If your PC doesn't have it, REDnode downloads that too, for your Windows account only, so no administrator prompt appears |
+| On Linux, under Proton | Since 0.81.0, REDnode fetches REDbridge's build with .NET inside (REDbridge 0.22.0 or later), since .NET can't be installed in the game's prefix. See [Proton Tools](proton-tools.html) |
 | Updates | Each time you play, REDnode checks once for a newer REDbridge and shows **Update REDbridge** if there is one. It never updates without you. A REDbridge that is running when you update stops as soon as no call waits for it, and the next call starts the new one |
 
 ## Node mods: restart and shared process
@@ -199,6 +201,8 @@ To see what each running package costs in CPU, memory and game calls, and to end
 **Shared process** saves memory: switched on for several mods, they share one process instead of one each. In the developer's tests three mods took about 150 MB shared against about 370 MB apart. The cost: a hard crash of the process stops every mod in it (they restart a couple of seconds later). Some mods insist on their own process; for them the switch is greyed out.
 
 Leave it off unless you run many mods and memory is tight.
+
+**On Linux, under Proton,** every process costs far more memory, about 600 MB against about 80 MB on Windows. So since 0.81.0, **Shared process** is on by itself there for every Node mod, and REDnode's windows share one process too. Switch it off for a mod to set that mod apart in a process of its own; REDnode keeps your choice. In the developer's test this brought REDnode from 8.7 GB in 16 processes down to 2.6 GB in 4. A mod being debugged still runs alone. The setting behind it is `"fewProcesses"`: see [Advanced: settings.json](settings.html#advanced-settingsjson).
 
 ## Bulk actions
 

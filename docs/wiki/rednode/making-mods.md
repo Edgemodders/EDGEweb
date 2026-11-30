@@ -4,7 +4,7 @@ nav_title: Making mods and apps
 section: REDnode
 order: 5
 description: "Where to start making something for REDnode, and what a package is: Node mods, overlay apps and HUD widgets, the rednode-app.json manifest, the apps folder, permissions, requirements, mod services, the samples, and sharing your package."
-reviewed: 2026-11-25
+reviewed: 2026-11-30
 ---
 
 # Making mods and <span class="y">apps</span>
@@ -21,6 +21,7 @@ Pick the row that fits you. Each start takes 10 to 20 minutes and ends with some
 | Know a little JavaScript | [Your first Node mod](node-mods.html#your-first-node-mod) | [Game API](game-api.html) for what you can call |
 | Can make a web page | [Your first app](overlay-apps.html#your-first-app) | [The UI kit](overlay-apps.html#the-ui-kit) |
 | Want a panel in the game's own look | [Native UI: ink markup](ink-markup.html), or the [UI Workbench](ui-tools.html), which writes it with you | [Game API](game-api.html) for the data to show |
+| Want to write code without leaving the game | The [Mod Editor](mod-editor.html) pack: **New mod** from a template, then Save to run it | [Node mods](node-mods.html) or [Overlay apps](overlay-apps.html) |
 
 **Or let an assistant write it.** [REDagent](../redagent/) writes, runs, checks and fixes REDnode packages with you, in the game. It only writes inside the apps folder, shows every change before making it, and can undo. On the desktop, Claude Code does the same through REDnode's [MCP server](agents.html). The pages below are then your way to read what the assistant wrote.
 
@@ -43,7 +44,7 @@ Pick the row that fits you. Each start takes 10 to 20 minutes and ends with some
 |---|---|
 | REDnode installed and working: see [Install and set up](install.html) | Your package runs inside it |
 | Your game folder: the one with `bin`, `archive` and `red4ext` in it | Packages go in `red4ext\plugins\REDnode\apps` |
-| A text editor: [REDcode](../redcode/), VS Code, or even Notepad | The files are plain text |
+| A text editor: [REDcode](../redcode/), VS Code, even Notepad, or the [Mod Editor](mod-editor.html) in the game | The files are plain text |
 | **Hot reload** switched on: press **F10**, open the launcher, click the gear, switch on **Hot reload** | REDnode then restarts your package each time you save a file. It is off by default |
 
 Words you'll meet: **F10** switches the overlay to *interactive mode*, where you get a mouse cursor and REDnode's windows take your clicks. The *launcher* is the **REDNODE** tab at the lower left, and the *Mod Manager* is the list of every package, opened from the launcher. See [Using the overlay](overlay.html) and the [glossary](../glossary.html).
@@ -171,7 +172,7 @@ try {
 | `solo` | Solo mode: hiding every other package's windows while your tool works | [Spaces and layers](spaces.html) |
 | `archives` | Swapping changed archives into the running game, through [REDswap](redswap.html) | [Swapping archives](more-apis.html#swapping-archives-into-the-running-game) |
 | `keys:<service>` | The player's [shared key](settings.html#shared-keys) for an AI service, such as `keys:anthropic` | [Data and secrets](node-mods.html#data-and-secrets) |
-| `admin` | Managing REDnode itself: stopping and starting other packages, and changing the game's own UI widgets live. For tools such as the [UI Workbench](ui-tools.html). Players see a warning | REDnode's [Admin Tools guide](https://edgemodders.github.io/REDnode/admin-tools.html#the-admin-permission) |
+| `admin` | Managing REDnode itself: stopping and starting other packages, and changing the game's own UI widgets live. For tools such as the [UI Workbench](ui-tools.html) and the [Mod Editor](mod-editor.html). Players see a warning | REDnode's [Admin Tools guide](https://edgemodders.github.io/REDnode/admin-tools.html#the-admin-permission) |
 
 Say in your `description` why you need each permission. Players are more willing to allow what they understand.
 
@@ -233,7 +234,7 @@ Every package imports its tools from `rednode`. REDnode provides it: there is no
 | `audio` | Your own sound files, following the game's volume | [More of the game](more-apis.html#sound) |
 | `archives` | Swapping archives into the running game | [More of the game](more-apis.html#swapping-archives-into-the-running-game) |
 | `ink` | The game's own UI: panels on the HUD, and reading the game's widgets (experimental, needs Codeware) | [Native UI: ink markup](ink-markup.html), [More of the game](more-apis.html#the-games-own-ui) |
-| `admin` | For admin tools: what every package costs, stopping and switching packages | [Admin Tools guide](https://edgemodders.github.io/REDnode/admin-tools.html#the-admin-permission) |
+| `admin` | For admin tools: what every package costs, stopping and switching packages, and since 0.81.0 every package's folder, its Debug switch, its debuggers and the mod log | [Admin Tools guide](https://edgemodders.github.io/REDnode/admin-tools.html#the-admin-permission) |
 
 The package is written in TypeScript and describes every call, and the game's 15,000-odd classes, so an editor can complete them as you type once it has the package's types (see [npm packages and TypeScript](node-mods.html#npm-packages-and-typescript)). The [API reference](https://edgemodders.github.io/REDnode/api/) lists every call with examples.
 
@@ -333,6 +334,8 @@ await voice.speak('Choom, you look like hell.', 'judy');
 | None does | `use` fails with "No installed package provides ..." |
 
 To list every package that provides a role, switched on or not, with its folder, whether its service runs and its manifest, call `service.providers(role)`; `service.onProviders(role, fn)` tells you when that list changes, for a mod that shows a button per provider (since 0.73.1).
+
+REDnode itself looks for one role: the Mod Manager's **Edit** button opens a package in whichever installed package provides `mod-editor` and exports `edit` from its service file, as the [Mod Editor](mod-editor.html) pack does (since 0.81.0). So you can make an editor of your own.
 
 REDagent provides the `agent` role. You don't `use` it: call `agent.ask(...)` instead (see [Agents and MCP](agents.html)). The **Roles test** sample in REDnode's repo passed in game. The rules are in [Roles](https://edgemodders.github.io/REDnode/overlay-apps.html#roles-a-service-found-by-what-it-does).
 

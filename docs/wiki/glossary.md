@@ -118,6 +118,7 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="hud-widget"></a>HUD widget | An overlay app the player only looks at, such as a clock in a corner of the screen |
 | <a id="ink-markup"></a>Ink markup | REDnode's way to write a panel the game draws on its own HUD: an `.ink.html` file with tags such as `<column>` and `<text>`. See [Native UI: ink markup](rednode/ink-markup.html) |
 | <a id="launcher"></a>Launcher | REDnode's home in the game, behind the **REDNODE** tab: the list where you switch windows and mods on and off |
+| <a id="mod-editor"></a>Mod Editor | The app in REDnode's optional Mod Editor pack: a code editor in the game for REDnode mods, where Save runs your change. See [Mod Editor](rednode/mod-editor.html) |
 | <a id="mod-log"></a>Mod log | A built-in REDnode window with every line every Node mod prints, live |
 | <a id="mod-manager"></a>Mod Manager | REDnode's in-game list of installed packages. New packages appear there first; you switch them on, allow their permissions and pin them. Not EDGEdeck, which manages game mods before the game starts |
 | <a id="mod-service"></a><a id="service"></a>Mod service | Functions a REDnode package offers for other packages to call. A package can offer some of them to AI assistants as tools |

@@ -3,7 +3,7 @@ title: Agents and MCP
 section: REDnode
 order: 10
 description: "Connect Claude Code to the running game through REDnode's MCP server: the easy route with EDGEchat, first things to ask, what each tool does and what asks you first. For mod makers: tools from mods, and asking REDagent from a mod."
-reviewed: 2026-11-25
+reviewed: 2026-11-30
 ---
 
 # Agents and <span class="y">MCP</span>
@@ -119,6 +119,7 @@ The question comes from Claude Code, in its own window, not from the game. For t
 | `perf` | Frame rate, the overlay's cost, memory |
 | `gameapi_lookup` | The game's types and functions, with REDnode's notes |
 | `window_text`, `window_image`, `window_console` | The text in an overlay window, a picture of it, and its console messages and errors |
+| `window_places` | Where each open overlay window is on the screen, front to back, and what hides the ones you can't see, so a window can be cut out of a `game_image` picture (since 0.81.0) |
 | `game_image` | A picture of the game's screen, with or without the overlay. On an HDR screen the colours are approximate |
 | `tweakdb` | Values and records from TweakDB, the game's database of items and stats |
 | `api_read` | Calls a game function that only reads something. It accepts functions whose names start with Get, Is, Has, Can or Find, and refuses anything else |
@@ -126,6 +127,7 @@ The question comes from Claude Code, in its own window, not from the game. For t
 | `game_facts`, `game_journal` | Quest facts and journal entries |
 | `world_near`, `world_spawned` | What is around V, with the files each thing uses, and what the assistant put in the world |
 | `world_weather` | The weather now, who holds it, and every weather state |
+| `world_bones` | The live pose of a person's skeleton: each bone's name, parent and place (since 0.81.0). See [Bones](world.html#bones) |
 | `world_pin`, `world_unpin`, `world_pins` | Drop a labelled pin in the world, at a place or on an object. Pins are only drawn over the game and change nothing in it |
 | `mod_services`, `mod_read` | List the tools your mods offer, and run the ones that only read |
 

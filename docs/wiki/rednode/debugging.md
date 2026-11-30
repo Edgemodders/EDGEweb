@@ -4,7 +4,7 @@ nav_title: Debugging
 section: REDnode
 order: 9
 description: "Find out why a REDnode package misbehaves: the Mod log, the Test timer, Developer mode, Chromium's DevTools for windows, the Node debugger for mods, and attaching VS Code."
-reviewed: 2026-11-21
+reviewed: 2026-11-30
 ---
 
 # <span class="y">Debugging</span>
@@ -100,11 +100,13 @@ Open it from the window's debug button in Developer mode, or from the [Mod Manag
 For a Node mod, select it in the Mod Manager and switch on **Debug (Node inspector)**:
 
 1. REDnode restarts the mod in a process of its own, even if it was in a shared one, with Node's inspector switched on. The inspector is the part of Node a debugger connects to. Its address appears in the Mod Manager with a **Copy** button.
-2. **Node debugger: In the game** opens Chromium's DevTools for Node as an overlay window. Its Console runs inside your mod.
+2. **Node debugger: In the game** opens Chromium's DevTools for Node as an overlay window. Its Console runs inside your mod. If the debugger is open already, behind other windows, it comes to the front (since 0.81.0).
 3. In **Sources**, press **Ctrl+P** and type your file's name to open it. Click a line number to set a breakpoint.
 4. Do whatever runs that line, for example press your mod's button. The mod stops there. Step through, then press Resume (**F8**).
 
 **On the desktop** opens the same debugger in a desktop window.
+
+With the [Mod Editor](mod-editor.html) pack, its own **Debug** button does steps 1 and 2 for you: it restarts the mod with the inspector and opens the debugger in the game by itself.
 
 | Good to know | |
 |---|---|
