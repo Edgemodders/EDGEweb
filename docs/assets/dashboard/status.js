@@ -1036,9 +1036,9 @@ window.EDGE_STATUS = {
     {
      "name": "Solo's end and window places (#65, #64), REDnode 0.79.0",
      "steps": 5,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Steps 1 to 4 passed 2026-11-30 on the laptop with 0.80.0 (step 4 by a laptop Claude Code session; its findings fixed in 0.80.1: every page lists panels and drawn). Step 5 (optional, EDGEbuilder) to run on the dev PC. #64 closed; #65 open for step 5"
+     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Steps 1 to 4 passed 2026-11-30 on the laptop with 0.80.0 (step 4 by a laptop Claude Code session; its findings fixed in 0.80.1: every page lists panels and drawn). Step 5 (optional, EDGEbuilder) to run on the dev PC. #64 closed; #65 open for step 5. 2026-11-30, dev PC, 0.81.0: step 5 (EDGEbuilder) passed, so every step has; #65 closed"
     },
     {
      "name": "The launcher closes, the Mod Manager's search, REDnode 0.77.0",
