@@ -1377,7 +1377,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
@@ -2009,12 +2009,17 @@ window.EDGE_STATUS = {
      "ref": "RC16",
      "what": "Run the hand test Sector materials M2, M2-1 to M2-8 (docs/testing.md), or let EDGEweb run it by script: EDGEmat's Desk edits in the sector view",
      "since": "2026-11-30"
+    },
+    {
+     "ref": "RC17",
+     "what": "Look at the sneakers on the white look with EDGEmat's shading: they draw grey-white with dark blocky patches on the sides. Say whether that is how the white look should be; if not, it goes to EDGEmat, whose renderer draws it. Steps: docs/testing.md, A mesh on a given look (#38), step M6 (Run REDcode with Opens Test and EDGEmat, Open a Mesh on a Look, white)",
+     "since": "2026-11-29"
     }
    ],
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-30 (EDGEweb's nightly run of 2026-11-29 recorded in full: the modder's report, O2, O1-R1, the Timeline retests, D7, L4, L6, M6; the search fix it raised; sector materials M2 built, not run)"
+   "checkedBy": "REDcode session, 2026-11-30 (the white look's patches added as an owner item; EDGEweb's nightly run of 2026-11-29 recorded in full; sector materials M2 built, not run)"
   },
   {
    "name": "REDbridge",
@@ -3200,7 +3205,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmat",
    "code": "EM",
-   "ownerSeq": 8,
+   "ownerSeq": 9,
    "group": "Specialist toolkits",
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
    "stage": "released",
@@ -3416,6 +3421,11 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "EM9",
+     "what": "Judge the look of shine in View in 3D (hand test \"Shine in the 3D view\", docs/testing.md; EDGEweb runs its 5 steps by script and takes the pictures, or run it in the editor on dist\\edgemat-main-683705e.vsix with REDcode 0.10.15+): the vending machine's car-paint front should reflect like metal paint; on the s1_055 sneakers the eyelets read as metal, the red leather glossier than the yellow canvas, the sole matte. Say whether it looks like the game",
+     "since": "2026-11-30"
+    },
+    {
      "ref": "EM8",
      "what": "Run the in-game test \"Wardrobe Designer: window fixes\" (docs/testing.md; a hat on V, one GPT Image change and one Make it)",
      "since": "2026-11-27"
@@ -3454,9 +3464,9 @@ window.EDGE_STATUS = {
    "risks": [
     "Reshape's game materials passed in the game, but the band bends a little out of shape on the new crown (EDGEmat's fit); Tripo on the new dark background is untested",
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
-    "The 3D view shows color only: car paint looks flat and glass shows REDcode's swatch there. Shine (roughness, metal) is next, at the owner's request"
+    "The 3D view's shine (roughness, metal) is built but not yet judged against the game; glass still shows REDcode's swatch, and bumps are not drawn"
    ],
-   "checkedBy": "EDGEmat session, 2026-11-30 (shine in View in 3D built, hand test open; EDGEweb's nightly run of 2026-11-29 recorded; input on REDcode #35; waiting on REDcode's release of openMesh; next: glass and glow drawn by REDcode, then bumps)"
+   "checkedBy": "EDGEmat session, 2026-11-30 (shine in View in 3D built, hand test open, the owner's judgment EM9; EDGEweb's nightly run of 2026-11-29 recorded; input on REDcode #35; waiting on REDcode's release of openMesh; next: glass and glow drawn by REDcode, then bumps)"
   },
   {
    "name": "EDGEquest",
@@ -4997,7 +5007,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 9,
+   "ownerSeq": 11,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -5269,12 +5279,17 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD9",
-     "what": "Run the RN4 hand test in the game (docs/design.md, \"RN4 hand test\"). The REDnode test mod is published (PR #4, 2026-11-29); the PC's site still needs a release check record for it, so first decide whether EDGEmods builds release-check now",
+     "what": "Run the RN4 hand test in the game (docs/design.md, \"RN4 hand test\"). The REDnode test mod is published (PR #4, 2026-11-29); the PC's site still needs a release check record for it, which waits on MD11",
      "since": "2026-11-27"
     },
     {
      "ref": "MD10",
      "what": "Review the mod reviews design and prototype and answer its six open questions (docs/design.md, \"Mod reviews\"; docs/prototype.md, \"Mod reviews\")",
+     "since": "2026-11-29"
+    },
+    {
+     "ref": "MD11",
+     "what": "Build the release-check tool now or later? It checks a published release and records the result on a site (already a gap before launch). Now: the RN4 hand test (MD9) can run on this PC, as the in-game app lists and installs only checked downloads. Later: the RN4 hand test waits until it is built, and EDGEmods goes on with other work first",
      "since": "2026-11-29"
     }
    ],
