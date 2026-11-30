@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdeck
 order: 0
 description: "EDGEdeck, the EDGE platform's mod manager for Cyberpunk 2077: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-11-27
+reviewed: 2026-11-29
 ---
 
 # EDGE<span class="y">deck</span>
@@ -68,7 +68,7 @@ EDGEdeck is the part of EDGE that puts mods into the game. It works on its own, 
 | **New in 0.33.0** | A [security fix for Nexus download links](nexus.html#download-links), and **Keep all** and **Put all back** when [several files changed in the game folder](deploying.html#changes-made-outside-edgedeck) |
 | **New in 0.32.0, tested by its contributor** | [FOMOD installers](adding-mods.html#mods-with-an-installer-fomod): pick a mod's options, keep them across updates, bring them over from Vortex. The developer's own tests are still to run |
 | **Game version** | EDGEdeck places files and isn't tied to one game version. Its recorded tests ran on game 2.31; a test on game 2.5 is not recorded in its repo |
-| **Not switched on yet** | Signing in to Nexus through your browser. Nexus has to approve EDGEdeck first. Until then you copy a personal key from your Nexus account page and paste it in once: see [Signing in](nexus.html#signing-in) |
+| **Signing in to Nexus** | With a personal key you copy from your Nexus account page and paste in once: see [Signing in](nexus.html#signing-in). Signing in through the browser isn't available, and none is planned for now |
 
 ## In this section
 
