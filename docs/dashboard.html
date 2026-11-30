@@ -222,7 +222,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 </div>
 <div id="tip" role="tooltip"></div>
 
-<script src="assets/dashboard/status.js?v=581"></script>
+<script src="assets/dashboard/status.js?v=582"></script>
 <script>
 (function () {
   var S = window.EDGE_STATUS;
@@ -347,7 +347,8 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
     var d = days(t.lastCommit), open = byRepo[t.name] || 0;
     var rel = t.lastTag ? esc(t.lastTag) + (t.lastTagDate ? " &middot; " + esc(t.lastTagDate) : "") + (t.commitsSinceTag ? " &middot; " + t.commitsSinceTag + " commits since" : "") : "none yet";
     var risks = (t.risks || []).length ? "<dt>Watch</dt><dd>" + t.risks.map(function (r) { return typeof r === "string" ? esc(r) : r.done ? "<span class='rdone'>" + esc(r.what) + "</span><span class='rdonenote'>DONE " + esc(r.done) + "</span>" : esc(r.what); }).join("<br>") + "</dd>" : "";
-    var needs = t.nextRelease && (t.nextRelease.needs || []).length ? "<dt>Next needs</dt><dd>" + t.nextRelease.needs.map(esc).join("<br>") + "</dd>" : "";
+    // A need is a string, or { what, done } like a risk: a done one is struck through with its date.
+    var needs = t.nextRelease && (t.nextRelease.needs || []).length ? "<dt>Next needs</dt><dd>" + t.nextRelease.needs.map(function (r) { return typeof r === "string" ? esc(r) : r.done ? "<span class='rdone'>" + esc(r.what) + "</span><span class='rdonenote'>DONE " + esc(r.done) + "</span>" : esc(r.what); }).join("<br>") + "</dd>" : "";
     return '<article class="tcard" id="' + anchor(t.name) + '"><h3>' + esc(t.name) + ' <span class="ver">' + esc(t.version || "") + "</span></h3>" +
       '<p class="what">' + esc(t.role || "") + "</p><dl>" +
       "<dt>Stage</dt><dd>" + esc(t.stage || "") + "</dd>" +

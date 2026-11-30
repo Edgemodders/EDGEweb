@@ -983,11 +983,25 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "REDnode 0.79.0 (not deployed yet): the in-game tests of solo's end and window places (#65, #64; 5 steps) and the Console's resize and close question (5 steps)",
+     {
+      "what": "REDnode 0.79.0: the in-game tests of solo's end and window places (#65, #64; 5 steps) and the Console's resize and close question (5 steps). Passed on the laptop with 0.80.0 (window places steps 1 to 4; step 5, EDGEbuilder's case, optional)",
+      "done": "2026-11-30"
+     },
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
-     "The launcher closes after a name click and an app opened from it takes the keyboard, REDnode 0.77.0: its in-game test (docs/testing.md, 5 steps), not deployed yet",
-     "V as an actor (#47): the 0.78.1 retest (docs/world.md, 6 steps)",
-     "Get REDbridge after the Proton merge (#66): once on Windows in the game, and once under Proton end to end (needs REDbridge 0.22.0, prepared, waiting for the owner's go)"
+     {
+      "what": "The launcher closes after a name click and an app opened from it takes the keyboard, REDnode 0.77.0: its in-game test (5 steps). Passed on the laptop with 0.80.0",
+      "done": "2026-11-30"
+     },
+     {
+      "what": "V as an actor (#47): the 0.78.1 retest (6 steps). Passed on the laptop with 0.80.0",
+      "done": "2026-11-30"
+     },
+     {
+      "what": "Get REDbridge after the Proton merge (#66), on Windows in the game. Passed on the laptop with 0.80.0",
+      "done": "2026-11-30"
+     },
+     "Get REDbridge under Proton end to end (#66): needs REDbridge 0.22.0, prepared, waiting for the owner's go; the owner runs it on the Linux laptop",
+     "REDnode 0.80.1: window_places' new panels and drawn boxes, checked in a game (a Claude Code session beside it); and Mod Editor 0.1.1's Debug wait. Both checked in the mock game only"
     ]
    },
    "handTests": [
@@ -1410,7 +1424,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher, the Console, #47's 0.78.1 retest, Get REDbridge on Windows and the Mod Editor's ME1 passed; window places step 4 passed, its findings fixed in 0.80.1; SC1 still to run)"
+   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher, the Console, #47's 0.78.1 retest, Get REDbridge on Windows, window places steps 1 to 4 and the Mod Editor's ME1 passed; the release needs struck through as done; SC1 and Get REDbridge under Proton still to run)"
   },
   {
    "name": "REDcode",
