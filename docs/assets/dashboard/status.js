@@ -1385,7 +1385,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 83,
+   "commitsSinceTag": 84,
    "sessions": [
     "REDcode"
    ],
@@ -5662,7 +5662,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 683,
+   "commitsSinceTag": 684,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
