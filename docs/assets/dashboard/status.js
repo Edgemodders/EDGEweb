@@ -1003,14 +1003,14 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'The Console: resizable, and its question before closing (0.79.0)'. Mock game 11 checks passed; not deployed"
+     "note": "docs/testing.md, 'The Console: resizable, and its question before closing (0.79.0)'. Mock game 11 checks passed; deployed with REDnode 0.80.0 on 2026-11-30"
     },
     {
      "name": "Solo's end and window places (#65, #64), REDnode 0.79.0",
      "steps": 5,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Claude drives step 4 (window_places and a game_image cut). Mock game 20 checks passed; not deployed"
+     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Claude drives step 4 (window_places and a game_image cut). Mock game 20 checks passed; deployed with REDnode 0.80.0 on 2026-11-30"
     },
     {
      "name": "The launcher closes, the Mod Manager's search, REDnode 0.77.0",
@@ -1283,7 +1283,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/mod-editor.md, 'ME1 test'. Mock game 24 checks passed; not deployed"
+     "note": "docs/mod-editor.md, 'ME1 test'. Mock game 24 checks passed; deployed with REDnode 0.80.0 on 2026-11-30"
     }
    ],
    "ownerSpotTests": [],
@@ -1404,7 +1404,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (Mod Editor for REDnode: plan agreed with the owner, ME1 built in REDnode 0.80.0 with Mod Editor 0.1.0, 24 mock checks passed, not deployed; owner actions RN10 and RN11 for 0.79.0's two tests, RN12 for ME1's test, RN13 for the pack's Nexus page; earlier the same day: #64 and #65 built in 0.79.0, the Console resizable, REDbridge 0.22.0 prepared, the Proton branches merged)"
+   "checkedBy": "REDnode session, 2026-11-30 (Mod Editor for REDnode: plan agreed with the owner, ME1 built in REDnode 0.80.0 with Mod Editor 0.1.0, 24 mock checks passed; REDnode 0.80.0 and the Mod Editor deployed to the dev PC; owner actions RN10 and RN11 for 0.79.0's two tests, RN12 for ME1's test, RN13 for the pack's Nexus page; earlier the same day: #64 and #65 built in 0.79.0, the Console resizable, REDbridge 0.22.0 prepared, the Proton branches merged)"
   },
   {
    "name": "REDcode",
