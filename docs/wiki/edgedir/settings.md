@@ -3,7 +3,7 @@ title: Settings, commands and keys
 nav_title: Settings, commands and keys
 section: EDGEdir
 order: 12
-description: "Every setting, view, command and key of EDGEdir in VS Code, the buttons of EDGE Director's window, and where EDGEdir keeps its files on your PC."
+description: "Every setting, view, command and key of EDGEdir in VS Code, the buttons of EDGEdirector's window, and where EDGEdir keeps its files on your PC."
 reviewed: 2026-11-27
 ---
 
@@ -11,7 +11,7 @@ reviewed: 2026-11-27
 
 **EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-A reference for EDGEdir 0.0.35 and EDGE Director 0.7.1.
+A reference for EDGEdir 0.0.36 and EDGEdirector 0.7.2.
 
 | On this page | |
 |---|---|
@@ -19,7 +19,7 @@ A reference for EDGEdir 0.0.35 and EDGE Director 0.7.1.
 | [Views](#views) | |
 | [Commands](#commands) | |
 | [Keys in the scene editor](#keys-in-the-scene-editor) | |
-| [EDGE Director's window](#edge-directors-window) | |
+| [EDGEdirector's window](#edge-directors-window) | |
 | [Where things are kept](#where-things-are-kept) | |
 
 ## Settings
@@ -61,7 +61,7 @@ From the command palette (`Ctrl+Shift+P`, type `EDGEdir`), or from the views' bu
 | **Refresh** | Looks again for made animations |
 | **New Scene on This Set**, **Refresh Sets**, **Reveal in File Explorer** | In the Sets view |
 | **Show Log** | EDGEdir's log, for when something fails |
-| **Copy the Development Director into the Game** | For people working on EDGEdir itself: copies a built EDGE Director into the game folder. Players install its zip instead |
+| **Copy the Development Director into the Game** | For people working on EDGEdir itself: copies a built EDGEdirector into the game folder. Players install its zip instead |
 
 In the scene editor's toolbar: the transport, **Play in Game**, **Add Track**, **Add Clip** (on an audio track **Add Sound File** and **Add Game Sound** instead), **Add Transition**, **Split**, **Save as Sequence**, **Delete**, zoom out and in, **Fit**, **Snap**.
 
@@ -86,7 +86,7 @@ They work while the timeline has the focus, not while you type in a field.
 | **Alt**, while dragging | No snapping for that drag |
 | **Ctrl** + scroll | Zoom the timeline. **Shift** + scroll moves along it |
 
-## EDGE Director's window
+## EDGEdirector's window
 
 | Where | Buttons |
 |---|---|
@@ -108,8 +108,8 @@ It asks for two of REDnode's permissions, **bridge** and **archives**, to write 
 | A scene's own pins | `<scene>.pins.json`, beside the scene's file on the Desk |
 | A scene's sound files | A folder named `audio`, beside the scene's file. On the Desk it is inside the scene's own folder |
 | What was read from the game, and bodies and animations for the preview | `%LOCALAPPDATA%\EDGEdir\cache`. Safe to delete: EDGEdir reads it again |
-| The folder EDGEdir and EDGE Director talk through | `%LOCALAPPDATA%\EDGEdir\play` |
-| EDGE Director, in the game | `red4ext\plugins\REDnode\apps\edge-director` |
+| The folder EDGEdir and EDGEdirector talk through | `%LOCALAPPDATA%\EDGEdir\play` |
+| EDGEdirector, in the game | `red4ext\plugins\REDnode\apps\edge-director` |
 | Your own pin sets from REDnode's Pins window | `%APPDATA%\@rednode\overlay\pins`. EDGEdir reads them and never changes them |
 
 EDGEdir changes nothing in the game's own files, and keeps no game data in a scene: a scene names animations by where they are in your game.

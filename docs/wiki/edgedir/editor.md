@@ -109,10 +109,10 @@ The Desk is where EDGEdir keeps scenes you are working on. It is a folder on you
 
 {% include shot.html src="/assets/shots/edgedir/desk-view.png" caption="The Desk view" shows="EDGEdir's Desk view in VS Code: two scenes, and the Sequences heading with one sequence under it. New Scene is a button in the view's title bar, which shows when the mouse is over the view." %}
 
-EDGE Director in the game lists the same Desk, so a scene made here can be opened there.
+EDGEdirector in the game lists the same Desk, so a scene made here can be opened there.
 
 ## The scene's file
 
 A scene is one text file ending in `.edgedir`: readable JSON that names the tracks, the clips and the actors. It names animations by where they are in the game; it holds no game data itself, so it is small and safe to share. If a scene's file is ever damaged, the editor says what is wrong and offers **Open as Text** beside it.
 
-Two tools can change a scene: this editor and EDGE Director in the game. A change made in the game shows in the open editor by itself. While a scene has unsaved changes here, EDGE Director plays it as it was last saved and does not change it, so neither overwrites the other.
+Two tools can change a scene: this editor and EDGEdirector in the game. A change made in the game shows in the open editor by itself. While a scene has unsaved changes here, EDGEdirector plays it as it was last saved and does not change it, so neither overwrites the other.

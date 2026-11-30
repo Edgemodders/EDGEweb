@@ -91,7 +91,7 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="deploy"></a>Deploy | EDGEdeck putting your switched-on mods into the game folder. On the same drive as the game it links the files (hardlinks), so they take no extra space; if your library is on another drive it copies them. Either way it records every file in its manifest |
 | <a id="desk"></a>The Desk | One tool's own scratch area for work in progress, kept across restarts until the work goes into a project or the EDGE Library. EDGEmat, EDGEhack, EDGEdir and EDGEwave have one |
 | <a id="edge"></a>EDGE | The platform: the EDGE toolkits working together |
-| <a id="edge-director"></a>EDGE Director | [EDGEdir](edgedir/)'s app in the game, a REDnode window. It plays the scenes made in EDGEdir on real people and lets you adjust them where you stand. Not released yet |
+| <a id="edge-director"></a>EDGEdirector | [EDGEdir](edgedir/)'s app in the game, a REDnode window. It plays the scenes made in EDGEdir on real people and lets you adjust them where you stand. Not released yet |
 | <a id="edge-library"></a>EDGE Library | One folder of your own where the EDGE tools keep finished work for good, outside any project: scenes, bakes, quickhacks, sounds and game files you set aside. Optional. See [The EDGE Library](library.html) |
 | <a id="hardlink"></a>Hardlink | One file that appears in two folders at once. A deployed mod shows up in the game folder without taking extra space, because it is the very file in your library. It only works within one drive |
 | <a id="kind"></a>Kind | What is inside a mod, shown by EDGEdeck as small labels on each mod, such as framework or REDmod |

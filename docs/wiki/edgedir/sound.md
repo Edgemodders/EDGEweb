@@ -68,7 +68,7 @@ A game sound is **not** heard when the preview plays. Its clip is hatched and sa
 
 ## In the game
 
-EDGE Director plays a scene's sounds with its actors and its weather.
+EDGEdirector plays a scene's sounds with its actors and its weather.
 
 | When | What happens |
 |---|---|
@@ -86,6 +86,6 @@ Things to know:
 | Every sound is flat | It is heard as if at V, wherever the actors are. A sound has no place in the world yet |
 | A game menu | A sound file pauses while a menu is open and the scene's clock does not, so after a menu the sound runs behind |
 | A missing file | It is left out, a note says which, and the rest of the scene plays |
-| It needs EDGE Director 0.7.0 | An older one plays the scene without its sounds |
+| It needs EDGEdirector 0.7.0 | An older one plays the scene without its sounds |
 
 A scene with sounds and no actors plays too. A muted audio track is left out of the game.

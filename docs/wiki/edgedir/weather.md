@@ -49,16 +49,16 @@ The preview does not draw rain or fog. While the playhead is in a weather clip, 
 | A clip ends with another right after it | The weather changes to the next clip's |
 | A clip ends with nothing after it | The weather goes back to what it was before the scene, over about 10 seconds |
 | **Stop** | The weather goes back, too |
-| EDGE Director is switched off mid-scene | REDnode itself gives the weather back |
+| EDGEdirector is switched off mid-scene | REDnode itself gives the weather back |
 
-{% include shot.html src="/assets/shots/edgedir/weather-in-game.png" caption="A scene's rain in the game" shows="The game with a scene playing in the rain its weather clip set, and EDGE Director's strip with the playhead inside the Rain clip." %}
+{% include shot.html src="/assets/shots/edgedir/weather-in-game.png" caption="A scene's rain in the game" shows="The game with a scene playing in the rain its weather clip set, and EDGEdirector's strip with the playhead inside the Rain clip." %}
 
 Two things to know:
 
 | | |
 |---|---|
 | The blend is the game's | In REDnode's own test, rain came over a couple of seconds though 10 were asked for. Treat **Blend** as a wish. The inspector says so under **In the game** |
-| It needs REDnode 0.67.2 or later | Earlier versions have no way to give the weather back. EDGE Director will not load on them |
+| It needs REDnode 0.67.2 or later | Earlier versions have no way to give the weather back. EDGEdirector will not load on them |
 
 A scene with weather and no actors plays too: nobody is spawned, and the weather changes on time.
 

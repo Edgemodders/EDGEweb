@@ -3,7 +3,7 @@ title: Troubleshooting EDGEdir
 nav_title: Troubleshooting
 section: EDGEdir
 order: 13
-description: "What to do when EDGEdir or EDGE Director does not do what you expect: the game is not read, the preview is empty, an animation will not play, Play in Game says the Director is missing, nobody appears in the game."
+description: "What to do when EDGEdir or EDGEdirector does not do what you expect: the game is not read, the preview is empty, an animation will not play, Play in Game says the Director is missing, nobody appears in the game."
 reviewed: 2026-11-26
 ---
 
@@ -14,7 +14,7 @@ EDGEdir is not released, and most of its in-game half is untested. Some of what 
 | On this page | |
 |---|---|
 | [In VS Code](#in-vs-code) | Reading the game, the preview, clips |
-| [Playing in the game](#playing-in-the-game) | Play in Game and EDGE Director |
+| [Playing in the game](#playing-in-the-game) | Play in Game and EDGEdirector |
 | [Known limits](#known-limits) | Not faults: not built yet |
 
 ## In VS Code
@@ -38,19 +38,19 @@ EDGEdir is not released, and most of its in-game half is untested. Some of what 
 
 | You see | Try |
 |---|---|
-| **Play in Game** says it needs EDGE Director | EDGE Director is not in the game's folder: [install it](install.html#edge-director-in-the-game) |
-| It says EDGE Director is in the game's folder and is not running | Start the game and load a save. In REDnode's Mod Manager (F10) switch **EDGE Director** on and allow **bridge** and **archives** |
-| It says the EDGE Director in the game is older than EDGEdir needs | Build its zip again and install it over the old one |
-| EDGE Director is not in REDnode's Mod Manager | Check the folder `red4ext\plugins\REDnode\apps\edge-director` exists in the game's folder. It needs REDnode 0.67.2 or later: on an older REDnode the Mod Manager says so |
+| **Play in Game** says it needs EDGEdirector | EDGEdirector is not in the game's folder: [install it](install.html#edge-director-in-the-game) |
+| It says EDGEdirector is in the game's folder and is not running | Start the game and load a save. In REDnode's Mod Manager (F10) switch **EDGEdirector** on and allow **bridge** and **archives** |
+| It says the EDGEdirector in the game is older than EDGEdir needs | Build its zip again and install it over the old one |
+| EDGEdirector is not in REDnode's Mod Manager | Check the folder `red4ext\plugins\REDnode\apps\edge-director` exists in the game's folder. It needs REDnode 0.67.2 or later: on an older REDnode the Mod Manager says so |
 | "Nothing to play in the game" | No actor track has both an actor and a clip the game can play, and there is no weather and no sound. The message names the first reason: for instance a track with clips and no actor |
-| The line turns red: "Not played", with a reason | EDGE Director could not do a step, and says which: an animation could not be written, a person could not be spawned. Nobody is left behind |
-| "The player stopped: its people are gone from the game" | EDGE Director was switched off or ended while a scene played. Switch it on again and play |
+| The line turns red: "Not played", with a reason | EDGEdirector could not do a step, and says which: an animation could not be written, a person could not be spawned. Nobody is left behind |
+| "The player stopped: its people are gone from the game" | EDGEdirector was switched off or ended while a scene played. Switch it on again and play |
 | "V was not found: load a save first" | The game is at a menu. Load a save |
-| The first Play fails and says to allow REDbridge | Allow EDGE Director's **bridge** permission (and **archives**) in REDnode's Mod Manager, then press Play again |
+| The first Play fails and says to allow REDbridge | Allow EDGEdirector's **bridge** permission (and **archives**) in REDnode's Mod Manager, then press Play again |
 | The first play of a scene takes a few seconds longer | Each actor's animations are written once. Later plays of the same clips are quicker |
-| A person stands stiff with arms out for a moment | The game's "T pose" at a person's first animation. EDGE Director starts everybody once before the scene to get past it; whether that is enough is one of the things the first tests must show |
+| A person stands stiff with arms out for a moment | The game's "T pose" at a person's first animation. EDGEdirector starts everybody once before the scene to get past it; whether that is enough is one of the things the first tests must show |
 | The scene does not look like the preview | Read [what the game will not match](director.html#what-the-game-will-not-match): several differences are known and listed |
-| EDGE Director's Adjust and Pins buttons are off, with a yellow box | The scene has unsaved changes in VS Code. Save it there. Until then EDGE Director plays the scene as it was last saved |
+| EDGEdirector's Adjust and Pins buttons are off, with a yellow box | The scene has unsaved changes in VS Code. Save it there. Until then EDGEdirector plays the scene as it was last saved |
 | **Move to V** says the scene plays in front of V | Press Play first, or **The Scene Is Here**: [the scene's place](adjust.html#the-scenes-place) |
 | An actor cannot stand at a pin | The scene plays in front of V. Give it a place first |
 | The window does not take clicks | REDnode's overlay is in its passive mode. Press **F10** |
@@ -65,7 +65,7 @@ These are not faults. They are not built yet, or wait on another tool.
 | A walk does not move its actor | The game does not apply an animation's own movement here. Walking an actor to a place is planned |
 | **In** and **Speed** are the preview's | A clip in the game has no start point and no speed |
 | Sound and camera tracks do nothing | Planned next |
-| A scene cannot be packed into a mod | Planned: today a scene plays on your own PC through EDGE Director |
+| A scene cannot be packed into a mod | Planned: today a scene plays on your own PC through EDGEdirector |
 | Made animations (from REDcode) do not play in the game from EDGEdir | Not built yet: EDGEdir leaves them out of the game and says so |
 | A pin cannot be renamed | Remove it and drop a new one |
 | Bodies are grey, with no clothes' colours or faces | The preview is for timing and poses |

@@ -3,13 +3,13 @@ title: Install and set up EDGEdir
 nav_title: Install and set up
 section: EDGEdir
 order: 1
-description: "What EDGEdir needs, how to build and run it from its source while it is not released, where it shows in VS Code, the first read of the game, and how to put EDGE Director into the game."
+description: "What EDGEdir needs, how to build and run it from its source while it is not released, where it shows in VS Code, the first read of the game, and how to put EDGEdirector into the game."
 reviewed: 2026-11-18
 ---
 
 # Install and set up <span class="y">EDGEdir</span>
 
-EDGEdir has two parts. The **extension** runs in VS Code and is where you build scenes. **EDGE Director** is an app in the game, for playing and adjusting them there. You can use the extension alone: the editor and its 3D preview need no game running.
+EDGEdir has two parts. The **extension** runs in VS Code and is where you build scenes. **EDGEdirector** is an app in the game, for playing and adjusting them there. You can use the extension alone: the editor and its 3D preview need no game running.
 
 **EDGEdir is not released yet**, so there is nothing to install from a store. Until its first release you build both parts from the source. That takes a few minutes and three commands.
 
@@ -19,7 +19,7 @@ EDGEdir has two parts. The **extension** runs in VS Code and is where you build 
 | [Build and run the extension](#build-and-run-the-extension) | From its source |
 | [Where it shows](#where-it-shows) | Its icon and four views |
 | [Read the game](#read-the-game) | Once, a few minutes |
-| [EDGE Director in the game](#edge-director-in-the-game) | Building its file and switching it on |
+| [EDGEdirector in the game](#edge-director-in-the-game) | Building its file and switching it on |
 | [Updating](#updating), [Uninstalling](#uninstalling) | |
 
 ## What you need
@@ -37,10 +37,10 @@ For playing in the game, also:
 
 | You need | Notes |
 |---|---|
-| [REDnode](../rednode/) 0.67.2 or later, in the game | With RED4ext, which REDnode needs. Earlier REDnode versions lack the weather calls, and EDGE Director will not load on them |
+| [REDnode](../rednode/) 0.67.2 or later, in the game | With RED4ext, which REDnode needs. Earlier REDnode versions lack the weather calls, and EDGEdirector will not load on them |
 | Codeware 1.14 or later | REDnode needs it to spawn people |
 | REDbridge for REDnode | REDnode's Mod Manager has **Get REDbridge**. One install serves REDnode and REDcode |
-| EDGE Director | [Below](#edge-director-in-the-game) |
+| EDGEdirector | [Below](#edge-director-in-the-game) |
 
 ## Build and run the extension
 
@@ -76,27 +76,27 @@ Open the **Animations** view and click **Read the Game**. EDGEdir reads your gam
 
 EDGEdir finds the game by itself when REDcode or EDGEdeck knows where it is. Otherwise set `edgedir.gamePath`: see [Settings](settings.html#settings).
 
-## EDGE Director in the game
+## EDGEdirector in the game
 
-EDGE Director is its own file, as REDnode's app packs are. When EDGEdir is released, each release will have `EDGE-Director-<version>.zip` beside the extension. For now you build it:
+EDGEdirector is its own file, as REDnode's app packs are. When EDGEdir is released, each release will have `EDGEdirector-<version>.zip` beside the extension. For now you build it:
 
-1. In the EDGEdir folder run `npm run build`, then `npm run director-zip -- --draft`. It writes `dist/EDGE-Director-<version>-draft.zip`.
+1. In the EDGEdir folder run `npm run build`, then `npm run director-zip -- --draft`. It writes `dist/EDGEdirector-<version>-draft.zip`.
 2. Install the zip with [EDGEdeck](../edgedeck/) or Vortex, or extract it into the game's folder. It puts one folder into REDnode's apps: `red4ext/plugins/REDnode/apps/edge-director`. Nothing of the game's own is changed.
-3. Start the game and load a save. Press **F10**, open REDnode's **Mod Manager**, and switch **EDGE Director** on. Allow its two permissions, **bridge** and **archives**: it uses them to write each actor's animations into a form the game plays.
+3. Start the game and load a save. Press **F10**, open REDnode's **Mod Manager**, and switch **EDGEdirector** on. Allow its two permissions, **bridge** and **archives**: it uses them to write each actor's animations into a form the game plays.
 4. Pin it to the launcher, so its window is one click away.
 
-{% include shot.html src="/assets/shots/edgedir/install-mod-manager.png" caption="EDGE Director in REDnode's Mod Manager" shows="The game with REDnode's Mod Manager open: EDGE Director selected, switched on, with its two permissions, bridge and archives, allowed." %}
+{% include shot.html src="/assets/shots/edgedir/install-mod-manager.png" caption="EDGEdirector in REDnode's Mod Manager" shows="The game with REDnode's Mod Manager open: EDGEdirector selected, switched on, with its two permissions, bridge and archives, allowed." %}
 
-EDGEdir in VS Code never copies anything into your game folder by itself. When you press **Play in Game** and EDGE Director is missing or too old, it says so and offers its download.
+EDGEdir in VS Code never copies anything into your game folder by itself. When you press **Play in Game** and EDGEdirector is missing or too old, it says so and offers its download.
 
 Then go on to [Playing in the game](director.html).
 
 ## Updating
 
-Pull the source, run `npm run build`, and restart the second VS Code window. When EDGE Director changed too, build its zip again and install it over the old one: EDGEdir tells you when the one in the game is older than it needs.
+Pull the source, run `npm run build`, and restart the second VS Code window. When EDGEdirector changed too, build its zip again and install it over the old one: EDGEdir tells you when the one in the game is older than it needs.
 
 ## Uninstalling
 
-Close the second VS Code window: nothing is installed in your own VS Code while you run from source. Remove EDGE Director with your mod manager, or delete its folder from REDnode's apps.
+Close the second VS Code window: nothing is installed in your own VS Code while you run from source. Remove EDGEdirector with your mod manager, or delete its folder from REDnode's apps.
 
-What EDGEdir keeps on your PC is under `%LOCALAPPDATA%\EDGEdir`: the Desk (your scenes), what it read from the game, and the folder it talks to EDGE Director through. Delete it only if you no longer want your scenes.
+What EDGEdir keeps on your PC is under `%LOCALAPPDATA%\EDGEdir`: the Desk (your scenes), what it read from the game, and the folder it talks to EDGEdirector through. Delete it only if you no longer want your scenes.

@@ -42,7 +42,7 @@ Try both methods on a join and play it. Which looks better depends on the two an
 
 ## What the game does at a join
 
-**In the game, the join is the game's own.** When EDGE Director moves an actor to their next clip, the game blends into it by itself, starting where the next clip starts. So a transition's method, length and ease are what you see in the preview; the game does something similar, not the same. How the game's blend compares has not been measured yet.
+**In the game, the join is the game's own.** When EDGEdirector moves an actor to their next clip, the game blends into it by itself, starting where the next clip starts. So a transition's method, length and ease are what you see in the preview; the game does something similar, not the same. How the game's blend compares has not been measured yet.
 
 The inspector says this under **In the game** for each transition. A join with no transition cuts in the preview, and still blends in the game.
 

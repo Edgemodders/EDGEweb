@@ -4563,7 +4563,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.35",
+   "version": "0.0.36",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-11-30",
@@ -4607,22 +4607,22 @@ window.EDGE_STATUS = {
      },
      {
       "id": "DR1",
-      "title": "EDGE Director, the window in the game: open and play a scene there, as its own release file (built as 0.0.24 with EDGE Director 0.2.0; not run in the game)",
+      "title": "EDGEdirector, the window in the game: open and play a scene there, as its own release file (built as 0.0.24 with EDGEdirector 0.2.0; not run in the game)",
       "status": "built, tests pending"
      },
      {
       "id": "DR2",
-      "title": "EDGE Director: adjust places and facings in the game, saved to the scene's file (built as 0.0.25 with EDGE Director 0.3.0; not run in the game or with VS Code)",
+      "title": "EDGEdirector: adjust places and facings in the game, saved to the scene's file (built as 0.0.25 with EDGEdirector 0.3.0; not run in the game or with VS Code)",
       "status": "built, tests pending"
      },
      {
       "id": "DR3",
-      "title": "EDGE Director: pins, in the game and in the editor (built as 0.0.27 with EDGE Director 0.4.0; not run in the game or in VS Code)",
+      "title": "EDGEdirector: pins, in the game and in the editor (built as 0.0.27 with EDGEdirector 0.4.0; not run in the game or in VS Code)",
       "status": "built, tests pending"
      },
      {
       "id": "D6",
-      "title": "Audio, camera, weather (agreed 2026-11-18). D6a Weather built as 0.0.28 with EDGE Director 0.5.0: passed by script in VS Code, not run in the game. D6b Audio built as 0.0.33 with EDGE Director 0.7.0 (2026-11-26): passed by script in VS Code with nobody listening, not run in the game. D6c Camera not built",
+      "title": "Audio, camera, weather (agreed 2026-11-18). D6a Weather built as 0.0.28 with EDGEdirector 0.5.0: passed by script in VS Code, not run in the game. D6b Audio built as 0.0.33 with EDGEdirector 0.7.0 (2026-11-26): passed by script in VS Code with nobody listening, not run in the game. D6c Camera not built",
       "status": "in progress"
      },
      {
@@ -4646,7 +4646,7 @@ window.EDGE_STATUS = {
     "version": "first release",
     "needs": [
      "The owner's Tests A to D (in VS Code, about 45 minutes): none run",
-     "The owner's Tests E to I (in the game, with EDGE Director; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
+     "The owner's Tests E to I (in the game, with EDGEdirector; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
      "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdir #1 is done: the notes script checks it)"
@@ -4734,21 +4734,21 @@ window.EDGE_STATUS = {
      "steps": 13,
      "status": "passed",
      "ranBy": "script",
-     "note": "12 of 13 on 0.0.29 with EDGE Director 0.6.0 (2026-11-21); the miss (step 12) was fixed in EDGE Director 0.6.1 and passed its rerun"
+     "note": "12 of 13 on 0.0.29 with EDGEdirector 0.6.0 (2026-11-21); the miss (step 12) was fixed in EDGEdirector 0.6.1 and passed its rerun"
     },
     {
      "name": "DR2 Adjust",
      "steps": 12,
      "status": "passed",
      "ranBy": "script",
-     "note": "12 of 12 on 0.0.29 with EDGE Director 0.6.0 (2026-11-21), against a stand-in. One sentence changed in 0.6.1 from its notes and passed its rerun"
+     "note": "12 of 12 on 0.0.29 with EDGEdirector 0.6.0 (2026-11-21), against a stand-in. One sentence changed in 0.6.1 from its notes and passed its rerun"
     },
     {
      "name": "DR3 Pins",
      "steps": 10,
      "status": "passed",
      "ranBy": "script",
-     "note": "10 of 10 on 0.0.29 with EDGE Director 0.6.0 (2026-11-21), against a stand-in"
+     "note": "10 of 10 on 0.0.29 with EDGEdirector 0.6.0 (2026-11-21), against a stand-in"
     },
     {
      "name": "DR3 Pins in the editor",
@@ -4769,7 +4769,7 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "passed",
      "ranBy": "script",
-     "note": "14 of 14 on 0.0.33 with EDGE Director 0.7.0 (2026-11-26), in VS Code with a stand-in. Nobody listened: that sound is heard is the owner's to say (Test I). MP3 and FLAC not tried. Its four small fixes in 0.0.34 with EDGE Director 0.7.1 passed their rerun the same day"
+     "note": "14 of 14 on 0.0.33 with EDGEdirector 0.7.0 (2026-11-26), in VS Code with a stand-in. Nobody listened: that sound is heard is the owner's to say (Test I). MP3 and FLAC not tried. Its four small fixes in 0.0.34 with EDGEdirector 0.7.1 passed their rerun the same day"
     }
    ],
    "ownerSpotTests": [
@@ -4803,21 +4803,21 @@ window.EDGE_STATUS = {
     },
     {
      "id": "E",
-     "feature": "EDGE Director in the game: open and play a scene (E1, E2, E3, E5 pass on 2026-11-20, the first run in the game; the rest not run)",
+     "feature": "EDGEdirector in the game: open and play a scene (E1, E2, E3, E5 pass on 2026-11-20, the first run in the game; the rest not run)",
      "status": "partly run",
      "ref": "DR9",
      "since": "2026-11-20"
     },
     {
      "id": "F",
-     "feature": "EDGE Director in the game: adjust a scene (10 steps)",
+     "feature": "EDGEdirector in the game: adjust a scene (10 steps)",
      "status": "not run",
      "ref": "DR10",
      "since": "2026-11-18"
     },
     {
      "id": "G",
-     "feature": "EDGE Director in the game: pins (8 steps)",
+     "feature": "EDGEdirector in the game: pins (8 steps)",
      "status": "not run",
      "ref": "DR11",
      "since": "2026-11-18"
@@ -4872,7 +4872,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "DR1",
-     "what": "Run Tests E to H in the game with EDGE Director (docs/testing.md, The owner's tests)",
+     "what": "Run Tests E to H in the game with EDGEdirector (docs/testing.md, The owner's tests)",
      "since": "2026-11-18"
     },
     {
@@ -4897,14 +4897,14 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [
-    "EDGE Director has run in the game only as far as playing one scene (2026-11-20). Pause and the last pose held (0.6.0), adjust, pins and the weather are untried there",
+    "EDGEdirector has run in the game only as far as playing one scene (2026-11-20). Pause and the last pose held (0.6.0), adjust, pins and the weather are untried there",
     "Seen once in a scripted round: a message that unsaved changes were put back, with no window reload; not reproduced, nothing lost",
     "Every hand test was run by script with nobody watching",
     "V has no head in the preview: no V with a head can be exported",
     "The first read of the game is slow: about 3.5 minutes for the animation index",
     "Which way an actor's Turn turns against the game is unverified until D5",
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
-    "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGE Director's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. To be rebuilt as stop, move, play again after REDnode's next spike"
+    "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGEdirector's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. To be rebuilt as stop, move, play again after REDnode's next spike"
    ],
    "checkedBy": "EDGEdir session, 2026-11-27"
   },
