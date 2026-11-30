@@ -1073,11 +1073,11 @@ window.EDGE_STATUS = {
      "note": "docs/game-tests.md, 'Saves spike: test'. Run 2026-11-26 (0.74.0, Saves spike 0.1.1): steps 1 to 4 pass (940 saves listed in 11 ms at the main menu, every name matches a folder, LoadSavedGame loads the save picked from the main menu in 3.7 s and from a game in 5.0 s); step 5 found that LoadLastCheckpoint does nothing at the main menu for a modded save (the game's Continue uses LoadModdedSave(0) then); step 6 passed (LoadLastCheckpoint(true) in a game, 3.6 s); all six steps passed 2026-11-26"
     },
     {
-     "name": "The scene spike (SC1), Scene spike 0.1.2 on REDnode 0.76.2",
+     "name": "The scene spike (SC1), Scene spike 0.1.2 on REDnode 0.80.0",
      "steps": 17,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/world.md, 'SC1 test'. 2026-11-27: steps 1 to 6 passed (REDnode 0.76.2 fixed the walk's empty target; a place target ignores the stop distance, an entity target keeps it; Run walks outside combat; ignoreNavigation still avoids; Face V holds for the whole walk); step 9 found that nothing moves or turns a person during a workspot. Next: 7, 8, 9b, then 10 to 17. Save before step 12"
+     "note": "docs/world.md, 'SC1 test'. 2026-11-27: steps 1 to 6 and 9 (the walk works since 0.76.2; nothing moves a person during a workspot). 2026-11-30: 7, 8, 10 to 14 and 16 ran: the cutscene copy of V spawns with no crash, looks like V, wears V's clothes and plays clips through a device; a plain person is directed with a brief T pose at each clip change; the game's crowd people stop but do not visibly play; a walk waits while a workspot runs; No_Impostor is a headless body. Left: 9b and 15 (not run: a refused press, the wrong walk button), step 7's look, 17"
     },
     {
      "name": "Fight events (#61), REDnode 0.73.0 and 0.73.1",
