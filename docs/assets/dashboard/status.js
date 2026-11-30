@@ -724,7 +724,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
-   "version": "0.80.1",
+   "version": "0.81.0",
    "lastTag": "v0.75.0",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-30",
@@ -1004,10 +1004,18 @@ window.EDGE_STATUS = {
       "what": "Get REDbridge under Proton end to end (#66). Passed on the Linux laptop with REDnode 0.80.0 and REDbridge 0.22.0",
       "done": "2026-11-30"
      },
-     "REDnode 0.80.1: window_places' new panels and drawn boxes, checked in a game (a Claude Code session beside it); and Mod Editor 0.1.1's Debug wait. Both checked in the mock game only"
+     "REDnode 0.80.1: window_places' new panels and drawn boxes, checked in a game (a Claude Code session beside it); and Mod Editor 0.1.1's Debug wait. Both checked in the mock game only",
+     "REDnode 0.81.0: fewer processes under Proton (pages share one renderer, Node mods shared by default; 6 steps, docs/linux.md 'Fewer processes: test'), on the Linux laptop, with a Windows start"
     ]
    },
    "handTests": [
+    {
+     "name": "Fewer processes under Proton, REDnode 0.81.0",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/linux.md, 'Fewer processes: test'. Outside the game passed (2026-11-30, by Claude, 17 checks on Windows with the setting forced on and off, dev and packaged host). Steps 1 to 5 on the Linux laptop under Proton, step 6 on Windows"
+    },
     {
      "name": "Get REDbridge after the Proton merge (#66), REDnode main",
      "steps": 3,
