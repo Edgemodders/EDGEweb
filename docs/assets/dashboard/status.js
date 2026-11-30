@@ -1010,7 +1010,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Step 4 passed 2026-11-30 on the laptop with 0.80.0 (a laptop Claude Code session), with two findings fixed in 0.80.1 (every page now lists panels and drawn; the launcher's tab is a panel); steps 1 to 3 not reported yet, step 5 (EDGEbuilder) to run on the dev PC"
+     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Steps 1 to 4 passed 2026-11-30 on the laptop with 0.80.0 (step 4 by a laptop Claude Code session; its findings fixed in 0.80.1: every page lists panels and drawn). Step 5 (optional, EDGEbuilder) to run on the dev PC. #64 closed; #65 open for step 5"
     },
     {
      "name": "The launcher closes, the Mod Manager's search, REDnode 0.77.0",
@@ -1373,7 +1373,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RN11",
      "what": "Run the solo's end and window places test (#65, #64), 5 steps, in docs/testing.md 'Solo's end and window places (#65, #64; 0.79.0)'; Claude drives step 4. Deploy 0.79.0 or later first (Claude deploys it once the game is closed)",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-11-30",
+     "outcome": "Steps 1 to 4 passed on the laptop with 0.80.0 (#64 closed); step 5, EDGEbuilder's own case, left for the dev PC"
     },
     {
      "ref": "RN12",
