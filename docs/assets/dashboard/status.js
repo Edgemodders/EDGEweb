@@ -965,53 +965,26 @@ window.EDGE_STATUS = {
      },
      {
       "id": "LX0-LX1",
-      "title": "Linux under Proton: LX0 passed (REDnode 0.75.0's Windows zip runs as it is); the Proton Tools pack (unreleased) and Get REDbridge under Proton merged 2026-11-29 (#66)",
-      "status": "built, tests pending"
+      "title": "Linux under Proton: LX0 passed (REDnode 0.75.0's Windows zip runs as it is); Get REDbridge under Proton and fewer processes (2.6 GB instead of 8.7 GB) passed, released in REDnode 0.81.0 with the Proton Tools pack 0.1.0 (2026-11-30)",
+      "status": "in progress"
      },
      {
       "id": "#64-#65",
       "title": "Window places for a package (MCP window_places, for EDGEweb's Screenshot Dossier) and solo's end putting its package behind the windows it hid (for EDGEbuilder): built in REDnode 0.79.0 on 2026-11-29",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; ME2 API Docs, ME3 completion, ME4 release planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs, ME3 completion, ME4 debug and polish planned)",
       "status": "in progress"
      }
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.82.0",
     "needs": [
-     {
-      "what": "REDnode 0.79.0: the in-game tests of solo's end and window places (#65, #64; 5 steps) and the Console's resize and close question (5 steps). Passed on the laptop with 0.80.0 (window places steps 1 to 4; step 5, EDGEbuilder's case, optional)",
-      "done": "2026-11-30"
-     },
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
-     {
-      "what": "The launcher closes after a name click and an app opened from it takes the keyboard, REDnode 0.77.0: its in-game test (5 steps). Passed on the laptop with 0.80.0",
-      "done": "2026-11-30"
-     },
-     {
-      "what": "V as an actor (#47): the 0.78.1 retest (6 steps). Passed on the laptop with 0.80.0",
-      "done": "2026-11-30"
-     },
-     {
-      "what": "Get REDbridge after the Proton merge (#66), on Windows in the game. Passed on the laptop with 0.80.0",
-      "done": "2026-11-30"
-     },
-     {
-      "what": "Get REDbridge under Proton end to end (#66). Passed on the Linux laptop with REDnode 0.80.0 and REDbridge 0.22.0",
-      "done": "2026-11-30"
-     },
-     {
-      "what": "REDnode 0.80.1: window_places' panels and drawn boxes, and the Mod Editor's Debug wait. Passed in game on the dev PC with 0.81.0 (Mod Editor 0.1.3 after fixes: the admin note in the middle, the empty text's spaces, the editor shrinking with the window)",
-      "done": "2026-11-30"
-     },
-     {
-      "what": "REDnode 0.81.0: fewer processes under Proton. Every step passed on 2026-11-30: under Proton on the Linux laptop, 4 Electron processes and 2.6 GB against 16 and 8.7 GB; the Windows start on the dev PC",
-      "done": "2026-11-30"
-     }
+     "Places by name (#63), REDnode 0.82.0: its in-game test (docs/world.md, '#63 test', 7 steps)"
     ]
    },
    "handTests": [
@@ -1020,7 +993,7 @@ window.EDGE_STATUS = {
      "steps": 7,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/world.md, '#63 test' (Claude drives steps 1 to 5 through MCP). Outside the game passed (2026-11-30, by Claude, 13 checks against the real pin files). Not needed for the 0.81.0 release, which is cut from a release/0.81.0 branch"
+     "note": "docs/world.md, '#63 test' (Claude drives steps 1 to 5 through MCP). Outside the game passed (2026-11-30, by Claude, 13 checks against the real pin files). Needs REDnode 0.82.0 deployed (Claude, with the owner's OK); goes with the next release"
     },
     {
      "name": "Fewer processes under Proton, REDnode 0.81.0",
@@ -1450,7 +1423,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-11-30"
+   "checkedBy": "REDnode session (Claude), 2026-11-30 (REDnode 0.81.0 released with Proton Tools 0.1.0 and Mod Editor 0.1.3, run 46533390736)"
   },
   {
    "name": "REDcode",
