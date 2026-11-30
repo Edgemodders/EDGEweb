@@ -996,7 +996,7 @@ window.EDGE_STATUS = {
      "steps": 3,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'Get REDbridge after the Proton merge (#66)'. Outside the game passed (2026-11-29, by Claude, 12 checks: the usual zip by tar.exe, started on the machine's .NET; a self-contained copy started with its own; the Wine path names the missing zip). Left: the Mod Manager's button in the game on Windows, and under Proton once REDbridge 0.22.0 is out"
+     "note": "docs/testing.md, 'Get REDbridge after the Proton merge (#66)'. Outside the game passed (2026-11-29, by Claude, 12 checks: the usual zip by tar.exe, started on the machine's .NET; a self-contained copy started with its own; the Wine path names the missing zip). Left: the Mod Manager's button in the game on Windows, and under Proton once REDbridge 0.22.0 is out On Windows in the game: passed 2026-11-30 on the laptop with 0.80.0 (REDbridge 0.21.0, .NET for the Windows user). Under Proton: not run (needs REDbridge 0.22.0; the owner runs it on the Linux laptop)"
     },
     {
      "name": "The Console: resizable, and its question before closing, REDnode 0.79.0",
@@ -1406,7 +1406,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher test, the Console and #47's 0.78.1 retest passed; window places step 4 passed, its findings fixed in 0.80.1, not yet sent; Mod Editor ME1 built, its test not run)"
+   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher, the Console, #47's 0.78.1 retest and Get REDbridge on Windows passed; window places step 4 passed, its findings fixed in 0.80.1; Mod Editor ME1 and SC1 still to run)"
   },
   {
    "name": "REDcode",
