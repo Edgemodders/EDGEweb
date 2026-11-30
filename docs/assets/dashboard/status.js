@@ -3285,8 +3285,8 @@ window.EDGE_STATUS = {
      "name": "Messages name EDGEmat (#15)",
      "steps": 5,
      "status": "passed",
-     "ranBy": "EDGEweb session, by script, 2026-11-26 and 2026-11-27",
-     "note": "Steps 2 to 4 on 2026-11-26; steps 1 and 5 again on 2026-11-27 (e5ab604), as expected. #15 closed. For 0.3.5"
+     "ranBy": "EDGEweb session, by script, 2026-11-26 to 2026-11-29",
+     "note": "Steps 2 to 4 on 2026-11-26; steps 1 and 5 again on 2026-11-27 (e5ab604), as expected. #15 closed. Step 1 with Enter at once on 8a49d9f (2026-11-29): as expected; a word with no match put the no-match row above the path box, fixed 2026-11-30 (01f1eb9). For 0.3.5"
     },
     {
      "name": "Game materials on a Desk mesh",
@@ -3430,7 +3430,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view shows color only: car paint looks flat and glass shows REDcode's swatch there. Shine (roughness, metal) is next, at the owner's request"
    ],
-   "checkedBy": "EDGEmat session, 2026-11-29 (EDGEweb's nightly run of 2026-11-28 recorded: Game materials on a Desk mesh steps 1 to 10 as expected by script, 11 and 12 the owner's in the game; Use a Game Material's Enter race fixed; waiting on REDcode's release of openMesh; next: shine in the 3D view)"
+   "checkedBy": "EDGEmat session, 2026-11-30 (EDGEweb's nightly run of 2026-11-29 recorded: Use a Game Material's Enter at once as expected; the no-match row kept under the path box, fixed; waiting on REDcode's release of openMesh; next: shine in the 3D view)"
   },
   {
    "name": "EDGEquest",
