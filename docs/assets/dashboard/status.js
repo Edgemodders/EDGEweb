@@ -1001,9 +1001,9 @@ window.EDGE_STATUS = {
     {
      "name": "The Console: resizable, and its question before closing, REDnode 0.79.0",
      "steps": 5,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'The Console: resizable, and its question before closing (0.79.0)'. Mock game 11 checks passed; deployed with REDnode 0.80.0 on 2026-11-30"
+     "note": "docs/testing.md, 'The Console: resizable, and its question before closing (0.79.0)'. Passed 2026-11-30 on the laptop with REDnode 0.80.0, all 5 steps"
     },
     {
      "name": "Solo's end and window places (#65, #64), REDnode 0.79.0",
@@ -1366,7 +1366,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RN10",
      "what": "Run the Console test, 5 steps, in docs/testing.md 'The Console: resizable, and its question before closing (0.79.0)'. Deploy 0.79.0 or later first (Claude deploys it once the game is closed)",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-11-30",
+     "outcome": "Passed on the laptop with REDnode 0.80.0, all 5 steps"
     },
     {
      "ref": "RN11",
@@ -1404,7 +1406,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (#47's 0.78.1 retest passed on the laptop with 0.80.0; REDnode 0.80.0 deployed to the dev PC and sent to the laptop as an update zip; Mod Editor ME1 built, 24 mock checks, its test not run; RN10 to RN13 added)"
+   "checkedBy": "REDnode session, 2026-11-30 (the Console test and #47's 0.78.1 retest passed on the laptop with 0.80.0; REDnode 0.80.0 deployed to the dev PC and sent to the laptop as an update zip; Mod Editor ME1 built, its test not run)"
   },
   {
    "name": "REDcode",
