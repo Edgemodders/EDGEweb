@@ -3188,7 +3188,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-11-30 (#13 step 7's parts that send nothing as expected by script; the smoke, reload and packaged tests run VS Code portable, f800b17, so they no longer take the vscode: link handler; the smoke test to rerun)"
+   "checkedBy": "EDGEwave session, 2026-11-30 (#13 step 7's parts that send nothing as expected by script; the smoke, reload and packaged tests run VS Code portable, f800b17, so they no longer take the vscode: link handler; the smoke test passed on f800b17 the same night, EDGEweb's run, the link handlers unchanged)"
   },
   {
    "name": "EDGEmat",
