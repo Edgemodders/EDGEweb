@@ -1004,17 +1004,20 @@ window.EDGE_STATUS = {
       "what": "Get REDbridge under Proton end to end (#66). Passed on the Linux laptop with REDnode 0.80.0 and REDbridge 0.22.0",
       "done": "2026-11-30"
      },
-     "REDnode 0.80.1: window_places' new panels and drawn boxes, checked in a game (a Claude Code session beside it); and Mod Editor 0.1.1's Debug wait. Both checked in the mock game only",
-     "REDnode 0.81.0: fewer processes under Proton (pages share one renderer, Node mods shared by default; 6 steps, docs/linux.md 'Fewer processes: test'), on the Linux laptop, with a Windows start"
+     {
+      "what": "REDnode 0.80.1: window_places' panels and drawn boxes, and the Mod Editor's Debug wait. Passed in game on the dev PC with 0.81.0 (Mod Editor 0.1.3 after fixes: the admin note in the middle, the empty text's spaces, the editor shrinking with the window)",
+      "done": "2026-11-30"
+     },
+     "REDnode 0.81.0: fewer processes under Proton (pages share one renderer, Node mods shared by default; 6 steps, docs/linux.md 'Fewer processes: test'), on the Linux laptop, with a Windows start. Step 6, the Windows start, passed on the dev PC on 2026-11-30; steps 1 to 5 left"
     ]
    },
    "handTests": [
     {
      "name": "Fewer processes under Proton, REDnode 0.81.0",
      "steps": 6,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/linux.md, 'Fewer processes: test'. Outside the game passed (2026-11-30, by Claude, 17 checks on Windows with the setting forced on and off, dev and packaged host). Steps 1 to 5 on the Linux laptop under Proton, step 6 on Windows"
+     "note": "docs/linux.md, 'Fewer processes: test'. Outside the game passed (2026-11-30, by Claude, 17 checks on Windows with the setting forced on and off, dev and packaged host). Steps 1 to 5 on the Linux laptop under Proton, step 6 on Windows. 2026-11-30, dev PC: step 6 (Windows start) passed, 'A process per app page and per Node mod' in the host log. Steps 1 to 5 on the Linux laptop to run"
     },
     {
      "name": "Get REDbridge after the Proton merge (#66), REDnode main",
