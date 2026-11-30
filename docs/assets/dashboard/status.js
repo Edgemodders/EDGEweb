@@ -4272,16 +4272,16 @@ window.EDGE_STATUS = {
     {
      "name": "F3c Edit in Blender (a Desk prop opened in Blender by hand, each save back on the Desk, Undo Blender Edits)",
      "steps": 6,
-     "status": "not run",
-     "ranBy": "owner (Blender's window by hand; step 6 in the game)",
-     "note": "Part A offline by Claude passed 2026-11-29 (51 checks: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Build 9bd95a9 (dist/edgefab-0.2.1-9bd95a9.vsix). Part B not run"
+     "status": "partly run",
+     "ranBy": "EDGEweb script (steps 1 to 5), owner (step 6)",
+     "note": "Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Step 6 (in the game) not run"
     },
     {
      "name": "F3b Fix Mesh (Fix Mesh and Undo Fix Mesh on a Desk prop, Blender in the background)",
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
-     "note": "Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail (ea6364e, dist/edgefab-0.2.1-ea6364e.vsix), so step 1's message is to see again; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run"
+     "note": "Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail, seen as expected by script the same night on 9bd95a9; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run"
     },
     {
      "name": "F3a Blender files onto the Desk (.blend, FBX, OBJ through Blender in the background)",
@@ -4391,7 +4391,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF5",
-     "what": "In the game: F3a's step 5 (testing.md, \"F3a: Blender files onto the Desk\": the crate added, its front the way the entity faces) and F3b's step 5 (\"F3b: Fix Mesh\": a fixed Tripo prop added, no worse than before); F3c's six steps (\"F3c: Edit in Blender\": in Blender's window by hand, the last in the game)",
+     "what": "In the game: F3a's step 5 (testing.md, \"F3a: Blender files onto the Desk\": the crate added, its front the way the entity faces) and F3b's step 5 (\"F3b: Fix Mesh\": a fixed Tripo prop added, no worse than before); F3c's step 6 (\"F3c: Edit in Blender\": a cube added in Blender, then the prop in the game with every part's own material)",
      "since": "2026-11-26"
     }
    ],
@@ -4400,7 +4400,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-11-29"
+   "checkedBy": "EDGEfab session, 2026-11-30"
   },
   {
    "name": "EDGEdir",
