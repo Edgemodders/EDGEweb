@@ -967,12 +967,18 @@ window.EDGE_STATUS = {
       "id": "LX0-LX1",
       "title": "Linux under Proton: LX0 passed (REDnode 0.75.0's Windows zip runs as it is); the Proton Tools pack (unreleased) and Get REDbridge under Proton merged 2026-11-29 (#66)",
       "status": "built, tests pending"
+     },
+     {
+      "id": "#64-#65",
+      "title": "Window places for a package (MCP window_places, for EDGEweb's Screenshot Dossier) and solo's end putting its package behind the windows it hid (for EDGEbuilder): built in REDnode 0.79.0 on 2026-11-29",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
     "version": null,
     "needs": [
+     "Solo's end and window places (#65, #64), REDnode 0.79.0: its in-game test (docs/testing.md, 5 steps), not deployed yet",
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
      "The launcher closes after a name click and an app opened from it takes the keyboard, REDnode 0.77.0: its in-game test (docs/testing.md, 5 steps), not deployed yet",
      "V as an actor (#47): the 0.78.1 retest (docs/world.md, 6 steps)",
@@ -982,10 +988,17 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "Get REDbridge after the Proton merge (#66), REDnode main",
-     "steps": 2,
+     "steps": 3,
+     "status": "partly run",
+     "ranBy": "owner",
+     "note": "docs/testing.md, 'Get REDbridge after the Proton merge (#66)'. Outside the game passed (2026-11-29, by Claude, 12 checks: the usual zip by tar.exe, started on the machine's .NET; a self-contained copy started with its own; the Wine path names the missing zip). Left: the Mod Manager's button in the game on Windows, and under Proton once REDbridge 0.22.0 is out"
+    },
+    {
+     "name": "Solo's end and window places (#65, #64), REDnode 0.79.0",
+     "steps": 5,
      "status": "not run",
      "ranBy": "owner",
-     "note": "On Windows in the game (tar.exe still unpacks; a REDbridge carrying its own .NET starts with no .NET check), and under Proton end to end (the self-contained zip, unpacked by REDnode). The zip reader matched tar.exe on REDbridge 0.21.0's 104 files outside the game (2026-11-29, by Claude)"
+     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Claude drives step 4 (window_places and a game_image cut). Mock game 20 checks passed; not deployed"
     },
     {
      "name": "The launcher closes, the Mod Manager's search, REDnode 0.77.0",
@@ -1352,7 +1365,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-29 (the Proton branches merged, #66 and REDbridge #27; REDbridge 0.22.0 prepared; REDnode's release waits on its open tests; #47's test on 0.78.0 partly passed: V acts out a written workspot and a spawned camera gives a third-person view; the tier read and the give-back order fixed in 0.78.1, retest not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-30 (EDGEweb's nightly: #64 and #65 built in 0.79.0, REDbridge #26 built into the prepared 0.22.0, Get REDbridge checked outside the game; the Proton branches merged, #66 and REDbridge #27; REDbridge 0.22.0 prepared; REDnode's release waits on its open tests; #47's test on 0.78.0 partly passed: V acts out a written workspot and a spawned camera gives a third-person view; the tier read and the give-back order fixed in 0.78.1, retest not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
@@ -2094,7 +2107,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.22.0",
     "needs": [
-     "The owner's go: 0.22.0 is prepared (the self-contained build for Proton, merged from #27; the probe and REDcode's smoke test passed on a Windows build of main, 2026-11-29). Its run is the first of the new selfcontained and release jobs"
+     "The owner's go: 0.22.0 is prepared (the self-contained build for Proton, merged from #27, and #26's window.reclip with per-monitor DPI on every window call; the probe, REDcode's smoke test and window-check.mjs, 36 checks, passed on a Windows build of main, 2026-11-29). Its run is the first of the new selfcontained and release jobs"
     ]
    },
    "handTests": [
