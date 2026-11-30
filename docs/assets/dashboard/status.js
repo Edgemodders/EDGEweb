@@ -1404,7 +1404,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RN13",
      "what": "Make the Nexus page for Mod Editor for REDnode (the new app pack, released with Proton Tools) and give Claude its mod id",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-11-30",
+     "outcome": "Page 40125; pulled into packs/mod-editor/nexus with a description, README and brand images. Its three screenshots are still placeholders"
     }
    ],
    "risks": [
