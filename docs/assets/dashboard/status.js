@@ -724,7 +724,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
-   "version": "0.80.0",
+   "version": "0.80.1",
    "lastTag": "v0.75.0",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-30",
@@ -1008,9 +1008,9 @@ window.EDGE_STATUS = {
     {
      "name": "Solo's end and window places (#65, #64), REDnode 0.79.0",
      "steps": 5,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Claude drives step 4 (window_places and a game_image cut). Mock game 20 checks passed; deployed with REDnode 0.80.0 on 2026-11-30"
+     "note": "docs/testing.md, 'Solo's end and window places (#65, #64; 0.79.0)'. Step 4 passed 2026-11-30 on the laptop with 0.80.0 (a laptop Claude Code session), with two findings fixed in 0.80.1 (every page now lists panels and drawn; the launcher's tab is a panel); steps 1 to 3 not reported yet, step 5 (EDGEbuilder) to run on the dev PC"
     },
     {
      "name": "The launcher closes, the Mod Manager's search, REDnode 0.77.0",
@@ -1406,7 +1406,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-30 (the launcher test (0.77.0), the Console test and #47's 0.78.1 retest passed on the laptop with 0.80.0; REDnode 0.80.0 deployed to the dev PC and sent to the laptop as an update zip; Mod Editor ME1 built, its test not run)"
+   "checkedBy": "REDnode session, 2026-11-30 (laptop tests on 0.80.0: the launcher test, the Console and #47's 0.78.1 retest passed; window places step 4 passed, its findings fixed in 0.80.1, not yet sent; Mod Editor ME1 built, its test not run)"
   },
   {
    "name": "REDcode",
