@@ -3138,7 +3138,7 @@ window.EDGE_STATUS = {
      "steps": 8,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 7 rewritten 2026-11-29 (the owner's new rule: the game's audio is sent once the modder confirms the right, not refused; built on main c8b8d50), to run again; step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner"
+     "note": "2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 7 rewritten 2026-11-29 (the owner's new rule: the game's audio is sent once the modder confirms the right, not refused; built on main c8b8d50); its parts that send nothing ran by script 2026-11-30 (EDGEweb, main 78b156d), as expected; the terms link and I have the right to send it are for the owner; step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner"
     },
     {
      "name": "Shared keys (#12, #14)",
@@ -3176,7 +3176,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-11-29 (game audio to ElevenLabs once confirmed, the owner's rule: built on main, #13 step 7 to run again)"
+   "checkedBy": "EDGEwave session, 2026-11-30 (#13 step 7's parts that send nothing as expected by script; the smoke, reload and packaged tests run VS Code portable, f800b17, so they no longer take the vscode: link handler; the smoke test to rerun)"
   },
   {
    "name": "EDGEmat",
