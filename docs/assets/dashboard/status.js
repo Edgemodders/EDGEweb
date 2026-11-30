@@ -944,6 +944,11 @@ window.EDGE_STATUS = {
       "id": "MP",
       "title": "Maps: new 3D city maps (done: Hong Kong on a map screen of its own from the hub, with five shaped districts and its own pins; V stands in a full-size Hong Kong 12 km west of Night City, MS1 a to c; next the map at that place with a fast travel point in, then real sectors; district icons wait for the owner's art, gangs for their names; the tool goes to EDGEmap)",
       "status": "built, tests pending"
+     },
+     {
+      "id": "LX0-LX1",
+      "title": "Linux under Proton: LX0 passed (REDnode 0.75.0's Windows zip runs as it is); the Proton Tools pack (unreleased) and Get REDbridge under Proton merged 2026-11-29 (#66)",
+      "status": "built, tests pending"
      }
     ]
    },
@@ -951,10 +956,19 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
-     "The launcher closes after a name click and an app opened from it takes the keyboard, REDnode 0.77.0: its in-game test (docs/testing.md, 5 steps), not deployed yet"
+     "The launcher closes after a name click and an app opened from it takes the keyboard, REDnode 0.77.0: its in-game test (docs/testing.md, 5 steps), not deployed yet",
+     "V as an actor (#47): the 0.78.1 retest (docs/world.md, 6 steps)",
+     "Get REDbridge after the Proton merge (#66): once on Windows in the game, and once under Proton end to end (needs REDbridge 0.22.0, prepared, waiting for the owner's go)"
     ]
    },
    "handTests": [
+    {
+     "name": "Get REDbridge after the Proton merge (#66), REDnode main",
+     "steps": 2,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "On Windows in the game (tar.exe still unpacks; a REDbridge carrying its own .NET starts with no .NET check), and under Proton end to end (the self-contained zip, unpacked by REDnode). The zip reader matched tar.exe on REDbridge 0.21.0's 104 files outside the game (2026-11-29, by Claude)"
+    },
     {
      "name": "The launcher closes, the Mod Manager's search, REDnode 0.77.0",
      "steps": 5,
@@ -1320,7 +1334,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-29 (#47's test on 0.78.0 partly passed: V acts out a written workspot and a spawned camera gives a third-person view; the tier read and the give-back order fixed in 0.78.1, retest not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
+   "checkedBy": "REDnode session, 2026-11-29 (the Proton branches merged, #66 and REDbridge #27; REDbridge 0.22.0 prepared; REDnode's release waits on its open tests; #47's test on 0.78.0 partly passed: V acts out a written workspot and a spawned camera gives a third-person view; the tier read and the give-back order fixed in 0.78.1, retest not run; maps: MP1 and MP5 passed in game, districts and their shapes passed, MD3 icons show (too big), MN1 pins work, V stands in Hong Kong (MS1 a to c), MS1 e and f's third run passed but the arrival, fix built; 0.77.0 built: the launcher closes after a name click, the Mod Manager's search takes the keyboard; SC1 partly run)"
   },
   {
    "name": "REDcode",
@@ -2060,9 +2074,9 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.22.0",
     "needs": [
-     "Nothing waiting: 0.21.0 (2026-11-29) took everything on main, #25 and sector.nodes' hide distances"
+     "The owner's go: 0.22.0 is prepared (the self-contained build for Proton, merged from #27; the probe and REDcode's smoke test passed on a Windows build of main, 2026-11-29). Its run is the first of the new selfcontained and release jobs"
     ]
    },
    "handTests": [
