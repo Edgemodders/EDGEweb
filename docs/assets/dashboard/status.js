@@ -4271,7 +4271,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
    "stage": "released",
@@ -4299,7 +4299,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "F3",
-      "title": "Blender sources: F3a .blend, FBX and OBJ onto the Desk (built 2026-11-26), F3b Fix Mesh (built 2026-11-28), F3c Edit in Blender (built 2026-11-29), F3d assistants in Blender",
+      "title": "Blender sources: F3a .blend, FBX and OBJ onto the Desk (built 2026-11-26), F3b Fix Mesh (built 2026-11-28), F3c Edit in Blender (built 2026-11-29), F3d assistants in Blender (built 2026-11-30)",
       "status": "in progress"
      },
      {
@@ -4352,11 +4352,18 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.2.2",
     "needs": [
-     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), and Edit in Blender with Undo (F3c, fab_edit). F3a's, F3b's and F3c's VS Code steps must pass before a release",
-     "Next work: F3d assistants in Blender, then FM (looks and weathering on a part, layers and decals as a new look, seen live in the game; added by the owner 2026-11-29), clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26 and 29; 1.0 is props, clothing and NPC looks); a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
+     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words. F3a's, F3b's, F3c's and F3d's hand tests must pass before a release",
+     "Next work: FM (looks and weathering on a part, layers and decals as a new look, seen live in the game; added by the owner 2026-11-29), clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26 and 29; 1.0 is props, clothing and NPC looks); a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
     ]
    },
    "handTests": [
+    {
+     "name": "F3d Assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server; fab_edit 'last' and EDGEfab's checks after each save)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner (needs a Blender MCP server, Blender Lab's recommended, installed by the owner, and Claude Code)",
+     "note": "Part A offline by Claude passed 2026-11-30 (24 checks: a stand-in assistant in Blender's window on a crate: the right Blender file, a handle on each side, a badge left floating (checked), a body too fine (refused in plain words, a fix found by this check), twice as big and much heavier (checked), a part without UVs (refused); fab_edit 'last' through the MCP server; F3c's check 53 of 53 with it). Build 2336986 (dist/edgefab-0.2.1-2336986.vsix). Part B not run"
+    },
     {
      "name": "F3c Edit in Blender (a Desk prop opened in Blender by hand, each save back on the Desk, Undo Blender Edits)",
      "steps": 6,
@@ -4485,7 +4492,13 @@ window.EDGE_STATUS = {
     {
      "ref": "EF6",
      "what": "Say go for F3d, assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server, then fab_edit takes it back), the last stage of F3; FM (looks, weathering, live in the game) follows. Design: plan.md, \"F3 Blender sources, in stages\"",
-     "since": "2026-11-29"
+     "since": "2026-11-29",
+     "done": "2026-11-30"
+    },
+    {
+     "ref": "EF7",
+     "what": "F3d's hand test (testing.md, \"F3d: Assistants in Blender\", part B, 6 steps): install Blender Lab's MCP add-on in Blender 5.3 and register its server with Claude Code (design.md, \"Blender and Blender MCP\"), then ask Claude Code to add a handle on each side of a Desk prop in Blender; with another Blender open first, it should ask you to close it",
+     "since": "2026-11-30"
     }
    ],
    "risks": [
