@@ -3266,7 +3266,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW3",
-     "what": "Set the PC's vscode: link handler back to your own VS Code. EDGEwave's smoke, reload and packaged tests started a downloaded VS Code that made itself the handler at each start (fixed in f800b17: it now runs portable), so vscode: links (Sign in, Open in VS Code buttons on web pages) open the test copy under %TEMP%\\ewsmoke\\vsc\\...-1.148.0. Check: reg query HKCU\\Software\\Classes\\vscode\\shell\\open\\command /ve, which should name %LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe. Fix: close every VS Code window and start your own VS Code (it makes itself the handler at every start; not checked by starting it). If the check still names the test copy, run the VS Code installer again over your install (keeps settings and extensions)",
+     "what": "Set the PC's vscode: link handler back to your own VS Code. EDGEwave's smoke, reload and packaged tests started a downloaded VS Code that made itself the handler at each start (fixed in f800b17: it now runs portable), so vscode: links (Sign in, Open in VS Code buttons on web pages) open the test copy under %TEMP%\\ewsmoke\\vsc\\...-1.148.0. Check: reg query HKCU\\Software\\Classes\\vscode\\shell\\open\\command /ve, which should name %LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe. Fix: close every VS Code window and start your own VS Code (it makes itself the handler at every start; not checked by starting it). If the check still names the test copy, run the VS Code installer again over your install (keeps settings and extensions). Update 2026-11-30, late: the check names your own VS Code again, without a restart (your VS Code has run since 2026-11-26); likely the installed VS Code's CLI, which EDGEwave's packaged test ran that night, but unverified. Only check it, then this can close",
      "since": "2026-11-29"
     },
     {
@@ -3293,7 +3293,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-11-30 (the REDnode package list's option A built, ee45067, A3 step 13 to run; earlier: #13 step 7's parts that send nothing as expected by script; the smoke test passed on f800b17 with VS Code portable, the link handlers unchanged)"
+   "checkedBy": "EDGEwave session, 2026-11-30 (reload test passed, EDGEweb's run and again here; packaged test passed with REDcode 0.10.17 after two test fixes, 773fb7d: a DevTools port of VS Code's own choosing, and REDcode by the installed VS Code's CLI when the downloaded one gets EACCES; smoke test to rerun on 773fb7d. The REDnode package list's option A built, ee45067, A3 step 13 to run; earlier: #13 step 7's parts that send nothing as expected by script; the smoke test passed on f800b17 with VS Code portable, the link handlers unchanged)"
   },
   {
    "name": "EDGEmat",
