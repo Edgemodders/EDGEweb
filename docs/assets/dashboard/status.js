@@ -4381,8 +4381,13 @@ window.EDGE_STATUS = {
       "status": "in progress"
      },
      {
+      "id": "FM",
+      "title": "Looks, weathering, live in the game: a part of a game mesh or a Desk prop given a game material, weathering as a new look, seen on a copy in the running game (added by the owner 2026-11-29; next after F3)",
+      "status": "planned"
+     },
+     {
       "id": "F4a",
-      "title": "Reshape a game garment (EDGEfab #3; next after F3)",
+      "title": "Reshape a game garment (EDGEfab #3; after FM)",
       "status": "planned"
      },
      {
@@ -4447,7 +4452,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 5), owner (step 6)",
-     "note": "Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Step 6 (in the game) not run"
+     "note": "Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Steps 3 and 4 again and F3d's save warning ran by script 2026-11-30 on 2336986, as expected; two small findings fixed 2026-12-01 (266349b, dist/edgefab-0.2.1-266349b.vsix): a box on the floor beside the prop is named by its side, not base_2, and the simplify note names the part with separators (new offline check names-check.mjs passed). Step 6 (in the game) not run"
     },
     {
      "name": "F3b Fix Mesh (Fix Mesh and Undo Fix Mesh on a Desk prop, Blender in the background)",
@@ -4584,7 +4589,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-11-30"
+   "checkedBy": "EDGEfab session, 2026-12-01"
   },
   {
    "name": "EDGEdir",
