@@ -3,7 +3,7 @@ title: Spaces and layers
 section: REDnode
 order: 4
 description: "Sort REDnode's windows into spaces you switch between like virtual desktops, and how the tool layer and solo mode keep the right windows on top."
-reviewed: 2026-11-13
+reviewed: 2026-11-30
 ---
 
 # Spaces and <span class="y">layers</span>
@@ -109,4 +109,4 @@ Solo mode ends when:
 - you withdraw the permission in the Mod Manager;
 - you press **End** beside the launcher tab.
 
-Everything that was hidden comes back. While solo mode is on, the other packages' windows stay hidden in every space.
+Everything that was hidden comes back, above the package that had solo mode (since 0.81.0; before, a full-screen package such as EDGEbuilder in Edit mode stayed on top and took the clicks meant for them). While solo mode is on, the other packages' windows stay hidden in every space.
