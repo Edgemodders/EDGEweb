@@ -1798,8 +1798,8 @@ window.EDGE_STATUS = {
     {
      "name": "Clips for V (AT4)",
      "steps": 11,
-     "status": "not run",
-     "note": "Built 2026-11-29; check-v.mjs and the pack's check pass by script. Steps 1 to 7 in REDcode (the For list, V's bodies, Edit); 8 to 11 in the game with REDnode 0.78.0 or later (REDnode's own #47 test passed V's part on 0.78.0 the same day; 0.78.1 retest pending). First person for now (docs/testing.md, Clips for V)"
+     "status": "partly run",
+     "note": "The owner, 2026-12-01 (REDnode 0.83.0): steps 1 to 8 and 10 pass; step 9 has an issue: V plays the wave, but seen from EDGEbuilder's free camera the body is contorted or twisted (cause not found yet). Optional steps 6, 7 and 11 not reported (docs/testing.md, Clips for V)"
     },
     {
      "name": "Animation Tools pack (AT3)",
@@ -2100,7 +2100,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
+   "checkedBy": "REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",
