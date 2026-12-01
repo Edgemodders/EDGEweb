@@ -985,7 +985,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs, ME3 completion, ME4 debug and polish planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs built in pack 0.2.0 on 2026-12-01, test pending; ME3 completion, ME4 polish planned)",
       "status": "in progress"
      }
     ]
@@ -999,6 +999,7 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {"name": "Mod Editor: ME2 API Docs, pack 0.2.0", "steps": 8, "status": "not run", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Plain Node passed (28 checks) and the mock game passed on the dev and packaged host (22 checks each), 2026-12-01, by Claude. Needs the pack's mod-editor and api-docs apps copied into the game (REDnode 0.80.0 or later; no REDnode change); can run in the same session as the #63 and 57b tests"},
     {
      "name": "Saves and loading (#57, 57b), REDnode 0.83.0",
      "steps": 7,
@@ -1441,7 +1442,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-11-30 (EDGEweb's nightly asks; 57b built in REDnode 0.83.0, test pending)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (ME2 API Docs built in Mod Editor 0.2.0, test pending)"
   },
   {
    "name": "REDcode",
