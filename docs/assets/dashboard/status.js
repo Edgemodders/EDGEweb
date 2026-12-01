@@ -3440,9 +3440,16 @@ window.EDGE_STATUS = {
     {
      "name": "Shine in the 3D view",
      "steps": 5,
+     "status": "partly run",
+     "ranBy": "EDGEweb (script), 2026-11-30",
+     "note": "Steps 1 to 3 by script on 683705e, pictures for the owner (EM9): the car-paint front reflects with hard-edged white patches (its bake is even, metal 1, roughness 0.4: REDcode's room light mirrored through the dents; the owner judges), the back's glow blows out (painted into the color until REDcode #42), the sneakers' leather glossier than the canvas, the sole matte. Steps 4 and 5 not run. Needs REDcode 0.10.15 or later. For 0.3.5"
+    },
+    {
+     "name": "Smooth mask edges",
+     "steps": 4,
      "status": "not run",
      "ranBy": "",
-     "note": "Built 2026-11-30: View in 3D sends roughness and metal maps with the colors (layered baked through each layer's presets, textured from its own maps). npm run shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
+     "note": "Built 2026-12-01 (7953399, dist\\edgemat-main-7953399.vsix) from EDGEweb's run: masks a mask set keeps small, which WolvenKit's export enlarges in blocks, are enlarged smoothly (the white sneakers' stair-stepped patches, REDcode's RC17); Remove on the Desk asks about a setup's unsaved edits and closes its tab. The smoke test checks the masks. For 0.3.5"
     },
     {
      "name": "Shared keys",
@@ -3582,7 +3589,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine (roughness, metal) is built but not yet judged against the game; glass still shows REDcode's swatch, and bumps are not drawn"
    ],
-   "checkedBy": "EDGEmat session, 2026-11-30 (shine in View in 3D built, hand test open, the owner's judgment EM9; glass and glow asked as REDcode #42; EDGEweb's nightly run of 2026-11-29 recorded; input on REDcode #35; waiting on REDcode's release of openMesh; next: glass and glow drawn by REDcode, then bumps)"
+   "checkedBy": "EDGEmat session, 2026-12-01 (EDGEweb's nightly run of 2026-11-30 recorded: shine partly run, the owner's judgment EM9; smooth mask edges built from it, hand test open; Remove asks about unsaved setups; glass and glow asked as REDcode #42; waiting on REDcode's release of openMesh; next: bumps in View in 3D)"
   },
   {
    "name": "EDGEquest",
