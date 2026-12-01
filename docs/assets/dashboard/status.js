@@ -985,7 +985,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01 in pack 0.2.1, unreleased; ME3 completion, ME4 polish planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help built in pack 0.3.0 on 2026-12-01, test pending; ME4 polish planned)",
       "status": "in progress"
      }
     ]
@@ -993,10 +993,11 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.83.4",
     "needs": [
-     "Nothing: every in-game test of its builds has passed (the release gate is met); with Mod Editor for REDnode 0.2.1, when the owner asks"
+     "Mod Editor's ME3 (pack 0.3.0): its in-game test (docs/mod-editor.md, 'ME3 test', 8 steps); the owner chose to build ME3 before this release. REDnode's own tests have all passed"
     ]
    },
    "handTests": [
+    {"name": "Mod Editor: ME3 completion and hover help, pack 0.3.0", "steps": 8, "status": "not run", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME3 test'. Plain Node passed (23 checks) and the mock game passed on the dev and packaged host (11 checks each), 2026-12-01, by Claude. Needs the pack's two apps 0.3.0 in the game (sent to the laptop; copied into the dev PC's game); no REDnode change"},
     {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "passed", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running. Passed in game 2026-12-01 on the laptop, all 3 steps"},
     {"name": "Mod Editor: ME2 API Docs, pack 0.2.1", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"},
     {
@@ -1441,7 +1442,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (SC1 done at the owner's word; 0.83.4 meets the release gate)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (ME3 built in Mod Editor 0.3.0, test pending; the release waits for it)"
   },
   {
    "name": "REDcode",
