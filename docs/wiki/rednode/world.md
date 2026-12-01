@@ -4,7 +4,7 @@ nav_title: The world
 section: REDnode
 order: 8.2
 description: "Place things in Cyberpunk 2077's world from a REDnode package: spawn a box in front of V, people and props, moving and removing, objects far from V, EDGEbuilder scenes, what is near V, animations on the people you spawn and on V, the weather, a skeleton's live pose, the world's own objects, and labelled pins over places and objects."
-reviewed: 2026-11-30
+reviewed: 2026-12-01
 ---
 
 # The world: objects, scenes and <span class="y">pins</span>
@@ -21,6 +21,7 @@ The `world` part of the `rednode` package puts things into the running game: a p
 | [Weather](#weather) | REDnode 0.67.3 or later | Passed in game |
 | [The world's own objects](#the-worlds-own-objects) | REDnode 0.67.3 or later | Experimental. Passed in game on static objects; objects placed as entities can't be picked yet |
 | [Bones](#bones) | Codeware; REDnode 0.81.0 or later | Passed in game |
+| [Places by name](#places-by-name) | REDnode 0.84.0 or later; REDbridge for places far from V | Passed in game |
 | [Pins](#pins) | REDnode 0.59.1 or later. Styles, pins on objects and `label` need 0.62.4; `goTo` and pin sets 0.65.3 | Passed in game |
 
 New to calling the game? Read [The game API](game-api.html) first: every call here needs `await`.
@@ -354,6 +355,25 @@ Each bone has its name, its parent's name, and its transforms as `{ t, r, s }`: 
 | One skeleton, several components | A person's `root`, `face_rig` and `deformations` share one skeleton: it is read once, and the others answer `sameAs` |
 | Cost | A read holds the game thread about 70 ms. Read on a button or now and then, not every frame |
 | Assistants | Claude Code can read it through the read-only MCP tool `world_bones`, with no ask. See [Agents and MCP](agents.html) |
+
+## Places by name
+
+Since 0.84.0, `world.place` says where a place is, by a journal entry's path or a world node's name, even far from V. `game.player.teleport({ journal })` takes V there.
+
+```js
+import { world, game } from "rednode";
+
+const p = await world.place({ journal: "points_of_interest/safehouses/judys_apartment" });
+console.log(p.position, p.from);  // "game" while the place is streamed in, else "map pins"
+
+await game.player.teleport({ journal: "points_of_interest/safehouses/judys_apartment" });
+```
+
+| Good to know | |
+|---|---|
+| Two sources | Near V, the running game gives the exact place and its facing (`from: "game"`, `yaw`). Far away, the world's map pins give it (`from: "map pins"`), read through REDbridge |
+| Node names | `world.place({ nodeRef: "#name" })` takes a node's name as quest files give it, a `$/…` path, or its number. Every game function that takes a node reference accepts one as text since 0.84.0 |
+| Assistants | Claude Code reads it through the read-only MCP tool `world_place`, and teleports with `game_teleport` and a `journal`. See [Agents and MCP](agents.html) |
 
 ## Pins
 

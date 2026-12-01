@@ -4,7 +4,7 @@ nav_title: More of the game
 section: REDnode
 order: 8.3
 description: "The rest of the rednode package, each part with a short example: quest facts and the journal, text in the player's language, quickhack functions, game sounds and your own audio, the controller, the game's files through REDbridge, swapping archives, and reading the game's own UI."
-reviewed: 2026-11-18
+reviewed: 2026-12-01
 ---
 
 # More of the <span class="y">game</span>
@@ -16,6 +16,7 @@ The parts of the `rednode` package that are not on [The game API](game-api.html)
 | [Quests and the journal](#quests-and-the-journal) | Reading, setting and watching quest facts; journal entries | Nothing |
 | [Text in the player's language](#text-in-the-players-language) | Your own translated text (`t`), and the game's own words (`loc`) | Nothing |
 | [Quickhack functions](#quickhack-functions) | Your own logic for when a quickhack can be used and what it does | REDnode 0.62.4 or later |
+| [Saves](#saves) | Listing, loading, making and deleting the player's saves | REDnode 0.84.0 or later; the `saves` permission to load, make or delete |
 | [Sound](#sound) | The game's UI sounds, and your own audio files | Nothing |
 | [The controller](#the-controller) | Hearing the player's Xbox or Sony pad | REDnode 0.65.3 or later |
 | [The game's files through REDbridge](#the-games-files-through-redbridge) | Searching and extracting the game's archives | REDbridge, and the `bridge` permission |
@@ -174,6 +175,30 @@ What your functions get:
 | Limits | People only for now: devices are not covered. Hacks that reach a person by spreading were not run in REDnode's test, so `hack.spread` is untested |
 
 The **Quickhack test** sample that comes with REDnode tries each case with buttons. More: REDnode's [Quickhack functions page](https://edgemodders.github.io/REDnode/quickhacks.html).
+
+## Saves
+
+Since 0.84.0 a mod can list the player's saves, load one, save the game, and delete a save, as the game's own menus do. [Save Manager](save-manager.html) is built on these calls.
+
+```js
+import { game } from "rednode";
+
+const { count, saves } = await game.saves({ limit: 5 });  // newest first
+for (const s of saves) console.log(s.name, s.location, s.quest, `level ${s.level}`);
+
+await game.load({ save: saves[1].name });  // or { last: true }: the game's Continue
+const { save } = await game.save();        // a new manual save, in a game
+await game.deleteSave({ save });           // deleted from the game: cannot be undone
+```
+
+| Call | What it does | Needs |
+|---|---|---|
+| `game.saves({ limit })` | The saves, newest first, at the main menu or in a game: name, type, time, location and tracked quest in the player's language, level, play time, size, and `screenshot`, the game's own picture of it | Nothing |
+| `game.load({ save })`, `game.load({ last: true })` | Loads a save by name, or the last one, and waits until V is in the world. At the main menu it loads through the game's own menu, so the loading screen shows; on the opening "press Space" screen it is refused | The `saves` permission |
+| `game.save()` | Saves the game V is in as a new manual save and answers with its name. Refused in combat or a scene, with the reason, as the game's Save menu refuses | The `saves` permission |
+| `game.deleteSave({ save })` | Deletes a save from the game, then checks the list: it throws if the save is still there or another one went too | The `saves` permission; ask the player first |
+
+Pass a save's **name**, not its place in the list: every autosave moves the others down one. Assistants have the same through `game_saves` and `game_load` (see [Agents and MCP](agents.html)).
 
 ## Sound
 

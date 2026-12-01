@@ -3,7 +3,7 @@ title: Glossary
 section: Start here
 order: 4
 description: "Plain-language definitions of the Cyberpunk 2077 modding terms and EDGE terms this wiki uses, grouped by subject, each with its own link."
-reviewed: 2026-11-28
+reviewed: 2026-12-01
 ---
 
 # <span class="y">Glossary</span>
@@ -131,6 +131,7 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="pin"></a>Pin to HUD, Pin to launcher | Two switches in the Mod Manager. Pin to HUD keeps a window on screen while you play. Pin to launcher gives a package its own entry in the launcher |
 | <a id="redswap"></a>REDswap | The part of REDnode that swaps a changed archive into the running game, so you see a new texture or color without restarting. See [REDswap](rednode/redswap.html) |
 | <a id="role"></a>Role | A kind of service, such as a voice that speaks lines, that a mod can ask for whichever package provides it |
+| <a id="save-manager"></a>Save Manager | The app in REDnode's optional Save Manager pack: the game's saves shown like files in File Explorer, in folders of your own. The saves themselves never move. See [Save Manager](rednode/save-manager.html) |
 | <a id="shared-keys"></a>Shared keys | The one store of your API keys that every EDGE tool shares, in the game and in VS Code. You set each key once, in REDnode's Keys panel in the game or in REDcode's [Keys view](redcode/settings.html#the-keys-view), and every EDGE tool you allow can use it |
 | <a id="solo-mode"></a>Solo mode | A package hiding every other package's windows and HUD widgets while it works. EDGEbuilder uses it |
 | <a id="space"></a>Space | A named set of windows, like a virtual desktop. You might keep a "Combat" space and a "Build" space and switch between them |

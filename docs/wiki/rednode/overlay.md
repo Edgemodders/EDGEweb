@@ -3,7 +3,7 @@ title: Using the overlay
 section: REDnode
 order: 2
 description: "REDnode's overlay in the game: F10 and the three modes, the pause menu, the launcher, moving and closing windows, app keys, HUD widgets, the Pins window, themes, the Console and keyboard shortcuts."
-reviewed: 2026-11-30
+reviewed: 2026-12-01
 ---
 
 # Using the <span class="y">overlay</span>
@@ -272,6 +272,8 @@ Every item has an id in **TweakDB**, the game's database of items and stats, suc
 | **Stop** (a button) | Ends a line that never finishes, such as an endless loop. The Console starts again; the game and your other mods carry on |
 
 The Console's window can be resized: drag the grip in its bottom-right corner (since 0.81.0).
+
+While a line runs, a dim **Running…** line under it counts the seconds, and after 10 s it points to **Stop**; the result takes its place (since 0.84.0).
 
 Closing the Console's window ends the Console. What you typed before is kept for next time. Closing it also undoes any TweakDB changes made from it, so while some are in place its **✕** asks first: **Close and undo**, or **Keep open** (since 0.81.0). The Console's switch in the launcher closes it at once, without asking.
 

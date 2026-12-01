@@ -4,7 +4,7 @@ nav_title: Making mods and apps
 section: REDnode
 order: 5
 description: "Where to start making something for REDnode, and what a package is: Node mods, overlay apps and HUD widgets, the rednode-app.json manifest, the apps folder, permissions, requirements, mod services, the samples, and sharing your package."
-reviewed: 2026-11-30
+reviewed: 2026-12-01
 ---
 
 # Making mods and <span class="y">apps</span>
@@ -171,6 +171,7 @@ try {
 | `front` | Your windows stay above other packages' windows, with REDnode's own tools | [Spaces and layers](spaces.html) |
 | `solo` | Solo mode: hiding every other package's windows while your tool works | [Spaces and layers](spaces.html) |
 | `archives` | Swapping changed archives into the running game, through [REDswap](redswap.html) | [Swapping archives](more-apis.html#swapping-archives-into-the-running-game) |
+| `saves` | Loading, making and deleting the player's saves (since 0.84.0). Listing them needs nothing | [Saves](more-apis.html#saves) |
 | `keys:<service>` | The player's [shared key](settings.html#shared-keys) for an AI service, such as `keys:anthropic` | [Data and secrets](node-mods.html#data-and-secrets) |
 | `admin` | Managing REDnode itself: stopping and starting other packages, and changing the game's own UI widgets live. For tools such as the [UI Workbench](ui-tools.html) and the [Mod Editor](mod-editor.html). Players see a warning | REDnode's [Admin Tools guide](https://edgemodders.github.io/REDnode/admin-tools.html#the-admin-permission) |
 
@@ -233,6 +234,7 @@ Every package imports its tools from `rednode`. REDnode provides it: there is no
 | `quickhacks` | Your own logic for a quickhack | [More of the game](more-apis.html#quickhack-functions) |
 | `audio` | Your own sound files, following the game's volume | [More of the game](more-apis.html#sound) |
 | `archives` | Swapping archives into the running game | [More of the game](more-apis.html#swapping-archives-into-the-running-game) |
+| `game.saves`, `game.load`, `game.save`, `game.deleteSave` | The player's saves: list, load, make, delete | [More of the game](more-apis.html#saves) |
 | `ink` | The game's own UI: panels on the HUD, and reading the game's widgets (experimental, needs Codeware) | [Native UI: ink markup](ink-markup.html), [More of the game](more-apis.html#the-games-own-ui) |
 | `admin` | For admin tools: what every package costs, stopping and switching packages, and since 0.81.0 every package's folder, its Debug switch, its debuggers and the mod log | [Admin Tools guide](https://edgemodders.github.io/REDnode/admin-tools.html#the-admin-permission) |
 
