@@ -3554,7 +3554,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 5,
+   "ownerSeq": 10,
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
    "stage": "released",
@@ -3640,8 +3640,7 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "Phone calls in quests",
-     "Copy Scene from a game scene into a quest",
-     "Store pages describe EDGEwave features that need EDGEwave 0.2.0 on the stores"
+     "Copy Scene from a game scene into a quest"
     ]
    },
    "handTests": [
@@ -3707,7 +3706,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "EDGEwave",
-     "what": "0.2.0 on the stores, and the .wem route for voiced lines in game (Q4)",
+     "what": "A release with the .wem step (built on EDGEwave's main, de9f28c), so voiced lines play in the game; EDGEquest's voice-over map writer waits on the owner (EQ10)",
      "ref": "EDGEwave #5, #7"
     },
     {
@@ -3739,6 +3738,11 @@ window.EDGE_STATUS = {
      "who": "EDGEkit",
      "what": "Build EDGEquest in and add it to the extension pack",
      "ref": "EDGEkit #7"
+    },
+    {
+     "who": "EDGEdir",
+     "what": "Agree the scenes' side of the animation index (which animations each scene plays); the index moved to EDGEdir on 2026-11-16",
+     "ref": "EDGEquest #6"
     }
    ],
    "ownerActions": [
@@ -3750,18 +3754,44 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ2",
      "what": "Release EDGEwave 0.2.0, or approve a 'needs EDGEwave 0.2.0' note on EDGEquest's pages",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-11-07"
     },
     {
      "ref": "EQ3",
      "what": "Ask for the next release run when phone calls and Copy Scene are ready",
      "since": "2026-11-16"
+    },
+    {
+     "ref": "EQ6",
+     "what": "Say \"Go ahead with #2\": Raw on a step opens the game file at that node, through REDcode's openFile",
+     "since": "2026-11-30"
+    },
+    {
+     "ref": "EQ7",
+     "what": "Say \"Go ahead with #5\": move the 9 game-path files out of the EDGEquest_Q2 test project, and Check Quest Mod flags any file that replaces a game file",
+     "since": "2026-11-30"
+    },
+    {
+     "ref": "EQ8",
+     "what": "Say \"Go ahead with #7\" and which items: play buttons for takes, tags in the line box, where a sound plays, the picker's \"if the game goes quiet\" note",
+     "since": "2026-11-30"
+    },
+    {
+     "ref": "EQ9",
+     "what": "Say \"Add the wiki-at-release rule to CLAUDE.md\" (EDGEquest #9)",
+     "since": "2026-11-30"
+    },
+    {
+     "ref": "EQ10",
+     "what": "Say \"Build the vomap writer\" in EDGEquest's session: voiced lines from EDGEwave's .wem files; EDGEwave's hand test V2 step 17 waits on it",
+     "since": "2026-11-30"
     }
    ],
    "risks": [
-    "Store and Nexus pages describe sound features that need EDGEwave 0.2.0, not yet on the stores",
     "Two quests at the same place both fire their scenes; nothing warns yet"
-   ]
+   ],
+   "checkedBy": "EDGEquest session, 2026-11-30 (#3, #4 and #8 closed; EDGEwave 0.2.0 out since 2026-11-07; the owner's go-aheads listed as EQ6 to EQ10)"
   },
   {
    "name": "EDGEhack",
