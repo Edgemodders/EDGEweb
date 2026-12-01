@@ -4903,12 +4903,12 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "V as an actor in the game. REDnode's spike ran on 2026-11-23: the real V plays the game's own player workspots, NPC clips do not play on V (V's skeleton is another one), the photo mode copy crashes when spawned. EDGEdir's V needs a rethink with the owner; a third person view and a copy of V are still open in REDnode's scene spike",
+     "what": "V as an actor in the game. REDnode's spike ran on 2026-11-23: the real V plays the game's own player workspots, NPC clips do not play on V (V's skeleton is another one), the photo mode copy crashes when spawned. REDnode's scene spike (2026-11-30): the game's cutscene copy of V spawns, looks like V with V's clothes and plays clips, but its walk slides. Open: the real V on clips for V's own skeleton with the scene tier raised (the owner's direction of 2026-11-27), or the copy; to plan with the owner",
      "ref": "REDnode #47"
     },
     {
      "who": "REDnode",
-     "what": "Directing a person not spawned with the workspot, in REDnode's scene spike. The editor channel call that reaches a package passed in the game in REDnode 0.70.0: EDGEdir can now build Play in game on it (not built; it uses a folder until then)",
+     "what": "Directing a person not spawned with the workspot: it worked in REDnode's scene spike on a spawned person through a device at their feet (2026-11-30, a brief T pose at each clip change); the game's own crowd people stopped but did not play the clip. The editor channel call that reaches a package passed in the game in REDnode 0.70.0: EDGEdir can now build Play in game on it (not built; it uses a folder until then)",
      "ref": "REDnode #48"
     },
     {
@@ -4918,12 +4918,12 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "A clip REDcode made (Add Clip from GLB or Uthana) in a project or the Library, to try EDGEdir's reader of made animations on: asked of EDGEweb's nightly round by script on 2026-11-26; EDGEfab #7 is closed and EDGEfab stores none",
-     "ref": "EDGEfab #7 (closed 2026-11-25)"
+     "what": "A REDcode release with Add to Library for a made clip in the agreed shape (built on REDcode's main; EDGEdir read it by script there, in a project and in the Library)",
+     "ref": "REDcode #39"
     },
     {
      "who": "REDnode",
-     "what": "One in-game spike: a spawned person walking to a place, and whether a person can be moved while they play. The id and facing on a pin passed in the game in REDnode 0.70.0 (EDGEdir does not read them yet)",
+     "what": "A move that holds on a spawned person: the walk to a place works (stop the workspot, walk, play again), but world.move moved nobody during a workspot nor after it was stopped (the scene spike, 2026-11-30); REDnode tries the game's teleport and a longer wait next. The id and facing on a pin passed in the game in REDnode 0.70.0 (EDGEdir does not read them yet)",
      "ref": "REDnode #50"
     }
    ],
@@ -4962,9 +4962,9 @@ window.EDGE_STATUS = {
     "The first read of the game is slow: about 3.5 minutes for the animation index",
     "Which way an actor's Turn turns against the game is unverified until D5",
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
-    "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGEdirector's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. To be rebuilt as stop, move, play again after REDnode's next spike"
+    "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGEdirector's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdir session, 2026-11-27"
+   "checkedBy": "EDGEdir session, 2026-12-01"
   },
   {
    "name": "EDGEmobile",
