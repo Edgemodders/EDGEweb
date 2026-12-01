@@ -985,7 +985,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help passed in game 2026-12-01; Mod Editor 0.3.0 released 2026-12-01 with REDnode 0.84.0; ME4 polish planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help passed in game 2026-12-01; Mod Editor 0.3.0 released 2026-12-01 with REDnode 0.84.0; Edit in every app's title bar built in REDnode 0.85.0 with Mod Editor 0.3.1, test pending; ME4 polish planned)",
       "status": "in progress"
      },
      {
@@ -996,12 +996,13 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.84.1",
+    "version": "0.85.0",
     "needs": [
-     "Nothing built for it yet"
+     "The in-game test of Edit in a title bar (REDnode 0.85.0, Mod Editor 0.3.1)"
     ]
    },
    "handTests": [
+    {"name": "Edit in a title bar, REDnode 0.85.0, Mod Editor 0.3.1", "steps": 7, "status": "not run", "ranBy": "owner", "note": "docs/mod-editor.md, 'Edit in a title bar: test'. Mock game passed on the dev and packaged host (2026-12-01, by Claude: 16 checks; ME1's 24 as before). Deployed to the dev PC's game on 2026-12-01"},
     {"name": "Save Manager: SM1, REDnode 0.84.0, pack 0.1.2", "steps": 11, "status": "passed", "ranBy": "owner", "note": "docs/save-manager.md, 'SM1 test' (make a throwaway manual save first: step 8 deletes it). Mock game passed on the dev and packaged host (2026-12-01, by Claude: 34 checks of saving and deleting, 23 of the page). Passed in game 2026-12-01 on the dev PC, all 11 steps, with 0.1.1 (dragging with pointer events) and 0.1.2 (the library picker) built during the run"},
     {"name": "Mod Editor: ME3 completion and hover help, pack 0.3.0", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME3 test'. Plain Node passed (23 checks) and the mock game passed on the dev and packaged host (11 checks each), 2026-12-01, by Claude. Passed in game 2026-12-01 on the laptop, all 8 steps"},
     {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "passed", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running. Passed in game 2026-12-01 on the laptop, all 3 steps"},
@@ -1450,7 +1451,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (REDnode 0.84.0 released with Mod Editor 0.3.0 and Save Manager 0.1.2; the wiki brought to 0.84.0)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (Edit in a title bar built in REDnode 0.85.0 with Mod Editor 0.3.1, deployed to the dev PC, its test not run)"
   },
   {
    "name": "REDcode",
