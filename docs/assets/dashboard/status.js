@@ -905,7 +905,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SC1",
-      "title": "Scene spike for EDGEdir: a walk for a spawned person (#50), the gaps around a workspot, world.move during a written workspot, directing a person through a device (#48), the game's cutscene copy of V (#47); the Scene spike app 0.1.0 on REDnode 0.73.1, built 2026-11-25",
+      "title": "Scene spike for EDGEdir: a walk for a spawned person (#50), the gaps around a workspot, world.move during a written workspot, directing a person through a device (#48), the game's cutscene copy of V (#47); the Scene spike app 0.1.0 on REDnode 0.73.1, built 2026-11-25; partly run 2026-11-27 and 2026-11-30 (steps 9b and 15 left), answers posted on #47, #48 and #50",
       "status": "built, tests pending"
      },
      {
@@ -915,7 +915,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#57",
-      "title": "Tests run by an assistant, for REDcode: load a save, a consent per test session, input to the game (docs/game-tests.md); step 1's Saves spike passed in game 2026-11-26 (57b next), steps 2 and 3 proposed",
+      "title": "Tests run by an assistant, for REDcode: load a save, a consent per test session, input to the game (docs/game-tests.md); step 1's Saves spike passed in game 2026-11-26; 57b (game.saves, game.load, MCP game_saves and game_load, the saves permission) built in REDnode 0.83.0 on 2026-11-30, test pending; steps 2 and 3 proposed, waiting for the owner's word",
       "status": "in progress"
      },
      {
@@ -981,19 +981,21 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.82.0",
+    "version": "0.83.0",
     "needs": [
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
-     "Places by name (#63), REDnode 0.82.0: its in-game test (docs/world.md, '#63 test', 7 steps)"
+     "Places by name (#63), REDnode 0.82.0: its in-game test (docs/world.md, '#63 test', 7 steps)",
+     "Saves and loading (#57, 57b), REDnode 0.83.0: its in-game test (docs/game-tests.md, '57b test', 7 steps)"
     ]
    },
    "handTests": [
+    {"name": "Saves and loading (#57, 57b), REDnode 0.83.0", "steps": 7, "status": "not run", "ranBy": "owner", "note": "docs/game-tests.md, '57b test' (Claude drives steps 6 and 7 through MCP). Mock game passed (2026-11-30, by Claude, 24 checks on the dev and packaged host). Needs REDnode 0.83.0 deployed by Claude with the owner's OK; one session with the #63 test; goes with the next release"},
     {
      "name": "Places by name (#63), REDnode 0.82.0",
      "steps": 7,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/world.md, '#63 test' (Claude drives steps 1 to 5 through MCP). Outside the game passed (2026-11-30, by Claude, 13 checks against the real pin files). Needs REDnode 0.82.0 deployed (Claude, with the owner's OK); goes with the next release"
+     "note": "docs/world.md, '#63 test' (Claude drives steps 1 to 5 through MCP). Outside the game passed (2026-11-30, by Claude, 13 checks against the real pin files). Needs REDnode 0.83.0 (which carries 0.82.0) deployed by Claude with the owner's OK; one session with the 57b test; goes with the next release"
     },
     {
      "name": "Fewer processes under Proton, REDnode 0.81.0",
@@ -1423,7 +1425,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-11-30 (REDnode 0.81.0 released with Proton Tools 0.1.0 and Mod Editor 0.1.3, run 46533390736)"
+   "checkedBy": "REDnode session (Claude), 2026-11-30 (EDGEweb's nightly asks; 57b built in REDnode 0.83.0, test pending)"
   },
   {
    "name": "REDcode",
