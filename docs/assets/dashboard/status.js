@@ -1802,7 +1802,7 @@ window.EDGE_STATUS = {
      "name": "Clips for V (AT4)",
      "steps": 11,
      "status": "partly run",
-     "note": "The owner, 2026-12-01 (REDnode 0.83.0): steps 1 to 8 and 10 pass; step 9 failed: V's clips played twisted, then with arms and a leg gone. Found and fixed the same day (V's clips were written with WolvenKit's SIMD encoder, which garbles rotations; now compressed, checked by check-v.mjs's round trip). Retest: V-R1 passes; V-R2 partly: the legs are back, the arms still missing (the .anims matches the clip as made; cause not found). V-R3 not run (docs/testing.md, Clips for V)"
+     "note": "The owner, 2026-12-01 (REDnode 0.83.0): steps 1 to 8 and 10 pass; step 9 failed: V's clips played twisted, then with arms and a leg gone. Found and fixed the same day (V's clips were written with WolvenKit's SIMD encoder, which garbles rotations; now compressed, checked by check-v.mjs's round trip). Retest: V-R1 passes; V-R2 partly: the body whole, but V's first person view turned about 30 degrees. Found and fixed the same day (a GLB's motion started the Root turned, and V's camera hangs from the Root; check-v.mjs checks it). Retests V-R4 and V-R5 not run (docs/testing.md, Clips for V)"
     },
     {
      "name": "Animation Tools pack (AT3)",
@@ -2103,7 +2103,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
+   "checkedBy": "REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",
