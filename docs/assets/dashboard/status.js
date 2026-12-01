@@ -985,34 +985,35 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs built in pack 0.2.0 on 2026-12-01, test pending; ME3 completion, ME4 polish planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01 in pack 0.2.1, unreleased; ME3 completion, ME4 polish planned)",
       "status": "in progress"
      }
     ]
    },
    "nextRelease": {
-    "version": "0.83.0",
+    "version": "0.83.3",
     "needs": [
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
-     "Places by name (#63), REDnode 0.82.0: its in-game test (docs/world.md, '#63 test', 7 steps)",
-     "Saves and loading (#57, 57b), REDnode 0.83.0: its in-game test (docs/game-tests.md, '57b test', 7 steps)"
+     "Saves and loading (#57, 57b): the retest of the title screen's load, REDnode 0.83.3 (docs/game-tests.md, '57b: the title screen's load (0.83.3)', 3 steps)",
+     "The Console's Running line, REDnode 0.83.1 (docs/testing.md, 'The Console's Running line (0.83.1)', 3 steps)"
     ]
    },
    "handTests": [
-    {"name": "Mod Editor: ME2 API Docs, pack 0.2.0", "steps": 8, "status": "not run", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Plain Node passed (28 checks) and the mock game passed on the dev and packaged host (22 checks each), 2026-12-01, by Claude. Needs the pack's mod-editor and api-docs apps copied into the game (REDnode 0.80.0 or later; no REDnode change); can run in the same session as the #63 and 57b tests"},
+    {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "not run", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running"},
+    {"name": "Mod Editor: ME2 API Docs, pack 0.2.1", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"},
     {
-     "name": "Saves and loading (#57, 57b), REDnode 0.83.0",
+     "name": "Saves and loading (#57, 57b), REDnode 0.83.0, retest on 0.83.3",
      "steps": 7,
-     "status": "not run",
+     "status": "failed",
      "ranBy": "owner",
-     "note": "docs/game-tests.md, '57b test' (Claude drives steps 6 and 7 through MCP). Mock game passed (2026-11-30, by Claude, 24 checks on the dev and packaged host). Needs REDnode 0.83.0 deployed by Claude with the owner's OK; one session with the #63 test; goes with the next release"
+     "note": "docs/game-tests.md, '57b test: first run' (2026-12-01, Windows laptop; steps 6 and 7 by the laptop's own Claude Code session). Every load completed, but at step 4 a load at the title screen reached with Exit to Main Menu showed an undrawn loading screen and the player ended the game. REDnode 0.83.3 loads at the title screen as its Load menu does (loading screen prepared first); its 3-step retest is not run (mock game passed, 24 checks)"
     },
     {
-     "name": "Places by name (#63), REDnode 0.82.0",
+     "name": "Places by name (#63), REDnode 0.82.0 to 0.83.2",
      "steps": 7,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/world.md, '#63 test' (Claude drives steps 1 to 5 through MCP). Outside the game passed (2026-11-30, by Claude, 13 checks against the real pin files). Needs REDnode 0.83.0 (which carries 0.82.0) deployed by Claude with the owner's OK; one session with the 57b test; goes with the next release"
+     "note": "docs/world.md, '#63 test'. Passed 2026-12-01 on the Windows laptop (steps 1 to 5 by its own Claude Code session): step 4 first gave the pins' place (the game's transform was never read), fixed in 0.83.2 and retested; #63 closed"
     },
     {
      "name": "Fewer processes under Proton, REDnode 0.81.0",
@@ -1442,7 +1443,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (ME2 API Docs built in Mod Editor 0.2.0, test pending)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (the laptop run: ME2 and #63 passed, 57b's title screen load fixed in 0.83.3, retest pending)"
   },
   {
    "name": "REDcode",
