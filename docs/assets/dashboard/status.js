@@ -1602,8 +1602,8 @@ window.EDGE_STATUS = {
     {
      "name": "Sector materials M2 (EDGEmat's Desk edits on the picked thing)",
      "steps": 8,
-     "status": "not run",
-     "note": "Built 2026-11-30: Open in EDGEmat puts the picked thing's mesh on the Desk and the sector view draws it from the Desk's copy, redrawn as it changes. Type check and build only, not run in VS Code; needs EDGEmat 0.3.4, no game (docs/testing.md, M2-1 to M2-8)"
+     "status": "partly run",
+     "note": "Built 2026-11-30: Open in EDGEmat puts the picked thing's mesh on the Desk and the sector view draws it from the Desk's copy, redrawn as it changes. Type check and build only, not run in VS Code; needs EDGEmat 0.3.4, no game (docs/testing.md, M2-1 to M2-8). EDGEweb by script, 2026-11-30: M2-1 to M2-8 as expected by the notes and the picked thing; two looks not checked by eye (the other copies staying flat in M2-3 and M2-4)"
     },
     {
      "name": "Sector overlaps O2 (a layer draws only what matched, Full)",
@@ -1615,7 +1615,7 @@ window.EDGE_STATUS = {
      "name": "A modder's report: copies, metres, proxies (the sector tree and view)",
      "steps": 9,
      "status": "partly run",
-     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): R1, R2, R3, R5, R6 and R9 as expected. Left: R4's paler copies and R7's Streamed look (the owner's), R8's count of 5 more not checked. Found: the 3D search selected every thing of a cooked node for a mesh name inside it; fixed 2026-11-30 (32b6410), retest RC14-S1 not run (docs/testing.md, A modder's report)"
+     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): R1, R2, R3, R5, R6 and R9 as expected. Left: R4's paler copies and R7's Streamed look (the owner's), R8's count of 5 more not checked. Found: the 3D search selected every thing of a cooked node for a mesh name inside it; fixed 2026-11-30 (32b6410), retest RC14-S1 not run (docs/testing.md, A modder's report) The search retest RC14-S1 as expected (EDGEweb, 2026-11-30)."
     },
     {
      "name": "Body deformation graph (Muscles on the base bodies)",
@@ -1645,7 +1645,7 @@ window.EDGE_STATUS = {
      "name": "Sector overlaps O1 (thing-to-thing matching, Why, Area)",
      "steps": 12,
      "status": "partly run",
-     "note": "EDGEweb by script, 2026-11-27 and 28: steps 1 to 11 pass (the modder's example no longer listed; Why, Helpers, Proxies, Nearby, Area by Camera, numbers and handles, a layer still listed staying on); step 12 partly: Coarser levels could not be turned off while loading (26 min), fixed 2026-11-29, retest O1-R1 not run (docs/testing.md) O1-R1 as expected (EDGEweb, 2026-11-29: a click stops the coarser load) but for the button's label, changed 2026-11-30, not run; Coarser levels to the end not run"
+     "note": "EDGEweb by script, 2026-11-27 and 28: steps 1 to 11 pass (the modder's example no longer listed; Why, Helpers, Proxies, Nearby, Area by Camera, numbers and handles, a layer still listed staying on); step 12 partly: Coarser levels could not be turned off while loading (26 min), fixed 2026-11-29, retest O1-R1 not run (docs/testing.md) O1-R1 as expected (EDGEweb, 2026-11-29: a click stops the coarser load) but for the button's label, changed 2026-11-30, not run; Coarser levels to the end not run The Coarser levels label as expected (EDGEweb, 2026-11-30)."
     },
     {
      "name": "The tree in its own tab (To Tab, the Sector view)",
@@ -2060,7 +2060,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC16",
-     "what": "Run the hand test Sector materials M2, M2-1 to M2-8 (docs/testing.md), or let EDGEweb run it by script: EDGEmat's Desk edits in the sector view",
+     "what": "Sector materials M2 (docs/testing.md): M2-1 to M2-8 ran as expected by script (EDGEweb, 2026-11-30). Left for you: two looks, that the mesh's other copies keep their flat colour while one is picked (M2-3, M2-4)",
      "since": "2026-11-30"
     },
     {
@@ -2077,7 +2077,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-30 (#35's draft design page written for the owner; #40 and #41 answered and noted as timeline stages TL9 and TL8, not agreed; RC17 added; sector materials M2 built, not run)"
+   "checkedBy": "REDcode session, 2026-12-01 (EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label; #35's draft page for the owner; #40 and #41 answered)"
   },
   {
    "name": "REDbridge",
