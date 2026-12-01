@@ -991,10 +991,10 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.83.3",
+    "version": "0.83.4",
     "needs": [
      "SC1, the Scene spike: its in-game test (docs/world.md, 'SC1 test', 17 steps), moved after 0.75.0 at the owner's word",
-     "Saves and loading (#57, 57b): the retest of the title screen's load, REDnode 0.83.3 (docs/game-tests.md, '57b: the title screen's load (0.83.3)', 3 steps)",
+     "Saves and loading (#57, 57b): the retest of loads outside a game, REDnode 0.83.4 (docs/game-tests.md, '57b: loads outside a game through the main menu (0.83.3, 0.83.4)', 4 steps)",
      "The Console's Running line, REDnode 0.83.1 (docs/testing.md, 'The Console's Running line (0.83.1)', 3 steps)"
     ]
    },
@@ -1002,11 +1002,11 @@ window.EDGE_STATUS = {
     {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "not run", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running"},
     {"name": "Mod Editor: ME2 API Docs, pack 0.2.1", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"},
     {
-     "name": "Saves and loading (#57, 57b), REDnode 0.83.0, retest on 0.83.3",
+     "name": "Saves and loading (#57, 57b), REDnode 0.83.0, retest on 0.83.4",
      "steps": 7,
      "status": "failed",
      "ranBy": "owner",
-     "note": "docs/game-tests.md, '57b test: first run' (2026-12-01, Windows laptop; steps 6 and 7 by the laptop's own Claude Code session). Every load completed, but at step 4 a load at the title screen reached with Exit to Main Menu showed an undrawn loading screen and the player ended the game. REDnode 0.83.3 loads at the title screen as its Load menu does (loading screen prepared first); its 3-step retest is not run (mock game passed, 24 checks)"
+     "note": "docs/game-tests.md, '57b test: first run' (2026-12-01, Windows laptop; steps 6 and 7 by the laptop's own Claude Code session). Every load completed, but at step 4 a load at the title screen reached with Exit to Main Menu showed an undrawn loading screen and the player ended the game. 0.83.3's retest failed too (loaded from the opening press-Space screen, before the main menu exists). REDnode 0.83.4 loads outside a game only through the main menu's own controller, kept by the plugin, and refuses on the opening screen; its 4-step retest is not run (mock game passed, 25 checks)"
     },
     {
      "name": "Places by name (#63), REDnode 0.82.0 to 0.83.2",
@@ -1443,7 +1443,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (the laptop run: ME2 and #63 passed, 57b's title screen load fixed in 0.83.3, retest pending)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (57b: 0.83.3's retest failed on the opening screen; 0.83.4 built, retest pending)"
   },
   {
    "name": "REDcode",
