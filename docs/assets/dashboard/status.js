@@ -1428,7 +1428,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 17,
+   "ownerSeq": 18,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
@@ -2065,12 +2065,17 @@ window.EDGE_STATUS = {
      "ref": "RC17",
      "what": "Look at the sneakers on the white look with EDGEmat's shading: they draw grey-white with dark blocky patches on the sides. Say whether that is how the white look should be; if not, it goes to EDGEmat, whose renderer draws it. Steps: docs/testing.md, A mesh on a given look (#38), step M6 (Run REDcode with Opens Test and EDGEmat, Open a Mesh on a Look, white)",
      "since": "2026-11-29"
+    },
+    {
+     "ref": "RC18",
+     "what": "Read the draft design page Other tools in the sector view (REDcode #35, docs/design/sector-plugins.md, https://edgemodders.github.io/REDcode/design/sector-plugins.html) and answer its five decisions: depth, undo, order, when, and the overlay kinds in the drawing package",
+     "since": "2026-11-30"
     }
    ],
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-11-30 (the white look's patches added as an owner item; EDGEweb's nightly run of 2026-11-29 recorded in full; sector materials M2 built, not run)"
+   "checkedBy": "REDcode session, 2026-11-30 (#35's draft design page written for the owner; #40 and #41 answered and noted as timeline stages TL9 and TL8, not agreed; RC17 added; sector materials M2 built, not run)"
   },
   {
    "name": "REDbridge",
