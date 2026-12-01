@@ -80,7 +80,7 @@ Click a file and REDcode opens it in the right place:
 
 | File | Opens in |
 |---|---|
-| Game files: `.ent`, `.app`, `.mesh`, `.inkatlas`, materials, animations, scenes and the other CR2W types | The [CR2W editor](editing.html). A `.mesh` opens on its [3D view](viewers.html#meshes-in-3d), an `.anims` file on its [Animations view](viewers.html#animations), a `.streamingsector` on [its 3D view](sectors.html) |
+| Game files: `.ent`, `.app`, `.mesh`, `.inkatlas`, materials, animations, scenes and the other CR2W types | The [CR2W editor](editing.html). A `.mesh` opens on its [3D view](viewers.html#meshes-in-3d), an `.anims` file on its [Animations view](animations.html#the-animation-view), a `.streamingsector` on [its 3D view](sectors.html) |
 | Textures: `.xbm`, `.dds`, `.tga`, and in the Project view PNG, JPG, BMP and TIFF too | The [texture viewer](viewers.html#textures) |
 | Sounds: `.wem`, `.opus` | The [audio player](viewers.html#sounds) |
 | `.glb` and `.gltf` | The [3D mesh viewer](viewers.html#meshes-in-3d) |
@@ -113,7 +113,7 @@ Hover over a file or folder and more buttons appear on the right of its row: **E
 | New File... | On a folder, a root or the project: makes a new file there. See [New File](#new-file) |
 | Export to Raw, Import from Raw | Convert between game formats and editable ones. Shown only on files and folders that can be converted. See [Export and import](export-import.html) |
 | Edit in Blender | On a `.glb`, `.gltf` or `.mesh`: opens the model in Blender, and imports it back each time you save there. See [Edit in Blender](export-import.html#edit-in-blender) |
-| Add a Clip from GLB | On a `.glb` with an animation on the game's rig: makes it a clip in a set of its own. See [Making a clip](viewers.html#making-a-clip) |
+| Add a Clip from GLB | On a `.glb` with an animation on the game's rig: makes it a clip in a set of its own. See [Making a clip](animations.html#making-a-clip) |
 | Add to Library... | On a file under Archive: saves it, with the files it needs, as one item in the [EDGE Library](../library.html), the store the EDGE tools share. See [The EDGE Library](other-tools.html#the-edge-library) |
 | Open as JSON | Opens the game file as WolvenKit JSON text. See [Editing as JSON](editing.html#editing-as-json) |
 | Open in CR2W Editor | On a texture: opens it in the CR2W editor, with its image above the property grid |
@@ -154,7 +154,7 @@ These files were made, opened and packed in REDcode's tests. Whether the game ta
 |---|---|
 | Nothing | **New File...** on a folder. See [New File](#new-file) |
 | The game | **Add to Project** in [Game Assets](game-assets.html#add-to-project), in Search game files, in the editor's header on a game file you are looking at, or **Add Mesh to Project** in a [sector's 3D view](sectors.html#picking-a-thing-and-its-materials). The file lands under Archive at its game path. If the project has it already, REDcode asks before it replaces it |
-| Words, or a GLB from Blender | A new animation clip, with the **Make** panel in the animation view. See [Making a clip](viewers.html#making-a-clip) |
+| Words, or a GLB from Blender | A new animation clip, with the **Make** panel in the animation view. See [Making a clip](animations.html#making-a-clip) |
 | The EDGE Library | **Add to Project** in the [Library view](other-tools.html#the-edge-library) |
 | The game's texts | **Add to Project Onscreens** in the [LocKeys view](game-assets.html#the-lockeys-view) |
 | A mod you have installed in EDGEdeck | EDGEdeck's **Add to Project**. See [EDGEdeck and REDcode](../edgedeck/redcode.html) |
