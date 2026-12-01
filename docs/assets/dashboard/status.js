@@ -152,7 +152,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-31",
-   "updated": "2026-11-27"
+   "updated": "2026-12-01"
   },
   {
    "repo": "EDGEkit",
@@ -346,7 +346,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-26",
-   "updated": "2026-11-28"
+   "updated": "2026-12-01"
   },
   {
    "repo": "REDbridge",
@@ -354,7 +354,7 @@ window.EDGE_STATUS = {
    "title": "window.*: log a failed per-monitor-v2 DPI call, and set it per thread around each call's reads",
    "labels": [],
    "created": "2026-11-29",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "repo": "REDcode",
@@ -364,7 +364,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "repo": "REDcode",
@@ -414,7 +414,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-30",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "repo": "REDcode",
@@ -424,7 +424,17 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-30",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
+  },
+  {
+   "repo": "REDcode",
+   "number": 42,
+   "title": "3D view: glass and glow on a rendered material (opacity, emissive; #31's later rows)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01"
   },
   {
    "repo": "REDnode",
@@ -444,7 +454,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-16",
-   "updated": "2026-11-18"
+   "updated": "2026-12-01"
   },
   {
    "repo": "REDnode",
@@ -504,7 +514,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-11-26"
+   "updated": "2026-12-01"
   },
   {
    "repo": "REDnode",
@@ -727,8 +737,8 @@ window.EDGE_STATUS = {
    "version": "0.82.0",
    "lastTag": "v0.81.0",
    "lastTagDate": "2026-11-30",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 9,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 11,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1443,8 +1453,8 @@ window.EDGE_STATUS = {
    "version": "0.10.17",
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 86,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 89,
    "sessions": [
     "REDcode"
    ],
@@ -2633,8 +2643,8 @@ window.EDGE_STATUS = {
    "version": "0.14.0",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 14,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 15,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3111,8 +3121,8 @@ window.EDGE_STATUS = {
    "version": "0.3.0",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 24,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 27,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3313,8 +3323,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 22,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 25,
    "sessions": [
     "EDGEmat"
    ],
@@ -4141,8 +4151,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 12,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 13,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4362,8 +4372,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 20,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 22,
    "sessions": [
     "EDGEfab"
    ],
@@ -4607,7 +4617,7 @@ window.EDGE_STATUS = {
    "version": "0.0.36",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-30",
+   "lastCommit": "2026-12-01",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -4959,7 +4969,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-30",
+   "lastCommit": "2026-12-01",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -5173,7 +5183,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-30",
+   "lastCommit": "2026-12-01",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -5835,8 +5845,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 716,
+   "lastCommit": "2026-12-01",
+   "commitsSinceTag": 731,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
