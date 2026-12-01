@@ -3091,7 +3091,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEwave",
    "code": "EW",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
@@ -3187,10 +3187,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "A3 Into the game",
-     "steps": 12,
-     "status": "passed",
+     "steps": 13,
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-06"
+     "note": "2026-11-06: steps 1 to 12 passed. Step 13 added 2026-11-30 (packages that share a name show their id first, built on main ee45067): editor only, to run"
     },
     {
      "name": "V1 Voice tools",
@@ -3278,12 +3278,17 @@ window.EDGE_STATUS = {
      "ref": "EW6",
      "what": "Say whether to delete four voice clones on your ElevenLabs account named after game lines (aaron_mccarlson, v_arroyo, jacob q302, aaron_waines mq306), seen by EDGEweb 2026-11-30 and made before the 2026-11-21 decision, when only the Panam clones were deleted. EDGEwave: ElevenLabs Voices Made by EDGEwave lists them with Delete",
      "since": "2026-11-30"
+    },
+    {
+     "ref": "EW7",
+     "what": "Say whether option A reads well for your A3 step 10 finding (two REDnode packages that read the same in Add to Project's package list). EDGEweb chose A in your place on 2026-11-30: rows that share a name show the id first (\"my-sounds · MyMod\"), unique names unchanged; built on main ee45067, A3 hand test step 13. Or B, every row shows the id first (one setting), or C, ask a name for each new package",
+     "since": "2026-11-30"
     }
    ],
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-11-30 (#13 step 7's parts that send nothing as expected by script; the smoke, reload and packaged tests run VS Code portable, f800b17, so they no longer take the vscode: link handler; the smoke test passed on f800b17 the same night, EDGEweb's run, the link handlers unchanged)"
+   "checkedBy": "EDGEwave session, 2026-11-30 (the REDnode package list's option A built, ee45067, A3 step 13 to run; earlier: #13 step 7's parts that send nothing as expected by script; the smoke test passed on f800b17 with VS Code portable, the link handlers unchanged)"
   },
   {
    "name": "EDGEmat",
