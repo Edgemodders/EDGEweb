@@ -998,7 +998,7 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
-    {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "not run", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running"},
+    {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "partly run", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running. Step 1 passed in game 2026-12-01 on the laptop; steps 2 (Clear while running) and 3 (Stop) not run"},
     {"name": "Mod Editor: ME2 API Docs, pack 0.2.1", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"},
     {
      "name": "Saves and loading (#57, 57b), REDnode 0.83.0 to 0.83.4",
