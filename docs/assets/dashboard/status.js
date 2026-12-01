@@ -985,20 +985,20 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help passed in game 2026-12-01 in pack 0.3.0; ME4 polish planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help passed in game 2026-12-01; Mod Editor 0.3.0 released 2026-12-01 with REDnode 0.84.0; ME4 polish planned)",
       "status": "in progress"
      },
      {
       "id": "SM1-SM2",
-      "title": "Save Manager for REDnode app pack (Nexus 39757): the game's saves like files in File Explorer, in virtual folders; SM1 passed in game 2026-12-01 with pack 0.1.2 (all 11 steps); SM2, the release with REDnode 0.84.0 and Mod Editor 0.3.0, prepared",
-      "status": "in progress"
+      "title": "Save Manager for REDnode app pack (Nexus 39757): the game's saves like files in File Explorer, in virtual folders; SM1 passed in game 2026-12-01 (all 11 steps); released as 0.1.2 on 2026-12-01 with REDnode 0.84.0 (run 46712783956)",
+      "status": "done"
      }
     ]
    },
    "nextRelease": {
-    "version": "0.84.0",
+    "version": "0.84.1",
     "needs": [
-     "Nothing in REDnode: every in-game test has passed; prepared on 2026-12-01 with Mod Editor for REDnode 0.3.0 and Save Manager for REDnode 0.1.2 (changelogs, Nexus summaries, README, every pack zip). Waits for the owner (RN14, RN15)"
+     "Nothing built for it yet"
     ]
    },
    "handTests": [
@@ -1336,8 +1336,8 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerActions": [
-    {"ref": "RN14", "what": "Upload three screenshots to Save Manager for REDnode's Nexus page (39757, Images tab) and give Claude their links, or say to release without them: All saves as large icons, a folder in Details sorted by a column, and Save here's name dialog. The description has placeholders for them (packs/save-manager/nexus/README.md)", "since": "2026-12-01"},
-    {"ref": "RN15", "what": "Say go for the release run: REDnode 0.84.0 with Mod Editor for REDnode 0.3.0 and Save Manager for REDnode 0.1.2 (first release, Nexus 39757), GitHub release and Nexus", "since": "2026-12-01"},
+    {"ref": "RN14", "what": "Upload three screenshots to Save Manager for REDnode's Nexus page (39757, Images tab) and give Claude their links, or say to release without them: All saves as large icons, a folder in Details sorted by a column, and Save here's name dialog. The description has placeholders for them (packs/save-manager/nexus/README.md)", "since": "2026-12-01", "done": "2026-12-01", "outcome": "The owner uploaded three screenshots and a video to the page; pulled before the release run"},
+    {"ref": "RN15", "what": "Say go for the release run: REDnode 0.84.0 with Mod Editor for REDnode 0.3.0 and Save Manager for REDnode 0.1.2 (first release, Nexus 39757), GitHub release and Nexus", "since": "2026-12-01", "done": "2026-12-01", "outcome": "Released 2026-12-01 (run 46712783956): REDnode 0.84.0, Mod Editor 0.3.0, Save Manager 0.1.2 (its first file; the owner publishes the page)"},
     {
      "ref": "RN1",
      "what": "Agree the order after the WL build (Console resizing, N2 and others are asked for, not built)",
@@ -1450,7 +1450,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (SM1 passed; release of 0.84.0 with Mod Editor 0.3.0 and Save Manager 0.1.2 prepared, waiting for RN14 and RN15)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (REDnode 0.84.0 released with Mod Editor 0.3.0 and Save Manager 0.1.2; the wiki brought to 0.84.0)"
   },
   {
    "name": "REDcode",
