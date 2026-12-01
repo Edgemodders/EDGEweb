@@ -985,19 +985,25 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help built in pack 0.3.0 on 2026-12-01, test pending; ME4 polish planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help passed in game 2026-12-01 in pack 0.3.0; ME4 polish planned)",
       "status": "in progress"
+     },
+     {
+      "id": "SM1-SM2",
+      "title": "Save Manager for REDnode app pack (Nexus 39757): the game's saves like files in File Explorer, in virtual folders; SM1 built in REDnode 0.84.0 with pack 0.1.0 on 2026-12-01, test pending; SM2 the release with Mod Editor 0.3.0",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-    "version": "0.83.4",
+    "version": "0.84.0",
     "needs": [
-     "Mod Editor's ME3 (pack 0.3.0): its in-game test (docs/mod-editor.md, 'ME3 test', 8 steps); the owner chose to build ME3 before this release. REDnode's own tests have all passed"
+     "Save Manager for REDnode (new pack, Nexus 39757) and REDnode 0.84.0's game.save and game.deleteSave: the SM1 in-game test (docs/save-manager.md, 'SM1 test', 11 steps); the owner put the pack before this release, with Mod Editor 0.3.0 (its ME3 passed)"
     ]
    },
    "handTests": [
-    {"name": "Mod Editor: ME3 completion and hover help, pack 0.3.0", "steps": 8, "status": "not run", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME3 test'. Plain Node passed (23 checks) and the mock game passed on the dev and packaged host (11 checks each), 2026-12-01, by Claude. Needs the pack's two apps 0.3.0 in the game (sent to the laptop; copied into the dev PC's game); no REDnode change"},
+    {"name": "Save Manager: SM1, REDnode 0.84.0, pack 0.1.0", "steps": 11, "status": "not run", "ranBy": "owner", "note": "docs/save-manager.md, 'SM1 test' (make a throwaway manual save first: step 8 deletes it). Mock game passed on the dev and packaged host (2026-12-01, by Claude: 34 checks of saving and deleting, 23 of the page). Sent to the laptop as REDnode-0.84.0-update.zip"},
+    {"name": "Mod Editor: ME3 completion and hover help, pack 0.3.0", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME3 test'. Plain Node passed (23 checks) and the mock game passed on the dev and packaged host (11 checks each), 2026-12-01, by Claude. Passed in game 2026-12-01 on the laptop, all 8 steps"},
     {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "passed", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running. Passed in game 2026-12-01 on the laptop, all 3 steps"},
     {"name": "Mod Editor: ME2 API Docs, pack 0.2.1", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"},
     {
@@ -1442,7 +1448,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (ME3 built in Mod Editor 0.3.0, test pending; the release waits for it)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (ME3 passed; Save Manager SM1 built in REDnode 0.84.0, test pending; the release waits for it)"
   },
   {
    "name": "REDcode",
