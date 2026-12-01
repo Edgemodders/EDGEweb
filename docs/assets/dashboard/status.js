@@ -162,7 +162,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "EDGEkit",
@@ -394,7 +394,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-28",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDcode",
@@ -404,7 +404,27 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-29",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
+  },
+  {
+   "repo": "REDcode",
+   "number": 40,
+   "title": "A first-person camera layer for V's clips (where V looks), for EDGEmobile's phone clip",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "repo": "REDcode",
+   "number": 41,
+   "title": "A prop track on the timeline: equip an item into a slot (such as WeaponRight) and take it away, as the game's WorkspotItem events",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-11-30",
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDnode",
@@ -434,7 +454,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-16",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDnode",
@@ -444,7 +464,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-17",
-   "updated": "2026-11-23"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDnode",
@@ -454,7 +474,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-18",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "repo": "REDnode",
@@ -500,26 +520,6 @@ window.EDGE_STATUS = {
    "repo": "REDnode",
    "number": 63,
    "title": "A NodeRef from a string, and a place's position by its name (teleport to a node)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-29",
-   "updated": "2026-11-29"
-  },
-  {
-   "repo": "REDnode",
-   "number": 64,
-   "title": "Window places for a package: where each open window is on screen (EDGEweb's Screenshot Dossier)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-29",
-   "updated": "2026-11-30"
-  },
-  {
-   "repo": "REDnode",
-   "number": 65,
-   "title": "Windows hidden by solo mode should come back above the solo package when it ends",
    "labels": [
     "request"
    ],
@@ -725,10 +725,10 @@ window.EDGE_STATUS = {
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
    "version": "0.82.0",
-   "lastTag": "v0.75.0",
-   "lastTagDate": "2026-11-26",
+   "lastTag": "v0.81.0",
+   "lastTagDate": "2026-11-30",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 58,
+   "commitsSinceTag": 9,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1436,7 +1436,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 84,
+   "commitsSinceTag": 86,
    "sessions": [
     "REDcode"
    ],
@@ -2080,10 +2080,10 @@ window.EDGE_STATUS = {
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
    "version": "0.22.0",
-   "lastTag": "v0.21.0",
-   "lastTagDate": "2026-11-29",
+   "lastTag": "v0.22.0",
+   "lastTagDate": "2026-11-30",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 11,
+   "commitsSinceTag": 1,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -4310,7 +4310,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 19,
+   "commitsSinceTag": 20,
    "sessions": [
     "EDGEfab"
    ],
@@ -5778,7 +5778,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-11-30",
-   "commitsSinceTag": 684,
+   "commitsSinceTag": 716,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
