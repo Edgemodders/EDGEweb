@@ -3453,6 +3453,13 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-01 (7953399, dist\\edgemat-main-7953399.vsix) from EDGEweb's run: masks a mask set keeps small, which WolvenKit's export enlarges in blocks, are enlarged smoothly (the white sneakers' stair-stepped patches, REDcode's RC17); Remove on the Desk asks about a setup's unsaved edits and closes its tab. The smoke test checks the masks. For 0.3.5"
     },
     {
+     "name": "Bumps in the 3D view",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "",
+     "note": "Built 2026-12-01 (b43ec86, dist\\edgemat-main-b43ec86.vsix): View in 3D sends normal maps (layered: each layer's surface normal at its Bumps preset over the global normal; textured: its own), green turned up for REDcode's three.js view. On the normal check's jeans the blue rows' dots come out raised, as in the game; shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
+    },
+    {
      "name": "Shared keys",
      "steps": 7,
      "status": "passed",
@@ -3588,9 +3595,9 @@ window.EDGE_STATUS = {
    "risks": [
     "Reshape's game materials passed in the game, but the band bends a little out of shape on the new crown (EDGEmat's fit); Tripo on the new dark background is untested",
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
-    "The 3D view's shine (roughness, metal) is built but not yet judged against the game; glass still shows REDcode's swatch, and bumps are not drawn"
+    "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-01 (EDGEweb's nightly run of 2026-11-30 recorded: shine partly run, the owner's judgment EM9; smooth mask edges built from it, hand test open; Remove asks about unsaved setups; glass and glow asked as REDcode #42; waiting on REDcode's release of openMesh; next: bumps in View in 3D)"
+   "checkedBy": "EDGEmat session, 2026-12-01 (bumps in View in 3D built, hand test open; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
