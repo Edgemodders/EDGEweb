@@ -1799,7 +1799,7 @@ window.EDGE_STATUS = {
      "name": "Clips for V (AT4)",
      "steps": 11,
      "status": "partly run",
-     "note": "The owner, 2026-12-01 (REDnode 0.83.0): steps 1 to 8 and 10 pass; step 9 has an issue: V plays the wave, but seen from EDGEbuilder's free camera the body is contorted or twisted (cause not found yet). Optional steps 6, 7 and 11 not reported (docs/testing.md, Clips for V)"
+     "note": "The owner, 2026-12-01 (REDnode 0.83.0): steps 1 to 8 and 10 pass; step 9 failed: V's clips played twisted, then with arms and a leg gone. Found and fixed the same day (V's clips were written with WolvenKit's SIMD encoder, which garbles rotations; now compressed, checked by check-v.mjs's round trip). Retests V-R1 to V-R3 not run (docs/testing.md, Clips for V)"
     },
     {
      "name": "Animation Tools pack (AT3)",
@@ -2100,7 +2100,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
+   "checkedBy": "REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",
