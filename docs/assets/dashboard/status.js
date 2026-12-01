@@ -2081,7 +2081,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC17",
-     "what": "Look at the sneakers on the white look with EDGEmat's shading: they draw grey-white with dark blocky patches on the sides. Say whether that is how the white look should be; if not, it goes to EDGEmat, whose renderer draws it. Steps: docs/testing.md, A mesh on a given look (#38), step M6 (Run REDcode with Opens Test and EDGEmat, Open a Mesh on a Look, white)",
+     "what": "Look at the sneakers on the white look with EDGEmat's shading and say whether the dark patches on the sides belong there. Their blocky edges were EDGEmat's and are fixed on its main (7953399, small masks now enlarged smoothly; not retested), so only the patches themselves are the question; if they are wrong it goes to EDGEmat, whose renderer draws them. Steps: docs/testing.md, A mesh on a given look (#38), step M6",
      "since": "2026-11-29"
     },
     {
@@ -2093,7 +2093,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-01 (EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label; #35's draft page for the owner; #40 and #41 answered)"
+   "checkedBy": "REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",
