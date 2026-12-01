@@ -18,11 +18,11 @@ window.EDGE_STATUS = {
   ]
  },
  "shots": {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
   "taken": 270,
-  "missing": 60,
-  "game": 33,
+  "missing": 63,
+  "game": 36,
   "editor": 27,
   "byTool": [
    {
@@ -32,7 +32,7 @@ window.EDGE_STATUS = {
    },
    {
     "tool": "REDnode",
-    "game": 9,
+    "game": 12,
     "editor": 1
    },
    {
@@ -989,7 +989,13 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
-    {"name": "Saves and loading (#57, 57b), REDnode 0.83.0", "steps": 7, "status": "not run", "ranBy": "owner", "note": "docs/game-tests.md, '57b test' (Claude drives steps 6 and 7 through MCP). Mock game passed (2026-11-30, by Claude, 24 checks on the dev and packaged host). Needs REDnode 0.83.0 deployed by Claude with the owner's OK; one session with the #63 test; goes with the next release"},
+    {
+     "name": "Saves and loading (#57, 57b), REDnode 0.83.0",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/game-tests.md, '57b test' (Claude drives steps 6 and 7 through MCP). Mock game passed (2026-11-30, by Claude, 24 checks on the dev and packaged host). Needs REDnode 0.83.0 deployed by Claude with the owner's OK; one session with the #63 test; goes with the next release"
+    },
     {
      "name": "Places by name (#63), REDnode 0.82.0",
      "steps": 7,
