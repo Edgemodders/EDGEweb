@@ -3500,6 +3500,11 @@ window.EDGE_STATUS = {
      "who": "REDcode",
      "what": "Release openMesh (built on REDcode main 178ca04, 2026-11-28): EDGEmat's View in 3D uses it already, so the look clicked opens; older REDcodes keep the status-bar hint",
      "ref": "REDcode #38"
+    },
+    {
+     "who": "REDcode",
+     "what": "Glass and glow in the 3D view: optional opacity, emissive and emissiveIntensity on a rendered material (filed 2026-11-30, #31's later rows); EDGEmat's next 3D view step after shine",
+     "ref": "REDcode #42"
     }
    ],
    "ownerActions": [
@@ -3549,7 +3554,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine (roughness, metal) is built but not yet judged against the game; glass still shows REDcode's swatch, and bumps are not drawn"
    ],
-   "checkedBy": "EDGEmat session, 2026-11-30 (shine in View in 3D built, hand test open, the owner's judgment EM9; EDGEweb's nightly run of 2026-11-29 recorded; input on REDcode #35; waiting on REDcode's release of openMesh; next: glass and glow drawn by REDcode, then bumps)"
+   "checkedBy": "EDGEmat session, 2026-11-30 (shine in View in 3D built, hand test open, the owner's judgment EM9; glass and glow asked as REDcode #42; EDGEweb's nightly run of 2026-11-29 recorded; input on REDcode #35; waiting on REDcode's release of openMesh; next: glass and glow drawn by REDcode, then bumps)"
   },
   {
    "name": "EDGEquest",
