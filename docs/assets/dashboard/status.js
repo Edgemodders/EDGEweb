@@ -5477,7 +5477,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD10",
-     "what": "Review the mod reviews design and prototype and answer its six open questions (docs/design.md, \"Mod reviews\"; docs/prototype.md, \"Mod reviews\")",
+     "what": "Agree the rest of the mod reviews design (the Proposed details in docs/design.md, \"Mod reviews\"), so building can start with RV1. The six open questions were answered on 2026-12-01, all as proposed",
      "since": "2026-11-29"
     },
     {
