@@ -730,7 +730,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDnode",
    "code": "RN",
-   "ownerSeq": 13,
+   "ownerSeq": 15,
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
@@ -990,19 +990,19 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SM1-SM2",
-      "title": "Save Manager for REDnode app pack (Nexus 39757): the game's saves like files in File Explorer, in virtual folders; SM1 built in REDnode 0.84.0 with pack 0.1.0 on 2026-12-01, test pending; SM2 the release with Mod Editor 0.3.0",
-      "status": "built, tests pending"
+      "title": "Save Manager for REDnode app pack (Nexus 39757): the game's saves like files in File Explorer, in virtual folders; SM1 passed in game 2026-12-01 with pack 0.1.2 (all 11 steps); SM2, the release with REDnode 0.84.0 and Mod Editor 0.3.0, prepared",
+      "status": "in progress"
      }
     ]
    },
    "nextRelease": {
     "version": "0.84.0",
     "needs": [
-     "Save Manager for REDnode (new pack, Nexus 39757) and REDnode 0.84.0's game.save and game.deleteSave: the SM1 in-game test (docs/save-manager.md, 'SM1 test', 11 steps); the owner put the pack before this release, with Mod Editor 0.3.0 (its ME3 passed)"
+     "Nothing in REDnode: every in-game test has passed; prepared on 2026-12-01 with Mod Editor for REDnode 0.3.0 and Save Manager for REDnode 0.1.2 (changelogs, Nexus summaries, README, every pack zip). Waits for the owner (RN14, RN15)"
     ]
    },
    "handTests": [
-    {"name": "Save Manager: SM1, REDnode 0.84.0, pack 0.1.0", "steps": 11, "status": "not run", "ranBy": "owner", "note": "docs/save-manager.md, 'SM1 test' (make a throwaway manual save first: step 8 deletes it). Mock game passed on the dev and packaged host (2026-12-01, by Claude: 34 checks of saving and deleting, 23 of the page). Sent to the laptop as REDnode-0.84.0-update.zip"},
+    {"name": "Save Manager: SM1, REDnode 0.84.0, pack 0.1.2", "steps": 11, "status": "passed", "ranBy": "owner", "note": "docs/save-manager.md, 'SM1 test' (make a throwaway manual save first: step 8 deletes it). Mock game passed on the dev and packaged host (2026-12-01, by Claude: 34 checks of saving and deleting, 23 of the page). Passed in game 2026-12-01 on the dev PC, all 11 steps, with 0.1.1 (dragging with pointer events) and 0.1.2 (the library picker) built during the run"},
     {"name": "Mod Editor: ME3 completion and hover help, pack 0.3.0", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME3 test'. Plain Node passed (23 checks) and the mock game passed on the dev and packaged host (11 checks each), 2026-12-01, by Claude. Passed in game 2026-12-01 on the laptop, all 8 steps"},
     {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "passed", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running. Passed in game 2026-12-01 on the laptop, all 3 steps"},
     {"name": "Mod Editor: ME2 API Docs, pack 0.2.1", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"},
@@ -1336,6 +1336,8 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerActions": [
+    {"ref": "RN14", "what": "Upload three screenshots to Save Manager for REDnode's Nexus page (39757, Images tab) and give Claude their links, or say to release without them: All saves as large icons, a folder in Details sorted by a column, and Save here's name dialog. The description has placeholders for them (packs/save-manager/nexus/README.md)", "since": "2026-12-01"},
+    {"ref": "RN15", "what": "Say go for the release run: REDnode 0.84.0 with Mod Editor for REDnode 0.3.0 and Save Manager for REDnode 0.1.2 (first release, Nexus 39757), GitHub release and Nexus", "since": "2026-12-01"},
     {
      "ref": "RN1",
      "what": "Agree the order after the WL build (Console resizing, N2 and others are asked for, not built)",
@@ -1448,7 +1450,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (ME3 passed; Save Manager SM1 built in REDnode 0.84.0, test pending; the release waits for it)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (SM1 passed; release of 0.84.0 with Mod Editor 0.3.0 and Save Manager 0.1.2 prepared, waiting for RN14 and RN15)"
   },
   {
    "name": "REDcode",
