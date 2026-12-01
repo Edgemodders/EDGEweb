@@ -925,7 +925,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#57",
-      "title": "Tests run by an assistant, for REDcode: load a save, a consent per test session, input to the game (docs/game-tests.md); step 1 (57b: game.saves, game.load, MCP game_saves and game_load, the saves permission) passed in game 2026-12-01 on REDnode 0.83.4; steps 2 and 3 proposed, waiting for the owner's word",
+      "title": "Tests run by an assistant, for REDcode: load a save, a consent per test session, input to the game (docs/game-tests.md); step 1 (57b: game.saves, game.load, MCP game_saves and game_load, the saves permission) passed in game 2026-12-01 on REDnode 0.83.4; the owner said yes to steps 2 and 3 on 2026-12-01; step 2's spike ran with Claude Code the same day (a stateless server's tool list is read once, and a changed ask flag counts only from the next turn), so step 2 is recommended as one test_call tool checked by REDnode",
       "status": "in progress"
      },
      {
@@ -1332,7 +1332,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "owner",
-     "what": "Agree #57 step 2's shape (a test session the player starts in the game, for one assistant, at most 60 minutes) and step 3's route (input through the plugin)",
+     "what": "Agree #57 step 2's shape after its spike: one always-listed test_call tool without the ask flag, refused unless the player allowed a test session in the game (docs/game-tests.md, 'Step 2 spike: results')",
      "ref": "REDnode #57, docs/game-tests.md"
     }
    ],
@@ -1451,7 +1451,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (Edit in a title bar built in REDnode 0.85.0 with Mod Editor 0.3.1, deployed to the dev PC, its test not run)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (#57 step 2 spike with headless Claude Code; step 2 recommended as one test_call tool)"
   },
   {
    "name": "REDcode",
