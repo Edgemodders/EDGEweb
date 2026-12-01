@@ -3213,7 +3213,7 @@ window.EDGE_STATUS = {
      "steps": 13,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-06: steps 1 to 12 passed. Step 13 added 2026-11-30 (packages that share a name show their id first, built on main ee45067): editor only, to run"
+     "note": "2026-11-06: steps 1 to 12 passed. Step 13 added 2026-11-30 (packages that share a name show their id first, built on main ee45067): its mechanical part as expected by script 2026-12-01 (EDGEweb, a911348); whether A reads well is the owner's (EW7)"
     },
     {
      "name": "V1 Voice tools",
