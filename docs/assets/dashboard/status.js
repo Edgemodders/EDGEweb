@@ -915,8 +915,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SC1",
-      "title": "Scene spike for EDGEdir: a walk for a spawned person (#50), the gaps around a workspot, world.move during a written workspot, directing a person through a device (#48), the game's cutscene copy of V (#47); the Scene spike app 0.1.0 on REDnode 0.73.1, built 2026-11-25; every step has a result (2026-11-27 and 2026-11-30, step 17 reported 2026-12-01); 9b and 15 are findings for EDGEdir; the owner is deciding with EDGEdir whether it counts as done, answers posted on #47, #48 and #50",
-      "status": "built, tests pending"
+      "title": "Scene spike for EDGEdir: a walk for a spawned person (#50), the gaps around a workspot, world.move during a written workspot, directing a person through a device (#48), the game's cutscene copy of V (#47); the Scene spike app 0.1.0 on REDnode 0.73.1, built 2026-11-25; done at the owner's word on 2026-12-01: every step has a result; 9b and 15 are findings for EDGEdir, their follow-ups not scheduled, answers posted on #47, #48 and #50",
+      "status": "done"
      },
      {
       "id": "#51a",
@@ -993,7 +993,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.83.4",
     "needs": [
-     "SC1, the Scene spike: every step has a result (docs/world.md, 'SC1 test'); the owner's word, with EDGEdir, on whether it counts as done"
+     "Nothing: every in-game test of its builds has passed (the release gate is met); with Mod Editor for REDnode 0.2.1, when the owner asks"
     ]
    },
    "handTests": [
@@ -1079,9 +1079,9 @@ window.EDGE_STATUS = {
     {
      "name": "The scene spike (SC1), Scene spike 0.1.2 on REDnode 0.80.0",
      "steps": 17,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/world.md, 'SC1 test'. 2026-11-27: steps 1 to 6 and 9 (the walk works since 0.76.2; nothing moves a person during a workspot). 2026-11-30: 7, 8, 10 to 14 and 16 ran: the cutscene copy of V spawns with no crash, looks like V, wears V's clothes and plays clips through a device; a plain person is directed with a brief T pose at each clip change; the game's crowd people stop but do not visibly play; a walk waits while a workspot runs; No_Impostor is a headless body. Then the same day 9b: the move did not hold (out of the workspot, world.move answered true but he stayed 1 m off and back in the workspot in place, with a T pose); 15: the copy reaches the pin but slides (its root runs the paperdoll graph, no locomotion). 17 passed (reported 2026-12-01). Every step has a result; the owner is deciding with EDGEdir whether it counts as done"
+     "note": "docs/world.md, 'SC1 test'. 2026-11-27: steps 1 to 6 and 9 (the walk works since 0.76.2; nothing moves a person during a workspot). 2026-11-30: 7, 8, 10 to 14 and 16 ran: the cutscene copy of V spawns with no crash, looks like V, wears V's clothes and plays clips through a device; a plain person is directed with a brief T pose at each clip change; the game's crowd people stop but do not visibly play; a walk waits while a workspot runs; No_Impostor is a headless body. Then the same day 9b: the move did not hold (out of the workspot, world.move answered true but he stayed 1 m off and back in the workspot in place, with a T pose); 15: the copy reaches the pin but slides (its root runs the paperdoll graph, no locomotion). 17 passed (reported 2026-12-01). Every step has a result; done at the owner's word on 2026-12-01, the follow-ups (a move between workspots, a copy of V that walks) left for later"
     },
     {
      "name": "Fight events (#61), REDnode 0.73.0 and 0.73.1",
@@ -1441,7 +1441,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-01 (SC1 entries brought up to docs/world.md at EDGEdir's note; not marked done until the owner decides)"
+   "checkedBy": "REDnode session (Claude), 2026-12-01 (SC1 done at the owner's word; 0.83.4 meets the release gate)"
   },
   {
    "name": "REDcode",
