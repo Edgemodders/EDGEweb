@@ -2862,7 +2862,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Built 2026-11-29 (6fb88d8) at the owner's ask: a close button that turns Edit and solo mode off before the window goes (REDnode closes only the page; the mod runs on), and a message when solo ends while Edit is on, since other packages' windows come back below EDGEbuilder's Edit layer (found with UI Workbench; REDnode #65 asks that they come back above). Checked in REDnode's host: the close button shows and closes the window."
+     "note": "Built 2026-11-29 (6fb88d8) at the owner's ask: a close button that turns Edit and solo mode off before the window goes (REDnode closes only the page; the mod runs on), and a message when solo ends while Edit is on, since other packages' windows come back below EDGEbuilder's Edit layer (found with UI Workbench; REDnode #65 asks that they come back above). Checked in REDnode's host: the close button shows and closes the window. 2026-12-01 (4e7a700), the owner's choice: EDGEbuilder needs REDnode 0.81.0, which fixed #65, and the message is gone; step 3 now expects UI Workbench above EDGEbuilder."
     },
     {
      "name": "Scene id (0.14.1, in game; EDGEbuilder #6 ask 2)",
@@ -3103,7 +3103,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EB2",
-     "what": "G0: finish the look at the baked generated scene in the game (steps 3, 4, 6, 8, and whether a swapped-in bake is used, with 0.14.0's Solid line); the owner asked the team for their archives again on 2026-11-27, and the look goes on without them",
+     "what": "G0: finish the look at the baked generated scene in the game (steps 3, 4, 6, 8, and whether a swapped-in bake is used, with 0.14.0's Solid line); the team's archives came on 2026-12-01, checked (every club-map object's file found) and in the EDGEdeck library, so the look now draws the whole map; deploy with them on",
      "since": "2026-11-23"
     },
     {
@@ -3118,7 +3118,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-11-28"
+   "checkedBy": "EDGEbuilder session, 2026-12-01"
   },
   {
    "name": "EDGEwave",
