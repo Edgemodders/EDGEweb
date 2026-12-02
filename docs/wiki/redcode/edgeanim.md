@@ -22,7 +22,7 @@ Every clip you make is kept. You can play it again later, open it in [REDcode's 
 
 Both put their clips in the same place, the project open in REDcode, so a clip made in one shows in the other.
 
-Get it on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39316), where its page is titled Animation Tools so searches find it, or from REDcode's [releases page](https://github.com/Edgemodders/REDcode/releases) (its releases are named `edgeanim-v<version>`).
+Get it on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40375), where its page is titled Animation Tools so searches find it, or from REDcode's [releases page](https://github.com/Edgemodders/REDcode/releases) (its releases are named `edgeanim-v<version>`).
 
 **Status:** 0.1.0, released on 2026-12-02, for game 2.5. Clips for NPCs passed a full test in the game, and clips for V passed theirs. V plays them in first person only for now.
 
