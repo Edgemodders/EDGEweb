@@ -3159,7 +3159,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-01"
+   "checkedBy": "EDGEbuilder session, 2026-12-02"
   },
   {
    "name": "EDGEwave",
@@ -3602,8 +3602,13 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "Glass and glow in the 3D view: optional opacity, emissive and emissiveIntensity on a rendered material (filed 2026-11-30, #31's later rows); EDGEmat's next 3D view step after shine",
+     "what": "Release glass and glow in the 3D view (opacity, emissive and emissiveIntensity on a rendered material; built on REDcode main 6d030cd, 2026-12-01): EDGEmat sends them next",
      "ref": "REDcode #42"
+    },
+    {
+     "who": "REDcode",
+     "what": "A live material shader from EDGEmat in the 3D view (GLSL, array textures, uniforms; a slider drag redraws; the baked maps as the fallback): step 2 of M5's plan toward the game's look, filed 2026-12-02",
+     "ref": "REDcode #43"
     }
    ],
    "ownerActions": [
@@ -3653,7 +3658,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-02 (EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
+   "checkedBy": "EDGEmat session, 2026-12-02 (M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
