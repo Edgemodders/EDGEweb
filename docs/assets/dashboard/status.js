@@ -5234,6 +5234,11 @@ window.EDGE_STATUS = {
      "what": "REDnode 0.73.1 (#61, fight events) and REDagent 0.4.6 ($2.00 daily limit per mod): released 2026-11-25 (GitHub and Nexus), #61 closed; Chooms! requires REDnode 0.73.1",
      "ref": "https://github.com/Edgemodders/REDnode/issues/61",
      "done": "2026-11-25"
+    },
+    {
+     "who": "REDcode",
+     "what": "V's phone clip for the launch (first person, taking out a phone and looking at it), made by the owner in the REDcode session: REDcode #40 (a first-person camera layer) and #41 (a prop track). How EDGEphone plays it is decided once the clip is ready",
+     "ref": "https://github.com/Edgemodders/REDcode/issues/40"
     }
    ],
    "ownerActions": [
