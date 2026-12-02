@@ -1351,6 +1351,13 @@ window.EDGE_STATUS = {
      "note": "Passed with findings on 2026-12-02 (dev PC, steps 1 to 6): a mod's sector holds one of the game's bended road nodes, and 123 m of a Night City road template shows and bends as laid out. V stands about 0.3 m under the road's surface (the road has no collision yet) and fell through at a sidewalk (cause unverified). Next for roads: collision. docs/maps.md, \"R2 test: results\""
     },
     {
+     "name": "Maps: real streets round the pier, filled automatically (road fill spike F1)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built and deployed 2026-12-02 (hong-kong-roads-4, in place of the test road): 54 runs of real Tsim Sha Tsui streets within 600 m of the pier (5.9 km, 487 pieces) from OpenStreetMap lines, a road template picked by lanes, roadways without sidewalks (Night City's are too wide), junctions as gaps, 2,956 collision boxes. Known before the run: the scene's terrain is not street level (its heights take in roofs), so roads climb and sit in and out of the ground; a street-level ground is next. docs/maps.md, \"F1 test\""
+    },
+    {
      "name": "Maps: the road's collision (road spike R3)",
      "steps": 6,
      "status": "passed",
