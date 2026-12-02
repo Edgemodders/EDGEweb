@@ -3361,7 +3361,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-11-30 (reload test passed, EDGEweb's run and again here; packaged test passed with REDcode 0.10.17 after two test fixes, 773fb7d: a DevTools port of VS Code's own choosing, and REDcode by the installed VS Code's CLI when the downloaded one gets EACCES; smoke test to rerun on 773fb7d. The REDnode package list's option A built, ee45067, A3 step 13 to run; earlier: #13 step 7's parts that send nothing as expected by script; the smoke test passed on f800b17 with VS Code portable, the link handlers unchanged)"
+   "checkedBy": "EDGEwave session, 2026-12-02 (the smoke test passed on f328141, EDGEweb's run, the link handlers unchanged; the reload and packaged tests passed 2026-11-30 after the test fixes in 773fb7d; A3 step 13's mechanical part as expected, whether A reads well is EW7; every other open item waits on the owner)"
   },
   {
    "name": "EDGEmat",
