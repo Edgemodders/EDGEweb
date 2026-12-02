@@ -5239,6 +5239,11 @@ window.EDGE_STATUS = {
      "who": "REDcode",
      "what": "V's phone clip for the launch (first person, taking out a phone and looking at it), made by the owner in the REDcode session: REDcode #40 (a first-person camera layer) and #41 (a prop track). How EDGEphone plays it is decided once the clip is ready",
      "ref": "https://github.com/Edgemodders/REDcode/issues/40"
+    },
+    {
+     "who": "REDnode",
+     "what": "REDnode #67: EDGEphone's screen drawn onto the phone prop's screen face during V's phone clip, so it looks part of the phone; an investigation first (the game's world UI, a material's dynamic texture, or a quad projected in the overlay). Filed 2026-12-02, for the launch",
+     "ref": "https://github.com/Edgemodders/REDnode/issues/67"
     }
    ],
    "ownerActions": [
