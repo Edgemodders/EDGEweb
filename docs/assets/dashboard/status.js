@@ -5217,7 +5217,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB2",
-     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4)",
+     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 46 of 91 in (2026-12-01): every person's portrait and body; Judy, Panam, Jackie and Rogue complete; still to take: the other people's places, Johnny's optional portrait, and the 17 corporation and gang profile pictures",
      "since": "2026-11-21"
     }
    ],
@@ -5227,7 +5227,7 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "checkedBy": "EDGEmobile session, 2026-11-29 (Johnny Silverhand built, 180 offline checks; the C3 test is next)"
+   "checkedBy": "EDGEmobile session, 2026-12-01 (the first 46 dossier pictures committed; the C3 test is next)"
   },
   {
    "name": "EDGEmods",
