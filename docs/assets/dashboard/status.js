@@ -1351,6 +1351,13 @@ window.EDGE_STATUS = {
      "note": "Passed with findings on 2026-12-02 (dev PC, steps 1 to 6): a mod's sector holds one of the game's bended road nodes, and 123 m of a Night City road template shows and bends as laid out. V stands about 0.3 m under the road's surface (the road has no collision yet) and fell through at a sidewalk (cause unverified). Next for roads: collision. docs/maps.md, \"R2 test: results\""
     },
     {
+     "name": "Maps: the road's collision (road spike R3)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built and deployed 2026-12-02 (hong-kong-roads-2, through EDGEdeck): 369 unseen box colliders along the test road's centre line, turned with the curve, one for the roadway and one per sidewalk for every metre, in an entity placed by the road's sector. Unverified: turned boxes, and an unseen solid placed by a sector. docs/maps.md, \"R3 test\""
+    },
+    {
      "name": "Mod Editor: ME1, REDnode 0.80.0",
      "steps": 9,
      "status": "passed",
