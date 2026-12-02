@@ -122,7 +122,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-20",
-   "updated": "2026-11-28"
+   "updated": "2026-12-01"
   },
   {
    "repo": "EDGEbuilder",
@@ -162,7 +162,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-11-30"
+   "updated": "2026-12-02"
   },
   {
    "repo": "EDGEkit",
@@ -527,16 +527,6 @@ window.EDGE_STATUS = {
    "updated": "2026-11-25"
   },
   {
-   "repo": "REDnode",
-   "number": 63,
-   "title": "A NodeRef from a string, and a place's position by its name (teleport to a node)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-29",
-   "updated": "2026-11-30"
-  },
-  {
    "repo": "REDsave",
    "number": 1,
    "title": "Nexus changelogs: a short summary, now required by EDGErepo's Nexus tool",
@@ -735,10 +725,10 @@ window.EDGE_STATUS = {
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
    "version": "0.82.0",
-   "lastTag": "v0.81.0",
-   "lastTagDate": "2026-11-30",
+   "lastTag": "v0.84.0",
+   "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-01",
-   "commitsSinceTag": 11,
+   "commitsSinceTag": 4,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1002,11 +992,41 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
-    {"name": "Edit in a title bar, REDnode 0.85.0, Mod Editor 0.3.1", "steps": 7, "status": "not run", "ranBy": "owner", "note": "docs/mod-editor.md, 'Edit in a title bar: test'. Mock game passed on the dev and packaged host (2026-12-01, by Claude: 16 checks; ME1's 24 as before). Deployed to the dev PC's game on 2026-12-01"},
-    {"name": "Save Manager: SM1, REDnode 0.84.0, pack 0.1.2", "steps": 11, "status": "passed", "ranBy": "owner", "note": "docs/save-manager.md, 'SM1 test' (make a throwaway manual save first: step 8 deletes it). Mock game passed on the dev and packaged host (2026-12-01, by Claude: 34 checks of saving and deleting, 23 of the page). Passed in game 2026-12-01 on the dev PC, all 11 steps, with 0.1.1 (dragging with pointer events) and 0.1.2 (the library picker) built during the run"},
-    {"name": "Mod Editor: ME3 completion and hover help, pack 0.3.0", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME3 test'. Plain Node passed (23 checks) and the mock game passed on the dev and packaged host (11 checks each), 2026-12-01, by Claude. Passed in game 2026-12-01 on the laptop, all 8 steps"},
-    {"name": "The Console's Running line, REDnode 0.83.1", "steps": 3, "status": "passed", "ranBy": "owner", "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running. Passed in game 2026-12-01 on the laptop, all 3 steps"},
-    {"name": "Mod Editor: ME2 API Docs, pack 0.2.1", "steps": 8, "status": "passed", "ranBy": "owner", "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"},
+    {
+     "name": "Edit in a title bar, REDnode 0.85.0, Mod Editor 0.3.1",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/mod-editor.md, 'Edit in a title bar: test'. Mock game passed on the dev and packaged host (2026-12-01, by Claude: 16 checks; ME1's 24 as before). Deployed to the dev PC's game on 2026-12-01"
+    },
+    {
+     "name": "Save Manager: SM1, REDnode 0.84.0, pack 0.1.2",
+     "steps": 11,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "docs/save-manager.md, 'SM1 test' (make a throwaway manual save first: step 8 deletes it). Mock game passed on the dev and packaged host (2026-12-01, by Claude: 34 checks of saving and deleting, 23 of the page). Passed in game 2026-12-01 on the dev PC, all 11 steps, with 0.1.1 (dragging with pointer events) and 0.1.2 (the library picker) built during the run"
+    },
+    {
+     "name": "Mod Editor: ME3 completion and hover help, pack 0.3.0",
+     "steps": 8,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "docs/mod-editor.md, 'ME3 test'. Plain Node passed (23 checks) and the mock game passed on the dev and packaged host (11 checks each), 2026-12-01, by Claude. Passed in game 2026-12-01 on the laptop, all 8 steps"
+    },
+    {
+     "name": "The Console's Running line, REDnode 0.83.1",
+     "steps": 3,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "docs/testing.md, 'The Console's Running line (0.83.1)'. Mock game passed (2026-12-01, by Claude, 3 new checks). Asked for by the owner after #63's step 6 took 15 s with no sign of running. Passed in game 2026-12-01 on the laptop, all 3 steps"
+    },
+    {
+     "name": "Mod Editor: ME2 API Docs, pack 0.2.1",
+     "steps": 8,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "docs/mod-editor.md, 'ME2 test'. Passed 2026-12-01 on the Windows laptop, all 8 steps with F1; step 7 found an enum listed as methods named undefined, fixed in 0.2.1 and retested"
+    },
     {
      "name": "Saves and loading (#57, 57b), REDnode 0.83.0 to 0.83.4",
      "steps": 7,
@@ -1337,8 +1357,20 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerActions": [
-    {"ref": "RN14", "what": "Upload three screenshots to Save Manager for REDnode's Nexus page (39757, Images tab) and give Claude their links, or say to release without them: All saves as large icons, a folder in Details sorted by a column, and Save here's name dialog. The description has placeholders for them (packs/save-manager/nexus/README.md)", "since": "2026-12-01", "done": "2026-12-01", "outcome": "The owner uploaded three screenshots and a video to the page; pulled before the release run"},
-    {"ref": "RN15", "what": "Say go for the release run: REDnode 0.84.0 with Mod Editor for REDnode 0.3.0 and Save Manager for REDnode 0.1.2 (first release, Nexus 39757), GitHub release and Nexus", "since": "2026-12-01", "done": "2026-12-01", "outcome": "Released 2026-12-01 (run 46712783956): REDnode 0.84.0, Mod Editor 0.3.0, Save Manager 0.1.2 (its first file; the owner publishes the page)"},
+    {
+     "ref": "RN14",
+     "what": "Upload three screenshots to Save Manager for REDnode's Nexus page (39757, Images tab) and give Claude their links, or say to release without them: All saves as large icons, a folder in Details sorted by a column, and Save here's name dialog. The description has placeholders for them (packs/save-manager/nexus/README.md)",
+     "since": "2026-12-01",
+     "done": "2026-12-01",
+     "outcome": "The owner uploaded three screenshots and a video to the page; pulled before the release run"
+    },
+    {
+     "ref": "RN15",
+     "what": "Say go for the release run: REDnode 0.84.0 with Mod Editor for REDnode 0.3.0 and Save Manager for REDnode 0.1.2 (first release, Nexus 39757), GitHub release and Nexus",
+     "since": "2026-12-01",
+     "done": "2026-12-01",
+     "outcome": "Released 2026-12-01 (run 46712783956): REDnode 0.84.0, Mod Editor 0.3.0, Save Manager 0.1.2 (its first file; the owner publishes the page)"
+    },
     {
      "ref": "RN1",
      "what": "Agree the order after the WL build (Console resizing, N2 and others are asked for, not built)",
@@ -1464,7 +1496,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
    "lastCommit": "2026-12-01",
-   "commitsSinceTag": 89,
+   "commitsSinceTag": 102,
    "sessions": [
     "REDcode"
    ],
@@ -2654,7 +2686,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-12-01",
-   "commitsSinceTag": 15,
+   "commitsSinceTag": 18,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3132,7 +3164,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-01",
-   "commitsSinceTag": 27,
+   "commitsSinceTag": 28,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3334,7 +3366,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-01",
-   "commitsSinceTag": 25,
+   "commitsSinceTag": 26,
    "sessions": [
     "EDGEmat"
    ],
@@ -5870,7 +5902,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-01",
-   "commitsSinceTag": 731,
+   "commitsSinceTag": 764,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
