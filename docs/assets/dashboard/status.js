@@ -4598,6 +4598,13 @@ window.EDGE_STATUS = {
      "note": "Steps 1 to 6 by script, 7 to 10 by the owner"
     },
     {
+     "name": "Normals made for a model without them (offline)",
+     "steps": 1,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Passed 2026-12-02 on 7e67fde (normals-check.mjs, 3 checks: a box keeps sharp edges, a sphere comes out smooth, a dense part without normals is simplified, not refused; the smoke test and names-check again). Fixes the open finding from F3c's run 5: a GLB without normals got flat ones, faceted, and a part over about 16,000 triangles was refused"
+    },
+    {
      "name": "Release tests on the released build: smoke, core package, keys checks, bridge check, package check",
      "steps": 4,
      "status": "passed",
@@ -4676,7 +4683,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-01"
+   "checkedBy": "EDGEfab session, 2026-12-02 (a model without normals made smooth with sharp edges, its offline check passed; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdir",
