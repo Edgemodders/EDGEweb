@@ -43,7 +43,7 @@ The first tool that needs the Library asks where to put it and offers **`Documen
 | [EDGEbuilder](edgebuilder/scenes.html) | Scenes in Library folders, the in-game **Library** tab, scenes shown beside the one you edit | Released. Passed in the game |
 | [EDGEbuilder](edgebuilder/baking.html#bakes-in-the-library) | Bakes in the Library, and **Include in project** | Released. Passed in the game |
 | [EDGEhack](edgehack/desk-library.html) | Quickhacks kept in the Library: **Add to Library**, **Add to Project**, a Library view and **Refresh from Library** | Released. Tested in VS Code |
-| [REDcode](redcode/other-tools.html#the-edge-library) | **Add to Library** on a game file or a project file, with the files it needs; a [Library view](redcode/other-tools.html#the-library-view) with **Add to Project** and **Refresh Project from Library** | Released. Tested by hand |
+| [REDcode](redcode/other-tools.html#the-edge-library) | **Add to Library** on a game file or a project file, with the files it needs, and on a made animation clip, kept as one animation item that EDGEdirector lists; a [Library view](redcode/other-tools.html#the-library-view) with **Add to Project** and **Refresh Project from Library** | Released. Tested by hand |
 | [EDGEwave](edgewave/finding.html#the-library-view) | Sounds as Library items: **Add to Library** from its Desk, a Library view with **Add to Project** and **Edit on the Desk**, and **Refresh from Library** | In EDGEwave 0.3.0. Tested in VS Code |
 | [EDGEmat](edgemat/) | Materials and looks on Library assets | Planned, later |
 | [EDGEfab](edgefab/library.html) | Props as Library items: **Add to Library**, a Library view, **Add to Project**, **Edit on the Desk** and **Refresh Project from Library** | In EDGEfab 0.1.0 |

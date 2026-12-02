@@ -4,7 +4,7 @@ nav_title: Animations
 section: REDcode
 order: 7.4
 description: "REDcode's animation view: play any animation on a body with its muscles, a synced set together, make clips from words or a GLB for an NPC or for V, edit them in steps or on the Animation Timeline (grab a joint, make a fist, lay a game clip on a hand), in Blender, and keep them in the EDGE Library."
-reviewed: 2026-12-01
+reviewed: 2026-12-02
 ---
 
 # Animations: play, make and <span class="y">edit</span>
@@ -22,7 +22,7 @@ An animation file (`.anims`) opens in REDcode on a 3D view of a body playing it.
 | [Edit in Blender](#edit-in-blender) | Pose the clip in Blender, back in REDcode on save |
 | [Keeping a clip](#keeping-a-clip) | The EDGE Library, packing, the game |
 
-To make clips while you play, in the game itself, see [Animation Tools](animation-tools.html). Its clips land in the same project as REDcode's.
+To make clips while you play, in the game itself, see [EDGEanim](edgeanim.html). Its clips land in the same project as REDcode's.
 
 ## The animation view
 
@@ -94,7 +94,7 @@ While a clip is made, the panel's inputs are off and the button shows a spinner,
 | **New Clip** | The clip in a set of its own, `<mod name>\anims\<name>\<name>.anims` under Archive. Under Raw, in the same folder: the clip as a `.glb`, the motion as Uthana sent it (`.source.glb`), and a record, `<name>.edgefab.json`, that [EDGEdir](../edgedir/) and [EDGEfab](../edgefab/) read |
 | **Replace Clip** | A copy of the game's whole set in your project, with your clip in place of the one you picked. The game plays yours wherever it played that one |
 
-- **Clips for V.** The game won't play an NPC's clip on V, so **For: V (man)** or **V (woman)** puts the clip on V's own skeleton. It's made from the same Uthana motion, with V's hand and foot targets and first-person camera worked out from the body, and shows on V's body. To play it on V in the game, use [Animation Tools](animation-tools.html#try-it-an-animation-for-v).
+- **Clips for V.** The game won't play an NPC's clip on V, so **For: V (man)** or **V (woman)** puts the clip on V's own skeleton. It's made from the same Uthana motion, with V's hand and foot targets and first-person camera worked out from the body, and shows on V's body. To play it on V in the game, use [EDGEanim](edgeanim.html#try-it-an-animation-for-v).
 - A name that's taken gets `_2`. If you type the name of a clip you made before, REDcode asks first, before anything is paid: **Make It Again** (it keeps its id) or **Keep Both**.
 - Every made clip faces the way the game's own clips do, and Uthana is asked for feet that stay on the ground. A foot that still slides a little can be pinned in [Edit](#editing-a-made-clip).
 - The same is in the Command Palette: **Generate an Animation with Uthana**, **Add a Clip from GLB** (also in the Project view's right-click menu on a `.glb`) and **Replace a Game Clip**.
@@ -266,7 +266,7 @@ About $0.50 of Uthana credit.
 | To | Do |
 |---|---|
 | Use it in another project, or in EDGEdir | Right-click the clip's `.anims` or its record in the Project view, **Add to Library**. It becomes one animation item in the [EDGE Library](../library.html). The same clip again offers **Update It**, and **Add to Project** from the Library brings it back as a made clip |
-| Put it in a mod | [Pack the project](pack-install.html). A **Replace Clip** plays wherever the game played the clip it replaced. A new clip needs something to play it, such as a scene in [EDGEdir](../edgedir/) or [Animation Tools](animation-tools.html) |
-| See it in the game now | With [Animation Tools](animation-tools.html) running, pick the clip under **Custom animations** and press **Play**. It packs and swaps the project in first |
+| Put it in a mod | [Pack the project](pack-install.html). A **Replace Clip** plays wherever the game played the clip it replaced. A new clip needs something to play it, such as a scene in [EDGEdir](../edgedir/) or [EDGEanim](edgeanim.html) |
+| See it in the game now | With [EDGEanim](edgeanim.html) running, pick the clip under **Custom animations** and press **Play**. It packs and swaps the project in first |
 
 Assistants can do all of this too, through REDcode's MCP server: make a clip, read its steps and edit them. See [Assistants and MCP](assistants.html).

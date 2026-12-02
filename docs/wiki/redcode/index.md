@@ -4,7 +4,7 @@ nav_title: Overview
 section: REDcode
 order: 0
 description: "REDcode, the EDGE platform's Cyberpunk 2077 modding workspace in VS Code: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-12-01
+reviewed: 2026-12-02
 ---
 
 # RED<span class="y">code</span>
@@ -48,7 +48,7 @@ A Cyberpunk 2077 mod is mostly game files that have been changed. Those files li
 | Change a price or a stat | [TweakDB and tweaks](tweakdb.html) |
 | Replace a sound | [Replacing a sound](viewers.html#replacing-a-sound) |
 | Make an animation | [Making a clip](animations.html#making-a-clip), then [the Animation Timeline](animations.html#the-animation-timeline) |
-| Make an animation in the game, and play it on a character or V | [Animation Tools](animation-tools.html) |
+| Make an animation in the game, and play it on a character or V | [EDGEanim](edgeanim.html) |
 | See how a character's lines are lip synced | [The Lip Sync editor](lipsync.html) |
 | Change many things in a piece of the world at once | [The sector view](sectors.html): its Properties tab and sector scripts |
 | Have an assistant do it | [Assistants and MCP](assistants.html) |
@@ -85,10 +85,9 @@ REDcode is the **Create** stage of the [EDGE platform](../index.html). It works 
 
 ## Status
 
-REDcode **0.10.17** is the latest release (25 November 2026). It is on the **VS Code Marketplace**, as a Preview, and on **Open VSX**, under the id `edgemodders.redcode-cyberpunk`, and on [GitHub](https://github.com/Edgemodders/REDcode/releases). [EDGEkit](../edgekit/) has it built in. It runs on Windows and needs REDbridge 0.18.0 or later, which it offers to fetch for you. Its companion for assistants, `redcode-mcp`, is at 0.7.0 on npm, released with it.
+REDcode **0.10.18** is the latest release (2 December 2026). It is on the **VS Code Marketplace**, as a Preview, and on **Open VSX**, under the id `edgemodders.redcode-cyberpunk`, and on [GitHub](https://github.com/Edgemodders/REDcode/releases). [EDGEkit](../edgekit/) has it built in. It runs on Windows and needs REDbridge 0.18.0 or later, which it offers to fetch for you. Hide distances in the sector view need REDbridge 0.21.0. Its companion for assistants, `redcode-mcp`, is at 0.8.0 on npm, released with it, and [EDGEanim](edgeanim.html) 0.1.0, its in-game half for animations, came out the same day.
 
-<!-- On release day: set the version and date in the paragraph above and here, from the CHANGELOG. -->
-New in 0.10.18: the [Animation Timeline](animations.html#the-animation-timeline) (grab a joint, make a fist, lay a game clip found by words on a hand), [clips for V](animations.html#making-a-clip), muscles on the bodies, made clips in the EDGE Library, and [Animation Tools](animation-tools.html), a REDnode app to make and play clips in the game. In the [sector view](sectors.html): [Open Sector Here and Show in Game](sectors.html#in-the-game), overlaps matched [thing to thing with Why](sectors.html#why-a-sector-is-listed), layers that draw only what matched, scripts over layers, [Links](sectors.html#links), [an instanced mesh's copies](sectors.html#copies-of-an-instanced-mesh) and positions in metres, the [tree beside the view](sectors.html#the-tree-beside-the-view), and [EDGEmat's edits drawn live](sectors.html#changing-its-look-with-edgemat).
+New in 0.10.18: the [Animation Timeline](animations.html#the-animation-timeline) (grab a joint, make a fist, lay a game clip found by words on a hand), [clips for V](animations.html#making-a-clip), muscles on the bodies, made clips in the EDGE Library, and [EDGEanim](edgeanim.html), a REDnode app to make and play clips in the game. In the [sector view](sectors.html): [Open Sector Here and Show in Game](sectors.html#in-the-game), overlaps matched [thing to thing with Why](sectors.html#why-a-sector-is-listed), layers that draw only what matched, scripts over layers, [Links](sectors.html#links), [an instanced mesh's copies](sectors.html#copies-of-an-instanced-mesh) and positions in metres, the [tree beside the view](sectors.html#the-tree-beside-the-view), and [EDGEmat's edits drawn live](sectors.html#changing-its-look-with-edgemat).
 
 New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](animations.html#editing-a-made-clip) in REDcode and in Blender, the animation view's Clip, Edit and Animations tabs and its media buttons, and in the [sector view](sectors.html) the Overlaps and Properties tabs, search that selects, Back and Forward, and sector scripts. In the CR2W editor, a sector's nodeData entry shows the node and instance it names, and the search box goes to a pasted path.
 
@@ -104,9 +103,12 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](a
 | | Animations: an `.anims` file plays on its rig, on the game's base body or a character's meshes, with root motion, and a synced set plays together; the Clip, Edit and Animations tabs and the media buttons |
 | | Making animations: the Make panel and its commands, from words with Uthana or from a GLB, as a new clip or in place of a game clip. A replaced clip played in the game, and an In place clip kept its feet still there |
 | | Editing made clips: pins, keys, layers, trim and loop, with Undo and Redo, and Edit in Blender. An assistant's edits played in the game |
+| | The Animation Timeline: moves posed by grabbing a joint, blends, game clips found by words, Use, Apply, and the result played in the game. A hand closed with **Fist** does not look natural yet |
+| | Clips for V: made on V's skeleton, shown with V's arms, and played on V in the game through EDGEanim. EDGEanim itself: spawn, Generate, Custom animations and Play |
 | | The Lip Sync editor: a character's lines, played on their head with the curves, and its links from the audio player and the animation view |
 | | Streaming sectors in 3D, with Coarser levels and Show in Tree, Materials on a picked thing, the camera row and controls, and selecting many things (Ctrl+click, a box, a Volume, Isolate, Only, Back and Forward, Add Meshes to Project, Copy) |
 | | The sector view's Overlaps (the sectors that reach in, as layers) and Properties (changing what the selection shares), its search box selecting what it finds, and sector scripts, Debug included |
+| | In 0.10.18's sector view: Open Sector Here and Show in Game with EDGEbuilder, overlaps matched thing to thing with Why, layers drawn by their matches in a tint you choose, Links, scripts over layers, the tree in its own tab, and EDGEmat's Desk edits drawn on the picked thing |
 | | The Keys view, with each tool's permission, and the key API other EDGE tools use |
 | | Find Items, Open in EDGEmat and EDGEmat's materials in the 3D view |
 | | The TweakDB view, the record page, New Tweak from This Record and the hover |
@@ -124,9 +126,10 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](a
 | | TweakDB on a game without Phantom Liberty |
 | | A made clip that travels across the floor (**In place** off) |
 | | Adding a line in the Lip Sync editor, spoken through EDGEwave: shipped untested |
+| | An instanced mesh's copies in the tree, positions in metres, and the paler copies round a picked one: partly tested |
 | **Planned** | Importing voice lines |
 | | Lip sync: editing a line's curves, another head, and writing a new line, its voice and its subtitle into a mod |
-| | Animations: joining clips, the timeline in the game through Animation Tools, and watching V's clips in third person |
+| | Animations: hand poses from the game's own clips and a hand copied from one clip onto another, V's first person camera in the animation view, joining clips, the timeline in the game through EDGEanim, and watching V's clips in third person |
 | | Sectors: an index of the whole world on your PC, to find any sector or mesh at once |
 | | Editing and debugging a REDnode mod from REDcode |
 | | A preview of the game's interface widgets, and a branded REDcode app. Graph views for quests and scenes are in [EDGEquest](../edgequest/) instead |
@@ -144,7 +147,7 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](a
 | [Textures, meshes and sounds](viewers.html) | The texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's sound effects and replacing one |
 | [The sector view](sectors.html) | A piece of the world in 3D: moving round, materials, copies and links, selecting many things, search, Overlaps, the Properties tab, sector scripts, and the running game |
 | [Animations](animations.html) | Play a clip on a body, synced sets, make clips from words for an NPC or V, edit them in steps or on the Animation Timeline, in Blender |
-| [Animation Tools](animation-tools.html) | A REDnode app: make a clip from words in the game and watch a character or V play it |
+| [EDGEanim](edgeanim.html) | A REDnode app: make a clip from words in the game and watch a character or V play it |
 | [The Lip Sync editor](lipsync.html) | A character's lip synced lines on their head, and new lines through EDGEwave |
 | [TweakDB and tweaks](tweakdb.html) | Looking up records, starting a tweak from one, and `.tweak` files |
 | [Export and import](export-import.html) | Out to PNG, glTF and Ogg, and back into the game's formats; Blender |

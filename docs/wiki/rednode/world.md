@@ -230,7 +230,7 @@ await world.jumpWorkspot(id, 'crossed');
 
 ## V as an actor
 
-Since 0.81.0 the same calls play a workspot on **V**: pass `"player"` in place of a person's id. It is for directing V in a scene, as EDGEdir does, or for watching an animation on V, as REDcode's Animation Tools do. The workspot can be one of the game's own player workspots, or one you write with `world.writeWorkspot` on V's skeleton.
+Since 0.81.0 the same calls play a workspot on **V**: pass `"player"` in place of a person's id. It is for directing V in a scene, as EDGEdir does, or for watching an animation on V, as REDcode's [EDGEanim](../redcode/edgeanim.html) does. The workspot can be one of the game's own player workspots, or one you write with `world.writeWorkspot` on V's skeleton.
 
 ```js
 import { world } from 'rednode';

@@ -1,19 +1,19 @@
 ---
-title: "Animation Tools: animations from your words, in the game"
-nav_title: Animation Tools
+title: "EDGEanim: animations from your words, in the game"
+nav_title: EDGEanim
 section: REDcode
 order: 7.5
-description: "Animation Tools, a small REDnode app made beside REDcode: pick a character or V, say what they should do, and watch them do it in the running game a minute later. Every clip is kept, ready to play again or to pack into a mod."
-reviewed: 2026-12-01
+description: "EDGEanim, REDcode's animations in the game: a small REDnode app where you pick a character or V, say what they should do, and watch them do it in the running game a minute later. Every clip is kept, ready to play again or to pack into a mod."
+reviewed: 2026-12-02
 ---
 
-# Animation <span class="y">Tools</span>
+# EDGE<span class="y">anim</span>
 
-**Animation Tools** is a small app for [REDnode](../rednode/), made beside REDcode. You pick a character, spawn them in front of V, type what they should do and press **Generate**. [Uthana](https://uthana.com) makes the motion from your words on the game's own skeleton, and a minute or so later the character plays it in the running game, with no restart. It works for V too.
+**EDGEanim** is a small app for [REDnode](../rednode/), the in-game half of REDcode's animations. You pick a character, spawn them in front of V, type what they should do and press **Generate**. [Uthana](https://uthana.com) makes the motion from your words on the game's own skeleton, and a minute or so later the character plays it in the running game, with no restart. It works for V too.
 
 Every clip you make is kept. You can play it again later, open it in [REDcode's animation view](animations.html), or pack it into a mod.
 
-| | Animation Tools | [REDcode's animation view](animations.html) |
+| | EDGEanim | [REDcode's animation view](animations.html) |
 |---|---|---|
 | **Where** | In the game, over REDnode | In VS Code |
 | **For** | Trying a motion on a character in the world, at once | Making clips, editing them on the [timeline](animations.html#the-animation-timeline) and packing them into a mod |
@@ -22,10 +22,9 @@ Every clip you make is kept. You can play it again later, open it in [REDcode's 
 
 Both put their clips in the same place, the project open in REDcode, so a clip made in one shows in the other.
 
-<!-- On release day: put the Nexus page's link here, as Remove Doors' page has. -->
-Get it on Nexus Mods or from REDcode's [releases page](https://github.com/Edgemodders/REDcode/releases) (its releases are named `animation-tools-v<version>`).
+Get it on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39316), where its page is titled Animation Tools so searches find it, or from REDcode's [releases page](https://github.com/Edgemodders/REDcode/releases) (its releases are named `edgeanim-v<version>`).
 
-**Status:** the first version, for game 2.5. Clips for NPCs passed a full test in the game. Clips for V are new, and V plays them in first person only for now.
+**Status:** 0.1.0, released on 2026-12-02, for game 2.5. Clips for NPCs passed a full test in the game, and clips for V passed theirs. V plays them in first person only for now.
 
 | On this page | |
 |---|---|
@@ -47,19 +46,19 @@ Get it on Nexus Mods or from REDcode's [releases page](https://github.com/Edgemo
 | An Uthana account and its key | From [uthana.com](https://uthana.com). Set it once in REDnode's or REDcode's [Keys view](settings.html#the-keys-view); the first Generate asks for it if it isn't set |
 | REDcode, optional | Not needed to make and play clips. With a REDcode project open, the clips go into that project |
 
-1. With the game closed, add the zip in EDGEdeck or Vortex and deploy, or extract it into the game folder. The app lands in `red4ext/plugins/REDnode/apps/animation-tools/`.
+1. With the game closed, add the zip in EDGEdeck or Vortex and deploy, or extract it into the game folder. The app lands in `red4ext/plugins/REDnode/apps/edgeanim/`.
 2. Start the game and load a save. Press **F10** and open REDnode's [Mod Manager](../rednode/mod-manager.html).
-3. Select **Animation Tools**, switch it on, and allow what it asks for: **REDbridge** (to make the clips), **archives** (to swap them into the game) and the **Uthana key**.
+3. Select **EDGEanim**, switch it on, and allow what it asks for: **REDbridge** (to make the clips), **archives** (to swap them into the game) and the **Uthana key**.
 
-To remove it, remove it in your mod manager, or delete the `animation-tools` folder. Your clips stay in their project.
+To remove it, remove it in your mod manager, or delete the `edgeanim` folder. Your clips stay in their project.
 
 ## The window
 
-{% include shot.html caption="Animation Tools" src="/assets/shots/redcode/animation-tools-window.png" alt="The Animation Tools window over the game: the project line, Character with the Trauma Team medic picked and Spawn and Remove, Make a clip with the words, the model, the length and Generate with its price, and Custom animations with two clips." shows="The Animation Tools window over the game, with the Trauma Team medic spawned in front of V: the project line, Character, Make a clip with words typed in, and Custom animations listing two clips." %}
+{% include shot.html caption="EDGEanim" src="/assets/shots/redcode/animation-tools-window.png" alt="The EDGEanim window over the game: the project line, Character with the Trauma Team medic picked and Spawn and Remove, Make a clip with the words, the model, the length and Generate with its price, and Custom animations with two clips." shows="The EDGEanim window over the game, with the Trauma Team medic spawned in front of V: the project line, Character, Make a clip with words typed in, and Custom animations listing two clips." %}
 
 | Part | What it does |
 |---|---|
-| **The project line** | "Clips go into …": the project open in REDcode, or the app's own project in `Documents\REDnode\Animation Tools` when REDcode is closed. The refresh icon in the title bar looks again, for example after you open REDcode |
+| **The project line** | "Clips go into …": the project open in REDcode, or the app's own project in `Documents\REDnode\EDGEanim` when REDcode is closed. The refresh icon in the title bar looks again, for example after you open REDcode |
 | **Character** | Who to animate: the **Trauma Team medic (man)**, a **Corpo plaza man (man)** or **Corpo plaza woman (woman)**, **V (man's body)**, **V (woman's body)**, or **Another record…**, where you type a character record (`Character.…`) and pick its body, man or woman |
 | **Spawn** | Puts the character 3 m in front of V, on the ground, facing V. For V it says V is already here |
 | **Remove** | Takes the spawned character away |
@@ -78,14 +77,14 @@ To remove it, remove it in your mod manager, or delete the `animation-tools` fol
 About $0.50 on your Uthana account.
 
 1. Load a save and stand V somewhere open and flat, such as a plaza.
-2. In Animation Tools, pick **Trauma Team medic (man)** and press **Spawn**. The medic appears 3 m in front of V, facing you.
+2. In EDGEanim, pick **Trauma Team medic (man)** and press **Spawn**. The medic appears 3 m in front of V, facing you.
 3. In **What it shows**, type `a man stands relaxed, raises his right hand and waves hello, then lowers it`. Leave **Length** at 5 s, and tick **Upper body only**.
 4. Press **Generate, $0.50**. The first time, REDnode asks for your Uthana key: allow it.
 5. Wait a minute or two while the button steps through its stages. Then the medic waves. The first time a clip plays, the game shows a short T pose first.
 6. Under **Custom animations**, your clip is listed with your words. Press **Stop**, then **Play** to see it again.
 7. Press **Remove** when you're done.
 
-{% include shot.html caption="A medic waving" src="/assets/shots/redcode/animation-tools-medic-waves.png" alt="The Trauma Team medic standing in front of V on a plaza, his right hand raised in a wave, with the Animation Tools window at the side." shows="In the game, the Trauma Team medic in front of V playing a made wave, with the Animation Tools window beside him." %}
+{% include shot.html caption="A medic waving" src="/assets/shots/redcode/animation-tools-medic-waves.png" alt="The Trauma Team medic standing in front of V on a plaza, his right hand raised in a wave, with the EDGEanim window at the side." shows="In the game, the Trauma Team medic in front of V playing a made wave, with the EDGEanim window beside him." %}
 
 ## Try it: an animation for V
 
@@ -105,7 +104,7 @@ Each clip goes into the project's `source\archive\<mod>\anims\<name>\` folder, a
 | With | The clips go into |
 |---|---|
 | REDcode open on a project | That project. If several REDcode windows have projects, the last one you used. Press the refresh icon after switching |
-| REDcode closed | The app's own project, `Documents\REDnode\Animation Tools`. Open it in REDcode later like any project |
+| REDcode closed | The app's own project, `Documents\REDnode\EDGEanim`. Open it in REDcode later like any project |
 
 In REDcode, open the clip's `.anims` file to see it on a body in 3D, change it on the [timeline](animations.html#the-animation-timeline), or [pack the project](pack-install.html) into a mod. Clips you change in REDcode play changed in the game too, the next time you press **Play**.
 

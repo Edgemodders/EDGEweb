@@ -3,7 +3,7 @@ title: The sector view
 section: REDcode
 order: 7.3
 description: "A piece of the game's world in 3D in REDcode: moving round, picking a thing, its copies, links and materials (with EDGEmat's live edits), selecting many things, searching, the sectors that reach into this one as layers, changing what the selection shares at once, sector scripts, the tree beside the view, and the running game: Open Sector Here and Show in Game."
-reviewed: 2026-12-01
+reviewed: 2026-12-02
 ---
 
 # The sector <span class="y">view</span>
@@ -194,7 +194,9 @@ Click a row to open its **Why** lines: each of that sector's things beside the o
 
 ### Drawing layers
 
-Set a layer to **Ghost** to draw its things see-through in its group's colour, or **Shown** to draw them like the opened sector's. **Off** hides it again. A spinner shows on the row while its meshes load.
+Set a layer to **Ghost** to draw its things see-through in one tint, dark red unless you choose another, or **Shown** to draw them like the opened sector's. **Off** hides it again. A spinner shows on the row while its meshes load.
+
+The swatch at the top of the tab is the ghost tint. Click it to open a colour picker: ghosted layers change as you move the colour, and your choice is kept for every window. **Default Tint**, beside it once you've changed it, brings back dark red.
 
 A layer draws only its things that matched, so turning one on is quick and the view stays readable. Tick **Full** on its row to draw the whole sector.
 
@@ -331,7 +333,7 @@ With the game running with [REDnode](../rednode/) and a save loaded, REDcode and
 
 | Command or button | Does | Needs |
 |---|---|---|
-| **EDGEworld: Open Sector Here**, in the Command Palette | Opens the sector V stands in, in the sector view, with the thing nearest V picked: the interior when V is inside one, else the street's level 0 sector. Your project's copy when the project has one | REDnode |
+| **REDcode: Open Sector Here**, in the Command Palette | Opens the sector V stands in, in the sector view, with the thing nearest V picked: the interior when V is inside one, else the street's level 0 sector. Your project's copy when the project has one | REDnode |
 | **Show in Game**, on the picked line and on each selected row | [EDGEbuilder](../edgebuilder/) flies its camera to the thing in the running game, with Edit on. A thing too far away says it's not streamed in yet | REDnode with its MCP server on, and EDGEbuilder 0.13.2 or later in the game |
 | A pick in REDcode | EDGEbuilder's Sector drawer picks the same thing | The same |
 
@@ -342,6 +344,6 @@ If the game isn't running, **Show in Game** says so and offers **Run Game**. Whe
 **Try it.**
 
 1. Start the game with REDnode and load a save. Stand V in a street.
-2. In VS Code, open the Command Palette (`Ctrl+Shift+P`) and run **EDGEworld: Open Sector Here**. The street's sector opens, with a thing near V picked.
+2. In VS Code, open the Command Palette (`Ctrl+Shift+P`) and run **REDcode: Open Sector Here**. The street's sector opens, with a thing near V picked.
 3. With EDGEbuilder in the game, press **Show in Game** on the picked line. In the game, EDGEbuilder's camera flies to it.
 4. Pick something else in REDcode: EDGEbuilder picks it too.
