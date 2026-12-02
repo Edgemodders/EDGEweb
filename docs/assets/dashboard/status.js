@@ -3497,23 +3497,23 @@ window.EDGE_STATUS = {
     {
      "name": "Smooth mask edges",
      "steps": 4,
-     "status": "not run",
-     "ranBy": "",
-     "note": "Built 2026-12-01 (7953399, dist\\edgemat-main-7953399.vsix) from EDGEweb's run: masks a mask set keeps small, which WolvenKit's export enlarges in blocks, are enlarged smoothly (the white sneakers' stair-stepped patches, REDcode's RC17); Remove on the Desk asks about a setup's unsaved edits and closes its tab. The smoke test checks the masks. For 0.3.5"
+     "status": "passed",
+     "ranBy": "EDGEweb (script), 2026-12-01",
+     "note": "Passed by script on 99a1433, all 4 steps: smooth rounded patch edges on the white sneakers, smooth areas on the setup map, Remove's question names the unsaved setup, Cancel keeps it, Remove closes its tabs. Built 2026-12-01 from EDGEweb's run: masks a mask set keeps small, which WolvenKit's export enlarges in blocks, are enlarged smoothly (the white sneakers' stair-stepped patches, REDcode's RC17); Remove on the Desk asks about a setup's unsaved edits and closes its tab. The smoke test checks the masks. For 0.3.5"
     },
     {
      "name": "Bumps in the 3D view",
      "steps": 5,
-     "status": "not run",
-     "ranBy": "",
-     "note": "Built 2026-12-01 (b43ec86; with microblends' own bumps e429550, dist\\edgemat-main-e429550.vsix): View in 3D sends normal maps (layered: each layer's surface normal at its Bumps preset and its microblend's at its strength, over the global normal; textured: its own), green turned up for REDcode's three.js view. On the normal check's jeans the blue rows' dots come out raised, as in the game; shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
+     "status": "partly run",
+     "ranBy": "EDGEweb (script), 2026-12-01",
+     "note": "Every step as expected by script; the owner's look still to come (pictures, EM9): blue dots raised and red dented as in the game, folds, seams and the jacket's wrinkle creases as relief, nothing inside out; at Light 2.5x the jacket and jeans come out near white. Built 2026-12-01 (b43ec86; with microblends' own bumps e429550, dist\\edgemat-main-e429550.vsix): View in 3D sends normal maps (layered: each layer's surface normal at its Bumps preset and its microblend's at its strength, over the global normal; textured: its own), green turned up for REDcode's three.js view. On the normal check's jeans the blue rows' dots come out raised, as in the game; shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
     },
     {
      "name": "Open in EDGEmat on meshes only",
      "steps": 4,
-     "status": "not run",
-     "ranBy": "",
-     "note": "Built 2026-12-01 (99a1433, dist\\edgemat-main-99a1433.vsix): Game Assets shows Open in EDGEmat only on a .mesh, .mlsetup or .mltemplate (REDcode #15's file kinds, REDcode 0.10.5 or later). For 0.3.5"
+     "status": "passed",
+     "ranBy": "EDGEweb (script), 2026-12-01",
+     "note": "Passed by script on e429550, all 4 steps: on the jacket's .mesh and .mlsetup, not on its .ent, .mlmask or _n01.xbm. Built 2026-12-01 (99a1433, dist\\edgemat-main-99a1433.vsix): Game Assets shows Open in EDGEmat only on a .mesh, .mlsetup or .mltemplate (REDcode #15's file kinds, REDcode 0.10.5 or later). For 0.3.5"
     },
     {
      "name": "Shared keys",
@@ -3609,7 +3609,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EM9",
-     "what": "Judge the look of shine in View in 3D (hand test \"Shine in the 3D view\", docs/testing.md; EDGEweb runs its 5 steps by script and takes the pictures, or run it in the editor on dist\\edgemat-main-683705e.vsix with REDcode 0.10.15+): the vending machine's car-paint front should reflect like metal paint; on the s1_055 sneakers the eyelets read as metal, the red leather glossier than the yellow canvas, the sole matte. Say whether it looks like the game",
+     "what": "Judge the look of shine in View in 3D (hand test \"Shine in the 3D view\", docs/testing.md; EDGEweb runs its 5 steps by script and takes the pictures, or run it in the editor on dist\\edgemat-main-683705e.vsix with REDcode 0.10.15+): the vending machine's car-paint front should reflect like metal paint; on the s1_055 sneakers the eyelets read as metal, the red leather glossier than the yellow canvas, the sole matte. Since 2026-12-01 also bumps (hand test \"Bumps in the 3D view\", every step as expected by script; on dist\\edgemat-main-e429550.vsix): folds, seams, stitching and the Arasaka jacket's wrinkle creases as relief, and whether the jacket and jeans being near white at Light 2.5x is too bright against the game. Say whether it looks like the game",
      "since": "2026-11-30"
     },
     {
@@ -3653,7 +3653,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-01 (Open in EDGEmat narrowed to meshes, setups and surfaces, hand test open; bumps in View in 3D built, hand test open; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
+   "checkedBy": "EDGEmat session, 2026-12-02 (EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
