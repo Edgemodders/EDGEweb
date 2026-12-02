@@ -1660,7 +1660,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The owner's last looks (2026-12-02): R1's cursor feel and the retest O2-R1 (Ghost in dark red); M2-3, M2-4 and T11 passed the same day, the fist's looks are TL10's",
+     "The owner's last looks passed (2026-12-02: R1, O2-R1, M2-3, M2-4, T11); left: the retest O2-R2 (the ghost tint's swatch, asked for the same day); the fist's looks are TL10's",
      "Released with it: redcode-mcp, @edgemodders/world-view 0.2.0 (the package changed), and the EDGEanim pack 0.1.0 (named Animation Tools until 2026-12-02) on its own Nexus page 39316, which needs REDcode 0.10.18 (the owner, 2026-12-02)",
      "After the release, agreed 2026-12-02: the timeline's TL10 (hands for the owner's phone scene in EDGEmobile's Chooms: choosing bones, copy and paste across clips, hand poses from the game's clips), then TL9 (V's first person view and camera lane), then TL8 (a prop lane)"
     ]
@@ -1676,7 +1676,7 @@ window.EDGE_STATUS = {
      "name": "Sector overlaps O2 (a layer draws only what matched, Full)",
      "steps": 9,
      "status": "passed",
-     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): O2-1 to O2-4 and O2-6 to O2-8 as expected; O2-9 as expected by script 2026-12-02 (a coarser sector turned on as a layer is drawn whole). O2-5 passes (the owner, 2026-12-02, after a REDbridge that stopped mid-session was restarted); its tint changed to dark red at the owner's ask, retest O2-R1 not run. A layer's markers are not drawn, as before (docs/testing.md, Sector overlaps O2)"
+     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): O2-1 to O2-4 and O2-6 to O2-8 as expected; O2-9 as expected by script 2026-12-02 (a coarser sector turned on as a layer is drawn whole). O2-5 passes (the owner, 2026-12-02, after a REDbridge that stopped mid-session was restarted); its tint changed to dark red at the owner's ask and O2-R1 passes the same day; the tint is now the modder's choice (a swatch with a colour picker in the Overlaps tab), retest O2-R2 not run. A layer's markers are not drawn, as before (docs/testing.md, Sector overlaps O2)"
     },
     {
      "name": "A modder's report: copies, metres, proxies (the sector tree and view)",
@@ -1754,7 +1754,7 @@ window.EDGE_STATUS = {
      "name": "Sector layers L4 and Sector Tools L1",
      "steps": 9,
      "status": "passed",
-     "note": "Passed by the owner: H1 to H7 on 2026-12-01 (H5 with a second F5 instance; openSector's window 0 reply fixed in the package 0.4.1), H8 and H9 on 2026-12-02. Found: the right button's look let the cursor wander onto the desktop (fixed, pointer lock; the lock granted by EDGEweb's script, the feel R1 not reported); Show in Game's fixed camera answered by EDGEbuilder (#9) (docs/testing.md, Sector layers L4 and Sector Tools L1)"
+     "note": "Passed by the owner: H1 to H7 on 2026-12-01 (H5 with a second F5 instance; openSector's window 0 reply fixed in the package 0.4.1), H8 and H9 on 2026-12-02. Found: the right button's look let the cursor wander onto the desktop (fixed, pointer lock; the lock granted by EDGEweb's script, the feel R1 passes, the owner 2026-12-02); Show in Game's fixed camera answered by EDGEbuilder (#9) (docs/testing.md, Sector layers L4 and Sector Tools L1)"
     },
     {
      "name": "Sector scripts: a changed script",
@@ -2148,7 +2148,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-02 (M2-3, M2-4 and T11 pass: M2 and the timeline test passed; EDGEanim's Nexus description pushed), REDcode session, 2026-12-02 (the owner's names: the pack renamed EDGEanim before its first release, ids included; the sector command back to REDcode: Open Sector Here), REDcode session, 2026-12-02 (L4 and Sector Tools L1 passes, H8 and H9; O2-5 passes, Ghost in dark red; T4 passes, the fist not yet natural; Animation Timeline draft 0.5 agreed, TL10 next; Animation Tools' Nexus page 39316), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
+   "checkedBy": "REDcode session, 2026-12-02 (R1 and O2-R1 pass; the ghost tint's swatch built, retest O2-R2), REDcode session, 2026-12-02 (M2-3, M2-4 and T11 pass: M2 and the timeline test passed; EDGEanim's Nexus description pushed), REDcode session, 2026-12-02 (the owner's names: the pack renamed EDGEanim before its first release, ids included; the sector command back to REDcode: Open Sector Here), REDcode session, 2026-12-02 (L4 and Sector Tools L1 passes, H8 and H9; O2-5 passes, Ghost in dark red; T4 passes, the fist not yet natural; Animation Timeline draft 0.5 agreed, TL10 next; Animation Tools' Nexus page 39316), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",
