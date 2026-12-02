@@ -2821,6 +2821,11 @@ window.EDGE_STATUS = {
       "status": "planned"
      },
      {
+      "id": "A0-A2",
+      "title": "Arena generator (agreed 2026-12-02, design draft 14): a new random arena from the arena team's pieces, made and walked in the running game. A0 checks (R1 in G0's look, R2 to R5 after B5-4), A1 a REDnode app whose frame we build with the team's generator plugged in, A2 the app as an EDGEbuilder tool after T1/T2",
+      "status": "planned"
+     },
+     {
       "id": "B3d",
       "title": "Vehicles: a vehicle kind in scenes for EDGEdir's sets (EDGEbuilder #6, agreed 2026-11-28); V0 passed the same day, a car spawned from its Vehicle record stands where put; after B5-4, before S2",
       "status": "planned"
