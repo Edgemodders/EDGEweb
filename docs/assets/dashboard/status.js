@@ -3509,6 +3509,13 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-01 (b43ec86, dist\\edgemat-main-b43ec86.vsix): View in 3D sends normal maps (layered: each layer's surface normal at its Bumps preset over the global normal; textured: its own), green turned up for REDcode's three.js view. On the normal check's jeans the blue rows' dots come out raised, as in the game; shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
     },
     {
+     "name": "Open in EDGEmat on meshes only",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "",
+     "note": "Built 2026-12-01 (99a1433, dist\\edgemat-main-99a1433.vsix): Game Assets shows Open in EDGEmat only on a .mesh, .mlsetup or .mltemplate (REDcode #15's file kinds, REDcode 0.10.5 or later). For 0.3.5"
+    },
+    {
      "name": "Shared keys",
      "steps": 7,
      "status": "passed",
@@ -3646,7 +3653,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-01 (bumps in View in 3D built, hand test open; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
+   "checkedBy": "EDGEmat session, 2026-12-01 (Open in EDGEmat narrowed to meshes, setups and surfaces, hand test open; bumps in View in 3D built, hand test open; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
