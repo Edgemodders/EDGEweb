@@ -4,5 +4,7 @@
  "wiki/edgedir/install.md|EDGEdir's side bar": "editor",
  "wiki/edgekit/install.md|The installer's Nexus links box": "editor",
  "platform.html|rednode|Game API reference": "game",
- "wiki/rednode/proton-tools.md|Proton Tools: Paths": "game"
+ "wiki/rednode/proton-tools.md|Proton Tools: Paths": "game",
+ "wiki/rednode/mod-editor.md|API Docs": "game",
+ "wiki/rednode/save-manager.md|Save here": "game"
 }

@@ -122,7 +122,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-20",
-   "updated": "2026-12-01"
+   "updated": "2026-12-02"
   },
   {
    "repo": "EDGEbuilder",
@@ -414,7 +414,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-30",
-   "updated": "2026-12-01"
+   "updated": "2026-12-02"
   },
   {
    "repo": "REDcode",
@@ -434,7 +434,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-01",
-   "updated": "2026-12-01"
+   "updated": "2026-12-02"
   },
   {
    "repo": "REDnode",
@@ -727,8 +727,8 @@ window.EDGE_STATUS = {
    "version": "0.82.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 5,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1495,8 +1495,8 @@ window.EDGE_STATUS = {
    "version": "0.10.17",
    "lastTag": "v0.10.17",
    "lastTagDate": "2026-11-25",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 102,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 106,
    "sessions": [
     "REDcode"
    ],
@@ -1667,7 +1667,7 @@ window.EDGE_STATUS = {
      "name": "Sector overlaps O2 (a layer draws only what matched, Full)",
      "steps": 9,
      "status": "partly run",
-     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): O2-1 to O2-4 and O2-6 to O2-8 as expected (a layer's 6 matches draw 1 mesh copy more, Full 2,946 more; a search run again redraws the layers). O2-9 as expected on 2026-12-02 (main 6d030cd, the per-sector counts: a coarser layer drawn whole, 1,660 copies, as Full; a brief gap while it loads noted). Left: O2-5's Ghost look (the owner's). A layer's markers are not drawn, as before (docs/testing.md, Sector overlaps O2)"
+     "note": "EDGEweb by script, 2026-11-29 (main da96b9c, REDbridge 0.21.0): O2-1 to O2-4 and O2-6 to O2-8 as expected (a layer's 6 matches draw 1 mesh copy more, Full 2,946 more; a search run again redraws the layers). Left: O2-5's Ghost look (the owner's), O2-9 not confirmed (47 min of exports). A layer's markers are not drawn, as before (docs/testing.md, Sector overlaps O2)"
     },
     {
      "name": "A modder's report: copies, metres, proxies (the sector tree and view)",
@@ -2135,7 +2135,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-02 (EDGEweb's runs recorded: O2-9 as expected, R1's pointer lock granted; #42 glass and glow built), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
+   "checkedBy": "REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",
@@ -2685,8 +2685,8 @@ window.EDGE_STATUS = {
    "version": "0.14.0",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 18,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 20,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3171,8 +3171,8 @@ window.EDGE_STATUS = {
    "version": "0.3.0",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 28,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 29,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3373,8 +3373,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 26,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 30,
    "sessions": [
     "EDGEmat"
    ],
@@ -4222,8 +4222,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 13,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 14,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4443,8 +4443,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 22,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 23,
    "sessions": [
     "EDGEfab"
    ],
@@ -4685,10 +4685,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.36",
+   "version": "0.0.37",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-01",
+   "lastCommit": "2026-12-02",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -5254,7 +5254,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-01",
+   "lastCommit": "2026-12-02",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -5916,8 +5916,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-01",
-   "commitsSinceTag": 764,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 773,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
