@@ -1660,7 +1660,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The owner's last looks, on the laptop with a vsix of main (2026-12-02): M2-3 and M2-4, the timeline's R4 fist (not yet natural), T11 in the game, R1's cursor feel, and the retest O2-R1 (Ghost in dark red)",
+     "The owner's last looks (2026-12-02): R1's cursor feel and the retest O2-R1 (Ghost in dark red); M2-3, M2-4 and T11 passed the same day, the fist's looks are TL10's",
      "Released with it: redcode-mcp, @edgemodders/world-view 0.2.0 (the package changed), and the EDGEanim pack 0.1.0 (named Animation Tools until 2026-12-02) on its own Nexus page 39316, which needs REDcode 0.10.18 (the owner, 2026-12-02)",
      "After the release, agreed 2026-12-02: the timeline's TL10 (hands for the owner's phone scene in EDGEmobile's Chooms: choosing bones, copy and paste across clips, hand poses from the game's clips), then TL9 (V's first person view and camera lane), then TL8 (a prop lane)"
     ]
@@ -1669,8 +1669,8 @@ window.EDGE_STATUS = {
     {
      "name": "Sector materials M2 (EDGEmat's Desk edits on the picked thing)",
      "steps": 8,
-     "status": "partly run",
-     "note": "Built 2026-11-30: Open in EDGEmat puts the picked thing's mesh on the Desk and the sector view draws it from the Desk's copy, redrawn as it changes. Type check and build only, not run in VS Code; needs EDGEmat 0.3.4, no game (docs/testing.md, M2-1 to M2-8). EDGEweb by script, 2026-11-30: M2-1 to M2-8 as expected by the notes and the picked thing; two looks not checked by eye (the other copies staying flat in M2-3 and M2-4)"
+     "status": "passed",
+     "note": "The owner, 2026-12-02: M2-3 and M2-4 pass by eye (a swatch picked; EDGEmat's colour filter finds nothing on world surfaces, filed as EDGEmat #20). Built 2026-11-30: Open in EDGEmat puts the picked thing's mesh on the Desk and the sector view draws it from the Desk's copy, redrawn as it changes. Type check and build only, not run in VS Code; needs EDGEmat 0.3.4, no game (docs/testing.md, M2-1 to M2-8). EDGEweb by script, 2026-11-30: M2-1 to M2-8 as expected by the notes and the picked thing; two looks not checked by eye (the other copies staying flat in M2-3 and M2-4)"
     },
     {
      "name": "Sector overlaps O2 (a layer draws only what matched, Full)",
@@ -1735,8 +1735,8 @@ window.EDGE_STATUS = {
     {
      "name": "Animation Timeline TL2 to TL4",
      "steps": 11,
-     "status": "partly run",
-     "note": "T1 to T10 pass (EDGEweb by script, 2026-11-25); T2 and T3 pass (the owner, 2026-11-26); retests R1 to R13 and trimming a move's end pass (EDGEweb by script, 2026-11-27); Use in Timeline U1 to U5 and Clip search S1 to S7 pass. Saved as you go (unapplied steps kept in the clip's record, the owner's choice of 2026-11-28): D1 to D7 pass (EDGEweb by script, 2026-11-28), with one fix (the status line after Revert), retest not run. R4 (the Fist slider at Undo) and S8 (Cancel on Read Clips) still differed; fixed again 2026-11-29, not run. The looks are the owner's; G1 to G6 not run; T11 needs the game (docs/testing.md) EDGEweb by script, 2026-11-29: the retests D-R1, D-R2, R4's Fist after Undo, S8's Cancel and D7 with overDraft all as expected. Left: the looks (the owner's) and T11 (the game). The owner, 2026-12-02: T4 passes; R4's Undo passes, but the fist is not yet natural (the thumb curls outward, the middle joints too stiff). T11 not run."
+     "status": "passed",
+     "note": "T1 to T10 pass (EDGEweb by script, 2026-11-25); T2 and T3 pass (the owner, 2026-11-26); retests R1 to R13 and trimming a move's end pass (EDGEweb by script, 2026-11-27); Use in Timeline U1 to U5 and Clip search S1 to S7 pass. Saved as you go (unapplied steps kept in the clip's record, the owner's choice of 2026-11-28): D1 to D7 pass (EDGEweb by script, 2026-11-28), with one fix (the status line after Revert), retest not run. R4 (the Fist slider at Undo) and S8 (Cancel on Read Clips) still differed; fixed again 2026-11-29, not run. The looks are the owner's; G1 to G6 not run; T11 needs the game (docs/testing.md) EDGEweb by script, 2026-11-29: the retests D-R1, D-R2, R4's Fist after Undo, S8's Cancel and D7 with overDraft all as expected. Left: the looks (the owner's) and T11 (the game). The owner, 2026-12-02: T4 passes; R4's Undo passes, but the fist is not yet natural (the thumb curls outward, the middle joints too stiff; for TL10). T11 passes in the game (the owner, 2026-12-02): every step has passed."
     },
     {
      "name": "A mesh on a given look (#38)",
@@ -2130,7 +2130,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RC16",
      "what": "Sector materials M2 (docs/testing.md): M2-1 to M2-8 ran as expected by script (EDGEweb, 2026-11-30). Left for you: two looks, that the mesh's other copies keep their flat colour while one is picked (M2-3, M2-4)",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-12-02",
+     "outcome": "Passed; EDGEmat's colour filter found nothing on the world surface, filed as EDGEmat #20"
     },
     {
      "ref": "RC17",
@@ -2146,7 +2148,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-02 (the owner's names: the pack renamed EDGEanim before its first release, ids included; the sector command back to REDcode: Open Sector Here), REDcode session, 2026-12-02 (L4 and Sector Tools L1 passes, H8 and H9; O2-5 passes, Ghost in dark red; T4 passes, the fist not yet natural; Animation Timeline draft 0.5 agreed, TL10 next; Animation Tools' Nexus page 39316), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
+   "checkedBy": "REDcode session, 2026-12-02 (M2-3, M2-4 and T11 pass: M2 and the timeline test passed; EDGEanim's Nexus description pushed), REDcode session, 2026-12-02 (the owner's names: the pack renamed EDGEanim before its first release, ids included; the sector command back to REDcode: Open Sector Here), REDcode session, 2026-12-02 (L4 and Sector Tools L1 passes, H8 and H9; O2-5 passes, Ghost in dark red; T4 passes, the fist not yet natural; Animation Timeline draft 0.5 agreed, TL10 next; Animation Tools' Nexus page 39316), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",
