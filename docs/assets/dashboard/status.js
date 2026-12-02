@@ -3506,7 +3506,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "not run",
      "ranBy": "",
-     "note": "Built 2026-12-01 (b43ec86, dist\\edgemat-main-b43ec86.vsix): View in 3D sends normal maps (layered: each layer's surface normal at its Bumps preset over the global normal; textured: its own), green turned up for REDcode's three.js view. On the normal check's jeans the blue rows' dots come out raised, as in the game; shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
+     "note": "Built 2026-12-01 (b43ec86; with microblends' own bumps e429550, dist\\edgemat-main-e429550.vsix): View in 3D sends normal maps (layered: each layer's surface normal at its Bumps preset and its microblend's at its strength, over the global normal; textured: its own), green turned up for REDcode's three.js view. On the normal check's jeans the blue rows' dots come out raised, as in the game; shine-check and the smoke test pass. Needs REDcode 0.10.15 or later. For 0.3.5"
     },
     {
      "name": "Open in EDGEmat on meshes only",
