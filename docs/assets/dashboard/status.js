@@ -5706,7 +5706,7 @@ window.EDGE_STATUS = {
    "code": "MP",
    "ownerSeq": 2,
    "group": "In development",
-   "role": "Map making: a map framework for REDnode, app packs built on it (Map Maker first), and a VS Code extension that lays out a city map and bakes it into a mod",
+   "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
    "version": "0.0.1",
    "lastTag": null,
