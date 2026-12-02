@@ -2886,10 +2886,18 @@ window.EDGE_STATUS = {
      "One row for a packed project file's test (3 steps, in game)",
      "Delete a scene's test (7 steps, in game)",
      "Import's tooltip with no project's test (2 steps, in game; EDGEbuilder #12)",
-     "Close, and solo mode ending under Edit's test (5 steps, in game)"
+     "Close, and solo mode ending under Edit's test (5 steps, in game)",
+     "Show in Game with the overlay passive's test (4 steps, in game with REDcode; EDGEbuilder #9)"
     ]
    },
    "handTests": [
+    {
+     "name": "Show in Game with the overlay passive (0.14.1, in game with REDcode; EDGEbuilder #9)",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-12-01 (1739b90, e3d551f) after REDcode's hand test of Sector Tools L1: after Show in Game the camera sat at the node and could not be moved. Likely cause: the overlay is passive after a click in VS Code, so EDGEbuilder hears no mouse or keys until F10. focus now says so in a message and in its answer's new note field (also when the Editor camera setting is off). Answered on #9; REDcode needs no change."
+    },
     {
      "name": "Close, and solo mode ending under Edit (0.14.1, in game)",
      "steps": 5,
