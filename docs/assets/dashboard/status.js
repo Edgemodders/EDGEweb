@@ -2051,7 +2051,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC1",
-     "what": "Rename the pack's Nexus page 39316 to EDGEanim (renamed from Animation Tools, 2026-12-02), put the EDGEmodders header on the redrawn nexus.png, and say when to release it (AT3r; the in-game test AT3 passed 2026-11-24)",
+     "what": "Say when to release the EDGEanim pack (AT3r; the in-game test AT3 passed 2026-11-24). Its Nexus page 39316 is ready: renamed description pushed and the header on nexus.png (2026-12-02); the page's title may stay Animation Tools for searches",
      "since": "2026-11-22"
     },
     {
