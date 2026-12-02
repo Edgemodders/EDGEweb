@@ -5151,10 +5151,10 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "C3 test (Chooms! posts by themselves)",
-     "steps": 12,
+     "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (his code not yet deployed to the PC; a save past Playing for Time needed)"
+     "note": "docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny's and the logos' code not yet deployed to the PC"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -5249,7 +5249,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB2",
-     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 46 of 91 in (2026-12-01): every person's portrait and body; Judy, Panam, Jackie and Rogue complete; still to take: the other people's places, Johnny's optional portrait, and the 17 corporation and gang profile pictures",
+     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 63 of 91 in (2026-12-02): every person's portrait and body; Judy, Panam, Jackie and Rogue complete; the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places and Johnny's optional portrait",
      "since": "2026-11-21"
     }
    ],
@@ -5259,7 +5259,7 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "checkedBy": "EDGEmobile session, 2026-12-01 (the first 46 dossier pictures committed; the C3 test is next)"
+   "checkedBy": "EDGEmobile session, 2026-12-02 (gang and corporation logos from the player's game, 185 offline checks; the C3 test is next)"
   },
   {
    "name": "EDGEmods",
