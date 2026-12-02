@@ -1346,9 +1346,9 @@ window.EDGE_STATUS = {
     {
      "name": "Maps: one bended road in a Hong Kong sector (road spike R2)",
      "steps": 6,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built and deployed 2026-12-02 (hong-kong-roads, through EDGEdeck): a new sector with one of the game's bended road nodes, 123 m of a Night City road template (a straight run, a 90 degree turn, a straight run) at the Star Ferry landing, and one unbent piece as a control. docs/maps.md, \"R2 test\""
+     "note": "Passed with findings on 2026-12-02 (dev PC, steps 1 to 6): a mod's sector holds one of the game's bended road nodes, and 123 m of a Night City road template shows and bends as laid out. V stands about 0.3 m under the road's surface (the road has no collision yet) and fell through at a sidewalk (cause unverified). Next for roads: collision. docs/maps.md, \"R2 test: results\""
     },
     {
      "name": "Mod Editor: ME1, REDnode 0.80.0",
@@ -1493,7 +1493,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-02 (#57 step 2 agreed and built in REDnode 0.86.0; its in-game test not run); maps session (Claude), 2026-12-02 (road spike R2 built and deployed, not run)"
+   "checkedBy": "REDnode session (Claude), 2026-12-02 (#57 step 2 agreed and built in REDnode 0.86.0; its in-game test not run); maps session (Claude), 2026-12-02 (road spike R2 passed in game with findings)"
   },
   {
    "name": "REDcode",
@@ -5752,7 +5752,7 @@ window.EDGE_STATUS = {
    "handTests": [],
    "ownerSpotTests": [],
    "waitingOn": [
-    "REDnode: road spike R2's in-game test (one bended road in a Hong Kong sector), which says whether roads can be laid as lines with the game's own road templates"
+    "REDnode: the road spikes. R2 passed on 2026-12-02 (roads can be laid as lines with the game's own road templates); road collision is next, then the map package's design"
    ],
    "ownerActions": [
     {
