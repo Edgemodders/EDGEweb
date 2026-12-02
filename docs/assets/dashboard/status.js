@@ -1341,7 +1341,14 @@ window.EDGE_STATUS = {
      "steps": 7,
      "status": "failed",
      "ranBy": "owner",
-     "note": "Third run 2026-11-29 (hong-kong-map-12, Map place spike 0.4.0): every step passed but the arrival. The map opens on the city, a click on Star Ferry Pier takes V in, V's marker and the weather behave. Fault: V arrived in haze, unable to move, until the hub menu was opened and closed (the hub left half open, likely). Fourth run the same day (hong-kong-map-15): the arrival is fixed and the district badges pass. Left: the hub still shows for a moment before the teleport, both maps open on the wrong place with V in Hong Kong, and the map gives no way back to Night City. Script fixes (hong-kong-map-16) wait for a game restart. docs/maps.md, \"MS1 e and f: fourth run\""
+     "note": "Third run 2026-11-29 (hong-kong-map-12, Map place spike 0.4.0): every step passed but the arrival. The map opens on the city, a click on Star Ferry Pier takes V in, V's marker and the weather behave. Fault: V arrived in haze, unable to move, until the hub menu was opened and closed (the hub left half open, likely). Fourth run the same day (hong-kong-map-15): the arrival is fixed and the district badges pass. Left: the hub still shows for a moment before the teleport, both maps open on the wrong place with V in Hong Kong, and the map gives no way back to Night City. Script fixes (hong-kong-map-16) are in the game since 2026-12-02, awaiting the owner's run (four checks). docs/maps.md, \"MS1 e and f: fourth run\""
+    },
+    {
+     "name": "Maps: one bended road in a Hong Kong sector (road spike R2)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built and deployed 2026-12-02 (hong-kong-roads, through EDGEdeck): a new sector with one of the game's bended road nodes, 123 m of a Night City road template (a straight run, a 90 degree turn, a straight run) at the Star Ferry landing, and one unbent piece as a control. docs/maps.md, \"R2 test\""
     },
     {
      "name": "Mod Editor: ME1, REDnode 0.80.0",
@@ -1486,7 +1493,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-02 (#57 step 2 agreed and built in REDnode 0.86.0; its in-game test not run)"
+   "checkedBy": "REDnode session (Claude), 2026-12-02 (#57 step 2 agreed and built in REDnode 0.86.0; its in-game test not run); maps session (Claude), 2026-12-02 (road spike R2 built and deployed, not run)"
   },
   {
    "name": "REDcode",
@@ -5689,6 +5696,64 @@ window.EDGE_STATUS = {
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
    "checkedBy": "EDGEkit session (EDGEguide), 2026-11-28"
+  },
+  {
+   "name": "EDGEmap",
+   "code": "MP",
+   "ownerSeq": 2,
+   "group": "In development",
+   "role": "Map making: a map framework for REDnode, app packs built on it (Map Maker first), and a VS Code extension that lays out a city map and bakes it into a mod",
+   "stage": "in development",
+   "version": "0.0.1",
+   "lastTag": null,
+   "lastTagDate": null,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": null,
+   "sessions": [],
+   "checkedBy": "REDnode maps session (Claude), 2026-12-02 (M0: the repo set up)",
+   "plan": {
+    "name": "M0, then the design",
+    "source": "docs/design.md, docs/index.md",
+    "phases": [
+     {
+      "id": "M0",
+      "title": "Repo and scaffold",
+      "status": "done"
+     },
+     {
+      "id": "D",
+      "title": "The design: the map package, then the phases to the first milestone (paint roads, add buildings, bake, deploy, play)",
+      "status": "planned"
+     }
+    ]
+   },
+   "nextRelease": {
+    "version": null,
+    "needs": [
+     "Nothing to release yet: the design comes first"
+    ]
+   },
+   "handTests": [],
+   "ownerSpotTests": [],
+   "waitingOn": [
+    "REDnode: road spike R2's in-game test (one bended road in a Hong Kong sector), which says whether roads can be laid as lines with the game's own road templates"
+   ],
+   "ownerActions": [
+    {
+     "ref": "MP1",
+     "what": "Upload the GitHub social preview (docs/assets/brand/social.png, Settings > General)",
+     "since": "2026-12-02"
+    },
+    {
+     "ref": "MP2",
+     "what": "Check that the organisation secrets VSCE_PAT, OVSX_PAT and NEXUS_KEY reach the EDGEmap repo (needed only at a first release)",
+     "since": "2026-12-02"
+    }
+   ],
+   "risks": [
+    "The map framework is not defined yet",
+    "The Hong Kong scene is real map data (OpenStreetMap under ODbL, SRTM): not for release as it is"
+   ]
   },
   {
    "name": "VATS",
