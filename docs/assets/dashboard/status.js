@@ -1353,9 +1353,9 @@ window.EDGE_STATUS = {
     {
      "name": "Maps: the road's collision (road spike R3)",
      "steps": 6,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built and deployed 2026-12-02 (hong-kong-roads-2, through EDGEdeck): 369 unseen box colliders along the test road's centre line, turned with the curve, one for the roadway and one per sidewalk for every metre, in an entity placed by the road's sector. Unverified: turned boxes, and an unseen solid placed by a sector. docs/maps.md, \"R3 test\""
+     "note": "Passed on 2026-12-02 (dev PC, hong-kong-roads-2): V steps up the kerb, the road and sidewalks are solid through the turn, V drops off the edges, bullets hit. So turned box colliders work and a sector may place an unseen solid. Seen: a pink wall at the turn's end that V walks through (likely a map mesh, unverified). Raised by the owner: footstep sounds follow the collider's physical material; a build with asphalt and concrete is packed, not deployed. docs/maps.md, \"R3 test: results\""
     },
     {
      "name": "Mod Editor: ME1, REDnode 0.80.0",
