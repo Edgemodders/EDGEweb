@@ -2531,16 +2531,16 @@ window.EDGE_STATUS = {
      },
      {
       "id": "M6",
-      "title": "Setup: Move library and Get frameworks shipped; requirements to do",
-      "status": "in progress"
+      "title": "Setup: Move library and Get frameworks shipped; requirements built 2026-12-02, unreleased",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.35.0",
     "needs": [
-     "No next version named; nothing unreleased on main",
-     "M6's last part (requirements) waits on Nexus"
+     "Requirements (M6 part 3) is on main, built 2026-12-02; the owner says when to release",
+     "Hand tests 45 to 49 for it after the release"
     ]
    },
    "handTests": [
@@ -2655,6 +2655,41 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Since 0.34.4. Run by script on 2026-11-27 on a scratch profile (EDGEweb), as expected; waiting for the owner"
+    },
+    {
+     "name": "45 Requirements of a framework, no sign-in",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "note": "For 0.35.0, not released yet; editor only, no sign-in"
+    },
+    {
+     "name": "46 'needs 1 mod', the Needs filter and the details",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "note": "For 0.35.0, not released yet; editor only, no sign-in"
+    },
+    {
+     "name": "47 Requirements from Nexus, Premium",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "note": "For 0.35.0; needs a Premium sign-in and a Mod manager download: the owner's"
+    },
+    {
+     "name": "48 Requirements from Nexus, free account",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "note": "For 0.35.0; needs a free account and the nxm handler: the owner's"
+    },
+    {
+     "name": "49 Requirements from the command line and assistants",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "note": "For 0.35.0; scratch library, no sign-in"
     }
    ],
    "ownerSpotTests": [
@@ -2706,7 +2741,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "The FOMOD installer (a contributor's PR) was released before the owner ran any of tests 31 to 35"
    ],
-   "checkedBy": "EDGEdeck session, 2026-11-29"
+   "checkedBy": "EDGEdeck session, 2026-12-02"
   },
   {
    "name": "EDGEbuilder",
