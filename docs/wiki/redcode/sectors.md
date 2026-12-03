@@ -218,7 +218,7 @@ A layer draws only its things that matched, so turning one on is quick and the v
 
 Tested by REDcode's developer and by script.
 
-{% include shot.html src="/assets/shots/redcode/sectors-overlaps-why.png" caption="Why a sector is listed" shows="The Overlaps tab with Helpers, Proxies, Nearby and Sector and Area above the list, one row opened to its Why lines (each of its things beside the opened sector's thing it meets), and in the 3D view the two things of the clicked line selected and framed." %}
+{% include shot.html src="/assets/shots/redcode/sectors-overlaps-why.png" caption="Why a sector is listed" alt="A sector's 3D view with the Overlaps tab open: 4 sectors reach in, Sector, Area, Nearby, Helpers and Proxies above the list, the row exterior_-21_7_0_0 set to Shown and opened to its three Why lines, and in the view a planter and the piece of sidewalk it meets, selected and framed." shows="The Overlaps tab with Helpers, Proxies, Nearby and Sector and Area above the list, one row opened to its Why lines (each of its things beside the opened sector's thing it meets), and in the 3D view the two things of the clicked line selected and framed." %}
 
 {% include shot.html src="/assets/shots/redcode/sectors-the-overlaps-tab.png" caption="The Overlaps tab" shows="A sector's 3D view with the Overlaps tab open: rows grouped as Neighbours, Other levels and Global, each row with its Off, Ghost and Shown switch and an open icon, one row set to Ghost and its things drawn see-through in light blue around the opened sector." %}
 
@@ -325,7 +325,7 @@ Tested by REDcode's developer, Debug and the requests included.
 
 They stay in step: a pick in the 3D view selects its entry in the tree, and a click on an entry in the tree picks the thing in 3D. **To Tab** works on a mesh's and a table's Tree too.
 
-{% include shot.html src="/assets/shots/redcode/sectors-tree-beside.png" caption="The tree beside the view" shows="A sector's 3D view with the tree in its own tab beside it: a soda can picked in 3D, and its nodeData entry selected and shown in the tree on the right." %}
+{% include shot.html src="/assets/shots/redcode/sectors-tree-beside.png" caption="The tree beside the view" alt="A sector's 3D view on the left with one soda can selected, drawn in green beside a planter, and the same file's tree in its own tab on the right, open at the can's nodeData entry 54 with its values." shows="A sector's 3D view with the tree in its own tab beside it: a soda can picked in 3D, and its nodeData entry selected and shown in the tree on the right." %}
 
 ## In the game
 
