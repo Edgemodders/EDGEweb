@@ -2979,8 +2979,7 @@ window.EDGE_STATUS = {
      "T0 Tools probe's test (10 steps, in game), then switch Tools on",
      "The Library panel's title's test (3 steps, in game)",
      "One row for a packed project file's test (3 steps, in game)",
-     "Delete a scene's test (7 steps, in game)",
-     "Import's tooltip with no project's test (2 steps, in game; EDGEbuilder #12)",
+     "Delete a scene's R1 (Esc closes the dialog; 1 step, in game)",
      "Close, and solo mode ending under Edit's test (5 steps, in game)",
      "Show in Game with the overlay passive's test (4 steps, in game with REDcode; EDGEbuilder #9)"
     ]
@@ -3023,17 +3022,17 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Delete a scene (0.14.1, in game)",
-     "steps": 7,
-     "status": "not run",
+     "steps": 8,
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "Built 2026-11-28 at the owner's ask (31a69c3), the question as a modal dialog at the screen's centre the same day (3074224): the file to Windows' Recycle Bin, an open scene closed first, a shown one hidden first. Checked in REDnode's host with real clicks. Test 29 in the game has the earlier in-panel question; the dialog is not deployed yet."
+     "note": "Built 2026-11-28 at the owner's ask (31a69c3), the question as a modal dialog at the screen's centre the same day (3074224): the file to Windows' Recycle Bin, an open scene closed first, a shown one hidden first. Steps 1 to 7 passed in game on 2026-12-03 on test 32. Found: Esc did not reach the dialog (the overlay went passive, the dialog still waiting); fixed after (39452f8, the dialog holds Esc with Keyboard Lock), R1 checks it on the next build. Step 1 reworded: a bake's own Delete is expected."
     },
     {
      "name": "Import's tooltip with no project (0.14.1, in game; EDGEbuilder #12)",
      "steps": 2,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-11-28 (5f58cab) for EDGEfab's ask: a disabled Import says 'Open a REDcode Project to receive the import'. Checked in REDnode's host: REDnode's tooltip shows on a disabled button."
+     "note": "Built 2026-11-28 (5f58cab) for EDGEfab's ask: a disabled Import says 'Open a REDcode Project to receive the import'. Passed in game on 2026-12-03 on test 32, both steps. The owner found going to the Bake tab for Refresh confusing; the Library tab's Refresh asks REDcode too, and the panel's line and Refresh's tooltip now say so (39452f8)."
     },
     {
      "name": "Previews, Explorer, Pick under the cursor, Library drawer, Drop at click outline, Import file picker, About guide (0.14.0, in game)",
