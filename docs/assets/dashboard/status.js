@@ -1522,7 +1522,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-02 (#67's research plan proposed; 0.86.0 built, not deployed)"
+   "checkedBy": "REDnode session (Claude), 2026-12-02 (#67's research plan proposed; 0.86.0 built, not deployed); maps session (Claude), 2026-12-02 (road spike R2 passed in game with findings)"
   },
   {
    "name": "REDcode",
