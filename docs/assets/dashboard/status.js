@@ -2983,7 +2983,6 @@ window.EDGE_STATUS = {
     "needs": [
      "Open in REDcode's step 5 and R1 (in game with REDcode 0.10.18), then switch it on (Features in src/protocol.ts and the manifest's calls)",
      "Switch Tools on (T0 passed 2026-12-03)",
-     "The Library panel's title's test (3 steps, in game)",
      "Delete a scene's R1 (Esc closes the dialog; 1 step, in game)",
      "The app key and the drawers' test (4 steps, in game)",
      "Drops with no scene open's test (4 steps, in game)"
@@ -3021,9 +3020,9 @@ window.EDGE_STATUS = {
     {
      "name": "The Library panel's title (0.14.1, in game)",
      "steps": 3,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-12-03 (681bbe6) at the owner's ask, from the Scene id test: the Library tab's panel is titled Selected Scene, Selected Bake, Selected Folder or Selected Model by what is picked, and a bake's list of scenes has the heading Scenes in this bake. Deployed on 2026-12-03 as test 33."
+     "note": "Built 2026-12-03 (681bbe6) at the owner's ask, from the Scene id test: the Library tab's panel is titled Selected Scene, Selected Bake, Selected Folder or Selected Model by what is picked, and a bake's list of scenes has the heading Scenes in this bake. Passed in game on 2026-12-03 on test 33, all three steps; at the owner's ask, Selected Model is now Selected Asset (87e1181)."
     },
     {
      "name": "Scene id (0.14.1, in game; EDGEbuilder #6 ask 2)",
