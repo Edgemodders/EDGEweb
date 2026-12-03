@@ -4805,7 +4805,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.37",
+   "version": "0.0.38",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-02",
@@ -5015,9 +5015,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "The rename",
-     "steps": 11,
-     "status": "not run",
-     "note": "A check of the rename from EDGEdir to EDGEdirector (0.0.37 with the game app 0.7.3): in VS Code and a browser with a stand-in; two steps need the game's files and REDbridge"
+     "steps": 12,
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "A check of the rename from EDGEdir to EDGEdirector. Round 1 on 0.0.37 with the game app 0.7.3 (2026-12-02): steps 1 to 9 and 11 as expected; step 10's words were wrong and are changed; a fault found (the game app was not told of unsaved scenes), fixed in 0.0.38. Not run: step 12, which checks the fix, and step 10 as reworded"
     }
    ],
    "ownerSpotTests": [
@@ -5154,7 +5155,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGEdirector's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-02 (the rename's check of 11 steps added, not run)"
+   "checkedBy": "EDGEdirector session, 2026-12-03 (the rename's check, round 1 recorded; 0.0.38 with its fix, rerun asked)"
   },
   {
    "name": "EDGEmobile",
