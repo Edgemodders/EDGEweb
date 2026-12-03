@@ -3587,7 +3587,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb (script), 2026-12-02",
-     "note": "Steps 1 to 3 by script on 683705e, pictures for the owner (EM9): the car-paint front reflects with hard-edged white patches (its bake is even, metal 1, roughness 0.4: REDcode's room light mirrored through the dents; the owner judges), the back's glow blows out (painted into the color until REDcode #42), the sneakers' leather glossier than the canvas, the sole matte. Step 5 as expected on acf9690 (2026-12-02). Step 4 redrew before a save but hardly changed: it chose a canvas preset, and the canvas has none glossier than its texture; reworded to turn the glossy red latex matte (ac48fa8, dist\\edgemat-main-ac48fa8.vsix), to run again. Repeated preset labels now show their range. Needs REDcode 0.10.15 or later. For 0.3.5"
+     "note": "Every step as expected by script; the owner's look still to come (pictures, EM9): the car-paint front reflects with hard-edged white patches (its bake is even, metal 1, roughness 0.4: REDcode's room light mirrored through the dents; the owner judges), the sneakers' leather glossier than the canvas, the sole matte; step 4 (reworded: the canvas has no preset glossier than its texture) turns the red latex matte before a save and back, on ac48fa8. Repeated preset labels now show their range. Needs REDcode 0.10.15 or later. For 0.3.5"
     },
     {
      "name": "Smooth mask edges",
@@ -3616,6 +3616,12 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "EDGEweb (script), 2026-12-02",
      "note": "Passed by script on acf9690, all 6 steps: red on a road gives a note and the 24 closest greys, gray finds all 72, zzz names dark grey, grey, light grey. Built 2026-12-02 (#20, acf9690, dist\\edgemat-main-acf9690.vsix): the color filter shows a surface's closest colors when none is named so (a road's asphalt has greys only), gray finds grey, other words name the surface's colors. Editor only; for 0.3.5"
+    },
+    {
+     "name": "Glass and glow in the 3D view",
+     "steps": 5,
+     "status": "not run",
+     "note": "Built 2026-12-03 (2f59e9a, dist\\edgemat-main-2f59e9a.vsix): a glow sent as emissive at EmissiveEV's strength, so it stays lit with the light down; glass see-through with its tint (opacity 0.3, unverified until M5's calibration). Needs REDcode 0.10.18 or later (REDcode #42); older REDcodes keep the painted glow. shine-check and the smoke test pass. Editor only; for 0.3.5"
     },
     {
      "name": "Shared keys",
@@ -3699,16 +3705,6 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "REDcode",
-     "what": "Release openMesh (built on REDcode main 178ca04, 2026-11-28): EDGEmat's View in 3D uses it already, so the look clicked opens; older REDcodes keep the status-bar hint",
-     "ref": "REDcode #38"
-    },
-    {
-     "who": "REDcode",
-     "what": "Release glass and glow in the 3D view (opacity, emissive and emissiveIntensity on a rendered material; built on REDcode main 6d030cd, 2026-12-01): EDGEmat sends them next",
-     "ref": "REDcode #42"
-    },
-    {
-     "who": "REDcode",
      "what": "A live material shader from EDGEmat in the 3D view (GLSL, array textures, uniforms; a slider drag redraws; the baked maps as the fallback): step 2 of M5's plan toward the game's look, filed 2026-12-02",
      "ref": "REDcode #43"
     }
@@ -3760,7 +3756,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-02 (EDGEweb's run of 2026-12-02 recorded: closest colors passed by script, shine step 5 as expected and step 4 reworded; repeated preset labels show their range; #20 built and closed; EDGEweb's nightly ask answered; M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
+   "checkedBy": "EDGEmat session, 2026-12-03 (glass and glow in View in 3D built with REDcode 0.10.18's fields, hand test not run; shine steps 4 and 5 rerun as expected by EDGEweb; REDcode #38 and #42 released in 0.10.18; earlier: EDGEweb's run of 2026-12-02 recorded: closest colors passed by script, shine step 5 as expected and step 4 reworded; repeated preset labels show their range; #20 built and closed; EDGEweb's nightly ask answered; M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
