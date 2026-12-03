@@ -4693,11 +4693,11 @@ window.EDGE_STATUS = {
      "note": "Steps 1 to 6 by script, 7 to 10 by the owner"
     },
     {
-     "name": "Normals made for a model without them (offline)",
-     "steps": 1,
-     "status": "passed",
+     "name": "Normals made for a model without them (offline, then a look in VS Code)",
+     "steps": 4,
+     "status": "partly run",
      "ranBy": "script",
-     "note": "Passed 2026-12-02 on 7e67fde (normals-check.mjs, 3 checks: a box keeps sharp edges, a sphere comes out smooth, a dense part without normals is simplified, not refused; the smoke test and names-check again). Fixes the open finding from F3c's run 5: a GLB without normals got flat ones, faceted, and a part over about 16,000 triangles was refused"
+     "note": "Part B (3 steps in VS Code on dist/edgefab-0.2.1-7e67fde.vsix, no game or key) not run. Part A passed 2026-12-02 on 7e67fde (normals-check.mjs, 3 checks: a box keeps sharp edges, a sphere comes out smooth, a dense part without normals is simplified, not refused; the smoke test and names-check again). Fixes the open finding from F3c's run 5: a GLB without normals got flat ones, faceted, and a part over about 16,000 triangles was refused"
     },
     {
      "name": "Release tests on the released build: smoke, core package, keys checks, bridge check, package check",
