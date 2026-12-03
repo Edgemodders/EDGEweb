@@ -2683,14 +2683,14 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0, not released yet; editor only, no sign-in"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; waiting for the owner"
     },
     {
      "name": "46 'needs 1 mod', the Needs filter and the details",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0, not released yet; editor only, no sign-in"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; its three side findings (a filter left empty, the loadout count, a UTC date) fixed in c28ac68; waiting for the owner"
     },
     {
      "name": "47 Requirements from Nexus, Premium",
@@ -2711,7 +2711,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0; scratch library, no sign-in"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; waiting for the owner"
     }
    ],
    "ownerSpotTests": [
@@ -2763,7 +2763,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "The FOMOD installer (a contributor's PR) was released before the owner ran any of tests 31 to 35"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-02"
+   "checkedBy": "EDGEdeck session, 2026-12-03 (EDGEweb's 12-02 run of tests 45, 46 and 49 recorded, as expected by script; its side findings fixed in c28ac68; 0.35.0 waits on the owner's go)"
   },
   {
    "name": "EDGEbuilder",
