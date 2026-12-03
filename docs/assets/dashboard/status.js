@@ -2981,14 +2981,22 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.14.1",
     "needs": [
-     "Open in REDcode's test (5 steps, in game with REDcode 0.10.18, released 2026-12-02), then switch it on (Features in src/protocol.ts and the manifest's calls)",
-     "T0 Tools probe's test (10 steps, in game), then switch Tools on",
+     "Open in REDcode's step 5 and R1 (in game with REDcode 0.10.18), then switch it on (Features in src/protocol.ts and the manifest's calls)",
+     "Switch Tools on (T0 passed 2026-12-03)",
      "The Library panel's title's test (3 steps, in game)",
      "Delete a scene's R1 (Esc closes the dialog; 1 step, in game)",
-     "The app key and the drawers' test (4 steps, in game)"
+     "The app key and the drawers' test (4 steps, in game)",
+     "Drops with no scene open's test (4 steps, in game)"
     ]
    },
    "handTests": [
+    {
+     "name": "Drops with no scene open (0.14.1, in game)",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-12-03 (97703bf), found by the owner in the T0 test: with no scene open, Drop at click showed the outline but a click dropped nothing, with no reason seen. Now every Drop button is greyed out with a tooltip to open a scene first, and Drop at click does not start from any way in. Not deployed yet."
+    },
     {
      "name": "The app key and the drawers (0.14.1, in game)",
      "steps": 4,
@@ -3174,9 +3182,9 @@ window.EDGE_STATUS = {
     {
      "name": "T0 Tools probe (built, switched off in 0.14.0; in game)",
      "steps": 10,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "2026-11-24: checked in REDnode's host; the newest 0.14.0 build and edgebuilder-tool-probe deployed 2026-11-25, the game steps not run"
+     "note": "2026-11-24: checked in REDnode's host. Passed in game on 2026-12-03 on test 32, all ten steps; it found the Drop at click gap with no scene open (fixed in 97703bf)."
     },
     {
      "name": "0.14.0 release check: Open in REDcode and Tools switched off (in game)",
