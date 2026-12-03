@@ -4994,6 +4994,12 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "script",
      "note": "14 of 14 on 0.0.33 with EDGEdirector 0.7.0 (2026-11-26), in VS Code with a stand-in. Nobody listened: that sound is heard is the owner's to say (Test I). MP3 and FLAC not tried. Its four small fixes in 0.0.34 with EDGEdirector 0.7.1 passed their rerun the same day"
+    },
+    {
+     "name": "The rename",
+     "steps": 11,
+     "status": "not run",
+     "note": "A check of the rename from EDGEdir to EDGEdirector (0.0.37 with the game app 0.7.3): in VS Code and a browser with a stand-in; two steps need the game's files and REDbridge"
     }
    ],
    "ownerSpotTests": [
@@ -5130,7 +5136,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGEdirector's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdir session, 2026-12-01"
+   "checkedBy": "EDGEdirector session, 2026-12-02 (the rename's check of 11 steps added, not run)"
   },
   {
    "name": "EDGEmobile",
