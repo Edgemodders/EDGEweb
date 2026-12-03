@@ -3166,10 +3166,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Open in REDcode (built, switched off in 0.14.0; in game with REDcode 0.10.18)",
-     "steps": 5,
-     "status": "not run",
+     "steps": 6,
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "Built 2026-11-25 (EDGEbuilder #11, part 1): an arrow in the Sector drawer and a button in Selected Node call REDcode openSector; the manifest lists redcode.openSector in calls, so REDnode asks once. Checked in REDnode host with REDcode package 0.4.0 from its checkout: the Mod Manager hint until allowed, the request carries the sector and entry 288, no-window and opened answers. Not deployed; the game steps need REDcode 0.10.18 released"
+     "note": "Built 2026-11-25 (EDGEbuilder #11, part 1): an arrow in the Sector drawer and a button in Selected Node call REDcode openSector; the manifest lists redcode.openSector in calls, so REDnode asks once. Steps 1 to 4 passed in game on 2026-12-03 on test 32 with REDcode 0.10.18. Found: presses before the OK gave the same words each time, so nothing seemed to happen; a second press now says it is still waiting (46cf3bf, R1). Step 5 (VS Code closed) and R1 to run."
     },
     {
      "name": "T0 Tools probe (built, switched off in 0.14.0; in game)",
