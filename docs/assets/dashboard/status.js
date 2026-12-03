@@ -183,6 +183,16 @@ window.EDGE_STATUS = {
    "updated": "2026-11-28"
   },
   {
+   "repo": "EDGEmat",
+   "number": 20,
+   "title": "Setup editor: the colour filter finds nothing on world surfaces; fall back to the closest colours",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-02",
+   "updated": "2026-12-02"
+  },
+  {
    "repo": "EDGEquest",
    "number": 2,
    "title": "Raw nodes: open them at the node with REDcode's openFile (REDcode #12)",
@@ -388,26 +398,6 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDcode",
-   "number": 38,
-   "title": "3D view: open a mesh on a given look (for EDGEmat's View in 3D)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-28",
-   "updated": "2026-11-30"
-  },
-  {
-   "repo": "REDcode",
-   "number": 39,
-   "title": "A made clip added to the Library is not the agreed anim item (EDGEdir cannot list it)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-29",
-   "updated": "2026-11-30"
-  },
-  {
-   "repo": "REDcode",
    "number": 40,
    "title": "A first-person camera layer for V's clips (where V looks), for EDGEmobile's phone clip",
    "labels": [
@@ -434,6 +424,16 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-01",
+   "updated": "2026-12-02"
+  },
+  {
+   "repo": "REDcode",
+   "number": 43,
+   "title": "3D view: a live material shader from EDGEmat (layers drawn per pixel, uniforms updated while editing)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-02",
    "updated": "2026-12-02"
   },
   {
@@ -525,6 +525,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-11-25",
    "updated": "2026-11-25"
+  },
+  {
+   "repo": "REDnode",
+   "number": 67,
+   "title": "Draw a window's page onto a mesh in the world: the phone prop's screen, for EDGEphone's phone clip",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-02",
+   "updated": "2026-12-02"
   },
   {
    "repo": "REDsave",
@@ -728,7 +738,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-02",
-   "commitsSinceTag": 5,
+   "commitsSinceTag": 23,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1517,10 +1527,10 @@ window.EDGE_STATUS = {
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
    "version": "0.10.18",
-   "lastTag": "v0.10.17",
-   "lastTagDate": "2026-11-25",
+   "lastTag": "v0.10.18",
+   "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-02",
-   "commitsSinceTag": 106,
+   "commitsSinceTag": 12,
    "sessions": [
     "REDcode"
    ],
@@ -2496,8 +2506,8 @@ window.EDGE_STATUS = {
    "version": "0.34.4",
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 5,
+   "lastCommit": "2026-12-02",
+   "commitsSinceTag": 6,
    "sessions": [
     "EDGEdeck"
    ],
@@ -2761,7 +2771,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-12-02",
-   "commitsSinceTag": 20,
+   "commitsSinceTag": 21,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3454,7 +3464,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-02",
-   "commitsSinceTag": 30,
+   "commitsSinceTag": 32,
    "sessions": [
     "EDGEmat"
    ],
@@ -4529,7 +4539,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-02",
-   "commitsSinceTag": 23,
+   "commitsSinceTag": 24,
    "sessions": [
     "EDGEfab"
    ],
@@ -5132,7 +5142,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-01",
+   "lastCommit": "2026-12-02",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -5773,7 +5783,7 @@ window.EDGE_STATUS = {
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-02",
-   "commitsSinceTag": null,
+   "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode maps session (Claude), 2026-12-02 (M0: the repo set up)",
    "plan": {
@@ -6072,7 +6082,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-02",
-   "commitsSinceTag": 773,
+   "commitsSinceTag": 807,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
