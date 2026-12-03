@@ -2981,8 +2981,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.14.1",
     "needs": [
-     "Switch Open in REDcode on (passed 2026-12-03; Features in src/protocol.ts and the manifest's calls)",
-     "Switch Tools on (T0 passed 2026-12-03)"
+     "Prepared on main 2026-12-03 (7ca5163): every test passed, Open in REDcode and Tools switched on. Held at the owner's word until their Nexus account works again (a release goes to GitHub and Nexus together); only the owner can say when"
     ]
    },
    "handTests": [
