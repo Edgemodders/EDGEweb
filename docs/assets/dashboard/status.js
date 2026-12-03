@@ -2984,7 +2984,6 @@ window.EDGE_STATUS = {
      "Open in REDcode's test (5 steps, in game with REDcode 0.10.18, released 2026-12-02), then switch it on (Features in src/protocol.ts and the manifest's calls)",
      "T0 Tools probe's test (10 steps, in game), then switch Tools on",
      "The Library panel's title's test (3 steps, in game)",
-     "One row for a packed project file's test (3 steps, in game)",
      "Delete a scene's R1 (Esc closes the dialog; 1 step, in game)",
      "Show in Game with the overlay passive's test (4 steps, in game with REDcode; EDGEbuilder #9)"
     ]
@@ -3021,9 +3020,9 @@ window.EDGE_STATUS = {
     {
      "name": "One row for a packed project file (0.14.1, in game)",
      "steps": 3,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-11-28 at the owner's ask: a project file its packed archive put in the game is one Assets row, 'project <name> · in game'. The merge is in the smoke test."
+     "note": "Built 2026-11-28 at the owner's ask: a project file its packed archive put in the game is one Assets row, 'project <name> · in game'. The merge is in the smoke test. Passed in game on 2026-12-03 on test 32, all three steps."
     },
     {
      "name": "Delete a scene (0.14.1, in game)",
