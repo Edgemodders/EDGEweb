@@ -992,6 +992,11 @@ window.EDGE_STATUS = {
       "id": "SM1-SM2",
       "title": "Save Manager for REDnode app pack (Nexus 39757): the game's saves like files in File Explorer, in virtual folders; SM1 passed in game 2026-12-01 (all 11 steps); released as 0.1.2 on 2026-12-01 with REDnode 0.84.0 (run 46712783956)",
       "status": "done"
+     },
+     {
+      "id": "#67",
+      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): research plan proposed in docs/overlay.md (R67-0 static reading, R67-1 a spike of the overlay drawing it warped, R67-2 the game's world UI or a dynamic texture); waits on the owner's agreement",
+      "status": "planned"
      }
     ]
    },
@@ -1517,7 +1522,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-02 (#57 step 2 agreed and built in REDnode 0.86.0; its in-game test not run); maps session (Claude), 2026-12-02 (road spike R2 passed in game with findings)"
+   "checkedBy": "REDnode session (Claude), 2026-12-02 (#67's research plan proposed; 0.86.0 built, not deployed)"
   },
   {
    "name": "REDcode",
