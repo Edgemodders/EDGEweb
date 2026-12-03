@@ -2985,16 +2985,23 @@ window.EDGE_STATUS = {
      "T0 Tools probe's test (10 steps, in game), then switch Tools on",
      "The Library panel's title's test (3 steps, in game)",
      "Delete a scene's R1 (Esc closes the dialog; 1 step, in game)",
-     "Show in Game with the overlay passive's test (4 steps, in game with REDcode; EDGEbuilder #9)"
+     "The app key and the drawers' test (4 steps, in game)"
     ]
    },
    "handTests": [
     {
-     "name": "Show in Game with the overlay passive (0.14.1, in game with REDcode; EDGEbuilder #9)",
+     "name": "The app key and the drawers (0.14.1, in game)",
      "steps": 4,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Built 2026-12-01 (1739b90, e3d551f) after REDcode's hand test of Sector Tools L1: after Show in Game the camera sat at the node and could not be moved. Likely cause: the overlay is passive after a click in VS Code, so EDGEbuilder hears no mouse or keys until F10. focus now says so in a message and in its answer's new note field (also when the Editor camera setting is off). Answered on #9; REDcode needs no change."
+     "note": "Built 2026-12-03 (2b26a65), found by the owner in the Show in Game test: EDGEbuilder's app key (REDnode's Key binding) hid the window but left the drawers beside it. The page fills the screen, so REDnode's kit hides only its rn-window and tells it panels (ui.onAppKey); the page now hides its drawers, the preview and the dialog with it. Not deployed yet."
+    },
+    {
+     "name": "Show in Game with the overlay passive (0.14.1, in game with REDcode; EDGEbuilder #9)",
+     "steps": 4,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "Passed in game on 2026-12-03 on test 32, all four steps, with REDcode 0.10.18. Built 2026-12-01 (1739b90, e3d551f) after REDcode's hand test of Sector Tools L1: after Show in Game the camera sat at the node and could not be moved. Likely cause: the overlay is passive after a click in VS Code, so EDGEbuilder hears no mouse or keys until F10. focus now says so in a message and in its answer's new note field (also when the Editor camera setting is off). Answered on #9; REDcode needs no change."
     },
     {
      "name": "Close, and solo mode ending under Edit (0.14.1, in game)",
