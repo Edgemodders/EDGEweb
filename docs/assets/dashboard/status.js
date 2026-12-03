@@ -2995,14 +2995,14 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Built 2026-12-03 (97703bf), found by the owner in the T0 test: with no scene open, Drop at click showed the outline but a click dropped nothing, with no reason seen. Now every Drop button is greyed out with a tooltip to open a scene first, and Drop at click does not start from any way in. Not deployed yet."
+     "note": "Built 2026-12-03 (97703bf), found by the owner in the T0 test: with no scene open, Drop at click showed the outline but a click dropped nothing, with no reason seen. Now every Drop button is greyed out with a tooltip to open a scene first, and Drop at click does not start from any way in. Deployed on 2026-12-03 as test 33."
     },
     {
      "name": "The app key and the drawers (0.14.1, in game)",
      "steps": 4,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Built 2026-12-03 (2b26a65), found by the owner in the Show in Game test: EDGEbuilder's app key (REDnode's Key binding) hid the window but left the drawers beside it. The page fills the screen, so REDnode's kit hides only its rn-window and tells it panels (ui.onAppKey); the page now hides its drawers, the preview and the dialog with it. Not deployed yet."
+     "note": "Built 2026-12-03 (2b26a65), found by the owner in the Show in Game test: EDGEbuilder's app key (REDnode's Key binding) hid the window but left the drawers beside it. The page fills the screen, so REDnode's kit hides only its rn-window and tells it panels (ui.onAppKey); the page now hides its drawers, the preview and the dialog with it. Deployed on 2026-12-03 as test 33."
     },
     {
      "name": "Show in Game with the overlay passive (0.14.1, in game with REDcode; EDGEbuilder #9)",
@@ -3023,7 +3023,7 @@ window.EDGE_STATUS = {
      "steps": 3,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Built 2026-12-03 (681bbe6) at the owner's ask, from the Scene id test: the Library tab's panel is titled Selected Scene, Selected Bake, Selected Folder or Selected Model by what is picked, and a bake's list of scenes has the heading Scenes in this bake. Not deployed yet."
+     "note": "Built 2026-12-03 (681bbe6) at the owner's ask, from the Scene id test: the Library tab's panel is titled Selected Scene, Selected Bake, Selected Folder or Selected Model by what is picked, and a bake's list of scenes has the heading Scenes in this bake. Deployed on 2026-12-03 as test 33."
     },
     {
      "name": "Scene id (0.14.1, in game; EDGEbuilder #6 ask 2)",
