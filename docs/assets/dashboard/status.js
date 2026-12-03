@@ -1764,7 +1764,7 @@ window.EDGE_STATUS = {
      "name": "Choosing bones (TL10)",
      "steps": 10,
      "status": "partly run",
-     "note": "Built 2026-12-02: chosen bones in the Bones tab (click, Ctrl+click, Shift+click, Ctrl+click on joints in the view; Group, Grow, Shrink, Children, Only, Clear), lit in the tree and the view, and a clip laid on them alone (the Add form's On N chosen bones, a block's On list). CB1 to CB10 run by script by EDGEweb on 2026-12-03: as expected but CB2 (Children took the body's muscle helpers, 37 not 20), fixed the same day; retests CB-R1 and CB-R2, and the looks are the owner's (docs/testing.md, Choosing bones (TL10))"
+     "note": "Built 2026-12-02: chosen bones in the Bones tab (click, Ctrl+click, Shift+click, Ctrl+click on joints in the view; Group, Grow, Shrink, Children, Only, Clear), lit in the tree and the view, and a clip laid on them alone (the Add form's On N chosen bones, a block's On list). CB1 to CB10 run by script by EDGEweb on 2026-12-03: as expected but CB2 (Children took the body's muscle helpers, 37 not 20), fixed the same day; the retests CB-R1 to CB-R3 (with Shrink's count fixed again) and TL-R1 (a move near the clip's end kept inside it) as expected by script; the looks are the owner's (docs/testing.md, Choosing bones (TL10))"
     },
     {
      "name": "EDGEmat's live material shader (#43)",
@@ -1776,7 +1776,7 @@ window.EDGE_STATUS = {
      "name": "Hand poses (TL10, first part)",
      "steps": 8,
      "status": "partly run",
-     "note": "Built 2026-12-02: the game's own hands (Fist, Relaxed, Open, Phone grip) read from the modder's game, with Amount and Wrist in the grabbed hand's corner, and Curl toward the game's fist (the fix for R4's thumb and middle joints). anim-core's check:hands passes, 23 of 23 (a held fist plays the game's moment within 0.023 degree). HP1 to HP8 run by script by EDGEweb on 2026-12-03: as expected but HP4's Phone grip, whose first drag came while the pose was read (Amount now waits, retest HP-R1); the hands' looks and HP8's game part are the owner's (docs/testing.md, Hand poses (TL10, first part))"
+     "note": "Built 2026-12-02: the game's own hands (Fist, Relaxed, Open, Phone grip) read from the modder's game, with Amount and Wrist in the grabbed hand's corner, and Curl toward the game's fist (the fix for R4's thumb and middle joints). anim-core's check:hands passes, 23 of 23 (a held fist plays the game's moment within 0.023 degree). HP1 to HP8 run by script by EDGEweb on 2026-12-03: as expected but HP4's Phone grip, whose first drag came while the pose was read (Amount now waits; retest HP-R1 as expected by script); the hands' looks and HP8's game part are the owner's (docs/testing.md, Hand poses (TL10, first part))"
     },
     {
      "name": "Animation Timeline TL2 to TL4",
