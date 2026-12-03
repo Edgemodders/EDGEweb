@@ -2975,9 +2975,9 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.14.1",
     "needs": [
-     "Open in REDcode's test (5 steps, in game with REDcode 0.10.18, not out yet), then switch it on (Features in src/protocol.ts and the manifest's calls)",
+     "Open in REDcode's test (5 steps, in game with REDcode 0.10.18, released 2026-12-02), then switch it on (Features in src/protocol.ts and the manifest's calls)",
      "T0 Tools probe's test (10 steps, in game), then switch Tools on",
-     "Scene id's test (6 steps, in game)",
+     "The Library panel's title's test (3 steps, in game)",
      "One row for a packed project file's test (3 steps, in game)",
      "Delete a scene's test (7 steps, in game)",
      "Import's tooltip with no project's test (2 steps, in game; EDGEbuilder #12)",
@@ -3001,11 +3001,18 @@ window.EDGE_STATUS = {
      "note": "Built 2026-11-29 (6fb88d8) at the owner's ask: a close button that turns Edit and solo mode off before the window goes (REDnode closes only the page; the mod runs on), and a message when solo ends while Edit is on, since other packages' windows come back below EDGEbuilder's Edit layer (found with UI Workbench; REDnode #65 asks that they come back above). Checked in REDnode's host: the close button shows and closes the window. 2026-12-01 (4e7a700), the owner's choice: EDGEbuilder needs REDnode 0.81.0, which fixed #65, and the message is gone; step 3 now expects UI Workbench above EDGEbuilder."
     },
     {
-     "name": "Scene id (0.14.1, in game; EDGEbuilder #6 ask 2)",
-     "steps": 6,
+     "name": "The Library panel's title (0.14.1, in game)",
+     "steps": 3,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Built 2026-11-28 on main (3a897e8): a scene file's own id, kept through a rename and a move, new for Save as; in the service's scenes(), scene-changed and refs(id), and a Library bake's bake.json. The file, the schemas, check and the Library list are in the smoke test. Steps 1 to 4 need only a loaded save."
+     "note": "Built 2026-12-03 (681bbe6) at the owner's ask, from the Scene id test: the Library tab's panel is titled Selected Scene, Selected Bake, Selected Folder or Selected Model by what is picked, and a bake's list of scenes has the heading Scenes in this bake. Not deployed yet."
+    },
+    {
+     "name": "Scene id (0.14.1, in game; EDGEbuilder #6 ask 2)",
+     "steps": 6,
+     "status": "passed",
+     "ranBy": "owner + Claude",
+     "note": "Built 2026-11-28 on main (3a897e8). Passed in game on 2026-12-03 on test 32, all six steps: the id kept through a rename, a new one for Save as, scenes() and refs(id) through the service, a Library bake found its scene after a move (bake.json's new path, same id) and after a rename (listed as the new name, its files renamed). Steps 2, 5 and 6 reworded after (681bbe6): where to rename, Bake into Library rather than the Bake tab, close the scene before moving it."
     },
     {
      "name": "One row for a packed project file (0.14.1, in game)",
@@ -3167,13 +3174,6 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "owner",
      "note": "Passed on 2026-11-27 on test 24: no Open in REDcode in the Sector drawer or Selected Node, no Tools panel in Settings with the tool probe installed, no Calls section in REDnode's Mod Manager."
-    },
-    {
-     "name": "Scene id (in game, 0.14.1)",
-     "steps": 6,
-     "status": "not run",
-     "ranBy": "owner",
-     "note": "Built 2026-11-28 (EDGEbuilder #6 ask 2): a scene file's own id, kept through rename and move, new for Save as; in the service and bake.json, so Bake again finds a moved Library scene. The smoke test covers the file and schemas; not deployed yet"
     }
    ],
    "ownerSpotTests": [
@@ -3254,7 +3254,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-02"
+   "checkedBy": "EDGEbuilder session, 2026-12-03"
   },
   {
    "name": "EDGEwave",
