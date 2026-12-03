@@ -28,7 +28,7 @@ To make clips while you play, in the game itself, see [EDGEanim](edgeanim.html).
 
 An `.anims` file opens on an **Animations** view. It lists the file's animations with their length, and plays the one you pick on its **rig**, the skeleton the animation moves.
 
-The column at the side has four tabs, each with the column's whole height:
+The column at the side has three tabs, and a fourth, **Edit**, on a clip you made. Each has the column's whole height:
 
 | Tab | Holds |
 |---|---|
@@ -52,7 +52,7 @@ What's on the view:
 
 **Try it.** In Game Assets, filter for `synced__q001_00c__male_average` and open the `.anims`. Pick `synced__q001_00c_trauma_arrives_soldiers__land_v1__soldier_01`: the body crouches and drops, in place. Turn on **Root motion**: it travels about 14 metres, and the view follows it.
 
-{% include shot.html caption="The animation view" src="/assets/shots/redcode/animations-view.png" alt="A game .anims file open on the animation view: the grey base male body crouching to drop, on the grid, the toolbar with Frame, Body, Bones, Muscles, Root motion and the rig and body names, and the side column's Clip, Animations and Bones tabs with the list of 13 animations and a Synced set under it." shows="An .anims file open on the animation view: the base male body on the grid, the toolbar with Frame, Body, Bones, Muscles and Root motion and the rig and body names, and the side column's four tabs with the list of animations." %}
+{% include shot.html caption="The animation view" src="/assets/shots/redcode/animations-view.png" alt="A game .anims file open on the animation view: the grey base male body crouching to drop, on the grid, the toolbar with Frame, Body, Bones, Muscles, Root motion and the rig and body names, and the side column's Clip, Animations and Bones tabs with the list of 13 animations and a Synced set under it." shows="An .anims file open on the animation view: the base male body on the grid, the toolbar with Frame, Body, Bones, Muscles and Root motion and the rig and body names, and the side column's tabs (Clip, Animations and Bones on a game file) with the list of animations." %}
 
 ## Synced sets
 
@@ -130,7 +130,7 @@ The steps:
 
 **Saved as you go.** Steps you change and haven't applied yet are kept in the clip's record as you make them. Close the tab before **Apply**, and they come back, still waiting for Apply, when you open the clip again. The status line says how many are waiting.
 
-{% include shot.html caption="The Edit tab" src="/assets/shots/redcode/animations-edit.png" alt="A made clip in the animation view with the Edit tab open: five steps in the list with their move and remove buttons, Apply, Revert, Undo, Redo, Clear and Edit in Blender, the Feet with one row and its slide in cm, Pin All Sliding, the Add a Step form set to Key a bone with Head picked and marked in yellow above the body, and the seven media buttons under the view." shows="A made clip in the animation view with the Edit tab open: two steps in the list, the Feet with three rows and their slide in cm, Pin All Sliding, the Add a Step form for Key a bone with Head picked, Apply, Revert, Undo, Redo, Clear and Edit in Blender, and the seven media buttons under the view." %}
+{% include shot.html caption="The Edit tab" src="/assets/shots/redcode/animations-edit.png" alt="A made clip in the animation view with the Edit tab open: five steps in the list with their move and remove buttons, Apply, Revert, Undo, Redo, Clear and Edit in Blender, the Feet with one row and its slide in cm, Pin All Sliding, the Add a Step form set to Key a bone with Head picked and marked in yellow above the body, and the seven media buttons under the view." shows="A made clip in the animation view with the Edit tab open: its steps in the list, the Feet with their slide in cm, Pin All Sliding (greyed when nothing slides), the Add a Step form for Key a bone with Head picked, Apply, Revert, Undo, Redo, Clear and Edit in Blender, and the seven media buttons under the view." %}
 
 ## The Animation Timeline
 
@@ -205,7 +205,7 @@ Set **On** to a group, such as the right hand, to lay the clip on those bones on
 
 When it looks right, press **Apply**. REDcode rebuilds the clip from the timeline and the steps, and the clip as made is still kept.
 
-{% include shot.html caption="The Animation Timeline" src="/assets/shots/redcode/animations-timeline.png" alt="A made clip in the animation view with the left hand grabbed: Move, Turn, Fist and Let Go in the view's corner, the arrows on the hand, and under the view the Timeline with the clip as made on track 0, a LeftHand move with a diamond key on track 1 and a hatched blend after it, the playhead and the end marker on the ruler." shows="A made clip with the right hand grabbed (Move, Turn, Curl, Fist, Let Go in the view's corner) and the Timeline under it: the clip as made on track 0, a Right Hand move with keys and its hatched blend on track 1, the playhead and the end marker." %}
+{% include shot.html caption="The Animation Timeline" src="/assets/shots/redcode/animations-timeline.png" alt="A made clip in the animation view with the left hand grabbed: Move, Turn, Fist and Let Go in the view's corner, the arrows on the hand, and under the view the Timeline with the clip as made on track 0, a LeftHand move with a diamond key on track 1 and a hatched blend after it, the playhead and the end marker on the ruler." shows="A made clip with a hand grabbed (Move, Turn, Fist, Let Go in the view's corner; Curl shows on a finger) and the Timeline under it: the clip as made on track 0, the hand's move with keys and its hatched blend on track 1, the playhead and the end marker." %}
 
 ## Try it: walkthroughs
 
