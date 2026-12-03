@@ -2982,26 +2982,23 @@ window.EDGE_STATUS = {
     "version": "0.14.1",
     "needs": [
      "Open in REDcode's step 5 and R1 (in game with REDcode 0.10.18), then switch it on (Features in src/protocol.ts and the manifest's calls)",
-     "Switch Tools on (T0 passed 2026-12-03)",
-     "Delete a scene's R1 (Esc closes the dialog; 1 step, in game)",
-     "The app key and the drawers' test (4 steps, in game)",
-     "Drops with no scene open's test (4 steps, in game)"
+     "Switch Tools on (T0 passed 2026-12-03)"
     ]
    },
    "handTests": [
     {
      "name": "Drops with no scene open (0.14.1, in game)",
      "steps": 4,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-12-03 (97703bf), found by the owner in the T0 test: with no scene open, Drop at click showed the outline but a click dropped nothing, with no reason seen. Now every Drop button is greyed out with a tooltip to open a scene first, and Drop at click does not start from any way in. Deployed on 2026-12-03 as test 33."
+     "note": "Built 2026-12-03 (97703bf), found by the owner in the T0 test: with no scene open, Drop at click showed the outline but a click dropped nothing, with no reason seen. Now every Drop button is greyed out with a tooltip to open a scene first, and Drop at click does not start from any way in. Passed in game on 2026-12-03 on test 33, all four steps."
     },
     {
      "name": "The app key and the drawers (0.14.1, in game)",
      "steps": 4,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-12-03 (2b26a65), found by the owner in the Show in Game test: EDGEbuilder's app key (REDnode's Key binding) hid the window but left the drawers beside it. The page fills the screen, so REDnode's kit hides only its rn-window and tells it panels (ui.onAppKey); the page now hides its drawers, the preview and the dialog with it. Deployed on 2026-12-03 as test 33."
+     "note": "Built 2026-12-03 (2b26a65), found by the owner in the Show in Game test: EDGEbuilder's app key (REDnode's Key binding) hid the window but left the drawers beside it. The page fills the screen, so REDnode's kit hides only its rn-window and tells it panels (ui.onAppKey); the page now hides its drawers, the preview and the dialog with it. Passed in game on 2026-12-03 on test 33, all four steps."
     },
     {
      "name": "Show in Game with the overlay passive (0.14.1, in game with REDcode; EDGEbuilder #9)",
@@ -3041,9 +3038,9 @@ window.EDGE_STATUS = {
     {
      "name": "Delete a scene (0.14.1, in game)",
      "steps": 8,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-11-28 at the owner's ask (31a69c3), the question as a modal dialog at the screen's centre the same day (3074224): the file to Windows' Recycle Bin, an open scene closed first, a shown one hidden first. Steps 1 to 7 passed in game on 2026-12-03 on test 32. Found: Esc did not reach the dialog (the overlay went passive, the dialog still waiting); fixed after (39452f8, the dialog holds Esc with Keyboard Lock), R1 checks it on the next build. Step 1 reworded: a bake's own Delete is expected."
+     "note": "Built 2026-11-28 at the owner's ask (31a69c3), the question as a modal dialog at the screen's centre the same day (3074224): the file to Windows' Recycle Bin, an open scene closed first, a shown one hidden first. Steps 1 to 7 passed in game on 2026-12-03 on test 32. Found: Esc did not reach the dialog (the overlay went passive, the dialog still waiting); fixed after (39452f8, the dialog holds Esc with Keyboard Lock), and R1 passed on test 33 the same day. Step 1 reworded: a bake's own Delete is expected."
     },
     {
      "name": "Import's tooltip with no project (0.14.1, in game; EDGEbuilder #12)",
