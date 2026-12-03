@@ -3586,8 +3586,8 @@ window.EDGE_STATUS = {
      "name": "Shine in the 3D view",
      "steps": 5,
      "status": "partly run",
-     "ranBy": "EDGEweb (script), 2026-11-30",
-     "note": "Steps 1 to 3 by script on 683705e, pictures for the owner (EM9): the car-paint front reflects with hard-edged white patches (its bake is even, metal 1, roughness 0.4: REDcode's room light mirrored through the dents; the owner judges), the back's glow blows out (painted into the color until REDcode #42), the sneakers' leather glossier than the canvas, the sole matte. Steps 4 and 5 not run. Needs REDcode 0.10.15 or later. For 0.3.5"
+     "ranBy": "EDGEweb (script), 2026-12-02",
+     "note": "Steps 1 to 3 by script on 683705e, pictures for the owner (EM9): the car-paint front reflects with hard-edged white patches (its bake is even, metal 1, roughness 0.4: REDcode's room light mirrored through the dents; the owner judges), the back's glow blows out (painted into the color until REDcode #42), the sneakers' leather glossier than the canvas, the sole matte. Step 5 as expected on acf9690 (2026-12-02). Step 4 redrew before a save but hardly changed: it chose a canvas preset, and the canvas has none glossier than its texture; reworded to turn the glossy red latex matte (ac48fa8, dist\\edgemat-main-ac48fa8.vsix), to run again. Repeated preset labels now show their range. Needs REDcode 0.10.15 or later. For 0.3.5"
     },
     {
      "name": "Smooth mask edges",
@@ -3613,8 +3613,9 @@ window.EDGE_STATUS = {
     {
      "name": "Closest colors in the setup editor",
      "steps": 6,
-     "status": "not run",
-     "note": "Built 2026-12-02 (#20, acf9690, dist\\edgemat-main-acf9690.vsix): the color filter shows a surface's closest colors when none is named so (a road's asphalt has greys only), gray finds grey, other words name the surface's colors. Editor only; for 0.3.5"
+     "status": "passed",
+     "ranBy": "EDGEweb (script), 2026-12-02",
+     "note": "Passed by script on acf9690, all 6 steps: red on a road gives a note and the 24 closest greys, gray finds all 72, zzz names dark grey, grey, light grey. Built 2026-12-02 (#20, acf9690, dist\\edgemat-main-acf9690.vsix): the color filter shows a surface's closest colors when none is named so (a road's asphalt has greys only), gray finds grey, other words name the surface's colors. Editor only; for 0.3.5"
     },
     {
      "name": "Shared keys",
@@ -3759,7 +3760,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-02 (#20 built and closed: closest colors in the setup editor, hand test not run; EDGEweb's nightly ask answered; M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
+   "checkedBy": "EDGEmat session, 2026-12-02 (EDGEweb's run of 2026-12-02 recorded: closest colors passed by script, shine step 5 as expected and step 4 reworded; repeated preset labels show their range; #20 built and closed; EDGEweb's nightly ask answered; M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
