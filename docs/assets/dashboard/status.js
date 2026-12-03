@@ -2986,7 +2986,6 @@ window.EDGE_STATUS = {
      "The Library panel's title's test (3 steps, in game)",
      "One row for a packed project file's test (3 steps, in game)",
      "Delete a scene's R1 (Esc closes the dialog; 1 step, in game)",
-     "Close, and solo mode ending under Edit's test (5 steps, in game)",
      "Show in Game with the overlay passive's test (4 steps, in game with REDcode; EDGEbuilder #9)"
     ]
    },
@@ -3001,9 +3000,9 @@ window.EDGE_STATUS = {
     {
      "name": "Close, and solo mode ending under Edit (0.14.1, in game)",
      "steps": 5,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-11-29 (6fb88d8) at the owner's ask: a close button that turns Edit and solo mode off before the window goes (REDnode closes only the page; the mod runs on), and a message when solo ends while Edit is on, since other packages' windows come back below EDGEbuilder's Edit layer (found with UI Workbench; REDnode #65 asks that they come back above). Checked in REDnode's host: the close button shows and closes the window. 2026-12-01 (4e7a700), the owner's choice: EDGEbuilder needs REDnode 0.81.0, which fixed #65, and the message is gone; step 3 now expects UI Workbench above EDGEbuilder."
+     "note": "Passed in game on 2026-12-03 on test 32, all five steps. Built 2026-11-29 (6fb88d8) at the owner's ask: a close button that turns Edit and solo mode off before the window goes (REDnode closes only the page; the mod runs on), and a message when solo ends while Edit is on, since other packages' windows come back below EDGEbuilder's Edit layer (found with UI Workbench; REDnode #65 asks that they come back above). Checked in REDnode's host: the close button shows and closes the window. 2026-12-01 (4e7a700), the owner's choice: EDGEbuilder needs REDnode 0.81.0, which fixed #65, and the message is gone; step 3 now expects UI Workbench above EDGEbuilder."
     },
     {
      "name": "The Library panel's title (0.14.1, in game)",
