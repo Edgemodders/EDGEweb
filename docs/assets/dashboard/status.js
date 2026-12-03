@@ -3620,8 +3620,9 @@ window.EDGE_STATUS = {
     {
      "name": "Glass and glow in the 3D view",
      "steps": 5,
-     "status": "not run",
-     "note": "Built 2026-12-03 (2f59e9a, dist\\edgemat-main-2f59e9a.vsix): a glow sent as emissive at EmissiveEV's strength, so it stays lit with the light down; glass see-through with its tint (opacity 0.3, unverified until M5's calibration). Needs REDcode 0.10.18 or later (REDcode #42); older REDcodes keep the painted glow. shine-check and the smoke test pass. Editor only; for 0.3.5"
+     "status": "partly run",
+     "ranBy": "EDGEweb (script), 2026-12-03",
+     "note": "First run on 2f59e9a: steps 2, 3 and 5 as expected; step 1's strong cyan glow clipped to flat white, fixed (the viewer's glow capped so it keeps its color, e651ebc, dist\\edgemat-main-e651ebc.vsix); steps 3 and 4 reworded; to run again. Built 2026-12-03: a glow sent as emissive at EmissiveEV's strength, so it stays lit with the light down; glass see-through with its tint (opacity 0.3, unverified until M5's calibration). Needs REDcode 0.10.18 or later (REDcode #42); older REDcodes keep the painted glow. shine-check and the smoke test pass. Editor only; for 0.3.5"
     },
     {
      "name": "Shared keys",
@@ -3756,7 +3757,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-03 (glass and glow in View in 3D built with REDcode 0.10.18's fields, hand test not run; shine steps 4 and 5 rerun as expected by EDGEweb; REDcode #38 and #42 released in 0.10.18; earlier: EDGEweb's run of 2026-12-02 recorded: closest colors passed by script, shine step 5 as expected and step 4 reworded; repeated preset labels show their range; #20 built and closed; EDGEweb's nightly ask answered; M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
+   "checkedBy": "EDGEmat session, 2026-12-03 (glass and glow in View in 3D built with REDcode 0.10.18's fields; EDGEweb's first run found a strong glow clipped to white, fixed in e651ebc, to run again; shine steps 4 and 5 rerun as expected by EDGEweb; REDcode #38 and #42 released in 0.10.18; earlier: EDGEweb's run of 2026-12-02 recorded: closest colors passed by script, shine step 5 as expected and step 4 reworded; repeated preset labels show their range; #20 built and closed; EDGEweb's nightly ask answered; M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
