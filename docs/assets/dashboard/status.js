@@ -3611,6 +3611,12 @@ window.EDGE_STATUS = {
      "note": "Passed by script on e429550, all 4 steps: on the jacket's .mesh and .mlsetup, not on its .ent, .mlmask or _n01.xbm. Built 2026-12-01 (99a1433, dist\\edgemat-main-99a1433.vsix): Game Assets shows Open in EDGEmat only on a .mesh, .mlsetup or .mltemplate (REDcode #15's file kinds, REDcode 0.10.5 or later). For 0.3.5"
     },
     {
+     "name": "Closest colors in the setup editor",
+     "steps": 6,
+     "status": "not run",
+     "note": "Built 2026-12-02 (#20, acf9690, dist\\edgemat-main-acf9690.vsix): the color filter shows a surface's closest colors when none is named so (a road's asphalt has greys only), gray finds grey, other words name the surface's colors. Editor only; for 0.3.5"
+    },
+    {
      "name": "Shared keys",
      "steps": 7,
      "status": "passed",
@@ -3753,7 +3759,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-02 (M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
+   "checkedBy": "EDGEmat session, 2026-12-02 (#20 built and closed: closest colors in the setup editor, hand test not run; EDGEweb's nightly ask answered; M5's plan toward the game's look agreed with the owner: calibrate against in-game pictures, a live shader asked as REDcode #43, the light, special materials; REDcode #42 found built on its main; EDGEweb's run of 2026-12-01 recorded: smooth mask edges and Open in EDGEmat on meshes only passed by script, bumps every step as expected with the owner's look in EM9; on 2026-12-01: Open in EDGEmat narrowed to meshes, setups and surfaces; bumps in View in 3D built, with microblends' own bumps; Wardrobe Designer 0.1.0's release steps written up for the owner: window fixes, Reshape and keys steps 3 to 12, and install still open; earlier today: EDGEweb's run recorded, smooth mask edges built; next: glass and glow when REDcode #42 ships)"
   },
   {
    "name": "EDGEquest",
