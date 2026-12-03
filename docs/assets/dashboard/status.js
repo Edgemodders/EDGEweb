@@ -5635,6 +5635,13 @@ window.EDGE_STATUS = {
      "since": "2026-11-27"
     },
     {
+     "ref": "MD10",
+     "what": "Agree the rest of the mod reviews design (the Proposed details in docs/design.md, \"Mod reviews\"), so building can start with RV1. The six open questions were answered on 2026-12-01, all as proposed",
+     "since": "2026-11-29",
+     "done": "2026-12-02",
+     "outcome": "Agreed (\"It looks good. Please start RV1\"); RV1 built the same day"
+    },
+    {
      "ref": "MD11",
      "what": "Build the release-check tool now or later? It checks a published release and records the result on a site (already a gap before launch). Now: the RN4 hand test (MD9) can run on this PC, as the in-game app lists and installs only checked downloads. Later: the RN4 hand test waits until it is built, and EDGEmods goes on with other work first",
      "since": "2026-11-29"
