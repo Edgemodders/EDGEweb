@@ -18,12 +18,12 @@ window.EDGE_STATUS = {
   ]
  },
  "shots": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 270,
-  "missing": 66,
-  "game": 39,
-  "editor": 27,
+  "taken": 274,
+  "missing": 67,
+  "game": 41,
+  "editor": 26,
   "byTool": [
    {
     "tool": "REDnode",
@@ -52,8 +52,8 @@ window.EDGE_STATUS = {
    },
    {
     "tool": "REDcode",
-    "game": 2,
-    "editor": 3
+    "game": 4,
+    "editor": 2
    },
    {
     "tool": "EDGEquest",
@@ -181,16 +181,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-11-04",
    "updated": "2026-11-28"
-  },
-  {
-   "repo": "EDGEmat",
-   "number": 20,
-   "title": "Setup editor: the colour filter finds nothing on world surfaces; fall back to the closest colours",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-02",
-   "updated": "2026-12-02"
   },
   {
    "repo": "EDGEquest",
@@ -424,7 +414,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-01",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "repo": "REDcode",
@@ -435,6 +425,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-02",
    "updated": "2026-12-02"
+  },
+  {
+   "repo": "REDcode",
+   "number": 44,
+   "title": "redcode-mcp: game_start and game_stop should carry the requiresUserInteraction flag",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-03",
+   "updated": "2026-12-03"
   },
   {
    "repo": "REDnode",
@@ -514,7 +514,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-12-01"
+   "updated": "2026-12-03"
   },
   {
    "repo": "REDnode",
@@ -534,7 +534,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-02",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "repo": "REDsave",
@@ -737,8 +737,8 @@ window.EDGE_STATUS = {
    "version": "0.82.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 23,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 25,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2511,8 +2511,8 @@ window.EDGE_STATUS = {
    "version": "0.34.4",
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 6,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 7,
    "sessions": [
     "EDGEdeck"
    ],
@@ -3468,8 +3468,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 32,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 36,
    "sessions": [
     "EDGEmat"
    ],
@@ -4325,8 +4325,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 14,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 15,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4552,8 +4552,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 24,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 26,
    "sessions": [
     "EDGEfab"
    ],
@@ -4804,7 +4804,7 @@ window.EDGE_STATUS = {
    "version": "0.0.38",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-02",
+   "lastCommit": "2026-12-03",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -5163,7 +5163,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-02",
+   "lastCommit": "2026-12-03",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -6109,8 +6109,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 807,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 822,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
