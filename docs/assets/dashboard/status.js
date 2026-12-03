@@ -2981,7 +2981,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.14.1",
     "needs": [
-     "Open in REDcode's step 5 and R1 (in game with REDcode 0.10.18), then switch it on (Features in src/protocol.ts and the manifest's calls)",
+     "Switch Open in REDcode on (passed 2026-12-03; Features in src/protocol.ts and the manifest's calls)",
      "Switch Tools on (T0 passed 2026-12-03)"
     ]
    },
@@ -3171,9 +3171,9 @@ window.EDGE_STATUS = {
     {
      "name": "Open in REDcode (built, switched off in 0.14.0; in game with REDcode 0.10.18)",
      "steps": 6,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-11-25 (EDGEbuilder #11, part 1): an arrow in the Sector drawer and a button in Selected Node call REDcode openSector; the manifest lists redcode.openSector in calls, so REDnode asks once. Steps 1 to 4 passed in game on 2026-12-03 on test 32 with REDcode 0.10.18. Found: presses before the OK gave the same words each time, so nothing seemed to happen; a second press now says it is still waiting (46cf3bf, R1). Step 5 (VS Code closed) and R1 to run."
+     "note": "Built 2026-11-25 (EDGEbuilder #11, part 1): an arrow in the Sector drawer and a button in Selected Node call REDcode openSector; the manifest lists redcode.openSector in calls, so REDnode asks once. Steps 1 to 4 passed in game on 2026-12-03 on test 32 with REDcode 0.10.18. Found: presses before the OK gave the same words each time, so nothing seemed to happen; a second press now says it is still waiting (46cf3bf, R1). Step 5 (VS Code closed) and R1 passed on test 33 the same day."
     },
     {
      "name": "T0 Tools probe (built, switched off in 0.14.0; in game)",
