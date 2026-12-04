@@ -3306,25 +3306,9 @@ window.EDGE_STATUS = {
      "who": "REDcode",
      "what": "A plugin contract in its sector view, so EDGEbuilder for VS Code adds scenes on top of it: designed, agreed 2026-12-04, not built (P1 then P2, after REDcode's world index unless E1 to E4 are scheduled sooner)",
      "ref": "REDcode #35"
-    },
-    {
-     "who": "REDcode",
-     "what": "Release 0.10.18 with openSector (its redcode package 0.4.0), for Open in REDcode in game",
-     "ref": "EDGEbuilder #11"
     }
    ],
-   "ownerActions": [
-    {
-     "ref": "EB1",
-     "what": "Add the EDGEmodders header to Remove Doors' nexus.png and upload it as its Nexus page's primary image; fill in the form from packs/remove-doors/nexus/README.md; add screenshots of the window",
-     "since": "2026-11-19"
-    },
-    {
-     "ref": "EB4",
-     "what": "Wiki screenshots for EDGEbuilder from the shot list: 5 missing (importing's import.webp shows broken now), 9 new for 0.14.0, 19 to retake; saved into EDGEweb's docs/assets/shots/inbox/",
-     "since": "2026-11-27"
-    }
-   ],
+   "ownerActions": [],
    "risks": [
     "Import is slow: about 2 minutes for a 4096 px model",
     "Watch (B2d-2) cannot work until EDGEfab #6 keeps unchanged textures",
