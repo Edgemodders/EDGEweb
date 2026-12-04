@@ -5129,8 +5129,8 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "A REDcode release with Add to Library for a made clip in the agreed shape (built on REDcode's main; EDGEdir read it by script there, in a project and in the Library)",
-     "ref": "REDcode #39"
+     "what": "Clips on V's own skeleton (Clips for V, AT4: its required steps passed with the owner on 2026-12-01). V as an actor in EDGEdirector is to plan with the owner on these results and REDnode #47's. (REDcode #39, Add to Library for a made clip, shipped in REDcode 0.10.18 and is closed)",
+     "ref": "REDcode AT4"
     },
     {
      "who": "REDnode",
@@ -5175,7 +5175,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGEdirector's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-03 (the rename's check passed by script: round 2 on 0.0.38 recorded)"
+   "checkedBy": "EDGEdirector session, 2026-12-03 (the rename's check passed by script; REDcode #39 is released and closed)"
   },
   {
    "name": "EDGEmobile",
