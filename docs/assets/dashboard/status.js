@@ -3376,7 +3376,7 @@ window.EDGE_STATUS = {
     "needs": [
      "#13 speakLine with timings: step 3 ran by script 2026-11-27 (EDGEweb), every part as expected; what is heard (sound, mouth) waits for the owner",
      "Pack and Play's new name in Add to Project's message (#10), on main",
-     "Add to Project's Pick a game sound to replace… row: built on main e64e68a (2026-12-04, the owner's go); the smoke's new step and A3 hand test step 14 not run yet",
+     "Add to Project's Pick a game sound to replace… row: built on main e64e68a (2026-12-04, the owner's go); the smoke with its new step passed on f353c55 (EDGEweb, 2026-12-04); A3 hand test step 14's editor part as expected by script, its in-game part the owner's",
      "Character Voices' clone from game lines behind the rights question: built on main 06cc8c2 (2026-12-04, EW5); #13 hand test step 8 not run",
      "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 (heard in the game) waits for EDGEquest's voice-over map writer"
     ]
@@ -3394,7 +3394,7 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-06: steps 1 to 12 passed. Step 13 added 2026-11-30 (packages that share a name show their id first, built on main ee45067): its mechanical part as expected by script 2026-12-01 (EDGEweb, a911348), and the owner said A is fine (2026-12-04, EW7). Step 14 added 2026-12-04 (Pick a game sound to replace…, main e64e68a): not run; its editor part can run by script, the last part needs the game"
+     "note": "2026-11-06: steps 1 to 12 passed. Step 13 added 2026-11-30 (packages that share a name show their id first, built on main ee45067): its mechanical part as expected by script 2026-12-01 (EDGEweb, a911348), and the owner said A is fine (2026-12-04, EW7). Step 14 added 2026-12-04 (Pick a game sound to replace…, main e64e68a): its editor part as expected by script 2026-12-04 (EDGEweb, 5cc9f23, the real game's katana equip); the in-game part (Pack and Install, restart, hear it) is the owner's"
     },
     {
      "name": "V1 Voice tools",
@@ -3497,7 +3497,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-12-04 (the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke's new step and A3 step 14 not run yet; #13 step 8 added, for the owner)"
+   "checkedBy": "EDGEwave session, 2026-12-04 (the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
   },
   {
    "name": "EDGEmat",
