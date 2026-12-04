@@ -3658,9 +3658,9 @@ window.EDGE_STATUS = {
     {
      "name": "Game materials on a Desk mesh",
      "steps": 12,
-     "status": "partly run",
-     "ranBy": "EDGEweb session, by script, 2026-11-27 and 2026-11-28",
-     "note": "Steps 1 to 10 by script, all as expected: steps 3, 6 and 7 again on 9eb2f5d with REDcode main 178ca04 (the eye opens the look clicked through openMesh, REDcode #38, not released). Steps 11 and 12 are in the game, the owner's. For 0.4.0"
+     "status": "passed",
+     "ranBy": "script + owner, 2026-12-04",
+     "note": "Steps 1 to 10 by script, all as expected: steps 3, 6 and 7 again on 9eb2f5d with REDcode main 178ca04 (the eye opens the look clicked through openMesh, REDcode #38, not released). Steps 11 and 12 are in the game, the owner's. For 0.4.0 Passed by the owner 2026-12-04 (EM6): steps 1, 2, 4 and 9 in the editor, 11 and 12 in the game."
     },
     {
      "name": "Glow and tint in the 3D view",
@@ -3806,6 +3806,11 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "EM10",
+     "what": "Every test for 0.4.0 has passed: say go in EDGEmat's chat for the 0.4.0 release (README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "since": "2026-12-04"
+    },
+    {
      "ref": "EM8",
      "what": "Run the in-game test \"Wardrobe Designer: window fixes\" (docs/testing.md; a hat on V, one GPT Image change and one Make it)",
      "since": "2026-11-27"
@@ -3831,11 +3836,6 @@ window.EDGE_STATUS = {
      "since": "2026-11-16"
     },
     {
-     "ref": "EM6",
-     "what": "\"Game materials on a Desk mesh\" (docs/testing.md): EDGEmat_DeskParts on this PC is still empty (the scripted runs used copies), so first steps 1, 2, 4 and 9 in the editor (about 5 minutes, Ctrl+F5), then 11 and 12 in the game",
-     "since": "2026-11-25"
-    },
-    {
      "ref": "EM5",
      "what": "Three screenshots for Wardrobe Designer's Nexus page",
      "since": "2026-11-16"
@@ -3846,7 +3846,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (EM9 done: the owner passed shine, bumps, glass and glow and the live shader, two findings recorded; left before 0.4.0: EM6's steps 11 and 12; earlier today: owner items brought up to date, R3 and R4 as expected by script, smooth mask edges seen by the owner)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (EM6 done: game materials on a Desk mesh passed in the game, so every test for 0.4.0 has passed, the release waits on the owner's go; EM9 done earlier today)"
   },
   {
    "name": "EDGEquest",
