@@ -3654,16 +3654,16 @@ window.EDGE_STATUS = {
     {
      "name": "Live shader in the 3D view",
      "steps": 9,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Built 2026-12-03 (M5 step 2, on REDcode #43, REDcode main c0374f6): a layered material sent as EDGEmat's own shader, drawn per pixel (sharp up close); number-only edits in the setup editor (tiling, offset, opacity, color, presets) reach the view as uniforms, with no render; a new surface renders again. EDGEMAT_LIVE=off or broken for REDcode's L4 and L5. npm run live-check passed (the shader 2.2 to 3.4 of 255 from the bake in headless Chrome; an edit keeps the shape and draws as a new bake does). Needs REDcode main until its next release. Editor only; for 0.4.0"
+     "status": "partly run",
+     "ranBy": "EDGEweb (script), 2026-12-03",
+     "note": "Every step as expected by script on 9f2a17c with REDcode main cdfd22e (step 6 on a second try); the owner's look still to come: sharp up close (neighbour difference 5.5 and 7.0 against the bake's 3.2 and 3.0), each number edit (tiling, color, presets, opacity) in the view in under half a second with no render, a new surface rendered again, EDGEMAT_LIVE off and broken fall back. Two faults it found, fixed 2026-12-04 (64bf5dd): the setup editor's fields lost the focus after each change, and in a narrow editor the layers scrolled over the pinned map; retests R1 and R2 open. Built 2026-12-03 (M5 step 2, REDcode #43). Editor only; for 0.4.0"
     },
     {
      "name": "Glass and glow in the 3D view",
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb (script), 2026-12-03",
-     "note": "Every step as expected by script on e651ebc (dist\\edgemat-main-e651ebc.vsix); the owner's look still to come (pictures, EM9): the back an even pale cyan far brighter than the lit parts, dimming a fifth at Light 0.5x (Light is the view's exposure); the glass see-through; the sole strip amber. The first run (2f59e9a) found a strong glow clipped to white: fixed by capping the viewer's glow. Built 2026-12-03: a glow sent as emissive at EmissiveEV's strength, so it stays lit with the light down; glass see-through with its tint (opacity 0.3, unverified until M5's calibration). Needs REDcode 0.10.18 or later (REDcode #42); older REDcodes keep the painted glow. shine-check and the smoke test pass. Editor only; for 0.4.0. REDcode's own #42 steps (EDGEweb by script, 2026-12-03) then found neon signs on device_diode.mt glowing white: EDGEmat did not read EmissiveColor1, fixed in 13d9f07; G1, G2 and G4 to rerun"
+     "note": "Every step as expected by script on e651ebc (dist\\edgemat-main-e651ebc.vsix); the owner's look still to come (pictures, EM9): the back an even pale cyan far brighter than the lit parts, dimming a fifth at Light 0.5x (Light is the view's exposure); the glass see-through; the sole strip amber. The first run (2f59e9a) found a strong glow clipped to white: fixed by capping the viewer's glow. Built 2026-12-03: a glow sent as emissive at EmissiveEV's strength, so it stays lit with the light down; glass see-through with its tint (opacity 0.3, unverified until M5's calibration). Needs REDcode 0.10.18 or later (REDcode #42); older REDcodes keep the painted glow. shine-check and the smoke test pass. Editor only; for 0.4.0. REDcode's own #42 steps (EDGEweb by script, 2026-12-03) then found neon signs on device_diode.mt glowing white: EDGEmat did not read EmissiveColor1, fixed in 13d9f07; G1, G2 and G4 rerun by script on 9f2a17c as expected (cyan, orange, yellow and blue tubes)"
     },
     {
      "name": "Shared keys",
@@ -3798,7 +3798,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (the live shader built on REDcode #43: core live.ts, renderMaterials sends live, number-only edits go as uniforms; npm run live-check passed; hand test Live shader in the 3D view added, not run; EDGEweb's run of REDcode's #42 steps found neon signs white, fixed in 13d9f07; next release 0.4.0 (edgemat-core minor bump); earlier on 2026-12-03: glass and glow built, rerun every step as expected, the look in EM9)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (EDGEweb's run of the live shader: every step as expected, two editor faults fixed in 64bf5dd with retests R1 and R2; the neon rerun as expected; earlier: the live shader built on REDcode #43, npm run live-check passed, neon signs fixed in 13d9f07; next release 0.4.0)"
   },
   {
    "name": "EDGEquest",
