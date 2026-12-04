@@ -2662,9 +2662,9 @@ window.EDGE_STATUS = {
     {
      "name": "32 FOMOD, the same file again",
      "steps": null,
-     "status": "failed",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "The owner's run on 2026-12-04 (0.34.4): a reinstall with other options failed with EPERM renaming the new folder into place; the mod stayed as it was. Fixed in 46e8abc for 0.35.0 (the swap waits up to about 10 s); run again with that build"
+     "note": "2026-12-04: the owner's first run (0.34.4) failed with EPERM on the reinstall's folder swap; fixed in 46e8abc. Rerun the same day with a test build: reinstalled with the variant picked, no EPERM. The REDbridge-running case still to run; a dialog on the installer window about a notification, wording not recorded yet"
     },
     {
      "name": "33 FOMOD choices from Vortex",
@@ -2820,7 +2820,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "The FOMOD installer (a contributor's PR) was released before the owner ran any of tests 31 to 35"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc; 0.35.0 waits on the owner's go)"
+   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); 0.35.0 waits on the owner's go)"
   },
   {
    "name": "EDGEbuilder",
