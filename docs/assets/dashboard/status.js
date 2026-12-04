@@ -3297,7 +3297,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "A plugin contract in its sector view, so EDGEbuilder for VS Code adds scenes on top of it (not urgent; REDcode's to design)",
+     "what": "A plugin contract in its sector view, so EDGEbuilder for VS Code adds scenes on top of it: designed, agreed 2026-12-04, not built (P1 then P2, after REDcode's world index unless E1 to E4 are scheduled sooner)",
      "ref": "REDcode #35"
     },
     {
@@ -3329,7 +3329,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-03"
+   "checkedBy": "EDGEbuilder session, 2026-12-04"
   },
   {
    "name": "EDGEwave",
