@@ -1,17 +1,17 @@
 ---
 title: Your first scene
 nav_title: Your first scene
-section: EDGEdir
+section: EDGEdirector
 order: 2
-description: "A walk-through of EDGEdir in VS Code: make a scene, choose an actor, give them two animations, join them with a transition, and watch it in the 3D preview. About fifteen minutes, with no game running."
+description: "A walk-through of EDGEdirector in VS Code: make a scene, choose an actor, give them two animations, join them with a transition, and watch it in the 3D preview. About fifteen minutes, with no game running."
 reviewed: 2026-11-21
 ---
 
 # Your first <span class="y">scene</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-This walk-through makes a small scene: one of the game's characters does two things in a row, joined so they move as one. It takes about fifteen minutes and needs no game running. You need EDGEdir [installed and the game read](install.html#read-the-game).
+This walk-through makes a small scene: one of the game's characters does two things in a row, joined so they move as one. It takes about fifteen minutes and needs no game running. You need EDGEdirector [installed and the game read](install.html#read-the-game).
 
 | Step | |
 |---|---|
@@ -24,7 +24,7 @@ This walk-through makes a small scene: one of the game's characters does two thi
 
 ## 1. Make a scene
 
-In EDGEdir's **Desk** view click **New Scene** and type a name, such as `Alley talk`. The scene opens in the editor: an empty timeline with a 3D view above it and an inspector at the right.
+In EDGEdirector's **Desk** view click **New Scene** and type a name, such as `Alley talk`. The scene opens in the editor: an empty timeline with a 3D view above it and an inspector at the right.
 
 Click **Add Track** in the toolbar and choose **Actor**. A lane appears. A track is one lane of the timeline; an actor track is one person.
 
@@ -32,7 +32,7 @@ Click **Add Track** in the toolbar and choose **Actor**. A lane appears. A track
 
 Click the lane's name at the left, then **Choose Actor...** in the inspector. A list of your game's characters opens. Type part of a name, such as `judy`, and pick one. For most characters a second list asks for an **appearance**, one of the looks that character has in the game; pick one, or let the game pick.
 
-The track takes the actor's name, and their body appears in the 3D view as a plain grey figure. The first time, EDGEdir fetches the body from your game's files, which takes a few seconds.
+The track takes the actor's name, and their body appears in the 3D view as a plain grey figure. The first time, EDGEdirector fetches the body from your game's files, which takes a few seconds.
 
 ## 3. Add two animations
 
@@ -58,7 +58,7 @@ Put the playhead near the join and click **Add Transition**. A short bar appears
 
 Select the transition to see its settings in the inspector. **Method** is how the two are joined: **Blend** mixes both while the bar lasts; **Inertial** plays the second at once and fades out the difference. Try both and keep the one that looks better for these two animations. More on [Transitions and sequences](transitions.html).
 
-{% include shot.html src="/assets/shots/edgedir/transitions-inspector.png" caption="A transition selected" shows="The scene editor with a transition selected at the join of two clips: the inspector shows its Start, Length, Method (Blend) and Ease, which clips it joins, and a note on what the game does there." %}
+{% include shot.html src="/assets/shots/edgedirector/transitions-inspector.png" caption="A transition selected" shows="The scene editor with a transition selected at the join of two clips: the inspector shows its Start, Length, Method (Blend) and Ease, which clips it joins, and a note on what the game does there." %}
 
 ## 6. Save, and what next
 

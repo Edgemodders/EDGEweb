@@ -1,15 +1,15 @@
 ---
 title: Sound
 nav_title: Sound
-section: EDGEdir
+section: EDGEdirector
 order: 11
-description: "EDGEdir's audio tracks: a clip is a sound file kept with the scene, or one of the game's own sounds by name. Adding sounds, trimming and fading them, what the preview plays, and what happens in the game."
+description: "EDGEdirector's audio tracks: a clip is a sound file kept with the scene, or one of the game's own sounds by name. Adding sounds, trimming and fading them, what the preview plays, and what happens in the game."
 reviewed: 2026-11-26
 ---
 
 # <span class="y">Sound</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
 A scene can have sound. A clip on an **audio track** is one of two things: a **sound file** of your own, such as a spoken line or a piece of music, or one of **the game's own sounds**, named by its sound event.
 
@@ -29,7 +29,7 @@ A scene can have sound. A clip on an **audio track** is one of two things: a **s
 2. Select the track and put the playhead where the sound should start.
 3. Click **Add Sound File** and pick a WAV, OGG, MP3 or FLAC. Double-clicking an empty place on the lane does the same.
 
-The clip is as long as the file and shows its waveform. EDGEdir **copies the file** into a folder named `audio` beside the scene's file, so the scene still plays when your first file moves. On the Desk that folder is inside the scene's own folder: renaming or deleting the scene takes its sounds along. Adding the same file twice keeps one copy.
+The clip is as long as the file and shows its waveform. EDGEdirector **copies the file** into a folder named `audio` beside the scene's file, so the scene still plays when your first file moves. On the Desk that folder is inside the scene's own folder: renaming or deleting the scene takes its sounds along. Adding the same file twice keeps one copy.
 
 The scene must be saved once before a sound file can be added.
 
@@ -68,7 +68,7 @@ A game sound is **not** heard when the preview plays. Its clip is hatched and sa
 
 ## In the game
 
-EDGEdirector plays a scene's sounds with its actors and its weather.
+The game app plays a scene's sounds with its actors and its weather.
 
 | When | What happens |
 |---|---|
@@ -86,6 +86,6 @@ Things to know:
 | Every sound is flat | It is heard as if at V, wherever the actors are. A sound has no place in the world yet |
 | A game menu | A sound file pauses while a menu is open and the scene's clock does not, so after a menu the sound runs behind |
 | A missing file | It is left out, a note says which, and the rest of the scene plays |
-| It needs EDGEdirector 0.7.0 | An older one plays the scene without its sounds |
+| It needs the game app 0.7.0 | An older one plays the scene without its sounds |
 
 A scene with sounds and no actors plays too. A muted audio track is left out of the game.

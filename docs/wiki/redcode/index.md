@@ -77,7 +77,7 @@ REDcode is the **Create** stage of the [EDGE platform](../index.html). It works 
 | [EDGEwave](../edgewave/) | **Open in EDGEwave** hands a sound to the EDGE sound studio. In the Lip Sync editor, EDGEwave speaks a new line in the character's voice |
 | [EDGEmat](../edgemat/) | The 3D view shows a mesh's materials as EDGEmat renders them: colours only, approximate. The sector view's **Materials** draws a picked thing with EDGEmat's rendering. **Open in EDGEmat** puts the mesh on EDGEmat's Desk. The two share the list of clothing names |
 | EDGE tools that use an AI service | They ask REDcode for your keys, from the [Keys view](settings.html#the-keys-view), and REDcode asks you the first time each tool wants one |
-| [EDGEdir](../edgedir/) and [EDGEfab](../edgefab/) | They read the record REDcode keeps beside each animation it makes. The Lip Sync editor and animation editing began in EDGEfab and are REDcode's now |
+| [EDGEdirector](../edgedirector/) and [EDGEfab](../edgefab/) | They read the record REDcode keeps beside each animation it makes. The Lip Sync editor and animation editing began in EDGEfab and are REDcode's now |
 | [REDnode](../rednode/) | **Pack and Play** swaps your mod into the running game through REDnode. REDnode mods and assistants can ask which project is open, in every VS Code window. Editing and debugging a REDnode mod from REDcode is planned |
 | [EDGEbuilder](../edgebuilder/) | Its scenes show in the Project view as **Scenes** |
 | [EDGEfab](../edgefab/) and the [EDGE Library](../library.html) | The **Library** view shows the Library, EDGEfab's props included, and adds its items to your project |

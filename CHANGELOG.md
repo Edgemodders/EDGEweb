@@ -95,6 +95,7 @@ How to keep it:
 
 **Changed**
 
+- EDGEdir is renamed EDGEdirector, and its wiki section moved to https://edgemodders.ai/wiki/edgedirector/ (it was wiki/edgedir/). Its app in the game is called the game app on the wiki. Its pages follow 0.0.38 with the game app 0.7.3, the three pictures of the app's window are taken again, and Troubleshooting says what to move if you used the old name: https://edgemodders.ai/wiki/edgedirector/troubleshooting.html#the-old-name
 - Wiki: screenshots of EDGEbuilder's World tab on a door, the Remove Doors window, the UI Workbench's Try part and its admin permission in the Mod Manager: https://edgemodders.ai/wiki/edgebuilder/doors.html, https://edgemodders.ai/wiki/edgebuilder/remove-doors.html and https://edgemodders.ai/wiki/rednode/ui-tools.html
 - Dashboard: each item waiting on the owner has an ID (the tool's two letters and a number, such as RA1) and the date it was first listed. A finished item stays in the list, struck through, with the day it was done.
 - Wiki: REDagent's section is rewritten for newcomers: what it can and can't make, a first-mod walkthrough that covers typing in the game, approving files, testing, and keeping or removing the mod, and every control in one table: https://edgemodders.ai/wiki/redagent/

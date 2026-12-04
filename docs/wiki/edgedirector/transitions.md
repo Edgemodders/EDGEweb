@@ -1,7 +1,7 @@
 ---
 title: Transitions and sequences
 nav_title: Transitions and sequences
-section: EDGEdir
+section: EDGEdirector
 order: 6
 description: "Joining two animation clips with a transition so they move as one (Blend and Inertial, with an ease), what the game does at a join, and sequences: runs of clips stored by themselves and reused on other actors."
 reviewed: 2026-11-21
@@ -9,7 +9,7 @@ reviewed: 2026-11-21
 
 # Transitions and <span class="y">sequences</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
 Two animations placed end to end jump at the join: the body snaps from the last pose of one to the first pose of the next. A **transition** removes the jump. A **sequence** stores a run of clips with their transitions, so you build a movement once and use it again.
 
@@ -24,7 +24,7 @@ Two animations placed end to end jump at the join: the body snaps from the last 
 
 Put the playhead near the join of two animation clips on one actor's track and click **Add Transition**. A short bar appears over the join. Drag its edges to make it longer or shorter, or drag it along the lane.
 
-{% include shot.html src="/assets/shots/edgedir/transitions-inspector.png" caption="A transition's settings" shows="A transition selected over the join of two clips: the inspector shows Start, Length, Method set to Blend, Ease set to Smooth, the two clips it joins, and a note about the game's own blend." %}
+{% include shot.html src="/assets/shots/edgedirector/transitions-inspector.png" caption="A transition's settings" shows="A transition selected over the join of two clips: the inspector shows Start, Length, Method set to Blend, Ease set to Smooth, the two clips it joins, and a note about the game's own blend." %}
 
 A transition joins the clip that plays before it to the next clip that starts inside it. The inspector's **Joins** line names both. A transition placed anywhere but at the second clip's start gets a yellow bar, and the inspector says **Preview only**: the game makes its own join where the second clip starts, so it cannot match a transition placed elsewhere.
 
@@ -42,7 +42,7 @@ Try both methods on a join and play it. Which looks better depends on the two an
 
 ## What the game does at a join
 
-**In the game, the join is the game's own.** When EDGEdirector moves an actor to their next clip, the game blends into it by itself, starting where the next clip starts. So a transition's method, length and ease are what you see in the preview; the game does something similar, not the same. How the game's blend compares has not been measured yet.
+**In the game, the join is the game's own.** When the game app moves an actor to their next clip, the game blends into it by itself, starting where the next clip starts. So a transition's method, length and ease are what you see in the preview; the game does something similar, not the same. How the game's blend compares has not been measured yet.
 
 The inspector says this under **In the game** for each transition. A join with no transition cuts in the preview, and still blends in the game.
 

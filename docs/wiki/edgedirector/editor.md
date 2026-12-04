@@ -1,19 +1,19 @@
 ---
 title: The scene editor
 nav_title: The scene editor
-section: EDGEdir
+section: EDGEdirector
 order: 3
-description: "EDGEdir's scene editor in VS Code: the timeline with its tracks and clips, moving, trimming and splitting, the transport, the inspector, the Desk where scenes are kept, and the scene's file."
+description: "EDGEdirector's scene editor in VS Code: the timeline with its tracks and clips, moving, trimming and splitting, the transport, the inspector, the Desk where scenes are kept, and the scene's file."
 reviewed: 2026-11-26
 ---
 
 # The scene <span class="y">editor</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-A scene opens in EDGEdir's own editor. From top to bottom it has the [3D preview](preview.html), the transport and toolbar, and the timeline with the inspector at its right.
+A scene opens in EDGEdirector's own editor. From top to bottom it has the [3D preview](preview.html), the transport and toolbar, and the timeline with the inspector at its right.
 
-{% include shot.html src="/assets/shots/edgedir/editor-clip.png" caption="A clip selected in the scene editor" shows="The scene editor with an animation clip selected on an actor's lane: the inspector shows the clip's Start, In, Out, Speed and Loops, the animation it plays, and under In the game what the game will not play as the preview shows." %}
+{% include shot.html src="/assets/shots/edgedirector/editor-clip.png" caption="A clip selected in the scene editor" shows="The scene editor with an animation clip selected on an actor's lane: the inspector shows the clip's Start, In, Out, Speed and Loops, the animation it plays, and under In the game what the game will not play as the preview shows." %}
 
 | On this page | |
 |---|---|
@@ -97,7 +97,7 @@ The inspector shows what is selected, and below that the scene itself.
 
 ## The Desk
 
-The Desk is where EDGEdir keeps scenes you are working on. It is a folder on your PC, `%LOCALAPPDATA%\EDGEdir\desk`, and each scene is a small folder there.
+The Desk is where EDGEdirector keeps scenes you are working on. It is a folder on your PC, `%LOCALAPPDATA%\EDGEdirector\desk`, and each scene is a small folder there.
 
 | In the Desk view | |
 |---|---|
@@ -107,12 +107,12 @@ The Desk is where EDGEdir keeps scenes you are working on. It is a folder on you
 | **Sequences** | The [sequences](transitions.html#sequences) you saved, under their own heading |
 | **Recent** | Scenes you opened from somewhere else on the PC |
 
-{% include shot.html src="/assets/shots/edgedir/desk-view.png" caption="The Desk view" shows="EDGEdir's Desk view in VS Code: two scenes, and the Sequences heading with one sequence under it. New Scene is a button in the view's title bar, which shows when the mouse is over the view." %}
+{% include shot.html src="/assets/shots/edgedirector/desk-view.png" caption="The Desk view" shows="EDGEdirector's Desk view in VS Code: two scenes, and the Sequences heading with one sequence under it. New Scene is a button in the view's title bar, which shows when the mouse is over the view." %}
 
-EDGEdirector in the game lists the same Desk, so a scene made here can be opened there.
+The game app in the game lists the same Desk, so a scene made here can be opened there.
 
 ## The scene's file
 
 A scene is one text file ending in `.edgedir`: readable JSON that names the tracks, the clips and the actors. It names animations by where they are in the game; it holds no game data itself, so it is small and safe to share. If a scene's file is ever damaged, the editor says what is wrong and offers **Open as Text** beside it.
 
-Two tools can change a scene: this editor and EDGEdirector in the game. A change made in the game shows in the open editor by itself. While a scene has unsaved changes here, EDGEdirector plays it as it was last saved and does not change it, so neither overwrites the other.
+Two tools can change a scene: this editor and the game app in the game. A change made in the game shows in the open editor by itself. While a scene has unsaved changes here, the game app plays it as it was last saved and does not change it, so neither overwrites the other.

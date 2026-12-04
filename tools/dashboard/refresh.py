@@ -34,7 +34,7 @@ def run(args, cwd=None):
 # Each tool's two letters, for the refs of what waits on the owner. A new tool needs a line here.
 CODES = {"REDagent": "RA", "REDnode": "RN", "REDcode": "RC", "REDbridge": "RB", "EDGEdeck": "ED", "EDGEbuilder": "EB",
          "EDGEwave": "EW", "EDGEmat": "EM", "EDGEquest": "EQ", "EDGEhack": "EH", "EDGEkit": "EK", "EDGEchat": "EC",
-         "REDsave": "RS", "EDGEfab": "EF", "EDGEdir": "DR", "EDGEmobile": "MB", "EDGEmods": "MD", "EDGEguide": "EG",
+         "REDsave": "RS", "EDGEfab": "EF", "EDGEdirector": "DR", "EDGEmobile": "MB", "EDGEmods": "MD", "EDGEguide": "EG",
          "VATS": "VA", "EDGErepo": "ER", "EDGEweb": "WB"}
 PASSED = ("passed", "done")
 

@@ -1,21 +1,21 @@
 ---
 title: Adjusting and pins
 nav_title: Adjusting and pins
-section: EDGEdir
+section: EDGEdirector
 order: 9
-description: "Putting an EDGEdir scene right while standing in it: moving an actor to where V stands, nudging and turning them, fixing the scene to a spot in the world, and pins, named places that actors and the scene can follow, in the game and in VS Code."
+description: "Putting an EDGEdirector scene right while standing in it: moving an actor to where V stands, nudging and turning them, fixing the scene to a spot in the world, and pins, named places that actors and the scene can follow, in the game and in VS Code."
 reviewed: 2026-11-27
 ---
 
 # Adjusting and <span class="y">pins</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-The 3D preview is good for timing. Where people should stand is easier to judge in the place itself. EDGEdirector lets you put that right while you stand there: each change is saved into the scene's file at once, and the scene open in VS Code follows.
+The 3D preview is good for timing. Where people should stand is easier to judge in the place itself. The game app lets you put that right while you stand there: each change is saved into the scene's file at once, and the scene open in VS Code follows.
 
-**Untested in the game**, like most of EDGEdirector; its steps passed by script against a stand-in for the game. **Known not to work yet:** REDnode found in the game on 2026-11-27 that a person cannot be moved while they play an animation. So **Move to V**, the nudges and the turns do not move an actor who is playing; the change is still saved to the scene, and the actor stands there at the next **Play**. Moving them at once is to be rebuilt as stop, move, play again.
+**Untested in the game**, like most of the game app; its steps passed by script against a stand-in for the game. **Known not to work yet:** REDnode found in the game on 2026-11-27 that a person cannot be moved while they play an animation. So **Move to V**, the nudges and the turns do not move an actor who is playing; the change is still saved to the scene, and the actor stands there at the next **Play**. Moving them at once is to be rebuilt as stop, move, play again.
 
-{% include shot.html src="/assets/shots/edgedir/director-adjust.png" caption="Adjust and Pins in EDGEdirector" shows="EDGEdirector's window with an actor chosen: the header says the scene is at the pin Stairs; Adjust shows the actor's mark with Move to V, Left, Right, Forward, Back and the two Turn buttons; Pins lists two pins with what follows each, their distance, and Go There, the actor Here, Scene Here, Drop Again and Remove." %}
+{% include shot.html src="/assets/shots/edgedirector/director-adjust.png" caption="Adjust and Pins in the game app" shows="The game app's window with an actor chosen: the header says the scene is at the pin Stairs; Adjust shows the actor's mark with Move to V, Left, Right, Forward, Back and the two Turn buttons; Pins lists two pins with what follows each, their distance, and Go There, the actor Here, Scene Here, Drop Again and Remove." %}
 
 | On this page | |
 |---|---|
@@ -37,7 +37,7 @@ Choose an actor: click their name at the left of the strip, or their row in **Ca
 
 The mark changes in the scene's file at once, playing or not. An actor who is playing in the game is meant to move at once and play on; as said above, that does not work yet, and they stand at the new mark from the next **Play**.
 
-{% include shot.html src="/assets/shots/edgedir/adjust-in-game.png" caption="Moving an actor in the game" shows="The game with a scene playing: an actor with a pin of their name over them, standing where V stood a moment ago, and EDGEdirector's Adjust section with Move to V beside them." %}
+{% include shot.html src="/assets/shots/edgedirector/adjust-in-game.png" caption="Moving an actor in the game" shows="The game with a scene playing: an actor with a pin of their name over them, standing where V stood a moment ago, and the game app's Adjust section with Move to V beside them." %}
 
 Two cases where it says no:
 
@@ -79,7 +79,7 @@ For each pin:
 
 An actor can stand at a pin only in a scene that has a place: at a pin, at a spot (**The Scene Is Here**), or on a set. In a scene that plays in front of V, places in the world mean nothing, and the window says so.
 
-{% include shot.html src="/assets/shots/edgedir/pins-in-game.png" caption="A scene's pins in the world" shows="The game with two of the scene's pins standing in the world with their names over them, an actor standing at one, and EDGEdirector's Pins section beside them." %}
+{% include shot.html src="/assets/shots/edgedirector/pins-in-game.png" caption="A scene's pins in the world" shows="The game with two of the scene's pins standing in the world with their names over them, an actor standing at one, and the game app's Pins section beside them." %}
 
 ## Pins in VS Code
 
@@ -92,13 +92,13 @@ The scene editor shows the same pins. Click an empty part of the timeline; the i
 | The list | Each pin with its place and what follows it |
 | **Remove Pins** | The scene forgets its pins. Everything keeps its place and follows nothing |
 
-{% include shot.html src="/assets/shots/edgedir/pins-inspector.png" caption="The inspector's Pins section" shows="The lower part of the scene's inspector: the Pins section with the pin file's name, The scene's place set to a pin, and each pin with its place and what follows it." %}
+{% include shot.html src="/assets/shots/edgedirector/pins-inspector.png" caption="The inspector's Pins section" shows="The lower part of the scene's inspector: the Pins section with the pin file's name, The scene's place set to a pin, and each pin with its place and what follows it." %}
 
 For an actor, the track's inspector has **At pin**: pick a pin, or None.
 
-{% include shot.html src="/assets/shots/edgedir/pins-editor.png" caption="Pins in the scene editor" shows="The scene editor with a scene whose place is a pin: three yellow posts with the pins' names stand in the 3D preview, one actor stands at a pin, and the track's inspector has At pin set to that pin." %}
+{% include shot.html src="/assets/shots/edgedirector/pins-editor.png" caption="Pins in the scene editor" shows="The scene editor with a scene whose place is a pin: three yellow posts with the pins' names stand in the 3D preview, one actor stands at a pin, and the track's inspector has At pin set to that pin." %}
 
-In the preview each pin is a thin yellow post with its name, when the scene has a place in the world. EDGEdir reads your pin sets from REDnode's folder and never changes them. An open scene follows its pin file: move a pin in the game, and within a few seconds the post and the actor move in the editor.
+In the preview each pin is a thin yellow post with its name, when the scene has a place in the world. EDGEdirector reads your pin sets from REDnode's folder and never changes them. An open scene follows its pin file: move a pin in the game, and within a few seconds the post and the actor move in the editor.
 
 ## Two tools, one scene
 
@@ -106,8 +106,8 @@ There is one scene file, and both tools change it.
 
 | When | What happens |
 |---|---|
-| EDGEdirector changes a scene that is open and saved in VS Code | The editor shows the change by itself |
-| The scene has unsaved changes in VS Code | EDGEdirector shows a yellow box within a few seconds. Its own **Play** still plays the scene, as it was last saved; its Adjust and Pins buttons and The Scene Is Here are off until you save. So neither tool overwrites the other. (**Play in Game** in VS Code plays the unsaved changes: see [Playing in the game](director.html#play-in-game-from-vs-code)) |
-| VS Code is closed | EDGEdirector changes the file; VS Code sees it when it next opens the scene |
+| The game app changes a scene that is open and saved in VS Code | The editor shows the change by itself |
+| The scene has unsaved changes in VS Code | The game app shows a yellow box within a few seconds. Its own **Play** still plays the scene, as it was last saved; its Adjust and Pins buttons and The Scene Is Here are off until you save. So neither tool overwrites the other. (**Play in Game** in VS Code plays the unsaved changes: see [Playing in the game](director.html#play-in-game-from-vs-code)) |
+| VS Code is closed | The game app changes the file; VS Code sees it when it next opens the scene |
 
-Against a stand-in for the game, a test by script showed both on 2026-11-21: a change made in EDGEdirector's window appeared in the open, saved editor with no click and left the tab saved, and **Ctrl+Z** there took it back. Not checked in the game yet.
+Against a stand-in for the game, a test by script showed both on 2026-11-21: a change made in the game app's window appeared in the open, saved editor with no click and left the tab saved, and **Ctrl+Z** there took it back. Not checked in the game yet.

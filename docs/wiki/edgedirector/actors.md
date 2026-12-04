@@ -1,7 +1,7 @@
 ---
 title: Actors and animations
 nav_title: Actors and animations
-section: EDGEdir
+section: EDGEdirector
 order: 4
 description: "Choosing who acts on a track from the game's characters or V, the Animations view with its search and filters, putting an animation on a track, why an animation must fit the actor's rig, and animations made in REDcode."
 reviewed: 2026-12-03
@@ -9,7 +9,7 @@ reviewed: 2026-12-03
 
 # Actors and <span class="y">animations</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
 An **actor** is a character of the game chosen for a track. An **animation** is one movement from the game's files. A clip on an actor's track gives one to the other: this person does this, from here to here. Both come from your own game, read once: see [Read the game](install.html#read-the-game).
 
@@ -31,7 +31,7 @@ Select an actor track and click **Choose Actor...** in the inspector.
 | **V (the player)** | On top, once for each body. A scene has V once at most |
 | An appearance | Most characters have several looks. A second list offers them; "Any" lets the game pick |
 
-{% include shot.html src="/assets/shots/edgedir/actors-picker.png" caption="Choosing an actor" shows="The Choose Actor list in VS Code before anything is typed: V on top in two bodies, then characters of the game, each with its record name." %}
+{% include shot.html src="/assets/shots/edgedirector/actors-picker.png" caption="Choosing an actor" shows="The Choose Actor list in VS Code before anything is typed: V on top in two bodies, then characters of the game, each with its record name." %}
 
 The inspector then shows the actor, their **record** (the game's name for the character), appearance and **rig** (their skeleton). **Change Actor...** swaps in someone else and keeps the track's clips.
 
@@ -40,11 +40,11 @@ V in a scene:
 | Where | What happens |
 |---|---|
 | The preview | V shows as the game's base body for V's rig, without a head: your V's own head and looks cannot be read from the game's files |
-| The game | **V does not play in the game yet.** V's track is left out, and EDGEdir says so before it plays. REDnode tried it in the game on 2026-11-23: V can be put into the game's own player poses, but the animations of the game's other people do not play on V, whose skeleton is another one. So V will need animations made for V's own skeleton; how EDGEdir offers that is not designed yet |
+| The game | **V does not play in the game yet.** V's track is left out, and EDGEdirector says so before it plays. REDnode tried it in the game on 2026-11-23: V can be put into the game's own player poses, but the animations of the game's other people do not play on V, whose skeleton is another one. So V will need animations made for V's own skeleton; how EDGEdirector offers that is not designed yet |
 
 ## Animations
 
-The **Animations** view lists what EDGEdir read from your game.
+The **Animations** view lists what EDGEdirector read from your game.
 
 | Group | Holds |
 |---|---|
@@ -52,7 +52,7 @@ The **Animations** view lists what EDGEdir read from your game.
 | **Project** | Animations made in REDcode in the open REDcode project |
 | **Library** | Made animations kept in your EDGE Library |
 
-{% include shot.html src="/assets/shots/edgedir/animations-view.png" caption="The Animations view" shows="The Animations view with a search typed: a list of the game's animations that match, each with its length and its file. A + shows at the right of a row when the mouse is over it." %}
+{% include shot.html src="/assets/shots/edgedirector/animations-view.png" caption="The Animations view" shows="The Animations view with a search typed: a list of the game's animations that match, each with its length and its file. A + shows at the right of a row when the mouse is over it." %}
 
 | In the view's title bar | Does |
 |---|---|
@@ -85,4 +85,4 @@ Turning on **Only What Fits the Selected Actor** keeps unfit animations out of s
 
 [REDcode](../redcode/) is the EDGE tool that makes and edits single animations, from a file or from words. A clip it stores in the open project shows here under **Project**, and goes onto a lane with **+** like the game's; one kept in your EDGE Library (REDcode's **Add to Library** on the clip) shows under **Library**, with no project open.
 
-Two limits for now. **A Library clip needs REDcode 0.10.18 or later**: an older REDcode stores it in another shape than EDGEdir reads, and the clip does not show here; keep the project open to use it, or add it to the Library again with the newer REDcode. A clip in a project was read and put on a track in a test by script on 2026-11-27, and a Library clip was listed with no project open, went onto a track and played in the preview in a test by script on 2026-12-03 with REDcode 0.10.18. And **a made animation does not play in the game from EDGEdir yet**: EDGEdir leaves such a clip out of the game and says so, and the clip before it goes on.
+Two limits for now. **A Library clip needs REDcode 0.10.18 or later**: an older REDcode stores it in another shape than EDGEdirector reads, and the clip does not show here; keep the project open to use it, or add it to the Library again with the newer REDcode. A clip in a project was read and put on a track in a test by script on 2026-11-27, and a Library clip was listed with no project open, went onto a track and played in the preview in a test by script on 2026-12-03 with REDcode 0.10.18. And **a made animation does not play in the game from EDGEdirector yet**: EDGEdirector leaves such a clip out of the game and says so, and the clip before it goes on.

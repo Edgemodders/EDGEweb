@@ -1,21 +1,21 @@
 ---
 title: Playing in the game
 nav_title: Playing in the game
-section: EDGEdir
+section: EDGEdirector
 order: 8
-description: "Playing an EDGEdir scene in the running game with EDGEdirector: its window, opening a scene, Play, Stop, Start Again, the playhead and Loop, the cast and Go There, Play in Game from VS Code, and what the game will not play as the preview shows."
+description: "Playing an EDGEdirector scene in the running game with the game app: its window, opening a scene, Play, Stop, Start Again, the playhead and Loop, the cast and Go There, Play in Game from VS Code, and what the game will not play as the preview shows."
 reviewed: 2026-11-26
 ---
 
 # Playing in the <span class="y">game</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-**EDGEdirector** is EDGEdir's app in the game. It opens the scenes on your Desk and plays them on real people: it spawns each actor, starts them on their first animation, and moves each to their next one on time. It works with VS Code open or closed.
+The **game app** is EDGEdirector's app in the game, a REDnode app that REDnode's Mod Manager and launcher list as EDGEdirector. It opens the scenes on your Desk and plays them on real people: it spawns each actor, starts them on their first animation, and moves each to their next one on time. It works with VS Code open or closed.
 
-**Only the first steps have run in the game so far.** On 2026-11-20 EDGEdirector started in the game, listed the Desk, and played a scene of two people through, on time and on the right sides. Everything else on this page is built and was run, by script, against a stand-in for the game: where it says what you will see in the game, read it as what is meant to happen. The pictures of the window here were taken outside the game.
+**Only the first steps have run in the game so far.** On 2026-11-20 the game app started in the game, listed the Desk, and played a scene of two people through, on time and on the right sides. Everything else on this page is built and was run, by script, against a stand-in for the game: where it says what you will see in the game, read it as what is meant to happen. The pictures of the window here were taken outside the game.
 
-{% include shot.html src="/assets/shots/edgedir/director-in-game.png" caption="EDGEdirector over the game" shows="The game with EDGEdirector's window at the right, a scene open and playing: two people in front of V acting their clips, the playhead running on the window's strip." %}
+{% include shot.html src="/assets/shots/edgedirector/director-in-game.png" caption="The game app over the game" shows="The game with the game app's window at the right, a scene open and playing: two people in front of V acting their clips, the playhead running on the window's strip." %}
 
 | On this page | |
 |---|---|
@@ -28,11 +28,11 @@ reviewed: 2026-11-26
 
 ## Open the window
 
-EDGEdirector must be in the game and switched on: see [Install and set up](install.html#edgedirector-in-the-game). Load a save, press **F10** for REDnode's overlay, and open **EDGEdirector** from the launcher.
+The game app must be in the game and switched on: see [Install and set up](install.html#edgedirector-in-the-game). Load a save, press **F10** for REDnode's overlay, and open **EDGEdirector** from the launcher.
 
 It opens on **Scenes**: the scenes on your Desk, the last changed first. A scene that is in the game right now is marked **In the game**.
 
-{% include shot.html src="/assets/shots/edgedir/director-scenes.png" caption="EDGEdirector's list of scenes" shows="EDGEdirector's window on its Scenes list: three scenes from the Desk, each with how long ago it changed, and Refresh." %}
+{% include shot.html src="/assets/shots/edgedirector/director-scenes.png" caption="The game app's list of scenes" shows="The game app's window on its Scenes list: three scenes from the Desk, each with how long ago it changed, and Refresh." %}
 
 The window takes the mouse only while REDnode's overlay is in its interactive mode (F10), as every REDnode window does.
 
@@ -50,7 +50,7 @@ Click a scene. The window shows:
 | **In the game** | What the game will not play as the preview shows |
 | The line at the bottom | What is happening now, and anything that went wrong, in words |
 
-{% include shot.html src="/assets/shots/edgedir/director-playing.png" caption="A scene open in EDGEdirector" shows="EDGEdirector's window with a scene playing: the header, the transport with Stop lit, the strip with three lanes and the playhead mid-scene, Adjust for the chosen actor, Pins, Cast with each actor's current clip and distance, and the notes under In the game." %}
+{% include shot.html src="/assets/shots/edgedirector/director-playing.png" caption="A scene open in the game app" shows="The game app's window with a scene playing: the header, the transport with Stop lit, the strip with three lanes and the playhead mid-scene, Adjust for the chosen actor, Pins, Cast with each actor's current clip and distance, and the notes under In the game." %}
 
 A scene that cannot play says why in a red box: for instance, that no actor has a clip the game can play, or that its set was not found.
 
@@ -86,21 +86,21 @@ While a scene is in the game, **Cast** lists each actor with the clip they play 
 
 ## Play in Game, from VS Code
 
-The scene editor's toolbar has **Play in Game**. It plays the scene through EDGEdirector, which must be running in the game.
+The scene editor's toolbar has **Play in Game**. It plays the scene through the game app, which must be running in the game.
 
 | | |
 |---|---|
-| Before it plays | EDGEdir lists what the game will not match and asks **Play Anyway**. It asks again only when the list changes |
+| Before it plays | EDGEdirector lists what the game will not match and asks **Play Anyway**. It asks again only when the list changes |
 | While it plays | The button reads **Stop in Game**, the line beside it says how the play goes, and the editor's playhead runs with the game |
-| Unsaved changes | They play too: VS Code sends the scene as it is in the editor. (EDGEdirector's own **Play** plays the scene as it was last saved) |
-| EDGEdirector's window | Shows the same play, marked "from VS Code" |
-| When EDGEdirector is missing or too old | EDGEdir says so and offers its download. It never copies anything into the game folder itself |
+| Unsaved changes | They play too: VS Code sends the scene as it is in the editor. (The game app's own **Play** plays the scene as it was last saved) |
+| The game app's window | Shows the same play, marked "from VS Code" |
+| When the game app is missing or too old | EDGEdirector says so and offers its download. It never copies anything into the game folder itself |
 
-EDGEdir and EDGEdirector talk through a folder in your own Windows profile (`%LOCALAPPDATA%\EDGEdir\play`). No network port is opened; only your own programs can write there.
+EDGEdirector and the game app talk through a folder in your own Windows profile (`%LOCALAPPDATA%\EDGEdirector\play`). No network port is opened; only your own programs can write there.
 
 ## What the game will not match
 
-The preview and the game are two different players. Today the game differs in these ways. EDGEdir says each one where it applies: in the editor's inspector under **In the game**, in the list before **Play in Game**, and in EDGEdirector's window.
+The preview and the game are two different players. Today the game differs in these ways. EDGEdirector says each one where it applies: in the editor's inspector under **In the game**, in the list before **Play in Game**, and in the game app's window.
 
 | In the preview | In the game |
 |---|---|
@@ -108,10 +108,10 @@ The preview and the game are two different players. Today the game differs in th
 | Two clips with no transition cut | The game still blends, for about half a second |
 | **In**: a clip starts inside its animation | The clip starts from the animation's beginning |
 | **Speed** | The clip plays at normal speed |
-| A clip trimmed short, or looped | Works: EDGEdirector moves the actor on, or starts the clip again, on time |
+| A clip trimmed short, or looped | Works: the game app moves the actor on, or starts the clip again, on time |
 | A made animation (from REDcode) | Left out; the clip before it goes on |
 | V acts | V's track is left out |
 | A walk moves along | Nobody moves from their mark: an animation's own movement is not applied |
 | Muted tracks | Left out |
 
-Still to be seen in the first tests in the game: whether actors stand and face as their marks say, whether a person shows a stiff "T pose" for a moment when first spawned (EDGEdirector starts everybody once before the scene to get past it), and how the game's blend looks beside the preview's.
+Still to be seen in the first tests in the game: whether actors stand and face as their marks say, whether a person shows a stiff "T pose" for a moment when first spawned (the game app starts everybody once before the scene to get past it), and how the game's blend looks beside the preview's.

@@ -1,7 +1,7 @@
 {
- "wiki/edgedir/actors.md|Choosing an actor": "editor",
- "wiki/edgedir/actors.md|The Animations view": "editor",
- "wiki/edgedir/install.md|EDGEdir's side bar": "editor",
+ "wiki/edgedirector/actors.md|Choosing an actor": "editor",
+ "wiki/edgedirector/actors.md|The Animations view": "editor",
+ "wiki/edgedirector/install.md|EDGEdirector's side bar": "editor",
  "wiki/edgekit/install.md|The installer's Nexus links box": "editor",
  "platform.html|rednode|Game API reference": "game",
  "wiki/rednode/proton-tools.md|Proton Tools: Paths": "game",

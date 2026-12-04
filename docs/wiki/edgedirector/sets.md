@@ -1,26 +1,26 @@
 ---
 title: Sets
 nav_title: Sets
-section: EDGEdir
+section: EDGEdirector
 order: 7
-description: "Playing an EDGEdir scene on a set, an EDGEbuilder scene with its props and people: the Sets view, a new scene on a set, how the scene follows the set, what shows in the preview, and what happens in the game."
+description: "Playing an EDGEdirector scene on a set, an EDGEbuilder scene with its props and people: the Sets view, a new scene on a set, how the scene follows the set, what shows in the preview, and what happens in the game."
 reviewed: 2026-11-21
 ---
 
 # <span class="y">Sets</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
 A **set** is the stage a scene plays on. It is a scene made in [EDGEbuilder](../edgebuilder/): props, lights and people placed in the world. The two tools both say "scene" and mean two halves of one thing:
 
-| | EDGEbuilder's scene | EDGEdir's scene |
+| | EDGEbuilder's scene | EDGEdirector's scene |
 |---|---|---|
 | Is | The stage: what is there, and where | The direction: what the people do, and when |
-| In EDGEdir it is called | A **set** | A **scene** |
+| In EDGEdirector it is called | A **set** | A **scene** |
 
 One set can have many scenes: the same alley, directed three ways.
 
-{% include shot.html src="/assets/shots/edgedir/sets-editor.png" caption="A scene on a set" shows="The scene editor with a scene on a set: the set's props stand in the 3D preview as grey boxes around the two actors, and the inspector's Set section names the set and counts its people and props." %}
+{% include shot.html src="/assets/shots/edgedirector/sets-editor.png" caption="A scene on a set" shows="The scene editor with a scene on a set: the set's props stand in the 3D preview as grey boxes around the two actors, and the inspector's Set section names the set and counts its people and props." %}
 
 | On this page | |
 |---|---|
@@ -43,15 +43,15 @@ Each row shows the set's name and how many people and props it has, and under it
 
 ## A new scene on a set
 
-Click the **+** on a set (**New Scene on This Set**). EDGEdir makes a scene on the Desk and opens it, with one actor track for each person of the set, already standing where the set has them. The tracks are empty: a person with no clips stands idle.
+Click the **+** on a set (**New Scene on This Set**). EDGEdirector makes a scene on the Desk and opens it, with one actor track for each person of the set, already standing where the set has them. The tracks are empty: a person with no clips stands idle.
 
 A scene that has no set can be given one later, and a set can be taken off: **Choose Set...** and **Remove Set** are in the inspector's **Set** section. Tracks you added yourself stay.
 
-You can also add actors who are not in the set. They stand at a [mark](preview.html#marks) you type, and EDGEdir never writes them into the set.
+You can also add actors who are not in the set. They stand at a [mark](preview.html#marks) you type, and EDGEdirector never writes them into the set.
 
 ## How the scene follows the set
 
-EDGEdir reads a set and never changes it. People and props are placed and moved in EDGEbuilder.
+EDGEdirector reads a set and never changes it. People and props are placed and moved in EDGEbuilder.
 
 | When | What happens |
 |---|---|
@@ -60,7 +60,7 @@ EDGEdir reads a set and never changes it. People and props are placed and moved 
 | A person was removed | Their track says so and keeps its clips and its place |
 | The set's file cannot be found | The scene opens, says the set is missing, and keeps the places it last read |
 
-An actor placed by the set cannot be moved in EDGEdir: the inspector shows their mark as plain numbers and says to move the person in EDGEbuilder.
+An actor placed by the set cannot be moved in EDGEdirector: the inspector shows their mark as plain numbers and says to move the person in EDGEbuilder.
 
 ## In the preview
 
@@ -68,6 +68,6 @@ Each person stands at their place from the set, facing as placed. Each prop show
 
 ## In the game
 
-A scene on a set plays **where the set is** in the world, not in front of V. When it plays, EDGEdirector loads the set's props and its other people, and spawns the people the scene directs at their places. **Stop** removes all of it.
+A scene on a set plays **where the set is** in the world, not in front of V. When it plays, the game app loads the set's props and its other people, and spawns the people the scene directs at their places. **Stop** removes all of it.
 
 This has run only against a stand-in, not in the game, and only with a set file written by hand in EDGEbuilder's format. Treat it as untested.

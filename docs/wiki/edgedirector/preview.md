@@ -1,19 +1,19 @@
 ---
 title: The 3D preview
 nav_title: The 3D preview
-section: EDGEdir
+section: EDGEdirector
 order: 5
-description: "EDGEdir's 3D preview: each actor's body plays the clip under the playhead, with no game running. Moving the view, what the bodies are, placing actors with marks, and what the preview does not show."
+description: "EDGEdirector's 3D preview: each actor's body plays the clip under the playhead, with no game running. Moving the view, what the bodies are, placing actors with marks, and what the preview does not show."
 reviewed: 2026-11-21
 ---
 
 # The 3D <span class="y">preview</span>
 
-**EDGEdir is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
 Above the timeline is a 3D view. Each actor stands there as a plain grey body and plays the clip under the playhead: when you drag the playhead, and when the scene plays. The game does not have to run.
 
-{% include shot.html src="/assets/shots/edgedir/overview.png" caption="Two actors in the preview" shows="The 3D preview with two grey bodies on a grid, each in the pose of the playhead's moment; a ring under each actor marks where they stand, and the selected one's is lit." %}
+{% include shot.html src="/assets/shots/edgedirector/overview.png" caption="Two actors in the preview" shows="The 3D preview with two grey bodies on a grid, each in the pose of the playhead's moment; a ring under each actor marks where they stand, and the selected one's is lit." %}
 
 | On this page | |
 |---|---|
@@ -37,7 +37,7 @@ The view fits each new body by itself until you move it by hand; after that it i
 
 ## The bodies
 
-The first time an actor is shown, EDGEdir takes their body from your game's files through REDbridge, which takes a few seconds; each animation takes a fraction of a second. Both are kept on your PC, so the next time is instant. The line at the bottom of the view says what is loading and what could not be loaded.
+The first time an actor is shown, EDGEdirector takes their body from your game's files through REDbridge, which takes a few seconds; each animation takes a fraction of a second. Both are kept on your PC, so the next time is instant. The line at the bottom of the view says what is loading and what could not be loaded.
 
 | You see | Because |
 |---|---|

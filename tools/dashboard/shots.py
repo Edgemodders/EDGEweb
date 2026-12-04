@@ -26,7 +26,7 @@ SITE = "https://edgemodders.ai/"
 
 NAMES = {"redagent": "REDagent", "rednode": "REDnode", "redcode": "REDcode", "redbridge": "REDbridge",
          "edgedeck": "EDGEdeck", "edgebuilder": "EDGEbuilder", "edgewave": "EDGEwave", "edgemat": "EDGEmat",
-         "edgefab": "EDGEfab", "edgequest": "EDGEquest", "edgehack": "EDGEhack", "edgedir": "EDGEdir",
+         "edgefab": "EDGEfab", "edgequest": "EDGEquest", "edgehack": "EDGEhack", "edgedirector": "EDGEdirector",
          "edgekit": "EDGEkit", "edgechat": "EDGEchat", "edgemods": "EDGEmods", "redsave": "REDsave"}
 
 # Words that say the picture is of the running game (or of a window that only exists over it).

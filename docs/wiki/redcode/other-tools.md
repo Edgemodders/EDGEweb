@@ -2,7 +2,7 @@
 title: Working with other tools
 section: REDcode
 order: 12
-description: "How REDcode works with EDGEdeck, EDGEmat, EDGEwave, EDGEbuilder, the EDGE Library, REDnode, EDGEdir and EDGEfab, the EDGE tools that use your AI keys, Uthana, WolvenKit, Blender and the redscript extension, and the API it offers other VS Code extensions."
+description: "How REDcode works with EDGEdeck, EDGEmat, EDGEwave, EDGEbuilder, the EDGE Library, REDnode, EDGEdirector and EDGEfab, the EDGE tools that use your AI keys, Uthana, WolvenKit, Blender and the redscript extension, and the API it offers other VS Code extensions."
 reviewed: 2026-11-25
 ---
 
@@ -12,7 +12,7 @@ REDcode does one job, making mods from game files, and leaves the rest to tools 
 
 | EDGE toolkits | Other tools |
 |---|---|
-| [EDGEdeck](#edgedeck), [EDGEmat](#edgemat), [EDGEwave](#edgewave), [EDGEbuilder](#edgebuilder), [the EDGE Library](#the-edge-library), [REDnode](#rednode), [EDGEhack and EDGEquest](#edgehack-and-edgequest), [EDGEdir and EDGEfab](#edgedir-and-edgefab), [your AI keys](#your-ai-keys-for-every-edge-tool) | [WolvenKit](#wolvenkit), [Blender](#blender), [Uthana](#uthana), [redscript](#redscript), [REDcode's API](#for-extension-authors-redcodes-api) |
+| [EDGEdeck](#edgedeck), [EDGEmat](#edgemat), [EDGEwave](#edgewave), [EDGEbuilder](#edgebuilder), [the EDGE Library](#the-edge-library), [REDnode](#rednode), [EDGEhack and EDGEquest](#edgehack-and-edgequest), [EDGEdirector and EDGEfab](#edgedirector-and-edgefab), [your AI keys](#your-ai-keys-for-every-edge-tool) | [WolvenKit](#wolvenkit), [Blender](#blender), [Uthana](#uthana), [redscript](#redscript), [REDcode's API](#for-extension-authors-redcodes-api) |
 
 ## EDGEdeck
 
@@ -93,9 +93,9 @@ The bigger loop is still **planned, not built**: write a REDnode mod in REDcode,
 
 [EDGEhack](../edgehack/) (quickhacks) and [EDGEquest](../edgequest/) (quests) are their own extensions and build on REDcode through its API: its REDbridge, its editors, its import and its pack. A tool like these can claim the TweakDB records it is made for, so a click on one in REDcode's TweakDB view opens it in that tool. See [The TweakDB view](tweakdb.html#the-tweakdb-view).
 
-## EDGEdir and EDGEfab
+## EDGEdirector and EDGEfab
 
-Each animation REDcode [makes](animations.html#making-a-clip) gets a set of its own and a record beside it, `<name>.edgefab.json` under Raw, saying what it was made from. That is the layout [EDGEfab](../edgefab/) uses for made animations, so [EDGEdir](../edgedir/) and EDGEfab read REDcode's clips as their own: see [Animations made in EDGEfab](../edgedir/actors.html#animations-made-in-edgefab). If EDGEfab has edited a clip, REDcode says so before you make it again. The steps you add in REDcode's [Edit tab](animations.html#editing-a-made-clip) are kept in the same record.
+Each animation REDcode [makes](animations.html#making-a-clip) gets a set of its own and a record beside it, `<name>.edgefab.json` under Raw, saying what it was made from. That is the layout [EDGEfab](../edgefab/) uses for made animations, so [EDGEdirector](../edgedirector/) and EDGEfab read REDcode's clips as their own: see [Animations made in EDGEfab](../edgedirector/actors.html#animations-made-in-edgefab). If EDGEfab has edited a clip, REDcode says so before you make it again. The steps you add in REDcode's [Edit tab](animations.html#editing-a-made-clip) are kept in the same record.
 
 EDGEfab now covers props and clothing. Animation editing and the [Lip Sync editor](lipsync.html), which began in EDGEfab, are REDcode's.
 
