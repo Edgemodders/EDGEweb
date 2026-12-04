@@ -3129,7 +3129,7 @@ window.EDGE_STATUS = {
      "steps": 8,
      "status": "partly run",
      "ranBy": "script + owner",
-     "note": "2026-11-22, offline half: a modding team's own scene (4,965 objects) read as format 1; the 3,774 objects on the game's files baked in 9.0 s and packed, REDbridge 0.17.0; the whole scene was refused without bounds. 2026-11-23: their second sample has bounds for their own files, and all 4,965 objects baked in 7.5 s. In game, 2026-11-23: steps 1 and 2 passed (the club map baked by the command line loads and draws), step 7 in part (an archive swap in 89 ms, no crash); steps 3, 4, 6 and 8 to run. Not walkable without the team's collision boxes (B5-4). Status for the team: https://edgemodders.github.io/EDGEbuilder/arena.html Not a release gate for 0.14.0 (the owner, 2026-11-27): it runs after the release."
+     "note": "2026-11-22, offline half: a modding team's own scene (4,965 objects) read as format 1; the 3,774 objects on the game's files baked in 9.0 s and packed, REDbridge 0.17.0; the whole scene was refused without bounds. 2026-11-23: their second sample has bounds for their own files, and all 4,965 objects baked in 7.5 s. In game, 2026-11-23: steps 1 and 2 passed (the club map baked by the command line loads and draws), step 7 in part (an archive swap in 89 ms, no crash). 2026-12-04, with the team's archives: V walks the club map on foot, no hitch or frame rate trouble (step 3), walls solid (5); opening it as 3,501 previews took over 5 minutes (6, G-4); step 7 passed: a crate raised 3 m, re-baked and swapped in is used once the sector streams out and in (V 5 km away and back), not while streamed in, so the arena generator's R1 passed. Step 4's 200 m walk and step 8 (all three maps) to run. Status for the team: https://edgemodders.github.io/EDGEbuilder/arena.html Not a release gate for 0.14.0 (the owner, 2026-11-27): it runs after the release."
     },
     {
      "name": "D2 Open, close, lock (0.13.0 and 0.13.1, in game)",
@@ -3314,7 +3314,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EB2",
-     "what": "G0: finish the look at the baked generated scene in the game (steps 3, 4, 6, 8, and whether a swapped-in bake is used, with 0.14.0's Solid line); the team's archives came on 2026-12-01, checked (every club-map object's file found) and in the EDGEdeck library, so the look now draws the whole map; deploy with them on",
+     "what": "G0: finish the look at the baked generated scene in the game: step 4's walk 200 m out and back, and step 8 (all three maps in one sector: turn the club map off and all three on in EDGEdeck, deploy with the game closed). Steps 3, 5, 6 and 7 ran on 2026-12-04",
      "since": "2026-11-23"
     },
     {
