@@ -10,7 +10,8 @@ One exception: it gives every item that waits on the owner (`ownerActions`, and 
 `ownerSpotTests`) a `ref` such as RA1 and a `since` date when it has none. A ref is the tool's
 two-letter `code` and the next number after the tool's `ownerSeq`; a number is never used twice.
 `python tools/dashboard/refresh.py --refs` does only that, with no call to GitHub.
-It does not set `asOf`: set that when the curated parts were checked too.
+A full refresh sets `asOf` to the day it ran (the owner's word, 2026-12-04), so the page's fallback
+date never falls behind the nightly run. `--refs` leaves it alone.
 
 Run from the EDGEweb folder:  python tools/dashboard/refresh.py
 """
@@ -88,6 +89,7 @@ def main():
         print(f"{added} new refs written to {FILE.relative_to(ROOT)}")
         return
 
+    data["asOf"] = today
     out = run(["gh", "search", "issues", "--owner", "Edgemodders", "--state", "open", "--limit", "300",
                "--json", "repository,number,title,labels,updatedAt,createdAt"])
     if out:
