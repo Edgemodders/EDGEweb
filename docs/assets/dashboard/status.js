@@ -14,7 +14,9 @@ window.EDGE_STATUS = {
    "RN7",
    "RC14",
    "RC5",
-   "RC6"
+   "RC6",
+   "RC17",
+   "RC18"
   ]
  },
  "shots": {
@@ -46,7 +48,7 @@ window.EDGE_STATUS = {
     "editor": 6
    },
    {
-    "tool": "EDGEdir",
+    "tool": "EDGEdirector",
     "game": 6,
     "editor": 0
    },
@@ -880,12 +882,12 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#46a",
-      "title": "Written workspots, for EDGEdir",
+      "title": "Written workspots, for EDGEdirector",
       "status": "done"
      },
      {
       "id": "#46b",
-      "title": "Weather API, for EDGEdir: passed in game (0.67.2: giving it back blends back to the weather from before)",
+      "title": "Weather API, for EDGEdirector: passed in game (0.67.2: giving it back blends back to the weather from before)",
       "status": "done"
      },
      {
@@ -945,7 +947,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SC1",
-      "title": "Scene spike for EDGEdir: a walk for a spawned person (#50), the gaps around a workspot, world.move during a written workspot, directing a person through a device (#48), the game's cutscene copy of V (#47); the Scene spike app 0.1.0 on REDnode 0.73.1, built 2026-11-25; done at the owner's word on 2026-12-01: every step has a result; 9b and 15 are findings for EDGEdir, their follow-ups not scheduled, answers posted on #47, #48 and #50",
+      "title": "Scene spike for EDGEdirector: a walk for a spawned person (#50), the gaps around a workspot, world.move during a written workspot, directing a person through a device (#48), the game's cutscene copy of V (#47); the Scene spike app 0.1.0 on REDnode 0.73.1, built 2026-11-25; done at the owner's word on 2026-12-01: every step has a result; 9b and 15 are findings for EDGEdirector, their follow-ups not scheduled, answers posted on #47, #48 and #50",
       "status": "done"
      },
      {
@@ -980,7 +982,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#46c",
-      "title": "Blend at a workspot jump, for EDGEdir's D4 and D5",
+      "title": "Blend at a workspot jump, for EDGEdirector's D4 and D5",
       "status": "planned"
      },
      {
@@ -1552,7 +1554,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-03 (#48 closed at EDGEdir's word; #47 and #50 answered; 0.86.0 built, not deployed); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-03 (#48 closed at EDGEdirector's word; #47 and #50 answered; 0.86.0 built, not deployed); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
@@ -1836,7 +1838,7 @@ window.EDGE_STATUS = {
      "name": "Made clips in the Library (#39)",
      "steps": 6,
      "status": "passed",
-     "note": "Passed 2026-11-28 by EDGEweb's session by script (L1 to L6, L6 in EDGEdir 0.0.35 with no project open; its same-id half not run): Add to Library on a made clip writes <name>.anim.asset as EDGEfab #7 agreed, updated by id, Add to Project brings it back as a made clip. Changed after it: Add Another's item gets a UUID and its own name, unit-checked, not run (docs/testing.md, Made clips in the Library) L4 again after its id and name change, and L6's same-id half, as expected (EDGEweb, 2026-11-29)."
+     "note": "Passed 2026-11-28 by EDGEweb's session by script (L1 to L6, L6 in EDGEdirector 0.0.35 with no project open; its same-id half not run): Add to Library on a made clip writes <name>.anim.asset as EDGEfab #7 agreed, updated by id, Add to Project brings it back as a made clip. Changed after it: Add Another's item gets a UUID and its own name, unit-checked, not run (docs/testing.md, Made clips in the Library) L4 again after its id and name change, and L6's same-id half, as expected (EDGEweb, 2026-11-29)."
     },
     {
      "name": "Sector layers L4 and Sector Tools L1",
@@ -2979,7 +2981,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B3d",
-      "title": "Vehicles: a vehicle kind in scenes for EDGEdir's sets (EDGEbuilder #6, agreed 2026-11-28); V0 passed the same day, a car spawned from its Vehicle record stands where put; after B5-4, before S2",
+      "title": "Vehicles: a vehicle kind in scenes for EDGEdirector's sets (EDGEbuilder #6, agreed 2026-11-28); V0 passed the same day, a car spawned from its Vehicle record stands where put; after B5-4, before S2",
       "status": "planned"
      },
      {
@@ -4035,8 +4037,8 @@ window.EDGE_STATUS = {
      "ref": "EDGEkit #7"
     },
     {
-     "who": "EDGEdir",
-     "what": "Agree the scenes' side of the animation index (which animations each scene plays); the index moved to EDGEdir on 2026-11-16",
+     "who": "EDGEdirector",
+     "what": "Agree the scenes' side of the animation index (which animations each scene plays); the index moved to EDGEdirector on 2026-11-16",
      "ref": "EDGEquest #6"
     }
    ],
@@ -4883,7 +4885,7 @@ window.EDGE_STATUS = {
    "checkedBy": "EDGEfab session, 2026-12-02 (a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
-   "name": "EDGEdir",
+   "name": "EDGEdirector",
    "code": "DR",
    "ownerSeq": 14,
    "group": "In development",
@@ -4933,22 +4935,22 @@ window.EDGE_STATUS = {
      },
      {
       "id": "DR1",
-      "title": "EDGEdirector, the window in the game: open and play a scene there, as its own release file (built as 0.0.24 with EDGEdirector 0.2.0; not run in the game)",
+      "title": "The game app, the window in the game: open and play a scene there, as its own release file (built as 0.0.24 with the game app 0.2.0; not run in the game)",
       "status": "built, tests pending"
      },
      {
       "id": "DR2",
-      "title": "EDGEdirector: adjust places and facings in the game, saved to the scene's file (built as 0.0.25 with EDGEdirector 0.3.0; not run in the game or with VS Code)",
+      "title": "The game app: adjust places and facings in the game, saved to the scene's file (built as 0.0.25 with the game app 0.3.0; not run in the game or with VS Code)",
       "status": "built, tests pending"
      },
      {
       "id": "DR3",
-      "title": "EDGEdirector: pins, in the game and in the editor (built as 0.0.27 with EDGEdirector 0.4.0; not run in the game or in VS Code)",
+      "title": "The game app: pins, in the game and in the editor (built as 0.0.27 with the game app 0.4.0; not run in the game or in VS Code)",
       "status": "built, tests pending"
      },
      {
       "id": "D6",
-      "title": "Audio, camera, weather (agreed 2026-11-18). D6a Weather built as 0.0.28 with EDGEdirector 0.5.0: passed by script in VS Code, not run in the game. D6b Audio built as 0.0.33 with EDGEdirector 0.7.0 (2026-11-26): passed by script in VS Code with nobody listening, not run in the game. D6c Camera not built",
+      "title": "Audio, camera, weather (agreed 2026-11-18). D6a Weather built as 0.0.28 with the game app 0.5.0: passed by script in VS Code, not run in the game. D6b Audio built as 0.0.33 with the game app 0.7.0 (2026-11-26): passed by script in VS Code with nobody listening, not run in the game. D6c Camera not built",
       "status": "in progress"
      },
      {
@@ -4972,10 +4974,10 @@ window.EDGE_STATUS = {
     "version": "first release",
     "needs": [
      "The owner's Tests A to D (in VS Code, about 45 minutes): none run",
-     "The owner's Tests E to I (in the game, with EDGEdirector; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
+     "The owner's Tests E to I (in the game, with the game app; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
-     "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdir #1 is done: the notes script checks it)"
+     "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdirector #1 is done: the notes script checks it)"
     ]
    },
    "handTests": [
@@ -5053,28 +5055,28 @@ window.EDGE_STATUS = {
      "name": "D5 in the game",
      "steps": 10,
      "status": "not run",
-     "note": "In the game, on the owner's PC: EDGEdir 0.0.23 with EDGEdir Player 0.1.0; answers G1 to G7"
+     "note": "In the game, on the owner's PC: 0.0.23 with the Player 0.1.0, as the game app was then; answers G1 to G7"
     },
     {
      "name": "DR1 The Director's window",
      "steps": 13,
      "status": "passed",
      "ranBy": "script",
-     "note": "12 of 13 on 0.0.29 with EDGEdirector 0.6.0 (2026-11-21); the miss (step 12) was fixed in EDGEdirector 0.6.1 and passed its rerun"
+     "note": "12 of 13 on 0.0.29 with the game app 0.6.0 (2026-11-21); the miss (step 12) was fixed in the game app 0.6.1 and passed its rerun"
     },
     {
      "name": "DR2 Adjust",
      "steps": 12,
      "status": "passed",
      "ranBy": "script",
-     "note": "12 of 12 on 0.0.29 with EDGEdirector 0.6.0 (2026-11-21), against a stand-in. One sentence changed in 0.6.1 from its notes and passed its rerun"
+     "note": "12 of 12 on 0.0.29 with the game app 0.6.0 (2026-11-21), against a stand-in. One sentence changed in 0.6.1 from its notes and passed its rerun"
     },
     {
      "name": "DR3 Pins",
      "steps": 10,
      "status": "passed",
      "ranBy": "script",
-     "note": "10 of 10 on 0.0.29 with EDGEdirector 0.6.0 (2026-11-21), against a stand-in"
+     "note": "10 of 10 on 0.0.29 with the game app 0.6.0 (2026-11-21), against a stand-in"
     },
     {
      "name": "DR3 Pins in the editor",
@@ -5095,7 +5097,7 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "passed",
      "ranBy": "script",
-     "note": "14 of 14 on 0.0.33 with EDGEdirector 0.7.0 (2026-11-26), in VS Code with a stand-in. Nobody listened: that sound is heard is the owner's to say (Test I). MP3 and FLAC not tried. Its four small fixes in 0.0.34 with EDGEdirector 0.7.1 passed their rerun the same day"
+     "note": "14 of 14 on 0.0.33 with the game app 0.7.0 (2026-11-26), in VS Code with a stand-in. Nobody listened: that sound is heard is the owner's to say (Test I). MP3 and FLAC not tried. Its four small fixes in 0.0.34 with the game app 0.7.1 passed their rerun the same day"
     },
     {
      "name": "The rename",
@@ -5136,21 +5138,21 @@ window.EDGE_STATUS = {
     },
     {
      "id": "E",
-     "feature": "EDGEdirector in the game: open and play a scene (E1, E2, E3, E5 pass on 2026-11-20, the first run in the game; the rest not run)",
+     "feature": "The game app in the game: open and play a scene (E1, E2, E3, E5 pass on 2026-11-20, the first run in the game; the rest not run)",
      "status": "partly run",
      "ref": "DR9",
      "since": "2026-11-20"
     },
     {
      "id": "F",
-     "feature": "EDGEdirector in the game: adjust a scene (10 steps)",
+     "feature": "The game app in the game: adjust a scene (10 steps)",
      "status": "not run",
      "ref": "DR10",
      "since": "2026-11-18"
     },
     {
      "id": "G",
-     "feature": "EDGEdirector in the game: pins (8 steps)",
+     "feature": "The game app in the game: pins (8 steps)",
      "status": "not run",
      "ref": "DR11",
      "since": "2026-11-18"
@@ -5183,12 +5185,12 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "Directing a person not spawned with the workspot: it worked in REDnode's scene spike on a spawned person through a device at their feet (2026-11-30, a brief T pose at each clip change); the game's own crowd people stopped but did not play the clip. The editor channel call that reaches a package passed in the game in REDnode 0.70.0: EDGEdir can now build Play in game on it (not built; it uses a folder until then)",
+     "what": "Directing a person not spawned with the workspot: it worked in REDnode's scene spike on a spawned person through a device at their feet (2026-11-30, a brief T pose at each clip change); the game's own crowd people stopped but did not play the clip. The editor channel call that reaches a package passed in the game in REDnode 0.70.0: EDGEdirector can now build Play in game on it (not built; it uses a folder until then)",
      "ref": "REDnode #48"
     },
     {
      "who": "EDGEbuilder",
-     "what": "A vehicle kind in its scenes and an id in a scene file, for EDGEdir's sets",
+     "what": "A vehicle kind in its scenes and an id in a scene file, for EDGEdirector's sets",
      "ref": "EDGEbuilder #6"
     },
     {
@@ -5198,14 +5200,14 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "A move that holds on a spawned person: the walk to a place works (stop the workspot, walk, play again), but world.move moved nobody during a workspot nor after it was stopped (the scene spike, 2026-11-30); REDnode tries the game's teleport and a longer wait next. The id and facing on a pin passed in the game in REDnode 0.70.0 (EDGEdir does not read them yet)",
+     "what": "A move that holds on a spawned person: the walk to a place works (stop the workspot, walk, play again), but world.move moved nobody during a workspot nor after it was stopped (the scene spike, 2026-11-30); REDnode tries the game's teleport and a longer wait next. The id and facing on a pin passed in the game in REDnode 0.70.0 (EDGEdirector does not read them yet)",
      "ref": "REDnode #50"
     }
    ],
    "ownerActions": [
     {
      "ref": "DR1",
-     "what": "Run Tests E to H in the game with EDGEdirector (docs/testing.md, The owner's tests)",
+     "what": "Run Tests E to H in the game with the game app (docs/testing.md, The owner's tests)",
      "since": "2026-11-18"
     },
     {
@@ -5220,26 +5222,26 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR4",
-     "what": "Wiki screenshots: five placeholders in EDGEdir's wiki section wait for shots, four from the game and one of a mod manager (save them into EDGEweb's docs/assets/shots/inbox/); the four from VS Code were taken by EDGEweb on 2026-11-26",
+     "what": "Wiki screenshots: five placeholders in EDGEdirector's wiki section wait for shots, four from the game and one of a mod manager (save them into EDGEweb's docs/assets/shots/inbox/); the four from VS Code were taken by EDGEweb on 2026-11-26",
      "since": "2026-11-18"
     },
     {
      "ref": "DR14",
-     "what": "Run Test J in the game: the camera spike (11 steps, 15 minutes, needs none of the other tests); ask the EDGEdir session to copy the spike package in first. D6c Camera is built from its answers",
+     "what": "Run Test J in the game: the camera spike (11 steps, 15 minutes, needs none of the other tests); ask the EDGEdirector session to copy the spike package in first. D6c Camera is built from its answers",
      "since": "2026-11-27"
     }
    ],
    "risks": [
-    "EDGEdirector has run in the game only as far as playing one scene (2026-11-20). Pause and the last pose held (0.6.0), adjust, pins and the weather are untried there",
+    "The game app has run in the game only as far as playing one scene (2026-11-20). Pause and the last pose held (0.6.0), adjust, pins and the weather are untried there",
     "Seen once in a scripted round: a message that unsaved changes were put back, with no window reload; not reproduced, nothing lost",
     "Every hand test was run by script with nobody watching",
     "V has no head in the preview: no V with a head can be exported",
     "The first read of the game is slow: about 3.5 minutes for the animation index",
     "Which way an actor's Turn turns against the game is unverified until D5",
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
-    "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so EDGEdirector's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
+    "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-03 (the rename's check passed by script; REDcode #39 is released and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-04 (the rename in EDGEweb: the wiki is at wiki/edgedirector/, the app in the game is called the game app here)"
   },
   {
    "name": "EDGEmobile",
@@ -6260,7 +6262,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [
-    "No wiki section yet for EDGEfab, EDGEdir, EDGEmobile or EDGEmods",
+    "No wiki section yet for EDGEfab, EDGEdirector, EDGEmobile or EDGEmods",
     "EDGEweb #6 (a home for the rules the tools share) is open since 2026-11-04"
    ]
   }
