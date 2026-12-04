@@ -2786,22 +2786,7 @@ window.EDGE_STATUS = {
      "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; waiting for the owner"
     }
    ],
-   "ownerSpotTests": [
-    {
-     "id": "31 to 33",
-     "feature": "FOMOD installs: 0.32.0 shipped on a contributor's tests only",
-     "status": "not run",
-     "ref": "ED6",
-     "since": "2026-11-16"
-    },
-    {
-     "id": "35",
-     "feature": "FOMOD in Update all, which needs a Premium account",
-     "status": "not run",
-     "ref": "ED7",
-     "since": "2026-11-16"
-    }
-   ],
+   "ownerSpotTests": [],
    "waitingOn": [
     {
      "who": "owner",
@@ -2812,17 +2797,17 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "ED1",
-     "what": "Run the FOMOD hand tests 31 to 35",
+     "what": "Run the FOMOD hand tests 31, 32, 33 and 35 (this covers the former ED6 and ED7); 34 needs a real update that changed its installer, can't be run on demand, and doesn't hold ED1",
      "since": "2026-11-16"
     },
     {
      "ref": "ED3",
-     "what": "Delete the unused RELEASE_TOKEN organization secret and its token",
+     "what": "Delete the unused RELEASE_TOKEN organization secret and its token (no workflow reads it since 72fce12; a new one can be made if the 403 returns)",
      "since": "2026-11-16"
     },
     {
      "ref": "ED4",
-     "what": "Deprecate the old REDdeck listings (Marketplace, Open VSX, npm): unverified whether done",
+     "what": "Nothing left to do: checked 2026-12-04, the Marketplace's edgemodders.reddeck is deprecated, npm's @edgemodders/reddeck-mcp is deprecated, Open VSX has no reddeck, and EDGEkit's pack lists edgemodders.edgedeck. The owner can close it",
      "since": "2026-11-16"
     },
     {
@@ -2835,7 +2820,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "The FOMOD installer (a contributor's PR) was released before the owner ran any of tests 31 to 35"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-03 (EDGEweb's 12-02 run of tests 45, 46 and 49 recorded, as expected by script; its side findings fixed in c28ac68, rerun by script 12-03, as expected; 0.35.0 waits on the owner's go)"
+   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; 0.35.0 waits on the owner's go)"
   },
   {
    "name": "EDGEbuilder",
