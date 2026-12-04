@@ -4256,23 +4256,19 @@ window.EDGE_STATUS = {
      "since": "2026-11-16"
     }
    ],
-   "waitingOn": [
-    {
-     "who": "EDGEchat",
-     "what": "List edgehack-mcp in the plugin",
-     "ref": "EDGEchat #4"
-    }
-   ],
+   "waitingOn": [],
    "ownerActions": [
     {
      "ref": "EH1",
      "what": "Publish Nexus page 37293 (files are uploaded, the page is held back)",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "ref": "EH2",
      "what": "Supply the screenshots the wiki guide names",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     }
    ],
    "risks": [
