@@ -1368,9 +1368,9 @@ window.EDGE_STATUS = {
     {
      "name": "Maps: real streets round the pier, filled automatically (road fill spike F1)",
      "steps": 6,
-     "status": "not run",
+     "status": "failed",
      "ranBy": "owner",
-     "note": "Built and deployed 2026-12-02 (hong-kong-roads-4, in place of the test road): 54 runs of real Tsim Sha Tsui streets within 600 m of the pier (5.9 km, 487 pieces) from OpenStreetMap lines, a road template picked by lanes, roadways without sidewalks (Night City's are too wide), junctions as gaps, 2,956 collision boxes. Known before the run: the scene's terrain is not street level (its heights take in roofs), so roads climb and sit in and out of the ground; a street-level ground is next. docs/maps.md, \"F1 test\""
+     "note": "First run 2026-12-02 on hong-kong-roads-4 failed at step 3: a road under V on Salisbury Road, but further on the pieces break apart, do not line up, and a few float aside. That build wrote one road node per run (54) where the game's sectors hold one for every piece (likely cause, unverified). The second build, every piece in one node, is deployed since 2026-12-04 as hong-kong-roads-5, awaiting its run. Built 2026-12-02: 54 runs of real Tsim Sha Tsui streets within 600 m of the pier (5.9 km, 487 pieces) from OpenStreetMap lines, a road template picked by lanes, roadways without sidewalks (Night City's are too wide), junctions as gaps, 2,956 collision boxes. Known before the run: the scene's terrain is not street level (its heights take in roofs), so roads climb and sit in and out of the ground; a street-level ground is next. docs/maps.md, \"F1 test\""
     },
     {
      "name": "Maps: the road's collision (road spike R3)",
@@ -1522,7 +1522,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-03 (#48 closed at EDGEdir's word; #47 and #50 answered; 0.86.0 built, not deployed); maps session (Claude), 2026-12-02 (road spike R2 passed in game with findings)"
+   "checkedBy": "REDnode session (Claude), 2026-12-03 (#48 closed at EDGEdir's word; #47 and #50 answered; 0.86.0 built, not deployed); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
