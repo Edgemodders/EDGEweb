@@ -2633,7 +2633,8 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.35.0",
     "needs": [
-     "Requirements (M6 part 3) is on main, built 2026-12-02; the owner says when to release",
+     "Requirements (M6 part 3) plus the fixes from the owner's FOMOD and Vortex tests of 2026-12-04, all on main",
+     "Waits on a fix to the owner's account, expected in a few days (2026-12-04); then the owner says go",
      "Hand tests 45 to 49 for it after the release"
     ]
    },
@@ -2664,28 +2665,28 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-12-04: the owner's first run (0.34.4) failed with EPERM on the reinstall's folder swap; fixed in 46e8abc. Rerun the same day with a test build: reinstalled with the variant picked, no EPERM. The REDbridge-running case still to run; a dialog on the installer window about a notification, wording not recorded yet"
+     "note": "2026-12-04: the owner's first run (0.34.4) failed with EPERM on the reinstall's folder swap; fixed in 46e8abc. Rerun the same day with a test build: reinstalled with the variant picked, no EPERM. The REDbridge-running case run by script only (11-25); the owner closed ED1 on 2026-12-04"
     },
     {
      "name": "33 FOMOD choices from Vortex",
      "steps": null,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "The contributor's run: 15 of 15. The owner's run on 2026-12-04 used a mod EDGEdeck had installed itself, which keeps its own pick by design, but the message called it 'not in the library'; fixed in cd03d1a. Still to run: a mod brought over with Import from Vortex, then Import FOMOD choices"
+     "note": "Passed by the owner on 2026-12-04 with a test build of 6e07d25 (Lunxara's E3 Jackets, Hyst Pozer picked in Vortex): Import from Vortex lists it by its page's name and brings the pick along. Three fixes on the way (cd03d1a, 26545e1, 6e07d25). The update half left to the field"
     },
     {
      "name": "34 FOMOD, options to review from a real update",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "No FOMOD mod has had such an update yet"
+     "note": "Left to the field (the owner's decision, 2026-12-04): no FOMOD mod has had such an update, and it can't be made on demand"
     },
     {
      "name": "35 FOMOD in Update all (Premium)",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "The contributor's account is free"
+     "note": "Left to the field (the owner's decision, 2026-12-04): it needs a FOMOD mod with a new release on Nexus"
     },
     {
      "name": "36 Changed files: Keep all / Put all back",
@@ -2798,7 +2799,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ED1",
      "what": "Run the FOMOD hand tests 31, 32, 33 and 35 (this covers the former ED6 and ED7); 34 needs a real update that changed its installer, can't be run on demand, and doesn't hold ED1",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "ref": "ED3",
@@ -2818,9 +2820,9 @@ window.EDGE_STATUS = {
    ],
    "risks": [
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
-    "The FOMOD installer (a contributor's PR) was released before the owner ran any of tests 31 to 35"
+    "FOMOD updates with saved choices (tests 34 and 35) are left to the field: no FOMOD mod could be made to update on demand"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33's message miscounted a mod EDGEdeck installed itself, fixed in cd03d1a; 0.35.0 waits on the owner's go)"
+   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1 done by the owner, 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account)"
   },
   {
    "name": "EDGEbuilder",
