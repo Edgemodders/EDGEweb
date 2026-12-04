@@ -2239,7 +2239,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RC19",
      "what": "Ask the modder of the sector tree report which sector and entry showed the \"node buffer overflow\": REDcode's probe found none (docs/testing.md, A modder's report)",
-     "since": "2026-12-04"
+     "since": "2026-12-04",
+     "done": "2026-12-04",
+     "outcome": "The owner follows up with the modder; a sector and entry from them reopens it"
     }
    ],
    "risks": [
