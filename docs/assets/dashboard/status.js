@@ -3681,7 +3681,7 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "passed",
      "ranBy": "EDGEweb (script), 2026-12-01",
-     "note": "Passed by script on 99a1433, all 4 steps: smooth rounded patch edges on the white sneakers, smooth areas on the setup map, Remove's question names the unsaved setup, Cancel keeps it, Remove closes its tabs. Built 2026-12-01 from EDGEweb's run: masks a mask set keeps small, which WolvenKit's export enlarges in blocks, are enlarged smoothly (the white sneakers' stair-stepped patches, REDcode's RC17); Remove on the Desk asks about a setup's unsaved edits and closes its tab. The smoke test checks the masks. For 0.4.0"
+     "note": "Passed by script on 99a1433, all 4 steps: smooth rounded patch edges on the white sneakers, smooth areas on the setup map, Remove's question names the unsaved setup, Cancel keeps it, Remove closes its tabs. Built 2026-12-01 from EDGEweb's run: masks a mask set keeps small, which WolvenKit's export enlarges in blocks, are enlarged smoothly (the white sneakers' stair-stepped patches, REDcode's RC17); Remove on the Desk asks about a setup's unsaved edits and closes its tab. The smoke test checks the masks. For 0.4.0 The smooth edges seen by the owner's eye 2026-12-04 (REDcode's step M6; RC17 closed)."
     },
     {
      "name": "Bumps in the 3D view",
@@ -3709,7 +3709,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "EDGEweb (script), 2026-12-03",
-     "note": "Every step as expected by script on 9f2a17c with REDcode main cdfd22e (step 6 on a second try); the owner's look still to come: sharp up close (neighbour difference 5.5 and 7.0 against the bake's 3.2 and 3.0), each number edit (tiling, color, presets, opacity) in the view in under half a second with no render, a new surface rendered again, EDGEMAT_LIVE off and broken fall back. Two faults it found, fixed 2026-12-04 (64bf5dd): the setup editor's fields lost the focus after each change, and in a narrow editor the layers scrolled over the pinned map; retests R1 and R2 as expected by script. That run found the first edits after opening rendered fully, and a setup opened from Game Assets not showing on the game mesh (REDcode's L2): both fixed 2026-12-04 (634e09b), retests R3 and R4 open. Built 2026-12-03 (M5 step 2, REDcode #43). Editor only; for 0.4.0"
+     "note": "Every step as expected by script on 9f2a17c with REDcode main cdfd22e (step 6 on a second try); the owner's look still to come: sharp up close (neighbour difference 5.5 and 7.0 against the bake's 3.2 and 3.0), each number edit (tiling, color, presets, opacity) in the view in under half a second with no render, a new surface rendered again, EDGEMAT_LIVE off and broken fall back. Two faults it found, fixed 2026-12-04 (64bf5dd): the setup editor's fields lost the focus after each change, and in a narrow editor the layers scrolled over the pinned map; retests R1 and R2 as expected by script. That run found the first edits after opening rendered fully, and a setup opened from Game Assets not showing on the game mesh (REDcode's L2): both fixed 2026-12-04 (634e09b), retests R3 and R4 as expected by script too (634e09b), with REDcode's L2 and L3's edit half. Built 2026-12-03 (M5 step 2, REDcode #43). Editor only; for 0.4.0"
     },
     {
      "name": "Glass and glow in the 3D view",
@@ -3807,7 +3807,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EM9",
-     "what": "Judge the look of shine in View in 3D (hand test \"Shine in the 3D view\", docs/testing.md; EDGEweb runs its 5 steps by script and takes the pictures, or run it in the editor on dist\\edgemat-main-683705e.vsix with REDcode 0.10.15+): the vending machine's car-paint front should reflect like metal paint; on the s1_055 sneakers the eyelets read as metal, the red leather glossier than the yellow canvas, the sole matte. Since 2026-12-01 also bumps (hand test \"Bumps in the 3D view\", every step as expected by script; on dist\\edgemat-main-e429550.vsix): folds, seams, stitching and the Arasaka jacket's wrinkle creases as relief, and whether the jacket and jeans being near white at Light 2.5x is too bright against the game. Since 2026-12-03 also glass and glow (hand test \"Glass and glow in the 3D view\", every step as expected by script; on dist\\edgemat-main-e651ebc.vsix with REDcode 0.10.18): the vending machine's back an even pale cyan glow, its window part see-through, the sneakers' sole strip amber. Strong glows look alike in the view (no bloom). Say whether it looks like the game",
+     "what": "Judge the look in View in 3D: shine, bumps, glass and glow, and the live shader (hand tests \"Shine in the 3D view\", \"Bumps in the 3D view\", \"Glass and glow in the 3D view\", \"Live shader in the 3D view\", docs/testing.md; each run by script, every step as expected). One editor sitting: Ctrl+F5 \"Run EDGEmat with REDcode main\" (EDGEmat 634e09b, REDcode main 0.10.19); or judge EDGEweb's pictures. Questions: the vending machine's car-paint front reads as metal paint; on the s1_055 sneakers the eyelets metal, the red leather glossier than the yellow canvas, the sole matte; folds, seams, stitching and the Arasaka jacket's creases as relief; the jacket and jeans near white at Light 2.5x too bright against the game; the machine's back an even pale cyan glow, its window see-through, the sole strip amber; with the live shader, sharp up close and edits shown at once, and its harder mask edges or the bake's softer ones closer to the game. Say whether it looks like the game",
      "since": "2026-11-30"
     },
     {
@@ -3822,12 +3822,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EM2",
-     "what": "Finish steps 9 to 12 of Wardrobe Designer's Reshape and keys; answer its session about the screen resolution and the picture click",
+     "what": "Wardrobe Designer's Reshape and keys, steps 9, 10 and 12, in the same game sitting as EM8 (EM8's step 7 covers step 11). The screen-resolution and picture-click questions are answered by EM8's steps 1 and 5; tell its session only if either fails",
      "since": "2026-11-16"
     },
     {
      "ref": "EM3",
-     "what": "Delete EDGEmat_ReshapeGame.archive and EDGEmat_Bumps.archive from the game's archive\\pc\\mod (tests done)",
+     "what": "Done as far as the files show: EDGEmat_ReshapeGame.archive and EDGEmat_Bumps.archive are gone from the game's archive\\pc\\mod (checked 2026-12-04), and no ReshapeCheck, GlowCheck, NormalCheck or DeskParts archive is there. Left: EDGEmatA.archive (6 MB, 2026-10-22, from the laptop, not EDGEdeck's): the owner's call, with the game closed",
      "since": "2026-11-18"
     },
     {
@@ -3837,7 +3837,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EM6",
-     "what": "Run steps 11 and 12 of \"Game materials on a Desk mesh\" in the game (docs/testing.md; steps 1 to 10 ran by script)",
+     "what": "\"Game materials on a Desk mesh\" (docs/testing.md): EDGEmat_DeskParts on this PC is still empty (the scripted runs used copies), so first steps 1, 2, 4 and 9 in the editor (about 5 minutes, Ctrl+F5), then 11 and 12 in the game",
      "since": "2026-11-25"
     },
     {
@@ -3849,9 +3849,9 @@ window.EDGE_STATUS = {
    "risks": [
     "Reshape's game materials passed in the game, but the band bends a little out of shape on the new crown (EDGEmat's fit); Tripo on the new dark background is untested",
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
-    "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
+    "The 3D view's shine, bumps, glass, glow and live shader are built and run by script, but not yet judged against the game (EM9); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (R1 and R2 as expected; the first edits after opening and a setup alone on the Desk on the game's meshes fixed in 634e09b, retests R3 and R4; earlier: EDGEweb's run of the live shader every step as expected, the neon rerun as expected, the live shader built on REDcode #43; next release 0.4.0)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (owner items brought up to date for the Owner Summary: EM3's archives gone, EM6's project empty, EM2 folded into EM8's sitting, EM9 with the live shader; R3 and R4 as expected by script, every live shader editor step done, the look the owner's; smooth mask edges seen by the owner; next release 0.4.0)"
   },
   {
    "name": "EDGEquest",
