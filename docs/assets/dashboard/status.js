@@ -4246,9 +4246,10 @@ window.EDGE_STATUS = {
     {
      "id": "H4.5 step 8",
      "feature": "Try Live through the MCP server",
-     "status": "not run",
+     "status": "passed",
      "ref": "EH3",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "id": "H3.1",
