@@ -1557,7 +1557,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 18,
+   "ownerSeq": 19,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
@@ -1565,7 +1565,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-04",
-   "commitsSinceTag": 25,
+   "commitsSinceTag": 29,
    "sessions": [
     "REDcode"
    ],
@@ -2207,8 +2207,10 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC14",
-     "what": "A modder's report (docs/testing.md) passed, R1 to R15 (you, 2026-12-04). Left: ask the modder which sector and entry showed the \"node buffer overflow\": REDcode's probe found none",
-     "since": "2026-11-29"
+     "what": "Finish the hand test A modder's report (docs/testing.md): R4's paler copies and R7's Streamed look, and what the run raised (R10 to R15)",
+     "since": "2026-11-29",
+     "done": "2026-12-04",
+     "outcome": "Passed, R1 to R15; built from it: Show in 3D from the tree, Back and Forward, the path's copy button, the To Tab tree after a reload"
     },
     {
      "ref": "RC15",
@@ -2233,6 +2235,11 @@ window.EDGE_STATUS = {
      "ref": "RC18",
      "what": "Read the draft design page Other tools in the sector view (REDcode #35, docs/design/sector-plugins.md, https://edgemodders.github.io/REDcode/design/sector-plugins.html) and answer its five decisions: depth, undo, order, when, and the overlay kinds in the drawing package",
      "since": "2026-11-30"
+    },
+    {
+     "ref": "RC19",
+     "what": "Ask the modder of the sector tree report which sector and entry showed the \"node buffer overflow\": REDcode's probe found none (docs/testing.md, A modder's report)",
+     "since": "2026-12-04"
     }
    ],
    "risks": [
@@ -6219,7 +6226,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-04",
-   "commitsSinceTag": 861,
+   "commitsSinceTag": 866,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
