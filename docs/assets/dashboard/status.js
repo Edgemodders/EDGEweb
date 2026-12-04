@@ -1532,7 +1532,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-02 (#67's research plan proposed; 0.86.0 built, not deployed); maps session (Claude), 2026-12-02 (road spike R2 passed in game with findings)"
+   "checkedBy": "REDnode session (Claude), 2026-12-03 (#48 closed at EDGEdir's word; #47 and #50 answered; 0.86.0 built, not deployed); maps session (Claude), 2026-12-02 (road spike R2 passed in game with findings)"
   },
   {
    "name": "REDcode",
@@ -2318,6 +2318,11 @@ window.EDGE_STATUS = {
       "id": "#25",
       "title": "sector.nodes: occluder copies from their buffer, a box per copy (instanceBounds) and where each box came from (boundsFrom), for REDcode's sector overlaps; and hide distances per mesh (hide: near and far), for REDcode's sector view; released in 0.21.0 on 2026-11-29",
       "status": "built, tests pending"
+     },
+     {
+      "id": "#28",
+      "title": "Every request on a thread with a 256 MB stack, so deep files such as woman_base_deformations.animgraph convert instead of killing REDbridge (from REDcode); fixed on main 2026-12-03 (15de384), tools/deep-json-check.py and the probe pass; not released",
+      "status": "built, tests pending"
      }
     ]
    },
@@ -2521,7 +2526,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-11-30"
+   "checkedBy": "REDnode session (Claude), 2026-12-03 (#28 fixed on main, not released)"
   },
   {
    "name": "EDGEdeck",
