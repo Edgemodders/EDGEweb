@@ -2965,8 +2965,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "G0",
-      "title": "Generated scenes probe: a 5,000-object scene baked and loaded (offline half done; the look in game partly run: a command-line bake loads and draws)",
-      "status": "in progress"
+      "title": "Generated scenes probe: a 5,000-object scene baked and loaded (offline half done; the look in game passed 2026-12-04: one sector of 4,965 nodes, no hitch or pop-in; a swapped-in re-bake is used after it streams out and in; 3,501 previews take over 5 minutes, which shapes G2)",
+      "status": "done"
      },
      {
       "id": "G1",
@@ -2980,7 +2980,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "A0-A2",
-      "title": "Arena generator (agreed 2026-12-02, design draft 14): a new random arena from the arena team's pieces, made and walked in the running game. A0 checks (R1 in G0's look, R2 to R5 after B5-4), A1 a REDnode app whose frame we build with the team's generator plugged in, A2 the app as an EDGEbuilder tool after T1/T2",
+      "title": "Arena generator (agreed 2026-12-02, design draft 14): a new random arena from the arena team's pieces, made and walked in the running game. A0 checks (R1 passed in G0's look on 2026-12-04, R2 to R5 after B5-4), A1 a REDnode app whose frame we build with the team's generator plugged in, A2 the app as an EDGEbuilder tool after T1/T2",
       "status": "planned"
      },
      {
@@ -3127,9 +3127,9 @@ window.EDGE_STATUS = {
     {
      "name": "G0 Generated scenes probe (offline bake, then in game)",
      "steps": 8,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script + owner",
-     "note": "2026-11-22, offline half: a modding team's own scene (4,965 objects) read as format 1; the 3,774 objects on the game's files baked in 9.0 s and packed, REDbridge 0.17.0; the whole scene was refused without bounds. 2026-11-23: their second sample has bounds for their own files, and all 4,965 objects baked in 7.5 s. In game, 2026-11-23: steps 1 and 2 passed (the club map baked by the command line loads and draws), step 7 in part (an archive swap in 89 ms, no crash). 2026-12-04, with the team's archives: V walks the club map on foot, no hitch or frame rate trouble (step 3), walls solid (5); opening it as 3,501 previews took over 5 minutes (6, G-4); step 7 passed: a crate raised 3 m, re-baked and swapped in is used once the sector streams out and in (V 5 km away and back), not while streamed in, so the arena generator's R1 passed; step 4 passed (200 m out and back, no pop-in). Step 8 (all three maps) to run. Status for the team: https://edgemodders.github.io/EDGEbuilder/arena.html Not a release gate for 0.14.0 (the owner, 2026-11-27): it runs after the release."
+     "note": "2026-11-22, offline half: a modding team's own scene (4,965 objects) read as format 1; the 3,774 objects on the game's files baked in 9.0 s and packed, REDbridge 0.17.0; the whole scene was refused without bounds. 2026-11-23: their second sample has bounds for their own files, and all 4,965 objects baked in 7.5 s. In game, 2026-11-23: steps 1 and 2 passed (the club map baked by the command line loads and draws), step 7 in part (an archive swap in 89 ms, no crash). 2026-12-04, with the team's archives: V walks the club map on foot, no hitch or frame rate trouble (step 3), walls solid (5); opening it as 3,501 previews took over 5 minutes (6, G-4); step 7 passed: a crate raised 3 m, re-baked and swapped in is used once the sector streams out and in (V 5 km away and back), not while streamed in, so the arena generator's R1 passed; step 4 passed (200 m out and back, no pop-in); step 8 passed (all three maps, 4,965 nodes in one sector, drawn whole, no hitch or pop-in). All 8 steps passed; G-6 (MO2) is the team's. Status for the team: https://edgemodders.github.io/EDGEbuilder/arena.html Not a release gate for 0.14.0 (the owner, 2026-11-27): it runs after the release."
     },
     {
      "name": "D2 Open, close, lock (0.13.0 and 0.13.1, in game)",
@@ -3311,11 +3311,6 @@ window.EDGE_STATUS = {
      "ref": "EB1",
      "what": "Add the EDGEmodders header to Remove Doors' nexus.png and upload it as its Nexus page's primary image; fill in the form from packs/remove-doors/nexus/README.md; add screenshots of the window",
      "since": "2026-11-19"
-    },
-    {
-     "ref": "EB2",
-     "what": "G0: finish the look at the baked generated scene in the game: step 8, all three maps in one sector (switched on in EDGEdeck, the club map off; deploy with the game closed). Steps 3 to 7 ran on 2026-12-04",
-     "since": "2026-11-23"
     },
     {
      "ref": "EB4",
