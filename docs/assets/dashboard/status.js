@@ -3043,7 +3043,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.14.1",
     "needs": [
-     "Prepared on main 2026-12-03 (7ca5163): every test passed, Open in REDcode and Tools switched on. Held at the owner's word until their Nexus account works again (a release goes to GitHub and Nexus together); only the owner can say when"
+     "Prepared on main 2026-12-03 (7ca5163): Open in REDcode and Tools switched on. One test added 2026-12-04, the scene's name in Selected Scene (test 34, not run). Held at the owner's word until their Nexus account works again (a release goes to GitHub and Nexus together); only the owner can say when"
     ]
    },
    "handTests": [
@@ -3053,6 +3053,13 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "owner",
      "note": "Built 2026-12-03 (97703bf), found by the owner in the T0 test: with no scene open, Drop at click showed the outline but a click dropped nothing, with no reason seen. Now every Drop button is greyed out with a tooltip to open a scene first, and Drop at click does not start from any way in. Passed in game on 2026-12-03 on test 33, all four steps."
+    },
+    {
+     "name": "The scene's name in Selected Scene (0.14.1, in game)",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Asked by the owner on 2026-12-04, built the same day (f673dc2), test 34 in EDGEdeck, not deployed: a picked scene's name on the Library tab larger and in the theme's emphasis colour (bright red in HUD, yellow in the others). Also shows Selected Asset in game for the first time. A release gate for 0.14.1"
     },
     {
      "name": "The app key and the drawers (0.14.1, in game)",
