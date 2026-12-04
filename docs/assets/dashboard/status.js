@@ -102,7 +102,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-17",
-   "updated": "2026-11-28"
+   "updated": "2026-12-04"
   },
   {
    "repo": "EDGEbuilder",
@@ -132,7 +132,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-24",
-   "updated": "2026-11-28"
+   "updated": "2026-12-04"
   },
   {
    "repo": "EDGEbuilder",
@@ -142,7 +142,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-28",
-   "updated": "2026-11-29"
+   "updated": "2026-12-04"
   },
   {
    "repo": "EDGEfab",
@@ -364,7 +364,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-03",
-   "updated": "2026-12-03"
+   "updated": "2026-12-04"
   },
   {
    "repo": "REDcode",
@@ -434,7 +434,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-02",
-   "updated": "2026-12-03"
+   "updated": "2026-12-04"
   },
   {
    "repo": "REDcode",
@@ -474,17 +474,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-16",
-   "updated": "2026-11-30"
-  },
-  {
-   "repo": "REDnode",
-   "number": 48,
-   "title": "For EDGEdir's D5: an editor channel call to a package's service; directing a person not spawned with the workspot",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-17",
-   "updated": "2026-11-30"
+   "updated": "2026-12-04"
   },
   {
    "repo": "REDnode",
@@ -494,7 +484,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-18",
-   "updated": "2026-11-30"
+   "updated": "2026-12-04"
   },
   {
    "repo": "REDnode",
@@ -747,8 +737,8 @@ window.EDGE_STATUS = {
    "version": "0.82.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 25,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 26,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1544,8 +1534,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 22,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 23,
    "sessions": [
     "REDcode"
    ],
@@ -2224,8 +2214,8 @@ window.EDGE_STATUS = {
    "version": "0.22.0",
    "lastTag": "v0.22.0",
    "lastTagDate": "2026-11-30",
-   "lastCommit": "2026-11-30",
-   "commitsSinceTag": 1,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 6,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -2538,8 +2528,8 @@ window.EDGE_STATUS = {
    "version": "0.34.4",
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 7,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 8,
    "sessions": [
     "EDGEdeck"
    ],
@@ -3502,8 +3492,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 38,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 43,
    "sessions": [
     "EDGEmat"
    ],
@@ -3656,7 +3646,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "EDGEweb (script), 2026-12-03",
-     "note": "Every step as expected by script on 9f2a17c with REDcode main cdfd22e (step 6 on a second try); the owner's look still to come: sharp up close (neighbour difference 5.5 and 7.0 against the bake's 3.2 and 3.0), each number edit (tiling, color, presets, opacity) in the view in under half a second with no render, a new surface rendered again, EDGEMAT_LIVE off and broken fall back. Two faults it found, fixed 2026-12-04 (64bf5dd): the setup editor's fields lost the focus after each change, and in a narrow editor the layers scrolled over the pinned map; retests R1 and R2 as expected by script. That run found the first edits after opening rendered fully, and a setup opened from Game Assets not showing on the game mesh (REDcode's L2): both fixed 2026-12-04 (634e09b), retests R3 and R4 as expected by script too (634e09b), with REDcode's L2 and L3's edit half. Built 2026-12-03 (M5 step 2, REDcode #43). Editor only; for 0.4.0"
+     "note": "Every step as expected by script on 9f2a17c with REDcode main cdfd22e (step 6 on a second try); the owner's look still to come: sharp up close (neighbour difference 5.5 and 7.0 against the bake's 3.2 and 3.0), each number edit (tiling, color, presets, opacity) in the view in under half a second with no render, a new surface rendered again, EDGEMAT_LIVE off and broken fall back. Two faults it found, fixed 2026-12-04 (64bf5dd): the setup editor's fields lost the focus after each change, and in a narrow editor the layers scrolled over the pinned map; retests R1 and R2 as expected by script. That run found the first edits after opening rendered fully, and a setup opened from Game Assets not showing on the game mesh (REDcode's L2): both fixed 2026-12-04 (634e09b), retests R3 and R4 open. Built 2026-12-03 (M5 step 2, REDcode #43). Editor only; for 0.4.0"
     },
     {
      "name": "Glass and glow in the 3D view",
@@ -3798,7 +3788,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (R3 and R4 as expected by script, every live shader editor step done, the look the owner's; R1 and R2 as expected; the first edits after opening and a setup alone on the Desk on the game's meshes fixed in 634e09b, retests R3 and R4; earlier: EDGEweb's run of the live shader every step as expected, the neon rerun as expected, the live shader built on REDcode #43; next release 0.4.0)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (R1 and R2 as expected; the first edits after opening and a setup alone on the Desk on the game's meshes fixed in 634e09b, retests R3 and R4; earlier: EDGEweb's run of the live shader every step as expected, the neon rerun as expected, the live shader built on REDcode #43; next release 0.4.0)"
   },
   {
    "name": "EDGEquest",
@@ -4367,8 +4357,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 15,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 16,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4846,7 +4836,7 @@ window.EDGE_STATUS = {
    "version": "0.0.38",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-03",
+   "lastCommit": "2026-12-04",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -6151,8 +6141,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 841,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 852,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
