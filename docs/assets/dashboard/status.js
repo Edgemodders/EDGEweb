@@ -5845,15 +5845,15 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
-   "version": "0.0.1",
+   "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-02",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-02 (M0: the repo set up)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-04 (phase 1: E1 and E2 built in 0.1.0, hand test not run)",
    "plan": {
-    "name": "M0, then the design",
+    "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
     "phases": [
      {
@@ -5862,8 +5862,28 @@ window.EDGE_STATUS = {
       "status": "done"
      },
      {
-      "id": "D",
-      "title": "The design: the map package, then the phases to the first milestone (paint roads, add buildings, bake, deploy, play)",
+      "id": "E1",
+      "title": "Editor: a map on an empty plane the size of the game's map, GLB models in the game map's look, markers with a filter, the side bar's views and Properties",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "E2",
+      "title": "Districts and gangs: outlines drawn from above, names, colours, icons, the gangs of each district",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "E3",
+      "title": "Add to Project: the map baked into a WolvenKit project through REDbridge",
+      "status": "planned"
+     },
+     {
+      "id": "E4",
+      "title": "Maps list: the hub's Maps button listing every installed map",
+      "status": "planned"
+     },
+     {
+      "id": "E5",
+      "title": "First release",
       "status": "planned"
      }
     ]
@@ -5871,13 +5891,23 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Nothing to release yet: the design comes first"
+     "The hand test of the editor (E1, E2)",
+     "E3 Add to Project and E4 Maps list, built and tested in game"
     ]
    },
-   "handTests": [],
+   "handTests": [
+    {
+     "name": "The map editor, markers, districts and gangs (E1 and E2, 0.1.0)",
+     "steps": 17,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/testing.md. F5 in the EDGEmap repo, then the EDGEmap icon: the editor, loading the Hong Kong GLB files, markers, the filter, districts, gangs, save and reopen. The page alone was looked at outside VS Code with the Hong Kong models; the extension inside VS Code is unverified until this test"
+    }
+   ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "REDnode: the road spikes. R2 passed on 2026-12-02 (roads can be laid as lines with the game's own road templates); road collision is next, then the map package's design"
+    "The owner's hand test of 0.1.0",
+    "REDnode: the walkable-city spikes (road fill F1's second build awaits its look), a separate line of work from the editor"
    ],
    "ownerActions": [
     {
