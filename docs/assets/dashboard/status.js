@@ -2669,9 +2669,9 @@ window.EDGE_STATUS = {
     {
      "name": "33 FOMOD choices from Vortex",
      "steps": null,
-     "status": "passed",
-     "ranBy": "contributor",
-     "note": "15 of 15; the owner has not run it"
+     "status": "partly run",
+     "ranBy": "owner",
+     "note": "The contributor's run: 15 of 15. The owner's run on 2026-12-04 used a mod EDGEdeck had installed itself, which keeps its own pick by design, but the message called it 'not in the library'; fixed in cd03d1a. Still to run: a mod brought over with Import from Vortex, then Import FOMOD choices"
     },
     {
      "name": "34 FOMOD, options to review from a real update",
@@ -2820,7 +2820,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "The FOMOD installer (a contributor's PR) was released before the owner ran any of tests 31 to 35"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); 0.35.0 waits on the owner's go)"
+   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33's message miscounted a mod EDGEdeck installed itself, fixed in cd03d1a; 0.35.0 waits on the owner's go)"
   },
   {
    "name": "EDGEbuilder",
