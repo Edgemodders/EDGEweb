@@ -16,7 +16,11 @@ window.EDGE_STATUS = {
    "RC5",
    "RC6",
    "RC17",
-   "RC18"
+   "RC18",
+   "ED1",
+   "ED3",
+   "ED4",
+   "ED5"
   ]
  },
  "shots": {
