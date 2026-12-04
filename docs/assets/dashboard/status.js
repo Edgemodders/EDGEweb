@@ -18,7 +18,7 @@ window.EDGE_STATUS = {
   ]
  },
  "shots": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
   "taken": 274,
   "missing": 67,
@@ -3656,7 +3656,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "EDGEweb (script), 2026-12-03",
-     "note": "Every step as expected by script on 9f2a17c with REDcode main cdfd22e (step 6 on a second try); the owner's look still to come: sharp up close (neighbour difference 5.5 and 7.0 against the bake's 3.2 and 3.0), each number edit (tiling, color, presets, opacity) in the view in under half a second with no render, a new surface rendered again, EDGEMAT_LIVE off and broken fall back. Two faults it found, fixed 2026-12-04 (64bf5dd): the setup editor's fields lost the focus after each change, and in a narrow editor the layers scrolled over the pinned map; retests R1 and R2 as expected by script. That run found the first edits after opening rendered fully, and a setup opened from Game Assets not showing on the game mesh (REDcode's L2): both fixed 2026-12-04 (634e09b), retests R3 and R4 open. Built 2026-12-03 (M5 step 2, REDcode #43). Editor only; for 0.4.0"
+     "note": "Every step as expected by script on 9f2a17c with REDcode main cdfd22e (step 6 on a second try); the owner's look still to come: sharp up close (neighbour difference 5.5 and 7.0 against the bake's 3.2 and 3.0), each number edit (tiling, color, presets, opacity) in the view in under half a second with no render, a new surface rendered again, EDGEMAT_LIVE off and broken fall back. Two faults it found, fixed 2026-12-04 (64bf5dd): the setup editor's fields lost the focus after each change, and in a narrow editor the layers scrolled over the pinned map; retests R1 and R2 as expected by script. That run found the first edits after opening rendered fully, and a setup opened from Game Assets not showing on the game mesh (REDcode's L2): both fixed 2026-12-04 (634e09b), retests R3 and R4 as expected by script too (634e09b), with REDcode's L2 and L3's edit half. Built 2026-12-03 (M5 step 2, REDcode #43). Editor only; for 0.4.0"
     },
     {
      "name": "Glass and glow in the 3D view",
@@ -3798,7 +3798,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view's shine and bumps are built but not yet judged against the game; glass still shows REDcode's swatch and glow is painted into the color (REDcode #42)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (R1 and R2 as expected; the first edits after opening and a setup alone on the Desk on the game's meshes fixed in 634e09b, retests R3 and R4; earlier: EDGEweb's run of the live shader every step as expected, the neon rerun as expected, the live shader built on REDcode #43; next release 0.4.0)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (R3 and R4 as expected by script, every live shader editor step done, the look the owner's; R1 and R2 as expected; the first edits after opening and a setup alone on the Desk on the game's meshes fixed in 634e09b, retests R3 and R4; earlier: EDGEweb's run of the live shader every step as expected, the neon rerun as expected, the live shader built on REDcode #43; next release 0.4.0)"
   },
   {
    "name": "EDGEquest",
