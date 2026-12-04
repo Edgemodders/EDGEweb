@@ -3630,6 +3630,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.0",
     "needs": [
+     "The owner's Nexus account fix, then the owner's go (every test for 0.4.0 has passed)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
@@ -3807,7 +3808,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EM10",
-     "what": "Every test for 0.4.0 has passed: say go in EDGEmat's chat for the 0.4.0 release (README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "what": "Every test for 0.4.0 has passed: fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
      "since": "2026-12-04"
     },
     {
@@ -3818,7 +3819,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EM1",
      "what": "Install EDGEmat 0.3.4 from the Marketplace in a normal VS Code, then Connect an assistant",
-     "since": "2026-11-22"
+     "since": "2026-11-22",
+     "done": "2026-12-04"
     },
     {
      "ref": "EM2",
@@ -3860,7 +3862,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (EM3 done: EDGEmatA.archive deleted by the owner, no EDGEmat test archive left in the game; EM4, EM9 and EM6 done earlier today; every test for 0.4.0 has passed, the release waits on the owner's go, EM10)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (EM1 done: 0.3.4's Marketplace install and Connect an assistant passed; EM3, EM4, EM6 and EM9 done earlier today; 0.4.0 waits on the owner's Nexus account fix; Wardrobe Designer's tests wait by the owner's choice)"
   },
   {
    "name": "EDGEquest",
