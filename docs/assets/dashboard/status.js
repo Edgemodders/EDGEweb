@@ -2805,12 +2805,14 @@ window.EDGE_STATUS = {
     {
      "ref": "ED3",
      "what": "Delete the unused RELEASE_TOKEN organization secret and its token (no workflow reads it since 72fce12; a new one can be made if the 403 returns)",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "ref": "ED4",
      "what": "Nothing left to do: checked 2026-12-04, the Marketplace's edgemodders.reddeck is deprecated, npm's @edgemodders/reddeck-mcp is deprecated, Open VSX has no reddeck, and EDGEkit's pack lists edgemodders.edgedeck. The owner can close it",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "ref": "ED5",
@@ -2822,7 +2824,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "FOMOD updates with saved choices (tests 34 and 35) are left to the field: no FOMOD mod could be made to update on demand"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1 done by the owner, 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account)"
+   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3 and ED4 done by the owner, 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account)"
   },
   {
    "name": "EDGEbuilder",
