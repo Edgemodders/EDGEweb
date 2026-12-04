@@ -122,7 +122,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-20",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "repo": "EDGEbuilder",
@@ -162,7 +162,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "repo": "EDGEkit",
@@ -357,6 +357,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-01"
   },
   {
+   "repo": "REDbridge",
+   "number": 28,
+   "title": "cr2w.toJson: stack overflow on woman_base_deformations.animgraph kills REDbridge 0.21.0",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
    "repo": "REDcode",
    "number": 35,
    "title": "Sector view: a plugin contract, so EDGEbuilder (and other tools) can add features to it",
@@ -424,7 +434,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-02",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "repo": "REDcode",
@@ -1534,8 +1544,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 12,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 22,
    "sessions": [
     "REDcode"
    ],
@@ -2778,11 +2788,11 @@ window.EDGE_STATUS = {
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
    "stage": "released",
-   "version": "0.14.0",
+   "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-02",
-   "commitsSinceTag": 21,
+   "lastCommit": "2026-12-03",
+   "commitsSinceTag": 33,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3482,7 +3492,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-03",
-   "commitsSinceTag": 36,
+   "commitsSinceTag": 38,
    "sessions": [
     "EDGEmat"
    ],
@@ -6124,7 +6134,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-03",
-   "commitsSinceTag": 822,
+   "commitsSinceTag": 841,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
