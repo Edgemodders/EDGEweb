@@ -3548,7 +3548,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmat",
    "code": "EM",
-   "ownerSeq": 9,
+   "ownerSeq": 10,
    "group": "Specialist toolkits",
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
    "stage": "released",
@@ -3839,6 +3839,18 @@ window.EDGE_STATUS = {
      "ref": "EM5",
      "what": "Three screenshots for Wardrobe Designer's Nexus page",
      "since": "2026-11-16"
+    },
+    {
+     "ref": "EM9",
+     "what": "Judge the look in View in 3D: shine, bumps, glass and glow, and the live shader (hand tests \"Shine in the 3D view\", \"Bumps in the 3D view\", \"Glass and glow in the 3D view\", \"Live shader in the 3D view\", docs/testing.md; each run by script, every step as expected). One editor sitting: Ctrl+F5 \"Run EDGEmat with REDcode main\" (EDGEmat 634e09b, REDcode main 0.10.19); or judge EDGEweb's pictures. Questions: the vending machine's car-paint front reads as metal paint; on the s1_055 sneakers the eyelets metal, the red leather glossier than the yellow canvas, the sole matte; folds, seams, stitching and the Arasaka jacket's creases as relief; the jacket and jeans near white at Light 2.5x too bright against the game; the machine's back an even pale cyan glow, its window see-through, the sole strip amber; with the live shader, sharp up close and edits shown at once, and its harder mask edges or the bake's softer ones closer to the game. Say whether it looks like the game",
+     "since": "2026-11-30",
+     "done": "2026-12-04"
+    },
+    {
+     "ref": "EM6",
+     "what": "\"Game materials on a Desk mesh\" (docs/testing.md): EDGEmat_DeskParts on this PC is still empty (the scripted runs used copies), so first steps 1, 2, 4 and 9 in the editor (about 5 minutes, Ctrl+F5), then 11 and 12 in the game",
+     "since": "2026-11-25",
+     "done": "2026-12-04"
     }
    ],
    "risks": [
@@ -3846,7 +3858,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (EM6 done: game materials on a Desk mesh passed in the game, so every test for 0.4.0 has passed, the release waits on the owner's go; EM9 done earlier today)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (EM9 and EM6 done and kept, struck through; every test for 0.4.0 has passed, the release waits on the owner's go, EM10)"
   },
   {
    "name": "EDGEquest",
