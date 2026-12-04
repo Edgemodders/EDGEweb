@@ -3833,7 +3833,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EM4",
      "what": "Narrow the Azure DevOps token and plan the move to Entra ID publishing before it expires (about February 2027)",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "ref": "EM5",
@@ -3858,7 +3859,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (EM9 and EM6 done and kept, struck through; every test for 0.4.0 has passed, the release waits on the owner's go, EM10)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (EM4 done by the owner: the Marketplace token narrowed, the Entra ID move planned; EM9 and EM6 done earlier today; every test for 0.4.0 has passed, the release waits on the owner's go, EM10)"
   },
   {
    "name": "EDGEquest",
