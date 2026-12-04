@@ -3043,7 +3043,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.14.1",
     "needs": [
-     "Prepared on main 2026-12-03 (7ca5163): Open in REDcode and Tools switched on. One test added 2026-12-04, the scene's name in Selected Scene (test 34, not run). Held at the owner's word until their Nexus account works again (a release goes to GitHub and Nexus together); only the owner can say when"
+     "Prepared on main 2026-12-03 (7ca5163): Open in REDcode and Tools switched on. One test added 2026-12-04, the scene's name in Selected Scene, passed in game the same day on test 34. Held at the owner's word until their Nexus account works again (a release goes to GitHub and Nexus together); only the owner can say when"
     ]
    },
    "handTests": [
@@ -3057,9 +3057,9 @@ window.EDGE_STATUS = {
     {
      "name": "The scene's name in Selected Scene (0.14.1, in game)",
      "steps": 4,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Asked by the owner on 2026-12-04, built the same day (f673dc2), test 34 in EDGEdeck, not deployed: a picked scene's name on the Library tab larger and in the theme's emphasis colour (bright red in HUD, yellow in the others). Also shows Selected Asset in game for the first time. A release gate for 0.14.1"
+     "note": "Asked by the owner on 2026-12-04, built the same day (f673dc2): a picked scene's name on the Library tab larger and in the theme's emphasis colour (bright red in HUD, yellow in the others). Passed in game the same day on test 34, all four steps, with Selected Asset seen in game for the first time. Then, at the owner's ask, the open scene's state line says Opened, not Open (c97f64c)"
     },
     {
      "name": "The app key and the drawers (0.14.1, in game)",
@@ -3308,7 +3308,20 @@ window.EDGE_STATUS = {
      "ref": "REDcode #35"
     }
    ],
-   "ownerActions": [],
+   "ownerActions": [
+    {
+     "ref": "EB1",
+     "what": "Add the EDGEmodders header to Remove Doors' nexus.png and upload it as its Nexus page's primary image; fill in the form from packs/remove-doors/nexus/README.md; add screenshots of the window",
+     "since": "2026-11-19",
+     "done": "2026-12-04"
+    },
+    {
+     "ref": "EB4",
+     "what": "Wiki screenshots for EDGEbuilder from the shot list: 5 missing (importing's import.webp shows broken now), 9 new for 0.14.0, 19 to retake; saved into EDGEweb's docs/assets/shots/inbox/",
+     "since": "2026-11-27",
+     "done": "2026-12-04"
+    }
+   ],
    "risks": [
     "Import is slow: about 2 minutes for a 4096 px model",
     "Watch (B2d-2) cannot work until EDGEfab #6 keeps unchanged textures",
