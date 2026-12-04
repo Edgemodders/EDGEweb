@@ -3377,6 +3377,7 @@ window.EDGE_STATUS = {
      "#13 speakLine with timings: step 3 ran by script 2026-11-27 (EDGEweb), every part as expected; what is heard (sound, mouth) waits for the owner",
      "Pack and Play's new name in Add to Project's message (#10), on main",
      "Add to Project's Pick a game sound to replace… row: built on main e64e68a (2026-12-04, the owner's go); the smoke's new step and A3 hand test step 14 not run yet",
+     "Character Voices' clone from game lines behind the rights question: built on main 06cc8c2 (2026-12-04, EW5); #13 hand test step 8 not run",
      "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 (heard in the game) waits for EDGEquest's voice-over map writer"
     ]
    },
@@ -3393,7 +3394,7 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-06: steps 1 to 12 passed. Step 13 added 2026-11-30 (packages that share a name show their id first, built on main ee45067): its mechanical part as expected by script 2026-12-01 (EDGEweb, a911348); whether A reads well is the owner's (EW7). Step 14 added 2026-12-04 (Pick a game sound to replace…, main e64e68a): not run; its editor part can run by script, the last part needs the game"
+     "note": "2026-11-06: steps 1 to 12 passed. Step 13 added 2026-11-30 (packages that share a name show their id first, built on main ee45067): its mechanical part as expected by script 2026-12-01 (EDGEweb, a911348), and the owner said A is fine (2026-12-04, EW7). Step 14 added 2026-12-04 (Pick a game sound to replace…, main e64e68a): not run; its editor part can run by script, the last part needs the game"
     },
     {
      "name": "V1 Voice tools",
@@ -3425,10 +3426,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Speaking a line with timings (#13)",
-     "steps": 8,
+     "steps": 9,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 7 rewritten 2026-11-29 (the owner's new rule: the game's audio is sent once the modder confirms the right, not refused; built on main c8b8d50); its parts that send nothing ran by script 2026-11-30 (EDGEweb, main 78b156d), as expected; the terms link and I have the right to send it are for the owner; step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner"
+     "note": "2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 7 rewritten 2026-11-29 (the owner's new rule: the game's audio is sent once the modder confirms the right, not refused; built on main c8b8d50); its parts that send nothing ran by script 2026-11-30 (EDGEweb, main 78b156d), as expected; the terms link and I have the right to send it are for the owner; step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner. Step 8 added 2026-12-04 (Character Voices' clone from a character's game lines behind the rights question, main 06cc8c2): not run; for the owner, since it sends game audio"
     },
     {
      "name": "Shared keys (#12, #14)",
@@ -3453,9 +3454,16 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "EW1",
+     "what": "Say whether to build Add to Project's Pick a game sound to replace… row next. Done: the owner's go 2026-12-04, built on main e64e68a",
+     "since": "2026-11-16",
+     "done": "2026-12-04"
+    },
+    {
      "ref": "EW2",
-     "what": "Say whether to file requests: REDcode's Library view buttons for sounds; Reveal in File Explorer wording for EDGEdeck and EDGEmat",
-     "since": "2026-11-16"
+     "what": "Say whether to file requests: REDcode's Library view buttons for sounds; Reveal in File Explorer wording for EDGEdeck and EDGEmat. Done: the owner's yes 2026-12-04; filed as REDcode #45, EDGEdeck #17 and EDGEmat #21; EDGEwave's Library commands take an item's folder for REDcode (514c758)",
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "ref": "EW3",
@@ -3469,24 +3477,27 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW5",
-     "what": "Say whether speakLine's voice picker (Character Voices, REDcode's Lip Sync) should offer a clone of a character's game lines again, behind the same confirm question as the studio's voice tools (removed 2026-11-21; the studio's tools ask and send since 2026-11-29)",
-     "since": "2026-11-29"
+     "what": "Say whether speakLine's voice picker (Character Voices, REDcode's Lip Sync) should offer a clone of a character's game lines again, behind the same confirm question as the studio's voice tools (removed 2026-11-21; the studio's tools ask and send since 2026-11-29). Done: the owner's yes 2026-12-04, with the rights question (their policy: we do not decide for the user whether they own the rights, since we do not know the user); built on main 06cc8c2, #13 hand test step 8 to run",
+     "since": "2026-11-29",
+     "done": "2026-12-04"
     },
     {
      "ref": "EW6",
-     "what": "Say whether to delete four voice clones on your ElevenLabs account named after game lines (aaron_mccarlson, v_arroyo, jacob q302, aaron_waines mq306), seen by EDGEweb 2026-11-30 and made before the 2026-11-21 decision, when only the Panam clones were deleted. EDGEwave: ElevenLabs Voices Made by EDGEwave lists them with Delete",
-     "since": "2026-11-30"
+     "what": "Say whether to delete four voice clones on your ElevenLabs account named after game lines (aaron_mccarlson, v_arroyo, jacob q302, aaron_waines mq306), seen by EDGEweb 2026-11-30 and made before the 2026-11-21 decision, when only the Panam clones were deleted. EDGEwave: ElevenLabs Voices Made by EDGEwave lists them with Delete. Done: the owner said delete them, 2026-12-04; the EDGEwave session deleted all four through the API (the designed judy voices kept)",
+     "since": "2026-11-30",
+     "done": "2026-12-04"
     },
     {
      "ref": "EW7",
-     "what": "Say whether option A reads well for your A3 step 10 finding (two REDnode packages that read the same in Add to Project's package list). EDGEweb chose A in your place on 2026-11-30: rows that share a name show the id first (\"my-sounds · MyMod\"), unique names unchanged; built on main ee45067, A3 hand test step 13. Or B, every row shows the id first (one setting), or C, ask a name for each new package",
-     "since": "2026-11-30"
+     "what": "Say whether option A reads well for your A3 step 10 finding (two REDnode packages that read the same in Add to Project's package list). EDGEweb chose A in your place on 2026-11-30: rows that share a name show the id first (\"my-sounds · MyMod\"), unique names unchanged; built on main ee45067, A3 hand test step 13. Or B, every row shows the id first (one setting), or C, ask a name for each new package. Done: the owner, 2026-12-04: A is fine, as built",
+     "since": "2026-11-30",
+     "done": "2026-12-04"
     }
    ],
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-12-04 (EW1 answered: the owner's go; Add to Project's Pick a game sound to replace… built on main e64e68a, unit tests pass, the smoke's new step and A3 hand test step 14 not run yet; the smoke last passed on f328141, 2026-12-02)"
+   "checkedBy": "EDGEwave session, 2026-12-04 (the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke's new step and A3 step 14 not run yet; #13 step 8 added, for the owner)"
   },
   {
    "name": "EDGEmat",
