@@ -3828,7 +3828,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EM3",
      "what": "Done as far as the files show: EDGEmat_ReshapeGame.archive and EDGEmat_Bumps.archive are gone from the game's archive\\pc\\mod (checked 2026-12-04), and no ReshapeCheck, GlowCheck, NormalCheck or DeskParts archive is there. Left: EDGEmatA.archive (6 MB, 2026-10-22, from the laptop, not EDGEdeck's): the owner's call, with the game closed",
-     "since": "2026-11-18"
+     "since": "2026-11-18",
+     "done": "2026-12-04"
     },
     {
      "ref": "EM4",
@@ -3859,7 +3860,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (EM4 done by the owner: the Marketplace token narrowed, the Entra ID move planned; EM9 and EM6 done earlier today; every test for 0.4.0 has passed, the release waits on the owner's go, EM10)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (EM3 done: EDGEmatA.archive deleted by the owner, no EDGEmat test archive left in the game; EM4, EM9 and EM6 done earlier today; every test for 0.4.0 has passed, the release waits on the owner's go, EM10)"
   },
   {
    "name": "EDGEquest",
