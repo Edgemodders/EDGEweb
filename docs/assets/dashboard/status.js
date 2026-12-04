@@ -4393,7 +4393,7 @@ window.EDGE_STATUS = {
     "version": "0.2.3",
     "needs": [
      "Built: edgedeck-mcp 0.34.4, its wrapper probe passed 2026-11-28; the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
-     "redcode-mcp 0.8.0 waits on REDcode#44 (its game tools ask only in their descriptions)",
+     "redcode-mcp waits on REDcode#44's release (fixed on REDcode's main, not on npm yet)",
      "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist"
     ]
    },
@@ -4471,7 +4471,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "redcode-mcp 0.8.0's game_start and game_stop should carry the requiresUserInteraction flag; the plugin stays at redcode-mcp 0.7.0 until a release has it",
+     "what": "A redcode-mcp release with game_start and game_stop flagged to ask (done on REDcode's main, dcc0312, checked by EDGEchat on a local build 2026-12-03); the plugin stays at redcode-mcp 0.7.0 until it is on npm",
      "ref": "REDcode#44"
     }
    ],
@@ -4486,7 +4486,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-02 (redcode-mcp 0.8.0 held for REDcode#44; the wiki copied into edge-tools again)"
+   "checkedBy": "EDGEchat session, 2026-12-03 (REDcode#44's fix checked on a local build, waits on the release; the wiki copied into edge-tools again)"
   },
   {
    "name": "REDsave",
