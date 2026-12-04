@@ -5219,7 +5219,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR14",
-     "what": "Run Test J in the game: the camera spike (11 steps, 15 minutes, needs none of the other tests); ask the EDGEdirector session to copy the spike package in first. D6c Camera is built from its answers",
+     "what": "Run Test J in the game: the camera spike (11 steps, 15 minutes, needs none of the other tests); the spike package is in the game since 2026-12-04 (EDGEdirector camera spike (D6c) in REDnode's list). D6c Camera is built from its answers",
      "since": "2026-11-27"
     }
    ],
@@ -5233,7 +5233,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-04 (the rename in EDGEweb: the wiki is at wiki/edgedirector/, the app in the game is called the game app here)"
+   "checkedBy": "EDGEdirector session, 2026-12-04 (deployed on the owner's PC at the owner's word: the game app 0.7.3, the camera spike, the extension 0.0.38, the Desk moved to the new folder; none run yet)"
   },
   {
    "name": "EDGEmobile",
