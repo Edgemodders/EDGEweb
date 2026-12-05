@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEhack
 order: 8
 description: "Ask Claude Code to find, make and change quickhacks with EDGEhack: what an assistant can do, which assistants work today, how to connect one, and what it asks before changing anything."
-reviewed: 2026-11-25
+reviewed: 2026-12-04
 ---
 
 # EDGEhack with <span class="y">assistants</span>
@@ -45,7 +45,7 @@ New to Claude Code? Start with [Connect Claude Code](../connect-claude-code.html
 | `hack_edit` | Changes a quickhack as the editor's page does: costs, texts, icons, cooldown, effects, Get it, feature lines. It writes the mod files | Yes |
 | `hack_script` | Writes a quickhack's [script](scripts.html): its scan check or its on-land function | Yes |
 | `hack_pack` | Packs the project. It does not install the mod. Install it with **Pack and Play** in VS Code, or ask Claude to install the project with [EDGEdeck](../edgedeck/) if you use EDGEchat | Yes |
-| `hack_try` | [Try Live](try-live.html) in the running game, and Stop. Not yet tested with Claude Code | Yes |
+| `hack_try` | [Try Live](try-live.html) in the running game, and Stop. Ask "Try Static Bloom live and give me its Rare tier", then "Stop trying it". The first time, the game asks you to allow EDGEhack (press `F10` if you don't see it) | Yes |
 
 - **It asks.** Claude Code asks you before every call of a tool marked **Yes**, whatever permission mode it is in.
 - **It names the file.** Every answer names the quickhack's file. Open it in VS Code to see the change on EDGEhack's page.
