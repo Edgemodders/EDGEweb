@@ -4223,9 +4223,9 @@ window.EDGE_STATUS = {
     {
      "name": "H4.5 The MCP server with Claude Code",
      "steps": 8,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Steps 1 to 7 passed; step 8, Try Live through MCP, left for later"
+     "note": "All 8 steps passed: 1 to 7 on 2026-11-11 (EDGEhack 0.0.30), step 8, Try Live through MCP, on 2026-12-04 (EDGEhack 0.1.3, REDnode 0.86.0)"
     },
     {
      "name": "H4.3 Try Live",
@@ -4279,7 +4279,7 @@ window.EDGE_STATUS = {
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "REDnode session, 2026-11-22 (0.1.3 released with the K4d tools)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
   },
   {
    "name": "EDGEkit",
