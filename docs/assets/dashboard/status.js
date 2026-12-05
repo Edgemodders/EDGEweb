@@ -4514,8 +4514,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "K2",
-      "title": "Brand (onboarding and Welcome text await the owner's review)",
-      "status": "in progress"
+      "title": "Brand (onboarding and Welcome text reviewed by the owner, 2026-12-05)",
+      "status": "done"
      },
      {
       "id": "K3",
@@ -4587,18 +4587,14 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [
-    {
-     "who": "owner",
-     "what": "Review of the onboarding and Welcome text",
-     "ref": "CLAUDE.md, K3"
-    }
-   ],
+   "waitingOn": [],
    "ownerActions": [
     {
      "ref": "EK1",
      "what": "Review the onboarding and Welcome page text",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-05",
+     "outcome": "Fine as they are, after two wording changes in the Welcome step about the EDGE tools (REDcode, EDGEdeck), in the next release"
     },
     {
      "ref": "EK2",
@@ -4624,7 +4620,7 @@ window.EDGE_STATUS = {
     "The 1.140.4 to 1.140.6 releases shipped with no installer hand test; no longer offered, and 1.143.1's smoke test ran a full install (the test retired 2026-11-27, the owner)",
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2, 2026-11-26, a security fix on the same base)"
    ],
-   "checkedBy": "EDGEkit session, 2026-11-27"
+   "checkedBy": "EDGEkit session, 2026-12-05"
   },
   {
    "name": "EDGEchat",
