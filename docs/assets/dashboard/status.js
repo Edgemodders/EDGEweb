@@ -696,7 +696,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDnode",
    "code": "RN",
-   "ownerSeq": 15,
+   "ownerSeq": 20,
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
@@ -985,28 +985,36 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/overlay.md, \"R67-1: test\". Unit tests (19), the shader compiled offline and a mock game check (9) passed. Deployed to the dev PC's game on 2026-12-05 with the Surface spike"
+     "note": "Owner item (RN16). docs/overlay.md, \"R67-1: test\". Unit tests (19), the shader compiled offline and a mock game check (9) passed. Deployed to the dev PC's game on 2026-12-05 with the Surface spike",
+     "waits": "owner",
+     "ref": "RN16"
     },
     {
      "name": "A move that holds (#50), Scene spike 0.2.0",
      "steps": 8,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/world.md, \"A move that holds: test\". Stand-in check passed (8). Scene spike 0.2.0 deployed to the dev PC's game on 2026-12-05"
+     "note": "Owner item (RN17). docs/world.md, \"A move that holds: test\". Stand-in check passed (8). Scene spike 0.2.0 deployed to the dev PC's game on 2026-12-05",
+     "waits": "owner",
+     "ref": "RN17"
     },
     {
      "name": "Test sessions (#57 step 2), REDnode 0.86.0",
      "steps": 9,
      "status": "not run",
      "ranBy": "Claude, with the owner in game",
-     "note": "docs/game-tests.md, 'Step 2 test'. Mock game passed on the dev and packaged host (2026-12-02, by Claude: 29 checks). Deployed to the dev PC's game (0.86.0 on 2026-12-04, 0.87.0 on 2026-12-05)"
+     "note": "Owner item (RN18). docs/game-tests.md, 'Step 2 test'. Mock game passed on the dev and packaged host (2026-12-02, by Claude: 29 checks). Deployed to the dev PC's game (0.86.0 on 2026-12-04, 0.87.0 on 2026-12-05)",
+     "waits": "owner",
+     "ref": "RN18"
     },
     {
      "name": "Edit in a title bar, REDnode 0.85.0, Mod Editor 0.3.1",
      "steps": 7,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/mod-editor.md, 'Edit in a title bar: test'. Mock game passed on the dev and packaged host (2026-12-01, by Claude: 16 checks; ME1's 24 as before). Deployed to the dev PC's game on 2026-12-01"
+     "note": "Owner item (RN19). docs/mod-editor.md, 'Edit in a title bar: test'. Mock game passed on the dev and packaged host (2026-12-01, by Claude: 16 checks; ME1's 24 as before). Deployed to the dev PC's game on 2026-12-01",
+     "waits": "owner",
+     "ref": "RN19"
     },
     {
      "name": "Save Manager: SM1, REDnode 0.84.0, pack 0.1.2",
@@ -1160,14 +1168,16 @@ window.EDGE_STATUS = {
      "steps": 17,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Run 2026-11-23 with spike 0.2.1: the real V plays the game's player workspots in first person; NPC clips give a T pose; Spawn the copy (the photo mode puppet as a plain entity) crashed the game, so steps 9 to 11 and 16 were not run. The spike is not in the player zip"
+     "note": "Holds up nothing: the spike is over; the copy of V went to SC1 and the call (#47, 0.78.0, below). Run 2026-11-23 with spike 0.2.1: the real V plays the game's player workspots in first person; NPC clips give a T pose; Spawn the copy (the photo mode puppet as a plain entity) crashed the game, so steps 9 to 11 and 16 were not run. The spike is not in the player zip",
+     "waits": "nothing"
     },
     {
      "name": "V as an actor: the call (#47), REDnode 0.78.0",
      "steps": 14,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/world.md, 'V as an actor: test results (0.78.0)'. Run 2026-11-29: steps 1 to 8 and 12 to 14 passed; the spawned camera with V's third-person body gives a third-person view (it can become a call). The tier read said 1 at every tier (wrong blackboard entry) and a mod's stop removed the device before V was given back: both fixed in 0.78.1, retest below. Step 15 runs in REDcode's hand tests"
+     "note": "Waits on REDcode: the 0.78.1 retest passed on 2026-11-30 (docs/world.md, \"V as an actor: retest (0.78.1)\"); only step 15 is left, and it runs in REDcode's hand tests. docs/world.md, 'V as an actor: test results (0.78.0)'. Run 2026-11-29: steps 1 to 8 and 12 to 14 passed; the spawned camera with V's third-person body gives a third-person view (it can become a call). The tier read said 1 at every tier (wrong blackboard entry) and a mod's stop removed the device before V was given back: both fixed in 0.78.1, retest below. Step 15 runs in REDcode's hand tests",
+     "waits": "other"
     },
     {
      "name": "V as an actor: retest (#47), REDnode 0.78.1",
@@ -1251,7 +1261,8 @@ window.EDGE_STATUS = {
      "steps": 11,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Passed except the street lamp (an entity node), moved to N2 by the owner on 2026-11-18"
+     "note": "Holds up nothing: the street lamp, the only step left, is part of N2 (planned). Passed except the street lamp (an entity node), moved to N2 by the owner on 2026-11-18",
+     "waits": "nothing"
     },
     {
      "name": "Calls from mods (#22), 0.66.7",
@@ -1321,14 +1332,17 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Looked at in game 2026-11-28: the icons show on the outlines and beside the name, but too big. The fix waits for the owner's own icon art. docs/maps.md, \"MD3\""
+     "note": "Holds up nothing: the badges that replaced the glyphs passed in game on 2026-11-29, a sensible size in both places (docs/maps.md, \"MS1 e and f: fourth run\"); the owner may call it passed. Looked at in game 2026-11-28: the icons show on the outlines and beside the name, but too big. The fix waits for the owner's own icon art. docs/maps.md, \"MD3\"",
+     "waits": "nothing"
     },
     {
      "name": "Maps: pins on the Hong Kong map (MN1)",
      "steps": 8,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-28: the first build crashed at the screen's opening (fixed: pins told apart by id); the second passed, with one fault, Night City's hidden pins still giving tooltips. The third build (that fault, and the GPS lines hidden) is deployed (hong-kong-map-8); two checks left. docs/maps.md, \"MN1 test: second run\""
+     "note": "Owner item (RN20). 2026-11-28: the first build crashed at the screen's opening (fixed: pins told apart by id); the second passed, with one fault, Night City's hidden pins still giving tooltips. The third build (that fault, and the GPS lines hidden) is deployed (hong-kong-map-8); two checks left. docs/maps.md, \"MN1 test: second run\"",
+     "waits": "owner",
+     "ref": "RN20"
     },
     {
      "name": "Maps: a place V can stand in Hong Kong (MS1 a to c)",
@@ -1356,7 +1370,9 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "failed",
      "ranBy": "owner",
-     "note": "First run 2026-12-02 on hong-kong-roads-4 failed at step 2: a road under V on Salisbury Road, but further on the pieces break apart, do not line up, and a few float aside. That build wrote one road node per run (54) where the game's sectors hold one for every piece (likely cause, unverified). The second build, every piece in one node, is deployed since 2026-12-04 as hong-kong-roads-5, awaiting the owner's run of all 6 steps (MP5, listed under EDGEmap). Built 2026-12-02: 54 runs of real Tsim Sha Tsui streets within 600 m of the pier (5.9 km, 487 pieces) from OpenStreetMap lines, a road template picked by lanes, roadways without sidewalks (Night City's are too wide), junctions as gaps, 2,956 collision boxes. Known before the run: the scene's terrain is not street level (its heights take in roofs), so roads climb and sit in and out of the ground; a street-level ground is next. docs/maps.md, \"F1 test\""
+     "note": "Owner item (RN20). First run 2026-12-02 on hong-kong-roads-4 failed at step 2: a road under V on Salisbury Road, but further on the pieces break apart, do not line up, and a few float aside. That build wrote one road node per run (54) where the game's sectors hold one for every piece (likely cause, unverified). The second build, every piece in one node, is deployed since 2026-12-04 as hong-kong-roads-5, awaiting the owner's run of all 6 steps (MP5, listed under EDGEmap). Built 2026-12-02: 54 runs of real Tsim Sha Tsui streets within 600 m of the pier (5.9 km, 487 pieces) from OpenStreetMap lines, a road template picked by lanes, roadways without sidewalks (Night City's are too wide), junctions as gaps, 2,956 collision boxes. Known before the run: the scene's terrain is not street level (its heights take in roofs), so roads climb and sit in and out of the ground; a street-level ground is next. docs/maps.md, \"F1 test\"",
+     "waits": "owner",
+     "ref": "RN20"
     },
     {
      "name": "Maps: the road's collision (road spike R3)",
@@ -1486,6 +1502,31 @@ window.EDGE_STATUS = {
      "since": "2026-11-30",
      "done": "2026-11-30",
      "outcome": "Page 40125; pulled into packs/mod-editor/nexus with a description, README and brand images. Its three screenshots are still placeholders"
+    },
+    {
+     "ref": "RN16",
+     "what": "Run the R67-1 test, a window on a surface (#67): 9 steps, REDnode docs/overlay.md, \"R67-1: test\" (REDnode 0.87.0 and the Surface spike are in the dev PC's game). Holds up EDGEphone's first release (EDGEmobile #67) and REDnode's next release",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "RN17",
+     "what": "Run \"A move that holds\" (#50): 8 steps, REDnode docs/world.md, \"A move that holds: test\" (Scene spike 0.2.0 is in the dev PC's game). Holds up EDGEdirector's Adjust and REDnode's next release",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "RN18",
+     "what": "Start the game for the test sessions test (#57 step 2): 9 steps, REDnode docs/game-tests.md, \"Step 2 test\". Claude drives it through MCP; you answer the Test session window when it shows. Holds up REDnode's next release",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "RN19",
+     "what": "Run \"Edit in a title bar\": 7 steps, REDnode docs/mod-editor.md, \"Edit in a title bar: test\" (REDnode 0.85.0 or later and Mod Editor 0.3.1 are in the dev PC's game). Holds up REDnode's next release with Mod Editor 0.3.1",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "RN20",
+     "what": "Look at road fill spike F1's second build (hong-kong-roads-5, deployed): 6 steps, REDnode docs/maps.md, \"F1 test\"; start on Salisbury Road with the Console's teleport the page gives. While on Hong Kong's map, also MN1's two checks left: no tooltip from Night City's hidden pins, no GPS lines. Holds up the street-level ground, the next maps step",
+     "since": "2026-12-05"
     }
    ],
    "risks": [
@@ -1508,7 +1549,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
@@ -2430,7 +2471,8 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": "owner",
-     "note": "REDcode's Game view (G2) passed on 2026-11-23 and 2026-11-29 on its interim PowerShell helper; REDcode moves to window.* after its M2, with no test written yet"
+     "note": "Waits on REDcode: its move to window.* after its M2, and a test written for it. REDcode's Game view (G2) passed on 2026-11-23 and 2026-11-29 on its interim PowerShell helper; REDcode moves to window.* after its M2, with no test written yet",
+     "waits": "other"
     },
     {
      "name": "Scratch check and probe on #24's build",
@@ -2451,7 +2493,8 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "#24: REDcode's A modder's report test (R9, a copy's transform edited inside a WorldTransformsBuffer) passed with the owner on 2026-12-04; left: REDcode raising its minimum to 0.20.0. #23: REDcode does not use it yet, no test written"
+     "note": "Waits on REDcode: raising its minimum to 0.20.0 (#24), and using #23 with a test written for it. #24: REDcode's A modder's report test (R9, a copy's transform edited inside a WorldTransformsBuffer) passed with the owner on 2026-12-04; left: REDcode raising its minimum to 0.20.0. #23: REDcode does not use it yet, no test written",
+     "waits": "other"
     },
     {
      "name": "Scratch check and probe on #25's build",
@@ -2465,7 +2508,8 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Waits for a REDbridge release with #25 and REDcode raising its minimum"
+     "note": "Waits on REDcode: #25 shipped in REDbridge 0.21.0 (2026-11-29); REDcode has to raise its minimum and write the test. The old note's wait for a release is over. Waits for a REDbridge release with #25 and REDcode raising its minimum",
+     "waits": "other"
     },
     {
      "name": "window-check.mjs (#22) on the 0.20.0 release",
@@ -2559,7 +2603,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
   },
   {
    "name": "EDGEdeck",
@@ -3351,7 +3395,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEwave",
    "code": "EW",
-   "ownerSeq": 9,
+   "ownerSeq": 10,
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
@@ -4659,7 +4703,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDsave",
    "code": "RS",
-   "ownerSeq": 2,
+   "ownerSeq": 3,
    "group": "Specialist toolkits",
    "role": "Save game manager: finds saves, keeps loadouts of saves outside the game, swaps them in and titles them",
    "stage": "released",
@@ -4717,7 +4761,9 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Not run by the owner. EDGEweb's script run (2026-12-04, scratch profile, a copy of the test folders, a script MCP client in place of Claude Code): steps 0 to 11 as expected, 13 not run; it found the server's UTC dates, fixed in be00279 (the .vsix rebuilt as 0.2.0)"
+     "note": "Owner item (RS3). Not run by the owner. EDGEweb's script run (2026-12-04, scratch profile, a copy of the test folders, a script MCP client in place of Claude Code): steps 0 to 11 as expected, 13 not run; it found the server's UTC dates, fixed in be00279 (the .vsix rebuilt as 0.2.0)",
+     "waits": "owner",
+     "ref": "RS3"
     },
     {
      "name": "S1 Find, S2b Swap, S3b Titles",
@@ -4743,12 +4789,17 @@ window.EDGE_STATUS = {
      "since": "2026-11-16",
      "done": "2026-12-04",
      "outcome": "Chose S5: MCP tools for assistants and Clear old autosaves"
+    },
+    {
+     "ref": "RS3",
+     "what": "Run S5 Assistants and old saves: 14 steps, REDsave docs/testing.md, in VS Code and Claude Code on the test copy (EDGEweb's script run covered steps 0 to 11; 12 and 13 are left, and the run as a player). Holds up REDsave 0.2.0's release",
+     "since": "2026-12-05"
     }
    ],
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)"
   },
   {
    "name": "EDGEfab",
@@ -6177,7 +6228,7 @@ window.EDGE_STATUS = {
   {
    "name": "VATS",
    "code": "VA",
-   "ownerSeq": 2,
+   "ownerSeq": 3,
    "group": "In development",
    "role": "A REDnode mod: body-part targeting with quickhacks or the smart gun while scanning, in slow motion",
    "stage": "early build",
@@ -6292,28 +6343,35 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Built in REDnode 0.65.1 with VATS spike 0.4.0; no recorded result"
+     "note": "Holds up nothing: run as a quick try on 2026-11-14 on 0.65.1 (the trigger framed the enemy and lit the part under the crosshair; findings fixed in app 0.4.1 and 0.4.2, docs/vats.md, \"Spike test: round 3\"); V13 to V16 build on it. Built in REDnode 0.65.1 with VATS spike 0.4.0; no recorded result",
+     "waits": "nothing"
     },
     {
      "name": "V13 (the VATS tab)",
      "steps": 9,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "First run 2026-11-14 showed crossed headers; the fix has been in the game since 2026-11-14, so the retest only needs running"
+     "note": "Owner item (VA1). First run 2026-11-14 showed crossed headers; the fix has been in the game since 2026-11-14, so the retest only needs running",
+     "waits": "owner",
+     "ref": "VA1"
     },
     {
      "name": "PartLine: the lit part's line under the enemy's name",
      "steps": 9,
      "status": "not run",
      "ranBy": null,
-     "note": "Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); steps in REDnode docs/vats.md, \"V15 test\""
+     "note": "Owner item (VA1). Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); steps in REDnode docs/vats.md, \"V15 test\"",
+     "waits": "owner",
+     "ref": "VA1"
     },
     {
      "name": "V14 and V15",
      "steps": null,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "The cut works but the enemy does not react"
+     "note": "Owner item (VA3). The cut works but the enemy does not react",
+     "waits": "owner",
+     "ref": "VA3"
     }
    ],
    "ownerSpotTests": [],
@@ -6334,13 +6392,18 @@ window.EDGE_STATUS = {
      "ref": "VA2",
      "what": "Decide the open design questions: duration clock, moving between enemies, zoom",
      "since": "2026-11-16"
+    },
+    {
+     "ref": "VA3",
+     "what": "Retest V14 with V16's Cut with reactions: REDnode docs/vats.md, \"V14 and V15 test\", step 7 on (does the enemy react to a cut: the status effect, the bark, turning hostile). Holds up VATS's cut",
+     "since": "2026-12-05"
     }
    ],
    "risks": [
     "One redscript compile error stops every script in the game; it happened on 2026-11-14",
     "Spikes V1 to V12 are checked by the REDnode session; V13 onward is VATS-repo work nobody has confirmed"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (V15's test written: 9 steps in REDnode docs/vats.md)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-04 (V15's test written: 9 steps in REDnode docs/vats.md)"
   },
   {
    "name": "EDGErepo",
@@ -6386,7 +6449,8 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "partly run",
      "ranBy": null,
-     "note": "REDsave 0.1.1 passed; each tool's next Nexus release is its own test"
+     "note": "Waits on ER2, the Nexus hold: each tool's next Nexus release is its test, and none updates Nexus until the owner's account is fixed. REDsave 0.1.1 passed; each tool's next Nexus release is its own test",
+     "waits": "other"
     }
    ],
    "ownerSpotTests": [],
@@ -6415,7 +6479,7 @@ window.EDGE_STATUS = {
     "Anyone who can move v1 can run code with the organization's Nexus key",
     "A bad tag move breaks every tool's next release"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (v1 moved to 8145a3a at the owner's word, #1 closed; EDGEwave #15 filed for its Voice file's description)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (v1 moved to 8145a3a at the owner's word, #1 closed; EDGEwave #15 filed for its Voice file's description)"
   },
   {
    "name": "EDGEweb",
