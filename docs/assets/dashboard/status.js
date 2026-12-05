@@ -4685,7 +4685,9 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "script",
-     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.3 release"
+     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.3 release",
+     "waits": "owner",
+     "ref": "EC4"
     },
     {
      "name": "0.2.0 servers, every option empty",
