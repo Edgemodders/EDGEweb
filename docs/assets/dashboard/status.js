@@ -5439,7 +5439,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02"
+     "note": "(MB6) The owner's, in the game; all 19 steps left; it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
