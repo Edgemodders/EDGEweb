@@ -427,9 +427,8 @@ window.EDGE_PHASES["REDnode"] = {
   },
   "#67": {
    "summary": "EDGEphone's page drawn on the screen of the phone in V's hand. The owner agreed the research plan on 2026-12-04 and chose route C for EDGEphone's first release: the overlay draws the page warped onto the phone, so V's thumb cannot cover it and the game does not light it.",
-   "built": "R67-1 in REDnode 0.87.0 on 2026-12-05, not deployed: `world.surface` (experimental) draws a mod's window on a rectangle that follows an entity each frame, and the **Surface spike** app follows the item in V's hand (the phone clip puts `Items.crowd_cellphone` in `AttachmentSlots.WeaponRight`), a suitcase, or V.",
+   "built": "R67-1 in REDnode 0.87.0 on 2026-12-05, deployed to the dev PC on 2026-12-05: `world.surface` (experimental) draws a mod's window on a rectangle that follows an entity each frame, and the **Surface spike** app follows the item in V's hand (the phone clip puts `Items.crowd_cellphone` in `AttachmentSlots.WeaponRight`), a suitcase, or V.",
    "left": [
-    "Claude deploys REDnode 0.87.0 and copies the Surface spike in (with the game closed, after asking).",
     "The owner's in-game test, 9 steps.",
     "Then the API EDGEphone uses, from what the spike finds; R67-0 and R67-2 (routes A and B) are for a later release."
    ],
@@ -454,8 +453,8 @@ window.EDGE_PHASES["REDnode"] = {
      "cost": "nothing",
      "what": "A test page drawn on a suitcase, then on the gun in V's hand, with sliders to fit it and a field of view of its own to try.",
      "needs": [
-      "REDnode 0.87.0 in the game (Claude deploys it)",
-      "The Surface spike in the game's apps folder (Claude copies it)",
+      "REDnode 0.87.0 in the game (deployed 2026-12-05)",
+      "The Surface spike in the game's apps folder (copied in 2026-12-05)",
       "A save outdoors, and a weapon V can draw"
      ],
      "before": "In F10, switch on **Surface spike (R67-1)**. It asks for no permission.",

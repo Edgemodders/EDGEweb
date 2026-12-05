@@ -1000,7 +1000,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#67",
-      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): plan agreed 2026-12-04, route C first; R67-1 built in REDnode 0.87.0 on 2026-12-05 (world.surface, experimental, and the Surface spike), its in-game test not run",
+      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): plan agreed 2026-12-04, route C first; R67-1 built in REDnode 0.87.0 on 2026-12-05 (world.surface, experimental, and the Surface spike), deployed to the dev PC on 2026-12-05, its in-game test not run",
       "status": "built, tests pending"
      }
     ]
@@ -1019,21 +1019,21 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/overlay.md, \"R67-1: test\". Unit tests (19), the shader compiled offline and a mock game check (9) passed. Not deployed yet"
+     "note": "docs/overlay.md, \"R67-1: test\". Unit tests (19), the shader compiled offline and a mock game check (9) passed. Deployed to the dev PC's game on 2026-12-05 with the Surface spike"
     },
     {
      "name": "A move that holds (#50), Scene spike 0.2.0",
      "steps": 8,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/world.md, \"A move that holds: test\". Stand-in check passed (8). The app is not in the game yet: Claude copies it in with the game closed"
+     "note": "docs/world.md, \"A move that holds: test\". Stand-in check passed (8). Scene spike 0.2.0 deployed to the dev PC's game on 2026-12-05"
     },
     {
      "name": "Test sessions (#57 step 2), REDnode 0.86.0",
      "steps": 9,
      "status": "not run",
      "ranBy": "Claude, with the owner in game",
-     "note": "docs/game-tests.md, 'Step 2 test'. Mock game passed on the dev and packaged host (2026-12-02, by Claude: 29 checks). Not deployed yet"
+     "note": "docs/game-tests.md, 'Step 2 test'. Mock game passed on the dev and packaged host (2026-12-02, by Claude: 29 checks). Deployed to the dev PC's game (0.86.0 on 2026-12-04, 0.87.0 on 2026-12-05)"
     },
     {
      "name": "Edit in a title bar, REDnode 0.85.0, Mod Editor 0.3.1",
@@ -1542,7 +1542,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase pages written for #57, ME1-ME4, MP and CON; CON done; 0.86.0 deployed, its test not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
@@ -2269,7 +2269,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
-   "version": "0.22.0",
+   "version": "0.23.0",
    "lastTag": "v0.22.0",
    "lastTagDate": "2026-11-30",
    "lastCommit": "2026-12-05",
@@ -2375,9 +2375,9 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.23.0",
+    "version": null,
     "needs": [
-     "The owner's go for the release run (prepared on main, 8378646)"
+     "REDbridge 0.23.0 released 2026-12-05 (#28's fix); the wiki brought to 0.23.0 the same day. Nothing is gathered for the next release yet"
     ]
    },
    "handTests": [
@@ -2576,7 +2576,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (0.23.0 prepared, its release waits for the owner's go; window-check stops cleanly without UI Automation, 43da9d9)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (0.23.0 released at the owner's word, run 47493193327; #28 closed; wiki brought to 0.23.0)"
   },
   {
    "name": "EDGEdeck",
