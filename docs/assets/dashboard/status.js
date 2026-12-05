@@ -4573,17 +4573,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Update from GitHub: the settings form after an update in VS Code",
-     "steps": null,
+     "steps": 6,
      "status": "partly run",
      "ranBy": "script",
-     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27): waits on EC4"
-    },
-    {
-     "name": "OAuth token exchange from the CLI",
-     "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Needs an interactive sign-in"
+     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.3 release"
     },
     {
      "name": "0.2.0 servers, every option empty",
@@ -4631,7 +4624,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-03 (REDcode#44's fix checked on a local build, waits on the release; the wiki copied into edge-tools again)"
+   "checkedBy": "EDGEchat session, 2026-12-05 (open hand tests matched to owner items: Update from GitHub is EC4; the OAuth token exchange spike row removed, superseded by the passed REDnode sign-in tests)"
   },
   {
    "name": "REDsave",
