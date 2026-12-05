@@ -341,6 +341,89 @@ window.EDGE_PHASES["REDnode"] = {
      "source": "REDnode docs/testing.md, \"The Console: resizable, and its question before closing (0.79.0)\""
     }
    ]
+  },
+  "#50": {
+   "summary": "A spawned person moved a step aside so the move holds, for EDGEdirector's Adjust. SC1 found that `world.move` answers true on a spawned person and moves nothing, even just out of the workspot.",
+   "built": "Section 6 of the Scene spike 0.2.0 (`packages/overlay/apps/scene-spike`, api and world only, on REDnode 0.73.1 or later), built on 2026-12-04 at the owner's yes. Four routes: the AI's own `AITeleportCommand`, the game's teleport after the stop, `world.move` after a wait, and a respawn. Not in the game yet.",
+   "left": [
+    "Claude copies Scene spike 0.2.0 into the game's apps folder (with the game closed).",
+    "The owner's in-game test, 8 steps.",
+    "Then the route that holds becomes `world.move` for a person, and EDGEdirector's Adjust uses it."
+   ],
+   "requests": [
+    50
+   ],
+   "notes": "If only the respawn holds, its cost (time out of the world, any flash) decides whether Adjust can drag a person or only drop them.",
+   "links": [
+    {
+     "label": "A move that holds (docs/world.md)",
+     "url": "https://edgemodders.github.io/REDnode/world.html#a-move-that-holds-50-spike"
+    }
+   ],
+   "updated": "2026-12-04",
+   "tests": [
+    {
+     "name": "A move that holds (#50), Scene spike 0.2.0",
+     "where": "in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "Four ways to move a spawned man a step aside with a quarter turn while he plays a workspot; each log line ends HELD or did not hold.",
+     "needs": [
+      "REDnode 0.73.1 or later (the dev PC's game has 0.86.0)",
+      "Scene spike 0.2.0 in the game's apps folder (Claude copies it in)",
+      "A save outdoors on open ground"
+     ],
+     "before": "In F10, switch on **Scene spike (SC1)** and allow its **bridge** and **archives** permissions.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press **Write the workspots**, **Spawn the walker**, then **Play the workspot here**",
+       "expect": "A man stands 3 m in front of V"
+      },
+      {
+       "n": "2",
+       "do": "In section 6, leave **Wait after the stop** at 1 s and both switches on. Press **The AI's teleport** and wait for the line ending \"Say whether\"",
+       "expect": "He ends a step aside, turned a quarter, and stands again. Note any T pose, slide or pause"
+      },
+      {
+       "n": "3",
+       "do": "**Play the workspot here** if needed, then **The game's teleport**",
+       "expect": "As step 2"
+      },
+      {
+       "n": "4",
+       "do": "**Play the workspot here**, then **world.move**",
+       "expect": "As step 2"
+      },
+      {
+       "n": "5",
+       "do": "**Play the workspot here**, then **Respawn there**",
+       "expect": "He goes and comes back a step aside. Note how long he was gone"
+      },
+      {
+       "n": "6",
+       "do": "For the first route that held, run it again with **Wait after the stop** at None",
+       "expect": "Whether it still holds"
+      },
+      {
+       "n": "7",
+       "do": "For the same route, switch **Cancel the hold first** off and run it again",
+       "expect": "Whether the hold command undoes the move"
+      },
+      {
+       "n": "8",
+       "do": "Press **Remove everything**",
+       "expect": "The walker is gone"
+      }
+     ],
+     "after": "Nothing to put back.",
+     "report": "Which routes said HELD, and what you saw. Claude reads `rednode-mods.log`.",
+     "result": "Not run in the game. A stand-in check passed (2026-12-04, by Claude: 8 checks).",
+     "source": "REDnode docs/world.md, \"A move that holds: test\""
+    }
+   ]
   }
  }
 };

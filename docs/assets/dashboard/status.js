@@ -979,6 +979,11 @@ window.EDGE_STATUS = {
       "status": "planned"
      },
      {
+      "id": "#50",
+      "title": "A move that holds on a spawned person, for EDGEdirector's Adjust (the owner's yes on 2026-12-04): Scene spike 0.2.0 section 6 tries the AI's teleport command, the game's teleport, world.move after a wait and a respawn",
+      "status": "built, tests pending"
+     },
+     {
       "id": "#46c",
       "title": "Blend at a workspot jump, for EDGEdirector's D4 and D5",
       "status": "planned"
@@ -1025,7 +1030,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#67",
-      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): research plan proposed in docs/overlay.md (R67-0 static reading, R67-1 a spike of the overlay drawing it warped, R67-2 the game's world UI or a dynamic texture); waits on the owner's agreement",
+      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): research plan agreed by the owner on 2026-12-04, route C (the overlay draws it) enough for EDGEphone's first release; R67-1, a spike of route C, is next",
       "status": "planned"
      }
     ]
@@ -1038,6 +1043,13 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "A move that holds (#50), Scene spike 0.2.0",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/world.md, \"A move that holds: test\". Stand-in check passed (8). The app is not in the game yet: Claude copies it in with the game closed"
+    },
     {
      "name": "Test sessions (#57 step 2), REDnode 0.86.0",
      "steps": 9,
@@ -2372,14 +2384,16 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#28",
-      "title": "Every request on a thread with a 256 MB stack, so deep files such as woman_base_deformations.animgraph convert instead of killing REDbridge (from REDcode); fixed on main 2026-12-03 (15de384), tools/deep-json-check.py and the probe pass; not released",
+      "title": "Every request on a thread with a 256 MB stack, so deep files such as woman_base_deformations.animgraph convert instead of killing REDbridge (from REDcode); fixed on main 2026-12-03 (15de384), tools/deep-json-check.py and the probe pass; not released; 0.23.0 prepared with it on 2026-12-04 (the probe, keys-check, the deep JSON check 20 of 20 and REDcode's smoke test passed on its build)",
       "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-    "version": null,
-    "needs": []
+    "version": "0.23.0",
+    "needs": [
+     "The owner's go for the release run (prepared on main, 8378646)"
+    ]
    },
    "handTests": [
     {
@@ -2577,7 +2591,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase pages written; K4a done; #28 fixed on main, not released)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (0.23.0 prepared with #28's fix; its release waits for the owner's go)"
   },
   {
    "name": "EDGEdeck",
@@ -6251,10 +6265,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "PartLine: the lit part's line under the enemy's name",
-     "steps": null,
+     "steps": 9,
      "status": "not run",
      "ranBy": null,
-     "note": "Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); its steps are not written yet"
+     "note": "Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); steps in REDnode docs/vats.md, \"V15 test\""
     },
     {
      "name": "V14 and V15",
@@ -6288,7 +6302,7 @@ window.EDGE_STATUS = {
     "One redscript compile error stops every script in the game; it happened on 2026-11-14",
     "Spikes V1 to V12 are checked by the REDnode session; V13 onward is VATS-repo work nobody has confirmed"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase pages for V9, V13, V15; PartLine is in the game)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (V15's test written: 9 steps in REDnode docs/vats.md)"
   },
   {
    "name": "EDGErepo",
