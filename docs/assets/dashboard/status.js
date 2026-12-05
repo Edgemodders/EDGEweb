@@ -36,7 +36,12 @@ window.EDGE_STATUS = {
    "EW9",
    "EW8",
    "EW4",
-   "EW3"
+   "EW3",
+   "RN16",
+   "RN17",
+   "RN18",
+   "RN19",
+   "RN20"
   ]
  },
  "shots": {
