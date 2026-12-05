@@ -1356,7 +1356,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "failed",
      "ranBy": "owner",
-     "note": "First run 2026-12-02 on hong-kong-roads-4 failed at step 2: a road under V on Salisbury Road, but further on the pieces break apart, do not line up, and a few float aside. That build wrote one road node per run (54) where the game's sectors hold one for every piece (likely cause, unverified). The second build, every piece in one node, is deployed since 2026-12-04 as hong-kong-roads-5, awaiting its run. Built 2026-12-02: 54 runs of real Tsim Sha Tsui streets within 600 m of the pier (5.9 km, 487 pieces) from OpenStreetMap lines, a road template picked by lanes, roadways without sidewalks (Night City's are too wide), junctions as gaps, 2,956 collision boxes. Known before the run: the scene's terrain is not street level (its heights take in roofs), so roads climb and sit in and out of the ground; a street-level ground is next. docs/maps.md, \"F1 test\""
+     "note": "First run 2026-12-02 on hong-kong-roads-4 failed at step 2: a road under V on Salisbury Road, but further on the pieces break apart, do not line up, and a few float aside. That build wrote one road node per run (54) where the game's sectors hold one for every piece (likely cause, unverified). The second build, every piece in one node, is deployed since 2026-12-04 as hong-kong-roads-5, awaiting the owner's run of all 6 steps (MP5, listed under EDGEmap). Built 2026-12-02: 54 runs of real Tsim Sha Tsui streets within 600 m of the pier (5.9 km, 487 pieces) from OpenStreetMap lines, a road template picked by lanes, roadways without sidewalks (Night City's are too wide), junctions as gaps, 2,956 collision boxes. Known before the run: the scene's terrain is not street level (its heights take in roofs), so roads climb and sit in and out of the ground; a street-level ground is next. docs/maps.md, \"F1 test\""
     },
     {
      "name": "Maps: the road's collision (road spike R3)",
@@ -6021,7 +6021,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmap",
    "code": "MP",
-   "ownerSeq": 2,
+   "ownerSeq": 5,
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
@@ -6082,27 +6082,27 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md. F5, open Projects\\HongKongEDGEmap, give icons, press Add to Project, look at what it wrote. The same bake was run from a command line on that map (9 meshes, 935,390 triangles, 49 s; mesh boxes match the Hong Kong meshes proven in game; scripts compile with redscript-cli and the game's compiler). Run by script on the night of 2026-12-04 by EDGEweb's session, in VS Code on a scratch project: all 9 steps as expected, 44 s, the icon sheet drawn right. Waits for the owner's run"
+     "note": "docs/testing.md. F5, open Projects\\HongKongEDGEmap, give icons, press Add to Project, look at what it wrote. The same bake was run from a command line on that map (9 meshes, 935,390 triangles, 49 s; mesh boxes match the Hong Kong meshes proven in game; scripts compile with redscript-cli and the game's compiler). Run by script on the night of 2026-12-04 by EDGEweb's session, in VS Code on a scratch project: all 9 steps as expected, 44 s, the icon sheet drawn right. Left for the owner (MP3): the 9 steps by hand, in the same sitting as the editor's test, no game needed"
     },
     {
      "name": "The baked map in the game (E3, 0.2.0)",
      "steps": 14,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md. The packed test project deployed through EDGEdeck with Maps test off and the Hong Kong map left on under it: MAPS in the hub, HONG KONG's screen with its markers, districts and gang rows, travel in and back. Not deployed: it waits for the owner's OK"
+     "note": "docs/testing.md. The packed test project deployed through EDGEdeck with Maps test off and the Hong Kong map left on under it: MAPS in the hub, HONG KONG's screen with its markers, districts and gang rows, travel in and back. All 14 steps are left, and nothing of it has run in the game. Not deployed: it waits first for the owner's yes to the deploy, then the 14 steps (both MP4). If icons are given in the editor's test, the project is packed again before this one"
     },
     {
      "name": "The map editor, markers, districts and gangs (E1 and E2, 0.1.0)",
      "steps": 17,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md. F5 in the EDGEmap repo, then the EDGEmap icon: the editor, loading the Hong Kong GLB files, markers, the filter, districts, gangs, save and reopen. The page alone was looked at outside VS Code with the Hong Kong models; run by script on the night of 2026-12-04 by EDGEweb's session, inside VS Code with real mouse events: all 17 steps as expected. Waits for the owner's run; whether the look is close enough to the game's map (step 3) is the owner's call"
+     "note": "docs/testing.md. F5 in the EDGEmap repo, then the EDGEmap icon: the editor, loading the Hong Kong GLB files, markers, the filter, districts, gangs, save and reopen. The page alone was looked at outside VS Code with the Hong Kong models; run by script on the night of 2026-12-04 by EDGEweb's session, inside VS Code with real mouse events: all 17 steps as expected. Left for the owner (MP3): the 17 steps by hand, no game needed; above all step 3, whether the look is close enough to the game's map, which a script cannot judge, and picking several files at once in the Load model dialog"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's hand tests of 0.2.0: the editor, Add to Project in the editor, and the baked map in the game",
-    "REDnode: the walkable-city spikes (road fill F1's second build awaits its look), a separate line of work from the editor"
+    "The owner's hand tests of 0.2.0: the editor and Add to Project in the editor (MP3), and the baked map in the game after the deploy (MP4)",
+    "REDnode: the walkable-city spikes (road fill F1's second build awaits its look, MP5), a separate line of work from the editor"
    ],
    "ownerActions": [
     {
@@ -6116,6 +6116,21 @@ window.EDGE_STATUS = {
      "what": "Check that the organisation secrets VSCE_PAT, OVSX_PAT and NEXUS_KEY reach the EDGEmap repo (needed only at a first release)",
      "since": "2026-12-02",
      "done": "2026-12-04"
+    },
+    {
+     "ref": "MP3",
+     "what": "Run EDGEmap's two editor tests in one sitting, in VS Code, no game needed: The map editor, markers, districts and gangs (17 steps) and Add to Project in the editor (9 steps). Both ran by script as expected; yours is the run by hand, and step 3 of the first: is the look close enough to the game's map? (EDGEmap docs/testing.md)",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "MP4",
+     "what": "Say yes to deploying the Hong Kong test project (Projects\\HongKongEDGEmap\\packed) through EDGEdeck with the game closed, above hong-kong-map-17 and with maps-test-2 off; then run The baked map in the game (14 steps). It is the first run of any of it in the game",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "MP5",
+     "what": "Look at the second road build in the game (hong-kong-roads-5, deployed since 2026-12-04): REDnode's test Maps: road fill F1, 6 steps, from Salisbury Road. Do the pieces now line up along each street? (REDnode docs/maps.md, \"F1 test\")",
+     "since": "2026-12-05"
     }
    ],
    "risks": [
