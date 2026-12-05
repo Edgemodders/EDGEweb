@@ -6276,7 +6276,7 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md. The packed test project deployed through EDGEdeck with Maps test off and the Hong Kong map left on under it: MAPS in the hub, HONG KONG's screen with its markers, districts and gang rows, travel in and back. All 14 steps are left, and nothing of it has run in the game. Not deployed: it waits first for the owner's yes to the deploy, then the 14 steps (both MP4). If icons are given in the editor's test, the project is packed again before this one",
+     "note": "docs/testing.md. The packed test project deployed through EDGEdeck with Maps test off and the Hong Kong map left on under it: MAPS in the hub, HONG KONG's screen with its markers, districts and gang rows, travel in and back. All 14 steps are left, and nothing of it has run in the game. Deployed on 2026-12-05 at the owner's yes (EDGEdeck mod hongkong, above hong-kong-map-17, maps-test-2 off); the 14 steps wait for the owner (MP4). If icons are given in the editor's test, the project is packed again before this one",
      "waits": "owner",
      "ref": "MP4"
     },
@@ -6315,7 +6315,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP4",
-     "what": "Say yes to deploying the Hong Kong test project (Projects\\HongKongEDGEmap\\packed) through EDGEdeck with the game closed, above hong-kong-map-17 and with maps-test-2 off; then run The baked map in the game (14 steps). It is the first run of any of it in the game",
+     "what": "Run The baked map in the game (14 steps, EDGEmap docs/testing.md). The Hong Kong test project is deployed since 2026-12-05, at your yes. It is the first run of any of it in the game",
      "since": "2026-12-05"
     },
     {
