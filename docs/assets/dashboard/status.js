@@ -5393,7 +5393,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "C3",
-      "title": "Chooms!: people, corporations and gangs post by themselves through REDagent, and gangs remember fights with V (content reviewed by the owner and code built 2026-11-25, Chooms! 0.2.0; Johnny Silverhand added 2026-11-29: comments only V sees, from the relic point, his cards reviewed by the owner; 180 offline checks; the owner's test in the game next)",
+      "title": "Chooms!: people, corporations and gangs post by themselves through REDagent, and gangs remember fights with V (content reviewed by the owner and code built 2026-11-25, Chooms! 0.2.0; Johnny Silverhand added 2026-11-29: comments only V sees, from the relic point, his cards reviewed by the owner; the gangs' and corporations' logos read from the player's game added 2026-12-02; 185 offline checks; the owner's test in the game next)",
       "status": "built, tests pending"
      },
      {
@@ -5534,7 +5534,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "MB6",
-     "what": "Run the C3 test in the game: Chooms! posts by themselves (docs/design.md, C3 test; 12 steps; step 12, fights, can go with REDnode's fight events test; about 20 minutes; it spends from your Anthropic key, up to the $2 cap)",
+     "what": "Run the C3 test in the game: Chooms! posts by themselves (docs/design.md, C3 test; 19 steps, written out on the C3 phase page; step 12, fights, can go with REDnode's fight events test; about 30 minutes; it spends from your Anthropic key, up to the $2 cap)",
      "since": "2026-11-25"
     },
     {
@@ -5554,7 +5554,7 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "checkedBy": "EDGEmobile session, 2026-12-02 (gang and corporation logos from the player's game, 185 offline checks; the C3 test is next)"
+   "checkedBy": "EDGEmobile session, 2026-12-04 (the C3 phase page written; MB6 says 19 steps; the C3 test is next)"
   },
   {
    "name": "EDGEmods",
