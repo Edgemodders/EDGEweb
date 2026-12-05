@@ -6048,7 +6048,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-04 (E3 Add to Project built in 0.2.0 with the script half of E4; three hand tests not run; nothing of it in the game yet)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-05 (E3 Add to Project built in 0.2.0 with the script half of E4; the two editor tests ran by script as expected, the owner's three hand tests not run; nothing of it in the game yet)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -6099,7 +6099,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md. F5, open Projects\\HongKongEDGEmap, give icons, press Add to Project, look at what it wrote. The same bake was run from a command line on that map (9 meshes, 935,390 triangles, 49 s; mesh boxes match the Hong Kong meshes proven in game; scripts compile with redscript-cli and the game's compiler). The page drawing the icon sheet is unverified"
+     "note": "docs/testing.md. F5, open Projects\\HongKongEDGEmap, give icons, press Add to Project, look at what it wrote. The same bake was run from a command line on that map (9 meshes, 935,390 triangles, 49 s; mesh boxes match the Hong Kong meshes proven in game; scripts compile with redscript-cli and the game's compiler). Run by script on the night of 2026-12-04 by EDGEweb's session, in VS Code on a scratch project: all 9 steps as expected, 44 s, the icon sheet drawn right. Waits for the owner's run"
     },
     {
      "name": "The baked map in the game (E3, 0.2.0)",
@@ -6113,7 +6113,7 @@ window.EDGE_STATUS = {
      "steps": 17,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md. F5 in the EDGEmap repo, then the EDGEmap icon: the editor, loading the Hong Kong GLB files, markers, the filter, districts, gangs, save and reopen. The page alone was looked at outside VS Code with the Hong Kong models; the extension inside VS Code is unverified until this test"
+     "note": "docs/testing.md. F5 in the EDGEmap repo, then the EDGEmap icon: the editor, loading the Hong Kong GLB files, markers, the filter, districts, gangs, save and reopen. The page alone was looked at outside VS Code with the Hong Kong models; run by script on the night of 2026-12-04 by EDGEweb's session, inside VS Code with real mouse events: all 17 steps as expected. Waits for the owner's run; whether the look is close enough to the game's map (step 3) is the owner's call"
     }
    ],
    "ownerSpotTests": [],
