@@ -4900,6 +4900,8 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "not run",
      "ranBy": "owner (needs a Blender MCP server, Blender Lab's recommended, installed by the owner, and Claude Code)",
+     "waits": "owner",
+     "ref": "EF7",
      "note": "Part A offline by Claude passed 2026-11-30 (24 checks: a stand-in assistant in Blender's window on a crate: the right Blender file, a handle on each side, a badge left floating (checked), a body too fine (refused in plain words, a fix found by this check), twice as big and much heavier (checked), a part without UVs (refused); fab_edit 'last' through the MCP server; F3c's check 53 of 53 with it). Latest build 7e67fde (dist/edgefab-0.2.1-7e67fde.vsix). Part B not run: the owner's (EF7), since it needs a Blender MCP server the owner installs; it holds up F3 and the next release"
     },
     {
@@ -4907,6 +4909,8 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 5), owner (step 6)",
+     "waits": "owner",
+     "ref": "EF5",
      "note": "Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Steps 3 and 4 again and F3d's save warning ran by script 2026-11-30 on 2336986, as expected; two small findings fixed 2026-12-01 (266349b, dist/edgefab-0.2.1-266349b.vsix): a box on the floor beside the prop is named by its side, not base_2, and the simplify note names the part with separators (new offline check names-check.mjs passed), both seen fixed in VS Code by script 2026-12-01 on 266349b. Step 6 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
@@ -4914,6 +4918,8 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
+     "waits": "owner",
+     "ref": "EF5",
      "note": "Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail, seen as expected by script the same night on 9bd95a9; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
@@ -4921,6 +4927,8 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
+     "waits": "owner",
+     "ref": "EF5",
      "note": "Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
