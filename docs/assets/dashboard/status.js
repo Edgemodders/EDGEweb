@@ -5514,7 +5514,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "REDnode #67: EDGEphone's screen drawn onto the phone prop's screen face during V's phone clip, so it looks part of the phone; an investigation first (the game's world UI, a material's dynamic texture, or a quad projected in the overlay). Filed 2026-12-02, for the launch",
+     "what": "REDnode #67: EDGEphone's screen drawn onto the phone prop's screen face during V's phone clip, so it looks part of the phone; an investigation first (the game's world UI, a material's dynamic texture, or a quad projected in the overlay). Filed 2026-12-02, for the launch. The owner, 2026-12-04: the overlay route (C) is enough for the first release",
      "ref": "https://github.com/Edgemodders/REDnode/issues/67"
     }
    ],
@@ -5531,7 +5531,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB2",
-     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 63 of 91 in (2026-12-02): every person's portrait and body; Judy, Panam, Jackie and Rogue complete; the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places and Johnny's optional portrait",
+     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 64 of 91 in (2026-12-02): every person's portrait and body, and Johnny's portrait; Judy, Panam, Jackie and Rogue complete; the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places",
      "since": "2026-11-21"
     }
    ],
@@ -5541,7 +5541,7 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "checkedBy": "EDGEmobile session, 2026-12-04 (the C3 phase page written; MB6 says 19 steps; the C3 test is next)"
+   "checkedBy": "EDGEmobile session, 2026-12-04 (the C3 phase page written; MB6 says 19 steps; route C enough for #67 in the first release; the C3 test is next)"
   },
   {
    "name": "EDGEmods",
