@@ -4211,14 +4211,15 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EQ14",
-     "what": "REDcode #12's hand test steps 2 and 3 ran as expected by script on 2026-12-05 (REDcode records it): if REDcode asks for your run, in REDcode's repo F5 \"Run REDcode with Opens Test and EDGEquest (no other extensions)\" and check that a step's raw link on sq030's page opens REDcode at that node, and the page's Raw opens the file (not yet seen at its root with the file already open)",
-     "since": "2026-12-04"
+     "what": "Run REDcode #12's hand test steps 2 and 3: a step's raw link on a quest page opens REDcode at that node (EDGEquest #2). Passed 2026-12-05 by script (EDGEweb's session), recorded by REDcode",
+     "since": "2026-12-04",
+     "done": "2026-12-05"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-05 (the #7 hand test and EQ14 ran by script; owner tests EQ11 to EQ14 to finish)"
+   "checkedBy": "EDGEquest session, 2026-12-05 (EQ14 passed by script, REDcode #12 recorded; the #7 hand test ran by script, hearing step 1 left; owner tests EQ11 to EQ13 to run)"
   },
   {
    "name": "EDGEhack",

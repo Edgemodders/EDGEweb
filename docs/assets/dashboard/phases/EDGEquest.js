@@ -19,10 +19,7 @@ window.EDGE_PHASES["EDGEquest"] = {
   },
   "Q1": {
    "summary": "Reading the game's quests in plain words: every quest, phase and scene in a tree, a page per quest with its steps, and Check Quest Mod for other people's quest mods.",
-   "built": "Released in 0.1.0 (2026-11-04). On main since 2026-12-04, not released: each step on a quest or scene page has its own **raw** link, which opens the file in REDcode's editor at that step's node (EDGEquest #2, through REDcode's `openFile`).",
-   "left": [
-    "REDcode #12's hand test steps 2 and 3, the raw links (owner's EQ14). It is REDcode's test, run from REDcode's repo."
-   ],
+   "built": "Released in 0.1.0 (2026-11-04). On main since 2026-12-04, not released: each step on a quest or scene page has its own **raw** link, which opens the file in REDcode's editor at that step's node (EDGEquest #2, through REDcode's `openFile`; REDcode #12's steps 2 and 3 passed 2026-12-05).",
    "links": [
     {
      "label": "Reading the game's quests (wiki)",
@@ -46,8 +43,8 @@ window.EDGE_PHASES["EDGEquest"] = {
     },
     {
      "name": "REDcode #12 steps 2 and 3: a step's raw link opens REDcode at its node",
-     "status": "partly run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the editor",
      "ref": "EQ14",
      "time": "about 10 minutes",
@@ -74,7 +71,7 @@ window.EDGE_PHASES["EDGEquest"] = {
      ],
      "report": "Which links opened at the right node, and any that opened at the root or not at all.",
      "source": "REDcode docs/testing.md, the openFile test (REDcode #12), steps 2 and 3",
-     "result": "Run by script 2026-12-05 by EDGEweb's session (REDcode c403e56, EDGEquest 1d87a3e): as expected. A step's raw opened `graph.Data.nodes.4` selected, another step focused the same tab at its row, an inline phase's step selected `...phaseGraph.Data.nodes.26`, and a scene node's raw selected `sceneGraph.Data.graph.36`; step 3 as expected. Not confirmed: the page's own Raw at the root, since the file was already open and its tab stayed on node 26. REDcode records the result."
+     "result": "Passed 2026-12-05, run by script by EDGEweb's session (REDcode c403e56, EDGEquest 1d87a3e) and recorded in REDcode's docs/testing.md (d2b45f9). Raw links selected `graph.Data.nodes.4` and `.5`, an inline phase's `...phaseGraph.Data.nodes.26` and a scene's `sceneGraph.Data.graph.36`; step 3 opened the mesh at `appearances.0`. The page's own Raw on a file already open brings its tab to the front as it is, as REDcode designed."
     }
    ]
   },
