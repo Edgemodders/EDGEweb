@@ -3871,7 +3871,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 12,
+   "ownerSeq": 14,
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
    "stage": "released",
@@ -4016,6 +4016,13 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": "owner",
      "note": "Planned 2026-12-04, after the #7 hand test"
+    },
+    {
+     "name": "In-game test 10: voiced lines (EDGEwave's V2 step 17)",
+     "steps": null,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Planned 2026-12-04: needs EDGEwave from main with Wwise 2023.1.14"
     }
    ],
    "ownerSpotTests": [
@@ -4039,7 +4046,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "EDGEwave",
-     "what": "A release with the .wem step (built on EDGEwave's main, de9f28c), so voiced lines play in the game; EDGEquest's voice-over map writer waits on the owner (EQ10)",
+     "what": "A release with the .wem step (on EDGEwave's main), so voiced lines play for modders; EDGEquest's voice-over map writer is built (776324f), test 10 / EDGEwave's V2 step 17 to run in the game",
      "ref": "EDGEwave #5, #7"
     },
     {
@@ -4104,7 +4111,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ6",
      "what": "Say \"Go ahead with #2\": Raw on a step opens the game file at that node, through REDcode's openFile",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-12-04"
     },
     {
      "ref": "EQ7",
@@ -4127,7 +4135,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ10",
      "what": "Say \"Build the vomap writer\" in EDGEquest's session: voiced lines from EDGEwave's .wem files; EDGEwave's hand test V2 step 17 waits on it",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-12-04"
     },
     {
      "ref": "EQ11",
@@ -4138,12 +4147,22 @@ window.EDGE_STATUS = {
      "ref": "EQ12",
      "what": "Run in-game test 9: a sound step on a thing in the world (on: its NodeRef, found with RedHotTools near V's door)",
      "since": "2026-12-04"
+    },
+    {
+     "ref": "EQ13",
+     "what": "Run in-game test 10 (docs/testing.md): voice a line with EDGEwave from main and Wwise 2023.1.14, make, pack, install, hear V speak it; it is also EDGEwave's V2 step 17",
+     "since": "2026-12-04"
+    },
+    {
+     "ref": "EQ14",
+     "what": "Run REDcode #12's hand test steps 2 and 3: a step's raw link on a quest page opens REDcode at that node (EDGEquest #2, built 2026-12-04)",
+     "since": "2026-12-04"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-04 (#5, #7 items 1, 2, 4, 5 and #9 done; EDGEdeck #18 filed; test 8 passed; the #7 hand test and test 9 to run)"
+   "checkedBy": "EDGEquest session, 2026-12-04 (#2 and the voice-over map writer built, EQ6 and EQ10 done; #5, #7 and #9 done earlier today; owner tests EQ11 to EQ14 to run)"
   },
   {
    "name": "EDGEhack",
@@ -4651,19 +4670,26 @@ window.EDGE_STATUS = {
      },
      {
       "id": "S5",
-      "title": "MCP tools for assistants (save_search read only, swaps asking first) and Clear old autosaves into a loadout; agreed with the owner 2026-12-04",
-      "status": "in progress"
+      "title": "MCP tools for assistants (save_search, save_loadouts, save_old read only; save_move, save_swap, save_clear_old, save_undo asking first) and Clear Old Saves (the newest of each playthrough stay, the rest to an Old saves loadout); agreed with the owner 2026-12-04, built in REDsave 0.2.0 the same day",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.2.0",
     "needs": [
-     "S5 built and its hand test passed",
+     "S5's hand test",
      "Issues #1 (short Nexus changelog) and #2 (the wiki at each release)"
     ]
    },
    "handTests": [
+    {
+     "name": "S5 Assistants and old saves",
+     "steps": 14,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "REDsave 0.2.0 on the test copy, in VS Code and Claude Code; docs/testing.md. Before it: 50 unit tests and 29 end-to-end MCP checks passed"
+    },
     {
      "name": "S1 Find, S2b Swap, S3b Titles",
      "steps": null,
@@ -4693,7 +4719,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (RS1 and RS2 done; S5 agreed and started)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (S5 built in 0.2.0, hand test not run)"
   },
   {
    "name": "EDGEfab",
