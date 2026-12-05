@@ -4589,7 +4589,7 @@ window.EDGE_STATUS = {
    "commitsSinceTag": 4,
    "sessions": [],
    "plan": {
-    "name": "Phases S0 to S4",
+    "name": "Phases S0 to S5",
     "source": "docs/design.md, docs/index.md",
     "phases": [
      {
@@ -4616,13 +4616,19 @@ window.EDGE_STATUS = {
       "id": "S4",
       "title": "First release",
       "status": "done"
+     },
+     {
+      "id": "S5",
+      "title": "MCP tools for assistants (save_search read only, swaps asking first) and Clear old autosaves into a loadout; agreed with the owner 2026-12-04",
+      "status": "in progress"
      }
     ]
    },
    "nextRelease": {
     "version": null,
     "needs": [
-     "No next phase agreed"
+     "S5 built and its hand test passed",
+     "Issues #1 (short Nexus changelog) and #2 (the wiki at each release)"
     ]
    },
    "handTests": [
@@ -4640,18 +4646,22 @@ window.EDGE_STATUS = {
     {
      "ref": "RS1",
      "what": "Upload the GitHub social preview, and set the Nexus tags by hand",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04",
+     "outcome": "Done by the owner: the social preview uploaded and the Nexus tags set"
     },
     {
      "ref": "RS2",
      "what": "Pick a next phase from the design's Later list, or leave it idle",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04",
+     "outcome": "Chose S5: MCP tools for assistants and Clear old autosaves"
     }
    ],
    "risks": [
-    "Plan complete and idle since 2026-11-08",
     "Saves cannot be made again: sessions never write to the real save folder"
-   ]
+   ],
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (RS1 and RS2 done; S5 agreed and started)"
   },
   {
    "name": "EDGEfab",
