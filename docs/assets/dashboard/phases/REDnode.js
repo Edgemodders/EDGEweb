@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDnode"] = {
- "checkedBy": "REDnode session (Claude), 2026-12-04",
+ "checkedBy": "REDnode session (Claude), 2026-12-05",
  "phases": {
   "#57": {
    "summary": "Tests run by an assistant, for REDcode: Claude loads a save, and, during a test session the player allows in the game, runs REDnode's tools that change the game without asking before each call. Step 1 (saves and loading) is done; step 2 (test sessions) is built; step 3 (input to the game) is proposed.",
@@ -422,6 +422,94 @@ window.EDGE_PHASES["REDnode"] = {
      "report": "Which routes said HELD, and what you saw. Claude reads `rednode-mods.log`.",
      "result": "Not run in the game. A stand-in check passed (2026-12-04, by Claude: 8 checks).",
      "source": "REDnode docs/world.md, \"A move that holds: test\""
+    }
+   ]
+  },
+  "#67": {
+   "summary": "EDGEphone's page drawn on the screen of the phone in V's hand. The owner agreed the research plan on 2026-12-04 and chose route C for EDGEphone's first release: the overlay draws the page warped onto the phone, so V's thumb cannot cover it and the game does not light it.",
+   "built": "R67-1 in REDnode 0.87.0 on 2026-12-05, not deployed: `world.surface` (experimental) draws a mod's window on a rectangle that follows an entity each frame, and the **Surface spike** app follows the item in V's hand (the phone clip puts `Items.crowd_cellphone` in `AttachmentSlots.WeaponRight`), a suitcase, or V.",
+   "left": [
+    "Claude deploys REDnode 0.87.0 and copies the Surface spike in (with the game closed, after asking).",
+    "The owner's in-game test, 9 steps.",
+    "Then the API EDGEphone uses, from what the spike finds; R67-0 and R67-2 (routes A and B) are for a later release."
+   ],
+   "requests": [
+    67
+   ],
+   "notes": "Picture only: input stays with the window where it is on the screen. Unverified until the test: whether a held item's place updates every frame, and whether first person draws hands with a field of view of its own (the spike has a slider for it).",
+   "links": [
+    {
+     "label": "R67-1 (docs/overlay.md)",
+     "url": "https://edgemodders.github.io/REDnode/overlay.html#r67-1-built-rednode-0870"
+    }
+   ],
+   "updated": "2026-12-05",
+   "tests": [
+    {
+     "name": "A window on a surface (#67, R67-1), REDnode 0.87.0",
+     "where": "in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "A test page drawn on a suitcase, then on the gun in V's hand, with sliders to fit it and a field of view of its own to try.",
+     "needs": [
+      "REDnode 0.87.0 in the game (Claude deploys it)",
+      "The Surface spike in the game's apps folder (Claude copies it)",
+      "A save outdoors, and a weapon V can draw"
+     ],
+     "before": "In F10, switch on **Surface spike (R67-1)**. It asks for no permission.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Set **Follow** to **A suitcase in front of V**, press **Start**, close F10",
+       "expect": "The EDGEphone test page stands on a suitcase 1.5 m away, its clock ticking; walk round it"
+      },
+      {
+       "n": "2",
+       "do": "Walk close and far, look up and down",
+       "expect": "It keeps its place and shape. Note shaking or lag when turning quickly"
+      },
+      {
+       "n": "3",
+       "do": "Set **Follow** to **V's right hand**, draw a pistol",
+       "expect": "The page follows the pistol. Note whether it keeps up when V walks, aims and reloads"
+      },
+      {
+       "n": "4",
+       "do": "Move the sliders until the page sits on the slide",
+       "expect": "Note the values (the log's \"the face\" line). Does it fit at the screen's edges as well as the middle?"
+      },
+      {
+       "n": "5",
+       "do": "If the corners drift, try **Its own field of view** at 50, 60, 70 and 80",
+       "expect": "Which value keeps it on the gun (0 is the camera's)"
+      },
+      {
+       "n": "6",
+       "do": "Holster the weapon, then draw it again",
+       "expect": "The page goes, then comes back"
+      },
+      {
+       "n": "7",
+       "do": "If REDcode's phone clip can play on V: Start with V's right hand during it",
+       "expect": "Whether the phone is followed from when it appears, and the values that fit its screen"
+      },
+      {
+       "n": "8",
+       "do": "Switch on **Also draw the window flat**, then **Stop**",
+       "expect": "The page shows at the side too; after Stop only there"
+      },
+      {
+       "n": "9",
+       "do": "Turn off the spike in the launcher",
+       "expect": "The page is gone from the world"
+      }
+     ],
+     "after": "Nothing to put back.",
+     "report": "Which steps passed, the slider values, and what you saw. Claude reads the plugin's Surfaces lines.",
+     "result": "Not run in the game. Unit tests (19), the shader compiled offline, and a mock game check (9) passed on 2026-12-05.",
+     "source": "REDnode docs/overlay.md, \"R67-1: test\""
     }
    ]
   }

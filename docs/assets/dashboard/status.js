@@ -1030,19 +1030,27 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#67",
-      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): research plan agreed by the owner on 2026-12-04, route C (the overlay draws it) enough for EDGEphone's first release; R67-1, a spike of route C, is next",
-      "status": "planned"
+      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): plan agreed 2026-12-04, route C first; R67-1 built in REDnode 0.87.0 on 2026-12-05 (world.surface, experimental, and the Surface spike), its in-game test not run",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-    "version": "0.86.0",
+    "version": "0.87.0",
     "needs": [
      "The in-game test of Edit in a title bar (REDnode 0.85.0, Mod Editor 0.3.1)",
-     "The in-game test of test sessions (#57 step 2, REDnode 0.86.0)"
+     "The in-game test of test sessions (#57 step 2, REDnode 0.86.0)",
+     "The in-game test of a window on a surface (#67 R67-1, REDnode 0.87.0): world.surface is in the package and plugin"
     ]
    },
    "handTests": [
+    {
+     "name": "A window on a surface (#67, R67-1), REDnode 0.87.0",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/overlay.md, \"R67-1: test\". Unit tests (19), the shader compiled offline and a mock game check (9) passed. Not deployed yet"
+    },
     {
      "name": "A move that holds (#50), Scene spike 0.2.0",
      "steps": 8,
@@ -2592,7 +2600,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (0.23.0 prepared with #28's fix; its release waits for the owner's go)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (0.23.0 prepared, its release waits for the owner's go; window-check stops cleanly without UI Automation, 43da9d9)"
   },
   {
    "name": "EDGEdeck",
@@ -4729,7 +4737,7 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "not run",
      "ranBy": "owner",
-     "note": "REDsave 0.2.0 on the test copy, in VS Code and Claude Code; docs/testing.md. Before it: 50 unit tests and 29 end-to-end MCP checks passed"
+     "note": "Not run by the owner. EDGEweb's script run (2026-12-04, scratch profile, a copy of the test folders, a script MCP client in place of Claude Code): steps 0 to 11 as expected, 13 not run; it found the server's UTC dates, fixed in be00279 (the .vsix rebuilt as 0.2.0)"
     },
     {
      "name": "S1 Find, S2b Swap, S3b Titles",
@@ -4760,7 +4768,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (S5 built in 0.2.0, hand test not run; #1 and #2 done and closed)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)"
   },
   {
    "name": "EDGEfab",
