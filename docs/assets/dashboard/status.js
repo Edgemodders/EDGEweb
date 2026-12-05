@@ -3647,7 +3647,7 @@ window.EDGE_STATUS = {
      "steps": 12,
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-11-27 (owner's ask): the Reshape test's other faults (window size, following V's clothes every 4 s, the larger picture in the window, the see-through lower part), Back taking a made change off V, and a progress bar while it works (owner's ask). 2026-11-28: the list follows V's clothes again after the window is closed and shown with F11, and a Refresh the list button (owner's finding, steps 10 and 11); built into the app"
+     "note": "Built 2026-11-27 (owner's ask): the Reshape test's other faults (window size, following V's clothes every 4 s, the larger picture in the window, the see-through lower part), Back taking a made change off V, and a progress bar while it works (owner's ask). 2026-11-28: the list follows V's clothes again after the window is closed and shown with F11, and a Refresh the list button (owner's finding, steps 10 and 11); built into the app The owner's, in the game, all 12 steps (EM8). Holds up Wardrobe Designer 0.1.0. No script can run it (the game's inventory, GPT Image and Tripo)."
     },
     {
      "name": "Wardrobe Designer: the Clothing dropdown (in game)",
@@ -3773,7 +3773,7 @@ window.EDGE_STATUS = {
      "steps": 12,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Steps 1 to 8 run 2026-11-16; 9 to 12 open; its faults fixed 2026-11-27 (test Wardrobe Designer: window fixes); reruns after it"
+     "note": "Steps 1 to 8 run 2026-11-16; 9 to 12 open; its faults fixed 2026-11-27 (test Wardrobe Designer: window fixes); reruns after it The owner's, in the game: steps 9, 10 and 12 left, in the same sitting as EM8, whose step 7 covers step 11 (EM2). Holds up Wardrobe Designer 0.1.0. No script can run it."
     },
     {
      "name": "Reshape with the game's materials (in game)",
@@ -3794,7 +3794,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "not run",
      "ranBy": null,
-     "note": "Gate for Wardrobe Designer's first release"
+     "note": "Gate for Wardrobe Designer's first release Waits on EM8 and EM2 passing first: it is run on Wardrobe Designer 0.1.0's zip, built after those fixes pass, in the game by the owner. No owner item until then. Holds up Wardrobe Designer 0.1.0's release."
     },
     {
      "name": "Install of 0.3.4 from the Marketplace, and Connect an assistant",
@@ -3869,7 +3869,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-05 (#21's test passed by script, step 2 rerun on 5d5b431; every test for 0.4.0 has passed; the release waits on the owner's Nexus account fix and go)"
+   "checkedBy": "EDGEmat session, 2026-12-05 (each unpassed hand test names its owner item, EM8 and EM2, or what it waits on; every test for 0.4.0 has passed)"
   },
   {
    "name": "EDGEquest",
@@ -4004,21 +4004,21 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Not built yet"
+     "note": "Not built yet; holds up no release, phase or wiki claim (an experiment for Q8 Happenings, after X2). EDGEquest's session builds it only on the owner's go, and after X2 the owner's direction moved to a Trauma Team look on MaxTac's Surveyor, so no owner item"
     },
     {
      "name": "#7 hand test: take play buttons, tags in the line, a sound's on box, the picker's note",
      "steps": 5,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1"
+     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1. Hearing is the owner's: no script can tell a female take from a male one (EQ11)"
     },
     {
      "name": "In-game test 9: a sound on a thing in the world (on:)",
      "steps": null,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Planned 2026-12-04, after the #7 hand test"
+     "note": "Planned 2026-12-04: in the game, a sound step on a thing found with RedHotTools near V's door, heard from that thing; the owner's (EQ12)"
     },
     {
      "name": "In-game test 10: voiced lines (EDGEwave's V2 step 17)",
@@ -4167,7 +4167,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-05 (in-game test 10 passed, EQ13; the Storyboard's Open Voice Lines button; owner tests EQ11 and EQ12 to run)"
+   "checkedBy": "EDGEquest session, 2026-12-05 (unpassed hand tests matched to owner items: #7 EQ11, test 9 EQ12, X1 holds up nothing; in-game test 10 passed, EQ13)"
   },
   {
    "name": "EDGEhack",
@@ -4826,28 +4826,28 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "not run",
      "ranBy": "owner (needs a Blender MCP server, Blender Lab's recommended, installed by the owner, and Claude Code)",
-     "note": "Part A offline by Claude passed 2026-11-30 (24 checks: a stand-in assistant in Blender's window on a crate: the right Blender file, a handle on each side, a badge left floating (checked), a body too fine (refused in plain words, a fix found by this check), twice as big and much heavier (checked), a part without UVs (refused); fab_edit 'last' through the MCP server; F3c's check 53 of 53 with it). Build 2336986 (dist/edgefab-0.2.1-2336986.vsix). Part B not run"
+     "note": "Part A offline by Claude passed 2026-11-30 (24 checks: a stand-in assistant in Blender's window on a crate: the right Blender file, a handle on each side, a badge left floating (checked), a body too fine (refused in plain words, a fix found by this check), twice as big and much heavier (checked), a part without UVs (refused); fab_edit 'last' through the MCP server; F3c's check 53 of 53 with it). Latest build 7e67fde (dist/edgefab-0.2.1-7e67fde.vsix). Part B not run: the owner's (EF7), since it needs a Blender MCP server the owner installs; it holds up F3 and the next release"
     },
     {
      "name": "F3c Edit in Blender (a Desk prop opened in Blender by hand, each save back on the Desk, Undo Blender Edits)",
      "steps": 6,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 5), owner (step 6)",
-     "note": "Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Steps 3 and 4 again and F3d's save warning ran by script 2026-11-30 on 2336986, as expected; two small findings fixed 2026-12-01 (266349b, dist/edgefab-0.2.1-266349b.vsix): a box on the floor beside the prop is named by its side, not base_2, and the simplify note names the part with separators (new offline check names-check.mjs passed), both seen fixed in VS Code by script 2026-12-01 on 266349b. Step 6 (in the game) not run"
+     "note": "Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Steps 3 and 4 again and F3d's save warning ran by script 2026-11-30 on 2336986, as expected; two small findings fixed 2026-12-01 (266349b, dist/edgefab-0.2.1-266349b.vsix): a box on the floor beside the prop is named by its side, not base_2, and the simplify note names the part with separators (new offline check names-check.mjs passed), both seen fixed in VS Code by script 2026-12-01 on 266349b. Step 6 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
      "name": "F3b Fix Mesh (Fix Mesh and Undo Fix Mesh on a Desk prop, Blender in the background)",
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
-     "note": "Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail, seen as expected by script the same night on 9bd95a9; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run"
+     "note": "Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail, seen as expected by script the same night on 9bd95a9; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
      "name": "F3a Blender files onto the Desk (.blend, FBX, OBJ through Blender in the background)",
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
-     "note": "Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run"
+     "note": "Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
      "name": "Keys in REDcode's Keys (EDGEfab #10): moved, asked, read over MCP, changed, cleared, Don't Allow",
