@@ -5567,7 +5567,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 11,
+   "ownerSeq": 12,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -5726,7 +5726,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Listed as still to do"
+     "note": "Waits on R5: the shared build workflow on GitHub (proposed, not built) makes the mod to load. Not in docs/testing.md yet, so no owner item"
     },
     {
      "name": "Sign in with GitHub, Google and email on the Auth0 development tenant (R3c)",
@@ -5740,28 +5740,28 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Waits for the deploy (R3h)"
+     "note": "Waits for the deploy (R3h): the owner's part is MD4, then the server session installs. Runs on the server (docs/deploy.md, step 4, \"Also check\")"
     },
     {
      "name": "Merge checks ask the server's blocklist (POST /api/v1/blocklist/check) before merging",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Connected 2026-11-22: runs once the repository has EDGEMODS_SITE and EDGEMODS_CHECKS_SECRET (docs/deploy.md, step 7)"
+     "note": "Connected 2026-11-22: runs once the repository has EDGEMODS_SITE and EDGEMODS_CHECKS_SECRET (docs/deploy.md, step 7), which waits for the deploy (R3h; the owner's part is MD4)"
     },
     {
      "name": "Downloads on this PC: sign in, download the test mod, counted once a day, Downloaded mods (R3d)",
      "steps": "docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
-     "note": "Step 1 (signed out) as expected by EDGEweb's script on 2026-12-04 at 9a95e33; steps 2 to 5 need a real sign-in"
+     "note": "Step 1 (signed out) as expected by EDGEweb's script on 2026-12-04 at 9a95e33; steps 2 to 5 need a real sign-in, the owner's (MD12; docs/testing.md, test 1)"
     },
     {
      "name": "Admin on this PC: spot review, hide and show a mod, close a report, block and unblock a repository, the log (R3e)",
      "steps": "docs/testing.md, test 2",
      "status": "not run",
      "ranBy": null,
-     "note": "Written 2026-12-04 for the phase pages; automated tests pass. Needs a Google or email sign-in (a GitHub sign-in's email is not verified)"
+     "note": "Written 2026-12-04 for the phase pages; automated tests pass. Needs a Google or email sign-in (a GitHub sign-in's email is not verified). The owner's, after test 1 (MD12; docs/testing.md, test 2)"
     },
     {
      "name": "Sign in from VS Code with GitHub, Google and email; the status bar shows the username (R4a)",
@@ -5782,28 +5782,28 @@ window.EDGE_STATUS = {
      "steps": "docs/design.md, after R4d's first part (\"Scripted run\", 2026-11-25, 2026-11-27 and 2026-11-28)",
      "status": "partly run",
      "ranBy": "script",
-     "note": "Scripted runs by EDGEweb's session with its own MCP client: 2026-11-25 (six checks) and 2026-11-27 at e07c678 (the six again with four tools, mods_install's annotations, a rednode search, mods_install refusing an unknown mod and sending the test mod's link, the editor asking to sign in) and 2026-11-28 at d7ff00a (the link handed to a scratch window with --open-url: with EDGEdeck it asks to sign in; without EDGEdeck it offers Get EDGEdeck or Download the files first, as meant) and 2026-11-29 at e537f2a (both buttons pressed: Get EDGEdeck opens the Extensions view on EDGEdeck and installs nothing; Download the files asks to sign in and writes nothing) and 2026-11-30 at 58c11b6 in stable VS Code 1.148 (MCP: List Servers shows EDGEmods running; its four tools read from dist/mcp.js, not from VS Code's list, which needs a Copilot sign-in). Not seen: a real assistant's run, anything after the sign-in"
+     "note": "Scripted runs by EDGEweb's session with its own MCP client: 2026-11-25 (six checks) and 2026-11-27 at e07c678 (the six again with four tools, mods_install's annotations, a rednode search, mods_install refusing an unknown mod and sending the test mod's link, the editor asking to sign in) and 2026-11-28 at d7ff00a (the link handed to a scratch window with --open-url: with EDGEdeck it asks to sign in; without EDGEdeck it offers Get EDGEdeck or Download the files first, as meant) and 2026-11-29 at e537f2a (both buttons pressed: Get EDGEdeck opens the Extensions view on EDGEdeck and installs nothing; Download the files asks to sign in and writes nothing) and 2026-11-30 at 58c11b6 in stable VS Code 1.148 (MCP: List Servers shows EDGEmods running; its four tools read from dist/mcp.js, not from VS Code's list, which needs a Copilot sign-in). Not seen: a real assistant's run, anything after the sign-in. That is docs/testing.md, test 4, the owner's (MD7)"
     },
     {
      "name": "In Claude Code: find the test mod, its plan, and hand its install to VS Code with mods_install (R4d)",
      "steps": "docs/testing.md, test 4",
      "status": "not run",
      "ranBy": null,
-     "note": "Written 2026-12-04: the owner's test with a real assistant, which the scripted runs could not be"
+     "note": "Written 2026-12-04: the owner's test with a real assistant, which the scripted runs could not be (MD7; docs/testing.md, test 4)"
     },
     {
      "name": "Install the test mod through EDGEdeck from the website's Mod manager button, deploy it and see it in the game; install it again (already there); ask Claude Code to install it with mods_install (R4c)",
      "steps": "docs/testing.md, test 3",
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-11-26 against EDGEdeck 0.34; tested against a stand-in site and a stand-in EDGEdeck"
+     "note": "Built 2026-11-26 against EDGEdeck 0.34; tested against a stand-in site and a stand-in EDGEdeck. The owner's (MD7; docs/testing.md, test 3)"
     },
     {
      "name": "First install on the server from docs/deploy.md: setup-edgemods.sh, add-domain.sh, setup-litestream.sh, the index rebuild workflow, the merge checks connected (R3h)",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Not run on the server yet. Tried 2026-11-22 in an Amazon Linux 2023 container: install, update, roll-back, nginx -t, the index handover worked; certbot, Litestream and nginx downloads need the server. The server session does it when the owner says"
+     "note": "Not run on the server yet. Tried 2026-11-22 in an Amazon Linux 2023 container: install, update, roll-back, nginx -t, the index handover worked; certbot, Litestream and nginx downloads need the server. The server session does it when the owner says. Waits on MD4 (DNS, the production Auth0 tenant, the bucket, the secrets), then the owner's word to the server session; no owner item of its own"
     },
     {
      "name": "The release check on GitHub's runner, with ClamAV, for the REDnode test mod (report only, the site not live)",
@@ -5824,7 +5824,7 @@ window.EDGE_STATUS = {
      "steps": "docs/testing.md, test 6",
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). The release check (built 2026-12-04) makes the PC's record for the test mod: one command before the test, in the steps"
+     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). The release check (built 2026-12-04) makes the PC's record for the test mod: one command before the test, in the steps. The owner's (MD9; docs/testing.md, test 6)"
     }
    ],
    "ownerSpotTests": [],
@@ -5868,7 +5868,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD7",
-     "what": "Run the R4c hand test: install the test mod through EDGEdeck 0.34 from the website on this PC (docs/testing.md, test 3)",
+     "what": "Run the R4c and R4d hand tests in one sitting: install the test mod through EDGEdeck 0.34 from the website on this PC, then have Claude Code find it and hand its install to VS Code (docs/testing.md, tests 3 and 4)",
      "since": "2026-11-26"
     },
     {
@@ -5889,6 +5889,11 @@ window.EDGE_STATUS = {
      "since": "2026-11-29",
      "done": "2026-12-04",
      "outcome": "Now: release-check is being built, then RV2"
+    },
+    {
+     "ref": "MD12",
+     "what": "Run the R3d and R3e hand tests on this PC in one sitting, signed in with Google or email: downloads, steps 2 to 5 (docs/testing.md, test 1), then admin (test 2)",
+     "since": "2026-12-05"
     }
    ],
    "risks": [
