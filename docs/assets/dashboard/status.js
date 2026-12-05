@@ -988,11 +988,9 @@ window.EDGE_STATUS = {
     {
      "name": "A window on a surface (#67, R67-1), REDnode 0.87.0",
      "steps": 9,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Owner item (RN16). Retest on 0.87.1 (2026-12-05) passed for REDnode: the page holds its place and stays on the pistol with F10 closed, about 15 us a frame; steps 7 to 9 passed in the first run. Left: the spike's suitcase never showed (0.1.0 a placeholder with no mesh, 0.1.1 a loot container that drew nothing); Surface spike 0.1.2 spawns the suitcase's own mesh. The field of view for the screen's edges was not reported. docs/overlay.md, \"R67-1 retest: results\".",
-     "waits": "owner",
-     "ref": "RN16"
+     "note": "Passed on 2026-12-05 (REDnode 0.87.1, Surface spike 0.1.2, dev PC): the page follows the pistol and holds its place on a suitcase with F10 closed, about 15 us a frame; steps 7 to 9 passed in the first run. Drawn by the overlay (route C): nothing in the game covers it. docs/overlay.md, \"R67-1 retest: results\"."
     },
     {
      "name": "A move that holds (#50), Scene spike 0.2.0",
@@ -1511,7 +1509,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RN16",
      "what": "Look at the suitcase in Surface spike 0.1.2 (R67-1, #67): Follow A suitcase in front of V, Start, and say whether the suitcase shows with the page on its front. REDnode's part passed on 0.87.1 on 2026-12-05; this is the last check (docs/overlay.md, \"R67-1 retest: results\"). Holds up calling R67-1 done for EDGEphone (EDGEmobile #67)",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-05",
+     "outcome": "R67-1 passed: two faults in the first run fixed in REDnode 0.87.1 (the page shows with F10 closed) and Surface spike 0.1.2 (a real suitcase); the retest and the suitcase passed the same day"
     },
     {
      "ref": "RN17",
@@ -1554,7 +1554,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
