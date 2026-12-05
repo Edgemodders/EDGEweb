@@ -3871,7 +3871,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 10,
+   "ownerSeq": 12,
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
    "stage": "released",
@@ -3992,9 +3992,9 @@ window.EDGE_STATUS = {
     {
      "name": "In-game test 8: kinds of choice options",
      "steps": null,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Passed except the other-lifepath check, left for an end-to-end run"
+     "note": "2026-11-03; its last two checks (a passed check, the other lifepath) passed 2026-12-04"
     },
     {
      "name": "Experiments X1a and X1b (prologue Trauma Team scene)",
@@ -4002,6 +4002,20 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Not built yet"
+    },
+    {
+     "name": "#7 hand test: take play buttons, tags in the line, a sound's on box, the picker's note",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "F5 on the dev PC, planned 2026-12-04 (docs/testing.md)"
+    },
+    {
+     "name": "In-game test 9: a sound on a thing in the world (on:)",
+     "steps": null,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Planned 2026-12-04, after the #7 hand test"
     }
    ],
    "ownerSpotTests": [
@@ -4062,6 +4076,11 @@ window.EDGE_STATUS = {
      "who": "EDGEdirector",
      "what": "Agree the scenes' side of the animation index (which animations each scene plays); the index moved to EDGEdirector on 2026-11-16",
      "ref": "EDGEquest #6"
+    },
+    {
+     "who": "EDGEdeck",
+     "what": "A project folder added as a plain folder deployed its tests/ build and the story file into r6/tweaks; a REDmod mod's .xl was not read (REDmod: No mods found). Not blocking: the test quest plays with its archive and .xl also in archive/pc/mod",
+     "ref": "EDGEdeck #18"
     }
    ],
    "ownerActions": [
@@ -4090,28 +4109,41 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ7",
      "what": "Say \"Go ahead with #5\": move the 9 game-path files out of the EDGEquest_Q2 test project, and Check Quest Mod flags any file that replaces a game file",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-12-04"
     },
     {
      "ref": "EQ8",
-     "what": "Say \"Go ahead with #7\" and which items: play buttons for takes, tags in the line box, where a sound plays, the picker's \"if the game goes quiet\" note",
-     "since": "2026-11-30"
+     "what": "Say \"Go ahead with #7\" and which items: play buttons for takes, tags in the line box, where a sound plays, the picker's \"if the game goes quiet\" note (all four built 2026-12-04)",
+     "since": "2026-11-30",
+     "done": "2026-12-04"
     },
     {
      "ref": "EQ9",
      "what": "Say \"Add the wiki-at-release rule to CLAUDE.md\" (EDGEquest #9)",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "done": "2026-12-04"
     },
     {
      "ref": "EQ10",
      "what": "Say \"Build the vomap writer\" in EDGEquest's session: voiced lines from EDGEwave's .wem files; EDGEwave's hand test V2 step 17 waits on it",
      "since": "2026-11-30"
+    },
+    {
+     "ref": "EQ11",
+     "what": "Run the #7 hand test (F5, docs/testing.md): ▶ F and ▶ M on each line, the note when Say differs, a tagged line's subtitle, the sound picker's note, a sound step's on box",
+     "since": "2026-12-04"
+    },
+    {
+     "ref": "EQ12",
+     "what": "Run in-game test 9: a sound step on a thing in the world (on: its NodeRef, found with RedHotTools near V's door)",
+     "since": "2026-12-04"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-04 (EQ4 and EQ5 passed in the game, so test 8 and EQ1 are done)"
+   "checkedBy": "EDGEquest session, 2026-12-04 (#5, #7 items 1, 2, 4, 5 and #9 done; EDGEdeck #18 filed; test 8 passed; the #7 hand test and test 9 to run)"
   },
   {
    "name": "EDGEhack",
