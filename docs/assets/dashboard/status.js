@@ -1513,7 +1513,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 19,
+   "ownerSeq": 22,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
@@ -1684,7 +1684,7 @@ window.EDGE_STATUS = {
      "name": "When REDbridge stops (RS1 to RS3)",
      "steps": 3,
      "status": "partly run",
-     "note": "RS1 to RS3 pass by script (EDGEweb, night of 2026-12-04): on 0.21.0 the overflow came on the third read, REDbridge was ended, started again with a warning, the marker left and searches answered; reopened, the body drew without the graph; on REDbridge main 39b2d4b (#28's fix, unreleased) the graph read nine times with no stop. Fixed from it (d2b45f9): the warning names .NET's last words instead of \"exit code null\", and a .NET exception at start (0xE0434352) is put down to REDbridge's files, not a missing runtime. RS-R1 and RS-R2 pass by script (EDGEweb, night of 2026-12-04, ed742be): the crash warning names \"Stack overflow.\"; a broken install says so, with Install REDbridge. Found: a broken install raised two or three messages; fixed (89b620f), it is no longer started again by itself and shows one. Retest RS-R3, editor only, not run (docs/testing.md, When REDbridge stops)"
+     "note": "RS1 to RS3 pass by script (EDGEweb, night of 2026-12-04): on 0.21.0 the overflow came on the third read, REDbridge was ended, started again with a warning, the marker left and searches answered; reopened, the body drew without the graph; on REDbridge main 39b2d4b (#28's fix, unreleased) the graph read nine times with no stop. Fixed from it (d2b45f9): the warning names .NET's last words instead of \"exit code null\", and a .NET exception at start (0xE0434352) is put down to REDbridge's files, not a missing runtime. RS-R1 and RS-R2 pass by script (EDGEweb, night of 2026-12-04, ed742be): the crash warning names \"Stack overflow.\"; a broken install says so, with Install REDbridge. Found: a broken install raised two or three messages; fixed (89b620f), it is no longer started again by itself and shows one. Retest RS-R3, editor only, not run (docs/testing.md, When REDbridge stops) RS-R3 can run by script (EDGEweb); holds up the test, not a release."
     },
     {
      "name": "EDGEwave's sounds in the Library view (#45)",
@@ -1697,7 +1697,7 @@ window.EDGE_STATUS = {
      "name": "The game tools ask first (#44)",
      "steps": 4,
      "status": "not run",
-     "note": "Built 2026-12-03 (dcc0312, redcode-mcp Unreleased): game_start and game_stop make Claude Code ask before every call, in every permission mode, auto included; game_status does not. Checked by an MCP client only. Needs the game; a Claude Code session in the REDcode folder after npm run mcp:build, in auto mode (docs/testing.md, The game tools ask first (#44), Q1 to Q4)"
+     "note": "Built 2026-12-03 (dcc0312, redcode-mcp Unreleased): game_start and game_stop make Claude Code ask before every call, in every permission mode, auto included; game_status does not. Checked by an MCP client only. Needs the game; a Claude Code session in the REDcode folder after npm run mcp:build, in auto mode (docs/testing.md, The game tools ask first (#44), Q1 to Q4) Needs the owner, with the game: owner item (REF:game44)."
     },
     {
      "name": "Sector materials M2 (EDGEmat's Desk edits on the picked thing)",
@@ -1727,7 +1727,7 @@ window.EDGE_STATUS = {
      "name": "Use in Timeline (a game clip onto the made clip's timeline)",
      "steps": 5,
      "status": "partly run",
-     "note": "EDGEweb by script, 2026-11-27: U1 to U4 pass; U5 said \"Webview is disposed\" (a closed tab stayed listed as a timeline), fixed the same day, not run again (docs/testing.md)"
+     "note": "EDGEweb by script, 2026-11-27: U1 to U4 pass; U5 said \"Webview is disposed\" (a closed tab stayed listed as a timeline), fixed the same day, not run again (docs/testing.md) Superseded: U5 ran as expected by script on 2026-11-29 (docs/testing.md), and Use in Timeline is part of Animation Timeline TL2 to TL4, passed. Holds up nothing."
     },
     {
      "name": "Clip search (find game clips by words)",
@@ -1745,7 +1745,7 @@ window.EDGE_STATUS = {
      "name": "Sector overlaps O1 (thing-to-thing matching, Why, Area)",
      "steps": 12,
      "status": "partly run",
-     "note": "EDGEweb by script, 2026-11-27 and 28: steps 1 to 11 pass (the modder's example no longer listed; Why, Helpers, Proxies, Nearby, Area by Camera, numbers and handles, a layer still listed staying on); step 12 partly: Coarser levels could not be turned off while loading (26 min), fixed 2026-11-29, retest O1-R1 not run (docs/testing.md) O1-R1 as expected (EDGEweb, 2026-11-29: a click stops the coarser load) but for the button's label, changed 2026-11-30, not run; Coarser levels to the end not run The Coarser levels label as expected (EDGEweb, 2026-11-30)."
+     "note": "EDGEweb by script, 2026-11-27 and 28: steps 1 to 11 pass (the modder's example no longer listed; Why, Helpers, Proxies, Nearby, Area by Camera, numbers and handles, a layer still listed staying on); step 12 partly: Coarser levels could not be turned off while loading (26 min), fixed 2026-11-29, retest O1-R1 not run (docs/testing.md) O1-R1 as expected (EDGEweb, 2026-11-29: a click stops the coarser load) but for the button's label, changed 2026-11-30, not run; Coarser levels to the end not run The Coarser levels label as expected (EDGEweb, 2026-11-30). Left: Coarser levels to the end (about 30 to 50 min of exports), which can run by script (EDGEweb); nothing in it needs the owner."
     },
     {
      "name": "The tree in its own tab (To Tab, the Sector view)",
@@ -1769,31 +1769,31 @@ window.EDGE_STATUS = {
      "name": "Choosing bones (TL10)",
      "steps": 10,
      "status": "partly run",
-     "note": "Built 2026-12-02: chosen bones in the Bones tab (click, Ctrl+click, Shift+click, Ctrl+click on joints in the view; Group, Grow, Shrink, Children, Only, Clear), lit in the tree and the view, and a clip laid on them alone (the Add form's On N chosen bones, a block's On list). CB1 to CB10 run by script by EDGEweb on 2026-12-03: as expected but CB2 (Children took the body's muscle helpers, 37 not 20), fixed the same day; the retests CB-R1 to CB-R3 (with Shrink's count fixed again) and TL-R1 (a move near the clip's end kept inside it) as expected by script; the looks are the owner's (docs/testing.md, Choosing bones (TL10))"
+     "note": "Built 2026-12-02: chosen bones in the Bones tab (click, Ctrl+click, Shift+click, Ctrl+click on joints in the view; Group, Grow, Shrink, Children, Only, Clear), lit in the tree and the view, and a clip laid on them alone (the Add form's On N chosen bones, a block's On list). CB1 to CB10 run by script by EDGEweb on 2026-12-03: as expected but CB2 (Children took the body's muscle helpers, 37 not 20), fixed the same day; the retests CB-R1 to CB-R3 (with Shrink's count fixed again) and TL-R1 (a move near the clip's end kept inside it) as expected by script; the looks are the owner's (docs/testing.md, Choosing bones (TL10)) Left: the looks, the owner's: owner item (REF:tl10)."
     },
     {
      "name": "EDGEmat's live material shader (#43)",
      "steps": 5,
      "status": "partly run",
-     "note": "Built 2026-12-03 (REDcode #43, for EDGEmat's M5): EDGEmat's GLSL run in the mesh and sector views, numbers set in place while dragging, the baked maps when a shader fails. The script check in Chrome passes; L1 to L5 run by script by EDGEweb on 2026-12-03 with EDGEmat 634e09b, every step as expected (L2 and L3 with the setup opened from Game Assets); the look is the owner's. Main raised to 0.10.19 so a VSIX from it gets the numbers-only events (docs/testing.md, EDGEmat's live material shader (#43))"
+     "note": "Built 2026-12-03 (REDcode #43, for EDGEmat's M5): EDGEmat's GLSL run in the mesh and sector views, numbers set in place while dragging, the baked maps when a shader fails. The script check in Chrome passes; L1 to L5 run by script by EDGEweb on 2026-12-03 with EDGEmat 634e09b, every step as expected (L2 and L3 with the setup opened from Game Assets); the look is the owner's. Main raised to 0.10.19 so a VSIX from it gets the numbers-only events (docs/testing.md, EDGEmat's live material shader (#43)) Left: the look, the owner's: owner item (REF:mats)."
     },
     {
      "name": "Glass and glow in REDcode's own views (#42)",
      "steps": 6,
      "status": "partly run",
-     "note": "Added 2026-12-03 for EDGEmat's side of #42: a game neon sign with glows and a glass part in REDcode's own mesh view, the sector view's picked thing with Materials, and the fallback without EDGEmat. Run by script by EDGEweb on 2026-12-03: after EDGEmat's fix (13d9f07, EmissiveColor1) as expected but G6's sector half, where parts with no rendered material drew black; fixed 2026-12-04 (drawn plain grey), retest G-R1 (docs/testing.md, Glass and glow in REDcode's own views (#42)) G-R1 as expected by script (EDGEweb, 2026-12-04): the tubes and clips plain lit grey, the frame flat grey as the bundled edgemat-core draws world multilayered materials; the looks are the owner's."
+     "note": "Added 2026-12-03 for EDGEmat's side of #42: a game neon sign with glows and a glass part in REDcode's own mesh view, the sector view's picked thing with Materials, and the fallback without EDGEmat. Run by script by EDGEweb on 2026-12-03: after EDGEmat's fix (13d9f07, EmissiveColor1) as expected but G6's sector half, where parts with no rendered material drew black; fixed 2026-12-04 (drawn plain grey), retest G-R1 (docs/testing.md, Glass and glow in REDcode's own views (#42)) G-R1 as expected by script (EDGEweb, 2026-12-04): the tubes and clips plain lit grey, the frame flat grey as the bundled edgemat-core draws world multilayered materials; the looks are the owner's. Owner item (REF:mats)."
     },
     {
      "name": "Copy and paste across clips (TL10)",
      "steps": 9,
      "status": "partly run",
-     "note": "Built 2026-12-04: Ctrl+C in any animation tab copies what was selected last (a block, the chosen bones' pose, or their motion over a range set with I and O or Shift+drag on the ruler); the host keeps it; Ctrl+V on a made clip's timeline pastes a held pose with blends, an animation block on the bones, or the block. anim-core's check:timeline 41 of 41 and a two-tab page check in Chrome pass; CP1 to CP9 not run (docs/testing.md, Copy and paste across clips (TL10)) EDGEweb by script, 2026-12-04 (eb80c2a): CP1 to CP9 as expected, four findings fixed the same day (faa0da3): Ctrl+C after a click on the Bones tab, a pasted block now kept inside the clip, the range chip cyan, and the longer game clip stand__2h_fists__01 (6.53 s) for the range; retests CP-R1 to CP-R4 not run (docs/testing.md, Copy and paste across clips). Retests CP-R1 to CP-R4 pass (EDGEweb by script, night of 2026-12-04): Ctrl+C after the Bones tab, the cyan chip, a 1.2 s motion from stand__2h_fists__01, pasted blocks cut to end with the clip. Every step as expected by script; left: the hand's look (the owner's)."
+     "note": "Built 2026-12-04: Ctrl+C in any animation tab copies what was selected last (a block, the chosen bones' pose, or their motion over a range set with I and O or Shift+drag on the ruler); the host keeps it; Ctrl+V on a made clip's timeline pastes a held pose with blends, an animation block on the bones, or the block. anim-core's check:timeline 41 of 41 and a two-tab page check in Chrome pass; CP1 to CP9 not run (docs/testing.md, Copy and paste across clips (TL10)) EDGEweb by script, 2026-12-04 (eb80c2a): CP1 to CP9 as expected, four findings fixed the same day (faa0da3): Ctrl+C after a click on the Bones tab, a pasted block now kept inside the clip, the range chip cyan, and the longer game clip stand__2h_fists__01 (6.53 s) for the range; retests CP-R1 to CP-R4 not run (docs/testing.md, Copy and paste across clips). Retests CP-R1 to CP-R4 pass (EDGEweb by script, night of 2026-12-04): Ctrl+C after the Bones tab, the cyan chip, a 1.2 s motion from stand__2h_fists__01, pasted blocks cut to end with the clip. Every step as expected by script; left: the hand's look (the owner's). Owner item (REF:tl10)."
     },
     {
      "name": "Hand poses (TL10, first part)",
      "steps": 8,
      "status": "partly run",
-     "note": "Built 2026-12-02: the game's own hands (Fist, Relaxed, Open, Phone grip) read from the modder's game, with Amount and Wrist in the grabbed hand's corner, and Curl toward the game's fist (the fix for R4's thumb and middle joints). anim-core's check:hands passes, 23 of 23 (a held fist plays the game's moment within 0.023 degree). HP1 to HP8 run by script by EDGEweb on 2026-12-03: as expected but HP4's Phone grip, whose first drag came while the pose was read (Amount now waits; retest HP-R1 as expected by script); the hands' looks and HP8's game part are the owner's (docs/testing.md, Hand poses (TL10, first part))"
+     "note": "Built 2026-12-02: the game's own hands (Fist, Relaxed, Open, Phone grip) read from the modder's game, with Amount and Wrist in the grabbed hand's corner, and Curl toward the game's fist (the fix for R4's thumb and middle joints). anim-core's check:hands passes, 23 of 23 (a held fist plays the game's moment within 0.023 degree). HP1 to HP8 run by script by EDGEweb on 2026-12-03: as expected but HP4's Phone grip, whose first drag came while the pose was read (Amount now waits; retest HP-R1 as expected by script); the hands' looks and HP8's game part are the owner's (docs/testing.md, Hand poses (TL10, first part)) Left: the hands' looks and HP8 in the game, the owner's: owner item (REF:tl10)."
     },
     {
      "name": "Animation Timeline TL2 to TL4",
@@ -1865,7 +1865,7 @@ window.EDGE_STATUS = {
      "name": "Lip Sync L1",
      "steps": 10,
      "status": "partly run",
-     "note": "Steps 1 to 8 and 10 pass (scripts, MCP, EDGEweb's script; the owner 2026-11-25: sound, mouth and head fine); step 9 not run, shipped untested in 0.10.17 at the owner's word (docs/testing.md, Lip Sync L1)"
+     "note": "Steps 1 to 8 and 10 pass (scripts, MCP, EDGEweb's script; the owner 2026-11-25: sound, mouth and head fine); step 9 not run, shipped untested in 0.10.17 at the owner's word (docs/testing.md, Lip Sync L1) Holds up nothing: step 9 (Add a Line) needs an ElevenLabs key, a paid service, and shipped untested at the owner's word; Lip Sync L2 will test it again."
     },
     {
      "name": "Key status",
@@ -1893,7 +1893,7 @@ window.EDGE_STATUS = {
      "steps": 3,
      "status": "failed",
      "ranBy": "owner, 2026-11-29",
-     "note": "Fixes from 2026-11-29: a tab whose game closed starts it again, and game_start says started only once the process is there (R3); the helper at per-monitor scaling, so the readings no longer flip 2x on a desk with mixed scales (R4); a Size pick takes at once (R5). R3 and R4 pass; R5 fails as before, but switching away from the tab and back before a pick makes it take every time, so REDcode now does that itself (retest R6)"
+     "note": "Fixes from 2026-11-29: a tab whose game closed starts it again, and game_start says started only once the process is there (R3); the helper at per-monitor scaling, so the readings no longer flip 2x on a desk with mixed scales (R4); a Size pick takes at once (R5). R3 and R4 pass; R5 fails as before, but switching away from the tab and back before a pick makes it take every time, so REDcode now does that itself (retest R6) Superseded: R5's fix was retested as Game tab Size picks (R6), passed 2026-11-29. Holds up nothing."
     },
     {
      "name": "Game tab Size picks (R6)",
@@ -1906,7 +1906,7 @@ window.EDGE_STATUS = {
      "name": "Clips for V (AT4)",
      "steps": 11,
      "status": "partly run",
-     "note": "The owner, 2026-12-01 (REDnode 0.83.0): steps 1 to 8 and 10 pass; step 9 failed: V's clips played twisted, then with arms and a leg gone. Found and fixed the same day (V's clips were written with WolvenKit's SIMD encoder, which garbles rotations; now compressed, checked by check-v.mjs's round trip). Retest: V-R1 passes; V-R2 partly: the body whole, but V's first person view turned about 30 degrees. Found and fixed the same day (a GLB's motion started the Root turned, and V's camera hangs from the Root; check-v.mjs checks it). V-R4 passes (the view straight ahead). REDcode's view showed V armless (the game keeps V's arms in meshes of their own): fixed the same day, V-R6 and V-R7 pass. Every required step passes; optional steps 6, 7, 11 and retest V-R5 not run (docs/testing.md, Clips for V)"
+     "note": "The owner, 2026-12-01 (REDnode 0.83.0): steps 1 to 8 and 10 pass; step 9 failed: V's clips played twisted, then with arms and a leg gone. Found and fixed the same day (V's clips were written with WolvenKit's SIMD encoder, which garbles rotations; now compressed, checked by check-v.mjs's round trip). Retest: V-R1 passes; V-R2 partly: the body whole, but V's first person view turned about 30 degrees. Found and fixed the same day (a GLB's motion started the Root turned, and V's camera hangs from the Root; check-v.mjs checks it). V-R4 passes (the view straight ahead). REDcode's view showed V armless (the game keeps V's arms in meshes of their own): fixed the same day, V-R6 and V-R7 pass. Every required step passes; optional steps 6, 7, 11 and retest V-R5 not run (docs/testing.md, Clips for V) Holds up nothing: every required step passes; steps 6, 7, 11 and V-R5 are optional."
     },
     {
      "name": "Animation Tools pack (AT3)",
@@ -2017,14 +2017,14 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "A and B pass on 2.5; steps 1 and 2 (through REDswap) can run now and have not; 3 to 6 retired"
+     "note": "A and B pass on 2.5; steps 1 and 2 (through REDswap) can run now and have not; 3 to 6 retired Holds up nothing: step 1 (a plain project swapped through REDnode's REDswap) is covered by No Red Hot Tools, passed 2026-11-10; step 2 (a sound project swapped live) is optional."
     },
     {
      "name": "The never-run list, six items (EDGEmat hook, .NET prompt, EDGEwave from a store, sound in game, template, Blender search)",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Each needs a special setup or another tool"
+     "note": "Each needs a special setup or another tool Holds up nothing (none is behind a release, phase or wiki claim). Three could run by script if wanted: Blender found into an empty redcode.blenderPath, Open in EDGEwave with EDGEwave from a store, a mesh from a template with another submesh count; the rest need the game or a machine without .NET 10."
     },
     {
      "name": "New File",
@@ -2098,6 +2098,21 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerActions": [
+    {
+     "ref": "RC20",
+     "what": "Look at EDGEmat's materials in REDcode's own views (docs/testing.md): the neon sign's glows and glass clips in the mesh and sector views (#42, G1 to G6 and G-R1), and EDGEmat's live shader following a dragged number (#43, L1 to L5). Every step ran as expected by script; the looks are yours and hold up closing #42 and #43",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "RC21",
+     "what": "Look at TL10's three tests in the animation view (docs/testing.md): the chosen bones lit in the tree and the view (Choosing bones), the game's hands with Amount, Wrist and Curl, and HP8's clip on V in the game (Hand poses), and a pasted pose and motion on the hand (Copy and paste). Every other step passed by script; these hold up TL10 and the next wiki's tested list",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "RC22",
+     "what": "Run the hand test The game tools ask first (#44), Q1 to Q4 (docs/testing.md): with the game closed, npm run mcp:build, then a Claude Code session in the REDcode folder in auto mode; game_start and game_stop must ask before each call, game_status not. Holds up closing #44 with the next release",
+     "since": "2026-12-05"
+    },
     {
      "ref": "RC13",
      "what": "Agree the Bodies page (docs/design/bodies.md: retargeting by rotations on another build, which bodies the tab lists, the deformation graph on by default, B2a first), and run the game once for REDnode's bone reader (#62)",
@@ -2226,7 +2241,7 @@ window.EDGE_STATUS = {
    "risks": [
     "REDbridge answers one call at a time"
    ],
-   "checkedBy": "REDcode session, 2026-12-05 (RS-R1 and RS-R2 pass by script, one more fix, RS-R3), REDcode session, 2026-12-05 (CP-R1 to CP-R4 pass by script; RS1 to RS3 by script, two message fixes; #12 steps 2 and 3 pass by script, EDGEquest's EQ14), REDcode session, 2026-12-05 (#45 W1 to W6 pass by EDGEweb's script), REDcode session, 2026-12-04 (nightly: CP findings fixed, G-R1 recorded, #45 built with its test, the wiki's copies line moved to tested), REDcode session, 2026-12-04 (phase details for ST, GT, GV in phases/REDcode.js; ST and GV to in progress, their tests passed; the #44 test added under GT), REDcode session, 2026-12-04 (RC18: #35's design agreed with all five recommendations, not built), REDcode session, 2026-12-04 (RC17: #38's M6 passed by the owner's eye), REDcode session, 2026-12-04 (RC14: R15 passes, A modder's report passed, R1 to R15), REDcode session, 2026-12-04 (RC14: R10 to R14 pass for the owner; the To Tab tree's reload fixed, retest R15), REDcode session, 2026-12-04 (RC14: R4 to R9 pass for the owner; the Properties heading's copy button built, R14), REDcode session, 2026-12-04 (RC14: R1 to R3 pass for the owner; Show in 3D from the tree's entries and copies, and Back and Forward in the tree, built for R4 and R2's ask, R10 to R13), REDcode session, 2026-12-04 (TL10's copy and paste across clips built, test CP1 to CP9; #42's G6 black parts fixed, retest G-R1; #42 and #43 script runs recorded; main raised to 0.10.19), REDcode session, 2026-12-03 (#42: steps G1 to G6 for glass and glow in REDcode's own views, for EDGEweb's script run with EDGEmat main), REDcode session, 2026-12-03 (EDGEweb's script run of CB and HP recorded, CB2 and HP4 fixed, retests; REDbridge stack overflow handled, #28 filed, RS1 to RS3), REDcode session, 2026-12-03 (#43 built: EDGEmat's live shader, script check passes; #44 done on main: game_start and game_stop ask the player; the Overlaps Why lines wrap; EDGEweb's wiki pictures matched in words), REDcode session, 2026-12-02 (TL10: choosing bones built, hand test CB1 to CB10; the rule on AI providers on hosting sites), REDcode session, 2026-12-02 (EDGEanim's Nexus page moved to 40375 with 0.1.0 and a description naming no AI service, after Nexus took 39316 down for naming Uthana), REDcode session, 2026-12-02 (TL10's first part built: hand poses from the game, hand test HP1 to HP8), REDcode session, 2026-12-02 (REDcode 0.10.18, redcode-mcp 0.8.0, world-view 0.2.0 and EDGEanim 0.1.0 released; the wiki at 0.10.18; #38 and #39 closed), REDcode session, 2026-12-02 (O2-R2 passes: every release-gate test has passed), REDcode session, 2026-12-02 (R1 and O2-R1 pass; the ghost tint's swatch built, retest O2-R2), REDcode session, 2026-12-02 (M2-3, M2-4 and T11 pass: M2 and the timeline test passed; EDGEanim's Nexus description pushed), REDcode session, 2026-12-02 (the owner's names: the pack renamed EDGEanim before its first release, ids included; the sector command back to REDcode: Open Sector Here), REDcode session, 2026-12-02 (L4 and Sector Tools L1 passes, H8 and H9; O2-5 passes, Ghost in dark red; T4 passes, the fist not yet natural; Animation Timeline draft 0.5 agreed, TL10 next; Animation Tools' Nexus page 39316), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
+   "checkedBy": "REDcode session, 2026-12-05 (unpassed hand tests sorted: three owner items, two by script, the rest holding up nothing), REDcode session, 2026-12-05 (RS-R1 and RS-R2 pass by script, one more fix, RS-R3), REDcode session, 2026-12-05 (CP-R1 to CP-R4 pass by script; RS1 to RS3 by script, two message fixes; #12 steps 2 and 3 pass by script, EDGEquest's EQ14), REDcode session, 2026-12-05 (#45 W1 to W6 pass by EDGEweb's script), REDcode session, 2026-12-04 (nightly: CP findings fixed, G-R1 recorded, #45 built with its test, the wiki's copies line moved to tested), REDcode session, 2026-12-04 (phase details for ST, GT, GV in phases/REDcode.js; ST and GV to in progress, their tests passed; the #44 test added under GT), REDcode session, 2026-12-04 (RC18: #35's design agreed with all five recommendations, not built), REDcode session, 2026-12-04 (RC17: #38's M6 passed by the owner's eye), REDcode session, 2026-12-04 (RC14: R15 passes, A modder's report passed, R1 to R15), REDcode session, 2026-12-04 (RC14: R10 to R14 pass for the owner; the To Tab tree's reload fixed, retest R15), REDcode session, 2026-12-04 (RC14: R4 to R9 pass for the owner; the Properties heading's copy button built, R14), REDcode session, 2026-12-04 (RC14: R1 to R3 pass for the owner; Show in 3D from the tree's entries and copies, and Back and Forward in the tree, built for R4 and R2's ask, R10 to R13), REDcode session, 2026-12-04 (TL10's copy and paste across clips built, test CP1 to CP9; #42's G6 black parts fixed, retest G-R1; #42 and #43 script runs recorded; main raised to 0.10.19), REDcode session, 2026-12-03 (#42: steps G1 to G6 for glass and glow in REDcode's own views, for EDGEweb's script run with EDGEmat main), REDcode session, 2026-12-03 (EDGEweb's script run of CB and HP recorded, CB2 and HP4 fixed, retests; REDbridge stack overflow handled, #28 filed, RS1 to RS3), REDcode session, 2026-12-03 (#43 built: EDGEmat's live shader, script check passes; #44 done on main: game_start and game_stop ask the player; the Overlaps Why lines wrap; EDGEweb's wiki pictures matched in words), REDcode session, 2026-12-02 (TL10: choosing bones built, hand test CB1 to CB10; the rule on AI providers on hosting sites), REDcode session, 2026-12-02 (EDGEanim's Nexus page moved to 40375 with 0.1.0 and a description naming no AI service, after Nexus took 39316 down for naming Uthana), REDcode session, 2026-12-02 (TL10's first part built: hand poses from the game, hand test HP1 to HP8), REDcode session, 2026-12-02 (REDcode 0.10.18, redcode-mcp 0.8.0, world-view 0.2.0 and EDGEanim 0.1.0 released; the wiki at 0.10.18; #38 and #39 closed), REDcode session, 2026-12-02 (O2-R2 passes: every release-gate test has passed), REDcode session, 2026-12-02 (R1 and O2-R1 pass; the ghost tint's swatch built, retest O2-R2), REDcode session, 2026-12-02 (M2-3, M2-4 and T11 pass: M2 and the timeline test passed; EDGEanim's Nexus description pushed), REDcode session, 2026-12-02 (the owner's names: the pack renamed EDGEanim before its first release, ids included; the sector command back to REDcode: Open Sector Here), REDcode session, 2026-12-02 (L4 and Sector Tools L1 passes, H8 and H9; O2-5 passes, Ghost in dark red; T4 passes, the fist not yet natural; Animation Timeline draft 0.5 agreed, TL10 next; Animation Tools' Nexus page 39316), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H4 to H7 pass; the sector view's cursor fix, retest R1), REDcode session, 2026-12-01 (L4 and Sector Tools L1: H1 to H3 pass, H4 and H5 called; openSector's window 0 fixed in the package 0.4.1), REDcode session, 2026-12-01 (Clips for V: V-R7 passes), REDcode session, 2026-12-01 (Clips for V: V-R6 passes, every required step passes), REDcode session, 2026-12-01 (Clips for V: V-R4 passes; V's arms in the animation view, retests V-R6 and V-R7), REDcode session, 2026-12-01 (Clips for V: V's turned first person view fixed, the Root started as the game's; retests V-R4 and V-R5 for the owner), REDcode session, 2026-12-01 (Clips for V retest: legs back, arms still missing on V's female body), REDcode session, 2026-12-01 (Clips for V: step 9's garbled V clips fixed, SIMD to compressed; retests V-R1 to V-R3 for the owner), REDcode session, 2026-12-01 (Clips for V run by the owner: 1 to 8 and 10 pass, step 9 twists V's body), REDcode session, 2026-12-01 (RC17 narrowed after EDGEmat's fix; EDGEweb's run of 2026-11-30 recorded: M2, the search retest, the Coarser levels label, O2-9 still not confirmed; #35's draft page for the owner)"
   },
   {
    "name": "REDbridge",

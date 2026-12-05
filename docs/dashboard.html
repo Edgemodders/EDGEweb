@@ -157,7 +157,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <section id="tests">
   <h2><span class="id">04</span> Tests</h2>
   <div class="rule"></div>
-  <p class="sub">Hand tests each tool lists, and the owner's spot tests. A round "by script" was run by a Claude session with real mouse and key events and nobody watching; the owner's spot tests are the look by hand.</p>
+  <p class="sub">Hand tests each tool lists, and the owner's spot tests. A round "by script" was run by a Claude session with real mouse and key events and nobody watching; the owner's spot tests are the look by hand. "Waits on" says who a test that is not passed waits for: the owner (with the ID of its row in Section 01), a script run, something else, or nothing.</p>
   <div class="filters" id="testFilters"></div>
   <div class="tw"><table class="d" id="testTable"></table></div>
 </section>
@@ -207,6 +207,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
       <p>From the EDGEweb folder, with the sibling checkouts beside it:</p>
       <pre class="how">python tools/dashboard/refresh.py</pre>
       <p>What waits on the owner: each entry of <code>ownerActions</code> is <code>{ "ref", "what", "since" }</code>, and an open entry of <code>ownerSpotTests</code> has <code>ref</code> and <code>since</code> too. The owner names an item by its ref (RA1). Never change a ref or use one twice. For a new item write <code>what</code> and <code>since</code> and leave <code>ref</code> out: <code>python tools/dashboard/refresh.py --refs</code> gives it the next number. When the owner finishes an item, leave it in place and add <code>"done": "the date"</code>: its row is then struck through. Its number is not used again. An entry of <code>waitingOn</code> that is met stays too, with <code>"done"</code> and the date, and so does a line of <code>risks</code> that no longer holds: it becomes <code>{ "what", "done" }</code>.</p>
+      <p>Hand tests: one that is not passed says what it waits on, in <code>waits</code>: <code>owner</code> (the owner must run it, or part of it), <code>script</code> (a Claude session can run it by script), <code>other</code> (something else comes first; the note says what) or <code>nothing</code> (it holds up no release, phase or wiki claim; the note says why it is kept). A test with <code>"waits": "owner"</code> also has <code>ref</code>, the ref of the open entry of <code>ownerActions</code> that covers it; several tests run in one sitting may share one. <code>python tools/dashboard/refresh.py --check</code> lists the tests that miss either.</p>
       <p>Phase pages: each block in Build plans opens <code>phase.html?tool=&lt;Tool&gt;&amp;phase=&lt;id&gt;</code>. Its details, and the tests written out step by step, are one file per tool, <code>docs/assets/dashboard/phases/&lt;Tool&gt;.js</code>, kept by the tool's own session. The fields are in <code>tools/dashboard/phases.md</code>, and <code>python tools/dashboard/phases.py</code> checks the files and lists the phases with tests pending that have no test written.</p>
       <p>Missing screenshots: <code>python tools/dashboard/shots.py</code> counts the placeholders left on the wiki and the platform page and writes <code>shots</code>; with <code>--html &lt;file&gt;</code> it also writes the image dossier&rsquo;s page, which is then published to the artifact at <code>shots.dossier</code>.</p>
       <p>That rewrites the facts a script can read (open issues, releases, commit dates). The rest is curated: each tool's own session updates its entry in the same piece of work as a change to its status, as the Dashboard section in its repo's <code>CLAUDE.md</code> says, and sets <code>checkedBy</code>. A managing session checks entries against the repos and sets <code>asOf</code>.</p>
@@ -223,7 +224,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 </div>
 <div id="tip" role="tooltip"></div>
 
-<script src="assets/dashboard/status.js?v=823"></script>
+<script src="assets/dashboard/status.js?v=824"></script>
 <script>
 (function () {
   var S = window.EDGE_STATUS;
@@ -257,12 +258,15 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   }).catch(function () {});
   var tests = [], spots = [], waits = [], owner = [];
   tools.forEach(function (t) {
-    (t.handTests || []).forEach(function (x) { tests.push({ tool: t.name, kind: "Hand test", name: x.name, steps: x.steps, status: x.status, ranBy: x.ranBy, note: x.note }); });
+    (t.handTests || []).forEach(function (x) { tests.push({ tool: t.name, kind: "Hand test", name: x.name, steps: x.steps, status: x.status, ranBy: x.ranBy, note: x.note, waits: x.waits, ref: x.ref }); });
     (t.ownerSpotTests || []).forEach(function (x) { spots.push({ tool: t.name, kind: "Owner spot test", name: (x.id ? x.id + " " : "") + x.feature, steps: null, status: x.status, ranBy: "owner", note: "", ref: x.ref, since: x.since, done: x.done }); });
     (t.waitingOn || []).forEach(function (x) { waits.push(typeof x === "string" ? { tool: t.name, who: "?", what: x } : { tool: t.name, who: x.who || "?", what: x.what, ref: x.ref, done: x.done }); });
     (t.ownerActions || []).forEach(function (x) { owner.push(typeof x === "string" ? { tool: t.name, what: x } : { tool: t.name, what: x.what, ref: x.ref, since: x.since, done: x.done }); });
   });
   var notRun = tests.filter(function (x) { return kind(x.status) !== "done"; });
+  // A hand test not passed says what it waits on: owner, script, other or nothing. One for the owner names its row in Section 01 by ref.
+  var forOwner = notRun.filter(function (x) { return x.waits === "owner"; }).length;
+  var unsorted = notRun.filter(function (x) { return !x.waits; }).length;
   var spotsOpen = spots.filter(function (x) { return kind(x.status) !== "done" && !x.done; });
   // An item the owner has finished keeps its row, struck through, with the day it was done.
   var spotsDone = spots.filter(function (x) { return x.ref && x.done; });
@@ -275,7 +279,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   $("kpis").innerHTML =
     k(ownerOpen.length + spotsOpen.length, "Waiting on the owner", ownerOpen.length + " actions, " + spotsOpen.length + " spot tests", "#owner", ownerOpen.length + spotsOpen.length > 0) +
     k(issues.length, "Open requests", oldReq + " untouched for 14+ days", "#requests", false) +
-    k(notRun.length, "Hand tests not passed", "of " + tests.length + " listed", "#tests", notRun.length > 0) +
+    k(notRun.length, "Hand tests not passed", forOwner + " for the owner, " + (notRun.length - forOwner - unsorted) + " other" + (unsorted ? ", " + unsorted + " not sorted yet" : ""), "#tests", notRun.length > 0) +
     k(pend, "Phases built, untested", "of " + phases.length + " phases in all plans", "#plans", false) +
     k(crossWaits.length, "Waits on another tool", new Set(crossWaits.map(function (w) { return w.tool; })).size + " tools are waiting", "#waiting", false) +
     (S.shots ? k(S.shots.game, "Screenshots for the owner", S.shots.editor + " more for a Claude session", "#shots", S.shots.game > 0) : "") +
@@ -330,8 +334,10 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
     var opts = ["Not passed", "All", "Hand test", "Owner spot test"];
     $("testFilters").innerHTML = opts.map(function (o) { return '<button class="chip" aria-pressed="' + (o === testFilter) + '" data-r="' + o + '">' + o + "</button>"; }).join("");
     var rows = all.filter(function (x) { return testFilter === "All" || (testFilter === "Not passed" ? kind(x.status) !== "done" : x.kind === testFilter); });
-    table("testTable", ["Tool", "Kind", "Test", "Steps", "Status", "Run by", "Note"], rows.map(function (x) {
-      return "<tr><td class='m'>" + tlink(x.tool) + "</td><td class='m'>" + x.kind + "</td><td>" + esc(x.name) + "</td><td class='num'>" + (x.steps || "") + "</td><td>" + word(x.status) + "</td><td class='m'>" + esc(x.ranBy || "") + "</td><td>" + esc(x.note || "") + "</td></tr>"; }), "No tests match.");
+    table("testTable", ["Tool", "Kind", "Test", "Steps", "Status", "Waits on", "Run by", "Note"], rows.map(function (x) {
+      var passed = kind(x.status) === "done", w = passed ? "" : x.kind === "Owner spot test" ? "owner" : (x.waits || "not sorted");
+      var waitsOn = esc(w) + (x.ref && !passed ? " <a href='#" + esc(x.ref) + "'>" + esc(x.ref) + "</a>" : "");
+      return "<tr><td class='m'>" + tlink(x.tool) + "</td><td class='m'>" + x.kind + "</td><td>" + esc(x.name) + "</td><td class='num'>" + (x.steps || "") + "</td><td>" + word(x.status) + "</td><td class='m'>" + waitsOn + "</td><td class='m'>" + esc(x.ranBy || "") + "</td><td>" + esc(x.note || "") + "</td></tr>"; }), "No tests match.");
   }
   $("testFilters").addEventListener("click", function (e) { var b = e.target.closest(".chip"); if (b) { testFilter = b.dataset.r; drawTests(); } });
   drawTests();
