@@ -3413,7 +3413,7 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "#13 speakLine with timings: step 3 ran by script 2026-11-27 (EDGEweb), every part as expected; what is heard (sound, mouth) waits for the owner",
-     "Pack and Play's new name in Add to Project's message (#10), on main",
+     "Pack and Play's new name in Add to Project's message (#10), on main; since 2da7c08 (2026-12-04) it names Pack and Play under REDnode as the other way to hear an override, in place of the stale REDcode 0.10.3 crash warning",
      "Add to Project's Pick a game sound to replace… row: built on main e64e68a (2026-12-04, the owner's go); the smoke with its new step passed on f353c55 (EDGEweb, 2026-12-04); A3 hand test step 14's editor part as expected by script, its in-game part the owner's",
      "Character Voices' clone from game lines behind the rights question: built on main 06cc8c2 (2026-12-04, EW5); #13 hand test step 8 not run",
      "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 (heard in the game) is the owner's to run (EW8): EDGEquest's voice-over map writer is on its main, 776324f (2026-12-04)"
