@@ -6116,7 +6116,9 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
-     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. Needs the owner: Claude Code signed in, so no script run (EG4)"
+     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. Needs the owner: Claude Code signed in, so no script run (EG4)",
+     "waits": "owner",
+     "ref": "EG4"
     },
     {
      "name": "Laptop: EDGEguide opens views, and Claude uses it for a plain how-to question without being told to",
@@ -6130,7 +6132,9 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 2",
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. Needs the owner: Claude Code signed in, so no script run (EG5)"
+     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. Needs the owner: Claude Code signed in, so no script run (EG5)",
+     "waits": "owner",
+     "ref": "EG5"
     },
     {
      "name": "Past tours (0.0.3): the finished panel lists past tours, numbered, and Replay shows one again",
@@ -6144,14 +6148,18 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 3",
      "status": "not run",
      "ranBy": "owner",
-     "note": "The 0.0.5 zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)"
+     "note": "The 0.0.5 zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)",
+     "waits": "owner",
+     "ref": "EG5"
     },
     {
      "name": "Press it here (0.0.6): a step about a ... menu item shows its button in the panel; pressing Deploy there asks OK first, Save as new loadout... opens its name box",
      "steps": "EDGEguide docs/testing.md, test 4",
      "status": "not run",
      "ranBy": "owner",
-     "note": "The zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)"
+     "note": "The zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)",
+     "waits": "owner",
+     "ref": "EG5"
     }
    ],
    "ownerSpotTests": [],
