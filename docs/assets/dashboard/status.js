@@ -5923,13 +5923,13 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-04",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-04 (phase 1: E1 and E2 built in 0.1.0, hand test not run; MP1 and MP2 done by the owner)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-04 (E3 Add to Project built in 0.2.0 with the script half of E4; three hand tests not run; nothing of it in the game yet)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -5951,13 +5951,13 @@ window.EDGE_STATUS = {
      },
      {
       "id": "E3",
-      "title": "Add to Project: the map baked into a WolvenKit project through REDbridge",
-      "status": "planned"
+      "title": "Add to Project: the map baked into a WolvenKit project through REDbridge (meshes with the game's map materials, the map screen, markers, districts and gangs, the menu entry)",
+      "status": "built, tests pending"
      },
      {
       "id": "E4",
-      "title": "Maps list: the hub's Maps button listing every installed map",
-      "status": "planned"
+      "title": "Maps list: the hub's Maps button listing every installed map. The script half is built with E3; several map mods installed together still needs a spike",
+      "status": "in progress"
      },
      {
       "id": "E5",
@@ -5970,10 +5970,25 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The hand test of the editor (E1, E2)",
-     "E3 Add to Project and E4 Maps list, built and tested in game"
+     "The hand tests of Add to Project: in the editor, and the baked map in the game",
+     "Several map mods installed together (each replaces the game's menu list today)"
     ]
    },
    "handTests": [
+    {
+     "name": "Add to Project in the editor (E3, 0.2.0)",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/testing.md. F5, open Projects\\HongKongEDGEmap, give icons, press Add to Project, look at what it wrote. The same bake was run from a command line on that map (9 meshes, 935,390 triangles, 49 s; mesh boxes match the Hong Kong meshes proven in game; scripts compile with redscript-cli and the game's compiler). The page drawing the icon sheet is unverified"
+    },
+    {
+     "name": "The baked map in the game (E3, 0.2.0)",
+     "steps": 14,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/testing.md. The packed test project deployed through EDGEdeck with Maps test off and the Hong Kong map left on under it: MAPS in the hub, HONG KONG's screen with its markers, districts and gang rows, travel in and back. Not deployed: it waits for the owner's OK"
+    },
     {
      "name": "The map editor, markers, districts and gangs (E1 and E2, 0.1.0)",
      "steps": 17,
@@ -5984,7 +5999,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's hand test of 0.1.0",
+    "The owner's hand tests of 0.2.0: the editor, Add to Project in the editor, and the baked map in the game",
     "REDnode: the walkable-city spikes (road fill F1's second build awaits its look), a separate line of work from the editor"
    ],
    "ownerActions": [
@@ -6002,7 +6017,8 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [
-    "The map framework is not defined yet",
+    "The map framework has its game script only; its REDnode side is not defined yet",
+    "Two map mods installed together clash: each replaces the game's menu list and carries the framework's script",
     "The Hong Kong scene is real map data (OpenStreetMap under ODbL, SRTM): not for release as it is"
    ]
   },
