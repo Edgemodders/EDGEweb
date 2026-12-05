@@ -4050,7 +4050,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; two findings on the on box fixed the same day (1d87a3e). The owner's run: hear step 1, step 5 again"
+     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1"
     },
     {
      "name": "In-game test 9: a sound on a thing in the world (on:)",
@@ -4182,7 +4182,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EQ11",
-     "what": "Finish the #7 hand test (F5, docs/testing.md; it ran as expected by script on 2026-12-05): hear step 1, ▶ F and ▶ M play the right take on each line; then step 5 again: a value that is not a NodeRef is not saved, and `mq000_tr_vs_apartment` is offered its #",
+     "what": "Finish the #7 hand test (F5, docs/testing.md; every step ran as expected by script on 2026-12-05): hear step 1, ▶ F and ▶ M on each line of \"You're home\" play the right take, female and male",
      "since": "2026-12-04"
     },
     {
@@ -4204,7 +4204,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-05 (the #7 hand test ran by script, its two findings fixed in 1d87a3e; owner tests EQ11 to EQ14 to run)"
+   "checkedBy": "EDGEquest session, 2026-12-05 (the #7 hand test ran by script, its findings fixed in 1d87a3e and 56ba1c6; owner tests EQ11 to EQ14 to run)"
   },
   {
    "name": "EDGEhack",

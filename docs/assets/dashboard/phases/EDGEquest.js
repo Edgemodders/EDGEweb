@@ -156,7 +156,7 @@ window.EDGE_PHASES["EDGEquest"] = {
      "cost": "nothing",
      "what": "Voice takes play on the Storyboard, a tag in a line stays out of its subtitle, and a sound step can name a thing in the world.",
      "needs": [
-      "EDGEquest's repo at 1d87a3e or later, run with F5",
+      "EDGEquest's repo at 56ba1c6 or later, run with F5",
       "EDGEwave 0.2.0 or later installed (for step 4's picker)",
       "The test project `E:\\Modding\\Cyberpunk 2077\\Projects\\EDGEquest_Q2`, which has voice takes, or a copy of it"
      ],
@@ -188,13 +188,14 @@ window.EDGE_PHASES["EDGEquest"] = {
       {
        "n": "5",
        "do": "On the sound step, type `#mq000_tr_vs_apartment` in the **on** box; clear it; then type `the door`",
-       "expect": "The YAML gets `on: \"#mq000_tr_vs_apartment\"`; clearing it removes the `on:`. `the door` is not saved: a warning names what on: takes, the box keeps the text and the board stays. `mq000_tr_vs_apartment` (no #) gets \"Did you mean \"#mq000_tr_vs_apartment\"?\""
+       "expect": "The YAML gets `on: \"#mq000_tr_vs_apartment\"`; clearing it removes the `on:`. `the door` is not saved: a warning names what on: takes, the box keeps the text and the board stays. `mq000_tr_vs_apartment` (no #) gets \"Did you mean \"#mq000_tr_vs_apartment\"?\"",
+       "done": true
       }
      ],
      "after": "Put the changed line back and remove the test sound step, or delete the copy.",
      "report": "Each step's number, and what differed.",
      "source": "EDGEquest docs/testing.md, \"In the game (Q2)\", #7 hand test",
-     "result": "Run by script 2026-12-05 by EDGEweb's session, in a copy of the project: all 5 steps as expected; step 1 by the page's state only, since a script cannot hear. Two findings fixed the same day (1d87a3e): a bad on: value was saved and hid the whole board, and a name without its # got no hint. Left for the owner: hear step 1, and step 5 with the fix."
+     "result": "Run by script 2026-12-05 by EDGEweb's session, in a copy of the project: all 5 steps as expected; step 1 by the page's state only, since a script cannot hear. Two findings fixed the same day (1d87a3e): a bad on: value was saved and hid the whole board, and a name without its # got no hint. Left for the owner: hear step 1, and step 5 with the fix. Step 5 ran again at 1d87a3e, as expected; a lowercase v, taken for a bare name, counts as V since 56ba1c6. Left for the owner: hear step 1."
     },
     {
      "name": "In-game test 9: a sound on a thing in the world (on:)",
