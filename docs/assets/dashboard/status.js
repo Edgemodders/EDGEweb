@@ -4136,21 +4136,26 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Not built yet; holds up no release, phase or wiki claim (an experiment for Q8 Happenings, after X2). EDGEquest's session builds it only on the owner's go, and after X2 the owner's direction moved to a Trauma Team look on MaxTac's Surveyor, so no owner item"
+     "note": "Not built yet; holds up no release, phase or wiki claim (an experiment for Q8 Happenings, after X2). EDGEquest's session builds it only on the owner's go, and after X2 the owner's direction moved to a Trauma Team look on MaxTac's Surveyor, so no owner item",
+     "waits": "nothing"
     },
     {
      "name": "#7 hand test: take play buttons, tags in the line, a sound's on box, the picker's note",
      "steps": 5,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1. Hearing is the owner's: no script can tell a female take from a male one (EQ11)"
+     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1. Hearing is the owner's: no script can tell a female take from a male one (EQ11)",
+     "waits": "owner",
+     "ref": "EQ11"
     },
     {
      "name": "In-game test 9: a sound on a thing in the world (on:)",
      "steps": null,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Planned 2026-12-04: in the game, a sound step on a thing found with RedHotTools near V's door, heard from that thing; the owner's (EQ12)"
+     "note": "Planned 2026-12-04: in the game, a sound step on a thing found with RedHotTools near V's door, heard from that thing; the owner's (EQ12)",
+     "waits": "owner",
+     "ref": "EQ12"
     },
     {
      "name": "In-game test 10: voiced lines (EDGEwave's V2 step 17)",
@@ -4299,7 +4304,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-05 (unpassed hand tests matched to owner items: #7 EQ11, test 9 EQ12, X1 holds up nothing; in-game test 10 passed, EQ13)"
+   "checkedBy": "EDGEquest session, 2026-12-05 (waits and ref on the open hand tests: #7 owner EQ11, test 9 owner EQ12, X1 nothing; in-game test 10 passed, EQ13)"
   },
   {
    "name": "EDGEhack",
