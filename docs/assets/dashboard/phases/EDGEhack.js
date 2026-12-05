@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEhack"] = {
- "checkedBy": "first pass by EDGEweb's session from EDGEhack's docs/testing.md at 2a49f1e, 2026-12-04; the session that looks after EDGEhack (REDnode's) has not checked it",
+ "checkedBy": "first pass by EDGEweb's session from EDGEhack's docs/testing.md at 2a49f1e; checked and corrected by the REDnode session (Claude), 2026-12-04",
  "phases": {
   "H4": {
    "summary": "Try Live and assistants: a quickhack being edited goes into the running game without packing a mod, and Claude Code can make, change, pack and try quickhacks through EDGEhack's server.",
@@ -56,11 +56,10 @@ window.EDGE_PHASES["EDGEhack"] = {
      ],
      "before": "With the game closed, turn both spikes on in EDGEdeck, turn EDGEhack_Test1 off, and deploy. Each time you press a button in the spike's window: F10, click the button, F10, then scan an enemy again.",
      "steps": [
-      { "n": "Set up", "do": "Load a save. In REDnode's launcher (F10), switch on **Console** and **EDGEhack scripts spike**. In the Console, run `await game.player.addItem(\"Items.OverheatLvl2Program\")` and put Rare Overheat in the cyberdeck", "expect": "The spike's window opens and its log says \"Watching\"" },
-      { "n": "Save", "do": "Make a save", "expect": "A save to come back to" },
+      { "n": "1", "do": "Load a save. In REDnode's launcher (F10), switch on **Console** and **EDGEhack scripts spike**. In the Console, run `await game.player.addItem(\"Items.OverheatLvl2Program\")` and put Rare Overheat in the cyberdeck", "expect": "The spike's window opens and its log says \"Watching\"" },
       { "n": "16", "do": "Press **Effect**, then upload Overheat on an enemy", "expect": "They burn, and are poisoned too. The log has \"a status effect from V: true\" and lists Poisoned each second" },
       { "n": "18", "do": "Press **Nothing** and upload Overheat into a group until it spreads", "expect": "A \"Landed\" line for each enemy it reached" },
-      { "n": "End", "do": "Press **Counts**, then quit the game", "expect": "Tell Claude, who reads the logs" }
+      { "n": "21", "do": "Press **Counts** in the spike's window, then quit the game", "expect": "Tell Claude anything that looked wrong; Claude reads TweakXL's, redscript's and REDnode's logs" }
      ],
      "after": "Turn the two spikes off in EDGEdeck and deploy.",
      "result": "Both passed by the owner on 2026-12-04. Step 16: with Epic Contagion in the deck the poison was removed within a second; with it out, the log listed Poisoned for about 6 seconds beside the burn. Step 18: at 19:14:13 Overheat spread and the log has a Landed line for each of two enemies in the same second; one arrived with two stacks of the burn, noted and not explained. The other 19 steps passed on 2026-11-05.",

@@ -978,8 +978,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "CON",
-      "title": "The Console resizable, and its ✕ asks before closing while TweakDB changes made from it are in place (tweakdb.changes() in the package): built in REDnode 0.79.0 on 2026-11-30",
-      "status": "built, tests pending"
+      "title": "The Console resizable, and its ✕ asks before closing while TweakDB changes made from it are in place (tweakdb.changes() in the package): built in REDnode 0.79.0 on 2026-11-30; passed in game 2026-11-30 (laptop, 0.80.0)",
+      "status": "done"
      },
      {
       "id": "#54a",
@@ -1570,7 +1570,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-03 (#48 closed at EDGEdirector's word; #47 and #50 answered; 0.86.0 built, not deployed); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase pages written for #57, ME1-ME4, MP and CON; CON done; 0.86.0 deployed, its test not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
@@ -2359,8 +2359,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "K4a",
-      "title": "keys.* on the shared key store, decrypted in .NET, off unless started with --keys; released in 0.18.0 on 2026-11-21, for REDcode's Keys (REDcode #33)",
-      "status": "built, tests pending"
+      "title": "keys.* on the shared key store, decrypted in .NET, off unless started with --keys; released in 0.18.0 on 2026-11-21, for REDcode's Keys (REDcode #33); REDcode's Keys (K4b) passed with the owner on 2026-11-21 and shipped in REDcode 0.10.16",
+      "status": "done"
      },
      {
       "id": "#22",
@@ -2462,7 +2462,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": "owner",
-     "note": "REDcode's G1 and G2 are not started"
+     "note": "REDcode's Game view (G2) passed on 2026-11-23 and 2026-11-29 on its interim PowerShell helper; REDcode moves to window.* after its M2, with no test written yet"
     },
     {
      "name": "Scratch check and probe on #24's build",
@@ -2481,9 +2481,9 @@ window.EDGE_STATUS = {
     {
      "name": "REDcode's use of #23 and #24 (sector layers, buffer edits)",
      "steps": null,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "Waits for REDcode to use them and for a REDbridge release"
+     "note": "#24: REDcode's A modder's report test (R9, a copy's transform edited inside a WorldTransformsBuffer) passed with the owner on 2026-12-04; left: REDcode raising its minimum to 0.20.0. #23: REDcode does not use it yet, no test written"
     },
     {
      "name": "Scratch check and probe on #25's build",
@@ -2589,7 +2589,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-03 (#28 fixed on main, not released)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase pages written; K4a done; #28 fixed on main, not released)"
   },
   {
    "name": "EDGEdeck",
@@ -6251,14 +6251,14 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "First run 2026-11-14 showed crossed headers; fixed, retest after a game restart pending"
+     "note": "First run 2026-11-14 showed crossed headers; the fix has been in the game since 2026-11-14, so the retest only needs running"
     },
     {
      "name": "PartLine: the lit part's line under the enemy's name",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Waits for a deploy with the game closed"
+     "note": "Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); its steps are not written yet"
     },
     {
      "name": "V14 and V15",
@@ -6270,11 +6270,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    {
-     "who": "owner",
-     "what": "Restart the game and retest V13; deploy PartLine with the game closed",
-     "ref": "CLAUDE.md"
-    },
     {
      "who": "owner",
      "what": "Decide the duration clock, switching enemies, zoom and which parts show",
@@ -6297,7 +6292,7 @@ window.EDGE_STATUS = {
     "One redscript compile error stops every script in the game; it happened on 2026-11-14",
     "Spikes V1 to V12 are checked by the REDnode session; V13 onward is VATS-repo work nobody has confirmed"
    ],
-   "checkedBy": "REDnode session (V1 to V12 only), 2026-11-16"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase pages for V9, V13, V15; PartLine is in the game)"
   },
   {
    "name": "EDGErepo",
@@ -6365,7 +6360,7 @@ window.EDGE_STATUS = {
     "Anyone who can move v1 can run code with the organization's Nexus key",
     "A bad tag move breaks every tool's next release"
    ],
-   "checkedBy": "REDnode session, 2026-11-25 (EDGEweb's nudge: #51 step 1 and #57's Saves spike built in 0.74.0; REDbridge #22's asks; EDGErepo #1)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase page for R1)"
   },
   {
    "name": "EDGEweb",
