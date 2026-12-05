@@ -13,6 +13,10 @@ two-letter `code` and the next number after the tool's `ownerSeq`; a number is n
 A full refresh sets `asOf` to the day it ran (the owner's word, 2026-12-04), so the page's fallback
 date never falls behind the nightly run. `--refs` leaves it alone.
 
+It also checks the hand tests and only reports: one that is not passed must say what it waits on
+(`waits`: owner, script, other or nothing), and one that waits on the owner must name an open owner
+action by `ref`. `python tools/dashboard/refresh.py --check` does only that and writes nothing.
+
 Run from the EDGEweb folder:  python tools/dashboard/refresh.py
 """
 import datetime
@@ -74,6 +78,33 @@ def owner_refs(data, today, first_seen=None):
     return added
 
 
+WAITS = ("owner", "script", "other", "nothing")
+
+
+def test_check(data):
+    """Prints each hand test that is not passed and does not say what it waits on, or waits on the
+    owner without the ref of an open owner item. It changes nothing. Returns how many it found."""
+    found = 0
+    for tool in data["tools"]:
+        open_refs = {a.get("ref") for a in tool.get("ownerActions") or [] if isinstance(a, dict) and not a.get("done")}
+        for test in tool.get("handTests") or []:
+            if str(test.get("status", "")).lower() in PASSED:
+                continue
+            waits, ref, why = test.get("waits"), test.get("ref"), None
+            if waits not in WAITS:
+                why = f'"waits" is {json.dumps(waits)}, not one of {", ".join(WAITS)}'
+            elif waits == "owner" and not ref:
+                why = "waits on the owner but has no ref"
+            elif waits == "owner" and ref not in open_refs:
+                why = f"its ref {ref} is not an open owner action of {tool['name']}"
+            if why:
+                found += 1
+                print(f"{tool['name']}: {str(test.get('name'))[:60]}: {why}", file=sys.stderr)
+    print(f"{found} hand tests to sort (python tools/dashboard/refresh.py --check lists them)" if found
+          else "every hand test not passed says what it waits on")
+    return found
+
+
 def write(text, start, data):
     FILE.write_text(text[:start] + json.dumps(data, indent=1, ensure_ascii=False) + ";\n", encoding="utf-8", newline="\n")
 
@@ -83,10 +114,14 @@ def main():
     start = text.index(HEAD) + len(HEAD)
     data = json.loads(text[start:text.rindex(";")])
     today = datetime.date.today().isoformat()
+    if "--check" in sys.argv:
+        test_check(data)
+        return
     if "--refs" in sys.argv:
         added = owner_refs(data, today)
         write(text, start, data)
         print(f"{added} new refs written to {FILE.relative_to(ROOT)}")
+        test_check(data)
         return
 
     data["asOf"] = today
@@ -129,6 +164,7 @@ def main():
     owner_refs(data, today)
     write(text, start, data)
     print(f"{len(data['issues'])} open issues, {len(data['tools'])} tools written to {FILE.relative_to(ROOT)}")
+    test_check(data)
 
 
 if __name__ == "__main__":
