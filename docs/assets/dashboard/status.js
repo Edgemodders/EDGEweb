@@ -2683,7 +2683,8 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "The owner's account is Premium; covered by the smoke test and a contributor's use. Waits on a free Nexus account (a second account or a contributor's), as test 48; no owner item yet. Released in 0.31.0, holds up no release or phase"
+     "note": "The owner's account is Premium; covered by the smoke test and a contributor's use. Waits on a free Nexus account (a second account or a contributor's), as test 48; no owner item yet. Released in 0.31.0, holds up no release or phase",
+     "waits": "other"
     },
     {
      "name": "31 FOMOD, first install",
@@ -2697,7 +2698,8 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-12-04: the owner's first run (0.34.4) failed with EPERM on the reinstall's folder swap; fixed in 46e8abc. Rerun the same day with a test build: reinstalled with the variant picked, no EPERM. The REDbridge-running case run by script only (11-25); the owner closed ED1 on 2026-12-04. Holds up nothing: ED1 was closed with that case run by script only. Kept as a note: the wording of a dialog about clearing a notification, if it comes back"
+     "note": "2026-12-04: the owner's first run (0.34.4) failed with EPERM on the reinstall's folder swap; fixed in 46e8abc. Rerun the same day with a test build: reinstalled with the variant picked, no EPERM. The REDbridge-running case run by script only (11-25); the owner closed ED1 on 2026-12-04. Holds up nothing: ED1 was closed with that case run by script only. Kept as a note: the wording of a dialog about clearing a notification, if it comes back",
+     "waits": "nothing"
     },
     {
      "name": "33 FOMOD choices from Vortex",
@@ -2711,35 +2713,43 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Left to the field (the owner's decision, 2026-12-04): no FOMOD mod has had such an update, and it can't be made on demand. Waits on a FOMOD mod whose Nexus update changes its installer; no owner item until one appears"
+     "note": "Left to the field (the owner's decision, 2026-12-04): no FOMOD mod has had such an update, and it can't be made on demand. Waits on a FOMOD mod whose Nexus update changes its installer; no owner item until one appears",
+     "waits": "other"
     },
     {
      "name": "35 FOMOD in Update all (Premium)",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Left to the field (the owner's decision, 2026-12-04): it needs a FOMOD mod with a new release on Nexus. Waits on such a release; no owner item until one appears"
+     "note": "Left to the field (the owner's decision, 2026-12-04): it needs a FOMOD mod with a new release on Nexus. Waits on such a release; no owner item until one appears",
+     "waits": "other"
     },
     {
      "name": "36 Changed files: Keep all / Put all back",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.33.0. Run by script on 2026-11-25 (EDGEweb), all three ways as expected (docs/testing.md); left: the owner's own run (ED10). Holds up no release or phase"
+     "note": "Since 0.33.0. Run by script on 2026-11-25 (EDGEweb), all three ways as expected (docs/testing.md); left: the owner's own run (ED10). Holds up no release or phase",
+     "waits": "owner",
+     "ref": "ED10"
     },
     {
      "name": "38 Nexus links after the forwarder fix",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.33.0; on a PC where EDGEdeck held Nexus links with 0.32.0 or older. That first half (the log saying the old forwarder was replaced) needs a PC still on 0.32.0 or older; none is known, so it holds up nothing. Left: the nxm entry's command and a Mod manager download with no console window, checked during test 47 where EDGEdeck handles download links (ED9). On the PC EDGEdeck's session works on, Vortex holds nxm links (read 2026-12-05). Not by script: the owner's own registry and Nexus account"
+     "note": "Since 0.33.0; on a PC where EDGEdeck held Nexus links with 0.32.0 or older. That first half (the log saying the old forwarder was replaced) needs a PC still on 0.32.0 or older; none is known, so it holds up nothing. Left: the nxm entry's command and a Mod manager download with no console window, checked during test 47 where EDGEdeck handles download links (ED9). On the PC EDGEdeck's session works on, Vortex holds nxm links (read 2026-12-05). Not by script: the owner's own registry and Nexus account",
+     "waits": "owner",
+     "ref": "ED9"
     },
     {
      "name": "37 EDGEmods link from a browser click (EDGEdeck#16 part 1)",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.33.0; without the EDGEmods extension (R4) only the 'needs the extension' message can be seen. The owner's (ED10): it opens a link in the owner's own editor and changes which program holds edgemods:// links, so not by script (EDGEdeck holds them on the PC EDGEdeck's session works on, read 2026-12-05). Holds up no release or phase"
+     "note": "Since 0.33.0; without the EDGEmods extension (R4) only the 'needs the extension' message can be seen. The owner's (ED10): it opens a link in the owner's own editor and changes which program holds edgemods:// links, so not by script (EDGEdeck holds them on the PC EDGEdeck's session works on, read 2026-12-05). Holds up no release or phase",
+     "waits": "owner",
+     "ref": "ED10"
     },
     {
      "name": "39 Mods view row icons: Deploy, Check for updates, Update",
@@ -2753,91 +2763,116 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.34.1. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase"
+     "note": "Since 0.34.1. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
+     "waits": "owner",
+     "ref": "ED10"
     },
     {
      "name": "41 Unpacking after a background update (7za gone)",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.34.2. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase"
+     "note": "Since 0.34.2. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
+     "waits": "owner",
+     "ref": "ED10"
     },
     {
      "name": "42 FOMOD messages for a mod without a version",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.34.3. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase"
+     "note": "Since 0.34.3. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
+     "waits": "owner",
+     "ref": "ED10"
     },
     {
      "name": "43 Files under r6 are placed (r6/storages, the players' HUD Painter report)",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.34.4. Run by script on 2026-11-27 with the released vsix on a scratch profile (EDGEweb), as expected; the real HUD Painter not run; left: the owner's own run, with the real HUD Painter (ED10). Holds up no release or phase"
+     "note": "Since 0.34.4. Run by script on 2026-11-27 with the released vsix on a scratch profile (EDGEweb), as expected; the real HUD Painter not run; left: the owner's own run, with the real HUD Painter (ED10). Holds up no release or phase",
+     "waits": "owner",
+     "ref": "ED10"
     },
     {
      "name": "44 Game label 'version unknown' and the archive log",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.34.4. Run by script on 2026-11-27 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase"
+     "note": "Since 0.34.4. Run by script on 2026-11-27 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
+     "waits": "owner",
+     "ref": "ED10"
     },
     {
      "name": "45 Requirements of a framework, no sign-in",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; nothing left for a script; left: the owner's own run (ED9, one sitting on a scratch library with 46, 47, 49, 51 and 52)"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; nothing left for a script; left: the owner's own run (ED9, one sitting on a scratch library with 46, 47, 49, 51 and 52)",
+     "waits": "owner",
+     "ref": "ED9"
     },
     {
      "name": "46 'needs 1 mod', the Needs filter and the details",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; its three side findings (a filter left empty, the loadout count, a UTC date) fixed in c28ac68 and rerun by script on 2026-12-03 at c28ac68, as expected; the red (2026-12-04) run by script at 6032811, as expected (icons red, names stay the theme's colour by design); the page's needs link moved above the status in f16e92a; nothing left for a script; left: the owner's own run (ED9)"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; its three side findings (a filter left empty, the loadout count, a UTC date) fixed in c28ac68 and rerun by script on 2026-12-03 at c28ac68, as expected; the red (2026-12-04) run by script at 6032811, as expected (icons red, names stay the theme's colour by design); the page's needs link moved above the status in f16e92a; nothing left for a script; left: the owner's own run (ED9)",
+     "waits": "owner",
+     "ref": "ED9"
     },
     {
      "name": "47 Requirements from Nexus, Premium",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0; never run. Needs a Premium sign-in and a Mod manager download with EDGEdeck handling download links, on a scratch library as test 45 says: the owner's (ED9)"
+     "note": "For 0.35.0; never run. Needs a Premium sign-in and a Mod manager download with EDGEdeck handling download links, on a scratch library as test 45 says: the owner's (ED9)",
+     "waits": "owner",
+     "ref": "ED9"
     },
     {
      "name": "48 Requirements from Nexus, free account",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0; never run. Waits on a free Nexus account (the owner's is Premium: a second account or a contributor's) with EDGEdeck handling download links; no owner item yet"
+     "note": "For 0.35.0; never run. Waits on a free Nexus account (the owner's is Premium: a second account or a contributor's) with EDGEdeck handling download links; no owner item yet",
+     "waits": "other"
     },
     {
      "name": "49 Requirements from the command line and assistants",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; step 4 (the stop at a mod that is on, and \"in the library, off\") run by script at 6032811, as expected; nothing left for a script; left: the owner's own run (ED9)"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; step 4 (the stop at a mod that is on, and \"in the library, off\") run by script at 6032811, as expected; nothing left for a script; left: the owner's own run (ED9)",
+     "waits": "owner",
+     "ref": "ED9"
     },
     {
      "name": "50 REDmod mods prepared after a deploy",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0 (#18): redMod.exe never read a game folder with a space (all 59 of EDGEdeck's runs said No mods found). Fixed at 6032811; checked by EDGEdeck's session against a scratch root with the real redMod.exe, not on the real game. The real game is the owner's (ED8); it holds up closing #18"
+     "note": "For 0.35.0 (#18): redMod.exe never read a game folder with a space (all 59 of EDGEdeck's runs said No mods found). Fixed at 6032811; checked by EDGEdeck's session against a scratch root with the real redMod.exe, not on the real game. The real game is the owner's (ED8); it holds up closing #18",
+     "waits": "owner",
+     "ref": "ED8"
     },
     {
      "name": "51 A project folder added as a folder",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0 (#18), at 6032811; smoke covers the command line. Run by script on 2026-12-04 at 6032811 (EDGEweb), editor and command line, as expected; nothing left for a script; left: the owner's own run (ED9)"
+     "note": "For 0.35.0 (#18), at 6032811; smoke covers the command line. Run by script on 2026-12-04 at 6032811 (EDGEweb), editor and command line, as expected; nothing left for a script; left: the owner's own run (ED9)",
+     "waits": "owner",
+     "ref": "ED9"
     },
     {
      "name": "52 Reveal in File Explorer wording",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0 (#17), at 6032811. Run by script on 2026-12-04 at 6032811 (EDGEweb), as expected; (Game Folder) on a deployed mod not exercised, which a script can run (EDGEweb: a fake game folder, deploy, then Reveal); left: the owner's own run (ED9)"
+     "note": "For 0.35.0 (#17), at 6032811. Run by script on 2026-12-04 at 6032811 (EDGEweb), as expected; (Game Folder) on a deployed mod not exercised, which a script can run (EDGEweb: a fake game folder, deploy, then Reveal); left: the owner's own run (ED9)",
+     "waits": "owner",
+     "ref": "ED9"
     }
    ],
    "ownerSpotTests": [],
@@ -2893,7 +2928,7 @@ window.EDGE_STATUS = {
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "FOMOD updates with saved choices (tests 34 and 35) are left to the field: no FOMOD mod could be made to update on demand"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing"
+   "checkedBy": "EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing; each unpassed test's waits and ref set (EDGEweb's rule of 2026-12-05)"
   },
   {
    "name": "EDGEbuilder",
