@@ -5152,12 +5152,6 @@ window.EDGE_STATUS = {
      "ranBy": "script"
     },
     {
-     "name": "D5 in the game",
-     "steps": 10,
-     "status": "not run",
-     "note": "In the game, on the owner's PC: 0.0.23 with the Player 0.1.0, as the game app was then; answers G1 to G7"
-    },
-    {
      "name": "DR1 The Director's window",
      "steps": 13,
      "status": "passed",
