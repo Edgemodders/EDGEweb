@@ -3374,7 +3374,7 @@ window.EDGE_STATUS = {
      {
       "id": "#13",
       "title": "speakLine with ElevenLabs timings, for EDGEfab Lip Sync",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "#12",
@@ -3406,11 +3406,11 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "#13 speakLine with timings: step 3 ran by script 2026-11-27 (EDGEweb), every part as expected; what is heard (sound, mouth) waits for the owner",
+     "#13 speakLine with timings: hand test passed 2026-12-05 (the owner), every step",
      "Pack and Play's new name in Add to Project's message (#10), on main; since 2da7c08 (2026-12-04) it names Pack and Play under REDnode as the other way to hear an override, in place of the stale REDcode 0.10.3 crash warning",
      "Add to Project's Pick a game sound to replace… row: built on main e64e68a (2026-12-04, the owner's go); the smoke with its new step passed on f353c55 (EDGEweb, 2026-12-04); A3 hand test step 14's editor part as expected by script, its in-game part the owner's",
-     "Character Voices' clone from game lines behind the rights question: built on main 06cc8c2 (2026-12-04, EW5); #13 hand test step 8 not run",
-     "Re-Voice and Speak Line's Line menu (the line sent, fixed at open) and new tracks on top of the lanes, the owner's finding of 2026-12-05: built on main 9c3546f; unit tests pass; the smoke updated, not rerun; V1 hand test step 12 not run (EW10)",
+     "Character Voices' clone from game lines behind the rights question: built on main 06cc8c2 (2026-12-04, EW5); #13 hand test step 8 passed 2026-12-05 (the owner)",
+     "Re-Voice and Speak Line's Line menu (the line sent, fixed at open) and new tracks on top of the lanes, the owner's finding of 2026-12-05: built on main 9c3546f; unit tests pass; the smoke updated, not rerun; V1 hand test step 12 passed 2026-12-05 (the owner, EW10)",
      "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 (heard in the game) is the owner's to run (EW8): EDGEquest's voice-over map writer is on its main, 776324f (2026-12-04)"
     ]
    },
@@ -3432,9 +3432,9 @@ window.EDGE_STATUS = {
     {
      "name": "V1 Voice tools",
      "steps": 12,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Steps 1 to 11 passed by 2026-11-06. Step 12 added 2026-12-05 for the owner's finding (Re-Voice on a game line sent the last Speak Line or Re-Voice take, the selected track, so it spoke that take's words; the new track went below the last lane): the Line menu and new tracks on top, main 9c3546f; not run (EW10)"
+     "note": "Steps 1 to 11 passed by 2026-11-06. Step 12 added 2026-12-05 for the owner's finding (Re-Voice on a game line sent the last Speak Line or Re-Voice take, the selected track, so it spoke that take's words; the new track went below the last lane): the Line menu and new tracks on top, main 9c3546f; passed the same day (EW10)"
     },
     {
      "name": "V2 Voice a quest",
@@ -3460,9 +3460,9 @@ window.EDGE_STATUS = {
     {
      "name": "Speaking a line with timings (#13)",
      "steps": 9,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 7 rewritten 2026-11-29 (the owner's new rule: the game's audio is sent once the modder confirms the right, not refused; built on main c8b8d50); its parts that send nothing ran by script 2026-11-30 (EDGEweb, main 78b156d), as expected; the terms link and I have the right to send it are for the owner; step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner. Step 8 added 2026-12-04 (Character Voices' clone from a character's game lines behind the rights question, main 06cc8c2): not run; for the owner, since it sends game audio"
+     "note": "Passed 2026-12-05: the owner's last round, step 3's sound and mouth and the sending halves of steps 7 and 8, all pass. Earlier, 2026-11-22: every step but 3 passed (1, 1b, 2, 4, 5, 6, 7); step 7 rewritten 2026-11-29 (the owner's new rule: the game's audio is sent once the modder confirms the right, not refused; built on main c8b8d50); its parts that send nothing ran by script 2026-11-30 (EDGEweb, main 78b156d), as expected; the terms link and I have the right to send it are for the owner; step 3 (a character with no voice) ran by script 2026-11-27 (EDGEweb, REDcode 0.10.17's Lip Sync tab): every part as expected, the credits question after the picker by design (step text corrected); the sound and mouth not judged, for the owner. Step 8 added 2026-12-04 (Character Voices' clone from a character's game lines behind the rights question, main 06cc8c2): not run; for the owner, since it sends game audio"
     },
     {
      "name": "Shared keys (#12, #14)",
@@ -3501,8 +3501,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW4",
-     "what": "EDGEwave #13 hand test (docs/testing.md, Speaking a line with timings): step 7's half that sends game audio, which a script must not press: on a game line, Speak in the line's voice > I have the right to send it (makes a clone on your ElevenLabs account, spends credits; Re-Voice on the same line then asks nothing; another game line asks once), and Read ElevenLabs' terms (opens your browser, then asks again). Also step 3's sound and mouth (EDGEweb ran it by script 2026-11-27; a script cannot judge them), and step 8, added 2026-12-04: Character Voices' clone of a character's game lines behind the same question (sends game audio). The steps are on the #13 phase page",
-     "since": "2026-11-29"
+     "what": "EDGEwave #13 hand test (docs/testing.md, Speaking a line with timings): step 7's half that sends game audio, which a script must not press: on a game line, Speak in the line's voice > I have the right to send it (makes a clone on your ElevenLabs account, spends credits; Re-Voice on the same line then asks nothing; another game line asks once), and Read ElevenLabs' terms (opens your browser, then asks again). Also step 3's sound and mouth (EDGEweb ran it by script 2026-11-27; a script cannot judge them), and step 8, added 2026-12-04: Character Voices' clone of a character's game lines behind the same question (sends game audio). The steps are on the #13 phase page. Done: the owner, 2026-12-05: step 3's sound and mouth, and the sending halves of steps 7 and 8, all pass; #13's hand test passed",
+     "since": "2026-11-29",
+     "done": "2026-12-05"
     },
     {
      "ref": "EW5",
@@ -3534,14 +3535,15 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW10",
-     "what": "V1 hand test step 12 (docs/testing.md), your finding of 2026-12-05, fixed on main 9c3546f: reload the F5 host, open Carol's mix (or any game voice line with Speak Line takes), click the game line's lane, Re-Voice. The Line menu at the top should name the game line; Into one of your ElevenLabs voices, Re-Voice: the new track is track 1, on top and in view, with Carol's own words in that voice. Re-Voice again with the new take selected: the menu names the take; switch it to the game line. Sends game audio and spends a few credits",
-     "since": "2026-12-05"
+     "what": "V1 hand test step 12 (docs/testing.md), your finding of 2026-12-05, fixed on main 9c3546f: reload the F5 host, open Carol's mix (or any game voice line with Speak Line takes), click the game line's lane, Re-Voice. The Line menu at the top should name the game line; Into one of your ElevenLabs voices, Re-Voice: the new track is track 1, on top and in view, with Carol's own words in that voice. Re-Voice again with the new take selected: the menu names the take; switch it to the game line. Sends game audio and spends a few credits. Done: the owner, 2026-12-05: step 12 passes",
+     "since": "2026-12-05",
+     "done": "2026-12-05"
     }
    ],
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-12-05 (the owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top; V1 step 12 is EW10. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
+   "checkedBy": "EDGEwave session, 2026-12-05 (the owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
   },
   {
    "name": "EDGEmat",
