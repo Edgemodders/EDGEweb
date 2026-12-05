@@ -12,7 +12,7 @@ window.EDGE_PHASES["EDGEmap"] = {
    "waitsOn": [
     "The owner's hand test"
    ],
-   "notes": "The editor's page was looked at on 2026-12-04 outside VS Code, in a stand-in window fed the Hong Kong models. The extension inside VS Code has never been run by a person: this test is its first.",
+   "notes": "The extension has run inside VS Code only by script (EDGEweb's session, night of 2026-12-04, every step as expected). The owner's test is the first by a person.",
    "links": [
     { "label": "The tests in EDGEmap's repo", "url": "https://edgemodders.github.io/EDGEmap/testing.html" },
     { "label": "Design", "url": "https://edgemodders.github.io/EDGEmap/design.html" }
@@ -48,7 +48,7 @@ window.EDGE_PHASES["EDGEmap"] = {
      ],
      "after": "Close the second VS Code window. The test map can be deleted.",
      "report": "Pass or fail by step number, what you saw where it differed, and for step 3 whether the look is close enough to the game's map.",
-     "result": "Not run. The page alone was looked at outside VS Code on 2026-12-04 with the Hong Kong models: the plane, the eight models, a marker placed by a click.",
+     "result": "Not run by the owner. Run by script on the night of 2026-12-04 by EDGEweb's session (a scratch clone of main in VS Code on a scratch profile, real mouse events): every step as expected. Seen: a dragged marker takes the height of what is under the pointer where it is dropped (0 where there is no model), and a reopened map starts in the default tilted view.",
      "source": "EDGEmap docs/testing.md, \"The map editor, markers, districts and gangs (E1 and E2, EDGEmap 0.1.0)\""
     }
    ]
@@ -93,7 +93,7 @@ window.EDGE_PHASES["EDGEmap"] = {
      ],
      "after": "Go on with steps 16 and 17 on E1's page.",
      "report": "Pass or fail by step number, and what you saw where it differed.",
-     "result": "Not run. The page alone was looked at outside VS Code on 2026-12-04: a district drawn by clicks, with its label.",
+     "result": "Not run by the owner. Run by script on the night of 2026-12-04 by EDGEweb's session, with the rest of the editor's test: steps 10 to 15 as expected.",
      "source": "EDGEmap docs/testing.md, \"The map editor, markers, districts and gangs (E1 and E2, EDGEmap 0.1.0)\""
     }
    ]
@@ -131,7 +131,7 @@ window.EDGE_PHASES["EDGEmap"] = {
       "REDbridge and the installed game, both found by themselves on the dev PC (settings `edgemap.redbridge` and `edgemap.gameDir` name them otherwise)",
       "Any PNG pictures to use as icons"
      ],
-     "before": "Best after the editor's own test (E1, E2). In the EDGEmap repo's window press **F5** and pick **Run EDGEmap**. In the second window open the folder `E:\\Modding\\Cyberpunk 2077\\Projects\\HongKongEDGEmap`. The button writes into that project's `source` folder; the project was made for this test. Never run inside VS Code before: this is its first run there.",
+     "before": "Best after the editor's own test (E1, E2). In the EDGEmap repo's window press **F5** and pick **Run EDGEmap**. In the second window open the folder `E:\\Modding\\Cyberpunk 2077\\Projects\\HongKongEDGEmap`. The button writes into that project's `source` folder; the project was made for this test.",
      "steps": [
       { "n": "1", "do": "Click the EDGEmap icon, and open `hongkong.edgemap.json` from the Maps view", "expect": "The city, its five districts and three markers" },
       { "n": "2", "do": "Click empty ground so the map itself is selected, and look at Properties", "expect": "**Place in the world** -12000, 0, 30. **V can stand in this place** ticked. An **Add to Project** button" },
@@ -145,7 +145,7 @@ window.EDGE_PHASES["EDGEmap"] = {
      ],
      "after": "Close the second window. Tell the session you gave icons: the packed build for the game test was made before them, so it must be packed again for the icons to show in the game.",
      "report": "Pass or fail by step number, the message's words where they differed, and what the icon sheet looked like at step 7.",
-     "result": "Not run. Checked without the editor on 2026-12-04: the same bake from a command line on this map wrote the same files in 49 s, the meshes' boxes match the Hong Kong meshes proven in the game, and a ready-made icon sheet imported as a texture with its atlas. The page drawing the sheet (step 7) is unverified.",
+     "result": "Not run by the owner. Run by script on the night of 2026-12-04 by EDGEweb's session (VS Code on a scratch profile, a scratch project, REDbridge 0.22.0, the game not started): all 9 steps as expected, the bake in 44 s, and the icon sheet at step 7 drawn right, its first check. One bake on REDbridge 0.21.0 finished too, without icons. Seen: the map file stores icons as full paths, and no progress note was caught for the scripts.",
      "source": "EDGEmap docs/testing.md, \"Add to Project in the editor (E3, EDGEmap 0.2.0)\""
     },
     {
