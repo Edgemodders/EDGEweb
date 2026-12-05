@@ -5747,6 +5747,20 @@ window.EDGE_STATUS = {
      "note": "Connected 2026-11-22: runs once the repository has EDGEMODS_SITE and EDGEMODS_CHECKS_SECRET (docs/deploy.md, step 7)"
     },
     {
+     "name": "Downloads on this PC: sign in, download the test mod, counted once a day, Downloaded mods (R3d)",
+     "steps": "docs/testing.md, test 1",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Written 2026-12-04 for the phase pages; automated tests pass"
+    },
+    {
+     "name": "Admin on this PC: spot review, hide and show a mod, close a report, block and unblock a repository, the log (R3e)",
+     "steps": "docs/testing.md, test 2",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Written 2026-12-04 for the phase pages; automated tests pass. Needs a Google or email sign-in (a GitHub sign-in's email is not verified)"
+    },
+    {
      "name": "Sign in from VS Code with GitHub, Google and email; the status bar shows the username (R4a)",
      "steps": null,
      "status": "passed",
@@ -5768,8 +5782,15 @@ window.EDGE_STATUS = {
      "note": "Scripted runs by EDGEweb's session with its own MCP client: 2026-11-25 (six checks) and 2026-11-27 at e07c678 (the six again with four tools, mods_install's annotations, a rednode search, mods_install refusing an unknown mod and sending the test mod's link, the editor asking to sign in) and 2026-11-28 at d7ff00a (the link handed to a scratch window with --open-url: with EDGEdeck it asks to sign in; without EDGEdeck it offers Get EDGEdeck or Download the files first, as meant) and 2026-11-29 at e537f2a (both buttons pressed: Get EDGEdeck opens the Extensions view on EDGEdeck and installs nothing; Download the files asks to sign in and writes nothing) and 2026-11-30 at 58c11b6 in stable VS Code 1.148 (MCP: List Servers shows EDGEmods running; its four tools read from dist/mcp.js, not from VS Code's list, which needs a Copilot sign-in). Not seen: a real assistant's run, anything after the sign-in"
     },
     {
+     "name": "In Claude Code: find the test mod, its plan, and hand its install to VS Code with mods_install (R4d)",
+     "steps": "docs/testing.md, test 4",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Written 2026-12-04: the owner's test with a real assistant, which the scripted runs could not be"
+    },
+    {
      "name": "Install the test mod through EDGEdeck from the website's Mod manager button, deploy it and see it in the game; install it again (already there); ask Claude Code to install it with mods_install (R4c)",
-     "steps": "docs/design.md, \"R4c hand test\"",
+     "steps": "docs/testing.md, test 3",
      "status": "not run",
      "ranBy": null,
      "note": "Built 2026-11-26 against EDGEdeck 0.34; tested against a stand-in site and a stand-in EDGEdeck"
@@ -5789,8 +5810,15 @@ window.EDGE_STATUS = {
      "note": "Run 47454131134 on 2026-12-04, started by hand by the EDGEmods session: passed, ClamAV clean. Recording on the live site waits for R3h"
     },
     {
+     "name": "REDnode mods on the website: the REDnode tile, the test HUD's packages, ingame=1 (RN1, RN2)",
+     "steps": "docs/testing.md, test 5",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Written 2026-12-04 for the phase pages; needs the release check records from the setup's step 5"
+    },
+    {
      "name": "In the game: the EDGEmods app lists the REDnode test mod, signs in with a code, installs it and it runs without a restart, then removes it (RN4)",
-     "steps": "docs/design.md, \"RN4 hand test\"",
+     "steps": "docs/testing.md, test 6",
      "status": "not run",
      "ranBy": null,
      "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). The release check (built 2026-12-04) makes the PC's record for the test mod: one command before the test, in the steps"
@@ -5837,12 +5865,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD7",
-     "what": "Run the R4c hand test: install the test mod through EDGEdeck 0.34 from the website on this PC (docs/design.md, \"R4c hand test\")",
+     "what": "Run the R4c hand test: install the test mod through EDGEdeck 0.34 from the website on this PC (docs/testing.md, test 3)",
      "since": "2026-11-26"
     },
     {
      "ref": "MD9",
-     "what": "Run the RN4 hand test in the game (docs/design.md, \"RN4 hand test\"). The REDnode test mod is published (PR #4, 2026-11-29); first, one command records its release check on the PC's site (built 2026-12-04)",
+     "what": "Run the RN4 hand test in the game (docs/testing.md, test 6). The REDnode test mod is published (PR #4, 2026-11-29); first, one command records its release check on the PC's site (built 2026-12-04)",
      "since": "2026-11-27"
     },
     {
