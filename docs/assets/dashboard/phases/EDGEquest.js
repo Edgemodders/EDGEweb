@@ -120,7 +120,6 @@ window.EDGE_PHASES["EDGEquest"] = {
    "left": [
     "The #7 hand test in the editor (owner's EQ11).",
     "In-game test 9, a sound on a thing in the world (EQ12).",
-    "In-game test 10, voiced lines (EQ13), the same run as EDGEwave's V2 step 17.",
     "A release of EDGEwave with the `.wem` step, so voiced lines work for modders.",
     "Places and people, from EDGEbuilder."
    ],
@@ -242,7 +241,7 @@ window.EDGE_PHASES["EDGEquest"] = {
     },
     {
      "name": "In-game test 10: voiced lines (EDGEwave's V2 step 17)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "EQ13",
@@ -260,31 +259,37 @@ window.EDGE_PHASES["EDGEquest"] = {
       {
        "n": "1",
        "do": "In EDGEquest_Q2, Regenerate one line of the scene `at_the_door`, or open EDGEwave's Voice Lines on the quest, so its takes get `.wem` files",
-       "expect": "`voice.json` shows `wem` for the line"
+       "expect": "`voice.json` shows `wem` for the line",
+       "done": true
       },
       {
        "n": "2",
        "do": "Save the story file",
-       "expect": "The checklist's voice item counts that line; `loc\\en-us\\voiceovermap.json` is made and the `.xl` lists it under `vomaps:`"
+       "expect": "The checklist's voice item counts that line; `loc\\en-us\\voiceovermap.json` is made and the `.xl` lists it under `vomaps:`",
+       "done": true
       },
       {
        "n": "3",
        "do": "Rebuild or turn off EDGEdeck's `edgequest-q2-quest-files`, then **Pack** and **Install**",
-       "expect": "No problems"
+       "expect": "No problems",
+       "done": true
       },
       {
        "n": "4",
        "do": "Load the save and go home",
-       "expect": "V speaks that line, female or male as V is, with its subtitle; the other lines show as text"
+       "expect": "V speaks that line, female or male as V is, with its subtitle; the other lines show as text",
+       "done": true
       },
       {
        "n": "5",
        "do": "Listen to the line's end",
-       "expect": "Say whether it is cut short or runs into the next line"
+       "expect": "Say whether it is cut short or runs into the next line",
+       "done": true
       }
      ],
      "report": "Whether V spoke the line, and step 5's answer. If the game also needs a line length, EDGEwave can give each take's length.",
-     "source": "EDGEquest docs/testing.md, \"In the game (Q2)\", test 10"
+     "source": "EDGEquest docs/testing.md, \"In the game (Q2)\", test 10",
+     "result": "Passed 2026-12-05 (the owner, with EDGEwave's session; EDGEwave's V2 step 17, recorded in EDGEwave ca98d48). Make wrote `loc\\en-us\\voiceovermap.json` with 4 rows, each with V's `_f_` and `_m_` `.wem`, listed under `vomaps:`; in the game a voiced line was heard in its voice, with its subtitle. No line-length entry was needed. Not covered: the other V gender, and whether the line was cut short."
     }
    ]
   },

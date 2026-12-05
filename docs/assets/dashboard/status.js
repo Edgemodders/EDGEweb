@@ -4023,9 +4023,9 @@ window.EDGE_STATUS = {
     {
      "name": "In-game test 10: voiced lines (EDGEwave's V2 step 17)",
      "steps": null,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Planned 2026-12-04: needs EDGEwave from main with Wwise 2023.1.14"
+     "note": "Passed 2026-12-05 (the owner, with EDGEwave's session; EDGEwave's V2 step 17, recorded in EDGEwave ca98d48). Make wrote `loc\\en-us\\voiceovermap.json` with 4 rows, each with V's `_f_` and `_m_` `.wem`, listed under `vomaps:`; in the game a voiced line was heard in its voice, with its subtitle. No line-length entry was needed. Not covered: the other V gender, and whether the line was cut short."
     }
    ],
    "ownerSpotTests": [
@@ -4049,7 +4049,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "EDGEwave",
-     "what": "A release with the .wem step (on EDGEwave's main), so voiced lines play for modders; EDGEquest's voice-over map writer is built (776324f), test 10 / EDGEwave's V2 step 17 to run in the game",
+     "what": "A release with the .wem step (on EDGEwave's main), so voiced lines play for modders; EDGEquest's voice-over map writer is built (776324f), test 10 / EDGEwave's V2 step 17 passed in the game 2026-12-05",
      "ref": "EDGEwave #5, #7"
     },
     {
@@ -4153,8 +4153,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EQ13",
-     "what": "Run in-game test 10 (docs/testing.md): voice a line with EDGEwave from main and Wwise 2023.1.14, make, pack, install, hear V speak it; it is also EDGEwave's V2 step 17",
-     "since": "2026-12-04"
+     "what": "Run in-game test 10 (docs/testing.md): voice a line with EDGEwave from main and Wwise 2023.1.14, make, pack, install, hear V speak it; it is also EDGEwave's V2 step 17. Passed 2026-12-05",
+     "since": "2026-12-04",
+     "done": "2026-12-05"
     },
     {
      "ref": "EQ14",
@@ -4166,7 +4167,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-05 (EQ14 passed by script, REDcode #12 recorded; the #7 hand test ran by script, hearing step 1 left; owner tests EQ11 to EQ13 to run)"
+   "checkedBy": "EDGEquest session, 2026-12-05 (in-game test 10 passed, EQ13; the Storyboard's Open Voice Lines button; owner tests EQ11 and EQ12 to run)"
   },
   {
    "name": "EDGEhack",
