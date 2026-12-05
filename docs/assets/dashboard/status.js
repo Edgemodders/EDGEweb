@@ -2949,7 +2949,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ST",
-      "title": "Sector Tools under World (S1 Sectors released in 0.13.2; Open in REDcode built, switched off in 0.14.0 until its test with REDcode 0.10.18 passes; S2 3D view, S3 previews; EDGEbuilder #9)",
+      "title": "Sector Tools under World (S1 Sectors released in 0.13.2; Open in REDcode passed in game 2026-12-03 with REDcode 0.10.18, on from 0.14.1, which is held for Nexus; S2 3D view, S3 previews; EDGEbuilder #9)",
       "status": "in progress"
      },
      {
@@ -3014,7 +3014,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "T0-T3",
-      "title": "Tools: plugins in a drawer, with an API (agreed 2026-11-24; T0 probe built the same day, its game check pending)",
+      "title": "Tools: plugins in a drawer, with an API (agreed 2026-11-24; T0 probe passed in game 2026-12-03, on from 0.14.1, which is held for Nexus; T1 the API next)",
       "status": "in progress"
      },
      {
@@ -5932,7 +5932,7 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "G1: Claude Code signs in, shows EDGEdeck's mods and runs Deploy after asking",
-     "steps": "EDGEguide design, \"G1 as built\", last paragraph",
+     "steps": "EDGEguide docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
      "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left"
@@ -5946,7 +5946,7 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Tours (0.0.2): a plain how-to question shows a short tour in the Steps panel; Next, Back and Close work",
-     "steps": "EDGEguide design, \"Tours\"",
+     "steps": "EDGEguide docs/testing.md, test 2",
      "status": "partly run",
      "ranBy": "owner",
      "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported"
@@ -5960,14 +5960,14 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Question titles and Delete (0.0.4, 0.0.5): each past tour is named by the question asked, and Delete takes it off the list",
-     "steps": "EDGEguide design, \"Tours\", row Past tours",
+     "steps": "EDGEguide docs/testing.md, test 3",
      "status": "not run",
      "ranBy": "owner",
      "note": "The 0.0.5 zip was sent to the owner's laptop on 2026-11-28"
     },
     {
      "name": "Press it here (0.0.6): a step about a ... menu item shows its button in the panel; pressing Deploy there asks OK first, Save as new loadout... opens its name box",
-     "steps": "EDGEguide design, \"Tours\", rows Every menu item and Pressing a step's button",
+     "steps": "EDGEguide docs/testing.md, test 4",
      "status": "not run",
      "ranBy": "owner",
      "note": "The zip was sent to the owner's laptop on 2026-11-28"
@@ -6000,7 +6000,7 @@ window.EDGE_STATUS = {
     "The other windows do not pass calls yet: the first window opened answers, focused or not",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-11-28"
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-04"
   },
   {
    "name": "EDGEmap",
