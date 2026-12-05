@@ -5604,7 +5604,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "RV",
-      "title": "EDGEmod Reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (design agreed 2026-12-02; RV1, the rules, score and API, built and tested; RV2, the pages, next)",
+      "title": "EDGEmod Reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (design agreed 2026-12-02; RV1, the rules, score and API, and RV2, the review site's pages (2026-12-04), built and tested; RV3, scores everywhere a mod shows, next)",
       "status": "in progress"
      },
      {
@@ -5623,7 +5623,6 @@ window.EDGE_STATUS = {
     "version": "first release",
     "needs": [
      "R3h: the first install on the server (docs/deploy.md), with free-speed downloads through nginx tested there",
-     "Release checks for updates (release-check), so a mod's new releases show",
      "R3f and R3g: Stripe, webhooks",
      "The owner agrees design draft 0.2 and the format"
     ]
@@ -5707,11 +5706,18 @@ window.EDGE_STATUS = {
      "note": "Not run on the server yet. Tried 2026-11-22 in an Amazon Linux 2023 container: install, update, roll-back, nginx -t, the index handover worked; certbot, Litestream and nginx downloads need the server. The server session does it when the owner says"
     },
     {
+     "name": "The release check on GitHub's runner, with ClamAV, for the REDnode test mod (report only, the site not live)",
+     "steps": "docs/registry.md, \"The release check\"",
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Run 47454131134 on 2026-12-04, started by hand by the EDGEmods session: passed, ClamAV clean. Recording on the live site waits for R3h"
+    },
+    {
      "name": "In the game: the EDGEmods app lists the REDnode test mod, signs in with a code, installs it and it runs without a restart, then removes it (RN4)",
      "steps": "docs/design.md, \"RN4 hand test\"",
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). Still needs a release check record on the PC's site (release-check, not built)"
+     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). The release check (built 2026-12-04) makes the PC's record for the test mod: one command before the test, in the steps"
     }
    ],
    "ownerSpotTests": [],
@@ -5760,7 +5766,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD9",
-     "what": "Run the RN4 hand test in the game (docs/design.md, \"RN4 hand test\"). The REDnode test mod is published (PR #4, 2026-11-29); the PC's site still needs a release check record for it, which waits on MD11",
+     "what": "Run the RN4 hand test in the game (docs/design.md, \"RN4 hand test\"). The REDnode test mod is published (PR #4, 2026-11-29); first, one command records its release check on the PC's site (built 2026-12-04)",
      "since": "2026-11-27"
     },
     {
