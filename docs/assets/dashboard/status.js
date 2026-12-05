@@ -4014,8 +4014,8 @@ window.EDGE_STATUS = {
     },
     {
      "id": "Test 8",
-     "feature": "An attribute check V passes",
-     "status": "not run",
+     "feature": "An attribute check V passes (Body medium, passed in the game 2026-12-04)",
+     "status": "passed",
      "ref": "EQ5",
      "since": "2026-11-16"
     }
@@ -4065,7 +4065,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EQ1",
-     "what": "Run the end-to-end test with a non-Corpo save (test 8 leftovers)",
+     "what": "Run the end-to-end test with a non-Corpo save: the Corpo option hidden on another lifepath (EQ4); the passed check (EQ5) passed 2026-12-04",
      "since": "2026-11-16"
     },
     {
@@ -4108,7 +4108,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-11-30 (#3, #4 and #8 closed; EDGEwave 0.2.0 out since 2026-11-07; the owner's go-aheads listed as EQ6 to EQ10)"
+   "checkedBy": "EDGEquest session, 2026-12-04 (EQ5 passed in the game; EQ4 left)"
   },
   {
    "name": "EDGEhack",
