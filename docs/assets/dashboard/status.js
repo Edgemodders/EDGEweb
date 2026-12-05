@@ -6312,7 +6312,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGErepo",
    "code": "ER",
-   "ownerSeq": 1,
+   "ownerSeq": 2,
    "group": "Shared",
    "role": "Shared scripts for the Edgemodders tools: today the Nexus Mods release tool, used at the tag v1",
    "stage": "released",
@@ -6368,14 +6368,21 @@ window.EDGE_STATUS = {
     {
      "ref": "ER1",
      "what": "Approve any move of the v1 tag: it reaches every tool's next release",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-05",
+     "outcome": "Moved for #1 (Nexus's field limits checked before any upload): v1 is now 8145a3a"
+    },
+    {
+     "ref": "ER2",
+     "what": "Fix your Nexus account, then tell a session the hold is over. Until then no tool's release updates Nexus (your word, 2026-12-05): no uploads, descriptions or changelogs",
+     "since": "2026-12-05"
     }
    ],
    "risks": [
     "Anyone who can move v1 can run code with the organization's Nexus key",
     "A bad tag move breaks every tool's next release"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (phase page for R1)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (v1 moved to 8145a3a at the owner's word, #1 closed; EDGEwave #15 filed for its Voice file's description)"
   },
   {
    "name": "EDGEweb",
