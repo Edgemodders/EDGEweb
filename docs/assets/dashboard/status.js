@@ -4720,8 +4720,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.2.0",
     "needs": [
-     "S5's hand test",
-     "Issues #1 (short Nexus changelog) and #2 (the wiki at each release)"
+     "S5's hand test"
     ]
    },
    "handTests": [
@@ -4761,7 +4760,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (S5 built in 0.2.0, hand test not run)"
+   "checkedBy": "REDnode session (Claude), 2026-12-04 (S5 built in 0.2.0, hand test not run; #1 and #2 done and closed)"
   },
   {
    "name": "EDGEfab",
