@@ -5771,14 +5771,16 @@ window.EDGE_STATUS = {
     {
      "ref": "MD11",
      "what": "Build the release-check tool now or later? It checks a published release and records the result on a site (already a gap before launch). Now: the RN4 hand test (MD9) can run on this PC, as the in-game app lists and installs only checked downloads. Later: the RN4 hand test waits until it is built, and EDGEmods goes on with other work first",
-     "since": "2026-11-29"
+     "since": "2026-11-29",
+     "done": "2026-12-04",
+     "outcome": "Now: release-check is being built, then RV2"
     }
    ],
    "risks": [
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-02"
+   "checkedBy": "EDGEmods session, 2026-12-04"
   },
   {
    "name": "EDGEguide",
