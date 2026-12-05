@@ -2329,8 +2329,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "Linux",
-      "title": "Linux build (not scheduled)",
-      "status": "planned"
+      "title": "Linux by Proton: the Windows build under Proton or Wine (decided 2026-11-29); the self-contained zip since 0.22.0, the probe passed under Proton, REDnode's Get REDbridge passed in the game. Untested: sound imports, the game loading an archive made there, the bridge beside the running game. REDcode and EDGEdeck not started; the native build is the fallback",
+      "status": "done"
      },
      {
       "id": "#19",
@@ -2541,7 +2541,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RB1",
      "what": "Decide when to schedule Linux support",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-05",
+     "outcome": "Decided: the Proton route (the Windows build under Proton or Wine), chosen 2026-11-29. REDbridge's side shipped in 0.22.0 (the self-contained zip) and REDnode's Get REDbridge passed under Proton. REDcode and EDGEdeck on Linux get request issues when you want them; the native build only if needed for checks or servers"
     },
     {
      "ref": "RB3",
@@ -2576,7 +2578,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (0.23.0 released at the owner's word, run 47493193327; #28 closed; wiki brought to 0.23.0)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
   },
   {
    "name": "EDGEdeck",
