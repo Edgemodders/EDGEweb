@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdeck
 order: 0
 description: "EDGEdeck, the EDGE platform's mod manager for Cyberpunk 2077: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-11-29
+reviewed: 2026-12-04
 ---
 
 # EDGE<span class="y">deck</span>
@@ -66,7 +66,7 @@ EDGEdeck is the part of EDGE that puts mods into the game. It works on its own, 
 | **Fixed in 0.34.1** | Packing a [REDcode project](redcode.html) again no longer changes the game folder before you deploy |
 | **New in 0.34.0** | In the [Mods view](mods-view.html), **Deploy**, **Check for updates** and **Update** buttons on each mod's row, and icon colors: cyan while changes wait for a deploy, green with an update on Nexus |
 | **New in 0.33.0** | A [security fix for Nexus download links](nexus.html#download-links), and **Keep all** and **Put all back** when [several files changed in the game folder](deploying.html#changes-made-outside-edgedeck) |
-| **New in 0.32.0, tested by its contributor** | [FOMOD installers](adding-mods.html#mods-with-an-installer-fomod): pick a mod's options, keep them across updates, bring them over from Vortex. The developer's own tests are still to run |
+| **New in 0.32.0** | [FOMOD installers](adding-mods.html#mods-with-an-installer-fomod): pick a mod's options, keep them across updates, bring them over from Vortex. Tested by its contributor. The developer used it on 2026-12-04 with a real mod: a first install went through the installer window, and bringing options over from Vortex passed its test. Installing again with other options can stop with `EPERM` ([Troubleshooting](troubleshooting.html#adding-mods)). A mod update that changes its installer has not been met yet |
 | **Game version** | EDGEdeck places files and isn't tied to one game version. Its recorded tests ran on game 2.31; a test on game 2.5 is not recorded in its repo |
 | **Signing in to Nexus** | With a personal key you copy from your Nexus account page and paste in once: see [Signing in](nexus.html#signing-in). Signing in through the browser isn't available, and none is planned for now |
 
