@@ -3668,18 +3668,17 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.0",
     "needs": [
-     "The owner's Nexus account fix, then the owner's go",
-     "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots",
-     "Reveal in File Explorer (#21) passed: added 2026-12-04, editor only, by script"
+     "The owner's Nexus account fix, then the owner's go (every test for 0.4.0 has passed)",
+     "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
    "handTests": [
     {
      "name": "Reveal in File Explorer (#21)",
      "steps": 5,
-     "status": "partly run",
-     "ranBy": "EDGEweb session, by script, 2026-12-04",
-     "note": "On 5502d26: steps 1, 3, 4 and 5 as expected; step 2 opened an open tab's folder in a window with tabs open (VS Code's revealFileInOS takes a focused list's selection). Fixed in 5d5b431 (EDGEmat starts File Explorer itself); step 2 to rerun in both kinds of window. Joins 0.4.0's gate."
+     "status": "passed",
+     "ranBy": "EDGEweb session, by script, 2026-12-05",
+     "note": "All 5 steps as expected by script: 1, 3, 4 and 5 on 5502d26; step 2 (an open tab's folder in a window with tabs open on 5502d26) fixed and as expected on 5d5b431 in a clean window and one with tabs open."
     },
     {
      "name": "Wardrobe Designer: window fixes (in game)",
@@ -3854,7 +3853,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EM10",
-     "what": "Fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (every test for it has passed but Reveal in File Explorer, #21, added 2026-12-04 for EDGEweb's script; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "what": "Every test for 0.4.0 has passed: fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
      "since": "2026-12-04"
     },
     {
@@ -3908,7 +3907,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (#21's test partly run by EDGEweb; step 2's fault fixed in 5d5b431, its rerun open; 0.4.0 waits on it and the owner's Nexus account fix)"
+   "checkedBy": "EDGEmat session, 2026-12-05 (#21's test passed by script, step 2 rerun on 5d5b431; every test for 0.4.0 has passed; the release waits on the owner's Nexus account fix and go)"
   },
   {
    "name": "EDGEquest",
