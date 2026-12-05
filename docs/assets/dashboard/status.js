@@ -173,6 +173,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-04"
   },
   {
+   "repo": "EDGEdeck",
+   "number": 18,
+   "title": "A WolvenKit project folder added as a folder deploys its tests/ build and story file; a REDmod mod's .xl not read (REDmod: No mods found)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
    "repo": "EDGEfab",
    "number": 3,
    "title": "Fit a generated mesh onto a game garment, replacing it (Wardrobe Designer's Reshape)",
@@ -222,24 +232,6 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "EDGEquest",
-   "number": 2,
-   "title": "Raw nodes: open them at the node with REDcode's openFile (REDcode #12)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-10-26",
-   "updated": "2026-10-26"
-  },
-  {
-   "repo": "EDGEquest",
-   "number": 5,
-   "title": "EDGEquest_Q2.archive replaces the game's female jeans mesh",
-   "labels": [],
-   "created": "2026-10-31",
-   "updated": "2026-10-31"
-  },
-  {
-   "repo": "EDGEquest",
    "number": 6,
    "title": "Animation index: EDGEfab owns it, EDGEquest's picker uses it; the scenes' side from EDGEquest (from EDGEfab)",
    "labels": [
@@ -256,17 +248,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-07",
-   "updated": "2026-11-07"
-  },
-  {
-   "repo": "EDGEquest",
-   "number": 9,
-   "title": "Update EDGEweb's wiki pages about the tool at each release (convention for every Edgemodders repo)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-21",
-   "updated": "2026-11-21"
+   "updated": "2026-12-05"
   },
   {
    "repo": "EDGErepo",
@@ -412,7 +394,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-12-01"
+   "updated": "2026-12-04"
   },
   {
    "repo": "REDcode",
@@ -785,8 +767,8 @@ window.EDGE_STATUS = {
    "version": "0.82.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 28,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 32,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1582,8 +1564,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 29,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 35,
    "sessions": [
     "REDcode"
    ],
@@ -2601,8 +2583,8 @@ window.EDGE_STATUS = {
    "version": "0.34.4",
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 8,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 20,
    "sessions": [
     "EDGEdeck"
    ],
@@ -2855,8 +2837,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 33,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 42,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3345,15 +3327,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEwave",
    "code": "EW",
-   "ownerSeq": 7,
+   "ownerSeq": 9,
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
    "version": "0.3.0",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 36,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 39,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3571,7 +3553,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-04",
-   "commitsSinceTag": 44,
+   "commitsSinceTag": 51,
    "sessions": [
     "EDGEmat"
    ],
@@ -3889,8 +3871,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 9,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 18,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -4185,8 +4167,8 @@ window.EDGE_STATUS = {
    "version": "0.1.3",
    "lastTag": "v0.1.3",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-11-26",
-   "commitsSinceTag": 2,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 3,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -4499,7 +4481,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-04",
-   "commitsSinceTag": 16,
+   "commitsSinceTag": 17,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4644,11 +4626,11 @@ window.EDGE_STATUS = {
    "group": "Specialist toolkits",
    "role": "Save game manager: finds saves, keeps loadouts of saves outside the game, swaps them in and titles them",
    "stage": "released",
-   "version": "0.1.1",
+   "version": "0.2.0",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-08",
-   "lastCommit": "2026-11-26",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 5,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -4742,8 +4724,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-03",
-   "commitsSinceTag": 26,
+   "lastCommit": "2026-12-04",
+   "commitsSinceTag": 27,
    "sessions": [
     "EDGEfab"
    ],
@@ -4994,7 +4976,7 @@ window.EDGE_STATUS = {
    "version": "0.0.38",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-04",
+   "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -5347,7 +5329,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-03",
+   "lastCommit": "2026-12-04",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -5571,7 +5553,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-02",
+   "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -6030,7 +6012,7 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-04",
+   "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode maps session (Claude), 2026-12-04 (E3 Add to Project built in 0.2.0 with the script half of E4; three hand tests not run; nothing of it in the game yet)",
@@ -6372,8 +6354,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 866,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 928,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
