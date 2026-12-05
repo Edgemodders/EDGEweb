@@ -3494,8 +3494,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW3",
-     "what": "Set the PC's vscode: link handler back to your own VS Code. EDGEwave's smoke, reload and packaged tests started a downloaded VS Code that made itself the handler at each start (fixed in f800b17: it now runs portable), so vscode: links (Sign in, Open in VS Code buttons on web pages) open the test copy under %TEMP%\\ewsmoke\\vsc\\...-1.148.0. Check: reg query HKCU\\Software\\Classes\\vscode\\shell\\open\\command /ve, which should name %LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe. Fix: close every VS Code window and start your own VS Code (it makes itself the handler at every start; not checked by starting it). If the check still names the test copy, run the VS Code installer again over your install (keeps settings and extensions). Update 2026-11-30, late: the check names your own VS Code again: EDGEweb's nightly run started your installed VS Code with a scratch profile, and it took the handler back as it started. Only check it, then this can close",
-     "since": "2026-11-29"
+     "what": "Set the PC's vscode: link handler back to your own VS Code. EDGEwave's smoke, reload and packaged tests started a downloaded VS Code that made itself the handler at each start (fixed in f800b17: it now runs portable), so vscode: links (Sign in, Open in VS Code buttons on web pages) open the test copy under %TEMP%\\ewsmoke\\vsc\\...-1.148.0. Check: reg query HKCU\\Software\\Classes\\vscode\\shell\\open\\command /ve, which should name %LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe. Fix: close every VS Code window and start your own VS Code (it makes itself the handler at every start; not checked by starting it). If the check still names the test copy, run the VS Code installer again over your install (keeps settings and extensions). Update 2026-11-30, late: the check names your own VS Code again: EDGEweb's nightly run started your installed VS Code with a scratch profile, and it took the handler back as it started. Only check it, then this can close. Done: the EDGEwave session ran the check 2026-12-05 (it names your own VS Code) and the owner closed it",
+     "since": "2026-11-29",
+     "done": "2026-12-05"
     },
     {
      "ref": "EW4",
@@ -3534,7 +3535,7 @@ window.EDGE_STATUS = {
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-12-04 (EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
+   "checkedBy": "EDGEwave session, 2026-12-05 (the owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
   },
   {
    "name": "EDGEmat",
