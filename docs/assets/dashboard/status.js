@@ -2783,7 +2783,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; its three side findings (a filter left empty, the loadout count, a UTC date) fixed in c28ac68 and rerun by script on 2026-12-03 at c28ac68, as expected; waiting for the owner"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; its three side findings (a filter left empty, the loadout count, a UTC date) fixed in c28ac68 and rerun by script on 2026-12-03 at c28ac68, as expected; the red (2026-12-04) run by script at 6032811, as expected (icons red, names stay the theme's colour by design); the page's needs link moved above the status in f16e92a; waiting for the owner"
     },
     {
      "name": "47 Requirements from Nexus, Premium",
@@ -2804,7 +2804,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; waiting for the owner"
+     "note": "For 0.35.0, not released yet. Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; step 4 (the stop at a mod that is on, and \"in the library, off\") run by script at 6032811, as expected; waiting for the owner"
     },
     {
      "name": "50 REDmod mods prepared after a deploy",
@@ -2818,14 +2818,14 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0 (#18), at 6032811; smoke covers the command line"
+     "note": "For 0.35.0 (#18), at 6032811; smoke covers the command line. Run by script on 2026-12-04 at 6032811 (EDGEweb), editor and command line, as expected; waiting for the owner"
     },
     {
      "name": "52 Reveal in File Explorer wording",
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0 (#17), at 6032811"
+     "note": "For 0.35.0 (#17), at 6032811. Run by script on 2026-12-04 at 6032811 (EDGEweb), as expected; (Game Folder) on a deployed mod not exercised; waiting for the owner"
     }
    ],
    "ownerSpotTests": [],
