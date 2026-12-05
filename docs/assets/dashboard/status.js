@@ -5892,7 +5892,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEguide",
    "code": "EG",
-   "ownerSeq": 3,
+   "ownerSeq": 5,
    "group": "In development",
    "role": "Lets Claude Code show a modder the EDGE tools in the editor: open views, select items, point at buttons",
    "stage": "early build",
@@ -5948,7 +5948,7 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
-     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left"
+     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. Needs the owner: Claude Code signed in, so no script run (EG4)"
     },
     {
      "name": "Laptop: EDGEguide opens views, and Claude uses it for a plain how-to question without being told to",
@@ -5962,7 +5962,7 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 2",
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported"
+     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. Needs the owner: Claude Code signed in, so no script run (EG5)"
     },
     {
      "name": "Past tours (0.0.3): the finished panel lists past tours, numbered, and Replay shows one again",
@@ -5976,14 +5976,14 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 3",
      "status": "not run",
      "ranBy": "owner",
-     "note": "The 0.0.5 zip was sent to the owner's laptop on 2026-11-28"
+     "note": "The 0.0.5 zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)"
     },
     {
      "name": "Press it here (0.0.6): a step about a ... menu item shows its button in the panel; pressing Deploy there asks OK first, Save as new loadout... opens its name box",
      "steps": "EDGEguide docs/testing.md, test 4",
      "status": "not run",
      "ranBy": "owner",
-     "note": "The zip was sent to the owner's laptop on 2026-11-28"
+     "note": "The zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)"
     }
    ],
    "ownerSpotTests": [],
@@ -6006,6 +6006,16 @@ window.EDGE_STATUS = {
      "what": "Run the G1 hand test: install edgeguide-0.0.1.vsix, add the server to Claude Code, sign in, ask Claude to show EDGEdeck's mods and deploy (EDGEguide design, \"G1 as built\") (run by EDGEweb's session at the owner's go; a completed Deploy is left)",
      "since": "2026-11-26",
      "done": "2026-11-27"
+    },
+    {
+     "ref": "EG4",
+     "what": "Run EDGEguide's test 1, a Deploy through EDGEguide that completes (steps 1.1 to 1.3, after setup S1 to S4), with the game closed: it deploys to EDGEdeck's game folder. EDGEguide docs/testing.md. Holds G1",
+     "since": "2026-12-05"
+    },
+    {
+     "ref": "EG5",
+     "what": "Run EDGEguide's tour tests 2 to 4 in one sitting: Back and Close (2.3, 2.4), question titles and Delete (3.1 to 3.5), Press it here (4.1 to 4.5, Cancel at Deploy?). EDGEguide docs/testing.md. Holds G3's built tours",
+     "since": "2026-12-05"
     }
    ],
    "risks": [
@@ -6013,7 +6023,7 @@ window.EDGE_STATUS = {
     "The other windows do not pass calls yet: the first window opened answers, focused or not",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-04"
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-05"
   },
   {
    "name": "EDGEmap",
