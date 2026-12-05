@@ -5921,7 +5921,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-04",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-04 (phase 1: E1 and E2 built in 0.1.0, hand test not run)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-04 (phase 1: E1 and E2 built in 0.1.0, hand test not run; MP1 and MP2 done by the owner)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -5979,18 +5979,7 @@ window.EDGE_STATUS = {
     "The owner's hand test of 0.1.0",
     "REDnode: the walkable-city spikes (road fill F1's second build awaits its look), a separate line of work from the editor"
    ],
-   "ownerActions": [
-    {
-     "ref": "MP1",
-     "what": "Upload the GitHub social preview (docs/assets/brand/social.png, Settings > General)",
-     "since": "2026-12-02"
-    },
-    {
-     "ref": "MP2",
-     "what": "Check that the organisation secrets VSCE_PAT, OVSX_PAT and NEXUS_KEY reach the EDGEmap repo (needed only at a first release)",
-     "since": "2026-12-02"
-    }
-   ],
+   "ownerActions": [],
    "risks": [
     "The map framework is not defined yet",
     "The Hong Kong scene is real map data (OpenStreetMap under ODbL, SRTM): not for release as it is"
