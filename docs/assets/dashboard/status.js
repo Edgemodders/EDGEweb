@@ -990,7 +990,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Owner item (RN16). First run 2026-12-05 on 0.87.0: the page follows the pistol and a holster loses it, about 15 us a frame; two faults, fixed in REDnode 0.87.1 with Surface spike 0.1.1: it showed only with F10 open (passive mode dropped non-HUD windows), and no suitcase showed (the spike's placeholder template has no mesh). Steps 7 to 9 not run. Retest: docs/overlay.md, \"R67-1: retest (0.87.1)\", 5 steps (0.87.1 deployed to the dev PC).",
+     "note": "Owner item (RN16). First run 2026-12-05 on 0.87.0: the page follows the pistol and a holster loses it, about 15 us a frame; two faults, fixed in REDnode 0.87.1 with Surface spike 0.1.1: it showed only with F10 open (passive mode dropped non-HUD windows), and no suitcase showed (the spike's placeholder template has no mesh). Steps 7 to 9 passed. Retest: docs/overlay.md, \"R67-1: retest (0.87.1)\", 4 steps (0.87.1 deployed to the dev PC).",
      "waits": "owner",
      "ref": "RN16"
     },
@@ -1510,7 +1510,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RN16",
-     "what": "Run the R67-1 retest, a window on a surface (#67): 5 steps, REDnode docs/overlay.md, \"R67-1: retest (0.87.1)\" (the first run on 2026-12-05 found two faults, fixed in REDnode 0.87.1 and Surface spike 0.1.1; deployed to the dev PC). Holds up EDGEphone's first release (EDGEmobile #67) and REDnode's next release",
+     "what": "Run the R67-1 retest, a window on a surface (#67): 4 steps, REDnode docs/overlay.md, \"R67-1: retest (0.87.1)\" (the first run on 2026-12-05 found two faults, fixed in REDnode 0.87.1 and Surface spike 0.1.1; deployed to the dev PC). Holds up EDGEphone's first release (EDGEmobile #67) and REDnode's next release",
      "since": "2026-12-05"
     },
     {
