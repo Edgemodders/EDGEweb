@@ -988,9 +988,9 @@ window.EDGE_STATUS = {
     {
      "name": "A window on a surface (#67, R67-1), REDnode 0.87.0",
      "steps": 9,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "Owner item (RN16). docs/overlay.md, \"R67-1: test\". Unit tests (19), the shader compiled offline and a mock game check (9) passed. Deployed to the dev PC's game on 2026-12-05 with the Surface spike",
+     "note": "Owner item (RN16). First run 2026-12-05 on 0.87.0: the page follows the pistol and a holster loses it, about 15 us a frame; two faults, fixed in REDnode 0.87.1 with Surface spike 0.1.1: it showed only with F10 open (passive mode dropped non-HUD windows), and no suitcase showed (the spike's placeholder template has no mesh). Steps 7 to 9 not run. Retest: docs/overlay.md, \"R67-1: retest (0.87.1)\", 5 steps, once 0.87.1 is deployed.",
      "waits": "owner",
      "ref": "RN16"
     },
@@ -1510,7 +1510,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RN16",
-     "what": "Run the R67-1 test, a window on a surface (#67): 9 steps, REDnode docs/overlay.md, \"R67-1: test\" (REDnode 0.87.0 and the Surface spike are in the dev PC's game). Holds up EDGEphone's first release (EDGEmobile #67) and REDnode's next release",
+     "what": "Run the R67-1 retest, a window on a surface (#67): 5 steps, REDnode docs/overlay.md, \"R67-1: retest (0.87.1)\" (the first run on 2026-12-05 found two faults, fixed in REDnode 0.87.1 and Surface spike 0.1.1; deploy 0.87.1 first). Holds up EDGEphone's first release (EDGEmobile #67) and REDnode's next release",
      "since": "2026-12-05"
     },
     {
@@ -1554,7 +1554,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
