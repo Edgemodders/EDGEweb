@@ -4254,7 +4254,7 @@ window.EDGE_STATUS = {
     {
      "id": "H3.1",
      "feature": "A status effect from a script function, and spread",
-     "status": "not run",
+     "status": "partly run",
      "ref": "EH4",
      "since": "2026-11-16"
     }
