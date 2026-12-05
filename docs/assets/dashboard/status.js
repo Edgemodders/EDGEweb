@@ -4007,8 +4007,8 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [
     {
      "id": "Test 8",
-     "feature": "A Corpo-only option is hidden on another lifepath (needs a non-Corpo save)",
-     "status": "not run",
+     "feature": "A Corpo-only option is hidden on another lifepath (V set to Nomad from REDnode's console, passed in the game 2026-12-04)",
+     "status": "passed",
      "ref": "EQ4",
      "since": "2026-11-16"
     },
@@ -4065,8 +4065,9 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EQ1",
-     "what": "Run the end-to-end test with a non-Corpo save: the Corpo option hidden on another lifepath (EQ4); the passed check (EQ5) passed 2026-12-04",
-     "since": "2026-11-16"
+     "what": "Run the end-to-end test with a non-Corpo save (test 8 leftovers: EQ4 and EQ5, both passed 2026-12-04)",
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "ref": "EQ2",
@@ -4108,7 +4109,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-04 (EQ5 passed in the game; EQ4 left)"
+   "checkedBy": "EDGEquest session, 2026-12-04 (EQ4 and EQ5 passed in the game, so test 8 and EQ1 are done)"
   },
   {
    "name": "EDGEhack",
