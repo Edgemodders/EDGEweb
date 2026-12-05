@@ -33,7 +33,7 @@ window.EDGE_PHASES["EDGEquest"] = {
      "url": "https://edgemodders.github.io/EDGEquest/testing.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "tests": [
     {
      "name": "Q1 Read, and following a game quest without raw files",
@@ -46,7 +46,7 @@ window.EDGE_PHASES["EDGEquest"] = {
     },
     {
      "name": "REDcode #12 steps 2 and 3: a step's raw link opens REDcode at its node",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the editor",
      "ref": "EQ14",
@@ -62,16 +62,19 @@ window.EDGE_PHASES["EDGEquest"] = {
       {
        "n": "2",
        "do": "F5 with **Run REDcode with Opens Test and EDGEquest (no other extensions)**. In EDGEquest's **Game Quests** view (or Find Quest) open `sq030`, then a phase page. Press a step's small **raw** link; then another step's; then a step's inside an inline phase; then, on a scene page, a node's **raw**",
-       "expect": "Each time the file opens, or its tab comes to the front, with the tree open at that step's node and the node selected; the Properties view shows it. The page's own **Raw** still opens the whole file at its root"
+       "expect": "Each time the file opens, or its tab comes to the front, with the tree open at that step's node and the node selected; the Properties view shows it. The page's own **Raw** still opens the whole file at its root",
+       "done": true
       },
       {
        "n": "3",
        "do": "Same window: run **Opens Test: Open a Mesh File at appearances.0**",
-       "expect": "The mesh opens in the tree, not the 3D view, at that node; the header button offers **3D**"
+       "expect": "The mesh opens in the tree, not the 3D view, at that node; the header button offers **3D**",
+       "done": true
       }
      ],
      "report": "Which links opened at the right node, and any that opened at the root or not at all.",
-     "source": "REDcode docs/testing.md, the openFile test (REDcode #12), steps 2 and 3"
+     "source": "REDcode docs/testing.md, the openFile test (REDcode #12), steps 2 and 3",
+     "result": "Run by script 2026-12-05 by EDGEweb's session (REDcode c403e56, EDGEquest 1d87a3e): as expected. A step's raw opened `graph.Data.nodes.4` selected, another step focused the same tab at its row, an inline phase's step selected `...phaseGraph.Data.nodes.26`, and a scene node's raw selected `sceneGraph.Data.graph.36`; step 3 as expected. Not confirmed: the page's own Raw at the root, since the file was already open and its tab stayed on node 26. REDcode records the result."
     }
    ]
   },

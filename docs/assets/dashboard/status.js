@@ -4205,14 +4205,14 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EQ14",
-     "what": "Run REDcode #12's hand test steps 2 and 3 (REDcode's docs/testing.md): in REDcode's repo, F5 \"Run REDcode with Opens Test and EDGEquest (no other extensions)\"; on sq030's page a step's, an inline phase step's and a scene node's raw link open REDcode at that node, the page's Raw at the root; then Opens Test opens a mesh at appearances.0 (EDGEquest #2, built 2026-12-04)",
+     "what": "REDcode #12's hand test steps 2 and 3 ran as expected by script on 2026-12-05 (REDcode records it): if REDcode asks for your run, in REDcode's repo F5 \"Run REDcode with Opens Test and EDGEquest (no other extensions)\" and check that a step's raw link on sq030's page opens REDcode at that node, and the page's Raw opens the file (not yet seen at its root with the file already open)",
      "since": "2026-12-04"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-05 (the #7 hand test ran by script, its findings fixed in 1d87a3e and 56ba1c6; owner tests EQ11 to EQ14 to run)"
+   "checkedBy": "EDGEquest session, 2026-12-05 (the #7 hand test and EQ14 ran by script; owner tests EQ11 to EQ14 to finish)"
   },
   {
    "name": "EDGEhack",
