@@ -3,8 +3,8 @@ title: Troubleshooting EDGEquest
 nav_title: Troubleshooting
 section: EDGEquest
 order: 10
-description: "What to do when EDGEquest's views stay empty, a story file shows problems, a quest doesn't show or start in the game, two test quests play at one place, a check shows 15 / 20, music plays on, or a sound is silent."
-reviewed: 2026-11-25
+description: "What to do when EDGEquest's views stay empty, a story file shows problems, a quest doesn't show or start in the game, two test quests play at one place, a check shows 15 / 20, a lifepath option is missing, music plays on, or a sound is silent."
+reviewed: 2026-12-04
 ---
 
 # Troubleshooting <span class="y">EDGEquest</span>
@@ -89,6 +89,7 @@ Other things you may see:
 | <a id="two-quests-play-their-scenes-at-the-same-place"></a>Two quests play their scenes at the same place, and their options show in one list | Every quest made from the template starts when a save loads and waits at the same door. With two installed, both scenes play when V arrives, and the game merges their choices. Nothing is broken, but it's confusing. Keep one test quest at a time: [remove the old one](writing.html#removing-a-quest), then pack and install again |
 | An attribute check shows `15 / 20` and can't be picked | That's the game saying V's attribute (15) is below what the check needs (20). Checks grow with V's level, and at a high level `hard` can ask for 20, the top of the scale. If most players should pass, use `easy` or `medium`. See [Kinds of options](story-file.html#kinds-of-options) |
 | A failed check is dimmed, not red | That's how the game shows a failed check in a conversation. The all-red prompt is for objects, such as forcing a door |
+| An option for a lifepath doesn't show at all | Your V has another lifepath. The game hides such an option, rather than dimming it, as in its own conversations. Play a V with that lifepath to see it |
 | Lines show, but there are no voices | Expected in this preview: lines play as subtitles. See [Voices](music-sound.html#voices) |
 | The quest stays open in the journal and never ends | A beat has nothing after it. On its page, set **Then** to an ending, or to the beat that should follow |
 | I removed the quest, and a save still shows it | What a save does once a started quest is uninstalled hasn't been tested. Go back to a save from before the quest. See [Removing a quest](writing.html#removing-a-quest) |

@@ -3,7 +3,7 @@ title: The story file
 section: EDGEquest
 order: 5
 description: "Everything an EDGEquest story file can hold: the quest, places, beats and steps, scenes and lines, choices (yellow or white, lifepath, attribute checks, payments), facts and what they are for, voice prompts, and the files saving makes."
-reviewed: 2026-11-13
+reviewed: 2026-12-04
 ---
 
 # The story <span class="y">file</span>
@@ -196,7 +196,7 @@ An option with nothing after it (`then: []`) ends the scene, and the beat carrie
 | Key | What it does | In the game |
 |---|---|---|
 | `main: yes` or `main: no` | Makes the option's text yellow or white | Yellow or white |
-| `lifepath: corpo`, `nomad` or `streetkid` | Only a V with that lifepath sees the option | The lifepath's tag in front of it |
+| `lifepath: corpo`, `nomad` or `streetkid` | Only a V with that lifepath sees the option. For any other V it isn't there at all | The lifepath's tag in front of it |
 | `check: { body: hard }` | V needs that attribute at that level. Attributes: `body`, `intelligence`, `reflexes`, `tech` (Technical Ability), `cool`. Levels: `easy`, `medium`, `hard`, `impossible` | The attribute's tag, with V's value |
 | `pay: 500` or `pay: medium` | V pays on picking it: that many eddies, or a price that grows with V's level | The price's tag. Locked when V has too little; picking it takes the money |
 
@@ -206,7 +206,16 @@ An option with nothing after it (`then: []`) ends the scene, and the beat carrie
 
 **How a check shows.** When V passes, the tag shows V's value and the option can be picked. When V fails, the tag shows V's value over the number needed (`15 / 20`), and the option is dimmed and locked. That is how the game shows a failed check in a conversation; the all-red prompt you may know is for objects, such as forcing a door.
 
-**Checks grow with V's level.** At a high level, `hard` can ask for 20, the top of the scale. For a check most players can pass, use `easy` or `medium`.
+**Checks grow with V's level.** The number a check needs follows the game's own curves for attribute checks:
+
+| Check | V at level 1 | V at level 40 |
+|---|---|---|
+| `easy` | 4 | 10 |
+| `medium` | 5 | 15 |
+| `hard` | 6 | 20 |
+| `impossible` | 20 | 20 |
+
+So at a high level, `hard` asks for 20, the top of the scale. For a check most players can pass, use `easy` or `medium`.
 
 {% include shot.html caption="Kinds of options in the game" shows="A choice in the game with five options: a yellow one, a white one, one with the Corpo lifepath tag, a dimmed Body check showing 15 / 20, and one with a 500 eddies price tag." %}
 

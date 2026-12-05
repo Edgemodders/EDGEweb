@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEquest
 order: 0
 description: "EDGEquest, the EDGE platform's quest maker for Cyberpunk 2077: read the game's quests in plain words, and write your own as a short story. What it is, what you can make with it today, the words it uses, and where it stands."
-reviewed: 2026-11-13
+reviewed: 2026-12-04
 ---
 
 # EDGE<span class="y">quest</span>
@@ -103,7 +103,7 @@ EDGEquest **0.1.1**, a **preview**, came out on 6 November 2026. It's on the [VS
 | The template quest: marker, arriving, the scene, the choice, the end | Works: played in the game from start to end |
 | A choice that branches the quest to two endings | Works: both endings were reached in the game |
 | The Storyboard, New Quest, making the quest on save | Works: tested by hand in VS Code |
-| Kinds of options: yellow, white, lifepath, attribute check, payment | Works: seen in the game. One gap: a lifepath option was not yet checked to be hidden from a V with another lifepath |
+| Kinds of options: yellow, white, lifepath, attribute check, payment | Works: seen in the game, including a check V passes and a lifepath option hidden from a V with another lifepath |
 | Music cues and sounds, including a sound of your own | Works: heard in the game, with [EDGEwave](../edgewave/) 0.2.0 for the search, the play button and your own sounds |
 | Voice takes for lines, through EDGEwave | The takes are made and kept in your project. The game does not play them yet: lines show as subtitles |
 | Check Quest Mod | Works: on a published quest mod it found every fault already known, and two more |
