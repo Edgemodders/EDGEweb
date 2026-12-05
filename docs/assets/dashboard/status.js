@@ -3677,9 +3677,9 @@ window.EDGE_STATUS = {
     {
      "name": "Reveal in File Explorer (#21)",
      "steps": 5,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Built 2026-12-04 (5502d26): Connect an Assistant's Reveal the server file is Reveal in File Explorer; pickers have the plain folder icon. In the editor, no game; for EDGEweb to run by script. Joins 0.4.0's gate."
+     "status": "partly run",
+     "ranBy": "EDGEweb session, by script, 2026-12-04",
+     "note": "On 5502d26: steps 1, 3, 4 and 5 as expected; step 2 opened an open tab's folder in a window with tabs open (VS Code's revealFileInOS takes a focused list's selection). Fixed in 5d5b431 (EDGEmat starts File Explorer itself); step 2 to rerun in both kinds of window. Joins 0.4.0's gate."
     },
     {
      "name": "Wardrobe Designer: window fixes (in game)",
@@ -3908,7 +3908,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (#21 built and closed, its test added for EDGEweb; the 0.3.4 install test passed, EM1; 0.4.0 waits on the owner's Nexus account fix)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (#21's test partly run by EDGEweb; step 2's fault fixed in 5d5b431, its rerun open; 0.4.0 waits on it and the owner's Nexus account fix)"
   },
   {
    "name": "EDGEquest",
