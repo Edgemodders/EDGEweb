@@ -5979,7 +5979,20 @@ window.EDGE_STATUS = {
     "The owner's hand test of 0.1.0",
     "REDnode: the walkable-city spikes (road fill F1's second build awaits its look), a separate line of work from the editor"
    ],
-   "ownerActions": [],
+   "ownerActions": [
+    {
+     "ref": "MP1",
+     "what": "Upload the GitHub social preview (docs/assets/brand/social.png, Settings > General)",
+     "since": "2026-12-02",
+     "done": "2026-12-04"
+    },
+    {
+     "ref": "MP2",
+     "what": "Check that the organisation secrets VSCE_PAT, OVSX_PAT and NEXUS_KEY reach the EDGEmap repo (needed only at a first release)",
+     "since": "2026-12-02",
+     "done": "2026-12-04"
+    }
+   ],
    "risks": [
     "The map framework is not defined yet",
     "The Hong Kong scene is real map data (OpenStreetMap under ODbL, SRTM): not for release as it is"
