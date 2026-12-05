@@ -4010,14 +4010,16 @@ window.EDGE_STATUS = {
      "feature": "A Corpo-only option is hidden on another lifepath (V set to Nomad from REDnode's console, passed in the game 2026-12-04)",
      "status": "passed",
      "ref": "EQ4",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     },
     {
      "id": "Test 8",
      "feature": "An attribute check V passes (Body medium, passed in the game 2026-12-04)",
      "status": "passed",
      "ref": "EQ5",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-04"
     }
    ],
    "waitingOn": [
