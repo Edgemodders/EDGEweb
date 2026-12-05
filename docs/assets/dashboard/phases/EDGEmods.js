@@ -90,7 +90,7 @@ window.EDGE_PHASES["EDGEmods"] = {
    "tests": [
     {
      "name": "Downloads on this PC: sign in, download the test mod, counted once a day, Downloaded mods (R3d)",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the browser, with the website on this PC",
      "time": "about 5 minutes, plus the setup",
@@ -105,7 +105,8 @@ window.EDGE_PHASES["EDGEmods"] = {
       {
        "n": "1",
        "do": "Signed out, open http://localhost:8800/mods/edgemods-test-mod",
-       "expect": "The button reads **Sign in to download**, the Files tab has no Download link, and Downloads shows a number: note it"
+       "expect": "The button reads **Sign in to download**, the Files tab has no Download link, and Downloads shows a number: note it",
+       "done": true
       },
       {
        "n": "2",
@@ -129,6 +130,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise, and what the page said.",
+     "result": "Step 1 as expected by script on 2026-12-04 (EDGEweb's session, at 9a95e33, a scratch site with no sign-in): \"Sign in to download\", Downloads 0, and on the Files tab \"Sign in to download or install\" with no Download link. Steps 2 to 5 need a real sign-in.",
      "source": "EDGEmods docs/testing.md, test 1"
     },
     {
@@ -395,8 +397,8 @@ window.EDGE_PHASES["EDGEmods"] = {
    "tests": [
     {
      "name": "REDnode mods on the website: the REDnode tile, the test HUD's packages, ingame=1 (RN1, RN2)",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the browser, with the website on this PC",
      "time": "about 5 minutes, plus the setup",
      "cost": "nothing",
@@ -434,6 +436,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise.",
+     "result": "Passed by script on 2026-12-04 (EDGEweb's session, at 9a95e33, a scratch site with no sign-in, pages read with headless Edge): all five steps as expected. Step 2 opened `/mods?type=rednode` by its address rather than by pressing the tile. Not run by the owner.",
      "source": "EDGEmods docs/testing.md, test 5"
     }
    ]
@@ -454,8 +457,8 @@ window.EDGE_PHASES["EDGEmods"] = {
    "tests": [
     {
      "name": "REDnode mods on the website: the REDnode tile, the test HUD's packages, ingame=1 (RN1, RN2)",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the browser, with the website on this PC",
      "time": "about 5 minutes, plus the setup",
      "cost": "nothing",
@@ -493,6 +496,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise.",
+     "result": "Passed by script on 2026-12-04 (EDGEweb's session, at 9a95e33, a scratch site with no sign-in, pages read with headless Edge): all five steps as expected. Step 2 opened `/mods?type=rednode` by its address rather than by pressing the tile. Not run by the owner.",
      "source": "EDGEmods docs/testing.md, test 5"
     }
    ]

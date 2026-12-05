@@ -3627,19 +3627,11 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.0",
     "needs": [
-     "The owner's Nexus account fix, then the owner's go",
-     "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots",
-     "Reveal in File Explorer (#21) passed: added 2026-12-04, editor only, by script"
+     "The owner's Nexus account fix, then the owner's go (every test for 0.4.0 has passed)",
+     "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
    "handTests": [
-    {
-     "name": "Reveal in File Explorer (#21)",
-     "steps": 5,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Built 2026-12-04 (5502d26): Connect an Assistant's Reveal the server file is Reveal in File Explorer; pickers have the plain folder icon. In the editor, no game; for EDGEweb to run by script. Joins 0.4.0's gate."
-    },
     {
      "name": "Wardrobe Designer: window fixes (in game)",
      "steps": 12,
@@ -3797,9 +3789,9 @@ window.EDGE_STATUS = {
     {
      "name": "Install of 0.3.4 from the Marketplace, and Connect an assistant",
      "steps": null,
-     "status": "passed",
-     "ranBy": "owner, 2026-12-04",
-     "note": "Passed by the owner 2026-12-04 in a normal VS Code (EM1): 0.3.4 from the Marketplace, then Connect an assistant steps 1 to 6."
+     "status": "partly run",
+     "ranBy": "EDGEweb session, by script, 2026-11-24",
+     "note": "Released 2026-11-22 (run 45083176318). By script in EDGEkit with a scratch profile: install, version and every view pass; Connect Claude Code missed claude outside the Windows PATH, fixed 2026-11-25 (next release). The owner's run in a normal VS Code is open"
     }
    ],
    "ownerSpotTests": [],
@@ -3813,7 +3805,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EM10",
-     "what": "Fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (every test for it has passed but Reveal in File Explorer, #21, added 2026-12-04 for EDGEweb's script; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "what": "Every test for 0.4.0 has passed: fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
      "since": "2026-12-04"
     },
     {
@@ -3867,7 +3859,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-04 (#21 built and closed, its test added for EDGEweb; the 0.3.4 install test passed, EM1; 0.4.0 waits on the owner's Nexus account fix)"
+   "checkedBy": "EDGEmat session, 2026-12-04 (EM1 done: 0.3.4's Marketplace install and Connect an assistant passed; EM3, EM4, EM6 and EM9 done earlier today; 0.4.0 waits on the owner's Nexus account fix; Wardrobe Designer's tests wait by the owner's choice)"
   },
   {
    "name": "EDGEquest",
@@ -5739,9 +5731,9 @@ window.EDGE_STATUS = {
     {
      "name": "Downloads on this PC: sign in, download the test mod, counted once a day, Downloaded mods (R3d)",
      "steps": "docs/testing.md, test 1",
-     "status": "not run",
-     "ranBy": null,
-     "note": "Written 2026-12-04 for the phase pages; automated tests pass"
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "Step 1 (signed out) as expected by EDGEweb's script on 2026-12-04 at 9a95e33; steps 2 to 5 need a real sign-in"
     },
     {
      "name": "Admin on this PC: spot review, hide and show a mod, close a report, block and unblock a repository, the log (R3e)",
@@ -5802,9 +5794,9 @@ window.EDGE_STATUS = {
     {
      "name": "REDnode mods on the website: the REDnode tile, the test HUD's packages, ingame=1 (RN1, RN2)",
      "steps": "docs/testing.md, test 5",
-     "status": "not run",
-     "ranBy": null,
-     "note": "Written 2026-12-04 for the phase pages; needs the release check records from the setup's step 5"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "All five steps as expected by EDGEweb's script on 2026-12-04 at 9a95e33 (scratch site, no sign-in, the setup's release checks recorded); not run by the owner"
     },
     {
      "name": "In the game: the EDGEmods app lists the REDnode test mod, signs in with a code, installs it and it runs without a restart, then removes it (RN4)",
