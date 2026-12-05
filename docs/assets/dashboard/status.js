@@ -5583,6 +5583,8 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "C3 test (Chooms! posts by themselves)",
+     "waits": "owner",
+     "ref": "MB6",
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
