@@ -5797,6 +5797,7 @@ window.EDGE_STATUS = {
     },
     {
      "name": "In-game load of a runner-built mod",
+     "waits": "other",
      "steps": null,
      "status": "not run",
      "ranBy": null,
@@ -5811,6 +5812,7 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Free-speed downloads through nginx on the server (R3d, deploy/nginx/edgemods-downloads.conf)",
+     "waits": "other",
      "steps": null,
      "status": "not run",
      "ranBy": null,
@@ -5818,6 +5820,7 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Merge checks ask the server's blocklist (POST /api/v1/blocklist/check) before merging",
+     "waits": "other",
      "steps": null,
      "status": "not run",
      "ranBy": null,
@@ -5825,6 +5828,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Downloads on this PC: sign in, download the test mod, counted once a day, Downloaded mods (R3d)",
+     "waits": "owner",
+     "ref": "MD12",
      "steps": "docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
@@ -5832,6 +5837,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Admin on this PC: spot review, hide and show a mod, close a report, block and unblock a repository, the log (R3e)",
+     "waits": "owner",
+     "ref": "MD12",
      "steps": "docs/testing.md, test 2",
      "status": "not run",
      "ranBy": null,
@@ -5853,6 +5860,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "An assistant (an agent in VS Code, or Claude Code) finds the test mod, its details and its install plan through the EDGEmods MCP server (R4d, first part)",
+     "waits": "owner",
+     "ref": "MD7",
      "steps": "docs/design.md, after R4d's first part (\"Scripted run\", 2026-11-25, 2026-11-27 and 2026-11-28)",
      "status": "partly run",
      "ranBy": "script",
@@ -5860,6 +5869,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "In Claude Code: find the test mod, its plan, and hand its install to VS Code with mods_install (R4d)",
+     "waits": "owner",
+     "ref": "MD7",
      "steps": "docs/testing.md, test 4",
      "status": "not run",
      "ranBy": null,
@@ -5867,6 +5878,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Install the test mod through EDGEdeck from the website's Mod manager button, deploy it and see it in the game; install it again (already there); ask Claude Code to install it with mods_install (R4c)",
+     "waits": "owner",
+     "ref": "MD7",
      "steps": "docs/testing.md, test 3",
      "status": "not run",
      "ranBy": null,
@@ -5874,6 +5887,7 @@ window.EDGE_STATUS = {
     },
     {
      "name": "First install on the server from docs/deploy.md: setup-edgemods.sh, add-domain.sh, setup-litestream.sh, the index rebuild workflow, the merge checks connected (R3h)",
+     "waits": "other",
      "steps": null,
      "status": "not run",
      "ranBy": null,
@@ -5895,6 +5909,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "In the game: the EDGEmods app lists the REDnode test mod, signs in with a code, installs it and it runs without a restart, then removes it (RN4)",
+     "waits": "owner",
+     "ref": "MD9",
      "steps": "docs/testing.md, test 6",
      "status": "not run",
      "ranBy": null,
