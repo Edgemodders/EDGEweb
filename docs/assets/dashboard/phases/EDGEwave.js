@@ -53,10 +53,9 @@ window.EDGE_PHASES["EDGEwave"] = {
   },
   "PK": {
    "summary": "Add to Project gets a row **Pick a game sound to replace…** on every mix: pick any game sound effect from the game's list, then override it or replace its event, with your mix. Before, the mix had to hold that game sound on a track already.",
-   "built": "On main e64e68a (2026-12-04, the owner's go), not released. The smoke test with its new step passed on f353c55 (EDGEweb, 2026-12-04).",
+   "built": "On main e64e68a (2026-12-04, the owner's go), not released. The smoke test with its new step passed on f353c55 (EDGEweb, 2026-12-04). Hand test step 14 passed, in the game too (the owner, reported 2026-12-05).",
    "left": [
-    "A3 hand test step 14's in-game part: hear the override in the game.",
-    "Then the next release, at the owner's word."
+    "The next release, at the owner's word."
    ],
    "refs": ["EW9"],
    "notes": "Since 2026-12-04 (main 2da7c08) the override message names Pack and Play under REDnode as the other way to hear it; whether it swaps an EDGEwave override in a running game is untried, so the step uses Pack and Install.",
@@ -64,11 +63,11 @@ window.EDGE_PHASES["EDGEwave"] = {
     { "label": "A3 Into the game: the routes", "url": "https://edgemodders.github.io/EDGEwave/a3-game.html" },
     { "label": "The test record", "url": "https://edgemodders.github.io/EDGEwave/testing.html#a3-into-the-game" }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "tests": [
     {
      "name": "A3 Into the game",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the editor, then in the game",
      "ref": "EW9",
@@ -86,11 +85,11 @@ window.EDGE_PHASES["EDGEwave"] = {
       { "n": "14", "do": "In EDGEwave's Project view, **+** (**Create a Sound in the Project…**). Drop your own sound file on the lanes (hold Shift while dropping). **Add to Project…**", "expect": "**A new sound for this project…** first, then **Pick a game sound to replace…**, saying no track in the mix is a game sound effect, then **Replace a game event by name…**", "done": true },
       { "n": "14", "do": "**Pick a game sound to replace…**, type `katana_equip` (with the underscore: with a space nothing matches), pick `w_melee_katana_equip`, and a variation if it asks. Pick **Override sound `<hash>`**", "expect": "The routes **Override sound `<hash>`**, **Replace the event…** and **Silence the event…**. After Override: a new lane, unchecked (at the bottom when this ran; on top since 2026-12-05, main 9c3546f), with the katana sound; a message naming the `.opuspak`; the saved mix keeps that track unchecked", "done": true },
       { "n": "14", "do": "**Add to Project…** again", "expect": "The katana sound listed under its own track, **not in the mix · last time**; the Pick row says the game sounds kept out of the mix are listed below. Picking it again adds no second lane", "done": true },
-      { "n": "14", "do": "In REDcode, **Pack and Install** the project. Restart the game, load the save and equip the katana", "expect": "Your file alone, in place of the game's katana equip sound" }
+      { "n": "14", "do": "In REDcode, **Pack and Install** the project. Restart the game, load the save and equip the katana", "expect": "Your file alone, in place of the game's katana equip sound", "done": true }
      ],
      "after": "Uninstall the scratch project's mod (REDcode or EDGEdeck), so the katana sounds as before.",
      "report": "Heard or not: your file, the game's sound, or both.",
-     "result": "Steps 1 to 13 passed (2026-10-20 to 2026-12-04). Step 14's editor part ran by script 2026-12-04 (EDGEweb, main 5cc9f23, REDcode 0.10.18): as expected. The in-game part is not run.",
+     "result": "Steps 1 to 13 passed (2026-10-20 to 2026-12-04). Step 14's editor part ran by script 2026-12-04 (EDGEweb, main 5cc9f23, REDcode 0.10.18): as expected. The in-game part passed: the owner's file plays in place of the katana equip sound (reported 2026-12-05).",
      "source": "EDGEwave docs/testing.md, \"A3 Into the game\", step 14"
     }
    ]
