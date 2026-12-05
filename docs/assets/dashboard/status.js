@@ -3428,7 +3428,7 @@ window.EDGE_STATUS = {
      "Pack and Play's new name in Add to Project's message (#10), on main",
      "Add to Project's Pick a game sound to replace… row: built on main e64e68a (2026-12-04, the owner's go); the smoke with its new step passed on f353c55 (EDGEweb, 2026-12-04); A3 hand test step 14's editor part as expected by script, its in-game part the owner's",
      "Character Voices' clone from game lines behind the rights question: built on main 06cc8c2 (2026-12-04, EW5); #13 hand test step 8 not run",
-     "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 (heard in the game) waits for EDGEquest's voice-over map writer"
+     "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 (heard in the game) is the owner's to run (EW8): EDGEquest's voice-over map writer is on its main, 776324f (2026-12-04)"
     ]
    },
    "handTests": [
@@ -3458,7 +3458,7 @@ window.EDGE_STATUS = {
      "steps": 17,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Steps 1 to 13 passed 2026-11-06, with EDGEquest. The .wem step: 14 to 16 ran by script 2026-11-27 (EDGEweb's nightly run); 14 as expected; findings in 15 (one take's change remade both of a line's .wem) and 16 (Look Again did not redraw) fixed 2026-11-28, to retest; 17 in the game waits for EDGEquest's voice-over map"
+     "note": "Steps 1 to 13 passed 2026-11-06, with EDGEquest. The .wem step: 14 to 16 ran by script 2026-11-27 (EDGEweb's nightly run); 14 as expected; findings in 15 (one take's change remade both of a line's .wem) and 16 (Look Again did not redraw) fixed 2026-11-28, retested by script 2026-11-28 as expected; 17 in the game is the owner's to run (EW8), since EDGEquest's voice-over map writer is built (776324f, 2026-12-04)"
     },
     {
      "name": "EDGEwave Voice for REDnode (in game)",
@@ -3495,11 +3495,6 @@ window.EDGE_STATUS = {
      "who": "REDnode",
      "what": "Sound API steps S2 to S4, for the in-game features (A6)",
      "ref": "REDnode docs/sound.md"
-    },
-    {
-     "who": "EDGEquest",
-     "what": "The voice-over map from voice.json's wem paths (its Q4, waiting for the owner's go), for V2 hand test step 17: a new line's .wem heard in the game",
-     "ref": "EDGEwave docs/voice-lines.md, The .wem step"
     }
    ],
    "ownerActions": [
@@ -3542,12 +3537,17 @@ window.EDGE_STATUS = {
      "what": "Say whether option A reads well for your A3 step 10 finding (two REDnode packages that read the same in Add to Project's package list). EDGEweb chose A in your place on 2026-11-30: rows that share a name show the id first (\"my-sounds · MyMod\"), unique names unchanged; built on main ee45067, A3 hand test step 13. Or B, every row shows the id first (one setting), or C, ask a name for each new package. Done: the owner, 2026-12-04: A is fine, as built",
      "since": "2026-11-30",
      "done": "2026-12-04"
+    },
+    {
+     "ref": "EW8",
+     "what": "Run V2 hand test step 17 (docs/testing.md), the same run as EDGEquest's in-game test 10, so one run closes both: in the F5 host on EDGEwave's main with Wwise 2023.1.14, open EDGEquest_Q2's eq_test from EDGEquest's Storyboard, then Voice Lines, and wait for the .wem count (made now, no credits); run EDGEquest's make (writes the voice-over map); in EDGEdeck rebuild or turn off edgequest-q2-quest-files (EDGEdeck #18's second copy has no map); Pack and Install, restart, play to a voiced line. Say whether it is heard, with its subtitle, and V's line in the save's V's voice",
+     "since": "2026-12-04"
     }
    ],
    "risks": [
     "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
    ],
-   "checkedBy": "EDGEwave session, 2026-12-04 (the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
+   "checkedBy": "EDGEwave session, 2026-12-04 (EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
   },
   {
    "name": "EDGEmat",
