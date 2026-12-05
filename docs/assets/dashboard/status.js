@@ -200,7 +200,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "repo": "EDGEkit",
@@ -209,16 +209,6 @@ window.EDGE_STATUS = {
    "labels": [],
    "created": "2026-10-26",
    "updated": "2026-11-29"
-  },
-  {
-   "repo": "EDGEkit",
-   "number": 7,
-   "title": "Build in EDGEquest 0.1.0 and add it to the extension pack",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-04",
-   "updated": "2026-11-28"
   },
   {
    "repo": "EDGEquest",
@@ -239,14 +229,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-11-07",
    "updated": "2026-12-05"
-  },
-  {
-   "repo": "EDGErepo",
-   "number": 1,
-   "title": "Nexus tool: check the file description's 255-character limit before a release uploads (Nexus now refuses longer)",
-   "labels": [],
-   "created": "2026-11-26",
-   "updated": "2026-11-26"
   },
   {
    "repo": "EDGEwave",
@@ -279,6 +261,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-05"
   },
   {
+   "repo": "EDGEwave",
+   "number": 15,
+   "title": "Nexus: the Voice file's description is over Nexus's 255-character limit, which the shared release tool now checks",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
    "repo": "EDGEweb",
    "number": 6,
    "title": "A home for the rules EDGE tools follow to work together (packages, extension APIs, MCP, REDbridge), from EDGEfab's proposal",
@@ -286,26 +278,6 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-04",
-   "updated": "2026-11-28"
-  },
-  {
-   "repo": "EDGEweb",
-   "number": 8,
-   "title": "EDGEfab 0.1.0 is released: name it on the landing and platform pages",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-19",
-   "updated": "2026-11-28"
-  },
-  {
-   "repo": "EDGEweb",
-   "number": 9,
-   "title": "Update EDGEweb's wiki pages about the tool at each release (convention for every Edgemodders repo)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-21",
    "updated": "2026-11-28"
   },
   {
@@ -365,16 +337,6 @@ window.EDGE_STATUS = {
    "labels": [],
    "created": "2026-11-29",
    "updated": "2026-12-01"
-  },
-  {
-   "repo": "REDbridge",
-   "number": 28,
-   "title": "cr2w.toJson: stack overflow on woman_base_deformations.animgraph kills REDbridge 0.21.0",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-03",
-   "updated": "2026-12-04"
   },
   {
    "repo": "REDcode",
@@ -738,7 +700,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 37,
+   "commitsSinceTag": 39,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1555,7 +1517,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 41,
+   "commitsSinceTag": 42,
    "sessions": [
     "REDcode"
    ],
@@ -2270,10 +2232,10 @@ window.EDGE_STATUS = {
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
    "version": "0.23.0",
-   "lastTag": "v0.22.0",
-   "lastTagDate": "2026-11-30",
+   "lastTag": "v0.23.0",
+   "lastTagDate": "2026-12-05",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 8,
+   "commitsSinceTag": 1,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -4376,8 +4338,8 @@ window.EDGE_STATUS = {
    "version": "1.143.2",
    "lastTag": "v1.143.2",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-11-29",
-   "commitsSinceTag": 6,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 7,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -6323,7 +6285,7 @@ window.EDGE_STATUS = {
    "version": "v1",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-26",
+   "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -6399,7 +6361,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 956,
+   "commitsSinceTag": 964,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
