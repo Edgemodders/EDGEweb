@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -130,7 +130,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-19",
-   "updated": "2026-11-28"
+   "updated": "2026-12-05"
   },
   {
    "repo": "EDGEbuilder",
@@ -221,16 +221,6 @@ window.EDGE_STATUS = {
    "updated": "2026-11-28"
   },
   {
-   "repo": "EDGEmat",
-   "number": 21,
-   "title": "Reveal in File Explorer: the EDGE tools' shared wording, and $(folder-opened) only for File Explorer",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-04",
-   "updated": "2026-12-04"
-  },
-  {
    "repo": "EDGEquest",
    "number": 6,
    "title": "Animation index: EDGEfab owns it, EDGEquest's picker uses it; the scenes' side from EDGEquest (from EDGEfab)",
@@ -238,7 +228,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-04",
-   "updated": "2026-11-16"
+   "updated": "2026-12-05"
   },
   {
    "repo": "EDGEquest",
@@ -266,7 +256,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-21",
-   "updated": "2026-11-29"
+   "updated": "2026-12-05"
   },
   {
    "repo": "EDGEwave",
@@ -276,7 +266,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-27",
-   "updated": "2026-11-27"
+   "updated": "2026-12-05"
   },
   {
    "repo": "EDGEwave",
@@ -286,7 +276,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-21",
-   "updated": "2026-11-30"
+   "updated": "2026-12-05"
   },
   {
    "repo": "EDGEweb",
@@ -474,7 +464,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-04",
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "repo": "REDnode",
@@ -514,7 +504,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-18",
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "repo": "REDnode",
@@ -564,27 +554,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-02",
-   "updated": "2026-12-03"
-  },
-  {
-   "repo": "REDsave",
-   "number": 1,
-   "title": "Nexus changelogs: a short summary, now required by EDGErepo's Nexus tool",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-18",
-   "updated": "2026-11-18"
-  },
-  {
-   "repo": "REDsave",
-   "number": 2,
-   "title": "Update EDGEweb's wiki pages about the tool at each release (convention for every Edgemodders repo)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-21",
-   "updated": "2026-11-21"
+   "updated": "2026-12-05"
   }
  ],
  "tools": [
@@ -768,7 +738,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 32,
+   "commitsSinceTag": 37,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1585,7 +1555,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 35,
+   "commitsSinceTag": 41,
    "sessions": [
     "REDcode"
    ],
@@ -2302,8 +2272,8 @@ window.EDGE_STATUS = {
    "version": "0.22.0",
    "lastTag": "v0.22.0",
    "lastTagDate": "2026-11-30",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 6,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 8,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -2619,7 +2589,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 20,
+   "commitsSinceTag": 23,
    "sessions": [
     "EDGEdeck"
    ],
@@ -3391,7 +3361,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 39,
+   "commitsSinceTag": 44,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3608,8 +3578,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 51,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 54,
    "sessions": [
     "EDGEmat"
    ],
@@ -3935,7 +3905,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 18,
+   "commitsSinceTag": 22,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -4544,8 +4514,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 17,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 18,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4694,7 +4664,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-08",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 5,
+   "commitsSinceTag": 10,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -5392,7 +5362,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-04",
+   "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -5949,7 +5919,7 @@ window.EDGE_STATUS = {
    "version": "0.0.6",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-28",
+   "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -6418,7 +6388,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 928,
+   "commitsSinceTag": 956,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
