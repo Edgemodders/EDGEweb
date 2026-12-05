@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Build phase · EDGE dashboard</title>
+<meta name="description" content="One phase of an EDGE tool's build plan: what it is, where it stands, and the tests that close it.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/brand/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Rajdhani:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=3">
+<style>
+/* Phase page only. Tokens come from site.css; the status words and blocks match dashboard.html. */
+.wrap { max-width: 1100px; }
+header.hero.short { padding-block: 36px 14px; }
+header.hero.short h1 { font-size: clamp(24px, 3.6vw, 38px); line-height: 1.14; text-wrap: balance; }
+header.hero.short h1.long { font-size: clamp(19px, 2.3vw, 25px); line-height: 1.25; text-transform: none; letter-spacing: 0; }
+.crumb { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; color: var(--dim); margin-bottom: 14px; }
+.crumb a { color: var(--dim); } .crumb a:hover { color: var(--cyan); }
+.pid { font-family: var(--mono); font-size: 14px; color: var(--yellow); letter-spacing: .06em; }
+.headline { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin-top: 14px; color: var(--dim); font-family: var(--mono); font-size: 12px; }
+.headline b { color: var(--fg); font-weight: 500; }
+.sub { color: var(--dim); font-size: 16px; margin: -2px 0 16px; max-width: 80ch; }
+
+.stw { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.stw::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 6px; vertical-align: -1px; background: var(--sw, var(--dim)); }
+.stw.k-done { --sw: var(--green); } .stw.k-test { --sw: var(--yellow); } .stw.k-prog { --sw: repeating-linear-gradient(135deg, var(--cyan) 0 2px, transparent 2px 4px); } .stw.k-plan { --sw: transparent; } .stw.k-plan::before { outline: 1px solid var(--dim); outline-offset: -1px; }
+.stw.k-bad { --sw: var(--red); }
+
+/* the tool's plan, with this phase marked */
+.planbar { background: var(--panel); border: 1px solid var(--line); padding: 12px 14px; margin-top: 18px; }
+.planbar .cap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-family: var(--mono); font-size: 12px; color: var(--dim); margin-bottom: 8px; }
+.planbar .cap b { color: var(--fg); font-weight: 500; }
+.segs { display: flex; gap: 2px; height: 22px; }
+.seg { flex: 1 1 0; min-width: 5px; background: var(--panel-2); border: 1px solid var(--line); display: block; }
+.seg.k-done { background: var(--green); border-color: var(--green); }
+.seg.k-test { background: var(--yellow); border-color: var(--yellow); }
+.seg.k-prog { background: repeating-linear-gradient(135deg, var(--cyan) 0 3px, transparent 3px 6px); border-color: var(--cyan); }
+.seg:hover, .seg:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+.seg.here { outline: 2px solid #fff; outline-offset: 2px; position: relative; }
+.seg.here::after { content: ""; position: absolute; left: 50%; bottom: -11px; width: 0; height: 0; margin-left: -5px; border: 5px solid transparent; border-bottom-color: #fff; }
+.steplinks { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 16px; font-size: 15px; }
+.steplinks a { color: var(--dim); text-decoration: none; } .steplinks a:hover { color: var(--cyan); }
+.steplinks .pid { font-size: 12px; }
+
+.facts { display: grid; grid-template-columns: 130px 1fr; gap: 6px 14px; margin: 0; font-size: 17px; max-width: 90ch; }
+.facts dt { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); padding-top: 5px; }
+.facts dd { margin: 0; }
+.facts ul { margin: 0; padding-left: 18px; max-width: none; }
+@media (max-width: 640px) { .facts { grid-template-columns: 1fr; } .facts dt { padding-top: 10px; } }
+.missing { border: 1px dashed var(--line); padding: 12px 14px; color: var(--dim); font-size: 16px; max-width: 90ch; }
+.missing code, .facts code, .test code { font-family: var(--mono); font-size: .86em; color: #c3c9d8; background: #05060a; padding: 1px 4px; overflow-wrap: anywhere; }
+
+/* tests */
+.test { background: var(--panel); border: 1px solid var(--line); margin-bottom: 12px; }
+.test > summary { cursor: pointer; padding: 11px 14px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; list-style: none; }
+.test > summary::-webkit-details-marker { display: none; }
+.test > summary::before { content: "+"; font-family: var(--mono); color: var(--cyan); width: 10px; }
+.test[open] > summary::before { content: "\2212"; }
+.test > summary .tn { font-family: var(--display); font-weight: 600; font-size: 19px; color: var(--fg); flex: 1 1 320px; text-wrap: balance; }
+.test > summary .tm { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.test > summary .ref, td.ref { font-family: var(--mono); font-size: 13px; color: var(--yellow); font-weight: 600; }
+.test > summary .ref a, td.ref a { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
+.test .body { padding: 2px 14px 14px; border-top: 1px solid var(--line); }
+.test .body p { max-width: 90ch; margin: 12px 0 0; }
+.test .body ul { margin: 6px 0 0; padding-left: 18px; max-width: 90ch; }
+.test .lab { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin: 16px 0 0; }
+.test .src { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.tw { overflow-x: auto; border: 1px solid var(--line); background: var(--panel); }
+.test .tw { margin-top: 8px; background: #0b0d13; }
+table.d { border-collapse: collapse; width: 100%; font-size: 16px; }
+table.d th { font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.d td { padding: 8px 12px; border-bottom: 1px solid rgba(38,44,61,.6); vertical-align: top; }
+table.d tr:last-child td { border-bottom: 0; }
+table.d td.m { font-family: var(--mono); font-size: 13px; white-space: nowrap; }
+table.d td.n { font-family: var(--mono); font-size: 13px; color: var(--yellow); white-space: nowrap; width: 1%; }
+table.d tr.done td { color: var(--dim); }
+table.tsteps td:nth-child(2), table.steps td:nth-child(3) { width: 49%; min-width: 220px; }
+.links { font-family: var(--mono); font-size: 13px; display: flex; gap: 8px 18px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <span><a href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><b>EDGEMODDERS</b></a> / <a href="dashboard.html" style="color:inherit;text-decoration:none">DASHBOARD</a> / PHASE</span>
+  <nav>
+    <a href="dashboard.html#owner">Owner</a><a href="dashboard.html#plans">Plans</a><a href="dashboard.html#tests">Tests</a><a href="dashboard.html#tools">Tools</a>
+  </nav>
+</div></div>
+
+<div class="wrap">
+
+<header class="hero short">
+  <div class="crumb" id="crumb"><a href="dashboard.html#plans">&larr; Build plans</a></div>
+  <h1 id="title">Build phase</h1>
+  <div class="headline" id="headline"></div>
+  <div class="planbar" id="planbar" hidden></div>
+  <div class="steplinks" id="steplinks"></div>
+</header>
+
+<section id="about" hidden>
+  <h2><span class="id">01</span> This phase</h2>
+  <div class="rule"></div>
+  <div id="aboutBody"></div>
+</section>
+
+<section id="tests" hidden>
+  <h2><span class="id">02</span> Tests</h2>
+  <div class="rule"></div>
+  <p class="sub" id="testsSub"></p>
+  <div id="testList"></div>
+</section>
+
+<section id="owner" hidden>
+  <h2><span class="id">03</span> Waiting on the owner</h2>
+  <div class="rule"></div>
+  <p class="sub" id="ownerSub"></p>
+  <div class="tw"><table class="d" id="ownerTable"></table></div>
+</section>
+
+<section id="where" hidden>
+  <h2><span class="id">04</span> Where it is written</h2>
+  <div class="rule"></div>
+  <div id="whereBody"></div>
+</section>
+
+<section>
+  <p class="sub" style="margin-top:40px">EDGEmodders is a community project. Not affiliated with CD PROJEKT RED. Built with thanks to WolvenKit and the wider Cyberpunk 2077 modding community.</p>
+</section>
+
+</div>
+
+<script>
+// status.js is loaded with the time in its address, so this page never shows an old copy (other sessions change the file many times a day).
+function main() {
+  var S = window.EDGE_STATUS;
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  // Text from the data files is escaped first; then `code`, **bold** and line breaks are the only marks allowed.
+  var fmt = function (s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>"); };
+  var kind = function (st) { st = (st || "").toLowerCase(); return st.indexOf("done") === 0 || st === "passed" ? "done" : st.indexOf("test") >= 0 ? "test" : st.indexOf("progress") >= 0 || st === "partly run" ? "prog" : st === "failed" ? "bad" : "plan"; };
+  var word = function (st) { return '<span class="stw k-' + kind(st) + '">' + esc(st) + "</span>"; };
+  var list = function (a) { return "<ul>" + a.map(function (x) { return "<li>" + fmt(x) + "</li>"; }).join("") + "</ul>"; };
+  var safeUrl = function (u) { return /^https:\/\//.test(u || "") ? u : null; };
+  var GH = "https://github.com/Edgemodders/";
+  var q = new URLSearchParams(location.search), toolName = q.get("tool") || "", phaseId = q.get("phase") || "";
+  var href = function (t, p) { return "phase.html?tool=" + encodeURIComponent(t) + "&phase=" + encodeURIComponent(p); };
+
+  if (!S) { $("title").textContent = "The status file did not load (assets/dashboard/status.js)."; return; }
+  var tool = S.tools.filter(function (t) { return t.name.toLowerCase() === toolName.toLowerCase(); })[0];
+  var phases = (tool && tool.plan && tool.plan.phases) || [];
+  var idx = -1; phases.forEach(function (p, i) { if (p.id === phaseId) idx = i; });
+  if (!tool || idx < 0) {
+    $("title").textContent = !tool ? "No tool named " + (toolName || "(none)") + " on the dashboard." : tool.name + " has no phase " + (phaseId || "(none)") + " in its plan.";
+    if (tool && phases.length) $("headline").innerHTML = "Its phases: " + phases.map(function (p) { return '<a href="' + href(tool.name, p.id) + '">' + esc(p.id) + "</a>"; }).join(" &middot; ");
+    return;
+  }
+  var ph = phases[idx];
+  var sum = S.ownerSummary || {}, sumRefs = sum.refs || [];
+  var refLink = function (r) { return sumRefs.indexOf(r) >= 0 && safeUrl(sum.url) ? '<a href="' + esc(sum.url) + "#" + esc(r) + '" title="Its entry in the Owner Summary">' + esc(r) + "</a>" : '<a href="dashboard.html#' + esc(r) + '">' + esc(r) + "</a>"; };
+
+  document.title = tool.name + " " + ph.id + " · EDGE dashboard";
+  $("crumb").innerHTML = '<a href="dashboard.html#plans">&larr; Build plans</a> &nbsp;/&nbsp; <a href="dashboard.html#t-' + esc(tool.name.toLowerCase()) + '">' + esc(tool.name) + "</a>";
+  if (ph.title.length > 70) $("title").className = "long";
+  $("title").innerHTML = '<span class="pid">' + esc(tool.name) + " &middot; " + esc(ph.id) + "</span><br>" + esc(ph.title);
+  var c = { done: 0, test: 0, prog: 0, plan: 0, bad: 0 }; phases.forEach(function (p) { c[kind(p.status)]++; });
+  $("headline").innerHTML = word(ph.status) + "<span>phase <b>" + (idx + 1) + "</b> of " + phases.length + "</span>" +
+    (tool.version ? "<span>released <b>" + esc(tool.lastTag || tool.version) + "</b>" + (tool.lastTagDate ? " on " + esc(tool.lastTagDate) : "") + "</span>" : "") +
+    (tool.nextRelease && tool.nextRelease.version ? "<span>next <b>" + esc(tool.nextRelease.version) + "</b></span>" : "");
+  $("planbar").hidden = false;
+  $("planbar").innerHTML = '<div class="cap"><span><b>' + esc(tool.name) + "</b> " + esc((tool.plan && tool.plan.name) || "build plan") + "</span><span><b>" + c.done + "</b> of " + phases.length + " done" + (c.test ? " &middot; " + c.test + " testing" : "") + (c.prog ? " &middot; " + c.prog + " in progress" : "") + '</span></div><div class="segs">' +
+    phases.map(function (p, i) { return '<a class="seg k-' + kind(p.status) + (i === idx ? " here" : "") + '" href="' + href(tool.name, p.id) + '" title="' + esc(p.id + " " + p.title + " (" + p.status + ")") + '"' + (i === idx ? ' aria-current="page"' : "") + "></a>"; }).join("") + "</div>";
+  var step = function (p, lab) { return p ? '<a href="' + href(tool.name, p.id) + '">' + lab + ' <span class="pid">' + esc(p.id) + "</span> " + esc(p.title.length > 60 ? p.title.slice(0, 58) + "…" : p.title) + "</a>" : "<span></span>"; };
+  $("steplinks").innerHTML = step(phases[idx - 1], "&larr;") + step(phases[idx + 1], "&rarr;");
+
+  // A test on the dashboard belongs to this phase when its name starts with the phase's id ("H4.5 ..." for H4, not for H4b).
+  var named = function (name) { name = String(name || ""); return name.indexOf(ph.id) === 0 && !/[A-Za-z0-9]/.test(name.charAt(ph.id.length)); };
+
+  function draw(D) {
+    var det = (D && D.phases && D.phases[ph.id]) || null;
+    var file = "docs/assets/dashboard/phases/" + tool.name + ".js";
+
+    // ---- 01 this phase
+    var rows = [];
+    if (det && det.summary) rows.push(["What it is", fmt(det.summary)]);
+    if (det && det.built) rows.push(["What is built", fmt(det.built)]);
+    if (det && (det.left || []).length) rows.push(["Still to do", list(det.left)]);
+    if (det && (det.waitsOn || []).length) rows.push(["Waits on", list(det.waitsOn)]);
+    if (det && (det.requests || []).length) rows.push(["Requests", det.requests.map(function (n) { return '<a href="' + GH + esc(tool.name) + "/issues/" + esc(n) + '">' + esc(tool.name) + " #" + esc(n) + "</a>"; }).join(" &middot; ")]);
+    if (det && det.notes) rows.push(["Notes", fmt(det.notes)]);
+    if (det) rows.push(["Checked", esc(det.updated || "") + (D.checkedBy ? (det.updated ? " &middot; " : "") + esc(D.checkedBy) : "")]);
+    $("about").hidden = false;
+    $("aboutBody").innerHTML = (rows.length ? '<dl class="facts">' + rows.map(function (r) { return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("") + "</dl>" : "") +
+      (det ? "" : '<p class="missing">No details are written for this phase yet. The dashboard knows only its title and status, shown above' + (kind(ph.status) === "test" ? ", and the tests below that carry its id" : "") + ". " + esc(tool.name) + "'s own session writes the details in <code>" + esc(file) + "</code> (the fields are in <code>tools/dashboard/phases.md</code>).</p>");
+
+    // ---- 02 tests
+    var dTests = (det && det.tests) || [];
+    var have = dTests.map(function (x) { return x.name; });
+    var fromDash = (tool.handTests || []).filter(function (x) { return named(x.name) && have.indexOf(x.name) < 0; }).map(function (x) { return { name: x.name, status: x.status, ranBy: x.ranBy, stepCount: x.steps, result: x.note, where: "", thin: true }; })
+      .concat((tool.ownerSpotTests || []).filter(function (x) { return named(x.id) && !dTests.some(function (d) { return d.ref && d.ref === x.ref; }); }).map(function (x) { return { name: x.id + " " + x.feature, status: x.status, ranBy: "owner", ref: x.ref, where: "owner spot test", thin: true }; }));
+    var all = dTests.concat(fromDash);
+    var open = all.filter(function (x) { return kind(x.status) !== "done"; }).length;
+    if (all.length || kind(ph.status) === "test") {
+      $("tests").hidden = false;
+      $("testsSub").innerHTML = all.length ? all.length + (all.length === 1 ? " test" : " tests") + " for this phase &middot; " + (open ? "<b>" + open + "</b> not passed yet" : "all passed") + ". A test is marked passed only when its tool's repo says so."
+        : "This phase is built and its tests are pending, but no test is written here yet. " + (tool.plan && tool.plan.source ? "The tool's test record: " + esc(tool.plan.source) + "." : "");
+      $("testList").innerHTML = all.map(function (x) {
+        var meta = [x.where, x.stepCount ? x.stepCount + " steps" : (x.steps || []).length ? x.steps.length + " steps" : "", x.ranBy ? "run by " + x.ranBy : "", x.time, x.cost ? "cost: " + x.cost : ""].filter(Boolean).map(esc).join(" &middot; ");
+        var body = "";
+        if (x.what) body += "<p>" + fmt(x.what) + "</p>";
+        if ((x.needs || []).length) body += '<div class="lab">What you need</div>' + list(x.needs);
+        if (x.before) body += '<div class="lab">Before you start</div><p style="margin-top:4px">' + fmt(x.before) + "</p>";
+        if ((x.steps || []).length) body += '<div class="lab">Steps</div><div class="tw"><table class="d tsteps"><thead><tr><th>Step</th><th>Do</th><th>Expect</th></tr></thead><tbody>' +
+          x.steps.map(function (s, i) { return "<tr" + (s.done ? ' class="done"' : "") + '><td class="n">' + esc(s.n == null ? i + 1 : s.n) + "</td><td>" + fmt(s["do"]) + "</td><td>" + fmt(s.expect) + "</td></tr>"; }).join("") + "</tbody></table></div>";
+        if (x.after) body += '<div class="lab">After</div><p style="margin-top:4px">' + fmt(x.after) + "</p>";
+        if (x.report) body += '<div class="lab">Report</div><p style="margin-top:4px">' + fmt(x.report) + "</p>";
+        if (x.result) body += '<div class="lab">' + (x.thin ? "Note on the dashboard" : "Result so far") + '</div><p style="margin-top:4px">' + fmt(x.result) + "</p>";
+        if (x.thin) body += '<p class="src">Only the dashboard\'s line is known here. The steps are in ' + esc((tool.plan && tool.plan.source) || "the tool's docs/testing.md") + ".</p>";
+        if (x.source) body += '<p class="src">From ' + esc(x.source) + ".</p>";
+        return '<details class="test"' + (kind(x.status) !== "done" && !x.thin ? " open" : "") + '><summary><span class="tn">' + esc(x.name) + "</span>" + (x.ref ? '<span class="ref">' + refLink(x.ref) + "</span>" : "") + word(x.status || "not run") + (meta ? '<span class="tm">' + meta + "</span>" : "") + '</summary><div class="body">' + (body || '<p class="src">No details.</p>') + "</div></details>";
+      }).join("");
+    }
+
+    // ---- 03 the owner's items for this phase
+    var want = (det && det.refs) || [];
+    all.forEach(function (x) { if (x.ref && want.indexOf(x.ref) < 0) want.push(x.ref); });
+    var items = (tool.ownerActions || []).map(function (o) { return { ref: o.ref, kind: "Action", what: o.what, since: o.since, done: o.done }; })
+      .concat((tool.ownerSpotTests || []).map(function (o) { return { ref: o.ref, kind: "Spot test", what: (o.id ? o.id + " " : "") + o.feature, since: o.since, done: o.done }; }))
+      .filter(function (o) { return o.ref && want.indexOf(o.ref) >= 0; });
+    if (items.length) {
+      $("owner").hidden = false;
+      $("ownerSub").textContent = "The owner's items that belong to this phase. An ID opens its summary where one is written.";
+      $("ownerTable").innerHTML = "<thead><tr><th>ID</th><th>Kind</th><th>What</th><th>Since</th></tr></thead><tbody>" + items.map(function (o) {
+        return "<tr" + (o.done ? ' class="done"' : "") + '><td class="ref">' + refLink(o.ref) + '</td><td class="m">' + esc(o.kind) + "</td><td>" + esc(o.what) + (o.done ? " &middot; done " + esc(o.done) : "") + '</td><td class="m">' + esc(o.since || "") + "</td></tr>"; }).join("") + "</tbody>";
+    }
+
+    // ---- 04 where it is written
+    var src = (tool.plan && tool.plan.source) || "";
+    var links = ((det && det.links) || []).filter(function (l) { return safeUrl(l.url); }).map(function (l) { return '<a href="' + esc(l.url) + '">' + esc(l.label || l.url) + "</a>"; });
+    links.push('<a href="' + GH + esc(tool.name) + '">' + esc(tool.name) + " on GitHub</a>");
+    if (/^wiki\/[a-z0-9\/-]*$/.test(tool.wiki || "")) links.push('<a href="' + esc(tool.wiki) + '">Wiki section</a>');
+    links.push('<a href="dashboard.html#t-' + esc(tool.name.toLowerCase()) + '">' + esc(tool.name) + "'s card on the dashboard</a>");
+    $("where").hidden = false;
+    $("whereBody").innerHTML = '<dl class="facts">' + (src ? "<dt>Plan and tests</dt><dd>" + esc(src) + "</dd>" : "") +
+      "<dt>Sessions</dt><dd>" + ((tool.sessions || []).length ? esc(tool.sessions.join(", ")) + " (names seen when the dashboard was written)" : "none seen when the dashboard was written") + "</dd>" +
+      "<dt>This page</dt><dd><code>" + esc(file) + "</code>" + (det ? "" : " (not written yet)") + '</dd><dt>Links</dt><dd><div class="links">' + links.join("") + "</div></dd></dl>";
+  }
+
+  // The details are one file per tool, written by the tool's own session. A tool without one still gets a page.
+  var s = document.createElement("script");
+  s.src = "assets/dashboard/phases/" + encodeURIComponent(tool.name) + ".js?t=" + Date.now();
+  s.onload = function () { draw((window.EDGE_PHASES || {})[tool.name]); };
+  s.onerror = function () { draw(null); };
+  document.head.appendChild(s);
+}
+(function () {
+  var st = document.createElement("script");
+  st.src = "assets/dashboard/status.js?t=" + Date.now();
+  st.onload = main; st.onerror = main;
+  document.head.appendChild(st);
+})();
+</script>
+</body>
+</html>
