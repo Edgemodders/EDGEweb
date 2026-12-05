@@ -3517,7 +3517,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW4",
-     "what": "EDGEwave #13 hand test (docs/testing.md, Speaking a line with timings): step 7's half that sends game audio, which a script must not press: on a game line, Speak in the line's voice > I have the right to send it (makes a clone on your ElevenLabs account, spends credits; Re-Voice on the same line then asks nothing; another game line asks once), and Read ElevenLabs' terms (opens your browser, then asks again). Also step 3's sound and mouth (EDGEweb ran it by script 2026-11-27; a script cannot judge them)",
+     "what": "EDGEwave #13 hand test (docs/testing.md, Speaking a line with timings): step 7's half that sends game audio, which a script must not press: on a game line, Speak in the line's voice > I have the right to send it (makes a clone on your ElevenLabs account, spends credits; Re-Voice on the same line then asks nothing; another game line asks once), and Read ElevenLabs' terms (opens your browser, then asks again). Also step 3's sound and mouth (EDGEweb ran it by script 2026-11-27; a script cannot judge them), and step 8, added 2026-12-04: Character Voices' clone of a character's game lines behind the same question (sends game audio). The steps are on the #13 phase page",
      "since": "2026-11-29"
     },
     {
@@ -3541,6 +3541,11 @@ window.EDGE_STATUS = {
     {
      "ref": "EW8",
      "what": "Run V2 hand test step 17 (docs/testing.md), the same run as EDGEquest's in-game test 10, so one run closes both: in the F5 host on EDGEwave's main with Wwise 2023.1.14, open EDGEquest_Q2's eq_test from EDGEquest's Storyboard, then Voice Lines, and wait for the .wem count (made now, no credits); run EDGEquest's make (writes the voice-over map); in EDGEdeck rebuild or turn off edgequest-q2-quest-files (EDGEdeck #18's second copy has no map); Pack and Install, restart, play to a voiced line. Say whether it is heard, with its subtitle, and V's line in the save's V's voice",
+     "since": "2026-12-04"
+    },
+    {
+     "ref": "EW9",
+     "what": "A3 hand test step 14's in-game part (Pick a game sound to replace…, phase PK): in the F5 host on EDGEwave's main, a scratch project's mix of your own file overriding w_melee_katana_equip; Pack and Install, restart the game, equip the katana. Say whether your file plays in place of the game's sound. The editor part ran by script as expected (EDGEweb, 2026-12-04); the steps are on the PK phase page",
      "since": "2026-12-04"
     }
    ],
