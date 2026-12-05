@@ -4489,7 +4489,9 @@ window.EDGE_STATUS = {
     {
      "ref": "EK3",
      "what": "Close EDGEkit #7 (EDGEquest), left to the owner",
-     "since": "2026-11-16"
+     "since": "2026-11-16",
+     "done": "2026-12-05",
+     "outcome": "Closed on GitHub on 2026-12-05"
     },
     {
      "ref": "EK4",
