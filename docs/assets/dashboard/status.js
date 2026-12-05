@@ -4746,7 +4746,7 @@ window.EDGE_STATUS = {
      {
       "id": "F3",
       "title": "Blender sources: F3a .blend, FBX and OBJ onto the Desk (built 2026-11-26), F3b Fix Mesh (built 2026-11-28), F3c Edit in Blender (built 2026-11-29), F3d assistants in Blender (built 2026-11-30)",
-      "status": "in progress"
+      "status": "built, tests pending"
      },
      {
       "id": "FM",
@@ -4964,7 +4964,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-02 (a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
+   "checkedBy": "EDGEfab session, 2026-12-04 (F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdirector",
