@@ -3364,7 +3364,7 @@ window.EDGE_STATUS = {
      {
       "id": "V2",
       "title": "Voice a quest, and sound events",
-      "status": "in progress"
+      "status": "done"
      },
      {
       "id": "DL",
@@ -3411,7 +3411,7 @@ window.EDGE_STATUS = {
      "Add to Project's Pick a game sound to replace… row: built on main e64e68a (2026-12-04, the owner's go); the smoke with its new step passed on f353c55 (EDGEweb, 2026-12-04); A3 hand test step 14's editor part as expected by script, its in-game part the owner's",
      "Character Voices' clone from game lines behind the rights question: built on main 06cc8c2 (2026-12-04, EW5); #13 hand test step 8 passed 2026-12-05 (the owner)",
      "Re-Voice and Speak Line's Line menu (the line sent, fixed at open) and new tracks on top of the lanes, the owner's finding of 2026-12-05: built on main 9c3546f; unit tests pass; the smoke updated, not rerun; V1 hand test step 12 passed 2026-12-05 (the owner, EW10)",
-     "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 (heard in the game) is the owner's to run (EW8): EDGEquest's voice-over map writer is on its main, 776324f (2026-12-04)"
+     "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 passed 2026-12-05 (the owner): a voiced line heard in the game with its subtitle, through EDGEquest main's voice-over map (776324f)"
     ]
    },
    "handTests": [
@@ -3439,9 +3439,9 @@ window.EDGE_STATUS = {
     {
      "name": "V2 Voice a quest",
      "steps": 17,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Steps 1 to 13 passed 2026-11-06, with EDGEquest. The .wem step: 14 to 16 ran by script 2026-11-27 (EDGEweb's nightly run); 14 as expected; findings in 15 (one take's change remade both of a line's .wem) and 16 (Look Again did not redraw) fixed 2026-11-28, retested by script 2026-11-28 as expected; 17 in the game is the owner's to run (EW8), since EDGEquest's voice-over map writer is built (776324f, 2026-12-04)"
+     "note": "Passed 2026-12-05: step 17, a voiced line heard in the game with its subtitle (the owner; EDGEquest's test 10, the same run). Earlier: steps 1 to 13 passed 2026-11-06, with EDGEquest. The .wem step: 14 to 16 ran by script 2026-11-27 (EDGEweb's nightly run); 14 as expected; findings in 15 (one take's change remade both of a line's .wem) and 16 (Look Again did not redraw) fixed 2026-11-28, retested by script 2026-11-28 as expected; 17 in the game is the owner's to run (EW8), since EDGEquest's voice-over map writer is built (776324f, 2026-12-04)"
     },
     {
      "name": "EDGEwave Voice for REDnode (in game)",
@@ -3525,8 +3525,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW8",
-     "what": "Run V2 hand test step 17 (docs/testing.md), the same run as EDGEquest's in-game test 10, so one run closes both: in the F5 host on EDGEwave's main with Wwise 2023.1.14, open EDGEquest_Q2's eq_test from EDGEquest's Storyboard, then Voice Lines, and wait for the .wem count (made now, no credits); run EDGEquest's make (writes the voice-over map); in EDGEdeck rebuild or turn off edgequest-q2-quest-files (EDGEdeck #18's second copy has no map); Pack and Install, restart, play to a voiced line. Say whether it is heard, with its subtitle, and V's line in the save's V's voice",
-     "since": "2026-12-04"
+     "what": "Run V2 hand test step 17 (docs/testing.md), the same run as EDGEquest's in-game test 10, so one run closes both: in the F5 host on EDGEwave's main with Wwise 2023.1.14, open EDGEquest_Q2's eq_test from EDGEquest's Storyboard, then Voice Lines, and wait for the .wem count (made now, no credits); run EDGEquest's make (writes the voice-over map); in EDGEdeck rebuild or turn off edgequest-q2-quest-files (EDGEdeck #18's second copy has no map); Pack and Install, restart, play to a voiced line. Say whether it is heard, with its subtitle, and V's line in the save's V's voice. Done: the owner, 2026-12-05: the line heard in its voice, with its subtitle (with the F5 config Run EDGEwave with EDGEquest and REDcode main; the first makes ran with the installed EDGEquest 0.1.1, which writes no voice-over map); V2 done",
+     "since": "2026-12-04",
+     "done": "2026-12-05"
     },
     {
      "ref": "EW9",
@@ -3540,10 +3541,8 @@ window.EDGE_STATUS = {
      "done": "2026-12-05"
     }
    ],
-   "risks": [
-    "A quest's .wem files are made (2026-11-27) but no game has played one yet: unverified until V2 step 17"
-   ],
-   "checkedBy": "EDGEwave session, 2026-12-05 (the owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
+   "risks": [],
+   "checkedBy": "EDGEwave session, 2026-12-05 (the owner closed EW8: V2 step 17 passed, a voiced line heard in the game with its subtitle, so V2 is done. The owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
   },
   {
    "name": "EDGEmat",
