@@ -3771,6 +3771,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Wardrobe Designer: window fixes (in game)",
+     "waits": "owner",
+     "ref": "EM8",
      "steps": 12,
      "status": "not run",
      "ranBy": null,
@@ -3897,6 +3899,8 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Wardrobe Designer: Reshape and keys (in game)",
+     "waits": "owner",
+     "ref": "EM2",
      "steps": 12,
      "status": "partly run",
      "ranBy": "owner",
@@ -3918,6 +3922,7 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Wardrobe Designer: install from the release zip",
+     "waits": "other",
      "steps": 5,
      "status": "not run",
      "ranBy": null,
