@@ -30,7 +30,9 @@ window.EDGE_STATUS = {
    "EM6",
    "EM5",
    "EH3",
-   "EH4"
+   "EH4",
+   "EQ5",
+   "EQ4"
   ]
  },
  "shots": {
