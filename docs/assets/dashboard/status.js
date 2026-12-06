@@ -965,11 +965,9 @@ window.EDGE_STATUS = {
     {
      "name": "A move that holds (#50), Scene spike 0.2.0",
      "steps": 8,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Owner item (RN17). docs/world.md, \"A move that holds: test\". Stand-in check passed (8). Scene spike 0.2.0 deployed to the dev PC's game on 2026-12-05",
-     "waits": "owner",
-     "ref": "RN17"
+     "note": "Passed on 2026-12-06 (REDnode 0.87.1, dev PC, all 8 steps): the AI's own teleport (AITeleportCommand) holds with no wait and the hold kept, in under 200 ms; the respawn holds too (about 0.7 s out of the world); the game's teleport and world.move do not. Next, to agree with the owner: world.move on a person through the AI's teleport, for EDGEdirector's Adjust. docs/world.md, \"A move that holds: results\"."
     },
     {
      "name": "Test sessions (#57 step 2), REDnode 0.86.0",
@@ -1486,7 +1484,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RN17",
      "what": "Run \"A move that holds\" (#50): 8 steps, REDnode docs/world.md, \"A move that holds: test\" (Scene spike 0.2.0 is in the dev PC's game). Holds up EDGEdirector's Adjust and REDnode's next release",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-06",
+     "outcome": "Passed: the AI's teleport holds (no wait needed), the respawn is the fallback; the game's teleport and world.move do not"
     },
     {
      "ref": "RN18",
@@ -1524,7 +1524,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
