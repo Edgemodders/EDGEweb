@@ -539,8 +539,8 @@ window.EDGE_STATUS = {
    "version": "0.4.4",
    "lastTag": "v0.4.6",
    "lastTagDate": "2026-11-25",
-   "lastCommit": "2026-11-27",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-12-05",
+   "commitsSinceTag": 5,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -709,7 +709,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 39,
+   "commitsSinceTag": 47,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1559,15 +1559,15 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 22,
+   "ownerSeq": 26,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-05",
-   "commitsSinceTag": 42,
+   "lastCommit": "2026-12-06",
+   "commitsSinceTag": 58,
    "sessions": [
     "REDcode"
    ],
@@ -2375,7 +2375,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.23.0",
    "lastTagDate": "2026-12-05",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 1,
+   "commitsSinceTag": 2,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -2696,7 +2696,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.34.4",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 23,
+   "commitsSinceTag": 24,
    "sessions": [
     "EDGEdeck"
    ],
@@ -3518,7 +3518,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 44,
+   "commitsSinceTag": 54,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -4076,7 +4076,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 22,
+   "commitsSinceTag": 24,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -4379,7 +4379,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.3",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 3,
+   "commitsSinceTag": 4,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -4552,7 +4552,7 @@ window.EDGE_STATUS = {
    "lastTag": "v1.143.2",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 7,
+   "commitsSinceTag": 10,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -4690,7 +4690,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 18,
+   "commitsSinceTag": 20,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -4834,7 +4834,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-08",
    "lastCommit": "2026-12-05",
-   "commitsSinceTag": 10,
+   "commitsSinceTag": 11,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -4934,8 +4934,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 27,
+   "lastCommit": "2026-12-06",
+   "commitsSinceTag": 28,
    "sessions": [
     "EDGEfab"
    ],
@@ -6399,7 +6399,7 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-11-28",
+   "lastCommit": "2026-12-05",
    "commitsSinceTag": 0,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
@@ -6655,8 +6655,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-05",
-   "commitsSinceTag": 964,
+   "lastCommit": "2026-12-06",
+   "commitsSinceTag": 1015,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
