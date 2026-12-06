@@ -4,7 +4,7 @@ nav_title: Into the game
 section: EDGEwave
 order: 5
 description: "Add to Project in EDGEwave: replace one game sound, replace or silence everything an event plays through REDmod, add a new named sound, or give a REDnode package a sound. Which to pick, what to switch on, how to hear it, and how to take it out."
-reviewed: 2026-11-22
+reviewed: 2026-12-05
 ---
 
 # Into the <span class="y">game</span>
@@ -206,7 +206,7 @@ What you can do today with a line you made:
 - make it **a new sound for this project**, and let a quest or a script play it;
 - give it to a **REDnode package**.
 
-Using your own Wwise install for real dialogue is being worked on.
+Real dialogue through your own Wwise install is built, and a line made that way was heard in the game with its subtitle on 2026-12-05. It comes with EDGEwave's and EDGEquest's next releases.
 
 ## Other sound mods
 

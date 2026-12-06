@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEwave
 order: 0
 description: "EDGEwave, the EDGE platform's sound studio for Cyberpunk 2077: find a game sound, edit and mix it inside VS Code, put it into your mod, and make new sounds and voices with ElevenLabs."
-reviewed: 2026-11-22
+reviewed: 2026-12-05
 ---
 
 # EDGE<span class="y">wave</span>
@@ -120,11 +120,10 @@ EDGEwave ships no game files. It makes no network calls of its own, except to El
 | | |
 |---|---|
 | **Works, and heard in the game** | One game sound replaced (an override). Everything an event plays replaced, and silenced, through REDmod. A new named sound played by a quest. A sound played by a REDnode package made in the game folder. An event played in the running game from VS Code. EDGEwave Voice for REDnode speaking lines |
-| **Works, tested in VS Code** | The editor, the mixer, effects and presets, Render WAV. Game Assets, the Desk, the Project and Library views. Generate Sound, Speak Line and Re-Voice, with a real ElevenLabs account. Character voices, designed ones too, and lines spoken with timings. The key in REDcode's Keys. Voice Lines with EDGEquest. The MCP server with Claude Code |
+| **Works, tested in VS Code** | The editor, the mixer, effects and presets, Render WAV. Game Assets, the Desk, the Project and Library views. Generate Sound, Speak Line and Re-Voice, with a real ElevenLabs account. Character voices, designed ones too, and lines spoken with timings, also from REDcode's [Lip Sync editor](../redcode/lipsync.html#adding-a-line) (0.10.17 or later). The key in REDcode's Keys. Voice Lines with EDGEquest. The MCP server with Claude Code |
 | **Built, not confirmed in the game** | A REDnode package made inside the project, installed while the game runs. An override packed as a REDmod. Swapping a sound mod into a running game: install and restart instead |
-| **Built, not tested together** | Lines with timings in REDcode's [Lip Sync editor](../redcode/lipsync.html#adding-a-line): its Add a Line shipped in REDcode 0.10.17, untested |
 | **Not there yet** | Voice lines in the game as real dialogue: you can make and edit them, but the game needs a format (`.wem`) that only Audiokinetic's Wwise tool makes. **Translate**. Pitch without a change of speed |
-| **Coming next** | Dialogue into the game through your own Wwise install (the conversion works on its own; the game has not played one yet). Later, a search over all of the game's audio, with subtitles and what plays each sound |
+| **Coming next** | Dialogue into the game through your own Wwise install (built, and a line made this way was heard in the game on 2026-12-05; it comes with EDGEwave's and EDGEquest's next releases). Later, a search over all of the game's audio, with subtitles and what plays each sound |
 
 The tests were run by hand on the developer's PC, on EDGEwave built from its source. An automated test checks the packaged extension. Each version's changes are in EDGEwave's [changelog](https://github.com/Edgemodders/EDGEwave/blob/main/CHANGELOG.md), and every test with its result is on its [Tests page](https://edgemodders.github.io/EDGEwave/testing.html).
 
