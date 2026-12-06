@@ -5859,7 +5859,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "RV",
-      "title": "EDGEmod Reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (design agreed 2026-12-02; RV1, the rules, score and API, RV2, the review site's pages (2026-12-04), and RV3, scores everywhere a mod shows (2026-12-05), built and tested; RV4, moderation, next)",
+      "title": "EDGEmod Reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (design agreed 2026-12-02; RV1, the rules, score and API, RV2, the review site's pages (2026-12-04), RV3, scores everywhere a mod shows (2026-12-05), and RV4, moderation (2026-12-06), built and tested; RV5, scores in VS Code, the game and MCP, next)",
       "status": "in progress"
      },
      {
@@ -6092,7 +6092,7 @@ window.EDGE_STATUS = {
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-05"
+   "checkedBy": "EDGEmods session, 2026-12-06"
   },
   {
    "name": "EDGEguide",
