@@ -3,7 +3,7 @@ title: Working with other tools
 section: REDcode
 order: 12
 description: "How REDcode works with EDGEdeck, EDGEmat, EDGEwave, EDGEbuilder, the EDGE Library, REDnode, EDGEdirector and EDGEfab, the EDGE tools that use your AI keys, Uthana, WolvenKit, Blender and the redscript extension, and the API it offers other VS Code extensions."
-reviewed: 2026-11-25
+reviewed: 2026-12-05
 ---
 
 # Working with other <span class="y">tools</span>
@@ -39,7 +39,9 @@ Today REDcode and EDGEdeck each download their own copy of REDbridge. Sharing on
 - When EDGEmat adds a mesh to a project, REDcode's Project view selects it, so you see where it went.
 - REDcode's [search for clothing by name](game-assets.html#search) uses the same list of item names as EDGEmat, so whichever tool loads it first spares the other the wait.
 - The 3D views' [light](viewers.html#the-light), with reflections and Fixed light, was made for judging EDGEmat's materials: metals and gloss look like metals and gloss.
-- In a [streaming sector](sectors.html#picking-a-thing-and-its-materials), **Materials** draws the thing you pick as EDGEmat renders it, and **Open in EDGEmat** opens its mesh at the appearance that thing uses. Without EDGEmat, REDcode draws the materials itself with EDGEmat's renderer.
+- In a [streaming sector](sectors.html#picking-a-thing-and-its-materials), **Materials** draws the thing you pick as EDGEmat renders it, and **Open in EDGEmat** opens its mesh at the appearance that thing uses. Without EDGEmat, REDcode draws the materials itself with EDGEmat's renderer. Once the mesh is on EDGEmat's Desk, the picked thing is drawn with your [Desk edits](sectors.html#picking-a-thing-and-its-materials) as you make them.
+- See-through materials are drawn as glass, and glowing parts glow, lit or not, in the mesh view and the sector view, once EDGEmat sends them.
+- EDGEmat's **View in 3D** on a look's row opens REDcode's 3D view on that look, or switches a mesh's open tab to it.
 
 ## EDGEwave
 
@@ -52,6 +54,8 @@ In REDcode's [Lip Sync editor](lipsync.html), **Adding a line** asks EDGEwave 0.
 ## EDGEbuilder
 
 [EDGEbuilder](../edgebuilder/), the world builder, keeps its scenes in your project's `source\scenes` folder. The Project view shows that folder as **Scenes**, and a `<name>.scene.json` there opens as JSON. Scenes aren't packed: turning them into a mod comes with EDGEbuilder's bake, which is planned. EDGEbuilder finds the project through REDnode, as below.
+
+In the game, EDGEbuilder can open a sector in REDcode at a node. In REDcode's sector view, **Show in Game** sends the thing you pick to EDGEbuilder's selection. See [the sector view](sectors.html).
 
 ## The EDGE Library
 
@@ -83,7 +87,7 @@ Items from other tools, such as [EDGEfab](../edgefab/)'s props, show too; their 
 [REDnode](../rednode/) runs mods written in JavaScript inside the game. Two things already work between them:
 
 - **Pack and Play** hands your packed archive to REDnode, which swaps it into the running game. See [Pack and Play](pack-install.html#pack-and-play-into-the-running-game).
-- **A package called REDcode in REDnode's Mod Manager.** When the game has REDnode, REDcode puts a small package named `redcode` into REDnode's apps folder. It has no window. Its one job is to tell REDnode mods, such as EDGEbuilder, which project is open in REDcode, so they can save into it. You can leave it alone. To stop REDcode adding it, turn off `redcode.rednode.installPackage`.
+- **A package called REDcode in REDnode's Mod Manager.** When the game has REDnode, REDcode puts a small package named `redcode` into REDnode's apps folder. It has no window. It tells REDnode mods, such as EDGEbuilder, which project is open in REDcode, so they can save into it. It also lets EDGEbuilder and assistants in the game open a sector in REDcode at a node; the REDcode window you last used with a project opens it. You can leave it alone. To stop REDcode adding it, turn off `redcode.rednode.installPackage`.
 
 For developers: the package answers with the project's name, mod name and folders, and says when the project changes. Assistants connected to REDnode get it as the read-only tool `redcode__project`. With several VS Code windows, the one you last used with a project open counts, and `redcode__projects` lists every window's project, the last used first, so a tool such as EDGEbuilder can offer them all. Every window needs REDcode 0.10.15 or later for that: an older one puts back its older package.
 
@@ -133,4 +137,4 @@ REDcode doesn't handle [redscript](../glossary.html#game-and-modding-terms), the
 
 ## For extension authors: REDcode's API
 
-REDcode hands other VS Code extensions an API, so they can use its REDbridge, its project, its editors, its import and its pack without copying its code. EDGEwave, EDGEmat, EDGEquest and EDGEhack use it. Among its calls: select a file in the Project view (`revealInProject`), open a model in a titled 3D tab and close it again (`openModel`, `closeModel`, made for EDGEfab's props), open an animation on a character's meshes or with its synced set (`openAnimation`), open a streaming sector with one entry or a list of entries selected (`openSector`), read the shared AI keys, with your permission (`keys`: `get`, `ask`, `status`, `onDidChange`), make an animation with Uthana on your key (`generateAnimation`), and open the Lip Sync editor on a character, at one of their lines (`openLipSync`, new in 0.10.17). See [Extension API](https://edgemodders.github.io/REDcode/api.html) on REDcode's docs site.
+REDcode hands other VS Code extensions an API, so they can use its REDbridge, its project, its editors, its import and its pack without copying its code. EDGEwave, EDGEmat, EDGEquest and EDGEhack use it. Among its calls: select a file in the Project view (`revealInProject`), open a model in a titled 3D tab and close it again (`openModel`, `closeModel`, made for EDGEfab's props), open a mesh on a given look (`openMesh` with `appearance`, made for EDGEmat's View in 3D), open an animation on a character's meshes or with its synced set (`openAnimation`), open a streaming sector with one entry or a list of entries selected (`openSector`), read the shared AI keys, with your permission (`keys`: `get`, `ask`, `status`, `onDidChange`), make an animation with Uthana on your key (`generateAnimation`), and open the Lip Sync editor on a character, at one of their lines (`openLipSync`, new in 0.10.17). See [Extension API](https://edgemodders.github.io/REDcode/api.html) on REDcode's docs site.
