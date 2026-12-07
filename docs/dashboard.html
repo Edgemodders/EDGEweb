@@ -137,7 +137,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <section id="owner">
   <h2><span class="id">01</span> Waiting on the owner</h2>
   <div class="rule"></div>
-  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. A finished item stays, struck through, with the day it was done; the switch hides finished items on the whole page.</p>
+  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, and Tests is the number of tests that write-up spells out step by step. A finished item stays, struck through, with the day it was done; the switch hides finished items on the whole page.</p>
   <div class="filters"><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button></div>
   <div class="tw"><table class="d" id="ownerTable"></table></div>
 </section>
@@ -234,7 +234,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 </div>
 <div id="tip" role="tooltip"></div>
 
-<script src="assets/dashboard/status.js?v=902"></script>
+<script src="assets/dashboard/status.js?v=903"></script>
 <script>
 (function () {
   var S = window.EDGE_STATUS;
@@ -300,10 +300,12 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   // A ref (RA1) is the tool's two letters and a number that is never used twice: refresh.py gives one to an item without.
   // A ref with a summary links to its entry in the Owner Summary, a private claude.ai page: ownerSummary in status.js lists them.
   var OS = S.ownerSummary || {}, sumRefs = OS.url ? (OS.refs || []) : [];
-  var ownerRow = function (o, kindName, what) { return "<tr" + (o.ref ? " id='" + esc(o.ref) + "'" : "") + (o.done ? " class='done'" : "") + "><td class='m ref'>" + (o.ref ? (sumRefs.indexOf(o.ref) >= 0 ? "<a href='" + esc(OS.url) + "#" + esc(o.ref) + "' target='_blank' rel='noopener' title='Open " + esc(o.ref) + " in the Owner Summary (private: opens for the owner only)'>" + esc(o.ref) + "</a>" : esc(o.ref)) : "&ndash;") + "</td><td class='m'>" + tlink(o.tool) + "</td><td>" + kindName + "</td><td>" + esc(what) + (o.done ? "<span class='donenote'>DONE " + esc(o.done) + "</span>" : "") + "</td><td class='m nw'>" + (o.since ? esc(o.since) : "&ndash;") + "</td></tr>"; };
+  // Tests: how many tests a row's Owner Summary entry writes out (ownerSummary.tests); empty for a row without a summary.
+  var sumTests = OS.tests || {};
+  var ownerRow = function (o, kindName, what) { var summed = !!o.ref && sumRefs.indexOf(o.ref) >= 0; return "<tr" + (o.ref ? " id='" + esc(o.ref) + "'" : "") + (o.done ? " class='done'" : "") + "><td class='m ref'>" + (o.ref ? (sumRefs.indexOf(o.ref) >= 0 ? "<a href='" + esc(OS.url) + "#" + esc(o.ref) + "' target='_blank' rel='noopener' title='Open " + esc(o.ref) + " in the Owner Summary (private: opens for the owner only)'>" + esc(o.ref) + "</a>" : esc(o.ref)) : "&ndash;") + "</td><td class='m'>" + tlink(o.tool) + "</td><td>" + kindName + "</td><td>" + esc(what) + (o.done ? "<span class='donenote'>DONE " + esc(o.done) + "</span>" : "") + "</td><td class='num'" + (summed && sumTests[o.ref] ? " title='" + sumTests[o.ref] + (sumTests[o.ref] === 1 ? " test is" : " tests are") + " written out in the Owner Summary'" : "") + ">" + (summed ? (sumTests[o.ref] || 0) : "") + "</td><td class='m nw'>" + (o.since ? esc(o.since) : "&ndash;") + "</td></tr>"; };
   var ownerRows = owner.map(function (o) { return ownerRow(o, "Action", o.what); })
     .concat(spotsOpen.concat(spotsDone).map(function (s) { return ownerRow(s, "Spot test", s.name); }));
-  table("ownerTable", ["ID", "Tool", "Kind", "What", "Since"], ownerRows, "Nothing is waiting on the owner.");
+  table("ownerTable", ["ID", "Tool", "Kind", "What", "Tests", "Since"], ownerRows, "Nothing is waiting on the owner.");
 
   // ---- plans
   $("planRows").innerHTML = tools.map(function (t) {
