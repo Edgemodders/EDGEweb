@@ -3812,18 +3812,19 @@ window.EDGE_STATUS = {
     "version": "0.4.0",
     "needs": [
      "The owner's Nexus account fix, then the owner's go",
-     "Layers on a prop's part (#22) passed: step 4 to rerun by script on c5c3a3c, step 5's look the owner's (Looks to judge)",
+     "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
    "handTests": [
     {
      "name": "Layers on a prop's part (#22)",
-     "waits": "script",
+     "waits": "owner",
+     "ref": "EM11",
      "steps": 6,
      "status": "partly run",
      "ranBy": "EDGEweb by script, 2026-12-06",
-     "note": "Built 2026-12-06 (d6acaff) for EDGEfab's FM. EDGEweb's run 2026-12-06: steps 1, 2, 3, 5, 6 as expected; step 4 failed (the setup editor read the project's own mask from the game and drew no map), fixed in c5c3a3c (dist\\edgemat-main-c5c3a3c.vsix; layer check step 8 passed): step 4 to rerun by script. Step 5's look is on Looks to judge for the owner. The in-game look is EDGEfab's FMa."
+     "note": "Built 2026-12-06 (d6acaff) for EDGEfab's FM. EDGEweb by script 2026-12-06: every step as expected, step 4 after its fix (c5c3a3c: the setup editor reads the project's own mask; rerun the same night). Step 5's look waits on the owner (EM11, on Looks to judge). The in-game look is EDGEfab's FMa."
     },
     {
      "name": "Reveal in File Explorer (#21)",
@@ -4009,8 +4010,13 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "EM11",
+     "what": "Answer step 5's look in \"Layers on a prop's part\" (#22) on the Overnight Results page's Looks to judge: two pictures of the vending machine in REDcode's 3D view, weathered then default; is the body a patchwork of rust, dirt and red while every other part looks the same? The last open step for 0.4.0",
+     "since": "2026-12-06"
+    },
+    {
      "ref": "EM10",
-     "what": "Fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (every test for it has passed but Layers on a prop's part, #22, built 2026-12-06 for EDGEweb's script; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "what": "Fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (every test for it has passed but step 5's look in Layers on a prop's part, EM11; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
      "since": "2026-12-04"
     },
     {
@@ -4064,7 +4070,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-06 (#22's test partly run by EDGEweb: step 4 fixed in c5c3a3c, to rerun; step 5's look on Looks to judge)"
+   "checkedBy": "EDGEmat session, 2026-12-07 (#22's step 4 passed on EDGEweb's rerun of c5c3a3c; step 5's look the owner's, EM11)"
   },
   {
    "name": "EDGEquest",
