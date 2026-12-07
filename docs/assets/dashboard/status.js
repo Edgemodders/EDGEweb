@@ -193,6 +193,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-05"
   },
   {
+   "repo": "EDGEdirector",
+   "number": 3,
+   "title": "Moving shots in D6c, able to take REDcode's Shot keys (cutscenes through a moving camera)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
    "repo": "EDGEfab",
    "number": 3,
    "title": "Fit a generated mesh onto a game garment, replacing it (Wardrobe Designer's Reshape)",
@@ -210,7 +220,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "repo": "EDGEkit",
@@ -446,7 +456,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-18",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "repo": "REDnode",
@@ -680,7 +690,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-06",
-   "commitsSinceTag": 48,
+   "commitsSinceTag": 52,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1557,7 +1567,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-06",
-   "commitsSinceTag": 66,
+   "commitsSinceTag": 84,
    "sessions": [
     "REDcode"
    ],
@@ -3721,8 +3731,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-05",
-   "commitsSinceTag": 54,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 56,
    "sessions": [
     "EDGEmat"
    ],
@@ -4920,8 +4930,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 28,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 31,
    "sessions": [
     "EDGEfab"
    ],
@@ -5772,7 +5782,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-06",
+   "lastCommit": "2026-12-07",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -6654,8 +6664,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 1026,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 1040,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
