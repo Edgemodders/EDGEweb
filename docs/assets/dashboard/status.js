@@ -943,7 +943,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ME1-ME4",
-      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help passed in game 2026-12-01; Mod Editor 0.3.0 released 2026-12-01 with REDnode 0.84.0; Edit in every app's title bar built in REDnode 0.85.0 with Mod Editor 0.3.1, test pending; ME4 polish planned)",
+      "title": "Mod Editor for REDnode app pack (ME1 passed in game; Mod Editor 0.1.3 released with REDnode 0.81.0 on 2026-11-30; ME2 API Docs passed in game 2026-12-01; ME3 completion and hover help passed in game 2026-12-01; Mod Editor 0.3.0 released 2026-12-01 with REDnode 0.84.0; Edit in every app's title bar built in REDnode 0.85.0 with Mod Editor 0.3.1, passed in game 2026-12-07; ME4 polish planned)",
       "status": "in progress"
      },
      {
@@ -990,9 +990,7 @@ window.EDGE_STATUS = {
    },
    "nextRelease": {
     "version": "0.88.0",
-    "needs": [
-     "The in-game test of Edit in a title bar (REDnode 0.85.0, Mod Editor 0.3.1)"
-    ]
+    "needs": []
    },
    "handTests": [
     {
@@ -1028,10 +1026,9 @@ window.EDGE_STATUS = {
     {
      "name": "Edit in a title bar, REDnode 0.85.0, Mod Editor 0.3.1",
      "steps": 7,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Owner item (RN19). docs/mod-editor.md, 'Edit in a title bar: test'. Mock game passed on the dev and packaged host (2026-12-01, by Claude: 16 checks; ME1's 24 as before). Deployed to the dev PC's game on 2026-12-01",
-     "waits": "owner",
+     "note": "Passed on 2026-12-07, all 7 steps (dev PC, REDnode 0.88.0, Mod Editor 0.3.1, by the owner). docs/mod-editor.md, \"Edit in a title bar: results\"",
      "ref": "RN19"
     },
     {
@@ -1543,7 +1540,8 @@ window.EDGE_STATUS = {
     {
      "ref": "RN19",
      "what": "Run \"Edit in a title bar\": 7 steps, REDnode docs/mod-editor.md, \"Edit in a title bar: test\" (REDnode 0.85.0 or later and Mod Editor 0.3.1 are in the dev PC's game). Holds up REDnode's next release with Mod Editor 0.3.1",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-07"
     },
     {
      "ref": "RN20",
@@ -1583,7 +1581,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
