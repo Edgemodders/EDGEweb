@@ -688,7 +688,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
-   "version": "0.82.0",
+   "version": "0.88.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-07",
@@ -904,8 +904,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#50",
-      "title": "A move that holds on a spawned person, for EDGEdirector's Adjust (the owner's yes on 2026-12-04): Scene spike 0.2.0 section 6 tries the AI's teleport command, the game's teleport, world.move after a wait and a respawn",
-      "status": "built, tests pending"
+      "title": "A move that holds on a spawned person, for EDGEdirector's Adjust (the owner's yes on 2026-12-04): Scene spike 0.2.0 section 6 tried the AI's teleport command, the game's teleport, world.move after a wait and a respawn; passed in game 2026-12-06: the AI's teleport holds, the respawn too, the other two do not (made into world.move: #50M)",
+      "status": "done"
      },
      {
       "id": "#46c",
@@ -954,8 +954,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#67",
-      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): plan agreed 2026-12-04, route C first; R67-1 built in REDnode 0.87.0 on 2026-12-05 (world.surface, experimental, and the Surface spike), deployed to the dev PC on 2026-12-05, its in-game test not run",
-      "status": "built, tests pending"
+      "title": "A window's page drawn on a mesh (EDGEmobile, the phone in V's hand): plan agreed 2026-12-04, route C first; R67-1 (world.surface, experimental, REDnode 0.87.0 and 0.87.1, Surface spike 0.1.2) passed in game 2026-12-05; R67-0 (static reading) and R67-2 (the world UI or a dynamic texture) later; next, the phone test with REDcode's phone animation",
+      "status": "in progress"
      },
      {
       "id": "#50M",
@@ -1575,7 +1575,7 @@ window.EDGE_STATUS = {
      "what": "Twelve requests from other tools are open on it. #58 (service.providers), #59 (a spawned person put on the ground) and #60 (collision groups for world.pick) came in on 2026-11-24 and 25 and are not in the agreed order yet; each says no hurry",
      "done": "2026-11-25"
     },
-    "Requests from other tools: #60 stays open until EDGEbuilder's Pick uses its groups (passed in game on REDnode's side); #24, #46 to #48, #50 to #52 and #57 in the agreed order",
+    "Requests from other tools: #60 stays open until EDGEbuilder's Pick uses its groups (passed in game on REDnode's side); #24, #51 step 2 and #52 are N2 (agreed 2026-12-07); #46 (the blend, #46c), #47, #50, #57 (step 3) and #67 (R67-0, R67-2) have parts left",
     {
      "what": "Request #61 (fight events for Chooms!): built in 0.73.0 and 0.73.1, passed in game and closed",
      "done": "2026-11-25"
@@ -1589,7 +1589,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
