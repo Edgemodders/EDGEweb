@@ -3796,11 +3796,20 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.0",
     "needs": [
-     "The owner's Nexus account fix, then the owner's go (every test for 0.4.0 has passed)",
+     "The owner's Nexus account fix, then the owner's go",
+     "Layers on a prop's part (#22) passed: built 2026-12-06, editor only, by script",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
    "handTests": [
+    {
+     "name": "Layers on a prop's part (#22)",
+     "waits": "script",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-06 (d6acaff) for EDGEfab's FM: a part's layered material through a mask as a new appearance. npm run layer-check passed (Claude). In the editor with REDcode, no game: EDGEweb runs it by script. Joins 0.4.0's gate; the in-game look is EDGEfab's FMa."
+    },
     {
      "name": "Reveal in File Explorer (#21)",
      "steps": 5,
@@ -3986,7 +3995,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EM10",
-     "what": "Every test for 0.4.0 has passed: fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "what": "Fix the Nexus account, then say go in EDGEmat's chat for the 0.4.0 release (every test for it has passed but Layers on a prop's part, #22, built 2026-12-06 for EDGEweb's script; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
      "since": "2026-12-04"
     },
     {
@@ -4040,7 +4049,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-05 (each unpassed hand test names its owner item, EM8 and EM2, or what it waits on; every test for 0.4.0 has passed)"
+   "checkedBy": "EDGEmat session, 2026-12-06 (#22 built and closed for EDGEfab's FM: layerPart, mat_layer_part; layer-check passed; its editor test for EDGEweb's script joins 0.4.0's gate)"
   },
   {
    "name": "EDGEquest",
