@@ -136,12 +136,48 @@ window.EDGE_PHASES["EDGEfab"] = {
   },
   "FM": {
    "summary": "Looks and weathering: pick a part of a game mesh or of a Desk prop, give it a game material, and weather it (rust, dirt, cracks) as a new look, the original kept, watched on a copy in the running game.",
-   "built": "Not started. The game's side was read on 2026-11-29: layered materials with weathered surfaces, and decals.",
-   "waitsOn": ["F3's tests", "The owner's go to start it"],
-   "links": [
-    { "label": "Plan: Looks, weathering and the game as the viewport", "url": "https://edgemodders.github.io/EDGEfab/plan.html" }
+   "built": "Started 2026-12-06 at the owner's go, in five stages: FMa weathering on a part, FMb decals, FMc weathering in the Library, FMd a game prop in EDGEfab, FMe the game as the viewport. Three of its four checks ran offline the same day (a game prop's decals are submeshes of its own mesh; EDGEfab's own mask goes into the game's .mlmask and back; REDcode's 3D view draws layered materials through EDGEmat). FMa's EDGEfab side is on main, not released: Weather a Part and Remove Weathering on the Desk, fab_weather, six kinds of rust, grime, dust and worn edges placed from the part's shape, a preview look in 3D. Test build `dist\\edgefab-0.2.1-f11e5c7.vsix`.",
+   "left": [
+    "FMa's six VS Code steps (by script).",
+    "FMa in the game: the layered material is EDGEmat's (EDGEmat #22). Then Add to Project carries a look, and its test runs in the game.",
+    "FMb to FMe."
    ],
-   "updated": "2026-12-04"
+   "waitsOn": ["EDGEmat #22 for FMa's game material"],
+   "notes": "A look is a preview until EDGEmat #22 ships: the part's own colors tinted where each kind goes. The game's look comes from the surfaces (rust_thick, grime_film, dust_light, steel_old_scraped).",
+   "links": [
+    { "label": "Plan: FM in stages", "url": "https://edgemodders.github.io/EDGEfab/plan.html#fm-in-stages-started-2026-12-06" },
+    { "label": "Tests: FMa", "url": "https://edgemodders.github.io/EDGEfab/testing.html#fma-weathering-on-a-part" },
+    { "label": "EDGEmat #22", "url": "https://github.com/Edgemodders/EDGEmat/issues/22" }
+   ],
+   "updated": "2026-12-06",
+   "tests": [
+    {
+     "name": "FMa Weathering on a part (Weather a Part and Remove Weathering on the Desk; a preview look in 3D)",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "Rust and grime on a part of a Desk prop as a new look, seen in 3D, with the original kept.",
+     "needs": [
+      "EDGEfab built from main: `dist\\edgefab-0.2.1-f11e5c7.vsix`",
+      "REDcode (its 3D view)",
+      "A Tripo prop in parts on a scratch Desk (a copy of the vending machine)"
+     ],
+     "before": "Use a scratch Desk: weathering writes into the prop's folder. No game and no key.",
+     "steps": [
+      { "n": "1", "do": "Right-click the prop, **Weather a Part...**: its body, **Rusty edges** and **Grime in the corners**, **Medium**", "expect": "A message: \"EDGEfab weathered ...'s body as the look weathered: Rusty edges on ...%, Grime in the corners on ...% of it ... In the game it needs EDGEmat's layered material, still to come\", with **Open in 3D**. Under the prop: \"Look weathered, weathered\" with \"body: rusty edges, grime in the corners\"" },
+      { "n": "2", "do": "**Open in 3D** (the message's, or a click on the look's line)", "expect": "The body rust-brown on its edges and corners and dark in its hollows; the other parts as they were" },
+      { "n": "3", "do": "**Weather a Part...** on another part, into the look **weathered**", "expect": "The look's line lists both parts" },
+      { "n": "4", "do": "**Weather a Part...**, **A new look...** named `dusty`, **Dust on top**, **Heavy**, on its top part", "expect": "A second look line" },
+      { "n": "5", "do": "**Remove Weathering...**: `dusty`, the whole look; then click the prop itself", "expect": "The dusty line goes, weathered stays; Open in 3D shows the prop as it was, unweathered" },
+      { "n": "6", "do": "**Rename...** the prop", "expect": "Its look line follows, and still opens in 3D" }
+     ],
+     "report": "As expected or not, by step, with the message's words where they differed.",
+     "result": "Part A offline passed 2026-12-06 (34 checks).",
+     "source": "EDGEfab docs/testing.md, \"FMa: Weathering on a part\", Part B"
+    }
+   ]
   },
   "F4a": {
    "summary": "Reshape a game garment by words: EDGEmat's Wardrobe Designer Reshape moved into EDGEfab, fitted past one bone and to both bodies.",

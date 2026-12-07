@@ -4937,8 +4937,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "FM",
-      "title": "Looks, weathering, live in the game: a part of a game mesh or a Desk prop given a game material, weathering as a new look, seen on a copy in the running game (added by the owner 2026-11-29; next after F3)",
-      "status": "planned"
+      "title": "Looks, weathering, live in the game: a part of a game mesh or a Desk prop given a game material, weathering as a new look, seen on a copy in the running game (added by the owner 2026-11-29; started 2026-12-06 at the owner's go, in five stages FMa to FMe; FMa weathering on a part, EDGEfab's side built 2026-12-06, its game material waits for EDGEmat #22)",
+      "status": "in progress"
      },
      {
       "id": "F4a",
@@ -4995,6 +4995,14 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "FMa Weathering on a part (Weather a Part and Remove Weathering on the Desk; a preview look in 3D)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code; no game, no key",
+     "waits": "script",
+     "note": "Part A offline by Claude passed 2026-12-06 (weather-check.mjs, 34 checks: a crate's masks where they should be, the .mlmask through REDbridge and back, a Tripo vending machine's body in 8.4 s, Rename, fab_weather through the built server). Build f11e5c7 (dist/edgefab-0.2.1-f11e5c7.vsix). Part B (6 VS Code steps, testing.md \"FMa: Weathering on a part\") for EDGEweb's script. The look in the game waits for EDGEmat #22"
+    },
     {
      "name": "F3d Assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server; fab_edit 'last' and EDGEfab's checks after each save)",
      "steps": 6,
@@ -5106,6 +5114,11 @@ window.EDGE_STATUS = {
      "ref": "EDGEchat #5"
     },
     {
+     "who": "EDGEmat",
+     "what": "FMa's game material: a part's material as several layers through EDGEfab's mask, as a new appearance (layerPart). EDGEfab's side (the masks, Weather a Part, fab_weather) is built; Add to Project and the game wait for it",
+     "ref": "EDGEmat #22"
+    },
+    {
      "who": "REDcode",
      "what": "Not blocking: the 3D view opened with a tab title, so a prop's tab says its name, not view.glb",
      "ref": "REDcode #29"
@@ -5159,7 +5172,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-05 (each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
+   "checkedBy": "EDGEfab session, 2026-12-06 (FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdirector",
