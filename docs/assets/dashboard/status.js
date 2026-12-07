@@ -222,7 +222,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "repo": "EDGEkit",
@@ -458,7 +458,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-18",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "repo": "REDnode",
@@ -488,7 +488,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-12-03"
+   "updated": "2026-12-07"
   },
   {
    "repo": "REDnode",
@@ -692,7 +692,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-07",
-   "commitsSinceTag": 56,
+   "commitsSinceTag": 60,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1602,7 +1602,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-07",
-   "commitsSinceTag": 86,
+   "commitsSinceTag": 94,
    "sessions": [
     "REDcode"
    ],
@@ -6271,7 +6271,7 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-06",
+   "lastCommit": "2026-12-07",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode maps session (Claude), 2026-12-05 (E3 Add to Project built in 0.2.0 with the script half of E4; the two editor tests ran by script as expected, the owner's three hand tests not run; nothing of it in the game yet)",
@@ -6656,7 +6656,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-07",
-   "commitsSinceTag": 1049,
+   "commitsSinceTag": 1067,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
