@@ -3812,7 +3812,7 @@ window.EDGE_STATUS = {
     "version": "0.4.0",
     "needs": [
      "The owner's Nexus account fix, then the owner's go",
-     "Layers on a prop's part (#22) passed: built 2026-12-06, editor only, by script",
+     "Layers on a prop's part (#22) passed: step 4 to rerun by script on c5c3a3c, step 5's look the owner's (Looks to judge)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
@@ -3821,9 +3821,9 @@ window.EDGE_STATUS = {
      "name": "Layers on a prop's part (#22)",
      "waits": "script",
      "steps": 6,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Built 2026-12-06 (d6acaff) for EDGEfab's FM: a part's layered material through a mask as a new appearance. npm run layer-check passed (Claude). In the editor with REDcode, no game: EDGEweb runs it by script. Joins 0.4.0's gate; the in-game look is EDGEfab's FMa."
+     "status": "partly run",
+     "ranBy": "EDGEweb by script, 2026-12-06",
+     "note": "Built 2026-12-06 (d6acaff) for EDGEfab's FM. EDGEweb's run 2026-12-06: steps 1, 2, 3, 5, 6 as expected; step 4 failed (the setup editor read the project's own mask from the game and drew no map), fixed in c5c3a3c (dist\\edgemat-main-c5c3a3c.vsix; layer check step 8 passed): step 4 to rerun by script. Step 5's look is on Looks to judge for the owner. The in-game look is EDGEfab's FMa."
     },
     {
      "name": "Reveal in File Explorer (#21)",
@@ -4064,7 +4064,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-06 (#22 built and closed for EDGEfab's FM: layerPart, mat_layer_part; layer-check passed; its editor test for EDGEweb's script joins 0.4.0's gate)"
+   "checkedBy": "EDGEmat session, 2026-12-06 (#22's test partly run by EDGEweb: step 4 fixed in c5c3a3c, to rerun; step 5's look on Looks to judge)"
   },
   {
    "name": "EDGEquest",
