@@ -960,6 +960,31 @@ window.EDGE_STATUS = {
       "id": "#50M",
       "title": "world.move on a person through the AI's own teleport, the workspot played again at the new place (REDnode 0.88.0), for EDGEdirector's Adjust",
       "status": "done"
+     },
+     {
+      "id": "N2a",
+      "title": "World nodes: entities picked (a street lamp), the type filter (world.nodeKinds, exclude), entities outlined and hidden (#24)",
+      "status": "planned"
+     },
+     {
+      "id": "N2b",
+      "title": "Scene removals: a format 3 scene's remove edits through the node registry (#51 step 2)",
+      "status": "planned"
+     },
+     {
+      "id": "N2c",
+      "title": "World nodes: lists near a point, lookups by reference, faster picks, MCP tools (#24)",
+      "status": "planned"
+     },
+     {
+      "id": "N2d",
+      "title": "world.observer: the world streamed around a point, behind a new stream permission (#24)",
+      "status": "planned"
+     },
+     {
+      "id": "N2e",
+      "title": "#52 research: an entity node's entity back after a load",
+      "status": "planned"
      }
     ]
    },
@@ -1535,7 +1560,8 @@ window.EDGE_STATUS = {
     {
      "ref": "RN22",
      "what": "Read the N2 plan (world node registry: #24 with #51 step 2 and #52) and answer its four questions: the order of N2a to N2e, when the registry starts, who may stream the world elsewhere, the MCP tools' asks. REDnode docs/world.md, \"N2: plan\" (https://edgemodders.github.io/REDnode/world.html). Holds up N2",
-     "since": "2026-12-06"
+     "since": "2026-12-06",
+     "done": "2026-12-07"
     }
    ],
    "risks": [
@@ -1558,7 +1584,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
