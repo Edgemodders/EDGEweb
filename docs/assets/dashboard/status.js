@@ -2180,6 +2180,7 @@ window.EDGE_STATUS = {
     {
      "name": "Props (PS3)",
      "waits": "owner",
+     "ref": "RC27",
      "steps": 8,
      "status": "partly run",
      "note": "Built 2026-12-06 (a4427f8). anim-core's check:events passes 14 of 14 against REDbridge 0.23.0 (a real Apply on a copy of PhoneProbe wrote the Equip and Unequip events), check:timeline 55 of 55; in Chrome on phone_ws_v the phone hung in V's hands and showed in Eyes at 120°. P1 to P7 are editor only (docs/testing.md, Props (PS3)) and can run by script (EDGEweb), with looks P2 and P3 for the owner's dossier; P8 is in the game, the owner's, after the EDGEanim pack is rebuilt and installed. P8 passes in the game (the owner, 2026-12-06: the phone appears in V's hand). P1 and P4's times moved inside the owner's phone_ws_v, now about 3.7 s long (39a410b); P1 to P7 queued for EDGEweb's night of 2026-12-06. P1 to P7 as expected by script (EDGEweb, night of 2026-12-06, 39a410b) but for three: P5's line still read deleted after Undo (fixed in ab1984e: Undone and Redone said), P6's shard not seen (not a fault: shard_a is about 2 x 5 cm, inside the fingers; step reworded), P7's events under animations.1 (the step was wrong). Left: the looks P2 and P3, the owner's, on EDGEweb's results page."
