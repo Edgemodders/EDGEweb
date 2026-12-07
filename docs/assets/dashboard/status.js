@@ -991,7 +991,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Owner item (RN21). docs/world.md, \"world.move on a person: test\", with Scene spike 0.2.1's world.move as it is (0.88.0). Stand-in check passed (24). Built, not deployed yet (the game was running)",
+     "note": "Owner item (RN21). docs/world.md, \"world.move on a person: test\", with Scene spike 0.2.1's world.move as it is (0.88.0). Stand-in check passed (24). Deployed to the dev PC on 2026-12-07",
      "waits": "owner",
      "ref": "RN21"
     },
@@ -1530,7 +1530,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RN21",
-     "what": "Run \"world.move on a person\" (#50): 6 steps, REDnode docs/world.md, \"world.move on a person: test\" (REDnode 0.88.0 and Scene spike 0.2.1, deployed once the game is closed). Holds up EDGEdirector's Adjust and REDnode's next release",
+     "what": "Run \"world.move on a person\" (#50): 6 steps, REDnode docs/world.md, \"world.move on a person: test\" (REDnode 0.88.0 and Scene spike 0.2.1, deployed on the dev PC on 2026-12-07). Holds up EDGEdirector's Adjust and REDnode's next release",
      "since": "2026-12-06"
     },
     {
@@ -1559,7 +1559,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
