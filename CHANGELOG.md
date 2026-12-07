@@ -17,6 +17,8 @@ How to keep it:
 
 **New**
 
+- Dashboard: a switch above "Waiting on the owner" hides finished items on the whole page (owner rows, waits, and a tool card's done needs and risks). The browser remembers the choice.
+
 - Dashboard: each block of a tool's build plan opens a page for that phase, with what it is, what is built, what is left, and its tests written out step by step where the tool's session has written them: https://edgemodders.ai/phase.html?tool=EDGEdeck&phase=M6. The details are one file per tool, `docs/assets/dashboard/phases/<Tool>.js`; `tools/dashboard/phases.md` has the fields and `tools/dashboard/phases.py` checks them.
 - Wiki: REDcode's Lip Sync editor and the sector view's Properties tab have their screenshots: https://edgemodders.ai/wiki/redcode/lipsync.html
 - Wiki: three more screenshots taken in the game. REDnode's Keys panel (key endings blurred) and the UI Workbench's Projects tab; EDGEbuilder importing a model: https://edgemodders.ai/wiki/rednode/settings.html

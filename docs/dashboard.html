@@ -81,6 +81,15 @@ table.d tr.done td .donenote { display: inline-block; text-decoration: none; col
 table.d tr.done td a { color: inherit; }
 dd .rdone { color: var(--dim); text-decoration: line-through; }
 dd .rdonenote { color: var(--green); font-family: var(--mono); font-size: 12px; margin-left: 8px; }
+/* the switch that hides finished items on the whole page */
+body.hidedone table.d tr.done, body.hidedone dd .rd { display: none; }
+.switch { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12px; letter-spacing: .04em; color: var(--dim); background: none; border: 0; padding: 4px 0; cursor: pointer; }
+.switch .trk { position: relative; width: 34px; height: 16px; border: 1px solid var(--line); background: var(--panel); }
+.switch .trk::after { content: ""; position: absolute; top: 2px; left: 2px; width: 10px; height: 10px; background: var(--dim); transition: left .15s; }
+.switch:hover { color: var(--cyan); } .switch:hover .trk { border-color: var(--cyan); }
+.switch[aria-checked="true"] { color: var(--fg); }
+.switch[aria-checked="true"] .trk { border-color: var(--yellow); }
+.switch[aria-checked="true"] .trk::after { left: 20px; background: var(--yellow); }
 table.d td.num { font-family: var(--mono); font-size: 13px; text-align: right; }
 .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .chip { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; padding: 4px 10px; border: 1px solid var(--line); background: var(--panel); color: var(--dim); cursor: pointer; }
@@ -128,7 +137,8 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <section id="owner">
   <h2><span class="id">01</span> Waiting on the owner</h2>
   <div class="rule"></div>
-  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. A finished item stays, struck through, with the day it was done.</p>
+  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. A finished item stays, struck through, with the day it was done; the switch hides finished items on the whole page.</p>
+  <div class="filters"><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button></div>
   <div class="tw"><table class="d" id="ownerTable"></table></div>
 </section>
 
@@ -353,9 +363,10 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   $("toolCards").innerHTML = tools.map(function (t) {
     var d = days(t.lastCommit), open = byRepo[t.name] || 0;
     var rel = t.lastTag ? esc(t.lastTag) + (t.lastTagDate ? " &middot; " + esc(t.lastTagDate) : "") + (t.commitsSinceTag ? " &middot; " + t.commitsSinceTag + " commits since" : "") : "none yet";
-    var risks = (t.risks || []).length ? "<dt>Watch</dt><dd>" + t.risks.map(function (r) { return typeof r === "string" ? esc(r) : r.done ? "<span class='rdone'>" + esc(r.what) + "</span><span class='rdonenote'>DONE " + esc(r.done) + "</span>" : esc(r.what); }).join("<br>") + "</dd>" : "";
-    // A need is a string, or { what, done } like a risk: a done one is struck through with its date.
-    var needs = t.nextRelease && (t.nextRelease.needs || []).length ? "<dt>Next needs</dt><dd>" + t.nextRelease.needs.map(function (r) { return typeof r === "string" ? esc(r) : r.done ? "<span class='rdone'>" + esc(r.what) + "</span><span class='rdonenote'>DONE " + esc(r.done) + "</span>" : esc(r.what); }).join("<br>") + "</dd>" : "";
+    // A risk or a need is a string, or { what, done }: a done one is struck through with its date, in a row of its own (class rd) that the switch hides.
+    var item = function (r) { return typeof r === "string" ? "<div>" + esc(r) + "</div>" : r.done ? "<div class='rd'><span class='rdone'>" + esc(r.what) + "</span><span class='rdonenote'>DONE " + esc(r.done) + "</span></div>" : "<div>" + esc(r.what) + "</div>"; };
+    var risks = (t.risks || []).length ? "<dt>Watch</dt><dd>" + t.risks.map(item).join("") + "</dd>" : "";
+    var needs = t.nextRelease && (t.nextRelease.needs || []).length ? "<dt>Next needs</dt><dd>" + t.nextRelease.needs.map(item).join("") + "</dd>" : "";
     return '<article class="tcard" id="' + anchor(t.name) + '"><h3>' + esc(t.name) + ' <span class="ver">' + esc(t.version || "") + "</span></h3>" +
       '<p class="what">' + esc(t.role || "") + "</p><dl>" +
       "<dt>Stage</dt><dd>" + esc(t.stage || "") + "</dd>" +
@@ -378,6 +389,17 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
       var a = SH.dossier ? "<a href='" + esc(SH.dossier) + "#" + esc(r.tool.toLowerCase()) + "' target='_blank' rel='noopener'>" + (r.game + r.editor) + "</a>" : (r.game + r.editor);
       return "<tr><td class='m'>" + (known ? tlink(r.tool) : esc(r.tool)) + "</td><td class='num'" + (r.game ? " style='color:var(--yellow)'" : "") + ">" + r.game + "</td><td class='num'>" + r.editor + "</td><td class='num'>" + a + "</td></tr>"; }), "No screenshot is missing.");
   } else { $("shotsNote").textContent = "Not counted yet: run tools/dashboard/shots.py."; }
+
+  // ---- the switch that hides finished items (owner rows, waits, a card's needs and risks); the choice is kept in this browser
+  var hideBtn = $("hideDone"), nDone = document.querySelectorAll("table.d tr.done, dd .rd").length, hidden = false;
+  try { hidden = localStorage.getItem("edge-dash-hide-done") === "1"; } catch (e) {}
+  function drawHide() {
+    document.body.classList.toggle("hidedone", hidden);
+    hideBtn.setAttribute("aria-checked", hidden ? "true" : "false");
+    $("hideDoneLabel").textContent = "Hide done items (" + nDone + ")";
+  }
+  hideBtn.addEventListener("click", function () { hidden = !hidden; try { localStorage.setItem("edge-dash-hide-done", hidden ? "1" : "0"); } catch (e) {} drawHide(); });
+  drawHide();
 
   // ---- one tooltip for every mark
   var tip = $("tip");
