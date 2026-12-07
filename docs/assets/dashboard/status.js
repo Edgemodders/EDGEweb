@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -201,7 +201,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-06",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "repo": "EDGEfab",
@@ -367,7 +367,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-30",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "repo": "REDcode",
@@ -377,7 +377,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-30",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "repo": "REDcode",
@@ -427,7 +427,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-30",
-   "updated": "2026-11-28"
+   "updated": "2026-12-07"
   },
   {
    "repo": "REDnode",
@@ -690,8 +690,8 @@ window.EDGE_STATUS = {
    "version": "0.82.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 52,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 56,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1571,8 +1571,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 84,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 86,
    "sessions": [
     "REDcode"
    ],
@@ -2363,8 +2363,8 @@ window.EDGE_STATUS = {
    "version": "0.23.0",
    "lastTag": "v0.23.0",
    "lastTagDate": "2026-12-05",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 3,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 4,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -3728,7 +3728,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmat",
    "code": "EM",
-   "ownerSeq": 10,
+   "ownerSeq": 11,
    "group": "Specialist toolkits",
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
    "stage": "released",
@@ -3736,7 +3736,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-07",
-   "commitsSinceTag": 56,
+   "commitsSinceTag": 58,
    "sessions": [
     "EDGEmat"
    ],
@@ -4081,8 +4081,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 27,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 29,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -4695,8 +4695,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 21,
+   "lastCommit": "2026-12-07",
+   "commitsSinceTag": 23,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -5213,7 +5213,7 @@ window.EDGE_STATUS = {
    "version": "0.0.38",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-05",
+   "lastCommit": "2026-12-07",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -6680,7 +6680,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-07",
-   "commitsSinceTag": 1040,
+   "commitsSinceTag": 1049,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
