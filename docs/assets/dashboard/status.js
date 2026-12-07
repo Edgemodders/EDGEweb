@@ -42,7 +42,8 @@ window.EDGE_STATUS = {
    "RN18",
    "RN19",
    "RN20",
-   "RN21"
+   "RN21",
+   "RN22"
   ]
  },
  "shots": {
@@ -682,7 +683,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDnode",
    "code": "RN",
-   "ownerSeq": 21,
+   "ownerSeq": 22,
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
@@ -1326,10 +1327,9 @@ window.EDGE_STATUS = {
     {
      "name": "Maps: district icons on the Hong Kong map (MD3)",
      "steps": null,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Holds up nothing: the badges that replaced the glyphs passed in game on 2026-11-29, a sensible size in both places (docs/maps.md, \"MS1 e and f: fourth run\"); the owner may call it passed. Looked at in game 2026-11-28: the icons show on the outlines and beside the name, but too big. The fix waits for the owner's own icon art. docs/maps.md, \"MD3\"",
-     "waits": "nothing"
+     "note": "Passed: the drawn badges showed at a sensible size on the outlines and beside the name on 2026-11-29 (hong-kong-map-15); the owner called it passed on 2026-12-06. docs/maps.md, \"MD3\" and \"MS1 e and f: fourth run\""
     },
     {
      "name": "Maps: pins on the Hong Kong map (MN1)",
@@ -1532,6 +1532,11 @@ window.EDGE_STATUS = {
      "ref": "RN21",
      "what": "Run \"world.move on a person\" (#50): 6 steps, REDnode docs/world.md, \"world.move on a person: test\" (REDnode 0.88.0 and Scene spike 0.2.1, deployed once the game is closed). Holds up EDGEdirector's Adjust and REDnode's next release",
      "since": "2026-12-06"
+    },
+    {
+     "ref": "RN22",
+     "what": "Read the N2 plan (world node registry: #24 with #51 step 2 and #52) and answer its four questions: the order of N2a to N2e, when the registry starts, who may stream the world elsewhere, the MCP tools' asks. REDnode docs/world.md, \"N2: plan\" (https://edgemodders.github.io/REDnode/world.html). Holds up N2",
+     "since": "2026-12-06"
     }
    ],
    "risks": [
@@ -1554,7 +1559,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
