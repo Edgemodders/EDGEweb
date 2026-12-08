@@ -5907,7 +5907,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.50",
+   "version": "0.0.51",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-08",
@@ -6326,7 +6326,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "DR1",
-     "what": "Run Tests E to I in the game with the game app (docs/testing.md, The owner's tests), once the frameworks are updated for game 2.51. E is partly run: open are E10, E12 to E14, and E15 and E16 (the viewpoint). F adjust, G pins, H weather, I sound not run. H's editor half (H1 to H3) passed on 2026-12-08. I's editor half (I1 to I5) needs no game and can be run now in the F5 window",
+     "what": "Run Tests E to I in the game with the game app (docs/testing.md, The owner's tests), once the frameworks are updated for game 2.51. E is partly run: open are E10, E12 to E14, and E15 and E16 (the viewpoint). F adjust, G pins, H weather, I sound not run. The editor halves passed on 2026-12-08: H1 to H3 and I1 to I5 (the owner listened: a sound file is heard in the preview). New in 0.0.51 and open in the editor, no game needed: H9 (the weather tint fades with the blend, a tint for each kind) and I10 (a game sound heard in the preview through EDGEwave)",
      "since": "2026-11-18"
     },
     {
