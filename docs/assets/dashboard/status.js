@@ -5125,6 +5125,11 @@ window.EDGE_STATUS = {
       "status": "in progress"
      },
      {
+      "id": "FW",
+      "title": "Wearables: V's doll (the two base bodies, switchable) in a 3D view playing the inventory idle, dressed with game clothes in the base slots or Equipment-EX's; accessories and gadgets with no bones placed on it; then into the game (added by the owner 2026-12-07, right after FM; F4a and F4b clothing work in it)",
+      "status": "planned"
+     },
+     {
       "id": "FS",
       "title": "Buildings: a building's shell from words, put together from the game's own kits, with game looks and FM's weathering, placed with EDGEbuilder (added by the owner 2026-12-07, right after FM)",
       "status": "planned"
