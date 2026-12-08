@@ -5907,7 +5907,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.48",
+   "version": "0.0.49",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-08",
@@ -6014,7 +6014,7 @@ window.EDGE_STATUS = {
       "done": "2026-12-08"
      },
      {
-      "what": "The owner's Tests A to D in VS Code: all four passed (A to C on 2026-12-07, D on 2026-12-08). Left are spot checks by eye of what was built since: the clip tooltip (S16), the viewpoint in the editor, copy and paste across scenes",
+      "what": "The owner's Tests A to D in VS Code: all four passed (A to C on 2026-12-07, D on 2026-12-08). The viewpoint in the editor passed the owner's look on 2026-12-08. Left are spot checks by eye of what was built since: the clip tooltip (S16), copy and paste across scenes",
       "refs": [
        "DR2"
       ]
@@ -6184,7 +6184,7 @@ window.EDGE_STATUS = {
      "name": "The viewpoint",
      "steps": 9,
      "status": "not run",
-     "note": "New in 0.0.48 with the game app 0.9.0 (2026-12-08), proposed by the owner from Test E and agreed that day: where V stands and looks when a scene starts in front of V, so the scene is put in the world to match and an actor behind the viewpoint starts behind V. Viewpoint in the scene's inspector, a pink mark in the preview, Look from Viewpoint and Viewpoint from View; a track's first actor faces V. Unit tested and seen in a headless browser; not run in VS Code. In the game it is the owner's (Test E, E15 and E16). docs/testing.md, The viewpoint",
+     "note": "New in 0.0.48 with the game app 0.9.0 (2026-12-08), proposed by the owner from Test E and agreed that day: where V stands and looks when a scene starts in front of V, so the scene is put in the world to match and an actor behind the viewpoint starts behind V. Viewpoint in the scene's inspector, a pink mark in the preview, Look from Viewpoint and Viewpoint from View; a track's first actor faces V. Unit tested and seen in a headless browser; not run by script in VS Code. The owner's look in the F5 window on 0.0.48 (2026-12-08, six steps): all pass. 0.0.49 adds step 10, plainer words for what the + on an EDGEbuilder scene does. In the game it is the owner's (Test E, E15 and E16). docs/testing.md, The viewpoint",
      "waits": "script"
     },
     {
