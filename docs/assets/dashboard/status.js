@@ -6673,6 +6673,14 @@ window.EDGE_STATUS = {
      "ranBy": "script",
      "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: the Project view under Maps on a copy of the baked Hong Kong test project. No project open, the map row with its 13 files, what every map shares, open, Reveal in File Explorer and Copy Path, a second map file added and deleted, Refresh. Built on main at 753366c on 2026-12-07 (asked for by the owner through EDGEweb); script run by EDGEweb's session on 2026-12-07: steps 1 to 6 and 8 to 11 as expected; step 7 half, Reveal in File Explorer worked and Copy Path was not pressed (the script does not write the clipboard). Still to run: Copy Path, and the view following REDcode's open project (unverified)",
      "waits": "script"
+    },
+    {
+     "name": "The editor keeps each map's view (0.2.0, on main)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: a map opens in the view it was last left in (place, distance, tilt, turn, Top), across a closed tab and a reloaded window; the view is kept on this PC and is not in the map file; a map not saved yet has none. Built on main at 3f95785 on 2026-12-07; to be run by script by EDGEweb's session",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [],
