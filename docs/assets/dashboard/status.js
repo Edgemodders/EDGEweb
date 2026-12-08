@@ -5437,7 +5437,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.43",
+   "version": "0.0.44",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-07",
@@ -5531,7 +5531,7 @@ window.EDGE_STATUS = {
     "needs": [
      "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B and C passed; D not run",
      "The owner's Tests E to I (in the game, with the game app; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
-     "A rerun by script of 0.0.43's fixes from the four rounds of 2026-12-08: Play in Game through REDnode's steps 1, 9 and 12, the Library and Project views' step 3, the Animations filter's step 9 (the clip tooltip passed)",
+     "A check by script of 0.0.44's fix: no REDbridge processes left behind when the game's folder cannot be read (found on 2026-12-08: 25 piled up in ten minutes with a game folder that has no archives). The four rounds by script of 0.0.39 to 0.0.43 have passed",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
      "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdirector #1 is done: the notes script checks it)"
@@ -5667,23 +5667,23 @@ window.EDGE_STATUS = {
     {
      "name": "Play in Game through REDnode",
      "steps": 14,
-     "status": "partly run",
-     "note": "New in 0.0.40 with the game app 0.8.0 (2026-12-07). In VS Code with the stand-in started as --channel, which also stands in for REDnode's editor channel; it replaces steps 3 to 13 of D5d. Round 1 by script on 2026-12-08 (EDGEweb's nightly, on 0.0.42): 12 of 14 as expected; step 1 (the waiting line came up under the message that the app is missing) and step 12 (another tab kept a stale line after the player was gone) each had one fault. Both are fixed in 0.0.43, whose rerun of steps 1, 9 and 12 is not run. In the game it is the owner's, Test E's E12 and E14 with the new builds. docs/testing.md, Play in Game through REDnode",
-     "waits": "script"
+     "status": "passed",
+     "note": "New in 0.0.40 with the game app 0.8.0 (2026-12-07). In VS Code with the stand-in started as --channel, which also stands in for REDnode's editor channel; it replaces steps 3 to 13 of D5d. Round 1 by script on 2026-12-08 (EDGEweb's nightly, on 0.0.42): 12 of 14 as expected; step 1 (the waiting line came up under the message that the app is missing) and step 12 (another tab kept a stale line after the player was gone) each had one fault. Both are fixed in 0.0.43 and passed their rerun the same day. Nothing of it has run in the game: that is the owner's, Test E's E12 and E14 with the new builds. docs/testing.md, Play in Game through REDnode",
+     "waits": "nothing"
     },
     {
      "name": "The Library and Project views",
      "steps": 13,
-     "status": "partly run",
-     "note": "New in 0.0.41 (2026-12-07), from the owner's points in Test B. In VS Code with the game's files, a scratch EDGE Library and, for step 11, a REDcode project with a made clip. Round 1 by script on 2026-12-08 (EDGEweb's nightly, on 0.0.42): 13 of 13 as expected; step 12's words were corrected. From its notes 0.0.43 adds a Reveal in File Explorer button on a row of another kind (step 3), which is not run. docs/testing.md, The Library and Project views",
-     "waits": "script"
+     "status": "passed",
+     "note": "New in 0.0.41 (2026-12-07), from the owner's points in Test B. In VS Code with the game's files, a scratch EDGE Library and, for step 11, a REDcode project with a made clip. Round 1 by script on 2026-12-08 (EDGEweb's nightly, on 0.0.42): 13 of 13 as expected; step 12's words were corrected. From its notes 0.0.43 adds a Reveal in File Explorer button on a row of another kind (step 3), which passed its rerun the same day. docs/testing.md, The Library and Project views",
+     "waits": "nothing"
     },
     {
      "name": "The Animations filter",
      "steps": 11,
-     "status": "partly run",
-     "note": "New in 0.0.42 (2026-12-07), at the owner's ask: a typed filter (the funnel) beside the search, as REDcode's Game Assets view has one, over each animation file's path and each animation's name, with * and ?; the tree keeps what matches. The owner wants to see whether it is redundant beside the search. Round 1 by script on 2026-12-08 (EDGEweb's nightly, with the game's files): 11 of 11 as expected. From its notes 0.0.43 changes the view's line when a search is on over a filter (step 9), which is not run. docs/testing.md, The Animations filter",
-     "waits": "script"
+     "status": "passed",
+     "note": "New in 0.0.42 (2026-12-07), at the owner's ask: a typed filter (the funnel) beside the search, as REDcode's Game Assets view has one, over each animation file's path and each animation's name, with * and ?; the tree keeps what matches. Round 1 by script on 2026-12-08 (EDGEweb's nightly, with the game's files): 11 of 11 as expected. From its notes 0.0.43 changes the view's line when a search is on over a filter (step 9), which passed its rerun the same day. Whether the filter and the search both stay is the owner's to say after trying it. docs/testing.md, The Animations filter",
+     "waits": "nothing"
     }
    ],
    "ownerSpotTests": [
@@ -5825,7 +5825,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-08 (the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-08 (0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, its check asked; before that:the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
   },
   {
    "name": "EDGEmobile",
