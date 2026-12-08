@@ -5236,10 +5236,11 @@ window.EDGE_STATUS = {
     {
      "name": "FMa a weathered look into the project (Add to Project through EDGEmat's layerPart), in VS Code",
      "steps": 4,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key",
-     "waits": "script",
-     "note": "Built 2026-12-07. Part A offline passed (look-add-check.mjs, 19 checks: masks as an .mlmask, the body layered over bare steel in a new appearance, an entity per look, the default look untouched, a painted part without a base left as it is with the reason). Build 0e20365 (dist/edgefab-0.2.1-0e20365.vsix) with EDGEmat's main build (dist/edgemat-main-d6acaff.vsix or newer). Part B: testing.md \"FMa: a weathered look into the project\", step 3 a look to judge"
+     "waits": "owner",
+     "ref": "EF9",
+     "note": "Built 2026-12-07. Part A offline passed (look-add-check.mjs, 19 checks). Part B by EDGEweb's script 2026-12-07 on 0e20365 (EDGEmat main 69c1045): steps 1, 2 and 4 as expected; step 3's Look pictures wait for the owner's answer (EF9). Two small findings fixed 2026-12-08 in 9ac30c5 (the look line's tooltip; the first look's name asked, weathered filled in). testing.md \"FMa: a weathered look into the project\""
     },
     {
      "name": "FMa a weathered look in the game (the clean and the weathered vending machine side by side)",
@@ -5253,10 +5254,10 @@ window.EDGE_STATUS = {
     {
      "name": "The Project view (the open REDcode project's EDGEfab props, from the Desk and the Library)",
      "steps": 7,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key",
      "waits": "script",
-     "note": "Built 2026-12-07 at the owner's ask through EDGEweb (the tools' Project view convention). Part A offline passed (project-view-check.mjs, 15 checks). Build 0ed0c1f (dist/edgefab-0.2.1-0ed0c1f.vsix). Part B (7 VS Code steps, testing.md \"The Project view\") on a scratch copy of Projects\\EDGEfab_PartMaterials, REDcode and REDbridge running"
+     "note": "Built 2026-12-07 at the owner's ask through EDGEweb (the tools' Project view convention). Part A offline passed (project-view-check.mjs, 15 checks). Part B by EDGEweb's script 2026-12-07 on 0e20365: all as expected but step 6's first half (a prop's folder deleted or moved not noticed until Refresh); fixed 2026-12-08 in 9ac30c5 (dist/edgefab-0.2.1-9ac30c5.vsix: a watcher on source\\raw, a read whenever the view shows). Step 6 to run again. testing.md \"The Project view\""
     },
     {
      "name": "F3d Assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server; fab_edit 'last' and EDGEfab's checks after each save)",
@@ -5425,6 +5426,11 @@ window.EDGE_STATUS = {
      "ref": "EF8",
      "what": "FMa in the game (testing.md, \"FMa: a weathered look into the project\", part C, 2 steps, after part B by script): Pack and Play the scratch project, place the vending machine's clean and weathered entities side by side, and say whether the weathered one looks rusted where a real one would and the clean one unchanged. Needs EDGEmat's main build (layerPart) installed",
      "since": "2026-12-07"
+    },
+    {
+     "ref": "EF9",
+     "what": "Answer EDGEfab's Looks on the Overnight Results page: FMa into the project step 3 (is the vending machine's body painted metal with rust on its edges and corners and grime in its hollows, the other parts as in the default look?), and FMa Weathering on a part's two pictures (the rusty body, the dust look)",
+     "since": "2026-12-08"
     }
    ],
    "risks": [
@@ -5432,7 +5438,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
+   "checkedBy": "EDGEfab session, 2026-12-08 (EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdirector",
