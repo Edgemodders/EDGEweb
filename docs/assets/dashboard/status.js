@@ -4969,10 +4969,36 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "1.143.3",
     "needs": [],
-    "state": "nothing gathered",
-    "gates": []
+    "state": "building",
+    "gatesBy": "EDGEkit session, 2026-12-08",
+    "gates": [
+     {
+      "what": "The owner's review of the onboarding and Welcome text; two wording changes in the Welcome step about the EDGE tools, under Unreleased (e527b48)",
+      "refs": [
+       "EK1"
+      ],
+      "done": "2026-12-05"
+     },
+     {
+      "what": "Pins raised to the latest on Open VSX (today REDcode 0.10.13 to 0.10.18, EDGEdeck 0.34.2 to 0.34.4, EDGEmat 0.3.3 to 0.3.4, EDGEwave 0.2.0 to 0.3.0, EDGEhack 0.1.2 to 0.1.3, EDGEfab 0.1.0 to 0.2.1; EDGEdeck's src/nxm.ts checked against the installer's forwarder)"
+     },
+     {
+      "what": "Release notes: version.json 1.143.3, the CHANGELOG section with its Nexus summary, the README status line and badge"
+     },
+     {
+      "what": "An unticked Release run builds it and check-build passes with every pin"
+     },
+     {
+      "what": "The owner's go: the Release workflow with Make a release ticked",
+      "go": true
+     },
+     {
+      "what": "The wiki's EDGEkit pages brought up to 1.143.3 (release step 5)",
+      "after": true
+     }
+    ]
    },
    "handTests": [
     {
@@ -5059,7 +5085,7 @@ window.EDGE_STATUS = {
     "The 1.140.4 to 1.140.6 releases shipped with no installer hand test; no longer offered, and 1.143.1's smoke test ran a full install (the test retired 2026-11-27, the owner)",
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2, 2026-11-26, a security fix on the same base)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-05"
+   "checkedBy": "EDGEkit session, 2026-12-08"
   },
   {
    "name": "EDGEchat",
@@ -6890,6 +6916,7 @@ window.EDGE_STATUS = {
      "G2 built and tested; it needs the edgeguide key and a reveal command in REDcode, EDGEdeck, EDGEmat and EDGEwave (through their sessions)"
     ],
     "state": "building",
+    "gatesBy": "EDGEkit session (EDGEguide), 2026-12-08",
     "gates": [
      {
       "what": "A Deploy that completes (G1's last step)",
@@ -6904,13 +6931,17 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "In EDGEkit: the ... menu opened with the item marked, and the note beside the button (edgekit.pointAt)"
+      "what": "Calls going to the focused window: designed, held for the owner's go or the 0.0.6 test results"
      },
      {
-      "what": "Calls going to the focused window"
+      "what": "In EDGEkit: the ... menu opened with the item marked, and the note beside the button (edgekit.pointAt), the Steps panel kept for VS Code; it reaches modders with an EDGEkit release"
      },
      {
-      "what": "G2 built and tested"
+      "what": "G2 built and tested: the edgeguide key and a reveal command in REDcode, EDGEdeck, EDGEmat and EDGEwave, through their sessions"
+     },
+     {
+      "what": "The owner's go for the first release, a preview on Open VSX and the Marketplace",
+      "go": true
      }
     ]
    },
@@ -7003,7 +7034,7 @@ window.EDGE_STATUS = {
     "The other windows do not pass calls yet: the first window opened answers, focused or not",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-05"
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-08"
   },
   {
    "name": "EDGEmap",
