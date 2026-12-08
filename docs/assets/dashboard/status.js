@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -266,7 +266,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-04",
-   "updated": "2026-12-05"
+   "updated": "2026-12-08"
   },
   {
    "repo": "EDGEquest",
@@ -394,7 +394,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-30",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "repo": "REDcode",
@@ -404,7 +404,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-30",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "repo": "REDcode",
@@ -445,6 +445,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-04",
    "updated": "2026-12-05"
+  },
+  {
+   "repo": "REDcode",
+   "number": 46,
+   "title": "3D view: car paint's clear coat (clearcoat over a vehicle's layered paint; M5 step 4 after #42)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-08",
+   "updated": "2026-12-08"
   },
   {
    "repo": "REDnode",
@@ -514,7 +524,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "repo": "REDnode",
@@ -717,8 +727,8 @@ window.EDGE_STATUS = {
    "version": "0.89.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 60,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 62,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1642,8 +1652,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 94,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 100,
    "sessions": [
     "REDcode"
    ],
@@ -3651,8 +3661,8 @@ window.EDGE_STATUS = {
    "version": "0.3.0",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 59,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 63,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -3880,8 +3890,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 58,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 61,
    "sessions": [
     "EDGEmat"
    ],
@@ -4252,8 +4262,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 29,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 37,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -4559,11 +4569,11 @@ window.EDGE_STATUS = {
    "group": "Specialist toolkits",
    "role": "Quickhack editor: edits and creates quickhacks as TweakXL and ArchiveXL files",
    "stage": "released",
-   "version": "0.1.3",
+   "version": "0.1.4",
    "lastTag": "v0.1.3",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-05",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 12,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -4887,8 +4897,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 23,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 25,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -5125,15 +5135,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 7,
+   "ownerSeq": 9,
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
    "stage": "released",
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 31,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 38,
    "sessions": [
     "EDGEfab"
    ],
@@ -5449,7 +5459,7 @@ window.EDGE_STATUS = {
    "version": "0.0.44",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-07",
+   "lastCommit": "2026-12-08",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -6064,14 +6074,14 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 12,
+   "ownerSeq": 13,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-07",
+   "lastCommit": "2026-12-08",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -6596,7 +6606,7 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-07",
+   "lastCommit": "2026-12-08",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode maps session (Claude), 2026-12-07 (a Project view built on main, its editor-only test waits on a script run; E3 Add to Project built in 0.2.0 with the script half of E4; the two editor tests ran by script as expected, the owner's three hand tests not run; nothing of it in the game yet)",
@@ -7004,8 +7014,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 1067,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 1119,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
