@@ -93,6 +93,14 @@ body.hidedone table.d tr.done, body.hidedone dd .rd { display: none; }
 .switch[aria-checked="true"] .trk::after { left: 20px; background: var(--yellow); }
 table.d td.num { font-family: var(--mono); font-size: 13px; text-align: right; }
 .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+/* Section 01: the list that picks one tool */
+.ownerbar { align-items: center; gap: 8px 18px; }
+.pick { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.pick select { font-family: var(--mono); font-size: 13px; letter-spacing: .02em; text-transform: none; color: var(--fg); background: var(--panel); border: 1px solid var(--line); padding: 5px 8px; min-width: 210px; cursor: pointer; }
+.pick select:hover, .pick select:focus-visible { border-color: var(--cyan); outline: none; }
+.pick select.on { border-color: var(--yellow); color: var(--yellow); }
+.pickfig { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.pickfig b { color: var(--fg); font-weight: 500; }
 .chip { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; padding: 4px 10px; border: 1px solid var(--line); background: var(--panel); color: var(--dim); cursor: pointer; }
 .chip:hover { color: var(--cyan); border-color: var(--cyan); }
 .chip[aria-pressed="true"] { color: #08090d; background: var(--yellow); border-color: var(--yellow); }
@@ -167,8 +175,8 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <details class="sec" data-sec="owner">
   <summary><h2><span class="id">01</span> Waiting on the owner <span class="secfig" id="sf-owner"></span></h2></summary>
   <div class="rule"></div>
-  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, and Tests is the number of tests that write-up spells out step by step. A finished item stays, struck through, with the day it was done; the switch hides finished items on the whole page.</p>
-  <div class="filters"><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button></div>
+  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. The list picks one tool and shows its items only. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, and Tests is the number of tests that write-up spells out step by step. A finished item stays, struck through, with the day it was done; the switch hides finished items on the whole page.</p>
+  <div class="filters ownerbar"><label class="pick" for="ownerTool">Tool <select id="ownerTool"></select></label><span class="pickfig" id="ownerFig"></span><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button></div>
   <div class="tw"><table class="d" id="ownerTable"></table></div>
 </details>
 </section>
@@ -358,9 +366,29 @@ function draw() {
   // Tests: how many tests a row's Owner Summary entry writes out (ownerSummary.tests); empty for a row without a summary.
   var sumTests = OS.tests || {};
   var ownerRow = function (o, kindName, what) { var summed = !!o.ref && sumRefs.indexOf(o.ref) >= 0; return "<tr" + (o.ref ? " id='" + esc(o.ref) + "'" : "") + (o.done ? " class='done'" : "") + "><td class='m ref'>" + (o.ref ? (sumRefs.indexOf(o.ref) >= 0 ? "<a href='" + esc(OS.url) + "#" + esc(o.ref) + "' target='_blank' rel='noopener' title='Open " + esc(o.ref) + " in the Owner Summary (private: opens for the owner only)'>" + esc(o.ref) + "</a>" : esc(o.ref)) : "&ndash;") + "</td><td class='m'>" + tlink(o.tool) + "</td><td>" + kindName + "</td><td>" + esc(what) + (o.done ? "<span class='donenote'>DONE " + esc(o.done) + "</span>" : "") + "</td><td class='num'" + (summed && sumTests[o.ref] ? " title='" + sumTests[o.ref] + (sumTests[o.ref] === 1 ? " test is" : " tests are") + " written out in the Owner Summary'" : "") + ">" + (summed ? (sumTests[o.ref] || 0) : "") + "</td><td class='m nw'>" + (o.since ? esc(o.since) : "&ndash;") + "</td></tr>"; };
-  var ownerRows = owner.map(function (o) { return ownerRow(o, "Action", o.what); })
-    .concat(spotsOpen.concat(spotsDone).map(function (s) { return ownerRow(s, "Spot test", s.name); }));
-  table("ownerTable", ["ID", "Tool", "Kind", "What", "Tests", "Since"], ownerRows, "Nothing is waiting on the owner.");
+  // The list above the table picks one tool; the table then shows that tool's items only. It starts on every tool at each visit.
+  var ownerSpots = spotsOpen.concat(spotsDone), ownerTool = "";
+  var ownerSel = $("ownerTool");
+  var ownerCount = function (name) {
+    var mine = function (x) { return !name || x.tool === name; };
+    var open = ownerOpen.filter(mine).length + spotsOpen.filter(mine).length;
+    return { open: open, all: owner.filter(mine).length + ownerSpots.filter(mine).length };
+  };
+  ownerSel.innerHTML = '<option value="">All tools (' + ownerCount("").open + " open)</option>" + tools.filter(function (t) { return ownerCount(t.name).all; }).map(function (t) {
+    var c = ownerCount(t.name);
+    return '<option value="' + esc(t.name) + '">' + esc(t.name) + " (" + (c.open ? c.open + " open" : "all done") + ")</option>"; }).join("");
+  function drawOwner() {
+    var mine = function (x) { return !ownerTool || x.tool === ownerTool; };
+    var rows = owner.filter(mine).map(function (o) { return ownerRow(o, "Action", o.what); })
+      .concat(ownerSpots.filter(mine).map(function (s) { return ownerRow(s, "Spot test", s.name); }));
+    table("ownerTable", ["ID", "Tool", "Kind", "What", "Tests", "Since"], rows, "Nothing is waiting on the owner.");
+    var c = ownerCount(ownerTool);
+    ownerSel.value = ownerTool;
+    ownerSel.classList.toggle("on", !!ownerTool);
+    $("ownerFig").innerHTML = ownerTool ? "<b>" + c.open + "</b> open &middot; " + (c.all - c.open) + " done &middot; of " + ownerCount("").open + " open in all" : "";
+  }
+  ownerSel.addEventListener("change", function () { ownerTool = ownerSel.value; drawOwner(); });
+  drawOwner();
 
   // ---- plans
   $("planRows").innerHTML = tools.map(function (t) {
@@ -488,7 +516,9 @@ function draw() {
   // A link to a section, a tool's card or an owner item's row (#owner, #t-rednode, #RN23) opens the section it is in, then goes there.
   function reveal(hash) {
     if (!hash || hash.length < 2) return;
-    var el; try { el = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return; }
+    var id, el; try { id = decodeURIComponent(hash.slice(1)); } catch (e) { return; }
+    el = document.getElementById(id);
+    if (!el && ownerTool && owner.concat(ownerSpots).some(function (o) { return o.ref === id; })) { ownerTool = ""; drawOwner(); el = document.getElementById(id); }
     if (!el) return;
     var d = el.tagName === "SECTION" ? el.querySelector("details.sec") : el.closest("details.sec");
     if (d && !d.open) d.open = true;
