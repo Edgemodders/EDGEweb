@@ -6669,9 +6669,9 @@ window.EDGE_STATUS = {
     {
      "name": "The Project view (0.2.0, on main)",
      "steps": 11,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: the Project view under Maps on a copy of the baked Hong Kong test project. No project open, the map row with its 13 files, what every map shares, open, Reveal in File Explorer and Copy Path, a second map file added and deleted, Refresh. Built on main at 753366c on 2026-12-07 (asked for by the owner through EDGEweb); to be run by script by EDGEweb's session. With REDcode installed the view follows REDcode's open project: not in these steps",
+     "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: the Project view under Maps on a copy of the baked Hong Kong test project. No project open, the map row with its 13 files, what every map shares, open, Reveal in File Explorer and Copy Path, a second map file added and deleted, Refresh. Built on main at 753366c on 2026-12-07 (asked for by the owner through EDGEweb); script run by EDGEweb's session on 2026-12-07: steps 1 to 6 and 8 to 11 as expected; step 7 half, Reveal in File Explorer worked and Copy Path was not pressed (the script does not write the clipboard). Still to run: Copy Path, and the view following REDcode's open project (unverified)",
      "waits": "script"
     }
    ],
