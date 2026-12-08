@@ -5478,7 +5478,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.45",
+   "version": "0.0.46",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-08",
@@ -5570,7 +5570,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "first release",
     "needs": [
-     "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B and C passed; D not run",
+     "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B and C passed; D passed on 2026-12-08",
      "The owner's Tests E to I (in the game, with the game app; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
@@ -5696,6 +5696,13 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "script",
      "note": "A check of the rename from EDGEdir to EDGEdirector. Round 1 on 0.0.37 with the game app 0.7.3 (2026-12-02): steps 1 to 9 and 11 as expected; a fault found (the game app was not told of unsaved scenes), fixed in 0.0.38. Round 2 on 0.0.38 (2026-12-03): step 12, which checks the fix, and step 10 as reworded, as expected"
+    },
+    {
+     "name": "Copy and paste across scenes",
+     "steps": 9,
+     "status": "not run",
+     "note": "New in 0.0.46 (2026-12-08), asked for by the owner during Test D: clips copied in one scene's tab paste in another's, and a whole track can be copied with its actor, its place and its clips. Unit tested; not run in VS Code or a browser. docs/testing.md, Copy and paste across scenes",
+     "waits": "script"
     },
     {
      "name": "The clip tooltip",
@@ -5831,7 +5838,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR2",
-     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). Begun on 2026-12-07: A, B and C passed. Left: D, and S16, the clip tooltip, once the new build is installed",
+     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). A, B and C passed on 2026-12-07, D on 2026-12-08. Left: S16, the clip tooltip (the F5 window has it)",
      "since": "2026-11-18"
     },
     {
@@ -5865,7 +5872,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-08 (the owner began Test D on 0.0.38: S11's box showed a browser tooltip and S15's place box was not found, both steps reworded, 0.0.45 has the two fixes, not run; S11, S12, S15 open; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-08 (the owner's Test D passed, in the F5 window on 0.0.44 and 0.0.45, S11 and S15 once their steps were reworded; 0.0.46 has copy and paste across scenes' tabs and of a whole track, asked for by the owner, its round by script not run; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
   },
   {
    "name": "EDGEmobile",

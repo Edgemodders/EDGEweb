@@ -244,7 +244,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "Playing a scene in the running game: spawned people stand in front of V, or on a set built in EDGEbuilder, and act the scene in time. The editor also says where the game will not match the preview.",
    "built": "All four parts built by 2026-11-17 (sets, the cue sheet, the player, Play in Game); in 0.0.38 with the game app 0.7.3 on your PC. A scene played in the game for the first time on 2026-11-20. The player of this phase became the game app (DR1). On main since 2026-12-07 (0.0.40 with the game app 0.8.0, not installed on your PC): Play in Game reaches the game through REDnode, with your Allow in the game, in place of a folder of files; not run in VS Code or in the game.",
    "left": [
-    "The owner's Test D, spots S11 and S12 (about 6 minutes, in VS Code). Every round by script has passed; the owner's own look at the feature is the other half of the release gate",
+    "The owner's Test D (S11 and S12) passed on 2026-12-08",
     "The owner's Test E in the game (about 30 minutes): E1, E2, E3 and E5 pass; E4 and E6 to E14 are open"
    ],
    "waitsOn": [
@@ -271,7 +271,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "tests": [
     {
      "name": "Test D: Sets and what the game will not match (S11 and S12)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "ref": "DR8",
      "cost": "nothing",
@@ -290,16 +290,18 @@ window.EDGE_PHASES["EDGEdirector"] = {
       {
        "n": "S11",
        "do": "Select one of Judy's clips and type 1 in **In (s)**",
-       "expect": "**In the game** appears in the inspector and says the game starts the clip from its beginning"
+       "expect": "**In the game** appears in the inspector and says the game starts the clip from its beginning",
+       "done": true
       },
       {
        "n": "S12",
        "do": "Open the **Sets** view and click the **+** on your EDGEbuilder scene",
-       "expect": "A scene opens with a track for each person, their bodies standing in the preview as the set has them, and grey boxes for its props"
+       "expect": "A scene opens with a track for each person, their bodies standing in the preview as the set has them, and grey boxes for its props",
+       "done": true
       }
      ],
-     "report": "Pass or not for S11 and S12. For S12, which EDGEbuilder scene it was, and anything of it that did not come over.",
-     "result": "Not run by the owner. The full tests, D5b The cue sheet (10 steps) and D5a Sets (14 steps), passed by script."
+     "report": "Nothing more: it passed.",
+     "result": "Passed with the owner on 2026-12-08, in the F5 window (0.0.44, then 0.0.45): S11's box showed the browser's \"Please enter a valid value\" tooltip, which 0.0.45 takes away. The full tests, D5b The cue sheet (10 steps) and D5a Sets (14 steps), passed by script."
     },
     {
      "name": "Test E: EDGEdirector in the game: play",
@@ -662,7 +664,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "built": "Both parts built on 2026-11-18 (in the game as the game app 0.4.0, in the editor as 0.0.27); in 0.0.38 with the game app 0.7.3 today, on main. Not run in the game.",
    "left": [
     "The owner's Test G in the game (about 10 minutes, after Test F)",
-    "The owner's Test D, spot S15 (about 4 minutes, in VS Code, best after Test G). Every round by script has passed; the owner's own look at the feature is the other half of the release gate"
+    "The owner's Test D (S15) passed on 2026-12-08"
    ],
    "waitsOn": [
     "The owner: Test G needs the game running",
@@ -749,7 +751,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
     },
     {
      "name": "Test D: Sets and what the game will not match (S15, pins in the editor)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "ref": "DR8",
      "cost": "nothing",
@@ -766,11 +768,12 @@ window.EDGE_PHASES["EDGEdirector"] = {
       {
        "n": "S15",
        "do": "Open the scene in VS Code, click an empty part of the timeline, and under **Pins** click **Choose Pins...** and pick a file. Set **The scene's place** to a pin. Select an actor's track and set **At pin** to another",
-       "expect": "The Pins section lists the pins. The pins stand in the 3D preview as yellow posts with their names, and the actor's body stands at its pin. The inspector's Right and Forward are the pin's place from the scene's origin"
+       "expect": "The Pins section lists the pins. The pins stand in the 3D preview as yellow posts with their names, and the actor's body stands at its pin. The inspector's Right and Forward are the pin's place from the scene's origin",
+       "done": true
       }
      ],
-     "report": "Pass or not.",
-     "result": "Not run by the owner. The full test, DR3 Pins in the editor (10 steps), passed by script."
+     "report": "Nothing more: it passed.",
+     "result": "Passed with the owner on 2026-12-08, in the F5 window on 0.0.45, in a scene with no set and a pin set from the game (a scene on a set has no place box, which the step now says). The full test, DR3 Pins in the editor (10 steps), passed by script."
     }
    ]
   },
