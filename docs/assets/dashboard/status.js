@@ -6233,13 +6233,13 @@ window.EDGE_STATUS = {
       "what": "C5: DMs with Opus"
      },
      {
-      "what": "M5: installing on the phone, checked and finished",
-      "refs": [
-       "MB3"
-      ]
+      "what": "M5: installing on the phone (the PWA), checked and finished on Android"
      },
      {
       "what": "M4: a sample mobile app and a guide for modders, on EDGEmobile's docs site"
+     },
+     {
+      "what": "V's phone clip: the owner's clip made in REDcode (REDcode #40 and #41), a REDnode call that plays it on V, and EDGEphone drawing its screen on the phone with REDnode's world.surface (REDnode #67, route C, enough for the first release by the owner's word of 2026-12-04)"
      },
      {
       "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone, and Chooms!'s pages"
@@ -6248,12 +6248,32 @@ window.EDGE_STATUS = {
       "what": "Nexus pages for EDGEmobile and Chooms!",
       "refs": [
        "MB1"
-      ]
+      ],
+      "go": true
      },
      {
       "what": "A first run of the release workflow; README status line and badge"
+     },
+     {
+      "what": "Pairing and the installed loader checked on an iPhone (only Android tested so far)",
+      "refs": [
+       "MB3"
+      ],
+      "after": true
+     },
+     {
+      "what": "The story read checked on a non-Corpo save (only Corpo saves tested so far)",
+      "refs": [
+       "MB4"
+      ],
+      "after": true
+     },
+     {
+      "what": "The owner's go for the launch",
+      "go": true
      }
-    ]
+    ],
+    "gatesBy": "EDGEmobile session, 2026-12-08"
    },
    "handTests": [
     {
