@@ -6049,7 +6049,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "R2",
-      "title": "Registry and merge checks (awaits review)",
+      "title": "Registry and merge checks (awaits review; on 2026-12-07 the registry moved into the website's database and the checks became the release check)",
       "status": "built, tests pending"
      },
      {
@@ -6141,6 +6141,11 @@ window.EDGE_STATUS = {
       "id": "RV",
       "title": "EDGEmod Reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (design agreed 2026-12-02; RV1, the rules, score and API, RV2, the review site's pages (2026-12-04), RV3, scores everywhere a mod shows (2026-12-05), and RV4, moderation (2026-12-06), built and tested; RV5, scores in VS Code, the game and MCP, next)",
       "status": "in progress"
+     },
+     {
+      "id": "PW",
+      "title": "Publishing on the website: Add a mod through the EDGEmods GitHub App, the registry in the website's database, New: checking files, the page editor, Edit the page, the App's webhook (asked and decided by the owner 2026-12-07; PW1 to PW5 built that day)",
+      "status": "built, tests pending"
      },
      {
       "id": "R5",
@@ -6297,6 +6302,15 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). The release check (built 2026-12-04) makes the PC's record for the test mod: one command before the test, in the steps. The owner's (MD9; docs/testing.md, test 6)"
+    },
+    {
+     "name": "Add a mod on the website: connect GitHub, pick a repository, fill in a draft, upload the card and a zip, write the page, Publish, then Edit the page (PW1 to PW5)",
+     "waits": "owner",
+     "ref": "MD13",
+     "steps": "docs/testing.md, test 7",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-07; tested against stand-ins for GitHub and Auth0 (packages/server/test/publish.test.mjs). Needs the EDGEmods GitHub App first (MD13; docs/github-app-setup.md)"
     }
    ],
    "ownerSpotTests": [],
@@ -6366,13 +6380,18 @@ window.EDGE_STATUS = {
      "ref": "MD12",
      "what": "Run the R3d and R3e hand tests on this PC in one sitting, signed in with Google or email: downloads, steps 2 to 5 (docs/testing.md, test 1), then admin (test 2)",
      "since": "2026-12-05"
+    },
+    {
+     "ref": "MD13",
+     "what": "Make the EDGEmods GitHub App in the Edgemodders organisation and put its lines in .env (docs/github-app-setup.md, steps 1 to 3), then run hand test 7, Add a mod, with a test repository of yours (docs/testing.md, test 7)",
+     "since": "2026-12-07"
     }
    ],
    "risks": [
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-06"
+   "checkedBy": "EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",
