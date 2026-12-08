@@ -4606,6 +4606,14 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Project view (EDGEhack 0.1.4), editor only",
+     "steps": 11,
+     "status": "not run",
+     "ranBy": "script",
+     "waits": "script",
+     "note": "Built 2026-12-07 (67b4b57): the open REDcode project's quickhacks and their files, as EDGEwave's and EDGEdirector's; unit tests (191) and the smoke test pass; the 11 editor steps (docs/testing.md, \"Project view\") wait on EDGEweb's script run in the trial EDGEkit"
+    },
+    {
      "name": "Shared keys (#3), the OpenAI key from REDcode's Keys",
      "steps": 5,
      "status": "passed",
@@ -4692,7 +4700,7 @@ window.EDGE_STATUS = {
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
+   "checkedBy": "REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
   },
   {
    "name": "EDGEkit",
