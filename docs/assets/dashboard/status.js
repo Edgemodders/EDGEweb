@@ -5537,34 +5537,49 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.2.2",
     "needs": [
-     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words. F3a's, F3b's, F3c's and F3d's hand tests must pass before a release",
+     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words; then FM so far: Weather a Part and Remove Weathering (FMa, fab_weather), a look carried into a project and the Library through EDGEmat's layerPart, Put a Decal On (FMb, fab_decal), the Project view. Every hand test since 0.2.1 must pass before a release (the gates)",
      "Next work: FM (looks and weathering on a part, layers and decals as a new look, seen live in the game; added by the owner 2026-11-29), clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26 and 29; 1.0 is props, clothing and NPC looks); a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
     ],
-    "state": "building",
+    "state": "gated",
     "gates": [
      {
-      "what": "F3a to F3c in the game: Blender files onto the Desk, Fix Mesh, Edit in Blender",
+      "what": "F3a to F3c in the game: F3a's step 5, F3b's step 5, F3c's step 6",
       "refs": [
        "EF5"
       ]
      },
      {
-      "what": "F3d Assistants in Blender: the hand test",
+      "what": "F3d Assistants in Blender: part B, 6 steps with a real Blender MCP server",
       "refs": [
        "EF7"
       ]
      },
      {
-      "what": "FMa: the weathered look in the game, and the looks on the Overnight Results page",
+      "what": "FMa: the looks to judge (Weathering on a part's two pictures; into the project, step 3)",
       "refs": [
-       "EF8",
        "EF9"
       ]
      },
      {
-      "what": "FMb Decals on a part: part B by script (EDGEweb's nightly run)"
+      "what": "FMa into the project: step 5, Add to Library carries the look, by script on eb931a1"
+     },
+     {
+      "what": "FMa into the project: part C, the weathered vending machine in the game",
+      "refs": [
+       "EF8"
+      ]
+     },
+     {
+      "what": "FMb Decals on a part: part B, 5 VS Code steps, by script on eb931a1"
+     },
+     {
+      "what": "FMb Decals on a part: part C in the game (an owner item once part B passes)"
+     },
+     {
+      "what": "EDGEmat 0.4.0 released (layerPart on npm), then EDGEfab's edgemat-core pin raised from ~0.3.2 and the release tests run again; without it a weathered look is skipped"
      }
-    ]
+    ],
+    "gatesBy": "EDGEfab session, 2026-12-08 (0.2.2 is what is on main since 0.2.1: F3 and FM so far, FMa, FMb, the Project view; the release gate takes every test since 0.2.1, so F3 can't go alone. EF1 and EF2 gate nothing: 0.2.0 and 0.2.1 went out without them)"
    },
    "handTests": [
     {
@@ -5719,7 +5734,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "EDGEmat",
-     "what": "FMa's game material: a part's material as several layers through EDGEfab's mask, as a new appearance (layerPart). EDGEfab's side (the masks, Weather a Part, fab_weather) is built; Add to Project and the game wait for it",
+     "what": "EDGEmat 0.4.0 released: layerPart (EDGEmat #22, built and closed) on npm and in EDGEmat's extension. EDGEfab's Add to Project and Add to Library already call it; EDGEfab's next release waits for it (a gate)",
      "ref": "EDGEmat #22"
     },
     {
@@ -5786,7 +5801,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-08 (FMb Decals built, part A passed, part B for a script on eb931a1, EDGEmat #23 asked; Add to Library carries looks, FMa's step 5 for the script; the Project view passed: step 6 again on 9ac30c5 by EDGEweb's script; earlier that day, EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
+   "checkedBy": "EDGEfab session, 2026-12-08 (the release gates for 0.2.2 set from testing.md: gated, eight gates, EDGEmat 0.4.0 among them; FMb Decals built, part A passed, part B for a script on eb931a1, EDGEmat #23 asked; Add to Library carries looks, FMa's step 5 for the script; the Project view passed: step 6 again on 9ac30c5 by EDGEweb's script; earlier that day, EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdirector",
