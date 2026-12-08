@@ -3859,7 +3859,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmat",
    "code": "EM",
-   "ownerSeq": 11,
+   "ownerSeq": 12,
    "group": "Specialist toolkits",
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
    "stage": "released",
@@ -3948,6 +3948,15 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "Calibration pictures",
+     "waits": "owner",
+     "ref": "EM12",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Added 2026-12-07 (7dd8dcd), M5 step 1: the owner's shot list, six in-game pictures (a white cowboy hat, the Sunny Ammo sneakers, the punk jeans; inventory preview and photo mode), for EDGEweb's Screenshot Dossier app. Not a release gate."
+    },
     {
      "name": "The Project view",
      "waits": "script",
@@ -4143,11 +4152,21 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "REDcode",
+     "what": "An answer on car paint's clear coat (M5 step 4 after #42): optional clearcoat, clearcoatMap, clearcoatRoughness and later coatTint for car bodies on vehicle_destr_blendshape.mt; EDGEmat builds its side when REDcode agrees the shape",
+     "ref": "REDcode #46"
+    },
+    {
+     "who": "REDcode",
      "what": "A release with its live-shader side (#43, built on its main c0374f6), so the live shader reaches modders; until then EDGEmat sends it and released REDcodes draw the baked maps",
      "ref": "REDcode #43"
     }
    ],
    "ownerActions": [
+    {
+     "ref": "EM12",
+     "what": "Take the six calibration pictures (docs/testing.md, \"Calibration pictures\"; in EDGEweb's Image Dossier, with the Screenshot Dossier app): the white cowboy hat (Items.Hat_02_basic_01), the Sunny Ammo sneakers (Items.CasualShoes_01_basic_01) and the punk jeans (Items.Pants_03_basic_01) on V, each in the inventory preview and in photo mode in V's apartment (depth of field off, exposure 0, no filter). For M5 step 1: EDGEmat compares them with REDcode's 3D view",
+     "since": "2026-12-07"
+    },
     {
      "ref": "EM11",
      "what": "Answer step 5's look in \"Layers on a prop's part\" (#22) on the Overnight Results page's Looks to judge: two pictures of the vending machine in REDcode's 3D view, weathered then default; is the body a patchwork of rust, dirt and red while every other part looks the same? The last open step for 0.4.0",
@@ -4209,7 +4228,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-07 (the Project view built, 69c1045; its editor test for EDGEweb's script joins 0.4.0's gate)"
+   "checkedBy": "EDGEmat session, 2026-12-07 (M5 step 1's calibration shot list as EM12; car paint's clear coat asked as REDcode #46; 7dd8dcd)"
   },
   {
    "name": "EDGEquest",
