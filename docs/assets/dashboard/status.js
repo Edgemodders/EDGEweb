@@ -633,14 +633,26 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.7",
     "needs": [
-     "Nothing built for it yet: C6b and C6c are next"
+     "0.4.7 is built (a close button on its window, 2026-11-27), not yet checked in the game; then the Nexus fix and the owner's go"
     ],
-    "state": "building",
+    "state": "gated",
     "gates": [
      {
-      "what": "C6b and C6c built and tested: nothing is built for 0.4.7 yet"
+      "what": "0.4.7's close button checked in the game (no test written yet; a short check for REDnode's next in-game session)"
+     },
+     {
+      "what": "The owner's Nexus account fixed: no tool's release updates Nexus until then",
+      "refs": [
+       "ER2"
+      ],
+      "go": true
+     },
+     {
+      "what": "The owner's go",
+      "go": true
      }
-    ]
+    ],
+    "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
    "handTests": [
     {
@@ -721,7 +733,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-21"
     }
    ],
-   "checkedBy": "REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)"
   },
   {
    "name": "REDnode",
@@ -1035,7 +1047,7 @@ window.EDGE_STATUS = {
     "version": "0.88.0",
     "needs": [
      "The owner's Nexus account fix, then the owner's go (RN23)",
-     "Main is 0.89.0 with the untested input spike: release 0.88.0 from a release/0.88.0 branch at 0d6c4bd, or after the spike's run"
+     "Main is 0.90.0 with the untested input spike (0.89.0) and Drop where I click (0.90.0): release 0.88.0 from a release/0.88.0 branch at 0d6c4bd, or after both runs"
     ],
     "state": "ready",
     "gates": [
@@ -1050,18 +1062,19 @@ window.EDGE_STATUS = {
       "done": "2026-12-07"
      },
      {
-      "what": "The owner's choice of what to release: a release/0.88.0 branch at 0d6c4bd, or main after the input spike's run",
+      "what": "The owner's choice of what to release: 0.88.0 from a release/0.88.0 branch at 0d6c4bd, or main once 0.89.0's input spike (RN24) and 0.90.0's Drop where I click (RN25) have passed in game",
       "go": true
      },
      {
-      "what": "The owner's Nexus account fix, then the owner's go",
+      "what": "The owner's Nexus account fix, then the owner's go (0.88.0 with Mod Editor for REDnode 0.3.1)",
       "refs": [
        "RN23",
        "ER2"
       ],
       "go": true
      }
-    ]
+    ],
+    "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
    "handTests": [
     {
@@ -1685,7 +1698,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (Drop where I click built in 0.90.0, 850fda6; RN25 for its run), REDnode session (Claude), 2026-12-07 (#57 step 3's input spike built in 0.89.0, 79e9af3; RN24 for its run), REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (Drop where I click built in 0.90.0, 850fda6; RN25 for its run), REDnode session (Claude), 2026-12-07 (#57 step 3's input spike built in 0.89.0, 79e9af3; RN24 for its run), REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
@@ -2731,7 +2744,8 @@ window.EDGE_STATUS = {
      "REDbridge 0.23.0 released 2026-12-05 (#28's fix); the wiki brought to 0.23.0 the same day. Nothing is gathered for the next release yet"
     ],
     "state": "nothing gathered",
-    "gates": []
+    "gates": [],
+    "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
    "handTests": [
     {
@@ -2934,7 +2948,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
   },
   {
    "name": "EDGEdeck",
@@ -4932,23 +4946,36 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.1.4",
     "needs": [
      "Nexus page 37293 published by the owner"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "The Project view test (0.1.4): the owner's answer to step 6's look",
+      "what": "The Project view test (0.1.4): the owner's answer to step 6's Look",
       "refs": [
        "EH5"
       ]
      },
      {
-      "what": "Nexus page 37293 published by the owner",
+      "what": "The owner's Nexus account fixed: no tool's release updates Nexus until then",
+      "refs": [
+       "ER2"
+      ],
       "go": true
+     },
+     {
+      "what": "The owner's go",
+      "go": true
+     },
+     {
+      "what": "Nexus page 37293 published by the owner (a release uploads to it unpublished)",
+      "go": true,
+      "after": true
      }
-    ]
+    ],
+    "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
    "handTests": [
     {
@@ -5052,7 +5079,7 @@ window.EDGE_STATUS = {
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
   },
   {
    "name": "EDGEkit",
@@ -5447,8 +5474,20 @@ window.EDGE_STATUS = {
       "refs": [
        "RS3"
       ]
+     },
+     {
+      "what": "The owner's Nexus account fixed: no tool's release updates Nexus until then",
+      "refs": [
+       "ER2"
+      ],
+      "go": true
+     },
+     {
+      "what": "The owner's go",
+      "go": true
      }
-    ]
+    ],
+    "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
    "handTests": [
     {
@@ -5494,7 +5533,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)"
   },
   {
    "name": "EDGEfab",
@@ -7523,7 +7562,8 @@ window.EDGE_STATUS = {
      "Still research: nothing to install yet, and no release plan"
     ],
     "state": "no release planned",
-    "gates": []
+    "gates": [],
+    "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
    "handTests": [
     {
@@ -7591,7 +7631,7 @@ window.EDGE_STATUS = {
     "One redscript compile error stops every script in the game; it happened on 2026-11-14",
     "Spikes V1 to V12 are checked by the REDnode session; V13 onward is VATS-repo work nobody has confirmed"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-04 (V15's test written: 9 steps in REDnode docs/vats.md)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-04 (V15's test written: 9 steps in REDnode docs/vats.md)"
   },
   {
    "name": "EDGErepo",
@@ -7629,14 +7669,12 @@ window.EDGE_STATUS = {
    },
    "nextRelease": {
     "version": null,
-    "needs": [],
-    "state": "ready",
-    "gates": [
-     {
-      "what": "The owner approves moving the v1 tag to the field-limit check on main (EDGErepo #1)",
-      "go": true
-     }
-    ]
+    "needs": [
+     "v1 moved to the field-limit check on 2026-12-05 (EDGErepo #1); nothing gathered for a next move"
+    ],
+    "state": "nothing gathered",
+    "gates": [],
+    "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
    "handTests": [
     {
@@ -7674,7 +7712,7 @@ window.EDGE_STATUS = {
     "Anyone who can move v1 can run code with the organization's Nexus key",
     "A bad tag move breaks every tool's next release"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (v1 moved to 8145a3a at the owner's word, #1 closed; EDGEwave #15 filed for its Voice file's description)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (v1 moved to 8145a3a at the owner's word, #1 closed; EDGEwave #15 filed for its Voice file's description)"
   },
   {
    "name": "EDGEweb",
