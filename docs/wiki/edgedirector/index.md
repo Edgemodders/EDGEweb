@@ -88,7 +88,7 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.41 with the game app 0.8.0, not released (2026-12-07).** The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.42 with the game app 0.8.0, not released (2026-12-07).** The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|

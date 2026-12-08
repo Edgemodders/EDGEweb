@@ -59,7 +59,8 @@ A search, and **Only What Fits the Selected Actor**, in the Animations view stil
 
 | In the view's title bar | Does |
 |---|---|
-| **Search Animations...** | Lists animations whose name or file has every word you type, in any order. **Clear the Search** goes back to the folders |
+| **Search Animations...** (the magnifier) | Lists animations whose name or file has every word you type, in any order, as one flat list. **Clear the Search** goes back to the folders |
+| **Filter Animations** (the funnel) | Narrows the tree while you type, as REDcode's Game Assets filter does: part of a path or a name, with `*` and `?` as wildcards. `walk*` keeps files and animations whose name starts with walk, `*_loop` animations that end so, `ep1\*.anims` the files of one folder tree. The folders stay, with only what matches in them. **Clear the Animations Filter** shows everything again. New in 0.0.42 (2026-12-07), not run in VS Code yet |
 | **Only What Fits the Selected Actor** | Hides animations made for another rig than the selected track's actor |
 | **Only the Selected Actor's Own Files** | Shows only the animation files that actor's character carries in the game: the movements the game itself gives them |
 | **Refresh**, **Read the Game Again** | Looks again; reads everything again after a game update |

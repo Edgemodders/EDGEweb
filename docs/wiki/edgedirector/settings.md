@@ -11,7 +11,7 @@ reviewed: 2026-12-07
 
 **EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-A reference for EDGEdirector 0.0.41 and the game app 0.8.0.
+A reference for EDGEdirector 0.0.42 and the game app 0.8.0.
 
 | On this page | |
 |---|---|
@@ -38,7 +38,7 @@ In VS Code's settings, search for `edgedir`. All three can stay empty when REDco
 |---|---|
 | **Desk** | Your scenes and sequences; scenes opened from elsewhere under Recent |
 | **Project** | The open REDcode project's made animations and EDGEbuilder scenes |
-| **Library** | The EDGE Library's made animations and EDGEbuilder scenes; with its filter button, everything else in the Library too |
+| **Library** | The EDGE Library's made animations and EDGEbuilder scenes; with its eye button, everything else in the Library too |
 | **Sets** | The sets in use: each EDGEbuilder scene a scene plays on, with those scenes |
 | **Animations** | The game's animations; a search also finds ones made in REDcode |
 
@@ -55,7 +55,8 @@ From the command palette (`Ctrl+Shift+P`, type `EDGEdirector`), or from the view
 | **Refresh the Desk** | Looks at the Desk again |
 | **Add to Track** | On an animation or a sequence: puts it on the selected actor track at the playhead |
 | **Read the Game**, **Read the Game Again** | Reads characters and animations from your game; again after a game update |
-| **Search Animations...**, **Clear the Search** | In the Animations view |
+| **Search Animations...**, **Clear the Search** | In the Animations view: keywords, a flat list |
+| **Filter Animations**, **Clear the Animations Filter** | In the Animations view: part of a path or a name, with `*` and `?`; the tree keeps what matches |
 | **Only What Fits the Selected Actor** | Hides animations for other rigs |
 | **Only the Selected Actor's Own Files** | Shows only the animation files that character carries |
 | **Copy Animation Name**, **Copy Path** | On an animation or a file |

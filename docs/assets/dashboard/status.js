@@ -5365,7 +5365,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.41",
+   "version": "0.0.42",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-07",
@@ -5459,7 +5459,7 @@ window.EDGE_STATUS = {
     "needs": [
      "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B passed; C and D not run",
      "The owner's Tests E to I (in the game, with the game app; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
-     "Three rounds by script: the clip tooltip (6 steps, 0.0.39), Play in Game through REDnode (14 steps with the stand-in, 0.0.40) and the Library and Project views (13 steps, 0.0.41)",
+     "Four rounds by script: the clip tooltip (6 steps, 0.0.39), Play in Game through REDnode (14 steps with the stand-in, 0.0.40), the Library and Project views (13 steps, 0.0.41) and the Animations filter (11 steps, 0.0.42)",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
      "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdirector #1 is done: the notes script checks it)"
@@ -5605,6 +5605,13 @@ window.EDGE_STATUS = {
      "status": "not run",
      "note": "New in 0.0.41 (2026-12-07), from the owner's points in Test B. In VS Code with the game's files, a scratch EDGE Library (D5a's EDGEbuilder scene, the made animation sample, one item of another kind) and, for step 11, a REDcode project with a made clip. It moves where D2 part 3's steps 2, 5, 6 and D5a's steps 1, 2 look. Only its 2 unit tests have run: tree views cannot be seen in the page harness. docs/testing.md, The Library and Project views",
      "waits": "script"
+    },
+    {
+     "name": "The Animations filter",
+     "steps": 11,
+     "status": "not run",
+     "note": "New in 0.0.42 (2026-12-07), at the owner's ask: a typed filter (the funnel) beside the search, as REDcode's Game Assets view has one, over each animation file's path and each animation's name, with * and ?; the tree keeps what matches. The owner wants to see whether it is redundant beside the search. In VS Code with the game's files read to the end. Only its 3 unit tests have run. In the same build the Library view's everything button is an eye. docs/testing.md, The Animations filter",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [
@@ -5746,7 +5753,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-07 (the owner began Tests A to J: A and B passed; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-07 (the owner began Tests A to J: A and B passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
   },
   {
    "name": "EDGEmobile",
