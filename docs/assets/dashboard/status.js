@@ -710,11 +710,11 @@ window.EDGE_STATUS = {
   {
    "name": "REDnode",
    "code": "RN",
-   "ownerSeq": 23,
+   "ownerSeq": 24,
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
-   "version": "0.88.0",
+   "version": "0.89.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-07",
@@ -905,7 +905,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#57",
-      "title": "Tests run by an assistant, for REDcode: load a save, a consent per test session, input to the game (docs/game-tests.md); step 1 (57b: game.saves, game.load, MCP game_saves and game_load, the saves permission) passed in game 2026-12-01 on REDnode 0.83.4; the owner said yes to steps 2 and 3 on 2026-12-01; step 2's spike ran with Claude Code the same day (a stateless server's tool list is read once, and a changed ask flag counts only from the next turn), so step 2 is recommended as one test_call tool checked by REDnode; the owner agreed that shape on 2026-12-02 and step 2 is built in REDnode 0.86.0 (test_session_start, test_call, the in-game Test session window, End in the launcher), passed in game 2026-12-07 (all 9 steps); step 3 (input) starts with a spike",
+      "title": "Tests run by an assistant, for REDcode: load a save, a consent per test session, input to the game (docs/game-tests.md); step 1 (57b: game.saves, game.load, MCP game_saves and game_load, the saves permission) passed in game 2026-12-01 on REDnode 0.83.4; the owner said yes to steps 2 and 3 on 2026-12-01; step 2's spike ran with Claude Code the same day (a stateless server's tool list is read once, and a changed ask flag counts only from the next turn), so step 2 is recommended as one test_call tool checked by REDnode; the owner agreed that shape on 2026-12-02 and step 2 is built in REDnode 0.86.0 (test_session_start, test_call, the in-game Test session window, End in the launcher), passed in game 2026-12-07 (all 9 steps); step 3 (input) starts with a spike; step 2 (test sessions) passed in game 2026-12-07; step 3's input spike built in REDnode 0.89.0 (2026-12-07), its run waits for the owner (RN24)",
       "status": "in progress"
      },
      {
@@ -1018,10 +1018,20 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.88.0",
     "needs": [
-     "The owner's Nexus account fix, then the owner's go (RN23)"
+     "The owner's Nexus account fix, then the owner's go (RN23)",
+     "Main is 0.89.0 with the untested input spike: release 0.88.0 from a release/0.88.0 branch at 0d6c4bd, or after the spike's run"
     ]
    },
    "handTests": [
+    {
+     "name": "Input spike (#57 step 3), REDnode 0.89.0",
+     "steps": 10,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "RN24",
+     "note": "Built 2026-12-07 (79e9af3), not deployed: keys, mouse moves and clicks played into the game by three routes (raw input, the raw input buffer, window messages), with the game in front or not, and the game's own reads counted; 32 unit tests pass. docs/game-tests.md, \"Step 3 spike: test\""
+    },
     {
      "name": "A window on a surface (#67, R67-1), REDnode 0.87.0",
      "steps": 9,
@@ -1593,6 +1603,11 @@ window.EDGE_STATUS = {
      "ref": "RN23",
      "what": "Fix the Nexus account, then say go in REDnode's chat for the 0.88.0 release with Mod Editor for REDnode 0.3.1 (every in-game test for it has passed: Edit in a title bar, test sessions, a window on a surface, world.move on a person)",
      "since": "2026-12-07"
+    },
+    {
+     "ref": "RN24",
+     "what": "Run the Input spike (#57 step 3): 10 steps, mostly looks (does V walk, turn, jump, fire; does the map open; with the game in front and not), REDnode docs/game-tests.md, \"Step 3 spike: test\". Claude deploys REDnode 0.89.0 and the Input spike app first, with your OK and the game closed. Holds up #57's input tool for REDcode's tests",
+     "since": "2026-12-07"
     }
    ],
    "risks": [
@@ -1615,7 +1630,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-07 (#57 step 3's input spike built in 0.89.0, 79e9af3; RN24 for its run), REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
