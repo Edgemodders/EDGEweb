@@ -5907,7 +5907,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.49",
+   "version": "0.0.50",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-08",
@@ -6014,10 +6014,8 @@ window.EDGE_STATUS = {
       "done": "2026-12-08"
      },
      {
-      "what": "The owner's Tests A to D in VS Code: all four passed (A to C on 2026-12-07, D on 2026-12-08). The viewpoint in the editor passed the owner's look on 2026-12-08. Left are spot checks by eye of what was built since: the clip tooltip (S16), copy and paste across scenes",
-      "refs": [
-       "DR2"
-      ]
+      "what": "The owner's Tests A to D in VS Code: all four passed (A to C on 2026-12-07, D on 2026-12-08), and Test A's part 2, what was built since (the viewpoint, copy and paste across scenes, the clip tooltip S16, number boxes, the + on an EDGEbuilder scene), on 2026-12-08 in the F5 window",
+      "done": "2026-12-08"
      },
      {
       "what": "The rounds by script in VS Code of what was built since the last round: the viewpoint (9 steps, 0.0.48) and copy and paste across scenes (9 steps, 0.0.46), both in EDGEweb's nightly of 2026-12-08; the small changes of 0.0.45 and 0.0.47 have not run in VS Code either"
@@ -6328,12 +6326,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "DR1",
-     "what": "Run Tests E to I in the game with the game app (docs/testing.md, The owner's tests), once the frameworks are updated for game 2.51. E is partly run: open are E10, E12 to E14, and E15 and E16 (the viewpoint). F adjust, G pins, H weather, I sound not run",
-     "since": "2026-11-18"
-    },
-    {
-     "ref": "DR2",
-     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). A, B and C passed on 2026-12-07, D on 2026-12-08. Left, by eye in the F5 window, no game needed: S16 the clip tooltip, the viewpoint (0.0.48), copy and paste across scenes (0.0.46); the steps were given in EDGEdirector's session on 2026-12-08",
+     "what": "Run Tests E to I in the game with the game app (docs/testing.md, The owner's tests), once the frameworks are updated for game 2.51. E is partly run: open are E10, E12 to E14, and E15 and E16 (the viewpoint). F adjust, G pins, H weather, I sound not run. The editor halves of H (H1 to H3) and I (I1 to I5) need no game and can be run now in the F5 window",
      "since": "2026-11-18"
     },
     {
