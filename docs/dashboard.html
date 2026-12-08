@@ -280,9 +280,15 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 </div>
 <div id="tip" role="tooltip"></div>
 
-<script src="assets/dashboard/status.js?v=956"></script>
 <script>
+// status.js is loaded with the time in its address, so this page never shows an old copy and no version number is kept (other sessions change the file many times a day).
 (function () {
+  var st = document.createElement("script");
+  st.src = "assets/dashboard/status.js?t=" + Date.now();
+  st.onload = draw;
+  st.onerror = function () { document.getElementById("asof").textContent = "The status file did not load (assets/dashboard/status.js)."; };
+  document.head.appendChild(st);
+function draw() {
   var S = window.EDGE_STATUS;
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
@@ -498,6 +504,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   document.addEventListener("mousemove", function (e) { var el = e.target.closest("[data-tip]"); if (el) show(el, e.clientX, e.clientY); else tip.style.display = "none"; });
   document.addEventListener("focusin", function (e) { var el = e.target.closest("[data-tip]"); if (el) { var r = el.getBoundingClientRect(); show(el, r.left, r.bottom - 12); } });
   document.addEventListener("focusout", function () { tip.style.display = "none"; });
+}
 })();
 </script>
 </body>
