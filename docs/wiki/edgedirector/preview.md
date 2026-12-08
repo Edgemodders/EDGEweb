@@ -4,7 +4,7 @@ nav_title: The 3D preview
 section: EDGEdirector
 order: 5
 description: "EDGEdirector's 3D preview: each actor's body plays the clip under the playhead, with no game running. Moving the view, what the bodies are, placing actors with marks, and what the preview does not show."
-reviewed: 2026-11-21
+reviewed: 2026-12-08
 ---
 
 # The 3D <span class="y">preview</span>
@@ -20,6 +20,7 @@ Above the timeline is a 3D view. Each actor stands there as a plain grey body an
 | [Moving the view](#moving-the-view) | |
 | [The bodies](#the-bodies) | Where they come from, and V |
 | [Marks](#marks) | Where each actor stands and faces |
+| [The viewpoint](#the-viewpoint) | Where V stands and looks when the scene starts |
 | [What the view also shows](#what-the-view-also-shows) | A set's props, pins, the weather |
 | [What it does not show](#what-it-does-not-show) | |
 
@@ -57,16 +58,34 @@ A **mark** is where an actor stands and which way they face. Select an actor's t
 
 New actors are put 0.8 m apart, so they never start inside each other. Type a number, or use the small arrows, and the body moves at once.
 
-In the game, a scene with no place of its own plays in front of V: the scene's middle is 3 m ahead of V, Right and Forward are as V sees them, and a Turn of 180 faces V. That reading has not been checked in the game yet. A scene can also have a fixed place: on a [set](sets.html), or at a spot you choose in the game ([Adjusting and pins](adjust.html)).
+In the game, a scene with no place of its own plays in front of V: the scene's middle is 3 m ahead of V, Right and Forward are as V sees them, and a Turn of 180 faces V. Where V stands and looks can be changed with the [viewpoint](#the-viewpoint). A scene can also have a fixed place: on a [set](sets.html), or at a spot you choose in the game ([Adjusting and pins](adjust.html)).
+
+The first actor you choose for a track gets a Turn of 180, so they face V. Actors in a scene made before EDGEdirector 0.0.48 keep the turn they had.
 
 Marks can also be set in the game, by standing V where the actor should be: see [Adjusting](adjust.html#adjust).
 
 An actor plays in place. An animation that walks forward shows the walk, but the person stays on their mark, in the preview and in the game.
 
+## The viewpoint
+
+The **viewpoint** is where V stands and which way V looks when a scene starts in front of V. In the game the scene is put in the world so that V's place and view match it. An actor whose mark is behind the viewpoint starts behind V, so you can keep an entrance out of sight without pins. It is built in EDGEdirector 0.0.48 with the game app 0.9.0 and has not been tested in the game yet.
+
+Click an empty part of the timeline; the scene's inspector has **Viewpoint**:
+
+| Field or button | Means |
+|---|---|
+| **Right (m)**, **Forward (m)** | Where V stands, from the scene's middle. With nothing set: Right 0, Forward -3, which is 3 m back from the middle |
+| **Turn (°)** | Which way V looks. 0 looks along the scene's Forward |
+| **Look from Viewpoint** | Puts the preview's view at the viewpoint, at eye height. The game's own view is wider |
+| **Viewpoint from View** | Puts the viewpoint where the preview's view is now, looking the way it looks |
+
+In the preview the viewpoint is a pink mark: a ring on the ground, a post, and a small frame that points the way V looks. A scene on a set or at a fixed place has no viewpoint, since V can be anywhere when it plays.
+
 ## What the view also shows
 
 | | |
 |---|---|
+| The viewpoint | A pink mark, when the scene plays in front of V: see [The viewpoint](#the-viewpoint) |
 | A set's props | Grey boxes of each prop's size, when the scene is on a [set](sets.html) |
 | Pins | Thin yellow posts with their names, when the scene has [pins](adjust.html#pins-in-vs-code) and a place in the world |
 | The weather | The line names the weather under the playhead and the view takes a tint: see [Weather](weather.html) |
