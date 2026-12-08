@@ -62,7 +62,7 @@ EDGEdirector has its own icon in the activity bar, the strip of icons at the far
 | **Sets** | The sets in use: each EDGEbuilder scene a scene of yours plays on, with those scenes |
 | **Animations** | The game's animations, with search |
 
-{% include shot.html src="/assets/shots/edgedirector/install-sidebar.png" caption="EDGEdirector's side bar" shows="VS Code with EDGEdirector's icon chosen in the activity bar and its four views open: the Desk with two scenes and a sequence, Sets, Library, and Animations with the Game group opened to a few folders." %}
+{% include shot.html src="/assets/shots/edgedirector/install-sidebar.png" caption="EDGEdirector's side bar" shows="VS Code with EDGEdirector's icon chosen in the activity bar and its five views open: the Desk with two scenes and a sequence, Project, Library, Sets, and Animations with the Game group opened to a few folders." %}
 
 A scene opens in EDGEdirector's own editor when you click it on the Desk. Any file ending in `.edgedir` or `.edgeseq` opens in it too.
 
