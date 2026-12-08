@@ -3942,10 +3942,19 @@ window.EDGE_STATUS = {
     "needs": [
      "The owner's Nexus account fix, then the owner's go",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
+     "The Project view passed: built 2026-12-07, editor only, by script",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
    "handTests": [
+    {
+     "name": "The Project view",
+     "waits": "script",
+     "steps": 11,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-07 (69c1045) to EDGEweb's Project view convention: edgemat.project after the Desk, the open project's meshes, setups, materials and mask sets. Unit tests (npm run test:unit, 5) passed. Editor only, for EDGEweb's script; joins 0.4.0's gate."
+    },
     {
      "name": "Layers on a prop's part (#22)",
      "waits": "owner",
@@ -4199,7 +4208,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-07 (#22's step 4 passed on EDGEweb's rerun of c5c3a3c; step 5's look the owner's, EM11)"
+   "checkedBy": "EDGEmat session, 2026-12-07 (the Project view built, 69c1045; its editor test for EDGEweb's script joins 0.4.0's gate)"
   },
   {
    "name": "EDGEquest",
