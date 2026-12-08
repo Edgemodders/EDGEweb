@@ -5771,39 +5771,57 @@ window.EDGE_STATUS = {
      "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdirector #1 is done: the notes script checks it)"
     ],
     "state": "gated",
+    "gatesBy": "EDGEdirector session, 2026-12-08",
     "gates": [
      {
-      "what": "The owner's Tests A to D in VS Code: A to D passed; left is S16, the clip tooltip",
+      "what": "The scope of the first release is what is built: timeline, cast, preview, transitions, sequences, sets, Play in Game, adjust, pins, weather, audio and the viewpoint, without the camera (D6c) and packing (D7). The owner's word of 2026-12-08",
+      "go": true,
+      "done": "2026-12-08"
+     },
+     {
+      "what": "The owner's Tests A to D in VS Code: all four passed (A to C on 2026-12-07, D on 2026-12-08). Left are spot checks by eye of what was built since: the clip tooltip (S16), the viewpoint in the editor, copy and paste across scenes",
       "refs": [
-       "DR2",
-       "DR5"
+       "DR2"
       ]
      },
      {
-      "what": "The new builds onto the owner's PC, the extension and the game app together",
+      "what": "The rounds by script in VS Code of what was built since the last round: the viewpoint (9 steps, 0.0.48) and copy and paste across scenes (9 steps, 0.0.46), both in EDGEweb's nightly of 2026-12-08; the small changes of 0.0.45 and 0.0.47 have not run in VS Code either"
+     },
+     {
+      "what": "The game's frameworks updated for game 2.51 (the game was updated on 2026-12-08): until then the owner can run nothing in the game"
+     },
+     {
+      "what": "The game app 0.9.0 deployed into the game from the owner's EDGEdeck (the test build is there and on), so that the F5 window's Play in Game reaches it",
       "refs": [
        "DR16"
       ]
      },
      {
-      "what": "The owner's Tests E to I in the game, with the game app",
+      "what": "The owner's Tests E to I in the game: E partly run (open: E10, E12 to E14, and E15 and E16 for the viewpoint); F adjust, G pins, H weather and I sound not run",
       "refs": [
-       "DR1",
-       "DR9",
-       "DR10",
-       "DR11",
-       "DR12",
-       "DR13"
+       "DR1"
       ]
      },
      {
-      "what": "GitHub setup (the social preview, the publish secrets) and a Nexus page",
+      "what": "Pause and Resume in the game (Test E's E8b, a fault: the hold comes late and Resume does not go on in place). Its fix waits on REDnode #68, far down REDnode's order, so the release needs the owner's word: ship it as a known fault, hide Pause, or wait",
+      "go": true
+     },
+     {
+      "what": "GitHub setup (the social preview; whether the publish secrets reach the repo is unchecked) and a Nexus page",
       "refs": [
        "DR3"
-      ]
+      ],
+      "go": true
      },
      {
-      "what": "A Nexus summary block for the release's version in CHANGELOG.md"
+      "what": "At the release, by this session: the README's status line and badge, the changelog's sections for the extension and the game app, and the Nexus summary block (kept current under Unreleased; EDGEdirector #1)"
+     },
+     {
+      "what": "The wiki brought up to the release (most pages say 0.0.42), and its five placeholder pictures, four of them from the game",
+      "refs": [
+       "DR4"
+      ],
+      "after": true
      }
     ]
    },
@@ -6075,12 +6093,12 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "DR1",
-     "what": "Run Tests E to H in the game with the game app (docs/testing.md, The owner's tests)",
+     "what": "Run Tests E to I in the game with the game app (docs/testing.md, The owner's tests), once the frameworks are updated for game 2.51. E is partly run: open are E10, E12 to E14, and E15 and E16 (the viewpoint). F adjust, G pins, H weather, I sound not run",
      "since": "2026-11-18"
     },
     {
      "ref": "DR2",
-     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). A, B and C passed on 2026-12-07, D on 2026-12-08. Left: S16, the clip tooltip (the F5 window has it)",
+     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). A, B and C passed on 2026-12-07, D on 2026-12-08. Left, by eye in the F5 window, no game needed: S16 the clip tooltip, the viewpoint (0.0.48), copy and paste across scenes (0.0.46); the steps were given in EDGEdirector's session on 2026-12-08",
      "since": "2026-11-18"
     },
     {
@@ -6100,7 +6118,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR16",
-     "what": "Say in EDGEdirector's session when the new builds may go onto your PC: EDGEdirector 0.0.41 in VS Code (with the clip tooltip, and the Library and Project views) and the game app 0.8.0 in the game, both at once (a mixed pair does not play; today's 0.0.38 with 0.7.3 work together, so your sitting of Tests A to J is not disturbed). After it, Test E's E12 shows REDnode's Editor request window once",
+     "what": "Deploy the game app 0.9.0 from your EDGEdeck (EDGEdirector app 0.9.0 (test), on; the 0.8.0 test build is off), once the game runs again. The F5 window (0.0.48) plays in the game only with 0.9.0; the installed 0.0.38 in a plain VS Code window then no longer plays. After it, Test E's E12 shows REDnode's Editor request window once",
      "since": "2026-12-07"
     }
    ],
