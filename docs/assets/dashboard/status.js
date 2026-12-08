@@ -4489,7 +4489,7 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.2.0",
     "needs": [
      "Phone calls in quests",
      "Copy Scene from a game scene into a quest"
@@ -4497,19 +4497,60 @@ window.EDGE_STATUS = {
     "state": "building",
     "gates": [
      {
-      "what": "Phone calls in quests"
+      "what": "The owner agrees the plans for phone calls and Copy Scene (docs/design.md, Phone calls and Copy Scene) and answers their questions: a rejected or muted call, how much Copy Scene's first build cleans, the order",
+      "refs": [
+       "EQ15"
+      ],
+      "go": true
      },
      {
-      "what": "Copy Scene from a game scene into a quest"
+      "what": "Phone calls in quests built, and in-game test 11 passed (a call rings after the arrival, V answers, two lines and a choice; then rejected)"
      },
      {
-      "what": "The owner asks for the release run when both are ready",
+      "what": "Copy Scene built, and in-game test 12 passed (a game scene copied into a quest plays from a beat with the game's own voice, on by each exit)"
+     },
+     {
+      "what": "The #7 hand test's last step: hear that ▶ F and ▶ M play the right take on each line (the rest passed by script 2026-12-05)",
+      "refs": [
+       "EQ11"
+      ]
+     },
+     {
+      "what": "In-game test 9: a sound step on a thing in the world (on:)",
+      "refs": [
+       "EQ12"
+      ]
+     },
+     {
+      "what": "EDGEwave releases its .wem step (on its main, not in 0.3.0), so the voiced lines in this release play for modders; or the owner approves a note that they need EDGEwave's next release"
+     },
+     {
+      "what": "In-game test 10: voiced lines with the voice-over map",
+      "refs": [
+       "EQ13"
+      ],
+      "done": "2026-12-05"
+     },
+     {
+      "what": "REDcode #12's steps 2 and 3: a step's raw link opens REDcode at that node",
+      "refs": [
+       "EQ14"
+      ],
+      "done": "2026-12-05"
+     },
+     {
+      "what": "The Project view's hand test (7 steps, by script)",
+      "done": "2026-12-08"
+     },
+     {
+      "what": "The owner asks for the release run when all of the above are met",
       "refs": [
        "EQ3"
       ],
       "go": true
      }
-    ]
+    ],
+    "gatesBy": "EDGEquest session, 2026-12-08 (from docs/design.md's order, if agreed, and 0.1.0's rule that every test passes first; 0.2.0 is the design's name for it)"
    },
    "handTests": [
     {
@@ -4722,12 +4763,17 @@ window.EDGE_STATUS = {
      "what": "Run REDcode #12's hand test steps 2 and 3: a step's raw link on a quest page opens REDcode at that node (EDGEquest #2). Passed 2026-12-05 by script (EDGEweb's session), recorded by REDcode",
      "since": "2026-12-04",
      "done": "2026-12-05"
+    },
+    {
+     "ref": "EQ15",
+     "what": "Agree the plans for phone calls and Copy Scene in EDGEquest's session (docs/design.md, Phone calls and Copy Scene) and answer their three questions: a rejected or muted call (ring again, or go to another beat), how much Copy Scene's first build cleans, and the order (phone calls, Copy Scene, tests 11 and 12, then 0.2.0)",
+     "since": "2026-12-06"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-08 (the Project view passed by script after the step 5 fix; EDGEhack #4 filed)"
+   "checkedBy": "EDGEquest session, 2026-12-08 (release gates for 0.2.0 set; EQ15, agree the phone call and Copy Scene plans, added)"
   },
   {
    "name": "EDGEhack",
