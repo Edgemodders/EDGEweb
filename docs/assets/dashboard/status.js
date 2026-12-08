@@ -5457,7 +5457,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "first release",
     "needs": [
-     "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B passed; C and D not run",
+     "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B and C passed; D not run",
      "The owner's Tests E to I (in the game, with the game app; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
      "Four rounds by script: the clip tooltip (6 steps, 0.0.39), Play in Game through REDnode (14 steps with the stand-in, 0.0.40), the Library and Project views (13 steps, 0.0.41) and the Animations filter (11 steps, 0.0.42)",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
@@ -5631,8 +5631,8 @@ window.EDGE_STATUS = {
     },
     {
      "id": "C",
-     "feature": "The 3D preview, transitions, sequences (S8 to S10)",
-     "status": "not run",
+     "feature": "The 3D preview, transitions, sequences (S8 to S10: passed on 2026-12-07, on 0.0.38; S9's last part once its step was reworded)",
+     "status": "passed",
      "ref": "DR7",
      "since": "2026-11-18"
     },
@@ -5719,7 +5719,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR2",
-     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). Begun on 2026-12-07: A and B passed. Left: C and D, and S16, the clip tooltip, once the new build is installed",
+     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). Begun on 2026-12-07: A, B and C passed. Left: D, and S16, the clip tooltip, once the new build is installed",
      "since": "2026-11-18"
     },
     {
