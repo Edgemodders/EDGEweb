@@ -6326,7 +6326,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "DR1",
-     "what": "Run Tests E to I in the game with the game app (docs/testing.md, The owner's tests), once the frameworks are updated for game 2.51. E is partly run: open are E10, E12 to E14, and E15 and E16 (the viewpoint). F adjust, G pins, H weather, I sound not run. The editor halves of H (H1 to H3) and I (I1 to I5) need no game and can be run now in the F5 window",
+     "what": "Run Tests E to I in the game with the game app (docs/testing.md, The owner's tests), once the frameworks are updated for game 2.51. E is partly run: open are E10, E12 to E14, and E15 and E16 (the viewpoint). F adjust, G pins, H weather, I sound not run. H's editor half (H1 to H3) passed on 2026-12-08. I's editor half (I1 to I5) needs no game and can be run now in the F5 window",
      "since": "2026-11-18"
     },
     {
