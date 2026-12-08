@@ -3957,7 +3957,6 @@ window.EDGE_STATUS = {
     "needs": [
      "The owner's Nexus account fix, then the owner's go",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
-     "The Project view passed: built 2026-12-07, editor only, by script",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ]
    },
@@ -3973,11 +3972,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "The Project view",
-     "waits": "script",
      "steps": 11,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Built 2026-12-07 (69c1045) to EDGEweb's Project view convention: edgemat.project after the Desk, the open project's meshes, setups, materials and mask sets. Unit tests (npm run test:unit, 5) passed. Editor only, for EDGEweb's script; joins 0.4.0's gate."
+     "status": "passed",
+     "ranBy": "EDGEweb session, by script, 2026-12-07",
+     "note": "All 11 steps as expected by script on 69c1045 (REDcode main ea60d2f, REDbridge 0.23.0, a scratch copy of EDGEmat_PropParts): the three states, Meshes 3, Setups 5, Materials 27, Mask sets 1, each kind's click, Reveal and Copy Path, the watcher (26 then 27). Built 2026-12-07 to EDGEweb's Project view convention; unit tests 5 of 5."
     },
     {
      "name": "Layers on a prop's part (#22)",
@@ -4242,7 +4240,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-07 (M5 step 1's calibration shot list as EM12; car paint's clear coat asked as REDcode #46; 7dd8dcd)"
+   "checkedBy": "EDGEmat session, 2026-12-08 (The Project view passed by script on 69c1045, recorded in 9bd7a0e; 0.4.0 waits on EM11 and EM10)"
   },
   {
    "name": "EDGEquest",
