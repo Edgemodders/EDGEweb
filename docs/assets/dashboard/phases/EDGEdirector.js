@@ -64,7 +64,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "Who acts and what they do: the people of the game as actors, the game's animations in a view you can search, and an animation put on an actor's track as a clip. An animation must be made for the actor's skeleton, and one that is not is marked.",
    "built": "Built on 2026-11-16 as EDGEdirector 0.0.4 to 0.0.6; in 0.0.38 today, on main. It reads the game's files through REDbridge 0.14.0 or later. A clip made in REDcode is listed too, from a project and, with REDcode 0.10.18 or later, from the Library.",
    "left": [
-    "The owner's Test B (about 15 minutes, in VS Code, after the first read of the game). Every round by script has passed; the owner's own look at the feature is the other half of the release gate"
+    "Nothing: every round by script passed, and the owner's Test B passed on 2026-12-07. A release still waits on the other phases"
    ],
    "notes": "The first read of the game takes about five and a half minutes, once for each game version. Dragging an animation onto a lane is not built: **Add to Track** (the **+**) is the way.",
    "links": [
@@ -81,7 +81,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "tests": [
     {
      "name": "Test B: Cast and animations",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the editor, with the game's files",
      "ref": "DR6",
@@ -123,12 +123,13 @@ window.EDGE_PHASES["EDGEdirector"] = {
       {
        "n": "S7",
        "do": "In the terminal run `node tools/made-anim-sample.mjs`. Click **Refresh** in the Animations view, click the **+** on `Sample wave`. Then run `node tools/made-anim-sample.mjs --remove`",
-       "expect": "In the **Animations** view, above **Game**, a row named **Library** with `Sample wave`, 2.40 s, under it. This is not the separate **Library** view, which is empty until scenes can be kept in the Library (a later phase); and with a search or a filter on, the Animations view is a flat list with no such row. The clip `sample_wave` lands on the track as a made animation. After the remove and a Refresh the row is gone and the clip stays. The script writes one sample item into your EDGE Library and takes it out again"
+       "expect": "In the **Animations** view, above **Game**, a row named **Library** with `Sample wave`, 2.40 s, under it. This is not the separate **Library** view, which is empty until scenes can be kept in the Library (a later phase); and with a search or a filter on, the Animations view is a flat list with no such row. The clip `sample_wave` lands on the track as a made animation. After the remove and a Refresh the row is gone and the clip stays. The script writes one sample item into your EDGE Library and takes it out again",
+       "done": true
       }
      ],
      "after": "Set Judy's track back to Judy (**Change Actor...**) and save: Test C goes on with this scene.",
-     "report": "For S7: whether `Sample wave` sat under a row named Library in the Animations view, whether its **+** put a clip on the track, and whether the row went after the remove.",
-     "result": "S3 to S6 work, the owner on 2026-12-07, on 0.0.38. S7 is open: the owner saw `Sample wave` in the Animations view, looked for it in the **Library** view, which is not built, and did not see where \"a Library group\" is. The step's words were at fault and are reworded. The full tests it is drawn from (D2 Cast, part 1; D2 Clips, part 2; D2 Made animations, part 3) passed by script.",
+     "report": "Nothing more: it passed.",
+     "result": "Passed with the owner on 2026-12-07, on 0.0.38. S3 to S6 all work. S7: the Library row was hidden at first, because S5 leaves **Only What Fits the Selected Actor** on and a filter makes the view a flat list; with the row found, \"it works\". From it the owner asked for one Library view and a Project view, built as 0.0.41 (the phase LV): there `Sample wave` is in the Library view, not in Animations. The full tests it is drawn from passed by script.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test B"
     }
    ]
@@ -1135,6 +1136,128 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "report": "Each step as expected or not, the line's words, and how long the waits were.",
      "result": "Not run in VS Code. The channel, the calls and the check pass their 8 unit tests, and the stand-in's channel was called by hand on 2026-12-07.",
      "source": "EDGEdirector docs/testing.md, \"Play in Game through REDnode\""
+    }
+   ]
+  },
+  "LV": {
+   "summary": "One Library view and one Project view list what EDGEdirector can use from the EDGE Library and from the open REDcode project: made animations, and EDGEbuilder scenes a scene can play on. The Sets view lists only the sets in use. The Animations view lists the game's animations.",
+   "built": "Agreed with the owner on 2026-12-07, from the owner's points in Test B, and built the same day as EDGEdirector 0.0.41, on main. Not installed on the owner's PC, which has 0.0.38.",
+   "left": [
+    "A round by script in VS Code (13 steps)",
+    "The owner's look at it after the new build is installed (DR16)"
+   ],
+   "waitsOn": [
+    "A Claude session for the round by script",
+    "The owner: the install"
+   ],
+   "notes": "The names settled with it: a scene is the directed half; a set is an EDGEbuilder scene once a scene plays on it; before that it is an EDGEbuilder scene. Nothing is renamed on disk or in EDGEbuilder. The Project view is tried here first; whether the other EDGE tools get one is the owner's to decide. EDGEdirector's own scenes and sequences in these views come with D7.",
+   "links": [
+    {
+     "label": "The plan, and what is built",
+     "url": "https://edgemodders.github.io/EDGEdirector/views.html"
+    },
+    {
+     "label": "The test record",
+     "url": "https://edgemodders.github.io/EDGEdirector/testing.html#the-library-and-project-views"
+    },
+    {
+     "label": "Wiki: Sets",
+     "url": "https://edgemodders.ai/wiki/edgedirector/sets.html"
+    },
+    {
+     "label": "Wiki: Actors and animations",
+     "url": "https://edgemodders.ai/wiki/edgedirector/actors.html"
+    }
+   ],
+   "refs": [
+    "DR16"
+   ],
+   "updated": "2026-12-07",
+   "tests": [
+    {
+     "name": "The Library and Project views",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the editor, with the game's files, a scratch EDGE Library and, for one step, a REDcode project",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "The Library view and the new Project view list what EDGEdirector can use from each, with the same buttons on their rows as before; the Sets view lists only the sets in use; the Animations view lists the game's animations, and a search still finds made ones.",
+     "needs": [
+      "EDGEdirector 0.0.41 built from main, run with F5 or installed in a trial VS Code, with the game's files read",
+      "A scratch EDGE Library with D5a's EDGEbuilder scene `My Alley` (and a copy in a `.bake` folder), the sample of `node tools/made-anim-sample.mjs`, and a folder `Crate.mesh.asset` with an `asset.json` of `{ \"name\": \"Old crate\", \"kind\": \"mesh\" }`",
+      "For step 11: a REDcode project with a made clip and an EDGEbuilder scene in `source/scenes`"
+     ],
+     "before": "No REDcode project open at first.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Open the EDGEdirector side bar",
+       "expect": "Five views in this order: Desk, Project, Library, Sets, Animations"
+      },
+      {
+       "n": "2",
+       "do": "Look at the **Library** view",
+       "expect": "Two rows, open: **Animations** (1) with `Sample wave`, 2.40 s, `woman_base`, its file missing; and **EDGEbuilder scenes** (1) with `My Alley`, \"2 people, 2 props\". The `.bake` copy and `Old crate` are not listed"
+      },
+      {
+       "n": "3",
+       "do": "Click the filter button in the Library view's title, then click it again",
+       "expect": "A third row **Mesh** (1), shut, with `Old crate` in it; its menu has only Reveal in File Explorer. The second click takes the row away"
+      },
+      {
+       "n": "4",
+       "do": "Look at the **Animations** view with no search and no filter",
+       "expect": "Only **Game**. No Library row and no Project row"
+      },
+      {
+       "n": "5",
+       "do": "Open a scene with a woman on an actor track, select the track, and click the **+** on `Sample wave` in the Library view",
+       "expect": "A clip `sample_wave`, 2.4 s long, on the track"
+      },
+      {
+       "n": "6",
+       "do": "In the Animations view turn on **Only What Fits the Selected Actor**",
+       "expect": "`Sample wave` is in the flat list, above the game's animations, with \"Library\" in its row. With a man as the actor it is not. The Library view is unchanged by the filter"
+      },
+      {
+       "n": "7",
+       "do": "Look at the **Sets** view with no scene on a set yet",
+       "expect": "Its text says no scene plays on a set yet and where to find an EDGEbuilder scene, with **New Scene on a Set**"
+      },
+      {
+       "n": "8",
+       "do": "In the Library view click the **+** on `My Alley`, accept the name",
+       "expect": "A scene `My Alley` opens with a track for each of the set's two people. The Sets view now lists `My Alley`, \"2 people, 2 props · Library\", open, with the scene under it. The Library view still lists `My Alley`"
+      },
+      {
+       "n": "9",
+       "do": "Delete that scene from the Desk",
+       "expect": "The Sets view goes back to its text"
+      },
+      {
+       "n": "10",
+       "do": "Look at the **Project** view with no REDcode project open",
+       "expect": "Its text says no REDcode project is open in this window"
+      },
+      {
+       "n": "11",
+       "do": "Open the REDcode project and click the Project view's refresh",
+       "expect": "**Animations** with the clip and **EDGEbuilder scenes** with the scene; the **+** on each works as in the Library view"
+      },
+      {
+       "n": "12",
+       "do": "Right-click a made animation in the Library view",
+       "expect": "Add to Track, Copy Name, Copy Path, Reveal in File Explorer"
+      },
+      {
+       "n": "13",
+       "do": "Run `node tools/made-anim-sample.mjs --remove`, then the Library view's refresh",
+       "expect": "`Sample wave` and the Animations row are gone from the Library view. The clip of step 5 stays on its track"
+      }
+     ],
+     "report": "Each step as expected or not, and whether the Project view followed the project without its refresh button.",
+     "result": "Not run in VS Code. Its 2 unit tests pass; a tree view cannot be looked at in the page harness, so nothing of it has been seen yet.",
+     "source": "EDGEdirector docs/testing.md, \"The Library and Project views\""
     }
    ]
   }

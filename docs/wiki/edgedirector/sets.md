@@ -4,19 +4,19 @@ nav_title: Sets
 section: EDGEdirector
 order: 7
 description: "Playing an EDGEdirector scene on a set, an EDGEbuilder scene with its props and people: the Sets view, a new scene on a set, how the scene follows the set, what shows in the preview, and what happens in the game."
-reviewed: 2026-11-21
+reviewed: 2026-12-07
 ---
 
 # <span class="y">Sets</span>
 
 **EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-A **set** is the stage a scene plays on. It is a scene made in [EDGEbuilder](../edgebuilder/): props, lights and people placed in the world. The two tools both say "scene" and mean two halves of one thing:
+A **set** is what a scene plays on, as a film's set is the place a scene is shot. It is a scene made in [EDGEbuilder](../edgebuilder/): props, lights and people placed in the world. The two tools both say "scene" and mean two halves of one thing:
 
 | | EDGEbuilder's scene | EDGEdirector's scene |
 |---|---|---|
-| Is | The stage: what is there, and where | The direction: what the people do, and when |
-| In EDGEdirector it is called | A **set** | A **scene** |
+| Is | The place: what is there, and where | The direction: what the people do, and when |
+| In EDGEdirector it is called | An **EDGEbuilder scene**, and a **set** once a scene of yours plays on it | A **scene** |
 
 One set can have many scenes: the same alley, directed three ways.
 
@@ -32,18 +32,22 @@ One set can have many scenes: the same alley, directed three ways.
 
 ## Where sets are found
 
-The **Sets** view lists EDGEbuilder scenes (files ending in `.scene.json`) from two places:
+EDGEbuilder scenes (files ending in `.scene.json`) are listed in two views, each under a row named **EDGEbuilder scenes**:
 
-| Place | |
+| View | Lists |
 |---|---|
-| Your EDGE Library | Any folder of it. Save a scene to the Library in EDGEbuilder |
-| The open REDcode project | Its `source/scenes` folder |
+| **Library** | The ones in your EDGE Library, in any folder of it. Save a scene to the Library in EDGEbuilder |
+| **Project** | The ones in the open REDcode project's `source/scenes` folder |
 
-Each row shows the set's name and how many people and props it has, and under it the Desk's scenes that play on that set. Scenes EDGEbuilder keeps only for itself ("This PC") are not listed: save them to the Library or the project first. **Refresh Sets** looks again.
+Each row shows the scene's name and how many people and props it has. Scenes EDGEbuilder keeps only for itself ("This PC") are not listed: save them to the Library or the project first. Each view's refresh button looks again.
+
+The **Sets** view lists the sets in use: each EDGEbuilder scene that one of the Desk's scenes plays on, with those scenes under it. It is empty until you make a scene on a set.
+
+(New in 0.0.41, 2026-12-07, and not run in VS Code yet. Before it the Sets view listed every EDGEbuilder scene, used or not.)
 
 ## A new scene on a set
 
-Click the **+** on a set (**New Scene on This Set**). EDGEdirector makes a scene on the Desk and opens it, with one actor track for each person of the set, already standing where the set has them. The tracks are empty: a person with no clips stands idle.
+Click the **+** on an EDGEbuilder scene in the Library or Project view, or on a set in the Sets view (**New Scene on This Set**). EDGEdirector makes a scene on the Desk and opens it, with one actor track for each person of the set, already standing where the set has them. The tracks are empty: a person with no clips stands idle.
 
 A scene that has no set can be given one later, and a set can be taken off: **Choose Set...** and **Remove Set** are in the inspector's **Set** section. Tracks you added yourself stay.
 

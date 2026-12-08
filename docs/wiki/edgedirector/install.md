@@ -52,13 +52,14 @@ After a `git pull`, run `npm run build` again and restart the second window.
 
 ## Where it shows
 
-EDGEdirector has its own icon in the activity bar, the strip of icons at the far left: a clapperboard. It opens four views.
+EDGEdirector has its own icon in the activity bar, the strip of icons at the far left: a clapperboard. It opens five views (the picture below shows the four of before 0.0.41).
 
 | View | Shows |
 |---|---|
 | **Desk** | The scenes and sequences you are working on. **New Scene** is here |
-| **Sets** | EDGEbuilder scenes found in your EDGE Library and the open REDcode project: the stages a scene can play on |
-| **Library** | Empty for now: scenes kept for good come in a later version |
+| **Project** | What the open REDcode project has for EDGEdirector: made animations and EDGEbuilder scenes |
+| **Library** | What your EDGE Library has for EDGEdirector: made animations and EDGEbuilder scenes. A button shows everything else in the Library too |
+| **Sets** | The sets in use: each EDGEbuilder scene a scene of yours plays on, with those scenes |
 | **Animations** | The game's animations, with search |
 
 {% include shot.html src="/assets/shots/edgedirector/install-sidebar.png" caption="EDGEdirector's side bar" shows="VS Code with EDGEdirector's icon chosen in the activity bar and its four views open: the Desk with two scenes and a sequence, Sets, Library, and Animations with the Game group opened to a few folders." %}

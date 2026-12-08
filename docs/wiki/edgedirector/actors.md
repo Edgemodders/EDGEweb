@@ -4,7 +4,7 @@ nav_title: Actors and animations
 section: EDGEdirector
 order: 4
 description: "Choosing who acts on a track from the game's characters or V, the Animations view with its search and filters, putting an animation on a track, why an animation must fit the actor's rig, and animations made in REDcode."
-reviewed: 2026-12-03
+reviewed: 2026-12-07
 ---
 
 # Actors and <span class="y">animations</span>
@@ -44,13 +44,16 @@ V in a scene:
 
 ## Animations
 
-The **Animations** view lists what EDGEdirector read from your game.
+The **Animations** view lists what EDGEdirector read from your game: under **Game**, the game's animation files, about 14,000, by folder. Open a file to see the animations in it, each with its length.
 
-| Group | Holds |
+Animations you made yourself are kept elsewhere and listed in their own views, each under a row named **Animations**:
+
+| View | Holds |
 |---|---|
-| **Game** | The game's animation files, about 14,000, by folder. Open a file to see the animations in it, each with its length |
 | **Project** | Animations made in REDcode in the open REDcode project |
 | **Library** | Made animations kept in your EDGE Library |
+
+A search, and **Only What Fits the Selected Actor**, in the Animations view still list made animations too, each marked Library or Project, so one search finds every animation that can go on the track. (These two views are new in 0.0.41, 2026-12-07, and have not run in VS Code yet; before it the made animations were rows inside the Animations view.)
 
 {% include shot.html src="/assets/shots/edgedirector/animations-view.png" caption="The Animations view" shows="The Animations view with a search typed: a list of the game's animations that match, each with its length and its file. A + shows at the right of a row when the mouse is over it." %}
 
@@ -83,6 +86,6 @@ Turning on **Only What Fits the Selected Actor** keeps unfit animations out of s
 
 ## Made animations {#animations-made-in-edgefab}
 
-[REDcode](../redcode/) is the EDGE tool that makes and edits single animations, from a file or from words. A clip it stores in the open project shows here under **Project**, and goes onto a lane with **+** like the game's; one kept in your EDGE Library (REDcode's **Add to Library** on the clip) shows under **Library**, with no project open.
+[REDcode](../redcode/) is the EDGE tool that makes and edits single animations, from a file or from words. A clip it stores in the open project shows in the **Project** view, and goes onto a lane with **+** like the game's; one kept in your EDGE Library (REDcode's **Add to Library** on the clip) shows in the **Library** view, with no project open.
 
 Two limits for now. **A Library clip needs REDcode 0.10.18 or later**: an older REDcode stores it in another shape than EDGEdirector reads, and the clip does not show here; keep the project open to use it, or add it to the Library again with the newer REDcode. A clip in a project was read and put on a track in a test by script on 2026-11-27, and a Library clip was listed with no project open, went onto a track and played in the preview in a test by script on 2026-12-03 with REDcode 0.10.18. And **a made animation does not play in the game from EDGEdirector yet**: EDGEdirector leaves such a clip out of the game and says so, and the clip before it goes on.

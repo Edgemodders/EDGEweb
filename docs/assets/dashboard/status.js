@@ -5340,7 +5340,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.40",
+   "version": "0.0.41",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-07",
@@ -5408,6 +5408,11 @@ window.EDGE_STATUS = {
       "status": "built, tests pending"
      },
      {
+      "id": "LV",
+      "title": "The Library and Project views: one view of each lists what EDGEdirector uses from the EDGE Library and the open project (made animations, EDGEbuilder scenes); the Sets view lists the sets in use (agreed with the owner 2026-12-07 from Test B; built the same day as 0.0.41; not run in VS Code)",
+      "status": "built, tests pending"
+     },
+     {
       "id": "D7",
       "title": "Pack, Library, baked",
       "status": "planned"
@@ -5427,9 +5432,9 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "first release",
     "needs": [
-     "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B: S3 to S6 pass, S7 open; C and D not run",
+     "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B passed; C and D not run",
      "The owner's Tests E to I (in the game, with the game app; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
-     "Two rounds by script: the clip tooltip (6 steps, 0.0.39) and Play in Game through REDnode (14 steps with the stand-in, 0.0.40)",
+     "Three rounds by script: the clip tooltip (6 steps, 0.0.39), Play in Game through REDnode (14 steps with the stand-in, 0.0.40) and the Library and Project views (13 steps, 0.0.41)",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
      "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdirector #1 is done: the notes script checks it)"
@@ -5568,6 +5573,13 @@ window.EDGE_STATUS = {
      "status": "not run",
      "note": "New in 0.0.40 with the game app 0.8.0 (2026-12-07). In VS Code with the stand-in started as --channel, which also stands in for REDnode's editor channel; the VS Code window and the stand-in need the same scratch LOCALAPPDATA. It replaces steps 3 to 13 of D5d. The stand-in's channel was called by hand; 8 unit tests. In the game it is the owner's, Test E's E12 and E14 with the new builds. docs/testing.md, Play in Game through REDnode",
      "waits": "script"
+    },
+    {
+     "name": "The Library and Project views",
+     "steps": 13,
+     "status": "not run",
+     "note": "New in 0.0.41 (2026-12-07), from the owner's points in Test B. In VS Code with the game's files, a scratch EDGE Library (D5a's EDGEbuilder scene, the made animation sample, one item of another kind) and, for step 11, a REDcode project with a made clip. It moves where D2 part 3's steps 2, 5, 6 and D5a's steps 1, 2 look. Only its 2 unit tests have run: tree views cannot be seen in the page harness. docs/testing.md, The Library and Project views",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [
@@ -5580,8 +5592,8 @@ window.EDGE_STATUS = {
     },
     {
      "id": "B",
-     "feature": "Actors and animations (S3 to S6 pass on 2026-12-07, on 0.0.38; S7, a made animation, is open: its words did not say that the Library group is a row in the Animations view, and are reworded)",
-     "status": "partly run",
+     "feature": "Actors and animations (S3 to S7: passed on 2026-12-07, on 0.0.38; S7 once its wording was cleared up)",
+     "status": "passed",
      "ref": "DR6",
      "since": "2026-11-18"
     },
@@ -5675,7 +5687,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR2",
-     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). Begun on 2026-12-07: A passed, B's S3 to S6 pass. Left: S7 (the Library group is a row named Library in the Animations view, above Game), C and D, and S16, the clip tooltip, once 0.0.40 is installed",
+     "what": "Run Tests A to D in VS Code (docs/testing.md, The owner's tests). Begun on 2026-12-07: A and B passed. Left: C and D, and S16, the clip tooltip, once the new build is installed",
      "since": "2026-11-18"
     },
     {
@@ -5695,7 +5707,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR16",
-     "what": "Say in EDGEdirector's session when the new builds may go onto your PC: EDGEdirector 0.0.40 in VS Code and the game app 0.8.0 in the game, both at once (a mixed pair does not play; today's 0.0.38 with 0.7.3 work together, so your sitting of Tests A to J is not disturbed). After it, Test E's E12 shows REDnode's Editor request window once",
+     "what": "Say in EDGEdirector's session when the new builds may go onto your PC: EDGEdirector 0.0.41 in VS Code (with the clip tooltip, and the Library and Project views) and the game app 0.8.0 in the game, both at once (a mixed pair does not play; today's 0.0.38 with 0.7.3 work together, so your sitting of Tests A to J is not disturbed). After it, Test E's E12 shows REDnode's Editor request window once",
      "since": "2026-12-07"
     }
    ],
@@ -5709,7 +5721,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-07 (the owner began Tests A to J: A passed, B partly; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-07 (the owner began Tests A to J: A and B passed; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
   },
   {
    "name": "EDGEmobile",

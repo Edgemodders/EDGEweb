@@ -11,7 +11,7 @@ reviewed: 2026-12-07
 
 **EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-A reference for EDGEdirector 0.0.40 and the game app 0.8.0.
+A reference for EDGEdirector 0.0.41 and the game app 0.8.0.
 
 | On this page | |
 |---|---|
@@ -37,9 +37,10 @@ In VS Code's settings, search for `edgedir`. All three can stay empty when REDco
 | View | Shows |
 |---|---|
 | **Desk** | Your scenes and sequences; scenes opened from elsewhere under Recent |
-| **Sets** | EDGEbuilder scenes in the EDGE Library and the open REDcode project |
-| **Library** | Empty in this version |
-| **Animations** | The game's animations, and ones made in REDcode |
+| **Project** | The open REDcode project's made animations and EDGEbuilder scenes |
+| **Library** | The EDGE Library's made animations and EDGEbuilder scenes; with its filter button, everything else in the Library too |
+| **Sets** | The sets in use: each EDGEbuilder scene a scene plays on, with those scenes |
+| **Animations** | The game's animations; a search also finds ones made in REDcode |
 
 ## Commands
 
@@ -59,7 +60,9 @@ From the command palette (`Ctrl+Shift+P`, type `EDGEdirector`), or from the view
 | **Only the Selected Actor's Own Files** | Shows only the animation files that character carries |
 | **Copy Animation Name**, **Copy Path** | On an animation or a file |
 | **Refresh** | Looks again for made animations |
-| **New Scene on This Set**, **Refresh Sets**, **Reveal in File Explorer** | In the Sets view |
+| **New Scene on This Set**, **Reveal in File Explorer** | On an EDGEbuilder scene in the Library, Project and Sets views. **Refresh Sets** is in the Sets view |
+| **Refresh the Library View**, **Refresh the Project View** | Looks again |
+| **Show Everything in the Library**, **Show Only What EDGEdirector Uses** | The Library view's filter button |
 | **Show Log** | EDGEdirector's log, for when something fails |
 | **Copy the Development Game App into the Game** | For people working on EDGEdirector itself: copies a built game app into the game folder. Players install its zip instead |
 

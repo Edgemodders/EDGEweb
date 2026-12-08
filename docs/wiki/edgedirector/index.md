@@ -72,7 +72,7 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 | **Mark** | Where an actor stands in the scene and which way they face: metres right and forward of the scene's middle, and a turn in degrees |
 | **Transition** | A short block over the join between two clips that blends one into the other |
 | **Sequence** | A run of clips with their transitions, stored by itself and reused |
-| **Set** | The stage a scene plays on: an EDGEbuilder scene, with its props and people |
+| **Set** | What a scene plays on, as on a film: an EDGEbuilder scene, with its props and people, once a scene of yours plays on it |
 | **Pin** | A named place in the world, dropped where V stands. [REDnode](../rednode/)'s world pins |
 | **The Desk** | Where EDGEdirector keeps the scenes you are working on, on this PC |
 | **The game app** | EDGEdirector's app in the game: a REDnode app, which REDnode's Mod Manager lists as EDGEdirector. It plays and adjusts scenes there |
@@ -88,12 +88,13 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.40 with the game app 0.8.0, not released (2026-12-07).** The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.41 with the game app 0.8.0, not released (2026-12-07).** The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
 | The scene editor, the Desk | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed. A clip's tooltip (new in 0.0.39): seen in a browser, not yet run in VS Code |
-| Actors, the animation search, animations as clips | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: the game's animations, the actor picker, animations on a track and the rig rule work; a made animation in the Library is still to finish |
+| Actors, the animation search, animations as clips | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: the game's animations, the actor picker, animations on a track, the rig rule and a made animation from the Library work: passed |
+| The Library and Project views (new in 0.0.41) | Yes | Its unit tests pass. **Not yet run in VS Code** |
 | The 3D preview, marks | Yes | In VS Code, by script: every step passed |
 | Transitions and sequences | Yes | In VS Code, by script: every step passed |
 | Sets | Yes | In VS Code, by script: every step passed, with a hand-written set file. Not yet with a scene EDGEbuilder itself saved |
