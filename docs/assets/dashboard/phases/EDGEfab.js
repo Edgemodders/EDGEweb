@@ -136,14 +136,15 @@ window.EDGE_PHASES["EDGEfab"] = {
   },
   "FM": {
    "summary": "Looks and weathering: pick a part of a game mesh or of a Desk prop, give it a game material, and weather it (rust, dirt, cracks) as a new look, the original kept, watched on a copy in the running game.",
-   "built": "Started 2026-12-06 at the owner's go, in five stages: FMa weathering on a part, FMb decals, FMc weathering in the Library, FMd a game prop in EDGEfab, FMe the game as the viewport. Three of its four checks ran offline the same day (a game prop's decals are submeshes of its own mesh; EDGEfab's own mask goes into the game's .mlmask and back; REDcode's 3D view draws layered materials through EDGEmat). FMa's EDGEfab side is on main, not released: Weather a Part and Remove Weathering on the Desk, fab_weather, six kinds of rust, grime, dust and worn edges placed from the part's shape, a preview look in 3D. Test build `dist\\edgefab-0.2.1-f11e5c7.vsix`.",
+   "built": "Started 2026-12-06 at the owner's go, in five stages: FMa weathering on a part, FMb decals, FMc weathering in the Library, FMd a game prop in EDGEfab, FMe the game as the viewport. Three of its four checks ran offline the same day (a game prop's decals are submeshes of its own mesh; EDGEfab's own mask goes into the game's .mlmask and back; REDcode's 3D view draws layered materials through EDGEmat). FMa is on main, not released: Weather a Part and Remove Weathering on the Desk, fab_weather, six kinds of rust, grime, dust and worn edges placed from the part's shape, a preview look in 3D; Add to Project and Add to Library carry each look through EDGEmat's layerPart (#22, built) as a new appearance with its own entity. FMb built 2026-12-08: Put a Decal On on the Desk and fab_decal, the game's 99 mesh decals on a part in a look, carried into the project as submeshes of the first level of detail (no EDGEmat needed). Test build `dist\\edgefab-0.2.1-eb931a1.vsix`.",
    "left": [
-    "FMa's six VS Code steps (by script).",
-    "FMa in the game: the layered material is EDGEmat's (EDGEmat #22). Then Add to Project carries a look, and its test runs in the game.",
-    "FMb to FMe."
+    "FMa: step 3's Look and step 5 (Add to Library) of its VS Code test; then the game (the owner, EF8).",
+    "FMb: its five VS Code steps (by script), then the game: no flicker, drawn without vertex colors.",
+    "FMb with world decals and the modder's pictures (a mesh decal material from EDGEmat, #23).",
+    "FMc to FMe."
    ],
-   "waitsOn": ["EDGEmat #22 for FMa's game material"],
-   "notes": "A look is a preview until EDGEmat #22 ships: the part's own colors tinted where each kind goes. The game's look comes from the surfaces (rust_thick, grime_film, dust_light, steel_old_scraped).",
+   "waitsOn": ["EDGEmat 0.4 on npm for looks through the MCP server", "EDGEmat #23 for world decals and pictures"],
+   "notes": "A Desk look's preview tints the part's own colors where each kind goes, and shows decals uncolored; the game's look comes from the surfaces (rust_thick, grime_film, dust_light, steel_old_scraped) and the decals' own materials.",
    "links": [
     { "label": "Plan: FM in stages", "url": "https://edgemodders.github.io/EDGEfab/plan.html#fm-in-stages-started-2026-12-06" },
     { "label": "Tests: FMa", "url": "https://edgemodders.github.io/EDGEfab/testing.html#fma-weathering-on-a-part" },
