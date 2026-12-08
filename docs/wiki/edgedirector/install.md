@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEdirector
 order: 1
 description: "What EDGEdirector needs, how to build and run it from its source while it is not released, where it shows in VS Code, the first read of the game, and how to put the game app into the game."
-reviewed: 2026-12-04
+reviewed: 2026-12-07
 ---
 
 # Install and set up <span class="y">EDGEdirector</span>
@@ -37,7 +37,7 @@ For playing in the game, also:
 
 | You need | Notes |
 |---|---|
-| [REDnode](../rednode/) 0.67.2 or later, in the game | With RED4ext, which REDnode needs. Earlier REDnode versions lack the weather calls, and the game app will not load on them |
+| [REDnode](../rednode/) 0.70.0 or later, in the game | With RED4ext, which REDnode needs. Earlier REDnode versions cannot pass **Play in Game** from VS Code to the game app, and the game app will not load on them |
 | Codeware 1.14 or later | REDnode needs it to spawn people |
 | REDbridge for REDnode | REDnode's Mod Manager has **Get REDbridge**. One install serves REDnode and REDcode |
 | The game app | [Below](#edgedirector-in-the-game) |

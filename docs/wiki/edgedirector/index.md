@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdirector
 order: 0
 description: "EDGEdirector, a director's tool for Cyberpunk 2077: lay out what the game's people do over time on a timeline in VS Code, watch it in 3D, and play and adjust it in the running game with its app there. What it is, what it can do, and where it stands."
-reviewed: 2026-12-04
+reviewed: 2026-12-07
 ---
 
 # EDGE<span class="y">director</span>
@@ -88,16 +88,16 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.38 with the game app 0.7.3, not released (2026-12-04).** The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.40 with the game app 0.8.0, not released (2026-12-07).** The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
-| The scene editor, the Desk | Yes | In VS Code, by script: every step passed |
-| Actors, the animation search, animations as clips | Yes | In VS Code, by script: every step passed |
+| The scene editor, the Desk | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed. A clip's tooltip (new in 0.0.39): seen in a browser, not yet run in VS Code |
+| Actors, the animation search, animations as clips | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: the game's animations, the actor picker, animations on a track and the rig rule work; a made animation in the Library is still to finish |
 | The 3D preview, marks | Yes | In VS Code, by script: every step passed |
 | Transitions and sequences | Yes | In VS Code, by script: every step passed |
 | Sets | Yes | In VS Code, by script: every step passed, with a hand-written set file. Not yet with a scene EDGEbuilder itself saved |
-| Play in Game from VS Code | Yes | In VS Code against a stand-in for the game: passed. **Not in the game** |
+| Play in Game from VS Code | Yes | Since 0.0.40 it reaches the game through REDnode, with your Allow in the game: its unit tests pass; **not yet run in VS Code or in the game**. The way before it (a folder of files) passed in VS Code against a stand-in for the game |
 | The game app's window: opening and playing a scene | Yes | By script against a stand-in for the game: 12 of 13 steps passed, and the one miss (a scene played from VS Code was not marked In the game) was fixed in 0.6.1 and passed when run again. **In the game, 2026-11-20:** it started, listed the Desk, and played two people through, on time and on the right sides. Pause, the playhead, Loop and the rest are not run there yet |
 | The game app: adjust, pins | Yes | By script against a stand-in for the game, with VS Code open beside it: every step passed. Pins in the scene editor: every step passed. **Not in the game** |
 | Weather | Yes | In VS Code and against a stand-in, by script: 8 of 11 steps passed, and the three misses (a weather clip's inspector had no In the game lines) were fixed in 0.0.30 and passed when run again. **Not in the game** |

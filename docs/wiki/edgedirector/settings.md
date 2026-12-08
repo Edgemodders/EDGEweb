@@ -4,14 +4,14 @@ nav_title: Settings, commands and keys
 section: EDGEdirector
 order: 12
 description: "Every setting, view, command and key of EDGEdirector in VS Code, the buttons of the game app's window, and where EDGEdirector keeps its files on your PC."
-reviewed: 2026-11-27
+reviewed: 2026-12-07
 ---
 
 # Settings, commands and <span class="y">keys</span>
 
 **EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-A reference for EDGEdirector 0.0.38 and the game app 0.7.3.
+A reference for EDGEdirector 0.0.40 and the game app 0.8.0.
 
 | On this page | |
 |---|---|
@@ -108,7 +108,7 @@ It asks for two of REDnode's permissions, **bridge** and **archives**, to write 
 | A scene's own pins | `<scene>.pins.json`, beside the scene's file on the Desk |
 | A scene's sound files | A folder named `audio`, beside the scene's file. On the Desk it is inside the scene's own folder |
 | What was read from the game, and bodies and animations for the preview | `%LOCALAPPDATA%\EDGEdirector\cache`. Safe to delete: EDGEdirector reads it again |
-| The folder EDGEdirector and the game app talk through | `%LOCALAPPDATA%\EDGEdirector\play` |
+| The folder EDGEdirector and the game app share (where sets are, unsaved scenes, the last play's record; Play in Game itself goes through REDnode) | `%LOCALAPPDATA%\EDGEdirector\play` |
 | The game app, in the game | `red4ext\plugins\REDnode\apps\edgedirector` |
 | Your own pin sets from REDnode's Pins window | `%APPDATA%\@rednode\overlay\pins`. EDGEdirector reads them and never changes them |
 

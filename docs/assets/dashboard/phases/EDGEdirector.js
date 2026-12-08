@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEdirector"] = {
- "checkedBy": "EDGEdirector session, 2026-12-04, from docs/testing.md, \"The owner's tests\"",
+ "checkedBy": "EDGEdirector session, 2026-12-07, from docs/testing.md, \"The owner's tests\"",
  "phases": {
   "D1": {
    "summary": "The scene editor: a timeline with tracks and clips, like a video editor's. Scenes are kept on the Desk, EDGEdirector's own list of your work.",
@@ -19,11 +19,11 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/editor.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test A: The editor",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the editor",
      "ref": "DR5",
@@ -38,17 +38,24 @@ window.EDGE_PHASES["EDGEdirector"] = {
       {
        "n": "S1",
        "do": "In the Desk, **New Scene**, name it `Spot`. **Add Track**: Actor, then Audio. Add two clips to the Actor lane. Drag one, drag an edge, put the playhead in one and press **S**. Press Ctrl+Z three times",
-       "expect": "Clips move, snap and never overlap. The edge trims by frames. S cuts the clip in two. Each Ctrl+Z takes one change back"
+       "expect": "Clips move, snap and never overlap. The edge trims by frames. S cuts the clip in two. Each Ctrl+Z takes one change back",
+       "done": true
       },
       {
        "n": "S2",
        "do": "Press Space, then Space again. Ctrl+S, close the tab, click `Spot` in the Desk",
-       "expect": "The playhead runs in real time and stops. The scene opens as it was left"
+       "expect": "The playhead runs in real time and stops. The scene opens as it was left",
+       "done": true
+      },
+      {
+       "n": "S16",
+       "do": "New in EDGEdirector 0.0.39, which is not installed on your PC yet (it has 0.0.38): rest the pointer on a clip for half a second. Then on a clip too narrow to show its name, and on a transition",
+       "expect": "A small box by the pointer: what the clip is, when it plays, and where it is from. A narrow clip's box also has its name. It goes when the pointer leaves or presses"
       }
      ],
      "after": "Keep the scene `Spot`: Test B goes on with it.",
-     "report": "Pass or not for S1 and S2, and anything that felt wrong in the hand.",
-     "result": "Not run by the owner. The full test it is drawn from, D1 Timeline (23 steps), passed by script.",
+     "report": "Pass or not for S16, and whether the tooltip says the right things at the right size.",
+     "result": "S1 and S2 passed with the owner on 2026-12-07, on 0.0.38 (\"Everything passed\"). S16, a clip's tooltip, was asked for by the owner in that sitting and is built in 0.0.39: not run. The full test S1 and S2 are drawn from, D1 Timeline (23 steps), passed by script.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test A"
     }
    ]
@@ -70,11 +77,11 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/actors.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test B: Cast and animations",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the editor, with the game's files",
      "ref": "DR6",
@@ -92,32 +99,36 @@ window.EDGE_PHASES["EDGEdirector"] = {
       {
        "n": "S3",
        "do": "Open the **Animations** view, **Read the Game**. When the status bar's count is done, open **Game** down to an animation file and open it. Search `sit chair`",
-       "expect": "About 14,000 files in folders. A file opens to its animations with their lengths. The search lists animations with both words"
+       "expect": "About 14,000 files in folders. A file opens to its animations with their lengths. The search lists animations with both words",
+       "done": true
       },
       {
        "n": "S4",
        "do": "Click the Actor lane's head, **Choose Actor...**, type `judy`, pick Judy Álvarez and an appearance. On a second Actor track choose **V (the player), feminine body**",
-       "expect": "The track takes the actor's name and the inspector shows Record, Appearance and Rig (`woman_base`). V needs no appearance. V is not offered on the other track"
+       "expect": "The track takes the actor's name and the inspector shows Record, Appearance and Rig (`woman_base`). V needs no appearance. V is not offered on the other track",
+       "done": true
       },
       {
        "n": "S5",
        "do": "Select Judy's track, turn on **Only What Fits the Selected Actor**, click the **+** on an animation. On the clip set Speed to 2, then Loops to 3. Add a second clip right after it, then set the first one's Loops to 9",
-       "expect": "The clip lands at the playhead, as long as the animation, and is selected. It gets half as long, then three times that, with marks where it starts again. Loops 9 is refused with a message and the box goes back to 3"
+       "expect": "The clip lands at the playhead, as long as the animation, and is selected. It gets half as long, then three times that, with marks where it starts again. Loops 9 is refused with a message and the box goes back to 3",
+       "done": true
       },
       {
        "n": "S6",
        "do": "**Change Actor...** on Judy's track to a man. Then save, close and reopen the scene",
-       "expect": "Every clip is hatched red and the inspector says Unfit and why. Nothing is removed. Reopened, it is the same"
+       "expect": "Every clip is hatched red and the inspector says Unfit and why. Nothing is removed. Reopened, it is the same",
+       "done": true
       },
       {
        "n": "S7",
        "do": "In the terminal run `node tools/made-anim-sample.mjs`. Click **Refresh** in the Animations view, click the **+** on `Sample wave`. Then run `node tools/made-anim-sample.mjs --remove`",
-       "expect": "A **Library** group with `Sample wave`, 2.40 s. The clip `sample_wave` lands on the track as a made animation. After the remove and a Refresh the group is gone and the clip stays. The script writes one sample item into your EDGE Library and takes it out again"
+       "expect": "In the **Animations** view, above **Game**, a row named **Library** with `Sample wave`, 2.40 s, under it. This is not the separate **Library** view, which is empty until scenes can be kept in the Library (a later phase); and with a search or a filter on, the Animations view is a flat list with no such row. The clip `sample_wave` lands on the track as a made animation. After the remove and a Refresh the row is gone and the clip stays. The script writes one sample item into your EDGE Library and takes it out again"
       }
      ],
      "after": "Set Judy's track back to Judy (**Change Actor...**) and save: Test C goes on with this scene.",
-     "report": "Pass or not for S3 to S7, and how long the first read took.",
-     "result": "Not run by the owner. The full tests it is drawn from (D2 Cast, part 1; D2 Clips, part 2; D2 Made animations, part 3) passed by script.",
+     "report": "For S7: whether `Sample wave` sat under a row named Library in the Animations view, whether its **+** put a clip on the track, and whether the row went after the remove.",
+     "result": "S3 to S6 work, the owner on 2026-12-07, on 0.0.38. S7 is open: the owner saw `Sample wave` in the Animations view, looked for it in the **Library** view, which is not built, and did not see where \"a Library group\" is. The step's words were at fault and are reworded. The full tests it is drawn from (D2 Cast, part 1; D2 Clips, part 2; D2 Made animations, part 3) passed by script.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test B"
     }
    ]
@@ -139,7 +150,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/preview.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test C: Preview, transitions and sequences (S8, the 3D preview)",
@@ -189,7 +200,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/transitions.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test C: Preview, transitions and sequences (S9 and S10, transitions and sequences)",
@@ -227,7 +238,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
   },
   "D5": {
    "summary": "Playing a scene in the running game: spawned people stand in front of V, or on a set built in EDGEbuilder, and act the scene in time. The editor also says where the game will not match the preview.",
-   "built": "All four parts built by 2026-11-17 (sets, the cue sheet, the player, Play in Game); in 0.0.38 with the game app 0.7.3 today, on main. A scene played in the game for the first time on 2026-11-20. The player of this phase became the game app (DR1).",
+   "built": "All four parts built by 2026-11-17 (sets, the cue sheet, the player, Play in Game); in 0.0.38 with the game app 0.7.3 on your PC. A scene played in the game for the first time on 2026-11-20. The player of this phase became the game app (DR1). On main since 2026-12-07 (0.0.40 with the game app 0.8.0, not installed on your PC): Play in Game reaches the game through REDnode, with your Allow in the game, in place of a folder of files; not run in VS Code or in the game.",
    "left": [
     "The owner's Test D, spots S11 and S12 (about 6 minutes, in VS Code). Every round by script has passed; the owner's own look at the feature is the other half of the release gate",
     "The owner's Test E in the game (about 30 minutes): E1, E2, E3 and E5 pass; E4 and E6 to E14 are open"
@@ -252,7 +263,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/sets.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test D: Sets and what the game will not match (S11 and S12)",
@@ -426,7 +437,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.github.io/EDGEdirector/game-app.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test E: EDGEdirector in the game: play",
@@ -564,7 +575,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/adjust.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test F: EDGEdirector in the game: adjust",
@@ -667,7 +678,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/adjust.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test G: EDGEdirector in the game: pins",
@@ -784,7 +795,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.github.io/EDGEdirector/d6-audio-camera-weather.html"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "tests": [
     {
      "name": "Test J: The camera spike",
@@ -999,6 +1010,131 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "report": "What you heard at each step, by its number.",
      "result": "Not run by the owner. The test in VS Code with a stand-in for the game, D6b Audio (14 steps), passed by script with nobody listening.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test I"
+    }
+   ]
+  },
+  "PG": {
+   "summary": "Play in Game in VS Code reaches the game app through REDnode's own call for tools, in place of a folder of files. The first time, REDnode asks in the game whether the tool EDGEdirector may call the mod EDGEdirector. When a scene cannot play, VS Code says why at once.",
+   "built": "Plan agreed by the owner on 2026-12-07 (four questions, all as recommended) and built the same day as EDGEdirector 0.0.40 with the game app 0.8.0, on main. Not installed on the owner's PC, which has 0.0.38 with 0.7.3: those two still play together through the folder.",
+   "left": [
+    "A round by script in VS Code with the stand-in (14 steps)",
+    "In the game, by the owner: Test E's E12 and E14 with the new builds, where REDnode's Editor request window shows once",
+    "The owner's word to install both new builds at once (DR16)"
+   ],
+   "waitsOn": [
+    "A Claude session for the round by script",
+    "The owner: the install, then Test E"
+   ],
+   "notes": "The game app 0.8.0 needs REDnode 0.70.0 or later. A mixed pair does not play: EDGEdirector 0.0.40 needs the game app 0.8.0, and the game app 0.8.0 does not hear an older EDGEdirector. Unverified until the game: that REDnode answers as its notes say, and how long its window waits. Other mods may call play, stop and state on the game app too; its window names the caller.",
+   "links": [
+    {
+     "label": "The plan, and what is built",
+     "url": "https://edgemodders.github.io/EDGEdirector/play-through-rednode.html"
+    },
+    {
+     "label": "The test record",
+     "url": "https://edgemodders.github.io/EDGEdirector/testing.html#play-in-game-through-rednode"
+    },
+    {
+     "label": "Wiki: Playing in the game",
+     "url": "https://edgemodders.ai/wiki/edgedirector/director.html"
+    }
+   ],
+   "refs": [
+    "DR16"
+   ],
+   "updated": "2026-12-07",
+   "tests": [
+    {
+     "name": "Play in Game through REDnode",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the editor, with a stand-in for the game and for REDnode's channel",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "Play in Game and Stop in Game from VS Code reach the game app through REDnode's call for tools: each reason it cannot play is said at once, the first play waits for the Allow, and a play is followed to its end.",
+     "needs": [
+      "EDGEdirector 0.0.40 built from main (`npm run build`), run with F5 or installed in a trial VS Code. The game is not running",
+      "The same scratch `LOCALAPPDATA` for the VS Code window and for the stand-in, so the stand-in's `REDnode\\editor.json` is the one EDGEdirector reads and no real REDnode's file is near",
+      "`edgedirector.gamePath` at a scratch game folder with `bin\\x64\\Cyberpunk2077.exe` and an empty `red4ext\\plugins\\REDnode`",
+      "A scene with Judy (two animation clips end to end) and V (one clip), and a second scene with an actor and a clip"
+     ],
+     "before": "The stand-in is `node dist/director-standin.mjs --channel`, with the switches each step names. It prints `editor-request` when a tool first calls, and each `service` call.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "With no stand-in running, click **Play in Game**, then **Play Anyway**",
+       "expect": "At once: the message that Play in Game needs EDGEdirector's app in the game, naming `EDGEdirector-app-0.8.0.zip`, with **Open the Download**. **Cancel**: the button reads Play in Game and the line is empty"
+      },
+      {
+       "n": "2",
+       "do": "Run **Copy the Development Game App into the Game** (the scratch folder) and click **Play in Game** again",
+       "expect": "A warning: the game is not running, or REDnode in it is not, with what to do"
+      },
+      {
+       "n": "3",
+       "do": "Start the stand-in with `--channel --unlinked`. **Play in Game**",
+       "expect": "A warning: REDnode runs, and the game is not linked to it yet; load a save"
+      },
+      {
+       "n": "4",
+       "do": "Stop it, start it with `--channel --no-app`. **Play in Game**",
+       "expect": "A warning: EDGEdirector's app is in the game's folder and is not running, with what to do"
+      },
+      {
+       "n": "5",
+       "do": "Stop it, start it with `--channel --deny`. **Play in Game**",
+       "expect": "The stand-in prints `editor-request \"EDGEdirector\" \"edgedirector\" \"Deny\"`. A warning in VS Code: you denied EDGEdirector in the game, and it holds until REDnode is started again. The button reads Play in Game"
+      },
+      {
+       "n": "6",
+       "do": "Stop it, start it with `--channel --allow-ms 5000`. **Play in Game**",
+       "expect": "After about 1.5 s the line reads \"Waiting for the game: if REDnode asks there, answer its question\". After 5 s it goes on by itself to **Playing in the game**; the button reads **Stop in Game**; the playhead runs. The stand-in prints `service \"hello\"`, `service \"play\"`, then `write`, `spawn`, `use` and the jumps"
+      },
+      {
+       "n": "7",
+       "do": "**Stop in Game**, then **Play in Game** again",
+       "expect": "The line says Stopped: the cast is removed; the stand-in prints one `remove`. The second play asks nothing and waits for nothing"
+      },
+      {
+       "n": "8",
+       "do": "Wait for the scene's end, then **Stop in Game**",
+       "expect": "The playhead stays at the end and the line says the scene has ended; then Stopped"
+      },
+      {
+       "n": "9",
+       "do": "While the scene plays, click **Play in Game** in the second scene's tab",
+       "expect": "The second tab plays. The first tab's button reads Play in Game and its line says another scene plays in the game now"
+      },
+      {
+       "n": "10",
+       "do": "While a scene plays from VS Code, open the stand-in's page (http://127.0.0.1:4173/), open another scene there and press **Play**",
+       "expect": "In VS Code, within a second or so, the tab's line says another scene plays in the game now, not in red, and its button reads Play in Game"
+      },
+      {
+       "n": "11",
+       "do": "Stop the stand-in, start it with `--channel --fail spawn`, **Play in Game**",
+       "expect": "The line turns red: Not played, Judy could not be spawned, with the stand-in's reason"
+      },
+      {
+       "n": "12",
+       "do": "Start the stand-in again with `--channel`, play the scene, and stop the stand-in with Ctrl+C while it plays",
+       "expect": "Within about 2 s, with no click, the line turns red: the player stopped and its people are gone from the game. A click on **Stop in Game** then says the player is not running"
+      },
+      {
+       "n": "13",
+       "do": "With the stand-in running and a scene playing from VS Code, look at the stand-in's page",
+       "expect": "The status line ends \"(from VS Code)\" and the list marks the scene In the game"
+      },
+      {
+       "n": "14",
+       "do": "Look in the scratch `LOCALAPPDATA\\EDGEdirector\\play` after the plays",
+       "expect": "`alive.json`, `state.json`, `roots.json` and `editor.json`; no `request.json`"
+      }
+     ],
+     "report": "Each step as expected or not, the line's words, and how long the waits were.",
+     "result": "Not run in VS Code. The channel, the calls and the check pass their 8 unit tests, and the stand-in's channel was called by hand on 2026-12-07.",
+     "source": "EDGEdirector docs/testing.md, \"Play in Game through REDnode\""
     }
    ]
   }
