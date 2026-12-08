@@ -336,7 +336,7 @@ window.EDGE_PHASES["EDGEmods"] = {
      "where": "in Claude Code and VS Code",
      "time": "about 10 minutes, plus the setup",
      "cost": "a few Claude Code messages",
-     "what": "An assistant finds a mod, explains what it needs and hands the install to VS Code, through the EDGEmods MCP server.",
+     "what": "An assistant finds a mod, explains what it needs and hands the install to VS Code, through the EDGEmods MCP server. Steps 5 and 6 (RV5): its reviews through `mods_reviews`, and the side panel's Highest rated list.",
      "needs": [
       "The website on this PC (see Before)",
       "VS Code with EDGEdeck 0.34 or newer and this repository's build of the EDGEmods extension (EDGEmods docs/dev-setup.md, \"Try the extension on this PC\": `npm run build`, then `npm run package` in `extensions/edgemods`, then `code --install-extension dist/edgemods-0.1.1.vsix --force`)",
@@ -365,6 +365,16 @@ window.EDGE_PHASES["EDGEmods"] = {
        "n": "4",
        "do": "Ask it to install the mod",
        "expect": "`mods_install` says the request was sent to VS Code and the answer shows there. VS Code asks \"Install EDGEmods Test Mod 1.0.0?\", or after the install test says it is in EDGEdeck already. Nothing installs before you answer in VS Code"
+      },
+      {
+       "n": "5",
+       "do": "(RV5) Ask \"What do players think of EDGEmods Test Mod?\"",
+       "expect": "It uses `mods_reviews`: the mod is not rated yet (0 of 3 reviews), and no reviews yet. It does not offer to write a review"
+      },
+      {
+       "n": "6",
+       "do": "(RV5) In VS Code's EDGEmods side panel, pick the **Highest rated** list",
+       "expect": "Look: does the list show the two test mods, with no score box on their pictures (they have no reviews)?"
       }
      ],
      "report": "What the assistant said at each step, and whether VS Code asked.",
@@ -733,6 +743,82 @@ window.EDGE_PHASES["EDGEmods"] = {
      "report": "The step that went otherwise, the website's terminal lines, and a screenshot.",
      "result": "Not run. The automated tests run the same steps against stand-ins for GitHub and Auth0 (10 tests, `packages/server/test/publish.test.mjs`).",
      "source": "EDGEmods docs/testing.md, test 7"
+    }
+   ]
+  },
+  "RV": {
+   "summary": "EDGEmod Reviews: players who downloaded a mod score it from 1 to 100, from 5 hours after the download, and say why; edits stay public; a mod gets its score at its third review, shown on cards everywhere.",
+   "built": "Built in slices RV1 to RV5, 2026-12-02 to 2026-12-07: the rules, score and API; the review site's pages; scores on cards, Highest rated and the Score filter; moderation; and (RV5) scores in VS Code's side panel, in the game's EDGEmods app and for assistants (`mods_search`, `mods_info`, the new `mods_reviews`). Tested against stand-ins.",
+   "left": [
+    "Hand test 4's steps 5 and 6 (RV5), with tests 3 and 4 (MD7)",
+    "The in-game app's scores are seen in the game with hand test 6 (MD9)"
+   ],
+   "refs": [
+    "MD7",
+    "MD9"
+   ],
+   "links": [
+    {
+     "label": "The design",
+     "url": "https://edgemodders.github.io/EDGEmods/design.html#mod-reviews-decided"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEmods/testing.html#4-an-assistant-installs-the-test-mod"
+    }
+   ],
+   "updated": "2026-12-07",
+   "tests": [
+    {
+     "name": "In Claude Code: find the test mod, its plan, and hand its install to VS Code with mods_install (R4d)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in Claude Code and VS Code",
+     "time": "about 10 minutes, plus the setup",
+     "cost": "a few Claude Code messages",
+     "what": "An assistant finds a mod, explains what it needs and hands the install to VS Code, through the EDGEmods MCP server. Steps 5 and 6 (RV5): its reviews through `mods_reviews`, and the side panel's Highest rated list.",
+     "needs": [
+      "The website on this PC (see Before)",
+      "VS Code with EDGEdeck 0.34 or newer and this repository's build of the EDGEmods extension (EDGEmods docs/dev-setup.md, \"Try the extension on this PC\": `npm run build`, then `npm run package` in `extensions/edgemods`, then `code --install-extension dist/edgemods-0.1.1.vsix --force`)",
+      "In VS Code's user settings: `\"edgemods.site\": \"http://localhost:8800\"`",
+      "Signed in to EDGEmods in VS Code (**EDGEmods: Sign in**) and on the website",
+      "Claude Code"
+     ],
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In VS Code, **EDGEmods: Connect an assistant (MCP)** › **Copy the Claude Code command**. Paste it in a terminal and run it, once",
+       "expect": "`claude mcp list` lists `edgemods` as connected"
+      },
+      {
+       "n": "2",
+       "do": "In a new Claude Code session, ask \"Find me a test mod on EDGEmods\"",
+       "expect": "It uses `mods_search` and names EDGEmods Test Mod and EDGEmods Test HUD. Claude Code asks before each tool's first use: allow it"
+      },
+      {
+       "n": "3",
+       "do": "Ask \"What does EDGEmods Test Mod need, and what will installing it do?\"",
+       "expect": "It uses `mods_info` or `mods_plan`: one mod to install, and Cyber Engine Tweaks to get by hand from Nexus. It does not name the mod's repository"
+      },
+      {
+       "n": "4",
+       "do": "Ask it to install the mod",
+       "expect": "`mods_install` says the request was sent to VS Code and the answer shows there. VS Code asks \"Install EDGEmods Test Mod 1.0.0?\", or after the install test says it is in EDGEdeck already. Nothing installs before you answer in VS Code"
+      },
+      {
+       "n": "5",
+       "do": "(RV5) Ask \"What do players think of EDGEmods Test Mod?\"",
+       "expect": "It uses `mods_reviews`: the mod is not rated yet (0 of 3 reviews), and no reviews yet. It does not offer to write a review"
+      },
+      {
+       "n": "6",
+       "do": "(RV5) In VS Code's EDGEmods side panel, pick the **Highest rated** list",
+       "expect": "Look: does the list show the two test mods, with no score box on their pictures (they have no reviews)?"
+      }
+     ],
+     "report": "What the assistant said at each step, and whether VS Code asked.",
+     "source": "EDGEmods docs/testing.md, test 4"
     }
    ]
   }

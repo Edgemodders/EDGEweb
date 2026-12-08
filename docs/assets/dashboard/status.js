@@ -6159,8 +6159,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "RV",
-      "title": "EDGEmod Reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (design agreed 2026-12-02; RV1, the rules, score and API, RV2, the review site's pages (2026-12-04), RV3, scores everywhere a mod shows (2026-12-05), and RV4, moderation (2026-12-06), built and tested; RV5, scores in VS Code, the game and MCP, next)",
-      "status": "in progress"
+      "title": "EDGEmod Reviews: 1 to 100 after a download and 5 hours, public edits, scores on cards (design agreed 2026-12-02; RV1, the rules, score and API, RV2, the review site's pages (2026-12-04), RV3, scores everywhere a mod shows (2026-12-05), RV4, moderation (2026-12-06), and RV5, scores in VS Code, the game and for assistants with mods_reviews (2026-12-07), built and tested against stand-ins; hand test 4 gains RV5's steps)",
+      "status": "built, tests pending"
      },
      {
       "id": "PW",
