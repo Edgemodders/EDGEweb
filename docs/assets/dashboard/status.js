@@ -6667,26 +6667,26 @@ window.EDGE_STATUS = {
     {
      "name": "The Project view (0.2.0, on main)",
      "steps": 11,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: the Project view under Maps on a copy of the baked Hong Kong test project. No project open, the map row with its 13 files, what every map shares, open, Reveal in File Explorer and Copy Path, a second map file added and deleted, Refresh. Built on main at 753366c on 2026-12-07 (asked for by the owner through EDGEweb); script run by EDGEweb's session on 2026-12-07: steps 1 to 6 and 8 to 11 as expected; step 7 half, Reveal in File Explorer worked and Copy Path was not pressed (the script does not write the clipboard). Still to run: Copy Path, and the view following REDcode's open project (unverified)",
-     "waits": "script"
+     "note": "docs/testing.md. Editor only. Run by script by EDGEweb's session: steps 1 to 6 and 8 to 11 on 2026-12-07 (main 753366c), then Copy Path (step 7) and the view following REDcode's project on the night of 2026-12-07 (main 74c5e12), all as expected. A script run, not the owner's",
+     "waits": "nothing"
     },
     {
      "name": "The editor keeps each map's view (0.2.0, on main)",
      "steps": 7,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: a map opens in the view it was last left in (place, distance, tilt, turn, Top), across a closed tab and a reloaded window; the view is kept on this PC and is not in the map file; a map not saved yet has none. Built on main at 3f95785 on 2026-12-07; to be run by script by EDGEweb's session",
+     "note": "docs/testing.md. Editor only. Script run by EDGEweb's session on the night of 2026-12-07 (main 74c5e12): steps 1 to 6 as expected; step 7 failed in one case, a new map written over an old map's file opened in the old file's kept view. Fixed on main at 8a5f287 (New Map drops the view kept for the file it writes) and step 7 rewritten as that case: it waits for its rerun",
      "waits": "script"
     },
     {
      "name": "A dragged marker's height (0.2.0, on main)",
      "steps": 7,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only: a marker dragged onto a model takes the model's height, dragged off every model it keeps its own (it dropped to 0 before). The rule was chosen on 2026-12-07 by EDGEweb's nightly run in the owner's place, not by the owner, who has three options; one constant in src/markerDrop.ts. Built on main on 2026-12-07; to be run by script by EDGEweb's session",
-     "waits": "script"
+     "note": "docs/testing.md. Editor only. Script run by EDGEweb's session on the night of 2026-12-07 (main 74c5e12): all 7 steps as expected (on a roof Z 52.71, off every model the marker kept its Z, a marker at 0 stayed at 0). The rule itself was chosen by EDGEweb's nightly run in the owner's place and is still the owner's to choose between three; one constant in src/markerDrop.ts",
+     "waits": "nothing"
     }
    ],
    "ownerSpotTests": [],
