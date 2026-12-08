@@ -6675,10 +6675,10 @@ window.EDGE_STATUS = {
     {
      "name": "The editor keeps each map's view (0.2.0, on main)",
      "steps": 7,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only. Script run by EDGEweb's session on the night of 2026-12-07 (main 74c5e12): steps 1 to 6 as expected; step 7 failed in one case, a new map written over an old map's file opened in the old file's kept view. Fixed on main at 8a5f287 (New Map drops the view kept for the file it writes) and step 7 rewritten as that case: it waits for its rerun",
-     "waits": "script"
+     "note": "docs/testing.md. Editor only. Run by script by EDGEweb's session on the night of 2026-12-07: steps 1 to 6 as expected on main 74c5e12; step 7 failed in one case (a new map written over an old map's file opened in the old file's kept view), fixed at 8a5f287 and rerun as expected. All 7 steps as expected. A script run, not the owner's",
+     "waits": "nothing"
     },
     {
      "name": "A dragged marker's height (0.2.0, on main)",
