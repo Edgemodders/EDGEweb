@@ -5492,7 +5492,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.47",
+   "version": "0.0.48",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-08",
@@ -5712,6 +5712,13 @@ window.EDGE_STATUS = {
      "note": "A check of the rename from EDGEdir to EDGEdirector. Round 1 on 0.0.37 with the game app 0.7.3 (2026-12-02): steps 1 to 9 and 11 as expected; a fault found (the game app was not told of unsaved scenes), fixed in 0.0.38. Round 2 on 0.0.38 (2026-12-03): step 12, which checks the fix, and step 10 as reworded, as expected"
     },
     {
+     "name": "The viewpoint",
+     "steps": 9,
+     "status": "not run",
+     "note": "New in 0.0.48 with the game app 0.9.0 (2026-12-08), proposed by the owner from Test E and agreed that day: where V stands and looks when a scene starts in front of V, so the scene is put in the world to match and an actor behind the viewpoint starts behind V. Viewpoint in the scene's inspector, a pink mark in the preview, Look from Viewpoint and Viewpoint from View; a track's first actor faces V. Unit tested and seen in a headless browser; not run in VS Code. In the game it is the owner's (Test E, E15 and E16). docs/testing.md, The viewpoint",
+     "waits": "script"
+    },
+    {
      "name": "Copy and paste across scenes",
      "steps": 9,
      "status": "not run",
@@ -5829,6 +5836,11 @@ window.EDGE_STATUS = {
      "ref": "REDnode #48"
     },
     {
+     "who": "REDnode",
+     "what": "A way to hold a spawned person still in the middle of a workspot clip and let them go on from that moment, for the game app's Pause and Resume and the last pose at a scene's end. Found in the owner's Test E (E8b, 2026-12-08): with the game's time dilation on one person the hold comes late and Resume does not go on in place. Filed 2026-12-08 at the owner's word; no answer yet",
+     "ref": "REDnode #68"
+    },
+    {
      "who": "EDGEbuilder",
      "what": "A vehicle kind in its scenes and an id in a scene file, for EDGEdirector's sets",
      "ref": "EDGEbuilder #6"
@@ -5886,7 +5898,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-08 (the owner's Test E in the game on the game app 0.7.3: E1 to E9 and E11 run, as expected but E8b, a fault that stays open: Pause holds late and Resume does not go on in place; E10 and E12 to E14 open; 0.0.47 has the clip tooltip's Speed and Loops lines and its frame fixed; the game app 0.8.0 is in the owner's EDGEdeck as a test build, not deployed; before that:the owner's Test D passed, in the F5 window on 0.0.44 and 0.0.45, S11 and S15 once their steps were reworded; 0.0.46 has copy and paste across scenes' tabs and of a whole track, asked for by the owner, its round by script not run; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-08 (the viewpoint built as 0.0.48 with the game app 0.9.0, agreed by the owner that day, not run; E8b filed as REDnode #68; the game app 0.9.0 is in the owner's EDGEdeck, on, not deployed; Test E's E15 and E16 are new), EDGEdirector session, 2026-12-08 (the owner's Test E in the game on the game app 0.7.3: E1 to E9 and E11 run, as expected but E8b, a fault that stays open: Pause holds late and Resume does not go on in place; E10 and E12 to E14 open; 0.0.47 has the clip tooltip's Speed and Loops lines and its frame fixed; the game app 0.8.0 is in the owner's EDGEdeck as a test build, not deployed; before that:the owner's Test D passed, in the F5 window on 0.0.44 and 0.0.45, S11 and S15 once their steps were reworded; 0.0.46 has copy and paste across scenes' tabs and of a whole track, asked for by the owner, its round by script not run; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
   },
   {
    "name": "EDGEmobile",
