@@ -3778,10 +3778,9 @@ window.EDGE_STATUS = {
     {
      "name": "Desk, Project and Library",
      "steps": 17,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "waits": "script",
-     "note": "2026-11-16, round 1, steps 1 to 15, four findings fixed during it; round 2, 2026-11-22, step 16 (Reveal in File Explorer). Step 17 added 2026-12-07 (fbaa0fd, the Project view convention): Reveal in File Explorer on a named sound's right-click menu; editor only, for EDGEweb's script"
+     "note": "2026-11-16, round 1, steps 1 to 15, four findings fixed during it; round 2, 2026-11-22, step 16 (Reveal in File Explorer). Round 3, 2026-12-07, by script (EDGEweb, 4fdcde3): step 17, Reveal in File Explorer on a named sound's right-click menu (fbaa0fd, the Project view convention), as expected"
     },
     {
      "name": "Speaking a line with timings (#13)",
@@ -3869,7 +3868,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2026-12-07 (the Project view convention: Reveal in File Explorer on named sounds, fbaa0fd; Desk, Project and Library step 17 added for EDGEweb's script. Earlier, 2026-12-06:the smoke passed on 551494a, EDGEweb, after a fix to its own sideways drag; Voice Lines' .wem line counts the panel's lines and the quest's, 551494a, as expected by script; #15 closed, the Nexus descriptions shortened, f41a177; #5, #10 and #13 close with the next release, the owner's word. Earlier, 2026-12-05: the owner closed EW9: A3 step 14 passed in the game, so PK is done; every EDGEwave owner item is done. The owner closed EW8: V2 step 17 passed, a voiced line heard in the game with its subtitle, so V2 is done. The owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
+   "checkedBy": "EDGEwave session, 2026-12-08 (Desk, Project and Library step 17 as expected by script, EDGEweb on 4fdcde3, so the test is passed again. Earlier, 2026-12-07: the Project view convention: Reveal in File Explorer on named sounds, fbaa0fd; step 17 added. Earlier, 2026-12-06:the smoke passed on 551494a, EDGEweb, after a fix to its own sideways drag; Voice Lines' .wem line counts the panel's lines and the quest's, 551494a, as expected by script; #15 closed, the Nexus descriptions shortened, f41a177; #5, #10 and #13 close with the next release, the owner's word. Earlier, 2026-12-05: the owner closed EW9: A3 step 14 passed in the game, so PK is done; every EDGEwave owner item is done. The owner closed EW8: V2 step 17 passed, a voiced line heard in the game with its subtitle, so V2 is done. The owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
   },
   {
    "name": "EDGEmat",
