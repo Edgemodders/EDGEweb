@@ -4644,7 +4644,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script",
      "waits": "script",
-     "note": "Run by EDGEweb's script on 2026-12-07 (4efd410): steps 1 to 8 and 11 as expected, step 6's Look read from the window (its picture on the owner's page); step 9's two rows could not be told apart, step 10 failed on a drive with no Recycle Bin, and the first listing took 15 to 45 s. Fixed in bd5f75e (2026-12-08): rows list at once, same-named rows show their file names, Delete Permanently when the Recycle Bin refuses; unit tests (191) and the smoke test pass. Steps 3, 9, 10 and the new step 12 (EDGEhack #4, its own texts file beside EDGEquest's, f9f7c42) to run by script. docs/testing.md, \"Project view\""
+     "note": "Run by EDGEweb's script on 2026-12-07 (4efd410), fixed in bd5f75e and f9f7c42 (EDGEhack #4: its own texts file beside EDGEquest's), rerun on 2026-12-08 on f9f7c42: every step as expected (rows list at once, same-named rows told apart, Delete Permanently on a drive with no Recycle Bin, EDGEquest's files untouched). Left: step 12's last sentence (texts the old build wrote into EDGEquest's file taken out at a save) by script, and the owner's answer to step 6's Look on the night's page. docs/testing.md, \"Project view\""
     },
     {
      "name": "Shared keys (#3), the OpenAI key from REDcode's Keys",
@@ -4733,7 +4733,7 @@ window.EDGE_STATUS = {
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
+   "checkedBy": "REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
   },
   {
    "name": "EDGEkit",
