@@ -138,7 +138,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "A 3D view above the timeline: each actor as a grey body in the pose under the playhead, playing in time with the scene.",
    "built": "Built on 2026-11-16 as EDGEdirector 0.0.9; in 0.0.38 today, on main.",
    "left": [
-    "The owner's Test C, spot S8 (about 4 minutes, in VS Code). Every round by script has passed; the owner's own look at the feature is the other half of the release gate"
+    "Nothing: every round by script passed, and the owner's Test C (S8) passed on 2026-12-07. A release still waits on the other phases"
    ],
    "notes": "Bodies are grey, with no clothes' colours or faces: the preview is for timing and poses. V shows as the game's base body with no head, since no V with a head can be exported from the game's files.",
    "links": [
@@ -155,7 +155,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "tests": [
     {
      "name": "Test C: Preview, transitions and sequences (S8, the 3D preview)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the editor, with the game's files",
      "ref": "DR7",
@@ -173,11 +173,12 @@ window.EDGE_PHASES["EDGEdirector"] = {
       {
        "n": "S8",
        "do": "Drag the playhead through Judy's clips, then press Space. Select V's track and set **Turn (°)** to 180. Drag in the view, then click **Frame**",
-       "expect": "Two grey bodies stand side by side above the timeline. V's has no head, and the line says it stands in for your V. Judy takes the pose under the playhead and plays in time. V turns round. The view orbits, and Frame fits both"
+       "expect": "Two grey bodies stand side by side above the timeline. V's has no head, and the line says it stands in for your V. Judy takes the pose under the playhead and plays in time. V turns round. The view orbits, and Frame fits both",
+       "done": true
       }
      ],
-     "report": "Pass or not, and whether the bodies came up without a wait you would mind.",
-     "result": "Not run by the owner. The full test, D3 Preview (17 steps), passed by script."
+     "report": "Nothing more: it passed.",
+     "result": "Passed with the owner on 2026-12-07, on 0.0.38. The full test, D3 Preview (17 steps), passed by script."
     }
    ]
   },
@@ -185,7 +186,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "Transitions between two clips (Blend or Inertial), and sequences: a run of clips and transitions saved by itself and used in many scenes as one block.",
    "built": "Both parts built on 2026-11-16 as EDGEdirector 0.0.12 and 0.0.13; in 0.0.38 today, on main.",
    "left": [
-    "The owner's Test C, spots S9 and S10 (about 6 minutes, in VS Code). Every round by script has passed; the owner's own look at the feature is the other half of the release gate"
+    "Nothing: every round by script passed, and the owner's Test C (S9 and S10) passed on 2026-12-07. A release still waits on the other phases"
    ],
    "waitsOn": [
     "REDnode #46: how the game's own blend at a clip change compares with the preview's transitions is not measured yet. It does not hold the test up"
@@ -205,7 +206,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "tests": [
     {
      "name": "Test C: Preview, transitions and sequences (S9 and S10, transitions and sequences)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the editor, with the game's files",
      "ref": "DR7",
@@ -222,18 +223,20 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "steps": [
       {
        "n": "S9",
-       "do": "Give Judy two clips end to end. Put the playhead near the join, **Add Transition**. Drag the playhead through it, then play. Set **Method** to Inertial and play again. Drag the transition off the second clip's start",
-       "expect": "The body moves from one clip into the other with no jump, with both methods. Off the second clip's start the transition gets a yellow bar and the inspector says Preview only"
+       "do": "Give Judy two clips end to end. Put the playhead near the join, **Add Transition**. Drag the playhead through it, then play. Set **Method** to Inertial and play again. Then drag the transition a little to the left, so that it starts before the second clip does and still lies over the join. Then drag it right away from the join, onto the middle of a clip",
+       "expect": "The body moves from one clip into the other with no jump, with both methods. Lying over the join but not starting on it, the transition has a short yellow bar at its left end, and the inspector says **Preview only** (the game makes its own join where the second clip starts). Right away from the join it is dimmed and the inspector says it joins nothing",
+       "done": true
       },
       {
        "n": "S10",
        "do": "Select Judy's two clips and click **Save as Sequence**; name it and keep the clips. Give a second actor track another woman, select it, and click the **+** on the sequence in the Desk. Play. Double-click the block",
-       "expect": "The Desk lists the sequence under **Sequences**. One block lands on the second track and that actor plays the same movement. The sequence opens in its own tab with one lane and a grey base body"
+       "expect": "The Desk lists the sequence under **Sequences**. One block lands on the second track and that actor plays the same movement. The sequence opens in its own tab with one lane and a grey base body",
+       "done": true
       }
      ],
      "after": "Save the scene. Tests E to I can use it in the game: put the first actor at Right -1 and the second at Right 1, both Turn 180.",
-     "report": "Pass or not for S9 and S10, and which method looks better at the join: Blend or Inertial.",
-     "result": "Not run by the owner. The full tests, D4a Transitions (15 steps) and D4b Sequences (19 steps), passed by script."
+     "report": "Nothing more: it passed.",
+     "result": "Passed with the owner on 2026-12-07, on 0.0.38: S9 and S10 work; S9's yellow bar and Preview only were found once the step was reworded (the transition is dragged a little, still over the join). The full tests, D4a Transitions (15 steps) and D4b Sequences (19 steps), passed by script."
     }
    ]
   },
