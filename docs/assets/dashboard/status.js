@@ -2945,7 +2945,7 @@ window.EDGE_STATUS = {
     "state": "ready",
     "gates": [
      {
-      "what": "Hand tests 45 to 52, on a test build now or after the release (48 waits on a free Nexus account)",
+      "what": "The owner's hand tests for 0.35.0, on a test build now or after the release: 50 on the real game (ED8; it holds up closing #18), and 45, 46, 47, 49, 51 and 52 on a scratch library (ED9; all but 47 ran by script as expected). 48 waits on a free Nexus account and holds up nothing here",
       "refs": [
        "ED8",
        "ED9"
@@ -2953,13 +2953,14 @@ window.EDGE_STATUS = {
       "after": true
      },
      {
-      "what": "The fix to the owner's Nexus account, then the owner's go",
+      "what": "The fix to the owner's Nexus account (every EDGEdeck release also updates its Nexus page), then the owner's go",
       "refs": [
        "ER2"
       ],
       "go": true
      }
-    ]
+    ],
+    "gatesBy": "EDGEdeck session, 2026-12-08"
    },
    "handTests": [
     {
