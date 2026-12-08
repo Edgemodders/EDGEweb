@@ -6670,21 +6670,63 @@ window.EDGE_STATUS = {
     "state": "building",
     "gates": [
      {
-      "what": "The owner agrees design draft 0.2 and the format",
+      "what": "The owner agrees design draft 0.2 and the edgemods.json format",
       "refs": [
        "MD1"
+      ],
+      "go": true
+     },
+     {
+      "what": "The owner sets the subscription price and the free download speed (3 MB/s until then)",
+      "refs": [
+       "MD2"
+      ],
+      "go": true
+     },
+     {
+      "what": "R3f: Stripe, the subscription (not built; needs the price first)"
+     },
+     {
+      "what": "R3g: talk on GitHub Discussions (not built; the webhook half came with the App's webhook in PW5 and is switched on at the deploy)"
+     },
+     {
+      "what": "A legal reading on non-commercial mod licences before launch (docs/design.md, risks)",
+      "refs": [
+       "MD3"
+      ],
+      "go": true
+     },
+     {
+      "what": "The owner agrees the privacy and terms pages and fills their gaps; Google sign-in needs them",
+      "refs": [
+       "MD5"
+      ],
+      "go": true
+     },
+     {
+      "what": "Hand tests 1 and 2 on this PC: downloads, then admin",
+      "refs": [
+       "MD12"
       ]
      },
      {
-      "what": "R3f and R3g: Stripe, webhooks"
+      "what": "The EDGEmods GitHub App made, then hand test 7, Add a mod (the only way a mod joins EDGEmods since 2026-12-07)",
+      "refs": [
+       "MD13"
+      ]
      },
      {
-      "what": "R3h: the first install on the server, with free-speed downloads through nginx tested there",
+      "what": "The owner's part of the deploy: DNS, the production Auth0 tenant, the S3 bucket, the secrets",
       "refs": [
        "MD4"
-      ]
+      ],
+      "go": true
+     },
+     {
+      "what": "R3h: the first install on the server from docs/deploy.md, with free-speed downloads through nginx, the release check and the blocklist check tested there, and the App set to edgemods.ai"
      }
-    ]
+    ],
+    "gatesBy": "EDGEmods session, 2026-12-08 (the website's first release; the VS Code extension and the in-game app have their own releases, so their hand tests, MD7 and MD9, are not its gates)"
    },
    "handTests": [
     {
@@ -6918,7 +6960,7 @@ window.EDGE_STATUS = {
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",
