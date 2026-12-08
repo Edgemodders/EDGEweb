@@ -105,6 +105,46 @@ def test_check(data):
     return found
 
 
+STATES = ("ready", "gated", "building", "nothing gathered", "no release planned")
+
+
+def release_check(data):
+    """Prints what a tool's release state and gates (nextRelease.state, .gates) do not bear out, for
+    release.html: a missing or unknown state, a ready tool with an open gate that is not the owner's go,
+    a gated tool with none, a ref that is no owner item, a met gate with an open ref, and an open gate
+    whose refs are all done. It changes nothing. Returns how many it found."""
+    items = {}
+    for tool in data["tools"]:
+        for x in (tool.get("ownerActions") or []) + (tool.get("ownerSpotTests") or []):
+            if isinstance(x, dict) and x.get("ref"):
+                items[x["ref"]] = bool(x.get("done")) or str(x.get("status", "")).lower() in PASSED
+    found = []
+    for tool in data["tools"]:
+        nr = tool.get("nextRelease") or {}
+        state, gates = nr.get("state"), nr.get("gates") or []
+        if state not in STATES:
+            found.append(f'{tool["name"]}: nextRelease.state is {json.dumps(state)}, not one of {", ".join(STATES)}')
+            continue
+        hard = [g for g in gates if not g.get("done") and not g.get("go") and not g.get("after")]
+        if state == "ready" and hard:
+            found.append(f'{tool["name"]}: ready, but a gate is open that is not the owner\'s go: {hard[0].get("what", "")[:60]}')
+        if state == "gated" and not hard:
+            found.append(f'{tool["name"]}: gated, but no gate is open except the owner\'s go: ready?')
+        for g in gates:
+            refs = g.get("refs") or []
+            for r in refs:
+                if r not in items:
+                    found.append(f'{tool["name"]}: a gate names {r}, which is no owner item')
+                elif g.get("done") and not items[r]:
+                    found.append(f'{tool["name"]}: a gate is met, but its {r} is open')
+            if refs and not g.get("done") and all(items.get(r) for r in refs):
+                found.append(f'{tool["name"]}: every ID of a gate is done, the gate is not: {g.get("what", "")[:60]}')
+    for line in found:
+        print(line, file=sys.stderr)
+    print(f"{len(found)} release states or gates to look at" if found else "every release state fits its gates")
+    return len(found)
+
+
 def write(text, start, data):
     FILE.write_text(text[:start] + json.dumps(data, indent=1, ensure_ascii=False) + ";\n", encoding="utf-8", newline="\n")
 
@@ -116,12 +156,14 @@ def main():
     today = datetime.date.today().isoformat()
     if "--check" in sys.argv:
         test_check(data)
+        release_check(data)
         return
     if "--refs" in sys.argv:
         added = owner_refs(data, today)
         write(text, start, data)
         print(f"{added} new refs written to {FILE.relative_to(ROOT)}")
         test_check(data)
+        release_check(data)
         return
 
     data["asOf"] = today
@@ -165,6 +207,7 @@ def main():
     write(text, start, data)
     print(f"{len(data['issues'])} open issues, {len(data['tools'])} tools written to {FILE.relative_to(ROOT)}")
     test_check(data)
+    release_check(data)
 
 
 if __name__ == "__main__":

@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Dashboard: a Release readiness page says where each tool stands on its next release (ready for the owner's go, held by a gate, being built, nothing gathered), with each gate and the IDs that meet it; the dashboard has an outline of its sections with their numbers, and every section folds: https://edgemodders.ai/release.html
 - Dashboard: a switch above "Waiting on the owner" hides finished items on the whole page (owner rows, waits, and a tool card's done needs and risks). The browser remembers the choice.
 - Dashboard: "Waiting on the owner" has a Tests column: for a row with a write-up in the Owner Summary, the number of tests written out there.
 

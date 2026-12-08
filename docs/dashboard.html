@@ -71,6 +71,7 @@ table.d { border-collapse: collapse; width: 100%; font-size: 16px; }
 table.d th { font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; position: sticky; top: 0; background: var(--panel); }
 table.d td { padding: 8px 12px; border-bottom: 1px solid rgba(38,44,61,.6); vertical-align: top; }
 table.d tr:last-child td { border-bottom: 0; }
+table.d tr[id] { scroll-margin-top: 70px; }
 table.d td.m { font-family: var(--mono); font-size: 13px; white-space: nowrap; }
 table.d td.ref { color: var(--yellow); font-weight: 600; }
 table.d td.ref a { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
@@ -110,6 +111,29 @@ table.d td.num { font-family: var(--mono); font-size: 13px; text-align: right; }
 .sess { font-family: var(--mono); font-size: 12px; color: var(--cyan); }
 .nosess { color: var(--dim); }
 
+/* the outline of the sections, and each section as a field that folds */
+.outline { margin-top: 30px; border: 1px solid var(--line); background: var(--panel); }
+.ohead { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 12px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+.obtns { display: flex; gap: 6px; }
+.orow { display: grid; grid-template-columns: 34px minmax(170px, 260px) 1fr; gap: 4px 14px; align-items: baseline; padding: 7px 12px; border-bottom: 1px solid rgba(38,44,61,.6); text-decoration: none; color: inherit; }
+.orow:last-child { border-bottom: 0; }
+.orow:hover { background: var(--panel-2); } .orow:hover .on { color: var(--cyan); }
+.orow .oid { font-family: var(--mono); font-size: 13px; color: var(--yellow); letter-spacing: .12em; }
+.orow .on { font-family: var(--display); font-weight: 600; letter-spacing: .05em; text-transform: uppercase; font-size: 17px; color: var(--fg); }
+.orow .om { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.orow .om b { color: var(--fg); font-weight: 500; } .orow .om b.attn { color: var(--yellow); }
+@media (max-width: 700px) { .orow { grid-template-columns: 34px 1fr; } .orow .om { grid-column: 2; } }
+section:has(> details.sec) { margin-top: 26px; }
+details.sec > summary { cursor: pointer; list-style: none; border-bottom: 2px solid var(--line); padding-bottom: 6px; }
+details.sec > summary::-webkit-details-marker { display: none; }
+details.sec > summary h2 { margin: 0; }
+details.sec > summary h2::before { content: "+"; font-family: var(--mono); font-size: 18px; font-weight: 400; color: var(--dim); width: 14px; }
+details.sec[open] > summary h2::before { content: "\2212"; }
+details.sec > summary:hover h2::before { color: var(--cyan); }
+details.sec[open] > summary { border-bottom: 0; padding-bottom: 0; margin-bottom: 6px; }
+.secfig { font-family: var(--mono); font-size: 12px; font-weight: 400; letter-spacing: .04em; text-transform: none; color: var(--dim); }
+details.sec[open] .secfig { display: none; }
+
 #tip { position: fixed; z-index: 20; pointer-events: none; background: #05060a; border: 1px solid var(--cyan); padding: 6px 10px; font-size: 15px; max-width: 320px; display: none; }
 #tip b { font-family: var(--mono); font-size: 12px; color: var(--yellow); font-weight: 500; }
 pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px; overflow-x: auto; font-family: var(--mono); font-size: 13px; color: #c3c9d8; margin: 0 0 14px; }
@@ -120,7 +144,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <div class="bar"><div class="wrap">
   <span><a href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><b>EDGEMODDERS</b></a> / DASHBOARD</span>
   <nav>
-    <a href="#owner">Owner</a><a href="#plans">Plans</a><a href="#requests">Requests</a><a href="#tests">Tests</a><a href="#waiting">Waiting</a><a href="#tools">Tools</a><a href="#shots">Shots</a><a href="#agents">For agents</a><a href="platform.html">Platform</a>
+    <a href="#owner">Owner</a><a href="#plans">Plans</a><a href="#requests">Requests</a><a href="#tests">Tests</a><a href="#waiting">Waiting</a><a href="#tools">Tools</a><a href="#shots">Shots</a><a href="#agents">For agents</a><a href="release.html">Releases</a><a href="platform.html">Platform</a>
   </nav>
 </div></div>
 
@@ -134,26 +158,36 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   <div class="kpis" id="kpis"></div>
 </header>
 
+<nav class="outline" aria-label="Sections of this page">
+  <div class="ohead"><span>// Sections</span><span class="obtns"><button class="chip" type="button" id="openAll">Open all</button><button class="chip" type="button" id="closeAll">Close all</button></span></div>
+  <div id="outline"></div>
+</nav>
+
 <section id="owner">
-  <h2><span class="id">01</span> Waiting on the owner</h2>
+<details class="sec" data-sec="owner">
+  <summary><h2><span class="id">01</span> Waiting on the owner <span class="secfig" id="sf-owner"></span></h2></summary>
   <div class="rule"></div>
   <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, and Tests is the number of tests that write-up spells out step by step. A finished item stays, struck through, with the day it was done; the switch hides finished items on the whole page.</p>
   <div class="filters"><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button></div>
   <div class="tw"><table class="d" id="ownerTable"></table></div>
+</details>
 </section>
 
 <section id="plans">
-  <h2><span class="id">02</span> Build plans</h2>
+<details class="sec" data-sec="plans">
+  <summary><h2><span class="id">02</span> Build plans <span class="secfig" id="sf-plans"></span></h2></summary>
   <div class="rule"></div>
   <p class="sub">One row per tool, one block per phase of its own build plan, in the plan's order. Hover a block for the phase; click it for its details and tests. Plans differ in size, so compare a tool with itself, not with its neighbours.</p>
   <div class="keyrow">
     <span class="stw k-done">Done</span><span class="stw k-test">Built, tests pending</span><span class="stw k-prog">In progress</span><span class="stw k-plan">Planned</span>
   </div>
   <div class="plans" id="planRows"></div>
+</details>
 </section>
 
 <section id="requests">
-  <h2><span class="id">03</span> Open requests</h2>
+<details class="sec" data-sec="requests">
+  <summary><h2><span class="id">03</span> Open requests <span class="secfig" id="sf-requests"></span></h2></summary>
   <div class="rule"></div>
   <p class="sub">Open issues across the Edgemodders repos. Most are requests one tool's session has filed on another. A request older than 14 days is marked.</p>
   <div class="cols">
@@ -162,39 +196,49 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   </div>
   <div class="filters" id="reqFilters" style="margin-top:18px"></div>
   <div class="tw"><table class="d" id="reqTable"></table></div>
+</details>
 </section>
 
 <section id="tests">
-  <h2><span class="id">04</span> Tests</h2>
+<details class="sec" data-sec="tests">
+  <summary><h2><span class="id">04</span> Tests <span class="secfig" id="sf-tests"></span></h2></summary>
   <div class="rule"></div>
   <p class="sub">Hand tests each tool lists, and the owner's spot tests. A round "by script" was run by a Claude session with real mouse and key events and nobody watching; the owner's spot tests are the look by hand. "Waits on" says who a test that is not passed waits for: the owner (with the ID of its row in Section 01), a script run, something else, or nothing.</p>
   <div class="filters" id="testFilters"></div>
   <div class="tw"><table class="d" id="testTable"></table></div>
+</details>
 </section>
 
 <section id="waiting">
-  <h2><span class="id">05</span> Who is waiting on whom</h2>
+<details class="sec" data-sec="waiting">
+  <summary><h2><span class="id">05</span> Who is waiting on whom <span class="secfig" id="sf-waiting"></span></h2></summary>
   <div class="rule"></div>
   <p class="sub">What each tool says it is blocked on or waiting for, by who has to move.</p>
   <div class="tw"><table class="d" id="waitTable"></table></div>
+</details>
 </section>
 
 <section id="tools">
-  <h2><span class="id">06</span> The tools</h2>
+<details class="sec" data-sec="tools">
+  <summary><h2><span class="id">06</span> The tools <span class="secfig" id="sf-tools"></span></h2></summary>
   <div class="rule"></div>
   <div class="tgrid" id="toolCards"></div>
+</details>
 </section>
 
 <section id="shots">
-  <h2><span class="id">07</span> Missing screenshots</h2>
+<details class="sec" data-sec="shots">
+  <summary><h2><span class="id">07</span> Missing screenshots <span class="secfig" id="sf-shots"></span></h2></summary>
   <div class="rule"></div>
   <p class="sub">Places on the wiki and the platform page that still show a placeholder. Shots of the running game are the owner&rsquo;s to take; shots of the editor and the desktop are taken by a Claude session, by script. The image dossier lists each one: what it must show, the file name to save and where it goes.</p>
   <div class="asof" id="shotsNote" style="margin:0 0 14px"></div>
   <div class="tw"><table class="d" id="shotsTable"></table></div>
+</details>
 </section>
 
 <section id="agents">
-  <h2><span class="id">08</span> For a managing agent</h2>
+<details class="sec" data-sec="agents">
+  <summary><h2><span class="id">08</span> For a managing agent <span class="secfig" id="sf-agents"></span></h2></summary>
   <div class="rule"></div>
   <div class="cols">
     <div class="panel">
@@ -219,12 +263,14 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
       <p>What waits on the owner: each entry of <code>ownerActions</code> is <code>{ "ref", "what", "since" }</code>, and an open entry of <code>ownerSpotTests</code> has <code>ref</code> and <code>since</code> too. The owner names an item by its ref (RA1). Never change a ref or use one twice. For a new item write <code>what</code> and <code>since</code> and leave <code>ref</code> out: <code>python tools/dashboard/refresh.py --refs</code> gives it the next number. When the owner finishes an item, leave it in place and add <code>"done": "the date"</code>: its row is then struck through. Its number is not used again. An entry of <code>waitingOn</code> that is met stays too, with <code>"done"</code> and the date, and so does a line of <code>risks</code> that no longer holds: it becomes <code>{ "what", "done" }</code>.</p>
       <p>Hand tests: one that is not passed says what it waits on, in <code>waits</code>: <code>owner</code> (the owner must run it, or part of it), <code>script</code> (a Claude session can run it by script), <code>other</code> (something else comes first; the note says what) or <code>nothing</code> (it holds up no release, phase or wiki claim; the note says why it is kept). A test with <code>"waits": "owner"</code> also has <code>ref</code>, the ref of the open entry of <code>ownerActions</code> that covers it; several tests run in one sitting may share one. <code>python tools/dashboard/refresh.py --check</code> lists the tests that miss either.</p>
       <p>Phase pages: each block in Build plans opens <code>phase.html?tool=&lt;Tool&gt;&amp;phase=&lt;id&gt;</code>. Its details, and the tests written out step by step, are one file per tool, <code>docs/assets/dashboard/phases/&lt;Tool&gt;.js</code>, kept by the tool's own session. The fields are in <code>tools/dashboard/phases.md</code>, and <code>python tools/dashboard/phases.py</code> checks the files and lists the phases with tests pending that have no test written.</p>
+      <p>Release readiness: <code>release.html</code> draws each tool's <code>nextRelease</code>. Beside <code>version</code> and <code>needs</code> it has <code>state</code>, one of <code>ready</code> (built and tested; only the owner's go is left), <code>gated</code> (built; a test or another tool's work is open), <code>building</code>, <code>nothing gathered</code> or <code>no release planned</code>, and <code>gates</code>, a list of <code>{ "what", "refs", "go", "after", "done" }</code>: <code>refs</code> are the IDs of the owner items that meet the gate, <code>go</code> marks a gate only the owner's word meets, <code>after</code> one that may also be met after the release, and <code>done</code> is the day it was met (a met gate stays). The tool's own session keeps them and signs <code>gatesBy</code>; without it the card says it is a first pass. <code>python tools/dashboard/refresh.py --check</code> lists a state its gates do not bear out, and a ref that is unknown.</p>
       <p>Missing screenshots: <code>python tools/dashboard/shots.py</code> counts the placeholders left on the wiki and the platform page and writes <code>shots</code>; with <code>--html &lt;file&gt;</code> it also writes the image dossier&rsquo;s page, which is then published to the artifact at <code>shots.dossier</code>.</p>
       <p>That rewrites the facts a script can read (open issues, releases, commit dates). The rest is curated: each tool's own session updates its entry in the same piece of work as a change to its status, as the Dashboard section in its repo's <code>CLAUDE.md</code> says, and sets <code>checkedBy</code>. A managing session checks entries against the repos and sets <code>asOf</code>.</p>
     </div>
   </div>
   <h3 style="margin-top:22px">Sessions by tool</h3>
   <div class="tw"><table class="d" id="sessTable"></table></div>
+</details>
 </section>
 
 <section>
@@ -234,7 +280,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 </div>
 <div id="tip" role="tooltip"></div>
 
-<script src="assets/dashboard/status.js?v=945"></script>
+<script src="assets/dashboard/status.js?v=946"></script>
 <script>
 (function () {
   var S = window.EDGE_STATUS;
@@ -285,6 +331,8 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   var pend = phases.filter(function (p) { return kind(p.status) === "test"; }).length;
   var oldReq = issues.filter(function (i) { return days(i.updated) > 14; }).length;
   var crossWaits = waits.filter(function (w) { return w.who !== "owner" && !w.done; });
+  // Where each tool's next release stands (nextRelease.state): release.html draws the breakdown.
+  var relCount = function (st) { return tools.filter(function (t) { return t.nextRelease && t.nextRelease.state === st; }).length; };
   var k = function (n, l, s, href, attn) { return '<a class="kpi' + (attn ? " attn" : "") + '" href="' + href + '"><div class="n">' + n + '</div><div class="l">' + l + '</div><div class="s">' + s + "</div></a>"; };
   $("kpis").innerHTML =
     k(ownerOpen.length + spotsOpen.length, "Waiting on the owner", ownerOpen.length + " actions, " + spotsOpen.length + " spot tests", "#owner", ownerOpen.length + spotsOpen.length > 0) +
@@ -294,7 +342,8 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
     k(crossWaits.length, "Waits on another tool", new Set(crossWaits.map(function (w) { return w.tool; })).size + " tools are waiting", "#waiting", false) +
     (S.shots ? k(S.shots.game, "Screenshots for the owner", S.shots.editor + " more for a Claude session", "#shots", S.shots.game > 0) : "") +
     k(tools.filter(function (t) { return t.checkedBy; }).length + "/" + tools.length, "Entries checked", "by the tool's own session", "#tools", false) +
-    k(tools.filter(function (t) { return t.commitsSinceTag >= 5 && t.lastTag; }).length, "Tools with unreleased work", "5 or more commits since their last release", "#tools", false);
+    k(relCount("ready"), "Ready for a release", relCount("gated") + " held by a gate, " + relCount("building") + " being built", "release.html", relCount("ready") > 0) +
+    k(tools.filter(function (t) { return t.commitsSinceTag >= 5 && t.lastTag; }).length, "Tools with unreleased work", "5 or more commits since their last release", "release.html", false);
 
   // ---- owner
   // A ref (RA1) is the tool's two letters and a number that is never used twice: refresh.py gives one to an item without.
@@ -377,7 +426,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
       "<dt>Requests</dt><dd>" + open + " open on it</dd>" + needs + risks +
       "<dt>Session</dt><dd>" + sess(t) + "</dd>" +
       "<dt>Checked</dt><dd" + (t.checkedBy ? "" : ' class="old"') + ">" + esc(t.checkedBy || "Not yet by its own session: a first pass") + "</dd></dl>" +
-      '<div class="links"><a href="' + GH + t.name + '">Repo</a><a href="' + GH + t.name + '/issues">Issues</a>' + (t.wiki ? '<a href="' + esc(t.wiki) + '">Wiki</a>' : "") + "</div></article>"; }).join("");
+      '<div class="links"><a href="' + GH + t.name + '">Repo</a><a href="' + GH + t.name + '/issues">Issues</a><a href="release.html#r-' + esc(t.name.toLowerCase()) + '">Release</a>' + (t.wiki ? '<a href="' + esc(t.wiki) + '">Wiki</a>' : "") + "</div></article>"; }).join("");
   table("sessTable", ["Tool", "Local session names seen", "Checkout folder", "Tests and plan live in"], tools.map(function (t) {
     return "<tr><td class='m'>" + tlink(t.name) + "</td><td>" + sess(t) + "</td><td class='m'>" + esc(t.name) + "</td><td class='m'>" + esc((t.plan && t.plan.source) || "CLAUDE.md") + "</td></tr>"; }), "");
 
@@ -402,6 +451,46 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   }
   hideBtn.addEventListener("click", function () { hidden = !hidden; try { localStorage.setItem("edge-dash-hide-done", hidden ? "1" : "0"); } catch (e) {} drawHide(); });
   drawHide();
+
+  // ---- the outline: one row per section with its numbers, and a row for the release page
+  var phDone = phases.filter(function (p) { return kind(p.status) === "done"; }).length;
+  var byScript = notRun.filter(function (x) { return x.waits === "script"; }).length;
+  var running = tools.filter(function (t) { return t.sessions && t.sessions.length; }).length;
+  var b = function (n, attn) { return "<b" + (attn ? " class='attn'" : "") + ">" + n + "</b>"; };
+  var OUT = [
+    ["owner", "01", "Waiting on the owner", b(ownerOpen.length + spotsOpen.length, true) + " open &middot; " + b(owner.length - ownerOpen.length + spotsDone.length) + " done"],
+    ["plans", "02", "Build plans", b(phDone) + " of " + phases.length + " phases done &middot; " + b(pend, pend > 0) + " built, tests pending"],
+    ["requests", "03", "Open requests", b(issues.length) + " open on " + ranked.length + " tools &middot; " + b(oldReq, oldReq > 0) + " untouched for 14+ days"],
+    ["tests", "04", "Tests", b(notRun.length) + " hand tests not passed &middot; " + b(forOwner, forOwner > 0) + " for the owner &middot; " + b(byScript) + " for a script &middot; " + b(spotsOpen.length) + " spot tests open"],
+    ["waiting", "05", "Who is waiting on whom", b(crossWaits.length) + " waits on another tool &middot; " + b(waits.filter(function (w) { return w.who === "owner" && !w.done; }).length) + " on the owner"],
+    ["tools", "06", "The tools", b(tools.length) + " tools &middot; " + b(tools.filter(function (t) { return t.checkedBy; }).length) + " entries checked by their own session"],
+    ["shots", "07", "Missing screenshots", S.shots ? b(S.shots.missing) + " missing &middot; " + b(S.shots.game, S.shots.game > 0) + " for the owner, in the game &middot; " + b(S.shots.editor) + " for a Claude session" : "not counted yet"],
+    ["agents", "08", "For a managing agent", "how to read and keep this page &middot; " + b(running) + " tools with a session running"]
+  ];
+  $("outline").innerHTML = OUT.map(function (o) {
+    return '<a class="orow" href="#' + o[0] + '"><span class="oid">' + o[1] + '</span><span class="on">' + o[2] + '</span><span class="om">' + o[3] + "</span></a>"; }).join("") +
+    '<a class="orow" href="release.html"><span class="oid">&rarr;</span><span class="on">Release readiness</span><span class="om">its own page &middot; ' + b(relCount("ready"), relCount("ready") > 0) + " ready for your go &middot; " + b(relCount("gated")) + " held by a gate &middot; " + b(relCount("building")) + " being built</span></a>";
+  OUT.forEach(function (o) { var f = $("sf-" + o[0]); if (f) f.innerHTML = o[3]; });
+
+  // ---- sections fold. Which are open is kept in this browser; the first visit opens Section 01 only.
+  var secs = [].slice.call(document.querySelectorAll("details.sec")), openSecs = ["owner"];
+  try { var kept = JSON.parse(localStorage.getItem("edge-dash-open") || "null"); if (kept && kept.length != null) openSecs = kept; } catch (e) {}
+  var keep = function () { try { localStorage.setItem("edge-dash-open", JSON.stringify(secs.filter(function (d) { return d.open; }).map(function (d) { return d.dataset.sec; }))); } catch (e) {} };
+  secs.forEach(function (d) { d.open = openSecs.indexOf(d.dataset.sec) >= 0; d.addEventListener("toggle", keep); });
+  $("openAll").addEventListener("click", function () { secs.forEach(function (d) { d.open = true; }); });
+  $("closeAll").addEventListener("click", function () { secs.forEach(function (d) { d.open = false; }); });
+  // A link to a section, a tool's card or an owner item's row (#owner, #t-rednode, #RN23) opens the section it is in, then goes there.
+  function reveal(hash) {
+    if (!hash || hash.length < 2) return;
+    var el; try { el = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return; }
+    if (!el) return;
+    var d = el.tagName === "SECTION" ? el.querySelector("details.sec") : el.closest("details.sec");
+    if (d && !d.open) d.open = true;
+    setTimeout(function () { el.scrollIntoView(); }, 0);
+  }
+  document.addEventListener("click", function (e) { var a = e.target.closest("a[href^='#']"); if (a) reveal(a.getAttribute("href")); });
+  window.addEventListener("hashchange", function () { reveal(location.hash); });
+  reveal(location.hash);
 
   // ---- one tooltip for every mark
   var tip = $("tip");

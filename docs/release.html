@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Release readiness · EDGE dashboard</title>
+<meta name="description" content="Where each EDGE tool stands on its next release: ready, gated, building, and what each gate waits on.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/brand/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Rajdhani:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=3">
+<style>
+/* Release readiness only. Tokens come from site.css; the status words match dashboard.html. */
+.wrap { max-width: 1240px; }
+header.hero.short { padding-block: 44px 20px; }
+header.hero.short h1 { font-size: clamp(34px, 6.4vw, 64px); }
+.asof { font-family: var(--mono); font-size: 13px; color: var(--dim); margin-top: 14px; }
+.asof b { color: var(--fg); font-weight: 500; }
+.sub { color: var(--dim); font-size: 16px; margin: 0 0 16px; max-width: 86ch; }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 26px; }
+.kpi { background: var(--panel); border: 1px solid var(--line); padding: 14px 16px 12px; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%); color: inherit; text-align: left; font: inherit; cursor: pointer; display: block; width: 100%; }
+.kpi:hover { border-color: var(--cyan); }
+.kpi[aria-pressed="true"] { border-color: var(--yellow); }
+.kpi .n { font-family: var(--display); font-weight: 700; font-size: 44px; line-height: 1; color: var(--fg); }
+.kpi .l { margin-top: 8px; }
+.kpi .s { font-size: 15px; color: var(--dim); margin-top: 2px; }
+
+.stw { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.stw::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 6px; vertical-align: -1px; background: var(--sw, var(--dim)); }
+.stw.k-done { --sw: var(--green); } .stw.k-test { --sw: var(--yellow); } .stw.k-prog { --sw: repeating-linear-gradient(135deg, var(--cyan) 0 2px, transparent 2px 4px); } .stw.k-plan { --sw: transparent; } .stw.k-plan::before { outline: 1px solid var(--dim); outline-offset: -1px; }
+
+.group { margin-top: 34px; }
+.group h2 { font-size: 22px; }
+.group h2 .n { font-family: var(--mono); font-size: 13px; color: var(--dim); font-weight: 400; letter-spacing: .08em; }
+.cards { display: grid; gap: 10px; }
+.rcard { background: var(--panel); border: 1px solid var(--line); padding: 14px 16px; scroll-margin-top: 60px; }
+.rcard.s-ready { border-left: 3px solid var(--green); } .rcard.s-gated { border-left: 3px solid var(--yellow); } .rcard.s-building { border-left: 3px solid var(--cyan); }
+.rhead { display: grid; grid-template-columns: minmax(150px, 210px) minmax(120px, 170px) 1fr; gap: 6px 18px; align-items: baseline; }
+.rhead h3 { margin: 0; font-size: 21px; color: var(--fg); }
+.rhead h3 a { color: inherit; text-decoration: none; } .rhead h3 a:hover { color: var(--cyan); }
+.rhead .ver { font-family: var(--mono); font-size: 13px; color: var(--yellow); }
+.rhead .rel { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.rhead .rel b { color: var(--fg); font-weight: 500; }
+@media (max-width: 760px) { .rhead { grid-template-columns: 1fr; } }
+.line { margin: 8px 0 0; font-size: 16px; }
+.gates { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 5px; max-width: none; }
+.gates li { display: grid; grid-template-columns: 118px 1fr; gap: 10px; align-items: baseline; font-size: 16px; }
+.gates li.met .gt { color: var(--dim); }
+.gm { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.gm::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 6px; vertical-align: -1px; }
+.gm.met { color: var(--green); } .gm.met::before { background: var(--green); }
+.gm.open { color: var(--fg); } .gm.open::before { outline: 1px solid var(--fg); outline-offset: -1px; }
+.gm.go { color: var(--yellow); } .gm.go::before { background: var(--yellow); }
+.gm.after { color: var(--dim); } .gm.after::before { outline: 1px solid var(--dim); outline-offset: -1px; }
+@media (max-width: 560px) { .gates li { grid-template-columns: 1fr; gap: 0; } }
+a.ref { font-family: var(--mono); font-size: 12px; font-weight: 600; color: var(--yellow); text-decoration: underline dotted; text-underline-offset: 3px; margin-left: 6px; white-space: nowrap; }
+a.ref:hover { text-decoration-style: solid; }
+a.ref.done { color: var(--green); text-decoration: line-through; }
+details.more { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+details.more > summary { cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; color: var(--dim); }
+details.more > summary:hover { color: var(--cyan); }
+details.more > summary b { color: var(--fg); font-weight: 500; }
+details.more[open] > summary { margin-bottom: 8px; }
+details.more ul { margin: 0; padding-left: 18px; max-width: none; font-size: 15px; color: var(--dim); }
+details.more ul li { margin: 2px 0; }
+.tw { overflow-x: auto; border: 1px solid var(--line); background: var(--bg); }
+table.d { border-collapse: collapse; width: 100%; font-size: 15px; }
+table.d th { font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.d td { padding: 6px 10px; border-bottom: 1px solid rgba(38,44,61,.6); vertical-align: top; }
+table.d tr:last-child td { border-bottom: 0; }
+table.d td.m { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+table.d td.m a.ref { margin-left: 0; }
+table.d td.m { width: 1%; }
+table.d tr.done td { color: var(--dim); text-decoration: line-through; }
+.by { font-family: var(--mono); font-size: 12px; color: var(--dim); margin-top: 10px; }
+.by.first { color: var(--yellow); }
+.keyrow { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 6px; color: var(--dim); }
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <span><a href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><b>EDGEMODDERS</b></a> / <a href="dashboard.html" style="color:inherit;text-decoration:none">DASHBOARD</a> / RELEASE READINESS</span>
+  <nav>
+    <a href="dashboard.html">Dashboard</a><a href="dashboard.html#owner">Owner</a><a href="dashboard.html#tests">Tests</a><a href="dashboard.html#tools">Tools</a>
+  </nav>
+</div></div>
+
+<div class="wrap">
+
+<header class="hero short">
+  <div class="eyebrow">// The EDGE platform &middot; manager's view</div>
+  <h1>Release <span>readiness.</span></h1>
+  <p class="lede">Where each tool stands on its next release: ready for your go, held by a gate, still being built, or with nothing gathered yet. A gate names the dashboard IDs that must be finished to meet it.</p>
+  <div class="asof" id="asof"></div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<section style="margin-top:30px">
+  <p class="sub">A gate is one thing the next release waits on. <b>Met</b> gates stay listed. <b>Your go</b> is a gate only the owner can meet: a decision, an account, the word to release. A tool is <b>ready</b> when nothing but your go is left. <b>After</b> marks a test that may also run after the release. An ID opens its row on the dashboard.</p>
+  <div class="keyrow">
+    <span class="gm met">Met</span><span class="gm open">Open</span><span class="gm go">Your go</span><span class="gm after">After</span>
+  </div>
+</section>
+
+<div id="groups"></div>
+
+<section>
+  <p class="sub" style="margin-top:40px">Drawn from <code>docs/assets/dashboard/status.js</code>: each tool's <code>nextRelease</code> (<code>state</code>, <code>gates</code>, <code>needs</code>), kept by the tool's own session. EDGEmodders is a community project. Not affiliated with CD PROJEKT RED. Built with thanks to WolvenKit and the wider Cyberpunk 2077 modding community.</p>
+</section>
+
+</div>
+
+<script>
+// status.js is loaded with the time in its address, so this page never shows an old copy (other sessions change the file many times a day).
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var GH = "https://github.com/Edgemodders/";
+  // The fixed words for a tool's release state, in the order the page shows them.
+  var STATES = [
+    { key: "ready", title: "Ready for your go", kind: "done", says: "Built and tested. Only the owner's go is left." },
+    { key: "gated", title: "Held by a gate", kind: "test", says: "Built, with a test or another tool's work still open." },
+    { key: "building", title: "Being built", kind: "prog", says: "Work for the next release is not all built yet." },
+    { key: "nothing gathered", title: "Nothing gathered", kind: "plan", says: "Nothing is waiting to be released." },
+    { key: "no release planned", title: "No release planned", kind: "plan", says: "" }
+  ];
+  var st = document.createElement("script");
+  st.src = "assets/dashboard/status.js?t=" + Date.now();
+  st.onload = draw;
+  st.onerror = function () { $("asof").textContent = "The status file did not load (assets/dashboard/status.js)."; };
+  document.head.appendChild(st);
+
+  function draw() {
+    var S = window.EDGE_STATUS;
+    if (!S) { $("asof").textContent = "The status file did not load (assets/dashboard/status.js)."; return; }
+    var tools = S.tools;
+    // Every item that waits on the owner, by its ID.
+    var items = {};
+    tools.forEach(function (t) {
+      (t.ownerActions || []).forEach(function (a) { if (a && a.ref) items[a.ref] = { tool: t.name, what: a.what, since: a.since, done: a.done, kind: "Action" }; });
+      (t.ownerSpotTests || []).forEach(function (s) { if (s && s.ref) items[s.ref] = { tool: t.name, what: (s.id ? s.id + " " : "") + s.feature, since: s.since, done: s.done || (String(s.status).toLowerCase() === "passed" ? "passed" : ""), kind: "Spot test" }; });
+    });
+    var refLink = function (r) { var it = items[r]; return '<a class="ref' + (it && it.done ? " done" : "") + '" href="dashboard.html#' + esc(r) + '" title="' + esc(it ? (it.done ? "Done " + it.done + ": " : "Open: ") + it.what : "Not on the dashboard") + '">' + esc(r) + "</a>"; };
+    var rows = tools.map(function (t) {
+      var nr = t.nextRelease || {}, gates = nr.gates || [];
+      var state = STATES.some(function (s) { return s.key === nr.state; }) ? nr.state : "";
+      var open = gates.filter(function (g) { return !g.done; });
+      var hard = open.filter(function (g) { return !g.go && !g.after; });
+      var need = [];
+      open.forEach(function (g) { if (!g.after) (g.refs || []).forEach(function (r) { if (need.indexOf(r) < 0 && !(items[r] && items[r].done)) need.push(r); }); });
+      var named = [];
+      gates.forEach(function (g) { (g.refs || []).forEach(function (r) { if (named.indexOf(r) < 0) named.push(r); }); });
+      var others = Object.keys(items).filter(function (r) { return items[r].tool === t.name && !items[r].done && named.indexOf(r) < 0; });
+      var tests = (t.handTests || []).filter(function (x) { return String(x.status).toLowerCase() !== "passed"; });
+      var waitedBy = [];
+      tools.forEach(function (o) { (o.waitingOn || []).forEach(function (w) { if (w && w.who === t.name && !w.done) waitedBy.push({ tool: o.name, what: w.what, ref: w.ref }); }); });
+      return { t: t, nr: nr, state: state, gates: gates, open: open, hard: hard, need: need, others: others, tests: tests, waitedBy: waitedBy };
+    });
+
+    var asof = function (when, exact) { $("asof").innerHTML = "Last updated <b>" + esc(exact || when) + "</b> &middot; " + tools.length + " tools &middot; source <b>docs/assets/dashboard/status.js</b> &middot; <a href='dashboard.html'>the dashboard</a>"; };
+    asof(S.asOf);
+    if (window.fetch) fetch("assets/dashboard/updated.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).then(function (u) {
+      if (!u || !u.updated) return;
+      var d = new Date(u.updated), p = function (n) { return (n < 10 ? "0" : "") + n; };
+      asof(u.updated, d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()) + " " + p(d.getHours()) + ":" + p(d.getMinutes()));
+    }).catch(function () {});
+
+    var filter = "";
+    var count = function (k) { return rows.filter(function (r) { return r.state === k; }).length; };
+    var allNeed = [];
+    rows.forEach(function (r) { r.need.forEach(function (x) { if (allNeed.indexOf(x) < 0) allNeed.push(x); }); });
+    function drawKpis() {
+      var k = function (key, n, l, s) { return '<button type="button" class="kpi" data-k="' + esc(key) + '" aria-pressed="' + (filter === key) + '"><div class="n">' + n + '</div><div class="l">' + l + '</div><div class="s">' + s + "</div></button>"; };
+      $("kpis").innerHTML = STATES.slice(0, 4).map(function (s) {
+        return k(s.key, count(s.key), '<span class="stw k-' + s.kind + '">' + esc(s.title) + "</span>", esc(s.says)); }).join("") +
+        '<a class="kpi" href="dashboard.html#owner" style="text-decoration:none"><div class="n">' + allNeed.length + '</div><div class="l"><span class="stw k-plan">IDs the gates name</span></div><div class="s">open on the dashboard, yours to finish</div></a>';
+    }
+    $("kpis").addEventListener("click", function (e) { var b = e.target.closest("button.kpi"); if (!b) return; filter = filter === b.dataset.k ? "" : b.dataset.k; drawKpis(); drawGroups(); });
+
+    var more = function (title, n, body) { return '<details class="more"><summary>' + title + " <b>" + n + "</b></summary>" + body + "</details>"; };
+    var idTable = function (refs) {
+      return '<div class="tw"><table class="d"><thead><tr><th>ID</th><th>Tool</th><th>What</th><th>Since</th></tr></thead><tbody>' + refs.map(function (r) {
+        var it = items[r] || {};
+        return "<tr" + (it.done ? ' class="done"' : "") + '><td class="m">' + refLink(r) + '</td><td class="m">' + esc(it.tool || "") + "</td><td>" + esc(it.what || "Not on the dashboard") + (it.done ? " (done " + esc(it.done) + ")" : "") + '</td><td class="m">' + esc(it.since || "") + "</td></tr>"; }).join("") + "</tbody></table></div>";
+    };
+    function card(r) {
+      var t = r.t, nr = r.nr;
+      var rel = t.lastTag ? "last <b>" + esc(t.lastTag) + "</b>" + (t.lastTagDate ? " &middot; " + esc(t.lastTagDate) : "") + (t.commitsSinceTag ? " &middot; <b>" + t.commitsSinceTag + "</b> commits since" : " &middot; nothing since") : "never released";
+      var met = r.gates.length - r.open.length;
+      var fig = r.gates.length ? "<b>" + met + "</b> of " + r.gates.length + " gates met" + (r.hard.length ? " &middot; <b>" + r.hard.length + "</b> open" : "") + (r.open.some(function (g) { return g.go; }) ? " &middot; waits on your go" : "") : "";
+      var gates = r.gates.length ? '<ul class="gates">' + r.gates.map(function (g) {
+        var m = g.done ? ["met", "Met " + g.done] : g.go ? ["go", "Your go"] : g.after ? ["after", "After"] : ["open", "Open"];
+        return '<li class="' + (g.done ? "met" : "") + '"><span class="gm ' + m[0] + '">' + esc(m[1]) + '</span><span class="gt">' + esc(g.what) + (g.refs || []).map(refLink).join("") + "</span></li>"; }).join("") + "</ul>"
+        : '<p class="line" style="color:var(--dim)">' + (r.state === "building" ? "No gate is named yet: the work for the next release is still being gathered." : r.state ? "No gates: nothing waits on a release." : "Its entry does not say where its next release stands.") + "</p>";
+      var parts = [];
+      if (r.need.length) parts.push(more("IDs to finish for this release", r.need.length, idTable(r.need)));
+      var otherBits = [];
+      if (r.others.length) otherBits.push(idTable(r.others));
+      if (r.tests.length) { var w = {}; r.tests.forEach(function (x) { var k2 = x.waits || "not sorted"; w[k2] = (w[k2] || 0) + 1; });
+        otherBits.push('<p class="line" style="font-size:15px;color:var(--dim)">' + r.tests.length + " hand tests not passed: " + Object.keys(w).map(function (k2) { return w[k2] + " wait on " + esc(k2); }).join(", ") + '. <a href="dashboard.html#tests">The Tests section</a> lists them.</p>'); }
+      if (otherBits.length) parts.push(more("Also open for this tool, not named by a gate", r.others.length + (r.tests.length ? " IDs, " + r.tests.length + " tests" : " IDs"), otherBits.join("")));
+      if (r.waitedBy.length) parts.push(more("Waiting on this tool", r.waitedBy.length, "<ul>" + r.waitedBy.map(function (w2) { return "<li><b style='color:var(--fg);font-weight:500'>" + esc(w2.tool) + "</b>: " + esc(w2.what) + (w2.ref ? " (" + esc(w2.ref) + ")" : "") + "</li>"; }).join("") + "</ul>"));
+      var needs = (nr.needs || []).filter(function (n) { return typeof n === "string" || !n.done; });
+      if (needs.length) parts.push(more("Notes from the tool's entry", needs.length, "<ul>" + needs.map(function (n) { return "<li>" + esc(typeof n === "string" ? n : n.what) + "</li>"; }).join("") + "</ul>"));
+      var by = nr.gatesBy ? '<div class="by">Confirmed by ' + esc(nr.gatesBy) + "</div>" : '<div class="by first">A first pass by EDGEweb&rsquo;s session from the tool&rsquo;s entry: not yet confirmed by its own session</div>';
+      return '<article class="rcard s-' + esc(r.state.replace(/ /g, "-")) + '" id="r-' + esc(t.name.toLowerCase()) + '"><div class="rhead"><h3><a href="dashboard.html#t-' + esc(t.name.toLowerCase()) + '">' + esc(t.name) + '</a></h3><span class="ver">' + (nr.version ? "next: " + esc(nr.version) : "next: not numbered") + '</span><span class="rel">' + rel + (t.version ? " &middot; main is " + esc(t.version) : "") + (fig ? " &middot; " + fig : "") + "</span></div>" + gates + parts.join("") + by + "</article>";
+    }
+    function drawGroups() {
+      var groups = STATES.concat([{ key: "", title: "Not said", kind: "plan" }]);
+      $("groups").innerHTML = groups.filter(function (s) { return !filter || s.key === filter; }).map(function (s) {
+        var mine = rows.filter(function (r) { return r.state === s.key; });
+        if (!mine.length) return "";
+        mine.sort(function (a, b) { return a.hard.length - b.hard.length || a.t.name.localeCompare(b.t.name); });
+        return '<section class="group"><h2><span class="stw k-' + s.kind + '" style="font-size:13px">' + esc(s.title) + '</span> <span class="n">' + mine.length + (mine.length === 1 ? " tool" : " tools") + '</span></h2><div class="rule"></div><div class="cards">' + mine.map(card).join("") + "</div></section>"; }).join("");
+    }
+    drawKpis();
+    drawGroups();
+    // A link to one tool's card (release.html#r-rednode) lands on it once the page is drawn.
+    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  }
+})();
+</script>
+</body>
+</html>

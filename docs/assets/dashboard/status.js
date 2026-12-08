@@ -634,6 +634,12 @@ window.EDGE_STATUS = {
     "version": "0.4.7",
     "needs": [
      "Nothing built for it yet: C6b and C6c are next"
+    ],
+    "state": "building",
+    "gates": [
+     {
+      "what": "C6b and C6c built and tested: nothing is built for 0.4.7 yet"
+     }
     ]
    },
    "handTests": [
@@ -1030,6 +1036,31 @@ window.EDGE_STATUS = {
     "needs": [
      "The owner's Nexus account fix, then the owner's go (RN23)",
      "Main is 0.89.0 with the untested input spike: release 0.88.0 from a release/0.88.0 branch at 0d6c4bd, or after the spike's run"
+    ],
+    "state": "ready",
+    "gates": [
+     {
+      "what": "Every in-game test for 0.88.0 passed: a window on a surface, test sessions, Edit in a title bar, world.move on a person",
+      "refs": [
+       "RN16",
+       "RN18",
+       "RN19",
+       "RN21"
+      ],
+      "done": "2026-12-07"
+     },
+     {
+      "what": "The owner's choice of what to release: a release/0.88.0 branch at 0d6c4bd, or main after the input spike's run",
+      "go": true
+     },
+     {
+      "what": "The owner's Nexus account fix, then the owner's go",
+      "refs": [
+       "RN23",
+       "ER2"
+      ],
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -1828,7 +1859,9 @@ window.EDGE_STATUS = {
     "needs": [
      "REDcode 0.10.18 released 2026-12-02 with redcode-mcp 0.8.0, @edgemodders/world-view 0.2.0 and the EDGEanim pack 0.1.0 (Nexus 40375); the wiki brought to 0.10.18 the same day. Nothing is gathered for the next release yet",
      "In progress, agreed 2026-12-02: the timeline's TL10 (hands for the owner's phone scene in EDGEmobile's Chooms). Its first part is built (2026-12-02): hand poses from the game's own clips (Pose, Amount, Wrist) and Curl toward the game's fist, check:hands 23 of 23, hand test HP1 to HP8 not run. Choosing bones built the same day (the Bones tab's choice, Grow, Shrink, Children, Only, and clips laid on the chosen bones), hand test CB1 to CB10 not run. Next in it: copy and paste across clips. Then TL9 (V's first person view and camera lane), then TL8 (a prop lane)"
-    ]
+    ],
+    "state": "building",
+    "gates": []
    },
    "handTests": [
     {
@@ -2638,7 +2671,9 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "REDbridge 0.23.0 released 2026-12-05 (#28's fix); the wiki brought to 0.23.0 the same day. Nothing is gathered for the next release yet"
-    ]
+    ],
+    "state": "nothing gathered",
+    "gates": []
    },
    "handTests": [
     {
@@ -2906,6 +2941,24 @@ window.EDGE_STATUS = {
      "Requirements (M6 part 3) plus the fixes from the owner's FOMOD and Vortex tests of 2026-12-04, no preview flag, and #17 and #18 (REDmod with a spaced game path, project folders, Reveal in File Explorer), all on main",
      "Waits on a fix to the owner's account, expected in a few days (2026-12-04); then the owner says go",
      "Hand tests 45 to 52, on a test build now or after the release (ED8, ED9; 48 waits on a free Nexus account)"
+    ],
+    "state": "ready",
+    "gates": [
+     {
+      "what": "Hand tests 45 to 52, on a test build now or after the release (48 waits on a free Nexus account)",
+      "refs": [
+       "ED8",
+       "ED9"
+      ],
+      "after": true
+     },
+     {
+      "what": "The fix to the owner's Nexus account, then the owner's go",
+      "refs": [
+       "ER2"
+      ],
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -3379,6 +3432,20 @@ window.EDGE_STATUS = {
     "version": "0.14.1",
     "needs": [
      "Prepared on main 2026-12-03 (7ca5163): Open in REDcode and Tools switched on. One test added 2026-12-04, the scene's name in Selected Scene, passed in game the same day on test 34. Held at the owner's word until their Nexus account works again (a release goes to GitHub and Nexus together); only the owner can say when"
+    ],
+    "state": "ready",
+    "gates": [
+     {
+      "what": "Prepared on main (7ca5163); the one test added for it passed in the game",
+      "done": "2026-12-04"
+     },
+     {
+      "what": "Held until the owner's Nexus account works again; only the owner can say when",
+      "refs": [
+       "ER2"
+      ],
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -3775,6 +3842,20 @@ window.EDGE_STATUS = {
      "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 passed 2026-12-05 (the owner): a voiced line heard in the game with its subtitle, through EDGEquest main's voice-over map (776324f)",
      "Voice Lines' .wem line counts the panel's lines, and the quest's when they differ ('8 of 8 takes here, 16 of 16 in the quest'): EDGEquest's finding of 2026-12-05, fixed on main 551494a; as expected by script the same night (EDGEweb, V2 round 6)",
      "Nexus: both files' descriptions under Nexus's 255 characters (#15, closed; main f41a177); they reach Nexus with this release, after the owner's Nexus hold"
+    ],
+    "state": "ready",
+    "gates": [
+     {
+      "what": "The hand tests of what is gathered on main passed: #13 speakLine, Pick a game sound to replace, the Line menu, the .wem step with a voiced line heard in the game",
+      "done": "2026-12-05"
+     },
+     {
+      "what": "The owner's Nexus hold lifted, then the owner's go",
+      "refs": [
+       "ER2"
+      ],
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -3996,6 +4077,23 @@ window.EDGE_STATUS = {
      "The owner's Nexus account fix, then the owner's go",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
+    ],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "Layers on a prop's part (#22): the owner's answer to step 5's look",
+      "refs": [
+       "EM11"
+      ]
+     },
+     {
+      "what": "The owner's Nexus account fix, then the owner's go",
+      "refs": [
+       "EM10",
+       "ER2"
+      ],
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -4370,6 +4468,22 @@ window.EDGE_STATUS = {
     "needs": [
      "Phone calls in quests",
      "Copy Scene from a game scene into a quest"
+    ],
+    "state": "building",
+    "gates": [
+     {
+      "what": "Phone calls in quests"
+     },
+     {
+      "what": "Copy Scene from a game scene into a quest"
+     },
+     {
+      "what": "The owner asks for the release run when both are ready",
+      "refs": [
+       "EQ3"
+      ],
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -4671,6 +4785,19 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "Nexus page 37293 published by the owner"
+    ],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The Project view test (0.1.4): the owner's answer to step 6's look",
+      "refs": [
+       "EH5"
+      ]
+     },
+     {
+      "what": "Nexus page 37293 published by the owner",
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -4827,7 +4954,12 @@ window.EDGE_STATUS = {
      }
     ]
    },
-   "nextRelease": null,
+   "nextRelease": {
+    "version": null,
+    "needs": [],
+    "state": "nothing gathered",
+    "gates": []
+   },
    "handTests": [
     {
      "name": "1.140.2 fresh first start and Claude Code for EDGE setup",
@@ -4971,6 +5103,19 @@ window.EDGE_STATUS = {
      "Built: edgedeck-mcp 0.34.4, its wrapper probe passed 2026-11-28; the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
      "redcode-mcp waits on REDcode#44's release (fixed on REDcode's main, not on npm yet)",
      "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist"
+    ],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The evals run again"
+     },
+     {
+      "what": "redcode-mcp with game_start and game_stop asking first: waits on REDcode's release of #44 (fixed on REDcode's main, not on npm yet)"
+     },
+     {
+      "what": "The owner asks for the release",
+      "go": true
+     }
     ]
    },
    "handTests": [
@@ -5112,6 +5257,15 @@ window.EDGE_STATUS = {
     "version": "0.2.0",
     "needs": [
      "S5's hand test"
+    ],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "S5's hand test, Assistants and old saves",
+      "refs": [
+       "RS3"
+      ]
+     }
     ]
    },
    "handTests": [
@@ -5261,6 +5415,31 @@ window.EDGE_STATUS = {
     "needs": [
      "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words. F3a's, F3b's, F3c's and F3d's hand tests must pass before a release",
      "Next work: FM (looks and weathering on a part, layers and decals as a new look, seen live in the game; added by the owner 2026-11-29), clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26 and 29; 1.0 is props, clothing and NPC looks); a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
+    ],
+    "state": "building",
+    "gates": [
+     {
+      "what": "F3a to F3c in the game: Blender files onto the Desk, Fix Mesh, Edit in Blender",
+      "refs": [
+       "EF5"
+      ]
+     },
+     {
+      "what": "F3d Assistants in Blender: the hand test",
+      "refs": [
+       "EF7"
+      ]
+     },
+     {
+      "what": "FMa: the weathered look in the game, and the looks on the Overnight Results page",
+      "refs": [
+       "EF8",
+       "EF9"
+      ]
+     },
+     {
+      "what": "FMb Decals on a part: part B by script (EDGEweb's nightly run)"
+     }
     ]
    },
    "handTests": [
@@ -5589,6 +5768,42 @@ window.EDGE_STATUS = {
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
      "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdirector #1 is done: the notes script checks it)"
+    ],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The owner's Tests A to D in VS Code: A to D passed; left is S16, the clip tooltip",
+      "refs": [
+       "DR2",
+       "DR5"
+      ]
+     },
+     {
+      "what": "The new builds onto the owner's PC, the extension and the game app together",
+      "refs": [
+       "DR16"
+      ]
+     },
+     {
+      "what": "The owner's Tests E to I in the game, with the game app",
+      "refs": [
+       "DR1",
+       "DR9",
+       "DR10",
+       "DR11",
+       "DR12",
+       "DR13"
+      ]
+     },
+     {
+      "what": "GitHub setup (the social preview, the publish secrets) and a Nexus page",
+      "refs": [
+       "DR3"
+      ]
+     },
+     {
+      "what": "A Nexus summary block for the release's version in CHANGELOG.md"
+     }
     ]
    },
    "handTests": [
@@ -5999,6 +6214,45 @@ window.EDGE_STATUS = {
      "Nexus pages for EDGEmobile and Chooms!",
      "A first run of the release workflow",
      "README status line and badge naming the version"
+    ],
+    "state": "building",
+    "gates": [
+     {
+      "what": "C3: the owner's test in the game (Chooms! posts by themselves)",
+      "refs": [
+       "MB6"
+      ]
+     },
+     {
+      "what": "C4: images (the bundled pictures from the dossiers, generated photos with the player's key)",
+      "refs": [
+       "MB2"
+      ]
+     },
+     {
+      "what": "C5: DMs with Opus"
+     },
+     {
+      "what": "M5: installing on the phone, checked and finished",
+      "refs": [
+       "MB3"
+      ]
+     },
+     {
+      "what": "M4: a sample mobile app and a guide for modders, on EDGEmobile's docs site"
+     },
+     {
+      "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone, and Chooms!'s pages"
+     },
+     {
+      "what": "Nexus pages for EDGEmobile and Chooms!",
+      "refs": [
+       "MB1"
+      ]
+     },
+     {
+      "what": "A first run of the release workflow; README status line and badge"
+     }
     ]
    },
    "handTests": [
@@ -6271,6 +6525,24 @@ window.EDGE_STATUS = {
      "R3h: the first install on the server (docs/deploy.md), with free-speed downloads through nginx tested there",
      "R3f and R3g: Stripe, webhooks",
      "The owner agrees design draft 0.2 and the format"
+    ],
+    "state": "building",
+    "gates": [
+     {
+      "what": "The owner agrees design draft 0.2 and the format",
+      "refs": [
+       "MD1"
+      ]
+     },
+     {
+      "what": "R3f and R3g: Stripe, webhooks"
+     },
+     {
+      "what": "R3h: the first install on the server, with free-speed downloads through nginx tested there",
+      "refs": [
+       "MD4"
+      ]
+     }
     ]
    },
    "handTests": [
@@ -6558,6 +6830,30 @@ window.EDGE_STATUS = {
      "In EDGEkit: the ... menu opened with the item marked, and the note beside the button (edgekit.pointAt); the Steps panel kept for VS Code",
      "Calls going to the focused window (still the listening window)",
      "G2 built and tested; it needs the edgeguide key and a reveal command in REDcode, EDGEdeck, EDGEmat and EDGEwave (through their sessions)"
+    ],
+    "state": "building",
+    "gates": [
+     {
+      "what": "A Deploy that completes (G1's last step)",
+      "refs": [
+       "EG4"
+      ]
+     },
+     {
+      "what": "The tours' tests: Back and Close, question titles, Delete, Press it here",
+      "refs": [
+       "EG5"
+      ]
+     },
+     {
+      "what": "In EDGEkit: the ... menu opened with the item marked, and the note beside the button (edgekit.pointAt)"
+     },
+     {
+      "what": "Calls going to the focused window"
+     },
+     {
+      "what": "G2 built and tested"
+     }
     ]
    },
    "handTests": [
@@ -6707,6 +7003,24 @@ window.EDGE_STATUS = {
      "The hand test of the editor (E1, E2)",
      "The hand tests of Add to Project: in the editor, and the baked map in the game",
      "Several map mods installed together (each replaces the game's menu list today)"
+    ],
+    "state": "building",
+    "gates": [
+     {
+      "what": "The editor's hand tests: the map editor (E1, E2) and Add to Project",
+      "refs": [
+       "MP3"
+      ]
+     },
+     {
+      "what": "The baked map in the game",
+      "refs": [
+       "MP4"
+      ]
+     },
+     {
+      "what": "Several map mods installed together (each replaces the game's menu list today)"
+     }
     ]
    },
    "handTests": [
@@ -6913,7 +7227,9 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "Still research: nothing to install yet, and no release plan"
-    ]
+    ],
+    "state": "no release planned",
+    "gates": []
    },
    "handTests": [
     {
@@ -7019,7 +7335,14 @@ window.EDGE_STATUS = {
    },
    "nextRelease": {
     "version": null,
-    "needs": []
+    "needs": [],
+    "state": "ready",
+    "gates": [
+     {
+      "what": "The owner approves moving the v1 tag to the field-limit check on main (EDGErepo #1)",
+      "go": true
+     }
+    ]
    },
    "handTests": [
     {
@@ -7083,7 +7406,10 @@ window.EDGE_STATUS = {
    "planNote": "No phased plan: the site and wiki follow the tools.",
    "nextRelease": {
     "version": null,
-    "needs": []
+    "needs": [],
+    "state": "no release planned",
+    "gates": [],
+    "gatesBy": "EDGEweb session, 2026-12-08 (the site deploys from main at each push; no tagged release is planned)"
    },
    "handTests": [],
    "ownerSpotTests": [],
