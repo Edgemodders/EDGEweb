@@ -4101,14 +4101,25 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The owner's Nexus account fix, then the owner's go",
+      "what": "The owner's Nexus account fix, then the owner's go in EDGEmat's chat (at the go the EDGEmat session draws the README's status line and badge for 0.4.0, then starts the run)",
       "refs": [
        "EM10",
        "ER2"
       ],
       "go": true
+     },
+     {
+      "what": "After the release: the owner installs 0.4.0 from the Marketplace in a normal VS Code and runs Connect an assistant (each release's tests; the EDGEmat session installs the release's VSIX from the CLI first)",
+      "refs": [],
+      "after": true
+     },
+     {
+      "what": "After the release: every EDGEweb page about EDGEmat brought up to 0.4.0 (the wiki section, shared rows, the index card, the platform section), by the EDGEmat session",
+      "refs": [],
+      "after": true
      }
-    ]
+    ],
+    "gatesBy": "EDGEmat session, 2026-12-08 (from docs/testing.md and docs/progress.md: every test for 0.4.0 has passed but step 5's look, EM11; Wardrobe Designer 0.1.0 is its own release, and EM12's calibration pictures do not hold 0.4.0)"
    },
    "handTests": [
     {
@@ -4390,7 +4401,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-08 (The Project view passed by script on 69c1045, recorded in 9bd7a0e; 0.4.0 waits on EM11 and EM10)"
+   "checkedBy": "EDGEmat session, 2026-12-08 (0.4.0's release gates confirmed: gated on EM11; the go gate EM10 and ER2; two after-release gates added)"
   },
   {
    "name": "EDGEquest",
