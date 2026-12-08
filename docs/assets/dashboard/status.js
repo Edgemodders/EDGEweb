@@ -7028,21 +7028,33 @@ window.EDGE_STATUS = {
     "state": "building",
     "gates": [
      {
-      "what": "The editor's hand tests: the map editor (E1, E2) and Add to Project",
+      "what": "The editor's hand tests, by the owner: the map editor, markers, districts and gangs (E1, E2) and Add to Project in the editor (E3). Both ran as expected by script",
       "refs": [
        "MP3"
       ]
      },
      {
-      "what": "The baked map in the game",
+      "what": "The baked map in the game (E3, and the script half of E4, the hub's Maps list): its first run in the game, then the fixes it calls for",
       "refs": [
        "MP4"
       ]
      },
      {
-      "what": "Several map mods installed together (each replaces the game's menu list today)"
+      "what": "E4's spike, several map mods installed together (each replaces the game's menu list today): not built"
+     },
+     {
+      "what": "E5's own work: the docs, the pictures, the Nexus page's text and the changelog's release section: not started"
+     },
+     {
+      "what": "The extension's Nexus page, which the owner makes when the release is near (nexus/ has no page number yet), and the owner's word that Nexus uploads may go on",
+      "go": true
+     },
+     {
+      "what": "The owner's choice of the dragged marker's height rule (one of three; the one built was chosen in the owner's place)",
+      "go": true
      }
-    ]
+    ],
+    "gatesBy": "REDnode session (EDGEmap is worked from it), 2026-12-08"
    },
    "handTests": [
     {
