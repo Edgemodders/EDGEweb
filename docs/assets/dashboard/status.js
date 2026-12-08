@@ -5121,16 +5121,22 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
-      "what": "The evals run again"
+      "what": "Update from GitHub, the VS Code half: the owner signs in once under the scratch config, then steps 3 to 6 run by script (EDGEweb). The test was run after 0.2.1 and has not passed, so it holds 0.2.3",
+      "refs": ["EC4"]
      },
      {
-      "what": "redcode-mcp with game_start and game_stop asking first: waits on REDcode's release of #44 (fixed on REDcode's main, not on npm yet)"
+      "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls)"
      },
      {
       "what": "The owner asks for the release",
       "go": true
+     },
+     {
+      "what": "redcode-mcp 0.8.x with game_start and game_stop asking first, on npm (REDcode#44, fixed on REDcode's main). It does not hold 0.2.3, which keeps redcode-mcp 0.7.0: it joins 0.2.3 if it is out first, otherwise a later version",
+      "after": true
      }
-    ]
+    ],
+    "gatesBy": "EDGEchat session, 2026-12-08 (from EDGEchat's CLAUDE.md and docs/testing.md)"
    },
    "handTests": [
     {
