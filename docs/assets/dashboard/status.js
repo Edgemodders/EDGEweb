@@ -4370,6 +4370,14 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "owner",
      "note": "Passed 2026-12-05 (the owner, with EDGEwave's session; EDGEwave's V2 step 17, recorded in EDGEwave ca98d48). Make wrote `loc\\en-us\\voiceovermap.json` with 4 rows, each with V's `_f_` and `_m_` `.wem`, listed under `vomaps:`; in the game a voiced line was heard in its voice, with its subtitle. No line-length entry was needed. Not covered: the other V gender, and whether the line was cut short."
+    },
+    {
+     "name": "The Project view (Project Quests becomes Project, with made files, Reveal and Copy Path)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "Built 2026-12-07 (4afaf80; the EDGE Project view convention, EDGEweb for the owner). Editor only, in a copy of EDGEquest_Q2; npm run unit 14 of 14 passed. EDGEweb's session runs it by script in the trial EDGEkit",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [
@@ -4511,7 +4519,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-05 (waits and ref on the open hand tests: #7 owner EQ11, test 9 owner EQ12, X1 nothing; in-game test 10 passed, EQ13)"
+   "checkedBy": "EDGEquest session, 2026-12-07 (the Project view built, 4afaf80; its hand test waits on EDGEweb's script)"
   },
   {
    "name": "EDGEhack",
