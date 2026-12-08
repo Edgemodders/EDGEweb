@@ -6346,6 +6346,14 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Built 2026-12-07; tested against stand-ins for GitHub and Auth0 (packages/server/test/publish.test.mjs). Needs the EDGEmods GitHub App first (MD13; docs/github-app-setup.md)"
+    },
+    {
+     "name": "The EDGEmods MCP server reads scores and reviews from a local site: mods_search with sort rated, mods_info's score line, mods_reviews (RV5)",
+     "waits": "script",
+     "steps": "EDGEmods commit 769e401: the website on a scratch clone (docs/testing.md, \"The website on this PC\", without sign-in), then the MCP server (extensions/edgemods/dist/mcp.js --site <the site>) through an MCP client. Expect: mods_search {sort: rated} lists both test mods with \"score not rated yet (0 of 3 reviews)\"; mods_info edgemods-test-mod has \"EDGEmod Reviews score: not rated yet (0 of 3 reviews).\"; mods_reviews edgemods-test-mod says \"is not rated yet: 0 of 3 reviews\" and \"No reviews yet.\"; the tool list has mods_reviews and nothing that writes a review",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Added 2026-12-07 at EDGEweb's ask. The automated tests run the same against a stand-in site (extensions/edgemods 51, rednode 11 on 769e401)"
     }
    ],
    "ownerSpotTests": [],
