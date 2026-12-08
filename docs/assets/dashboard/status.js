@@ -6681,6 +6681,14 @@ window.EDGE_STATUS = {
      "ranBy": "script",
      "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: a map opens in the view it was last left in (place, distance, tilt, turn, Top), across a closed tab and a reloaded window; the view is kept on this PC and is not in the map file; a map not saved yet has none. Built on main at 3f95785 on 2026-12-07; to be run by script by EDGEweb's session",
      "waits": "script"
+    },
+    {
+     "name": "A dragged marker's height (0.2.0, on main)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Editor only: a marker dragged onto a model takes the model's height, dragged off every model it keeps its own (it dropped to 0 before). The rule was chosen on 2026-12-07 by EDGEweb's nightly run in the owner's place, not by the owner, who has three options; one constant in src/markerDrop.ts. Built on main on 2026-12-07; to be run by script by EDGEweb's session",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [],
