@@ -4408,9 +4408,9 @@ window.EDGE_STATUS = {
     {
      "name": "The Project view (Project Quests becomes Project, with made files, Reveal and Copy Path)",
      "steps": 7,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
-     "note": "Built 2026-12-07 (4afaf80; the EDGE Project view convention, EDGEweb for the owner). Editor only, in a copy of EDGEquest_Q2; npm run unit 14 of 14 passed. EDGEweb's session runs it by script in the trial EDGEkit",
+     "note": "Built 2026-12-07 (4afaf80; the EDGE Project view convention, EDGEweb for the owner). Run by script 2026-12-07 at 3f2d936: 6 of 7 steps as expected; step 5 differed (a deleted made file stayed until Refresh). Fixed 2026-12-08 (dfec203: the made files are watched; one Refresh in the palette); step 5 to run again. npm run unit 34 of 34",
      "waits": "script"
     }
    ],
@@ -4553,7 +4553,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-07 (the Project view built, 4afaf80; its hand test waits on EDGEweb's script)"
+   "checkedBy": "EDGEquest session, 2026-12-08 (the Project view run by script: 6 of 7, step 5 fixed in dfec203 and to run again; EDGEhack #4 filed)"
   },
   {
    "name": "EDGEhack",
