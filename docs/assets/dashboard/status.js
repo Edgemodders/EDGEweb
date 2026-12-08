@@ -5254,10 +5254,9 @@ window.EDGE_STATUS = {
     {
      "name": "The Project view (the open REDcode project's EDGEfab props, from the Desk and the Library)",
      "steps": 7,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key",
-     "waits": "script",
-     "note": "Built 2026-12-07 at the owner's ask through EDGEweb (the tools' Project view convention). Part A offline passed (project-view-check.mjs, 15 checks). Part B by EDGEweb's script 2026-12-07 on 0e20365: all as expected but step 6's first half (a prop's folder deleted or moved not noticed until Refresh); fixed 2026-12-08 in 9ac30c5 (dist/edgefab-0.2.1-9ac30c5.vsix: a watcher on source\\raw, a read whenever the view shows). Step 6 to run again. testing.md \"The Project view\""
+     "note": "Passed 2026-12-08. Part A offline (project-view-check.mjs, 15 checks). Part B by EDGEweb's script, all 7 steps: 2026-12-07 on 0e20365, step 6's first half differed (a prop's folder deleted or moved not noticed until Refresh); fixed in 9ac30c5 (a watcher on source\\raw, a read whenever the view shows) and step 6 run again 2026-12-08, as expected (0.4 s). testing.md \"The Project view\""
     },
     {
      "name": "F3d Assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server; fab_edit 'last' and EDGEfab's checks after each save)",
@@ -5438,7 +5437,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-08 (EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
+   "checkedBy": "EDGEfab session, 2026-12-08 (the Project view passed: step 6 again on 9ac30c5 by EDGEweb's script; earlier that day, EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdirector",
