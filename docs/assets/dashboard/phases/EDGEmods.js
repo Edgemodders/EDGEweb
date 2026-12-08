@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmods"] = {
- "checkedBy": "EDGEmods session, 2026-12-04",
+ "checkedBy": "EDGEmods session, 2026-12-07",
  "phases": {
   "R1": {
    "summary": "The `edgemods.json` format: the small file in every mod's repository that says what the mod is, its files and what it needs. A validator explains any problem in plain words.",
@@ -24,8 +24,8 @@ window.EDGE_PHASES["EDGEmods"] = {
    "updated": "2026-12-04"
   },
   "R2": {
-   "summary": "The registry and its merge checks: a mod gets on EDGEmods by a pull request that adds one small file, and checks (its files, its metadata, a malware scan) merge it by themselves when everything passes.",
-   "built": "Built 2026-10-17 (`packages/checks`, `.github/workflows/registry.yml`, `registry/`). The GitHub App is set up. Two test mods passed and merged by themselves (pull requests #1 and #4). Since 2026-12-04 the release check runs the same checks on each new release of a listed mod.",
+   "summary": "The registry and its checks: the list of mods on EDGEmods, and the checks (its files, its metadata, a malware scan) every release passes before its files are offered. Since 2026-12-07 the list lives in the website's database and the checks run as the release check.",
+   "built": "Built 2026-10-17 (`packages/checks`). Two test mods passed and merged by themselves (pull requests #1 and #4). Since 2026-12-04 the release check runs the same checks on each release. On 2026-12-07 the owner moved the registry into the website's database (PW1): the `registry/` folder, `registry.yml` and the publish pull request are gone.",
    "left": [
     "The owner's review of how the registry works: the registry page (docs/registry.md, linked below), part of MD1. There is no hand test of its own: the test mods' pull requests were its test",
     "Connecting the checks to the live site (the blocklist and recording results): at the deploy, R3h, docs/deploy.md step 7"
@@ -66,7 +66,7 @@ window.EDGE_PHASES["EDGEmods"] = {
      "source": "EDGEmods docs/deploy.md, step 7"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-07"
   },
   "R3d": {
    "summary": "Downloads on the website: signed in, anyone downloads any file of a mod. Each download counts once per person, file and day; mods show their counts; the Account page lists what you downloaded and says when a newer version is out.",
@@ -100,7 +100,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "The website on this PC (see Before)",
       "Any EDGEmods account: GitHub, Google or email"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nOn a PC a download goes straight to the file on GitHub; the free speed limit works only through nginx on the server.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nOn a PC a download goes straight to the file on GitHub; the free speed limit works only through nginx on the server.",
      "steps": [
       {
        "n": "1",
@@ -189,7 +189,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "A private browser window, signed out, to see what visitors see",
       "The internet, for step 7 (it asks GitHub for the repository's number)"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nThe test changes only `data/site.db` on this PC, nothing on GitHub, and its own steps put everything back.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nThe test changes only `data/site.db` on this PC, nothing on GitHub, and its own steps put everything back.",
      "steps": [
       {
        "n": "1",
@@ -285,7 +285,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "Cyber Engine Tweaks in the game, for step 2",
       "Claude Code with the EDGEmods MCP server, for step 4 (the Claude Code test's step 1 adds it)"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nStep 2 deploys into the game folder through EDGEdeck; EDGEdeck's undo takes it out again. Windows may only flash VS Code's taskbar button instead of bringing it forward: look there.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nStep 2 deploys into the game folder through EDGEdeck; EDGEdeck's undo takes it out again. Windows may only flash VS Code's taskbar button instead of bringing it forward: look there.",
      "steps": [
       {
        "n": "1",
@@ -344,7 +344,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "Signed in to EDGEmods in VS Code (**EDGEmods: Sign in**) and on the website",
       "Claude Code"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.",
      "steps": [
       {
        "n": "1",
@@ -407,7 +407,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "The website on this PC, with the setup's step 5 done: the package list and `ingame=1` come from the release check records",
       "No sign-in"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.",
      "steps": [
       {
        "n": "1",
@@ -467,7 +467,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "The website on this PC, with the setup's step 5 done: the package list and `ingame=1` come from the release check records",
       "No sign-in"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.",
      "steps": [
       {
        "n": "1",
@@ -533,7 +533,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "Auth0 step 10, done on 2026-11-28 (`EDGEMODS_AUTH0_REDNODE_CLIENT_ID` is in `.env`)",
       "A phone or this PC's browser for the sign-in code"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nThis has never been tried in the game. Step 1 copies a folder into the game's REDnode apps folder by hand, outside EDGEdeck.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nThis has never been tried in the game. Step 1 copies a folder into the game's REDnode apps folder by hand, outside EDGEdeck.",
      "steps": [
       {
        "n": "1",
@@ -600,7 +600,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       "Auth0 step 10, done on 2026-11-28 (`EDGEMODS_AUTH0_REDNODE_CLIENT_ID` is in `.env`)",
       "A phone or this PC's browser for the sign-in code"
      ],
-     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`, then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --registry registry --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nThis has never been tried in the game. Step 1 copies a folder into the game's REDnode apps folder by hand, outside EDGEdeck.",
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), in Git Bash in `E:\\Modding\\Cyberpunk 2077\\EDGEmods`:\n1. `git pull`, `npm ci`, `npm run build`.\n2. Once only: add a line `EDGEMODS_CHECKS_SECRET=<any random text>` to `.env` at the checkout's top.\n3. `mkdir -p data`. Once only, put the two test mods on this PC's registry: `GITHUB_TOKEN=$(gh auth token) node packages/server/bin/edgemods-registry.mjs add CyberbuildsAI/edgemods-test-mod`, then the same with `CyberbuildsAI/edgemods-test-rednode` (on the owner's PC they were imported on 2026-12-07). Then `GITHUB_TOKEN=$(gh auth token) node packages/indexer/bin/edgemods-index.mjs --site-db data/site.db --out data/index.db`.\n4. Start the site and leave the window open: `EDGEMODS_DATA=data EDGEMODS_SHOW_UNCHECKED=1 node packages/server/bin/edgemods-server.mjs`. It prints `Sign-in: on, with <tenant>`.\n5. In a second Git Bash window, record the two test mods' release checks: `GITHUB_TOKEN=$(gh auth token) EDGEMODS_SITE=http://localhost:8800 node packages/checks/bin/release-check.mjs --mod edgemods-test-mod --version 1.0.0 --no-scan`, then the same with `--mod edgemods-test-rednode`. Each ends `The passing result is recorded on localhost:8800.` The records stay in `data/site.db`, so later sessions skip this step.\n6. Open http://localhost:8800 (`localhost`, not `127.0.0.1`). The home page shows 2 mods.\nTo stop the site, press Ctrl+C in its window.\nThis has never been tried in the game. Step 1 copies a folder into the game's REDnode apps folder by hand, outside EDGEdeck.",
      "steps": [
       {
        "n": "1",
@@ -627,6 +627,112 @@ window.EDGE_PHASES["EDGEmods"] = {
      "report": "The step that went otherwise, and REDnode's log lines for `edgemods`.",
      "result": "Not run. The app's libraries pass their tests against a stand-in site and Auth0 (`npm test --workspace rednode`).",
      "source": "EDGEmods docs/testing.md, test 6"
+    }
+   ]
+  },
+  "PW": {
+   "summary": "Publishing on the website: Add a mod puts an existing GitHub repository on EDGEmods. The modder connects GitHub through the EDGEmods GitHub App, picks a repository, fills in a short form, uploads a card and zips, writes the page in an editor, and presses Publish. The mod shows at once, marked Checking files, until its files pass the check. Its owner can edit the page later.",
+   "built": "Asked and decided by the owner on 2026-12-07, built that day in slices PW1 to PW5 on main: the registry in the website's database (PW1), the GitHub App and Connect GitHub (PW2), Add a mod (PW3), New: checking files (PW4), Edit the page, the page from the default branch and the App's webhook (PW5). Tested against stand-ins for GitHub and Auth0 (`packages/server/test/publish.test.mjs`).",
+   "left": [
+    "The owner makes the EDGEmods GitHub App and puts its lines in `.env` (MD13; docs/github-app-setup.md)",
+    "Then hand test 7, Add a mod, with a test repository of the owner's (MD13)",
+    "The App's webhook needs a public address: at the deploy (R3h)"
+   ],
+   "refs": [
+    "MD13"
+   ],
+   "links": [
+    {
+     "label": "The design",
+     "url": "https://edgemodders.github.io/EDGEmods/design.html#publishing-on-the-website-decided-the-owner-2026-12-07"
+    },
+    {
+     "label": "The GitHub App's setup",
+     "url": "https://edgemodders.github.io/EDGEmods/github-app-setup.html"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEmods/testing.html#7-add-a-mod-on-the-website"
+    }
+   ],
+   "updated": "2026-12-07",
+   "tests": [
+    {
+     "name": "Add a mod on the website: connect GitHub, pick a repository, fill in a draft, upload the card and a zip, write the page, Publish, then Edit the page (PW1 to PW5)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "on this PC, in a browser",
+     "ref": "MD13",
+     "time": "about 15 minutes, after the App's setup (about 10)",
+     "cost": "nothing",
+     "what": "An existing GitHub repository becomes a mod on EDGEmods from the website, with its own page written in the editor, and shows at once while its files are checked.",
+     "needs": [
+      "The EDGEmods GitHub App made and its lines in `.env` (EDGEmods docs/github-app-setup.md, steps 1 to 3); the site prints `Add a mod: on`",
+      "A public test repository of yours on GitHub, not on EDGEmods yet: Publish writes a commit and a release to it",
+      "A small `.zip` laid out like the game folder, and any picture for the card"
+     ],
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), started with `EDGEMODS_RELEASE_CHECK=local` in `.env` (the GitHub App's setup, step 3), at an address in the App's callback URLs: `http://localhost:8800`, or `http://192.168.1.232:8800` from another computer with that address in `EDGEMODS_PUBLIC_URL`.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Sign in (any way), then **Add a mod** in the menu",
+       "expect": "Five steps and **Connect GitHub**"
+      },
+      {
+       "n": "2",
+       "do": "**Connect GitHub**, and approve the App on GitHub",
+       "expect": "Back on Add a mod: \"Connected to GitHub as <you>\""
+      },
+      {
+       "n": "3",
+       "do": "**Give EDGEmods access to a repository**, install the App on the test repository only, then refresh Add a mod",
+       "expect": "The repository is listed as Ready"
+      },
+      {
+       "n": "4",
+       "do": "**Add this mod**",
+       "expect": "A draft with the name, id, summary and tags filled in from the repository, and a checklist that asks for a card, files and the page"
+      },
+      {
+       "n": "5",
+       "do": "Section 1: check the fields, **Save**. Section 2: pick the picture, **Upload**",
+       "expect": "The card shows, cropped to 2:1"
+      },
+      {
+       "n": "6",
+       "do": "Section 3: pick the zip, **Upload**",
+       "expect": "It is listed as Required, Main file. On GitHub, the repository has a draft release with it"
+      },
+      {
+       "n": "7",
+       "do": "Section 5: write a few lines in the editor, with a heading, bold text and a picture (the picture button). **Save the page**",
+       "expect": "The checklist says Ready"
+      },
+      {
+       "n": "8",
+       "do": "**Publish**",
+       "expect": "The mod's page, marked **New: checking files**, with your page text (not the README) and no download buttons. On GitHub: a commit \"Publish … on EDGEmods\" with `edgemods.json`, `edgemods/page.md` and the pictures under `images/`, and the release `v<version>`"
+      },
+      {
+       "n": "9",
+       "do": "Wait a minute or two, then reload the mod's page",
+       "expect": "The mark is gone, and **Mod manager** and **Manual download** are there (the release check ran on this PC)"
+      },
+      {
+       "n": "10",
+       "do": "**Add a mod** again",
+       "expect": "The repository says On EDGEmods"
+      },
+      {
+       "n": "11",
+       "do": "On the mod's page, **Edit the page**. Change a line and add another picture, **Save the page**",
+       "expect": "Back on the mod's page, \"The page is saved\", with the new text and picture. On GitHub: a commit \"Update the mod page on EDGEmods\""
+      }
+     ],
+     "after": "To take the test mod off this PC's registry: `node packages/server/bin/edgemods-registry.mjs remove <id>`, then rebuild the index. The commit and the release stay in your repository; delete them on GitHub if you like.",
+     "report": "The step that went otherwise, the website's terminal lines, and a screenshot.",
+     "result": "Not run. The automated tests run the same steps against stand-ins for GitHub and Auth0 (10 tests, `packages/server/test/publish.test.mjs`).",
+     "source": "EDGEmods docs/testing.md, test 7"
     }
    ]
   }
