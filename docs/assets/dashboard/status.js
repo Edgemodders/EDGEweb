@@ -3437,17 +3437,30 @@ window.EDGE_STATUS = {
     "state": "ready",
     "gates": [
      {
-      "what": "Prepared on main (7ca5163); the one test added for it passed in the game",
+      "what": "Prepared on main (7ca5163): every 0.14.1 test passed in the game (tests 32 to 34), Open in REDcode and Tools switched on",
+      "done": "2026-12-03"
+     },
+     {
+      "what": "The scene's name in Selected Scene, added after: its test passed in the game on test 34",
       "done": "2026-12-04"
      },
      {
-      "what": "Held until the owner's Nexus account works again; only the owner can say when",
+      "what": "Held until the owner's Nexus account works again (a release goes to GitHub and Nexus together); only the owner can say when",
       "refs": [
        "ER2"
       ],
       "go": true
+     },
+     {
+      "what": "At the release: the real date in the changelog's 0.14.1 heading and README's status line; the owner sets the Nexus page's REDnode requirement note to 0.81.0 or later",
+      "go": true
+     },
+     {
+      "what": "After the release: glance at Opened in Selected Scene in the release build; EDGEweb's wiki pages brought to 0.14.1; #6, #11, #12 closed",
+      "after": true
      }
-    ]
+    ],
+    "gatesBy": "EDGEbuilder session, 2026-12-08"
    },
    "handTests": [
     {
