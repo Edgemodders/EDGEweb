@@ -3171,7 +3171,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEbuilder",
    "code": "EB",
-   "ownerSeq": 4,
+   "ownerSeq": 5,
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
    "stage": "released",
@@ -3382,6 +3382,15 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "The Preview drawer's empty picture (Unreleased, in game)",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "EB5",
+     "note": "Found by the owner on 2026-12-08: with a person (Judy) picked, the Preview drawer's 3D picture stayed empty with no sign whether it was loading. People have no 3D preview yet; the reason is now written in the middle of the empty picture, and a spinner turns there while a model loads. Built the same day (3e4fd20), not deployed; build and smoke test pass. docs/testing.md, \"The Preview drawer's empty picture\""
+    },
     {
      "name": "Drops with no scene open (0.14.1, in game)",
      "steps": 4,
@@ -3655,6 +3664,11 @@ window.EDGE_STATUS = {
      "what": "Wiki screenshots for EDGEbuilder from the shot list: 5 missing (importing's import.webp shows broken now), 9 new for 0.14.0, 19 to retake; saved into EDGEweb's docs/assets/shots/inbox/",
      "since": "2026-11-27",
      "done": "2026-12-04"
+    },
+    {
+     "ref": "EB5",
+     "what": "Run EDGEbuilder's test \"The Preview drawer's empty picture\" (4 steps, in game) once a build with it is deployed: a person's preview says why it is empty, a model shows a spinner while it loads",
+     "since": "2026-12-08"
     }
    ],
    "risks": [
@@ -3663,7 +3677,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-04"
+   "checkedBy": "EDGEbuilder session, 2026-12-08"
   },
   {
    "name": "EDGEwave",
