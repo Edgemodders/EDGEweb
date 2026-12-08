@@ -6460,7 +6460,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-07",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-05 (E3 Add to Project built in 0.2.0 with the script half of E4; the two editor tests ran by script as expected, the owner's three hand tests not run; nothing of it in the game yet)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-07 (a Project view built on main, its editor-only test waits on a script run; E3 Add to Project built in 0.2.0 with the script half of E4; the two editor tests ran by script as expected, the owner's three hand tests not run; nothing of it in the game yet)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -6532,6 +6532,14 @@ window.EDGE_STATUS = {
      "note": "docs/testing.md. F5 in the EDGEmap repo, then the EDGEmap icon: the editor, loading the Hong Kong GLB files, markers, the filter, districts, gangs, save and reopen. The page alone was looked at outside VS Code with the Hong Kong models; run by script on the night of 2026-12-04 by EDGEweb's session, inside VS Code with real mouse events: all 17 steps as expected. Left for the owner (MP3): the 17 steps by hand, no game needed; above all step 3, whether the look is close enough to the game's map, which a script cannot judge, and picking several files at once in the Load model dialog",
      "waits": "owner",
      "ref": "MP3"
+    },
+    {
+     "name": "The Project view (0.2.0, on main)",
+     "steps": 11,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Editor only, nothing baked, packed or deployed: the Project view under Maps on a copy of the baked Hong Kong test project. No project open, the map row with its 13 files, what every map shares, open, Reveal in File Explorer and Copy Path, a second map file added and deleted, Refresh. Built on main at 753366c on 2026-12-07 (asked for by the owner through EDGEweb); to be run by script by EDGEweb's session. With REDcode installed the view follows REDcode's open project: not in these steps",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [],
