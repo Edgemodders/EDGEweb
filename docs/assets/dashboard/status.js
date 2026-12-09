@@ -5725,13 +5725,14 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "FMa: the looks to judge (Weathering on a part's two pictures; into the project, step 3)",
+      "what": "FM's looks to judge (FMa Weathering on a part's two pictures; FMa into the project, step 3; FMb part B, step 2)",
       "refs": [
        "EF9"
       ]
      },
      {
-      "what": "FMa into the project: step 5, Add to Library carries the look, by script on eb931a1"
+      "what": "FMa into the project: step 5, Add to Library carries the look, by script on eb931a1",
+      "done": "2026-12-08"
      },
      {
       "what": "FMa into the project: part C, the weathered vending machine in the game",
@@ -5740,10 +5741,14 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "FMb Decals on a part: part B, 5 VS Code steps, by script on eb931a1"
+      "what": "FMb Decals on a part: part B, 5 VS Code steps, by script on eb931a1 (step 2's Look is in the looks gate)",
+      "done": "2026-12-08"
      },
      {
-      "what": "FMb Decals on a part: part C in the game (an owner item once part B passes)"
+      "what": "FMb Decals on a part: part C, the decals in the game",
+      "refs": [
+       "EF10"
+      ]
      },
      {
       "what": "EDGEmat 0.4.0 released (layerPart on npm), then EDGEfab's edgemat-core pin raised from ~0.3.2 and the release tests run again; without it a weathered look is skipped"
@@ -5766,15 +5771,25 @@ window.EDGE_STATUS = {
      "ranBy": "script (EDGEweb), in VS Code; no game, no key",
      "waits": "owner",
      "ref": "EF9",
-     "note": "Built 2026-12-07. Part A offline passed (look-add-check.mjs, 25 checks since 2026-12-08, with Add to Library). Part B by EDGEweb's script 2026-12-07 on 0e20365 (EDGEmat main 69c1045): steps 1, 2 and 4 as expected; step 3's Look pictures wait for the owner's answer (EF9). Two small findings fixed 2026-12-08 in 9ac30c5. Step 5 added 2026-12-08 (Add to Library carries the look, 872043c), for the script on eb931a1 (dist/edgefab-0.2.1-eb931a1.vsix). testing.md \"FMa: a weathered look into the project\""
+     "note": "Built 2026-12-07. Part A offline passed (look-add-check.mjs, 28 checks since 2026-12-09, with Add to Library). Part B by EDGEweb's script: 2026-12-07 on 0e20365, steps 1, 2 and 4 as expected; 2026-12-08 on eb931a1, steps 1, 2, 4 again and step 5 (Add to Library, then the Library's Add to Project) as expected. Step 3's Look pictures wait for the owner's answer (EF9). Two findings from the 2026-12-08 run fixed 2026-12-09 in c48e36b (the Library's Add to Project names the look; a part left as it is leaves no mask behind), checked offline. testing.md \"FMa: a weathered look into the project\""
     },
     {
      "name": "FMb Decals on a part (Put a Decal On on the Desk, fab_decal; a look's decals into the project)",
      "steps": 5,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key",
-     "waits": "script",
-     "note": "Built 2026-12-08. Part A offline passed (decal-check.mjs, 33 checks: the game's 99 mesh decals read, a patch on the surface lifted 2 mm and cut to the box, upright, turned, from the top; taken off; Add to Project: each patch in LOD 1 on its .mi, off on chunk_invisible.mi in the other looks, a decals-only look's own appearance and entity; with a weathered part; through the MCP server). Build eb931a1 (dist/edgefab-0.2.1-eb931a1.vsix). Part B: testing.md \"FMb: Decals on a part\", step 2 a Look; part C (the game) after it"
+     "waits": "owner",
+     "ref": "EF9",
+     "note": "Built 2026-12-08. Part A offline passed (decal-check.mjs, 33 checks, again 2026-12-09). Part B by EDGEweb's script 2026-12-08 on eb931a1: steps 1, 3, 4 and 5 as expected; step 2's Look (the Dope decal on the left side, upright, on the surface) pictured for the owner (EF9). One finding fixed 2026-12-09 in c48e36b: the inline Open in EDGEmat showed with EDGEmat off. testing.md \"FMb: Decals on a part\""
+    },
+    {
+     "name": "FMb decals in the game (the weathered vending machine's decals beside the clean one)",
+     "steps": 2,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "EF10",
+     "note": "Part C of testing.md \"FMb: Decals on a part\", after part B. Unverified until then: the patches have no vertex colors or second UV set (the game's own decals do), and whether the 2 mm lift flickers. Holds up FMb and the next release"
     },
     {
      "name": "FMa a weathered look in the game (the clean and the weathered vending machine side by side)",
@@ -5929,12 +5944,12 @@ window.EDGE_STATUS = {
     },
     {
      "who": "EDGEbuilder",
-     "what": "For FMc (weathering recipes in the Library): the Library's shared rules, draft 5, with the kind weathering. Not blocking the build; FMc's release waits for it",
+     "what": "For FMc (weathering recipes in the Library): the Library's shared rules, draft 5, with the kind weathering; its in-game Library tab needs no change; the draft waits for the owner's agreement (on EDGEbuilder's owner list). Not blocking the build; FMc's release waits for it",
      "ref": "EDGEbuilder #13"
     },
     {
      "who": "REDcode",
-     "what": "Not blocking: the kind weathering among other tools' kinds in its Library, with a label",
+     "what": "Not blocking: the kind weathering among other tools' kinds in its Library, with a label. Built on REDcode's main (5f9ad3a), in REDcode 0.10.19",
      "ref": "REDcode #47"
     }
    ],
@@ -5972,8 +5987,13 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF9",
-     "what": "Answer EDGEfab's Looks on the Overnight Results page: FMa into the project step 3 (is the vending machine's body painted metal with rust on its edges and corners and grime in its hollows, the other parts as in the default look?), and FMa Weathering on a part's two pictures (the rusty body, the dust look)",
+     "what": "Answer EDGEfab's Looks on the Overnight Results page: FMa into the project step 3 (is the vending machine's body painted metal with rust on its edges and corners and grime in its hollows, the other parts as in the default look?), FMa Weathering on a part's two pictures (the rusty body, the dust look), and FMb Decals on a part step 2 (is the Dope decal on the machine's left side, upright and lying on the surface? the preview draws it white on a pale block, without the game's tint)",
      "since": "2026-12-08"
+    },
+    {
+     "ref": "EF10",
+     "what": "FMb decals in the game (testing.md, \"FMb: Decals on a part\", part C, 2 steps): Pack and Play a project with the vending machine's look weathered (the Dope decal on its left side), place it beside the clean one, and say whether the decals sit on the surface without flicker, up close and at an angle, and the clean one has none. Can be the same trip as EF8",
+     "since": "2026-12-09"
     }
    ],
    "risks": [
@@ -5981,7 +6001,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-08 (EDGEbuilder #13 and REDcode #47 asked for FMc, a weathering kind in the Library; the release gates for 0.2.2 set from testing.md: gated, eight gates, EDGEmat 0.4.0 among them; FMb Decals built, part A passed, part B for a script on eb931a1, EDGEmat #23 asked; Add to Library carries looks, FMa's step 5 for the script; the Project view passed: step 6 again on 9ac30c5 by EDGEweb's script; earlier that day, EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
+   "checkedBy": "EDGEfab session, 2026-12-09 (EDGEweb's runs on eb931a1 recorded: FMa step 5 and FMb part B as expected, FMb's Look added to EF9, its game test EF10; three findings fixed in c48e36b; EDGEbuilder #13 answered, REDcode #47 built); 2026-12-08 (EDGEbuilder #13 and REDcode #47 asked for FMc, a weathering kind in the Library; the release gates for 0.2.2 set from testing.md: gated, eight gates, EDGEmat 0.4.0 among them; FMb Decals built, part A passed, part B for a script on eb931a1, EDGEmat #23 asked; Add to Library carries looks, FMa's step 5 for the script; the Project view passed: step 6 again on 9ac30c5 by EDGEweb's script; earlier that day, EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdirector",
