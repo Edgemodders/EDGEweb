@@ -175,8 +175,8 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <details class="sec" data-sec="owner">
   <summary><h2><span class="id">01</span> Waiting on the owner <span class="secfig" id="sf-owner"></span></h2></summary>
   <div class="rule"></div>
-  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. The list picks one tool and shows its items only. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, and Tests is the number of tests that write-up spells out step by step. A finished item stays, struck through, with the day it was done; the switch hides finished items on the whole page.</p>
-  <div class="filters ownerbar"><label class="pick" for="ownerTool">Tool <select id="ownerTool"></select></label><span class="pickfig" id="ownerFig"></span><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button></div>
+  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. The list picks one tool and shows its items only. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, and Tests is the number of tests that write-up spells out step by step. A finished item stays, struck through, with the day it was done; the first switch hides finished items on the whole page, and the second keeps only the items that have a write-up.</p>
+  <div class="filters ownerbar"><label class="pick" for="ownerTool">Tool <select id="ownerTool"></select></label><span class="pickfig" id="ownerFig"></span><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button><button class="switch" id="onlySum" type="button" role="switch" aria-checked="false" title="Show only the items written up in the Owner Summary"><span class="trk"></span><span id="onlySumLabel">Only items with a summary</span></button></div>
   <div class="tw"><table class="d" id="ownerTable"></table></div>
 </details>
 </section>
@@ -377,17 +377,25 @@ function draw() {
   ownerSel.innerHTML = '<option value="">All tools (' + ownerCount("").open + " open)</option>" + tools.filter(function (t) { return ownerCount(t.name).all; }).map(function (t) {
     var c = ownerCount(t.name);
     return '<option value="' + esc(t.name) + '">' + esc(t.name) + " (" + (c.open ? c.open + " open" : "all done") + ")</option>"; }).join("");
+  // The second switch keeps only the rows written up in the Owner Summary (ownerSummary.refs); the choice is kept in this browser.
+  var onlySum = false, sumBtn = $("onlySum");
+  var hasSum = function (x) { return !!x.ref && sumRefs.indexOf(x.ref) >= 0; };
+  try { onlySum = localStorage.getItem("edge-dash-only-summary") === "1"; } catch (e) {}
   function drawOwner() {
-    var mine = function (x) { return !ownerTool || x.tool === ownerTool; };
+    var mine = function (x) { return (!ownerTool || x.tool === ownerTool) && (!onlySum || hasSum(x)); };
     var rows = owner.filter(mine).map(function (o) { return ownerRow(o, "Action", o.what); })
       .concat(ownerSpots.filter(mine).map(function (s) { return ownerRow(s, "Spot test", s.name); }));
-    table("ownerTable", ["ID", "Tool", "Kind", "What", "Tests", "Since"], rows, "Nothing is waiting on the owner.");
+    table("ownerTable", ["ID", "Tool", "Kind", "What", "Tests", "Since"], rows, onlySum ? "No item here has a summary yet." : "Nothing is waiting on the owner.");
     var c = ownerCount(ownerTool);
     ownerSel.value = ownerTool;
     ownerSel.classList.toggle("on", !!ownerTool);
     $("ownerFig").innerHTML = ownerTool ? "<b>" + c.open + "</b> open &middot; " + (c.all - c.open) + " done &middot; of " + ownerCount("").open + " open in all" : "";
+    var inTool = function (x) { return !ownerTool || x.tool === ownerTool; };
+    sumBtn.setAttribute("aria-checked", onlySum ? "true" : "false");
+    $("onlySumLabel").textContent = "Only items with a summary (" + owner.concat(ownerSpots).filter(inTool).filter(hasSum).length + ")";
   }
   ownerSel.addEventListener("change", function () { ownerTool = ownerSel.value; drawOwner(); });
+  sumBtn.addEventListener("click", function () { onlySum = !onlySum; try { localStorage.setItem("edge-dash-only-summary", onlySum ? "1" : "0"); } catch (e) {} drawOwner(); });
   drawOwner();
 
   // ---- plans
@@ -518,7 +526,8 @@ function draw() {
     if (!hash || hash.length < 2) return;
     var id, el; try { id = decodeURIComponent(hash.slice(1)); } catch (e) { return; }
     el = document.getElementById(id);
-    if (!el && ownerTool && owner.concat(ownerSpots).some(function (o) { return o.ref === id; })) { ownerTool = ""; drawOwner(); el = document.getElementById(id); }
+    // A row the tool list or the summary switch has taken out of the table is put back (the switch for this visit only).
+    if (!el && (ownerTool || onlySum) && owner.concat(ownerSpots).some(function (o) { return o.ref === id; })) { ownerTool = ""; onlySum = false; drawOwner(); el = document.getElementById(id); }
     if (!el) return;
     var d = el.tagName === "SECTION" ? el.querySelector("details.sec") : el.closest("details.sec");
     if (d && !d.open) d.open = true;
