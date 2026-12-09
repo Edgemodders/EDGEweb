@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmods"] = {
- "checkedBy": "EDGEmods session, 2026-12-08",
+ "checkedBy": "EDGEmods session, 2026-12-09",
  "phases": {
   "R1": {
    "summary": "The `edgemods.json` format: the small file in every mod's repository that says what the mod is, its files and what it needs. A validator explains any problem in plain words.",
@@ -842,6 +842,98 @@ window.EDGE_PHASES["EDGEmods"] = {
      "report": "The step that went otherwise with a screenshot, step 7's answer, step 10's answer, and anything you would change.",
      "result": "Partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3, 5, 8 and 9 as expected with the real test mod (steps 8 and 9 in a second run that evening). Automated: 163 server tests at 1b45ab8 (`packages/server/test/deck.test.mjs` for Browser Deck, its placement rules compared with EDGEdeck's).",
      "source": "EDGEmods docs/testing.md, test 8"
+    }
+   ]
+  },
+  "ED": {
+   "summary": "Editor: EDGEkit, the Edgemodders editor, in a browser tab at /editor. In Chrome or Edge, open a mod's folder on the PC and edit its files, with nothing to install. REDcode, packing and EDGEdeck still need EDGEkit on the PC.",
+   "built": "Asked for by the owner on 2026-12-09, the details left to the session; ED1 built that day on main (5d73258), a prototype: Code - OSS 1.143.1's web build (the release EDGEkit is built on) started with EDGEkit's name, Open VSX, the REDnode HUD theme and Copilot chat off; its messages say EDGEkit, as EDGEkit's own build does. Extensions and webviews run on addresses of their own, away from the site's sign-in. Checked by script in headless Chrome with a stand-in mod folder: a file edited and saved.",
+   "left": [
+    "Hand test 9, the owner's (MD15): the folder picker needs a person",
+    "EDGEkit's own web build (its patches and Welcome walkthrough), through a request issue on EDGEkit once the owner agrees its shape",
+    "Edit in the browser from a mod's page, through the EDGEmods GitHub App",
+    "On the live site: a wildcard name and certificate for the extensions' addresses"
+   ],
+   "refs": [
+    "MD15"
+   ],
+   "links": [
+    {
+     "label": "The design",
+     "url": "https://edgemodders.github.io/EDGEmods/editor.html"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEmods/testing.html#9-editor"
+    }
+   ],
+   "updated": "2026-12-09",
+   "tests": [
+    {
+     "name": "Editor: open a mod folder in EDGEkit in the browser, edit and save a file, search, reload, Open VSX, and a look (ED1)",
+     "status": "partly run",
+     "ranBy": "owner",
+     "where": "on this PC, in Chrome or Edge",
+     "ref": "MD15",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "EDGEkit in a browser tab edits a mod's files on your PC, with nothing installed.",
+     "needs": [
+      "Chrome or Edge, at `http://localhost:8800`",
+      "No account",
+      "A copy of a mod folder: the editor saves straight into it"
+     ],
+     "before": "The website on this PC with the Editor set up (EDGEmods docs/editor.md, \"Run it on this PC\"; the web build is already made on the dev PC), opened as http://localhost:8800.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Open http://localhost:8800, then **Editor** in the menu",
+       "expect": "The Editor page: what works in the browser, what needs EDGEkit on your PC, and **Open the editor**",
+       "done": "As expected by script, 2026-12-09"
+      },
+      {
+       "n": "2",
+       "do": "**Open the editor**",
+       "expect": "A new tab with the editor in the REDnode HUD theme, the yellow banner (\"EDGEkit in the browser, a prototype ...\"), and the Welcome page titled EDGEkit in the browser",
+       "done": "As expected by script, 2026-12-09"
+      },
+      {
+       "n": "3",
+       "do": "**Open Folder** (the Explorer's button, or Ctrl+K Ctrl+O), choose the mod folder, and let the site see and then edit its files when Chrome asks",
+       "expect": "Its files in the Explorer, and the address ending in `?folder=file%3A%2F%2F%2F<folder>`",
+       "done": "By script with a stand-in folder handed to the editor, 2026-12-09; the picker itself needs a person"
+      },
+      {
+       "n": "4",
+       "do": "Open a file (an `init.lua`, a `.reds`, a `.yaml` or `edgemods.json`), change a line and press Ctrl+S",
+       "expect": "Colours for the language, and the change in the file when you open it with another program",
+       "done": "As expected by script on a stand-in folder, 2026-12-09"
+      },
+      {
+       "n": "5",
+       "do": "Search the folder (Ctrl+Shift+F) for a word you know is there",
+       "expect": "Every file with it"
+      },
+      {
+       "n": "6",
+       "do": "Reload the tab",
+       "expect": "The same folder, once Chrome asks again or straight away. Note which"
+      },
+      {
+       "n": "7",
+       "do": "Open the Extensions view and search `rednode`",
+       "expect": "Results from Open VSX: the HUD theme, the EDGEkit pack, REDcode. Extensions that run Node, such as REDcode, cannot install in the browser; the view should say so",
+       "done": "Open VSX answered the search from the page by script, 2026-12-09; the view itself not seen"
+      },
+      {
+       "n": "8",
+       "do": "Use it for a minute",
+       "expect": "**Look:** would you use this to make a quick change to a mod, and what would you add or take out?"
+      }
+     ],
+     "report": "The step that went otherwise with a screenshot, step 6's answer, step 8's answer.",
+     "result": "Partly run: by script on 2026-12-09 in headless Chrome with a stand-in mod folder, steps 1 to 4 and 7's search as expected. Automated: 169 server tests at 5d73258 (`packages/server/test/editor.test.mjs` for the Editor).",
+     "source": "EDGEmods docs/testing.md, test 9"
     }
    ]
   },

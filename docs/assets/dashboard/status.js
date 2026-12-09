@@ -6833,7 +6833,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 14,
+   "ownerSeq": 15,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -6960,6 +6960,11 @@ window.EDGE_STATUS = {
      {
       "id": "BD",
       "title": "Browser Deck: a mod manager in the browser at /deck, for players who want nothing to install (asked 2026-12-05; the name, page first and the deck in the browser decided 2026-12-08; BD1 and BD2 built that day; BD3 to BD5 later)",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "ED",
+      "title": "Editor: EDGEkit in the browser at /editor, a prototype (asked 2026-12-09, the details left to this session; ED1 built that day: Code - OSS 1.143.1's web build with EDGEkit's name, Open VSX and the HUD theme, for editing a mod's files; the EDGE extensions need Node, so they stay in EDGEkit on the PC)",
       "status": "built, tests pending"
      },
      {
@@ -7203,6 +7208,15 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script",
      "note": "Built 2026-12-08 at 6d77443. Scripted run that day by the EDGEmods session in headless Chrome, with a stand-in game folder in the browser's private file system (the folder picker needs a person): steps 3 and 5 and step 9's Undo deploy as expected with the real test mod (\"1 mod in, 0 out, 1 KB to download.\", \"Deployed: 2 files written, 0 removed.\", \"Undone: 2 files taken out.\"); a second run that evening added steps 8 and 9 in full (\"0 mods in, 1 out, nothing to download.\", then Off and the mod's folder gone; ticked again, \"nothing to download\"). Steps 1, 2, 6, 7 and 10 (a look) are the owner's (MD14). Automated: packages/server 163 at 1b45ab8 (placement rules compared with EDGEdeck's classifier, the missing cases added)"
+    },
+    {
+     "name": "Editor: open a mod folder in EDGEkit in the browser, edit and save a file, search, reload, Open VSX, and a look (ED1)",
+     "waits": "owner",
+     "ref": "MD15",
+     "steps": "docs/testing.md, test 9",
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "Built 2026-12-09 at 5d73258. Scripted run that day by the EDGEmods session in headless Chrome, with a stand-in mod folder in the browser's private file system handed to the editor (the folder picker needs a person): steps 1 and 2 as expected (HUD theme, EDGEkit's name, the banner), step 3 by the stand-in, step 4 (Quick Open, a line typed, Ctrl+S: the line was in init.lua when read back), step 7's Open VSX search answered from the page. Steps 5, 6 and 8 (a look) are the owner's (MD15). Automated: packages/server 169"
     }
    ],
    "ownerSpotTests": [],
@@ -7282,13 +7296,18 @@ window.EDGE_STATUS = {
      "ref": "MD14",
      "what": "Try Browser Deck: hand test 8 in Chrome or Edge at http://localhost:8800/deck with your game folder, steps 1 to 10 (a script ran steps 3, 5, 8 and 9 on a stand-in folder); step 10 asks whether the page reads as part of EDGEmods, and say what you would change (docs/testing.md, test 8)",
      "since": "2026-12-08"
+    },
+    {
+     "ref": "MD15",
+     "what": "Try the Editor: hand test 9 in Chrome or Edge at http://localhost:8800/editor with a copy of a mod folder, steps 1 to 8 (a script ran steps 1 to 4 and 7 on a stand-in folder); step 8 asks whether you would use it for a quick change, and what to add or take out (docs/testing.md, test 9)",
+     "since": "2026-12-09"
     }
    ],
    "risks": [
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",
