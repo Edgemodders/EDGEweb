@@ -41,7 +41,11 @@ window.EDGE_STATUS = {
    "RN17",
    "RN18",
    "RN19",
-   "RN20"
+   "RN20",
+   "RN23",
+   "RN24",
+   "RN25",
+   "RN26"
   ],
   "tests": {
    "RN1": 4,
@@ -70,7 +74,10 @@ window.EDGE_STATUS = {
    "RN17": 1,
    "RN18": 1,
    "RN19": 1,
-   "RN20": 2
+   "RN20": 2,
+   "RN24": 1,
+   "RN25": 1,
+   "RN26": 1
   }
  },
  "shots": {
