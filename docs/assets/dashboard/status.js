@@ -7088,7 +7088,7 @@ window.EDGE_STATUS = {
      "steps": "docs/testing.md, test 8",
      "status": "partly run",
      "ranBy": "script",
-     "note": "Built 2026-12-08 at 6d77443. Scripted run that day by the EDGEmods session in headless Chrome, with a stand-in game folder in the browser's private file system (the folder picker needs a person): steps 3 and 5 and step 9's Undo deploy as expected with the real test mod (\"1 mod in, 0 out, 1 KB to download.\", \"Deployed: 2 files written, 0 removed.\", \"Undone: 2 files taken out.\"); a second run that evening added steps 8 and 9 in full (\"0 mods in, 1 out, nothing to download.\", then Off and the mod's folder gone; ticked again, \"nothing to download\"). Steps 1, 2, 6, 7 and 10 (a look) are the owner's (MD14). Automated: packages/server 158"
+     "note": "Built 2026-12-08 at 6d77443. Scripted run that day by the EDGEmods session in headless Chrome, with a stand-in game folder in the browser's private file system (the folder picker needs a person): steps 3 and 5 and step 9's Undo deploy as expected with the real test mod (\"1 mod in, 0 out, 1 KB to download.\", \"Deployed: 2 files written, 0 removed.\", \"Undone: 2 files taken out.\"); a second run that evening added steps 8 and 9 in full (\"0 mods in, 1 out, nothing to download.\", then Off and the mod's folder gone; ticked again, \"nothing to download\"). Steps 1, 2, 6, 7 and 10 (a look) are the owner's (MD14). Automated: packages/server 163 at 1b45ab8 (placement rules compared with EDGEdeck's classifier, the missing cases added)"
     }
    ],
    "ownerSpotTests": [],

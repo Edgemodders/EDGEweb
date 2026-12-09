@@ -840,7 +840,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise with a screenshot, step 7's answer, step 10's answer, and anything you would change.",
-     "result": "Partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3, 5, 8 and 9 as expected with the real test mod (steps 8 and 9 in a second run that evening). Automated: 158 server tests (`packages/server/test/deck.test.mjs` for Browser Deck).",
+     "result": "Partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3, 5, 8 and 9 as expected with the real test mod (steps 8 and 9 in a second run that evening). Automated: 163 server tests at 1b45ab8 (`packages/server/test/deck.test.mjs` for Browser Deck, its placement rules compared with EDGEdeck's).",
      "source": "EDGEmods docs/testing.md, test 8"
     }
    ]
