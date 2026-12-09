@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmods"] = {
- "checkedBy": "EDGEmods session, 2026-12-07",
+ "checkedBy": "EDGEmods session, 2026-12-08",
  "phases": {
   "R1": {
    "summary": "The `edgemods.json` format: the small file in every mod's repository that says what the mod is, its files and what it needs. A validator explains any problem in plain words.",
@@ -743,6 +743,105 @@ window.EDGE_PHASES["EDGEmods"] = {
      "report": "The step that went otherwise, the website's terminal lines, and a screenshot.",
      "result": "Not run. The automated tests run the same steps against stand-ins for GitHub and Auth0 (10 tests, `packages/server/test/publish.test.mjs`).",
      "source": "EDGEmods docs/testing.md, test 7"
+    }
+   ]
+  },
+  "BD": {
+   "summary": "Browser Deck: a mod manager in the browser, for players who want nothing to install. In Chrome or Edge, pick the game folder once, add mods from EDGEmods, turn them on and press Deploy; the browser puts their files in the game, and Undo deploy takes them out again.",
+   "built": "Asked for by the owner on 2026-12-05; the name, page first and the deck kept in the browser decided on 2026-12-08, and BD1 and BD2 built that day on main at `/deck` (6d77443): the game folder, search and Add, Add to Browser Deck on a mod's page, requirements, on/off and order, Deploy with a manifest and backups, Undo deploy, a zip of the .dll files Chrome will not write, the frameworks seen by their folders, downloads kept in the browser. EDGEdeck's placement rules written again for the browser. Tested against stand-ins, and by script in headless Chrome with the real test mod.",
+   "left": [
+    "Hand test 8, the owner's (MD14): the folder picker and the real game folder need a person",
+    "BD3: the server's \"installs from the browser\" flag, and the deck saved with the account",
+    "BD4: the frameworks bundle; BD5: an extension wrapper, only if wanted",
+    "Test cases shared with EDGEdeck, through a request issue once the design is agreed"
+   ],
+   "refs": [
+    "MD14"
+   ],
+   "links": [
+    {
+     "label": "The design",
+     "url": "https://edgemodders.github.io/EDGEmods/browser-deck.html"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEmods/testing.html#8-browser-deck"
+    }
+   ],
+   "updated": "2026-12-08",
+   "tests": [
+    {
+     "name": "Browser Deck: pick the game folder, add the test mod, Deploy, turn it off and Deploy, Undo deploy, and a look at the page (BD1, BD2)",
+     "status": "partly run",
+     "ranBy": "owner",
+     "where": "on this PC, in Chrome or Edge",
+     "ref": "MD14",
+     "time": "about 10 minutes, 15 with the game",
+     "cost": "nothing",
+     "what": "A mod goes from EDGEmods into the game folder from the browser, with nothing installed, and comes out again.",
+     "needs": [
+      "Chrome or Edge, at `http://localhost:8800` (the folder picker works only on a secure address, and `localhost` counts)",
+      "Any account",
+      "The game folder; your real one is fine: Browser Deck only removes files it wrote itself, and says so if EDGEdeck manages the folder too"
+     ],
+     "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), opened as http://localhost:8800.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Sign in, then **Browser Deck** in the menu",
+       "expect": "The page, an empty deck, and **Pick your game folder**"
+      },
+      {
+       "n": "2",
+       "do": "**Pick your game folder**, choose the Cyberpunk 2077 folder (the one with `bin`, `archive` and `r6`), and let EDGEmods edit it",
+       "expect": "\"Game folder <name>\", **Cyberpunk 2077 found**, a note if EDGEdeck manages it too, and Frameworks in this game with a tick or a cross for each of the six"
+      },
+      {
+       "n": "3",
+       "do": "Open http://localhost:8800/mods/edgemods-test-mod and press **Add to Browser Deck**",
+       "expect": "Back on Browser Deck, a row for EDGEmods Test Mod, **Off**, \"Also needs Cyber Engine Tweaks (not on EDGEmods)\"",
+       "done": "As expected by script, 2026-12-08"
+      },
+      {
+       "n": "4",
+       "do": "Type `hud` in **Add a mod**",
+       "expect": "EDGEmods Test HUD in the list, with **Add**. You need not add it"
+      },
+      {
+       "n": "5",
+       "do": "Tick EDGEmods Test Mod, then **Deploy**; in the box, **Deploy**",
+       "expect": "The box says \"1 mod in, 0 out, 1 KB to download.\"; then \"Deployed: 2 files written, 0 removed.\", the row says **In the game**, and in the game folder `bin\\x64\\plugins\\cyber_engine_tweaks\\mods\\edgemods-test-mod\\init.lua` and `edgemods.deployment.json` at the top",
+       "done": "As expected by script on a stand-in folder, 2026-12-08"
+      },
+      {
+       "n": "6",
+       "do": "Optional, with Cyber Engine Tweaks: start the game and open the CET console",
+       "expect": "The test mod's line"
+      },
+      {
+       "n": "7",
+       "do": "Reload the page",
+       "expect": "Either the folder connected at once, or **Reconnect <name>**, which asks Chrome again; after it, the row still says **In the game**. Note which you got"
+      },
+      {
+       "n": "8",
+       "do": "Untick the mod, then **Deploy**",
+       "expect": "\"0 mods in, 1 out, nothing to download\"; after it, the row says **Off** and the test mod's folder is gone from the game"
+      },
+      {
+       "n": "9",
+       "do": "Tick it, **Deploy** again, then **Undo deploy**",
+       "expect": "\"nothing to download\" (kept in the browser); then \"Undone: 2 files taken out.\", the test mod's files and `edgemods.deployment.json` gone, every other file as it was"
+      },
+      {
+       "n": "10",
+       "do": "Look at the page as a whole, then make the window narrow",
+       "expect": "**Look:** does Browser Deck read as part of EDGEmods, wide and narrow?"
+      }
+     ],
+     "report": "The step that went otherwise with a screenshot, step 7's answer, step 10's answer, and anything you would change.",
+     "result": "Partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3 and 5 and step 9's Undo deploy as expected with the real test mod. Automated: 158 server tests (`packages/server/test/deck.test.mjs` for Browser Deck).",
+     "source": "EDGEmods docs/testing.md, test 8"
     }
    ]
   },

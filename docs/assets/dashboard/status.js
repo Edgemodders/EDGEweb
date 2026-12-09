@@ -6670,7 +6670,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 13,
+   "ownerSeq": 14,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -6792,6 +6792,11 @@ window.EDGE_STATUS = {
      {
       "id": "PW",
       "title": "Publishing on the website: Add a mod through the EDGEmods GitHub App, the registry in the website's database, New: checking files, the page editor, Edit the page, the App's webhook (asked and decided by the owner 2026-12-07; PW1 to PW5 built that day)",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "BD",
+      "title": "Browser Deck: a mod manager in the browser at /deck, for players who want nothing to install (asked 2026-12-05; the name, page first and the deck in the browser decided 2026-12-08; BD1 and BD2 built that day; BD3 to BD5 later)",
       "status": "built, tests pending"
      },
      {
@@ -7026,6 +7031,15 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "script",
      "note": "Passed by EDGEweb's script on 2026-12-07 at 769e401: all five steps as expected (scratch site, no sign-in). The search lines did not say \"new, its files still being checked\", as the step text guessed: the site ran with EDGEMODS_SHOW_UNCHECKED=1, which counts every release as checked, so that was the note's slip, not a fault. Automated: extensions/edgemods 51, rednode 11"
+    },
+    {
+     "name": "Browser Deck: pick the game folder, add the test mod, Deploy, turn it off and Deploy, Undo deploy, and a look at the page (BD1, BD2)",
+     "waits": "owner",
+     "ref": "MD14",
+     "steps": "docs/testing.md, test 8",
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "Built 2026-12-08 at 6d77443. Scripted run that day by the EDGEmods session in headless Chrome, with a stand-in game folder in the browser's private file system (the folder picker needs a person): steps 3 and 5 and step 9's Undo deploy as expected with the real test mod (\"1 mod in, 0 out, 1 KB to download.\", \"Deployed: 2 files written, 0 removed.\", \"Undone: 2 files taken out.\"). Steps 1, 2, 6, 7, 8 and 10 (a look) are the owner's (MD14). Automated: packages/server 158"
     }
    ],
    "ownerSpotTests": [],
@@ -7100,13 +7114,18 @@ window.EDGE_STATUS = {
      "ref": "MD13",
      "what": "Make the EDGEmods GitHub App in the Edgemodders organisation and put its lines in .env (docs/github-app-setup.md, steps 1 to 3), then run hand test 7, Add a mod, with a test repository of yours (docs/testing.md, test 7)",
      "since": "2026-12-07"
+    },
+    {
+     "ref": "MD14",
+     "what": "Try Browser Deck: hand test 8 in Chrome or Edge at http://localhost:8800/deck with your game folder, steps 1 to 10 (a script ran steps 3, 5 and 9's undo on a stand-in folder); step 10 asks whether the page reads as part of EDGEmods, and say what you would change (docs/testing.md, test 8)",
+     "since": "2026-12-08"
     }
    ],
    "risks": [
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",
