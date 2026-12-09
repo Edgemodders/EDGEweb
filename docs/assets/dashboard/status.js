@@ -4240,10 +4240,15 @@ window.EDGE_STATUS = {
     "needs": [
      "The owner's Nexus account fix, then the owner's go",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
+     "Clear coat in the 3D view passed: REDcode's CC1 to CC3 with EDGEmat's build (CC1 and CC2 by script, CC3 the owner's look)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ],
     "state": "gated",
     "gates": [
+     {
+      "what": "Clear coat in the 3D view (M5 step 4): REDcode's CC1 to CC3 with EDGEmat's build; CC1 and CC2 by EDGEweb's script, then CC3, the owner's look",
+      "refs": []
+     },
      {
       "what": "Layers on a prop's part (#22): the owner's answer to step 5's look",
       "refs": [
@@ -4272,6 +4277,14 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmat session, 2026-12-08 (from docs/testing.md and docs/progress.md: every test for 0.4.0 has passed but step 5's look, EM11; Wardrobe Designer 0.1.0 is its own release, and EM12's calibration pictures do not hold 0.4.0)"
    },
    "handTests": [
+    {
+     "name": "Clear coat in the 3D view",
+     "waits": "script",
+     "steps": 3,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-08 (55c0714, VSIX dist\\edgemat-main-55c0714.vsix), M5 step 4 on REDcode #46 (REDcode main 0eeabe7): REDcode's CC1 to CC3 with this build, on the Quadra Turbo-R's body (v_sport1_quadra_turbo__ext01_body_01.mesh). CC1 and CC2 by script; CC3 is a look for the owner against an in-game picture. Coat check (npm run coat-check, 4 steps) passed. Joins 0.4.0's gate."
+    },
     {
      "name": "Calibration pictures",
      "waits": "owner",
@@ -4475,7 +4488,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "REDcode",
-     "what": "An answer on car paint's clear coat (M5 step 4 after #42): optional clearcoat, clearcoatMap, clearcoatRoughness and later coatTint for car bodies on vehicle_destr_blendshape.mt; EDGEmat builds its side when REDcode agrees the shape",
+     "what": "A release with #46 (REDcode 0.10.19; built on its main 0eeabe7), so the clear coat reaches modders; EDGEmat sends it since 2026-12-08 and older REDcodes ignore it",
      "ref": "REDcode #46"
     },
     {
@@ -4551,7 +4564,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-08 (0.4.0's release gates confirmed: gated on EM11; the go gate EM10 and ER2; two after-release gates added)"
+   "checkedBy": "EDGEmat session, 2026-12-08 (#23 mesh decal materials built, 40826e8, decal check passed, closed; car paint's clear coat built, 55c0714, coat check passed, its hand test joins 0.4.0's gate)"
   },
   {
    "name": "EDGEquest",
