@@ -248,7 +248,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "repo": "EDGEkit",
@@ -257,6 +257,16 @@ window.EDGE_STATUS = {
    "labels": [],
    "created": "2026-10-26",
    "updated": "2026-11-29"
+  },
+  {
+   "repo": "EDGEmat",
+   "number": 23,
+   "title": "Mesh decal materials from a world decal or a picture (meshDecal), for EDGEfab's decals",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-08",
+   "updated": "2026-12-08"
   },
   {
    "repo": "EDGEquest",
@@ -545,6 +555,26 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-02",
    "updated": "2026-12-05"
+  },
+  {
+   "repo": "REDnode",
+   "number": 68,
+   "title": "Hold a spawned person still in a workspot clip, and let them go on in place (EDGEdirector's Pause and Resume)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "repo": "REDnode",
+   "number": 69,
+   "title": "A spike: a spawned person speaks a line, lips and voice, while their body plays a written workspot (EDGEdirector, The Speaking Scene step 8)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-08",
+   "updated": "2026-12-08"
   }
  ],
  "tools": [
@@ -746,7 +776,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
    "lastCommit": "2026-12-08",
-   "commitsSinceTag": 62,
+   "commitsSinceTag": 66,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1730,7 +1760,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-08",
-   "commitsSinceTag": 100,
+   "commitsSinceTag": 101,
    "sessions": [
     "REDcode"
    ],
@@ -3323,8 +3353,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-04",
-   "commitsSinceTag": 42,
+   "lastCommit": "2026-12-08",
+   "commitsSinceTag": 45,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -3854,7 +3884,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEwave",
    "code": "EW",
-   "ownerSeq": 10,
+   "ownerSeq": 11,
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
@@ -4519,7 +4549,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 14,
+   "ownerSeq": 15,
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
    "stage": "released",
@@ -5331,7 +5361,9 @@ window.EDGE_STATUS = {
     "gates": [
      {
       "what": "Update from GitHub, the VS Code half: the owner signs in once under the scratch config, then steps 3 to 6 run by script (EDGEweb). The test was run after 0.2.1 and has not passed, so it holds 0.2.3",
-      "refs": ["EC4"]
+      "refs": [
+       "EC4"
+      ]
      },
      {
       "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls)"
@@ -5566,7 +5598,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-08",
-   "commitsSinceTag": 38,
+   "commitsSinceTag": 40,
    "sessions": [
     "EDGEfab"
    ],
@@ -6677,7 +6709,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-08",
+   "lastCommit": "2026-12-09",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -7756,8 +7788,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-08",
-   "commitsSinceTag": 1119,
+   "lastCommit": "2026-12-09",
+   "commitsSinceTag": 1156,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
