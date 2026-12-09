@@ -72,6 +72,11 @@ table.d th { font-family: var(--mono); font-size: 11px; font-weight: 400; letter
 table.d td { padding: 8px 12px; border-bottom: 1px solid rgba(38,44,61,.6); vertical-align: top; }
 table.d tr:last-child td { border-bottom: 0; }
 table.d tr[id] { scroll-margin-top: 70px; }
+/* a heading of the owner's table sorts by its column */
+.sortb { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.sortb:hover { color: var(--cyan); } .sortb.on { color: var(--yellow); }
+.sortb:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.sortb .arr { display: inline-block; width: 1.2em; text-align: right; font-size: 9px; }
 /* the totals row under the owner's table */
 table.d tfoot td { border-top: 1px solid var(--line); color: var(--fg); font-weight: 600; }
 table.d tfoot td:first-child { color: var(--dim); letter-spacing: .1em; text-transform: uppercase; font-size: 11px; font-weight: 400; }
@@ -388,11 +393,43 @@ function draw() {
   try { hidden = localStorage.getItem("edge-dash-hide-done") === "1"; } catch (e) {}
   var hasSum = function (x) { return !!x.ref && sumRefs.indexOf(x.ref) >= 0; };
   try { onlySum = localStorage.getItem("edge-dash-only-summary") === "1"; } catch (e) {}
+  // The table's columns and what each sorts by. The sort lasts for the visit.
+  var HEADS = ["ID", "Tool", "Kind", "What", "Tests", "Steps", "Since"], sortCol = -1, sortDir = 1;
+  var numOf = function (by) { return function (it) { return hasSum(it.o) ? (by[it.o.ref] || 0) : null; }; };
+  var SORTS = [
+    function (it) { return it.o.ref || null; },
+    function (it) { return it.o.tool || null; },
+    function (it) { return it.kind; },
+    function (it) { return it.what || null; },
+    numOf(sumTests), numOf(sumSteps),
+    function (it) { return it.o.since || null; }
+  ];
+  $("ownerTable").addEventListener("click", function (e) {
+    var b = e.target.closest("button.sortb"); if (!b) return;
+    var col = +b.dataset.col;
+    if (col !== sortCol) { sortCol = col; sortDir = 1; } else if (sortDir > 0) sortDir = -1; else { sortCol = -1; sortDir = 1; }
+    drawOwner();
+    var again = $("ownerTable").querySelector("button.sortb[data-col='" + col + "']"); if (again) again.focus();
+  });
   function drawOwner() {
     var mine = function (x) { return (!ownerTool || x.tool === ownerTool) && (!onlySum || hasSum(x)); };
-    var rows = owner.filter(mine).map(function (o) { return ownerRow(o, "Action", o.what); })
-      .concat(ownerSpots.filter(mine).map(function (s) { return ownerRow(s, "Spot test", s.name); }));
-    table("ownerTable", ["ID", "Tool", "Kind", "What", "Tests", "Steps", "Since"], rows, onlySum ? "No item here has a summary yet." : "Nothing is waiting on the owner.");
+    var items = owner.filter(mine).map(function (o) { return { o: o, kind: "Action", what: o.what }; })
+      .concat(ownerSpots.filter(mine).map(function (s) { return { o: s, kind: "Spot test", what: s.name }; }));
+    // A click on a column's heading sorts by it: first upwards, then downwards, then back to the file's order. An empty cell stays last either way.
+    if (sortCol >= 0) {
+      var key = SORTS[sortCol];
+      items = items.map(function (it, i) { return { it: it, i: i, k: key(it) }; }).sort(function (a, b) {
+        if (a.k == null || b.k == null) return a.k == null && b.k == null ? a.i - b.i : a.k == null ? 1 : -1;
+        var c = typeof a.k === "number" ? a.k - b.k : String(a.k).localeCompare(String(b.k), "en", { numeric: true, sensitivity: "base" });
+        return (c * sortDir) || a.i - b.i;
+      }).map(function (x) { return x.it; });
+    }
+    var rows = items.map(function (it) { return ownerRow(it.o, it.kind, it.what); });
+    table("ownerTable", HEADS.map(function (h, i) {
+      var on = i === sortCol;
+      return "<button class='sortb" + (on ? " on" : "") + "' type='button' data-col='" + i + "' title='Sort by " + h + (on && sortDir < 0 ? ": back to the list&#39;s own order" : on ? ", downwards" : "") + "'>" + h + "<span class='arr' aria-hidden='true'>" + (on ? (sortDir > 0 ? "&#9650;" : "&#9660;") : "") + "</span></button>"; }),
+      rows, onlySum ? "No item here has a summary yet." : "Nothing is waiting on the owner.");
+    [].forEach.call($("ownerTable").querySelectorAll("thead th"), function (th, i) { if (i === sortCol) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending"); });
     // The last row adds up the rows on screen: finished items are left out while the first switch hides them.
     var seen = function (x) { return mine(x) && (!hidden || !x.done); };
     var acts = owner.filter(seen), spots = ownerSpots.filter(seen), all = acts.concat(spots);
