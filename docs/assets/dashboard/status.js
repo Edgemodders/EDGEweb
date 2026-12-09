@@ -4489,6 +4489,11 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "REDcode",
+     "what": "An answer on mesh decals in the 3D view (M5 step 4 after #46; EDGEfab's decal patches): optional alphaMap and decal on a rendered material; EDGEmat bakes mesh_decal and gradient-recolor decals into them when REDcode agrees the shape",
+     "ref": "REDcode #48"
+    },
+    {
+     "who": "REDcode",
      "what": "A release with #46 (REDcode 0.10.19; built on its main 0eeabe7), so the clear coat reaches modders; EDGEmat sends it since 2026-12-08 and older REDcodes ignore it",
      "ref": "REDcode #46"
     },
@@ -4565,7 +4570,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-09 (Clear coat in the 3D view partly run by EDGEweb; a glow with no mask fixed, c727342; CC2 reworded on REDcode #46)"
+   "checkedBy": "EDGEmat session, 2026-12-09 (mesh decals in the 3D view asked as REDcode #48, 2170d2e; the clear coat's run recorded, c727342)"
   },
   {
    "name": "EDGEquest",
