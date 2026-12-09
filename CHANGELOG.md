@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Dashboard: "Waiting on the owner" has a Steps column: the number of test steps written out for an item in the Owner Summary. It is empty for an item without a summary: https://edgemodders.ai/dashboard.html
 - Dashboard: a second switch above "Waiting on the owner" shows only the items written up in the Owner Summary, with their count. The browser remembers the choice: https://edgemodders.ai/dashboard.html
 - Dashboard: a list above "Waiting on the owner" picks one tool and shows only that tool's items, with its open and done counts: https://edgemodders.ai/dashboard.html
 - Dashboard: a Release readiness page says where each tool stands on its next release (ready for the owner's go, held by a gate, being built, nothing gathered), with each gate and the IDs that meet it; the dashboard has an outline of its sections with their numbers, and every section folds: https://edgemodders.ai/release.html
