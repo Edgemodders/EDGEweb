@@ -4,7 +4,7 @@ nav_title: Sound
 section: EDGEdirector
 order: 11
 description: "EDGEdirector's audio tracks: a clip is a sound file kept with the scene, or one of the game's own sounds by name. Adding sounds, trimming and fading them, what the preview plays, and what happens in the game."
-reviewed: 2026-11-26
+reviewed: 2026-12-08
 ---
 
 # <span class="y">Sound</span>
@@ -13,7 +13,7 @@ reviewed: 2026-11-26
 
 A scene can have sound. A clip on an **audio track** is one of two things: a **sound file** of your own, such as a spoken line or a piece of music, or one of **the game's own sounds**, named by its sound event.
 
-**Not tested in the game yet, and nobody has listened to it yet.** Sound was built on 2026-11-26. In VS Code and against a stand-in for the game, a test by script passed all 14 of its steps the same day: sound files were read and drawn, trimmed, split and sent to the game's side on time. A script cannot hear, so whether the sound comes out of the speakers is still to be checked by hand. WAV, OGG, MP3 and FLAC files were each read and drawn.
+**Not tested in the game yet.** Sound was built on 2026-11-26. In VS Code and against a stand-in for the game, a test by script passed all 14 of its steps the same day: sound files were read and drawn, trimmed, split and sent to the game's side on time. WAV, OGG, MP3 and FLAC files were each read and drawn. By hand, on 2026-12-08: a sound file is heard in the preview, trimmed and faded, and **Hear** plays a game sound.
 
 | On this page | |
 |---|---|
@@ -64,7 +64,7 @@ The game does not say when it does not know a name. It then plays nothing.
 
 Press Space: every sound file is heard as the playhead reaches its clip, in time with the actors. Starting inside a clip starts the sound from that point of the file. Dragging the playhead is silent.
 
-A game sound is **not** heard when the preview plays. Its clip is hatched and says so. Use **Hear**, or play the scene in the game.
+A game sound is heard when the preview plays if [EDGEwave](../edgewave/) is installed: one recording of it, from its start, when the playhead reaches the clip's start, and stopped at the clip's end or when play stops. One game sound plays at a time, at its own volume, and the game may pick another recording of the same sound. Starting play part way into the clip does not play it. Without EDGEwave a game sound is silent in the preview: use the game. Its clip is hatched either way. (New in 0.0.51, 2026-12-08; not run in VS Code yet.)
 
 ## In the game
 

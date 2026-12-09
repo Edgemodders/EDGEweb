@@ -4,7 +4,7 @@ nav_title: Weather
 section: EDGEdirector
 order: 10
 description: "EDGEdirector's weather track: a clip holds one of the game's weathers for as long as it lasts. Adding the track and a clip, choosing a weather and a blend, what the preview shows, and what happens in the game."
-reviewed: 2026-11-25
+reviewed: 2026-12-08
 ---
 
 # <span class="y">Weather</span>
@@ -39,7 +39,9 @@ Put a second clip right after the first to go from one weather straight to anoth
 
 ## In the preview
 
-The preview does not draw rain or fog. While the playhead is in a weather clip, the line at the bottom of the view starts with the weather's name, and the view takes a tint: grey for rain, fog and cloud, warm for sun, sand for dust and toxic rain.
+The preview does not draw rain or fog. While the playhead is in a weather clip, the line at the bottom of the view starts with the weather's name, and the view takes a tint by the weather's kind: blue-grey for rain, darker for a storm, pale and even for fog, plain grey for cloud, warm for sun, sand for dust and toxic rain.
+
+The tint comes in over the clip's **Blend** (the line reads "coming in" until it is full), and after the clip it goes out over about 10 seconds ("going back"), the time the game takes to give the weather back. Where a second clip starts at the first one's end, one weather turns into the other over the second clip's blend. This shows what you asked for: in REDnode's test the game took a couple of seconds whatever blend was asked. (The fade and the tints by kind are new in 0.0.51, 2026-12-08, and not run in VS Code yet.)
 
 ## In the game
 

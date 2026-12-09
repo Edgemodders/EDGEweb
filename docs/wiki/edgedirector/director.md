@@ -4,7 +4,7 @@ nav_title: Playing in the game
 section: EDGEdirector
 order: 8
 description: "Playing an EDGEdirector scene in the running game with the game app: its window, opening a scene, Play, Stop, Start Again, the playhead and Loop, the cast and Go There, Play in Game from VS Code, and what the game will not play as the preview shows."
-reviewed: 2026-12-07
+reviewed: 2026-12-08
 ---
 
 # Playing in the <span class="y">game</span>
@@ -100,7 +100,7 @@ The scene editor's toolbar has **Play in Game**. It plays the scene through the 
 
 VS Code reaches the game app through REDnode's own call for tools, the same way EDGEhack's Try Live does. REDnode listens on this PC only (127.0.0.1), takes calls only with a token it makes new each time the game starts and keeps in a file in your own Windows profile, refuses web pages, and asks you in the game before a tool may call a mod. Two quiet things still go through a folder in your own Windows profile (`%LOCALAPPDATA%\EDGEdirector\play`), which only your own programs can write: where your sets are, and which scenes have unsaved changes in VS Code.
 
-This way of reaching the game is new in EDGEdirector 0.0.40 with the game app 0.8.0 (2026-12-07) and has not run in the game or in VS Code yet. Earlier versions wrote the play itself into that folder; a scene played in the game that way on 2026-11-20.
+This way of reaching the game is new in EDGEdirector 0.0.40 with the game app 0.8.0 (2026-12-07). It passed in VS Code by script against a stand-in for the game and for REDnode (2026-12-08), and has not run in the game yet. Earlier versions wrote the play itself into that folder; a scene played in the game that way on 2026-11-20.
 
 ## What the game will not match
 

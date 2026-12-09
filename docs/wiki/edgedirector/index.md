@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdirector
 order: 0
 description: "EDGEdirector, a director's tool for Cyberpunk 2077: lay out what the game's people do over time on a timeline in VS Code, watch it in 3D, and play and adjust it in the running game with its app there. What it is, what it can do, and where it stands."
-reviewed: 2026-12-07
+reviewed: 2026-12-08
 ---
 
 # EDGE<span class="y">director</span>
@@ -88,21 +88,23 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.42 with the game app 0.8.0, not released (2026-12-07).** The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.51 with the game app 0.9.0, not released (2026-12-08).** The game was updated to 2.51 on 2026-12-08: nothing can be tested in the game until the frameworks it needs (RED4ext, redscript, Codeware, then REDnode) support that version. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
-| The scene editor, the Desk | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed. A clip's tooltip (new in 0.0.39): seen in a browser, not yet run in VS Code |
+| The scene editor, the Desk | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed. A clip's tooltip (0.0.39) passed by script and by hand (2026-12-08). Copy and paste between scenes' tabs (0.0.46): passed by hand, 2026-12-08; by script not yet run |
 | Actors, the animation search, animations as clips | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: the game's animations, the actor picker, animations on a track, the rig rule and a made animation from the Library work: passed |
-| The Library and Project views (new in 0.0.41) | Yes | Its unit tests pass. **Not yet run in VS Code** |
-| The 3D preview, marks | Yes | In VS Code, by script: every step passed |
-| Transitions and sequences | Yes | In VS Code, by script: every step passed |
-| Sets | Yes | In VS Code, by script: every step passed, with a hand-written set file. Not yet with a scene EDGEbuilder itself saved |
-| Play in Game from VS Code | Yes | Since 0.0.40 it reaches the game through REDnode, with your Allow in the game: its unit tests pass; **not yet run in VS Code or in the game**. The way before it (a folder of files) passed in VS Code against a stand-in for the game |
-| The game app's window: opening and playing a scene | Yes | By script against a stand-in for the game: 12 of 13 steps passed, and the one miss (a scene played from VS Code was not marked In the game) was fixed in 0.6.1 and passed when run again. **In the game, 2026-11-20:** it started, listed the Desk, and played two people through, on time and on the right sides. Pause, the playhead, Loop and the rest are not run there yet |
+| The Library and Project views (0.0.41), the Animations filter (0.0.42) | Yes | In VS Code, by script: every step passed (2026-12-08) |
+| The 3D preview, marks | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed |
+| The viewpoint (new in 0.0.48) | Yes | By hand, the owner, in the editor, 2026-12-08: passed. By script not yet run. **Not in the game** |
+| Transitions and sequences | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed |
+| Sets | Yes | In VS Code, by script: every step passed, with a hand-written set file. By hand, the owner, 2026-12-08: passed |
+| Play in Game from VS Code | Yes | Since 0.0.40 it reaches the game through REDnode, with your Allow in the game. In VS Code, by script against a stand-in for the game and for REDnode: every step passed (2026-12-08). **Not yet run in the game** |
+| The game app's window: opening and playing a scene | Yes | By script against a stand-in for the game: every step passed. **In the game** (2026-11-20 and 2026-12-08, the game app 0.7.3): it lists the Desk and plays people through, on time and on the right sides; dragging the playhead, Start Again, Loop, the last pose held, the strip's size, the cast list and Go There, and Stop work. **Pause and Resume do not work right there yet:** people stop a little late, and at Resume they move again only at their next clip change. A fix waits on REDnode |
 | The game app: adjust, pins | Yes | By script against a stand-in for the game, with VS Code open beside it: every step passed. Pins in the scene editor: every step passed. **Not in the game** |
-| Weather | Yes | In VS Code and against a stand-in, by script: 8 of 11 steps passed, and the three misses (a weather clip's inspector had no In the game lines) were fixed in 0.0.30 and passed when run again. **Not in the game** |
-| Sound | Yes | In VS Code and against a stand-in, by script: every step passed. A script cannot hear, so that the sound is heard is still to be checked by hand. **Not in the game** |
+| Weather | Yes | In VS Code and against a stand-in, by script: 8 of 11 steps passed, and the three misses (a weather clip's inspector had no In the game lines) were fixed in 0.0.30 and passed when run again. By hand, the owner, in the editor, 2026-12-08: passed. The tint that fades with the blend (0.0.51) is not run in VS Code yet. **Not in the game** |
+| Sound | Yes | In VS Code and against a stand-in, by script: every step passed. By hand, the owner, in the editor, 2026-12-08: a sound file is heard in the preview, and Hear plays. A game sound heard when the preview plays (0.0.51) is not run in VS Code yet. **Not in the game** |
+| Spoken lines with lip sync | No | Proposed: a line track beside an actor's own. Whether the game can do it from a mod is being tried first |
 | Camera | No | |
 | Packing a scene into a mod | No | |
 

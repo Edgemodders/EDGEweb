@@ -4,14 +4,14 @@ nav_title: Settings, commands and keys
 section: EDGEdirector
 order: 12
 description: "Every setting, view, command and key of EDGEdirector in VS Code, the buttons of the game app's window, and where EDGEdirector keeps its files on your PC."
-reviewed: 2026-12-07
+reviewed: 2026-12-08
 ---
 
 # Settings, commands and <span class="y">keys</span>
 
 **EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
 
-A reference for EDGEdirector 0.0.42 and the game app 0.8.0.
+A reference for EDGEdirector 0.0.51 and the game app 0.9.0.
 
 | On this page | |
 |---|---|
