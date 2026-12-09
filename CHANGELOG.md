@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Dashboard: a totals row ends the "Waiting on the owner" table: the rows on screen, how many are actions and spot tests, and their tests and steps. It follows the tool list and both switches: https://edgemodders.ai/dashboard.html
 - Dashboard: "Waiting on the owner" has a Steps column: the number of test steps written out for an item in the Owner Summary. It is empty for an item without a summary: https://edgemodders.ai/dashboard.html
 - Dashboard: a second switch above "Waiting on the owner" shows only the items written up in the Owner Summary, with their count. The browser remembers the choice: https://edgemodders.ai/dashboard.html
 - Dashboard: a list above "Waiting on the owner" picks one tool and shows only that tool's items, with its open and done counts: https://edgemodders.ai/dashboard.html
