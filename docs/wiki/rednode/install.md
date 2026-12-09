@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: REDnode
 order: 1
 description: "Install REDnode into Cyberpunk 2077 from its release zip, check it works, try a first widget, and update or remove it."
-reviewed: 2026-12-01
+reviewed: 2026-12-08
 ---
 
 # Install and set up <span class="y">REDnode</span>
@@ -12,6 +12,8 @@ reviewed: 2026-12-01
 REDnode comes as one zip, laid out like the game folder, so you can install it with Vortex, [EDGEdeck](../edgedeck/) or by hand. The current release is **0.84.0** (2026-12-01), for **game version 2.5**. Allow about fifteen minutes.
 
 If you kept your game on version 2.31, install REDnode **0.37.0** instead, the last release for 2.31. The two don't mix: a REDnode made for 2.5 won't load on 2.31, and 0.37.0 won't load on 2.5.
+
+**Game 2.51 (out on 2026-12-08):** RED4ext 1.31.1, which REDnode runs on, doesn't start on 2.51 yet, so neither REDnode nor any other RED4ext plugin loads there. Until RED4ext, redscript and Codeware release builds for 2.51, keep the game on 2.5 if you can. REDnode follows as soon as they do.
 
 **On Linux,** the same zip runs under Steam's Proton, with two extra steps (a Visual C++ runtime in the game's prefix, and a launch option). They are on [Proton Tools](proton-tools.html#set-up-rednode-under-proton).
 
