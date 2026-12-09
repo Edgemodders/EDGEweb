@@ -4309,19 +4309,19 @@ window.EDGE_STATUS = {
      "The owner's Nexus account fix, then the owner's go",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
      "Clear coat in the 3D view passed: CC1 and CC2 passed (CC1 the owner's yes on the pictures, 2026-12-09); CC3, the owner's side-by-side with the game once it runs on 2.51, is left (EM13)",
-     "Mesh decals in the 3D view passed: DC1 to DC3 ran by script; DC4, the owner's look, is left (EM13)",
+     "Mesh decals in the 3D view passed: DC1 to DC3 ran by script; DC4, the owner's look side by side with the game once it runs on 2.51, is left (EM13)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "Mesh decals in the 3D view (M5 step 4): DC1 to DC3 ran by script (2026-12-09); DC4, the owner's look, is left",
+      "what": "Mesh decals in the 3D view (M5 step 4): DC1 to DC3 ran by script (2026-12-09); DC4 is left, the owner's look side by side with the game once it runs on 2.51 (REDcode's GS1 to GS7)",
       "refs": [
        "EM13"
       ]
      },
      {
-      "what": "Clear coat in the 3D view (M5 step 4): CC1 and CC2 passed (CC1 the owner's yes on the pictures, 2026-12-09); CC3 is left, the owner's side-by-side of the game's Quadra Turbo-R and REDcode's 3D view, once the game runs on 2.51 (steps asked of REDcode)",
+      "what": "Clear coat in the 3D view (M5 step 4): CC1 and CC2 passed (CC1 the owner's yes on the pictures, 2026-12-09); CC3 is left, the owner's side-by-side of the game's Quadra Turbo-R and REDcode's 3D view, once the game runs on 2.51 (REDcode's GS1 to GS7, its docs/testing.md)",
       "refs": [
        "EM13"
       ]
@@ -4370,7 +4370,7 @@ window.EDGE_STATUS = {
      "steps": 3,
      "status": "partly run",
      "ranBy": "EDGEweb session, by script, 2026-12-08 night",
-     "note": "REDcode's CC1 to CC3 with EDGEmat's build, on the Quadra Turbo-R's body. CC1 (55c0714): the coat sent and drawn on the paint only; CC2 as reworded (the parked proxy in ep1\\exterior_-54_6_0_0, #362) passed on c727342 (REDcode 8409a4f): its own paint, no glow, no coat. CC1: the owner's yes on the pictures, 2026-12-09 (a look in the editor kept for later, EM14, not a gate). Left: CC3, the owner's side-by-side with the game once it runs on 2.51 (EM13; its steps asked of REDcode). Coat check (6 steps) passed."
+     "note": "REDcode's CC1 to CC3 with EDGEmat's build, on the Quadra Turbo-R's body. CC1 (55c0714): the coat sent and drawn on the paint only; CC2 as reworded (the parked proxy in ep1\\exterior_-54_6_0_0, #362) passed on c727342 (REDcode 8409a4f): its own paint, no glow, no coat. CC1: the owner's yes on the pictures, 2026-12-09 (a look in the editor kept for later, EM14, not a gate). Left: CC3, the owner's side-by-side with the game once it runs on 2.51 (EM13; REDcode's GS1 to GS7, its docs/testing.md, ae75722). Coat check (6 steps) passed."
     },
     {
      "name": "Calibration pictures",
@@ -4592,12 +4592,12 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "EM14",
-     "what": "Look again at CC1 in the editor yourself (your ask, 2026-12-09): the Quadra Turbo-R body (v_sport1_quadra_turbo__ext01_body_01.mesh, look player) in REDcode's 3D view under Fixed light, turned: do the grey panels show a glossy sheen that moves as the view turns, while the gold trims and the black rubber do not? Not a gate: your yes on the pictures counts for CC1",
+     "what": "Look again at CC1 in the editor yourself (your ask, 2026-12-09; GS2 in REDcode's side-by-side steps, so the same sitting as EM13): the Quadra Turbo-R body (v_sport1_quadra_turbo__ext01_body_01.mesh, look player) in REDcode's 3D view under Fixed light, turned: do the grey panels show a glossy sheen that moves as the view turns, while the gold trims and the black rubber do not? Not a gate: your yes on the pictures counts for CC1",
      "since": "2026-12-09"
     },
     {
      "ref": "EM13",
-     "what": "Answer two looks in REDcode's 3D view: the clear coat's CC3, side by side once the game runs on 2.51 (a Quadra Turbo-R in the game beside the same body in REDcode's 3D view: does the lacquer read like the game's? steps to come in REDcode's docs/testing.md), and the decals' DC4 on EDGEweb's results page (the dumpster: do the decals sit on the metal as in the game?). Two of 0.4.0's tests wait only on these. CC1 answered yes on the pictures, 2026-12-09",
+     "what": "Answer two looks side by side with the game, once it runs on 2.51: the clear coat's CC3 (the Quadra Turbo-R V-Tech in its stock paint beside the same body in REDcode's 3D view: does the lacquer read like the game's?) and the decals' DC4 (the dumpster: do the decals sit on the metal as in the game?), by REDcode's steps GS1 to GS7, \"Side by side with the game (CC3, DC4)\" in REDcode's docs/testing.md. Two of 0.4.0's tests wait only on these. CC1 answered yes on the pictures, 2026-12-09",
      "since": "2026-12-09"
     },
     {
@@ -4666,7 +4666,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
