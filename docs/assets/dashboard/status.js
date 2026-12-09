@@ -5989,7 +5989,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.51",
+   "version": "0.0.52",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-08",
@@ -6100,7 +6100,7 @@ window.EDGE_STATUS = {
       "done": "2026-12-08"
      },
      {
-      "what": "The rounds by script in VS Code of what was built since the last round: the viewpoint (9 steps, 0.0.48) and copy and paste across scenes (9 steps, 0.0.46), both in EDGEweb's nightly of 2026-12-08; the small changes of 0.0.45 and 0.0.47 have not run in VS Code either"
+      "what": "The rounds by script in VS Code of what was built since the last round. Passed in EDGEweb's nightly of 2026-12-08 on 0.0.51: the viewpoint 10 of 10, copy and paste across scenes 9 of 9, the weather tint's fade, the small changes of 0.0.45 and 0.0.47. Left: 0.0.52's fixes from that run's notes (a copied track's place, the viewpoint's mark from close by, the sand tint, a number box's arrow steps), and the host's side of a game sound in the preview, which 0.0.52 gives output lines to read"
      },
      {
       "what": "The game's frameworks updated for game 2.51 (the game was updated on 2026-12-08): until then the owner can run nothing in the game"
@@ -6262,16 +6262,18 @@ window.EDGE_STATUS = {
     },
     {
      "name": "The viewpoint",
-     "steps": 9,
-     "status": "not run",
-     "note": "New in 0.0.48 with the game app 0.9.0 (2026-12-08), proposed by the owner from Test E and agreed that day: where V stands and looks when a scene starts in front of V, so the scene is put in the world to match and an actor behind the viewpoint starts behind V. Viewpoint in the scene's inspector, a pink mark in the preview, Look from Viewpoint and Viewpoint from View; a track's first actor faces V. Unit tested and seen in a headless browser; not run by script in VS Code. The owner's look in the F5 window on 0.0.48 (2026-12-08, six steps): all pass. 0.0.49 adds step 10, plainer words for what the + on an EDGEbuilder scene does. In the game it is the owner's (Test E, E15 and E16). docs/testing.md, The viewpoint",
-     "waits": "script"
+     "steps": 10,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "New in 0.0.48 with the game app 0.9.0 (2026-12-08), proposed by the owner from Test E and agreed that day: where V stands and looks when a scene starts in front of V, so the scene is put in the world to match and an actor behind the viewpoint starts behind V. Round 1 by script on 2026-12-08 (EDGEweb's nightly, on 0.0.51): 10 of 10 as expected, with the stand-in at the game app 0.9.0; step 6's two pictures are the owner's Look. The owner's own look in the F5 window on 0.0.48 (six steps): all pass. 0.0.52 draws only the mark's ring and arrow from close by (from the round's note; not run). In the game it is the owner's (Test E, E15 and E16). docs/testing.md, The viewpoint",
+     "waits": "nothing"
     },
     {
      "name": "Copy and paste across scenes",
-     "steps": 9,
-     "status": "not run",
-     "note": "New in 0.0.46 (2026-12-08), asked for by the owner during Test D: clips copied in one scene's tab paste in another's, and a whole track can be copied with its actor, its place and its clips. Unit tested; not run in VS Code or a browser. docs/testing.md, Copy and paste across scenes",
+     "steps": 10,
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "New in 0.0.46 (2026-12-08), asked for by the owner during Test D: clips copied in one scene's tab paste in another's, and a whole track can be copied with its actor, its place and its clips. Round 1 by script on 2026-12-08 (EDGEweb's nightly, on 0.0.51): 9 of 9 as expected; the owner's C1 to C5 by hand the same day: pass. Step 10 is new in 0.0.52 from the round's note (a copied track takes its place along as numbers): not run. docs/testing.md, Copy and paste across scenes",
      "waits": "script"
     },
     {

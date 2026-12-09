@@ -64,7 +64,7 @@ The game does not say when it does not know a name. It then plays nothing.
 
 Press Space: every sound file is heard as the playhead reaches its clip, in time with the actors. Starting inside a clip starts the sound from that point of the file. Dragging the playhead is silent.
 
-A game sound is heard when the preview plays if [EDGEwave](../edgewave/) is installed: one recording of it, from its start, when the playhead reaches the clip's start, and stopped at the clip's end or when play stops. One game sound plays at a time, at its own volume, and the game may pick another recording of the same sound. Starting play part way into the clip does not play it. Without EDGEwave a game sound is silent in the preview: use the game. Its clip is hatched either way. (New in 0.0.51, 2026-12-08; not run in VS Code yet.)
+A game sound is heard when the preview plays if [EDGEwave](../edgewave/) is installed: one recording of it, from its start, when the playhead reaches the clip's start, and stopped at the clip's end or when play stops. One game sound plays at a time, at its own volume, and the game may pick another recording of the same sound. Starting play part way into the clip does not play it. Without EDGEwave a game sound is silent in the preview: use the game. Its clip is hatched either way. (New in 0.0.51, 2026-12-08. The page's side ran by script as expected; nobody has listened to it yet. The EDGEdirector output channel says when a game sound is played or stopped, and why one was not.)
 
 ## In the game
 
