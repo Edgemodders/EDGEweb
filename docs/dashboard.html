@@ -378,7 +378,8 @@ function draw() {
     var c = ownerCount(t.name);
     return '<option value="' + esc(t.name) + '">' + esc(t.name) + " (" + (c.open ? c.open + " open" : "all done") + ")</option>"; }).join("");
   // The second switch keeps only the rows written up in the Owner Summary (ownerSummary.refs); the choice is kept in this browser.
-  var onlySum = false, sumBtn = $("onlySum");
+  var onlySum = false, sumBtn = $("onlySum"), hidden = false;
+  try { hidden = localStorage.getItem("edge-dash-hide-done") === "1"; } catch (e) {}
   var hasSum = function (x) { return !!x.ref && sumRefs.indexOf(x.ref) >= 0; };
   try { onlySum = localStorage.getItem("edge-dash-only-summary") === "1"; } catch (e) {}
   function drawOwner() {
@@ -392,7 +393,8 @@ function draw() {
     $("ownerFig").innerHTML = ownerTool ? "<b>" + c.open + "</b> open &middot; " + (c.all - c.open) + " done &middot; of " + ownerCount("").open + " open in all" : "";
     var inTool = function (x) { return !ownerTool || x.tool === ownerTool; };
     sumBtn.setAttribute("aria-checked", onlySum ? "true" : "false");
-    $("onlySumLabel").textContent = "Only items with a summary (" + owner.concat(ownerSpots).filter(inTool).filter(hasSum).length + ")";
+    // The number is the rows the switch leaves on screen: without the finished ones while those are hidden.
+    $("onlySumLabel").textContent = "Only items with a summary (" + owner.concat(ownerSpots).filter(inTool).filter(hasSum).filter(function (x) { return !hidden || !x.done; }).length + ")";
   }
   ownerSel.addEventListener("change", function () { ownerTool = ownerSel.value; drawOwner(); });
   sumBtn.addEventListener("click", function () { onlySum = !onlySum; try { localStorage.setItem("edge-dash-only-summary", onlySum ? "1" : "0"); } catch (e) {} drawOwner(); });
@@ -484,9 +486,10 @@ function draw() {
   } else { $("shotsNote").textContent = "Not counted yet: run tools/dashboard/shots.py."; }
 
   // ---- the switch that hides finished items (owner rows, waits, a card's needs and risks); the choice is kept in this browser
-  var hideBtn = $("hideDone"), nDone = document.querySelectorAll("table.d tr.done, dd .rd").length, hidden = false;
-  try { hidden = localStorage.getItem("edge-dash-hide-done") === "1"; } catch (e) {}
+  // The owner's finished items are counted from the data: the table may be showing only part of them.
+  var hideBtn = $("hideDone"), nDone = document.querySelectorAll("table.d:not(#ownerTable) tr.done, dd .rd").length + owner.concat(ownerSpots).filter(function (x) { return x.done; }).length;
   function drawHide() {
+    drawOwner();
     document.body.classList.toggle("hidedone", hidden);
     hideBtn.setAttribute("aria-checked", hidden ? "true" : "false");
     $("hideDoneLabel").textContent = "Hide done items (" + nDone + ")";
