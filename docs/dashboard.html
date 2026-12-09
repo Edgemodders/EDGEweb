@@ -77,6 +77,11 @@ table.d tr[id] { scroll-margin-top: 70px; }
 .sortb:hover { color: var(--cyan); } .sortb.on { color: var(--yellow); }
 .sortb:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 .sortb .arr { display: inline-block; width: 1.2em; text-align: right; font-size: 9px; }
+/* a row's button: to the backburner, or back */
+table.d td.act { text-align: right; white-space: nowrap; }
+.park { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); background: none; border: 1px solid var(--line); padding: 3px 8px; cursor: pointer; }
+.park:hover, .park:focus-visible { color: var(--cyan); border-color: var(--cyan); outline: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 /* the totals row under the owner's table */
 table.d tfoot td { border-top: 1px solid var(--line); color: var(--fg); font-weight: 600; }
 table.d tfoot td:first-child { color: var(--dim); letter-spacing: .1em; text-transform: uppercase; font-size: 11px; font-weight: 400; }
@@ -184,9 +189,19 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <details class="sec" data-sec="owner">
   <summary><h2><span class="id">01</span> Waiting on the owner <span class="secfig" id="sf-owner"></span></h2></summary>
   <div class="rule"></div>
-  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. The list picks one tool and shows its items only. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, Tests is the number of tests that write-up spells out step by step, and Steps is the number of steps in them. A finished item stays, struck through, with the day it was done; the first switch hides finished items on the whole page, and the second keeps only the items that have a write-up.</p>
+  <p class="sub">Things only the owner can do: spot tests, decisions, accounts and release go-aheads. Nothing here moves until the owner acts. The list picks one tool and shows its items only. Each item has an ID, the tool&rsquo;s two letters and a number, to name it by when asking a Claude session about it; Since is the day it was first listed. An underlined ID has a write-up in the Owner Summary, Tests is the number of tests that write-up spells out step by step, and Steps is the number of steps in them. A finished item stays, struck through, with the day it was done; the first switch hides finished items on the whole page, and the second keeps only the items that have a write-up. <b>Backburner</b> on a row sets the item aside: it moves to the Backburner section below and leaves these numbers.</p>
   <div class="filters ownerbar"><label class="pick" for="ownerTool">Tool <select id="ownerTool"></select></label><span class="pickfig" id="ownerFig"></span><button class="switch" id="hideDone" type="button" role="switch" aria-checked="false"><span class="trk"></span><span id="hideDoneLabel">Hide done items</span></button><button class="switch" id="onlySum" type="button" role="switch" aria-checked="false" title="Show only the items written up in the Owner Summary"><span class="trk"></span><span id="onlySumLabel">Only items with a summary</span></button></div>
   <div class="tw"><table class="d" id="ownerTable"></table></div>
+</details>
+</section>
+
+<section id="backburner">
+<details class="sec" data-sec="backburner">
+  <summary><h2><span class="id">BB</span> Backburner <span class="secfig" id="sf-backburner"></span></h2></summary>
+  <div class="rule"></div>
+  <p class="sub">Items the owner has set aside for now. <b>Backburner</b> on a row of Section 01 moves the item here, and it leaves that section&rsquo;s numbers; <b>Bring back</b> returns it. The list picks one tool, the headings sort, and Section 01&rsquo;s two switches apply here too. The backburner is kept in this browser only: another browser or device starts with it empty, and a Claude session does not see it, so an item here still counts as waiting on the owner everywhere else.</p>
+  <div class="filters ownerbar"><label class="pick" for="backTool">Tool <select id="backTool"></select></label><span class="pickfig" id="backFig"></span></div>
+  <div class="tw"><table class="d" id="backTable"></table></div>
 </details>
 </section>
 
@@ -357,8 +372,10 @@ function draw() {
   // Where each tool's next release stands (nextRelease.state): release.html draws the breakdown.
   var relCount = function (st) { return tools.filter(function (t) { return t.nextRelease && t.nextRelease.state === st; }).length; };
   var k = function (n, l, s, href, attn) { return '<a class="kpi' + (attn ? " attn" : "") + '" href="' + href + '"><div class="n">' + n + '</div><div class="l">' + l + '</div><div class="s">' + s + "</div></a>"; };
-  $("kpis").innerHTML =
-    k(ownerOpen.length + spotsOpen.length, "Waiting on the owner", ownerOpen.length + " actions, " + spotsOpen.length + " spot tests", "#owner", ownerOpen.length + spotsOpen.length > 0) +
+  // Drawn again when an item moves to the backburner or back: the first two numbers change with it.
+  function drawKpis() { var oc = ownerB.count(""), bc = backB.count(""); $("kpis").innerHTML =
+    k(oc.open, "Waiting on the owner", oc.actions + " actions, " + oc.spots + " spot tests", "#owner", oc.open > 0) +
+    k(bc.open, "Backburner", bc.open ? plural(bc.actions, "action", "actions") + ", " + plural(bc.spots, "spot test", "spot tests") + " set aside" : "nothing set aside", "#backburner", false) +
     k(issues.length, "Open requests", oldReq + " untouched for 14+ days", "#requests", false) +
     k(notRun.length, "Hand tests not passed", forOwner + " for the owner, " + (notRun.length - forOwner - unsorted) + " other" + (unsorted ? ", " + unsorted + " not sorted yet" : ""), "#tests", notRun.length > 0) +
     k(pend, "Phases built, untested", "of " + phases.length + " phases in all plans", "#plans", false) +
@@ -366,7 +383,7 @@ function draw() {
     (S.shots ? k(S.shots.game, "Screenshots for the owner", S.shots.editor + " more for a Claude session", "#shots", S.shots.game > 0) : "") +
     k(tools.filter(function (t) { return t.checkedBy; }).length + "/" + tools.length, "Entries checked", "by the tool's own session", "#tools", false) +
     k(relCount("ready"), "Ready for a release", relCount("gated") + " held by a gate, " + relCount("building") + " being built", "release.html", relCount("ready") > 0) +
-    k(tools.filter(function (t) { return t.commitsSinceTag >= 5 && t.lastTag; }).length, "Tools with unreleased work", "5 or more commits since their last release", "release.html", false);
+    k(tools.filter(function (t) { return t.commitsSinceTag >= 5 && t.lastTag; }).length, "Tools with unreleased work", "5 or more commits since their last release", "release.html", false); }
 
   // ---- owner
   // A ref (RA1) is the tool's two letters and a number that is never used twice: refresh.py gives one to an item without.
@@ -376,25 +393,23 @@ function draw() {
   var sumTests = OS.tests || {};
   // Steps: the test steps that entry writes out, over all its tests (ownerSummary.steps); for a test partly run, only the steps left.
   var sumSteps = OS.steps || {};
-  var ownerRow = function (o, kindName, what) { var summed = !!o.ref && sumRefs.indexOf(o.ref) >= 0; return "<tr" + (o.ref ? " id='" + esc(o.ref) + "'" : "") + (o.done ? " class='done'" : "") + "><td class='m ref'>" + (o.ref ? (sumRefs.indexOf(o.ref) >= 0 ? "<a href='" + esc(OS.url) + "#" + esc(o.ref) + "' target='_blank' rel='noopener' title='Open " + esc(o.ref) + " in the Owner Summary (private: opens for the owner only)'>" + esc(o.ref) + "</a>" : esc(o.ref)) : "&ndash;") + "</td><td class='m'>" + tlink(o.tool) + "</td><td>" + kindName + "</td><td>" + esc(what) + (o.done ? "<span class='donenote'>DONE " + esc(o.done) + "</span>" : "") + "</td><td class='num'" + (summed && sumTests[o.ref] ? " title='" + sumTests[o.ref] + (sumTests[o.ref] === 1 ? " test is" : " tests are") + " written out in the Owner Summary'" : "") + ">" + (summed ? (sumTests[o.ref] || 0) : "") + "</td><td class='num'" + (summed && sumSteps[o.ref] ? " title='" + sumSteps[o.ref] + (sumSteps[o.ref] === 1 ? " step is" : " steps are") + " written out in the Owner Summary, over all its tests'" : "") + ">" + (summed ? (sumSteps[o.ref] || 0) : "") + "</td><td class='m nw'>" + (o.since ? esc(o.since) : "&ndash;") + "</td></tr>"; };
-  // The list above the table picks one tool; the table then shows that tool's items only. It starts on every tool at each visit.
-  var ownerSpots = spotsOpen.concat(spotsDone), ownerTool = "";
-  var ownerSel = $("ownerTool");
-  var ownerCount = function (name) {
-    var mine = function (x) { return !name || x.tool === name; };
-    var open = ownerOpen.filter(mine).length + spotsOpen.filter(mine).length;
-    return { open: open, all: owner.filter(mine).length + ownerSpots.filter(mine).length };
-  };
-  ownerSel.innerHTML = '<option value="">All tools (' + ownerCount("").open + " open)</option>" + tools.filter(function (t) { return ownerCount(t.name).all; }).map(function (t) {
-    var c = ownerCount(t.name);
-    return '<option value="' + esc(t.name) + '">' + esc(t.name) + " (" + (c.open ? c.open + " open" : "all done") + ")</option>"; }).join("");
+  var ownerRow = function (o, kindName, what, btn) { var summed = !!o.ref && sumRefs.indexOf(o.ref) >= 0; return "<tr" + (o.ref ? " id='" + esc(o.ref) + "'" : "") + (o.done ? " class='done'" : "") + "><td class='m ref'>" + (o.ref ? (sumRefs.indexOf(o.ref) >= 0 ? "<a href='" + esc(OS.url) + "#" + esc(o.ref) + "' target='_blank' rel='noopener' title='Open " + esc(o.ref) + " in the Owner Summary (private: opens for the owner only)'>" + esc(o.ref) + "</a>" : esc(o.ref)) : "&ndash;") + "</td><td class='m'>" + tlink(o.tool) + "</td><td>" + kindName + "</td><td>" + esc(what) + (o.done ? "<span class='donenote'>DONE " + esc(o.done) + "</span>" : "") + "</td><td class='num'" + (summed && sumTests[o.ref] ? " title='" + sumTests[o.ref] + (sumTests[o.ref] === 1 ? " test is" : " tests are") + " written out in the Owner Summary'" : "") + ">" + (summed ? (sumTests[o.ref] || 0) : "") + "</td><td class='num'" + (summed && sumSteps[o.ref] ? " title='" + sumSteps[o.ref] + (sumSteps[o.ref] === 1 ? " step is" : " steps are") + " written out in the Owner Summary, over all its tests'" : "") + ">" + (summed ? (sumSteps[o.ref] || 0) : "") + "</td><td class='m nw'>" + (o.since ? esc(o.since) : "&ndash;") + "</td><td class='act'>" + (btn || "") + "</td></tr>"; };
+  // The backburner: items the owner has set aside for now. A row's button puts it there, and the Backburner section's button brings it back.
+  // The list of refs is kept in this browser only (nothing here can write status.js), so a Claude session does not see it.
+  var bb = [];
+  try { bb = JSON.parse(localStorage.getItem("edge-dash-backburner") || "[]"); } catch (e) {}
+  if (!Array.isArray(bb)) bb = [];
+  var parked = function (x) { return !!x.ref && bb.indexOf(x.ref) >= 0; };
+  var ownerSpots = spotsOpen.concat(spotsDone);
+  var ownerItems = owner.map(function (o) { return { o: o, kind: "Action", what: o.what }; })
+    .concat(ownerSpots.map(function (s) { return { o: s, kind: "Spot test", what: s.name }; }));
   // The second switch keeps only the rows written up in the Owner Summary (ownerSummary.refs); the choice is kept in this browser.
   var onlySum = false, sumBtn = $("onlySum"), hidden = false;
   try { hidden = localStorage.getItem("edge-dash-hide-done") === "1"; } catch (e) {}
   var hasSum = function (x) { return !!x.ref && sumRefs.indexOf(x.ref) >= 0; };
   try { onlySum = localStorage.getItem("edge-dash-only-summary") === "1"; } catch (e) {}
-  // The table's columns and what each sorts by. The sort lasts for the visit.
-  var HEADS = ["ID", "Tool", "Kind", "What", "Tests", "Steps", "Since"], sortCol = -1, sortDir = 1;
+  // The tables' columns and what each sorts by. A sort lasts for the visit. The last column holds the row's button and does not sort.
+  var HEADS = ["ID", "Tool", "Kind", "What", "Tests", "Steps", "Since"];
   var numOf = function (by) { return function (it) { return hasSum(it.o) ? (by[it.o.ref] || 0) : null; }; };
   var SORTS = [
     function (it) { return it.o.ref || null; },
@@ -404,51 +419,79 @@ function draw() {
     numOf(sumTests), numOf(sumSteps),
     function (it) { return it.o.since || null; }
   ];
-  $("ownerTable").addEventListener("click", function (e) {
-    var b = e.target.closest("button.sortb"); if (!b) return;
-    var col = +b.dataset.col;
-    if (col !== sortCol) { sortCol = col; sortDir = 1; } else if (sortDir > 0) sortDir = -1; else { sortCol = -1; sortDir = 1; }
-    drawOwner();
-    var again = $("ownerTable").querySelector("button.sortb[data-col='" + col + "']"); if (again) again.focus();
-  });
-  function drawOwner() {
-    var mine = function (x) { return (!ownerTool || x.tool === ownerTool) && (!onlySum || hasSum(x)); };
-    var items = owner.filter(mine).map(function (o) { return { o: o, kind: "Action", what: o.what }; })
-      .concat(ownerSpots.filter(mine).map(function (s) { return { o: s, kind: "Spot test", what: s.name }; }));
-    // A click on a column's heading sorts by it: first upwards, then downwards, then back to the file's order. An empty cell stays last either way.
-    if (sortCol >= 0) {
-      var key = SORTS[sortCol];
-      items = items.map(function (it, i) { return { it: it, i: i, k: key(it) }; }).sort(function (a, b) {
-        if (a.k == null || b.k == null) return a.k == null && b.k == null ? a.i - b.i : a.k == null ? 1 : -1;
-        var c = typeof a.k === "number" ? a.k - b.k : String(a.k).localeCompare(String(b.k), "en", { numeric: true, sensitivity: "base" });
-        return (c * sortDir) || a.i - b.i;
-      }).map(function (x) { return x.it; });
-    }
-    var rows = items.map(function (it) { return ownerRow(it.o, it.kind, it.what); });
-    table("ownerTable", HEADS.map(function (h, i) {
-      var on = i === sortCol;
-      return "<button class='sortb" + (on ? " on" : "") + "' type='button' data-col='" + i + "' title='Sort by " + h + (on && sortDir < 0 ? ": back to the list&#39;s own order" : on ? ", downwards" : "") + "'>" + h + "<span class='arr' aria-hidden='true'>" + (on ? (sortDir > 0 ? "&#9650;" : "&#9660;") : "") + "</span></button>"; }),
-      rows, onlySum ? "No item here has a summary yet." : "Nothing is waiting on the owner.");
-    [].forEach.call($("ownerTable").querySelectorAll("thead th"), function (th, i) { if (i === sortCol) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending"); });
-    // The last row adds up the rows on screen: finished items are left out while the first switch hides them.
-    var seen = function (x) { return mine(x) && (!hidden || !x.done); };
-    var acts = owner.filter(seen), spots = ownerSpots.filter(seen), all = acts.concat(spots);
-    var sum = function (by) { return all.reduce(function (n, x) { return n + (hasSum(x) ? (by[x.ref] || 0) : 0); }, 0); };
-    var plural = function (n, one, many) { return n + " " + (n === 1 ? one : many); };
-    if (all.length) $("ownerTable").insertAdjacentHTML("beforeend", "<tfoot><tr><td class='m'>Total</td><td class='m nw'>" + plural(all.length, "row", "rows") + "</td><td colspan='2'>" + plural(acts.length, "action", "actions") + " &middot; " + plural(spots.length, "spot test", "spot tests") +
-      "<span class='footnote'>" + plural(all.filter(hasSum).length, "row has", "rows have") + " a summary; Tests and Steps count those only" + (hidden ? " &middot; finished items left out" : "") + "</span></td><td class='num'>" + sum(sumTests) + "</td><td class='num'>" + sum(sumSteps) + "</td><td></td></tr></tfoot>");
-    var c = ownerCount(ownerTool);
-    ownerSel.value = ownerTool;
-    ownerSel.classList.toggle("on", !!ownerTool);
-    $("ownerFig").innerHTML = ownerTool ? "<b>" + c.open + "</b> open &middot; " + (c.all - c.open) + " done &middot; of " + ownerCount("").open + " open in all" : "";
-    var inTool = function (x) { return !ownerTool || x.tool === ownerTool; };
-    sumBtn.setAttribute("aria-checked", onlySum ? "true" : "false");
-    // The number is the rows the switch leaves on screen: without the finished ones while those are hidden.
-    $("onlySumLabel").textContent = "Only items with a summary (" + owner.concat(ownerSpots).filter(inTool).filter(hasSum).filter(function (x) { return !hidden || !x.done; }).length + ")";
+  var plural = function (n, one, many) { return n + " " + (n === 1 ? one : many); };
+  // Section 01 and the Backburner section are the same table over two halves of the list: each has its own tool list and sort.
+  // cfg: table, sel, fig (element ids), has (is this item in this half), empty (the text for no rows), btn (the row's button, or "").
+  function board(cfg) {
+    var B = { tool: "", sortCol: -1, sortDir: 1 }, sel = $(cfg.sel), tbl = $(cfg.table);
+    var mineOf = function (name) { return function (it) { return cfg.has(it.o) && (!name || it.o.tool === name); }; };
+    B.count = function (name) {
+      var l = ownerItems.filter(mineOf(name)), open = l.filter(function (it) { return !it.o.done; });
+      return { all: l.length, open: open.length, actions: open.filter(function (it) { return it.kind === "Action"; }).length, spots: open.filter(function (it) { return it.kind === "Spot test"; }).length };
+    };
+    B.holds = function (ref) { return ownerItems.some(function (it) { return it.o.ref === ref && cfg.has(it.o); }); };
+    B.draw = function () {
+      if (B.tool && !B.count(B.tool).all) B.tool = "";
+      // The list above the table picks one tool; the table then shows that tool's items only. It starts on every tool at each visit.
+      sel.innerHTML = '<option value="">All tools (' + B.count("").open + " open)</option>" + tools.filter(function (t) { return B.count(t.name).all; }).map(function (t) {
+        var c = B.count(t.name);
+        return '<option value="' + esc(t.name) + '">' + esc(t.name) + " (" + (c.open ? c.open + " open" : "all done") + ")</option>"; }).join("");
+      var items = ownerItems.filter(mineOf(B.tool)).filter(function (it) { return !onlySum || hasSum(it.o); });
+      // A click on a column's heading sorts by it: first upwards, then downwards, then back to the file's order. An empty cell stays last either way.
+      if (B.sortCol >= 0) {
+        var key = SORTS[B.sortCol];
+        items = items.map(function (it, i) { return { it: it, i: i, k: key(it) }; }).sort(function (a, b) {
+          if (a.k == null || b.k == null) return a.k == null && b.k == null ? a.i - b.i : a.k == null ? 1 : -1;
+          var c = typeof a.k === "number" ? a.k - b.k : String(a.k).localeCompare(String(b.k), "en", { numeric: true, sensitivity: "base" });
+          return (c * B.sortDir) || a.i - b.i;
+        }).map(function (x) { return x.it; });
+      }
+      table(cfg.table, HEADS.map(function (h, i) {
+        var on = i === B.sortCol;
+        return "<button class='sortb" + (on ? " on" : "") + "' type='button' data-col='" + i + "' title='Sort by " + h + (on && B.sortDir < 0 ? ": back to the list&#39;s own order" : on ? ", downwards" : "") + "'>" + h + "<span class='arr' aria-hidden='true'>" + (on ? (B.sortDir > 0 ? "&#9650;" : "&#9660;") : "") + "</span></button>"; }).concat(["<span class='sr'>Move</span>"]),
+        items.map(function (it) { return ownerRow(it.o, it.kind, it.what, cfg.btn(it.o)); }), onlySum ? "No item here has a summary yet." : cfg.empty);
+      [].forEach.call(tbl.querySelectorAll("thead th"), function (th, i) { if (i === B.sortCol) th.setAttribute("aria-sort", B.sortDir > 0 ? "ascending" : "descending"); });
+      // The last row adds up the rows on screen: finished items are left out while the first switch hides them.
+      var all = items.filter(function (it) { return !hidden || !it.o.done; });
+      var n = function (kindName) { return all.filter(function (it) { return it.kind === kindName; }).length; };
+      var sum = function (by) { return all.reduce(function (t, it) { return t + (hasSum(it.o) ? (by[it.o.ref] || 0) : 0); }, 0); };
+      if (all.length) tbl.insertAdjacentHTML("beforeend", "<tfoot><tr><td class='m'>Total</td><td class='m nw'>" + plural(all.length, "row", "rows") + "</td><td colspan='2'>" + plural(n("Action"), "action", "actions") + " &middot; " + plural(n("Spot test"), "spot test", "spot tests") +
+        "<span class='footnote'>" + plural(all.filter(function (it) { return hasSum(it.o); }).length, "row has", "rows have") + " a summary; Tests and Steps count those only" + (hidden ? " &middot; finished items left out" : "") + "</span></td><td class='num'>" + sum(sumTests) + "</td><td class='num'>" + sum(sumSteps) + "</td><td colspan='2'></td></tr></tfoot>");
+      var c = B.count(B.tool);
+      sel.value = B.tool;
+      sel.classList.toggle("on", !!B.tool);
+      $(cfg.fig).innerHTML = B.tool ? "<b>" + c.open + "</b> open &middot; " + (c.all - c.open) + " done &middot; of " + B.count("").open + " open in all" : "";
+    };
+    sel.addEventListener("change", function () { B.tool = sel.value; B.draw(); });
+    tbl.addEventListener("click", function (e) {
+      var s = e.target.closest("button.sortb"), p = e.target.closest("button.park");
+      if (s) {
+        var col = +s.dataset.col;
+        if (col !== B.sortCol) { B.sortCol = col; B.sortDir = 1; } else if (B.sortDir > 0) B.sortDir = -1; else { B.sortCol = -1; B.sortDir = 1; }
+        B.draw();
+        var again = tbl.querySelector("button.sortb[data-col='" + col + "']"); if (again) again.focus();
+      } else if (p) {
+        var ref = p.dataset.ref, at = bb.indexOf(ref);
+        if (at >= 0) bb.splice(at, 1); else bb.push(ref);
+        try { localStorage.setItem("edge-dash-backburner", JSON.stringify(bb)); } catch (err) {}
+        drawBoards(); drawKpis(); drawOutline();
+      }
+    });
+    return B;
   }
-  ownerSel.addEventListener("change", function () { ownerTool = ownerSel.value; drawOwner(); });
-  sumBtn.addEventListener("click", function () { onlySum = !onlySum; try { localStorage.setItem("edge-dash-only-summary", onlySum ? "1" : "0"); } catch (e) {} drawOwner(); });
-  drawOwner();
+  var parkBtn = function (label, title) { return function (o) { return o.ref ? "<button class='park' type='button' data-ref='" + esc(o.ref) + "' title='" + title + "' aria-label='" + label + ": " + esc(o.ref) + "'>" + label + "</button>" : ""; }; };
+  var toPark = parkBtn("Backburner", "Set this item aside: it moves to the Backburner section and leaves these numbers"), toOwner = parkBtn("Bring back", "Put this item back in Waiting on the owner");
+  var ownerB = board({ table: "ownerTable", sel: "ownerTool", fig: "ownerFig", has: function (x) { return !parked(x); }, empty: "Nothing is waiting on the owner.",
+    btn: function (o) { return o.done ? "" : toPark(o); } });
+  var backB = board({ table: "backTable", sel: "backTool", fig: "backFig", has: parked, empty: "Nothing is on the backburner. Press Backburner on a row of Section 01 to set it aside.", btn: toOwner });
+  function drawBoards() {
+    ownerB.draw(); backB.draw();
+    sumBtn.setAttribute("aria-checked", onlySum ? "true" : "false");
+    // The number is the rows the switch leaves on screen in Section 01: without the finished ones while those are hidden.
+    $("onlySumLabel").textContent = "Only items with a summary (" + ownerItems.filter(function (it) { var x = it.o; return !parked(x) && (!ownerB.tool || x.tool === ownerB.tool) && hasSum(x) && (!hidden || !x.done); }).length + ")";
+  }
+  sumBtn.addEventListener("click", function () { onlySum = !onlySum; try { localStorage.setItem("edge-dash-only-summary", onlySum ? "1" : "0"); } catch (e) {} drawBoards(); });
+  drawBoards(); drawKpis();
 
   // ---- plans
   $("planRows").innerHTML = tools.map(function (t) {
@@ -537,9 +580,9 @@ function draw() {
 
   // ---- the switch that hides finished items (owner rows, waits, a card's needs and risks); the choice is kept in this browser
   // The owner's finished items are counted from the data: the table may be showing only part of them.
-  var hideBtn = $("hideDone"), nDone = document.querySelectorAll("table.d:not(#ownerTable) tr.done, dd .rd").length + owner.concat(ownerSpots).filter(function (x) { return x.done; }).length;
+  var hideBtn = $("hideDone"), nDone = document.querySelectorAll("table.d:not(#ownerTable):not(#backTable) tr.done, dd .rd").length + owner.concat(ownerSpots).filter(function (x) { return x.done; }).length;
   function drawHide() {
-    drawOwner();
+    drawBoards();
     document.body.classList.toggle("hidedone", hidden);
     hideBtn.setAttribute("aria-checked", hidden ? "true" : "false");
     $("hideDoneLabel").textContent = "Hide done items (" + nDone + ")";
@@ -552,8 +595,12 @@ function draw() {
   var byScript = notRun.filter(function (x) { return x.waits === "script"; }).length;
   var running = tools.filter(function (t) { return t.sessions && t.sessions.length; }).length;
   var b = function (n, attn) { return "<b" + (attn ? " class='attn'" : "") + ">" + n + "</b>"; };
+  // Drawn again when an item moves to the backburner or back.
+  function drawOutline() {
+  var oc = ownerB.count(""), bc = backB.count("");
   var OUT = [
-    ["owner", "01", "Waiting on the owner", b(ownerOpen.length + spotsOpen.length, true) + " open &middot; " + b(owner.length - ownerOpen.length + spotsDone.length) + " done"],
+    ["owner", "01", "Waiting on the owner", b(oc.open, true) + " open &middot; " + b(oc.all - oc.open) + " done"],
+    ["backburner", "BB", "Backburner", b(bc.open) + " set aside &middot; kept in this browser only"],
     ["plans", "02", "Build plans", b(phDone) + " of " + phases.length + " phases done &middot; " + b(pend, pend > 0) + " built, tests pending"],
     ["requests", "03", "Open requests", b(issues.length) + " open on " + ranked.length + " tools &middot; " + b(oldReq, oldReq > 0) + " untouched for 14+ days"],
     ["tests", "04", "Tests", b(notRun.length) + " hand tests not passed &middot; " + b(forOwner, forOwner > 0) + " for the owner &middot; " + b(byScript) + " for a script &middot; " + b(spotsOpen.length) + " spot tests open"],
@@ -566,6 +613,8 @@ function draw() {
     return '<a class="orow" href="#' + o[0] + '"><span class="oid">' + o[1] + '</span><span class="on">' + o[2] + '</span><span class="om">' + o[3] + "</span></a>"; }).join("") +
     '<a class="orow" href="release.html"><span class="oid">&rarr;</span><span class="on">Release readiness</span><span class="om">its own page &middot; ' + b(relCount("ready"), relCount("ready") > 0) + " ready for your go &middot; " + b(relCount("gated")) + " held by a gate &middot; " + b(relCount("building")) + " being built</span></a>";
   OUT.forEach(function (o) { var f = $("sf-" + o[0]); if (f) f.innerHTML = o[3]; });
+  }
+  drawOutline();
 
   // ---- sections fold. Which are open is kept in this browser; the first visit opens Section 01 only.
   var secs = [].slice.call(document.querySelectorAll("details.sec")), openSecs = ["owner"];
@@ -580,7 +629,8 @@ function draw() {
     var id, el; try { id = decodeURIComponent(hash.slice(1)); } catch (e) { return; }
     el = document.getElementById(id);
     // A row the tool list or the summary switch has taken out of the table is put back (the switch for this visit only).
-    if (!el && (ownerTool || onlySum) && owner.concat(ownerSpots).some(function (o) { return o.ref === id; })) { ownerTool = ""; onlySum = false; drawOwner(); el = document.getElementById(id); }
+    // It may be in Section 01 or on the backburner.
+    if (!el && (ownerB.holds(id) || backB.holds(id))) { ownerB.tool = ""; backB.tool = ""; onlySum = false; drawBoards(); el = document.getElementById(id); }
     if (!el) return;
     var d = el.tagName === "SECTION" ? el.querySelector("details.sec") : el.closest("details.sec");
     if (d && !d.open) d.open = true;
