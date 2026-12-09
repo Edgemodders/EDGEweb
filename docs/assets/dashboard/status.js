@@ -7051,7 +7051,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ED",
-      "title": "Editor: EDGEkit in the browser at /editor, a prototype (asked 2026-12-09, the details left to this session; ED1 built that day: Code - OSS 1.143.1's web build with EDGEkit's name, Open VSX and the HUD theme, for editing a mod's files; the EDGE extensions need Node, so they stay in EDGEkit on the PC)",
+      "title": "Editor: EDGEkit in the browser at /editor, a prototype (asked 2026-12-09, the details left to this session; ED1 built that day: Code - OSS 1.143.1's web build with EDGEkit's name, Open VSX and the HUD theme, for editing a mod's files; the EDGE extensions need Node, so they stay in EDGEkit on the PC. The same day the owner asked for Remote control: EDGEkit's server build, tested by a stand-in from the owner's laptop with the EDGE tools running, and requested of EDGEkit as EDGEkit#10)",
       "status": "built, tests pending"
      },
      {
@@ -7317,6 +7317,16 @@ window.EDGE_STATUS = {
      "who": "owner",
      "what": "Agree the REDcode request (the Publish button)",
      "ref": "CLAUDE.md"
+    },
+    {
+     "who": "EDGEkit",
+     "what": "Remote control: EDGEkit's server build with a tray icon, reached from another device through a Cloudflare tunnel and paired as EDGEmobile pairs a phone (Proposed; EDGEkit's to build)",
+     "ref": "EDGEkit#10"
+    },
+    {
+     "who": "EDGEmobile",
+     "what": "Whether its tunnel, pairing and planned lookup service can be shared with EDGEkit's Remote control",
+     "ref": "EDGEmobile#3"
     }
    ],
    "ownerActions": [
@@ -7394,7 +7404,7 @@ window.EDGE_STATUS = {
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",
