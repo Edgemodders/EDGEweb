@@ -6199,6 +6199,11 @@ window.EDGE_STATUS = {
       "status": "built, tests pending"
      },
      {
+      "id": "VA",
+      "title": "V as an actor: V's track plays on the real V, with animations on V's own skeleton (the game's and REDcode's clips for V), held at scene tier 3 from V's first clip to V's last, in first person until the camera track. The plan was written on 2026-12-09 (docs/v-as-an-actor.md, parts VA1 to VA5, questions V1 to V7); not agreed, nothing built",
+      "status": "planned"
+     },
+     {
       "id": "D7",
       "title": "Pack, Library, baked",
       "status": "planned"
@@ -6516,7 +6521,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "V as an actor in the game. REDnode's spike ran on 2026-11-23: the real V plays the game's own player workspots, NPC clips do not play on V (V's skeleton is another one), the photo mode copy crashes when spawned. REDnode's scene spike (2026-11-30): the game's cutscene copy of V spawns, looks like V with V's clothes and plays clips, but its walk slides. Open: the real V on clips for V's own skeleton with the scene tier raised (the owner's direction of 2026-11-27), or the copy; to plan with the owner",
+     "what": "V as an actor in the game. REDnode's spike ran on 2026-11-23: the real V plays the game's own player workspots, NPC clips do not play on V (V's skeleton is another one), the photo mode copy crashes when spawned. REDnode's scene spike (2026-11-30): the game's cutscene copy of V spawns, looks like V with V's clothes and plays clips, but its walk slides. Since then (REDnode 0.81.0, passed in the game): a workspot written on V's skeleton plays on the real V, scene tier 3 holds V, and V is always given back. EDGEdirector's plan for it was written on 2026-12-09 and waits for the owner (DR17). Still to come from REDnode: the third person view of V as a call, after Test J",
      "ref": "REDnode #47"
     },
     {
@@ -6536,7 +6541,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "Clips on V's own skeleton (Clips for V, AT4: its required steps passed with the owner on 2026-12-01). V as an actor in EDGEdirector is to plan with the owner on these results and REDnode #47's. (REDcode #39, Add to Library for a made clip, shipped in REDcode 0.10.18 and is closed)",
+     "what": "Clips on V's own skeleton (Clips for V, AT4: its required steps passed with the owner on 2026-12-01). EDGEdirector's plan for V as an actor rests on them (written 2026-12-09, waits for the owner, DR17); nothing more is asked of REDcode. (REDcode #39, Add to Library for a made clip, shipped in REDcode 0.10.18 and is closed)",
      "ref": "REDcode AT4"
     },
     {
@@ -6570,6 +6575,11 @@ window.EDGE_STATUS = {
      "ref": "DR16",
      "what": "Deploy the game app 0.9.0 from your EDGEdeck (EDGEdirector app 0.9.0 (test), on; the 0.8.0 test build is off), once the game runs again. The F5 window (0.0.48) plays in the game only with 0.9.0; the installed 0.0.38 in a plain VS Code window then no longer plays. After it, Test E's E12 shows REDnode's Editor request window once",
      "since": "2026-12-07"
+    },
+    {
+     "ref": "DR17",
+     "what": "Read the plan for V as an actor and answer its seven questions, V1 to V7, in EDGEdirector's own session (https://edgemodders.github.io/EDGEdirector/v-as-an-actor.html). Each has a recommendation; nothing is built before your word. VA1 to VA4 need no game",
+     "since": "2026-12-09"
     }
    ],
    "risks": [
@@ -6582,7 +6592,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-08 (the viewpoint built as 0.0.48 with the game app 0.9.0, agreed by the owner that day, not run; E8b filed as REDnode #68; the game app 0.9.0 is in the owner's EDGEdeck, on, not deployed; Test E's E15 and E16 are new), EDGEdirector session, 2026-12-08 (the owner's Test E in the game on the game app 0.7.3: E1 to E9 and E11 run, as expected but E8b, a fault that stays open: Pause holds late and Resume does not go on in place; E10 and E12 to E14 open; 0.0.47 has the clip tooltip's Speed and Loops lines and its frame fixed; the game app 0.8.0 is in the owner's EDGEdeck as a test build, not deployed; before that:the owner's Test D passed, in the F5 window on 0.0.44 and 0.0.45, S11 and S15 once their steps were reworded; 0.0.46 has copy and paste across scenes' tabs and of a whole track, asked for by the owner, its round by script not run; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-09 (the plan for V as an actor written at the owner's yes, phase VA planned, DR17 for the owner's answers), EDGEdirector session, 2026-12-08 (the viewpoint built as 0.0.48 with the game app 0.9.0, agreed by the owner that day, not run; E8b filed as REDnode #68; the game app 0.9.0 is in the owner's EDGEdeck, on, not deployed; Test E's E15 and E16 are new), EDGEdirector session, 2026-12-08 (the owner's Test E in the game on the game app 0.7.3: E1 to E9 and E11 run, as expected but E8b, a fault that stays open: Pause holds late and Resume does not go on in place; E10 and E12 to E14 open; 0.0.47 has the clip tooltip's Speed and Loops lines and its frame fixed; the game app 0.8.0 is in the owner's EDGEdeck as a test build, not deployed; before that:the owner's Test D passed, in the F5 window on 0.0.44 and 0.0.45, S11 and S15 once their steps were reworded; 0.0.46 has copy and paste across scenes' tabs and of a whole track, asked for by the owner, its round by script not run; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
   },
   {
    "name": "EDGEmobile",
