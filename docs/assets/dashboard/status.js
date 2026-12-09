@@ -4281,9 +4281,9 @@ window.EDGE_STATUS = {
      "name": "Clear coat in the 3D view",
      "waits": "script",
      "steps": 3,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Built 2026-12-08 (55c0714, VSIX dist\\edgemat-main-55c0714.vsix), M5 step 4 on REDcode #46 (REDcode main 0eeabe7): REDcode's CC1 to CC3 with this build, on the Quadra Turbo-R's body (v_sport1_quadra_turbo__ext01_body_01.mesh). CC1 and CC2 by script; CC3 is a look for the owner against an in-game picture. Coat check (npm run coat-check, 4 steps) passed. Joins 0.4.0's gate."
+     "status": "partly run",
+     "ranBy": "EDGEweb session, by script, 2026-12-08 night",
+     "note": "REDcode's CC1 to CC3 with EDGEmat's build, on the Quadra Turbo-R's body. CC1 (55c0714, REDcode c511007): the coat sent (clearcoat 1, a map, coatTint) and drawn on the paint only, a moving band of sheen under Fixed light; its look is the owner's. CC2 cannot run as written (the world has only proxies); a reworded CC2 on the parked proxy in ep1\\exterior_-54_6_0_0 (#362) proposed on REDcode #46, to rerun on c727342, where the proxy's white glow it found is fixed. CC3 the owner's. Coat check (6 steps) passed."
     },
     {
      "name": "Calibration pictures",
@@ -4564,7 +4564,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-08 (#23 mesh decal materials built, 40826e8, decal check passed, closed; car paint's clear coat built, 55c0714, coat check passed, its hand test joins 0.4.0's gate)"
+   "checkedBy": "EDGEmat session, 2026-12-09 (Clear coat in the 3D view partly run by EDGEweb; a glow with no mask fixed, c727342; CC2 reworded on REDcode #46)"
   },
   {
    "name": "EDGEquest",
