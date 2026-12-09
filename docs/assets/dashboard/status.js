@@ -4193,7 +4193,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-09",
-   "commitsSinceTag": 67,
+   "commitsSinceTag": 68,
    "sessions": [
     "EDGEmat"
    ],
@@ -5676,7 +5676,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-09",
-   "commitsSinceTag": 45,
+   "commitsSinceTag": 46,
    "sessions": [
     "EDGEfab"
    ],
@@ -7917,7 +7917,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-09",
-   "commitsSinceTag": 1177,
+   "commitsSinceTag": 1180,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
