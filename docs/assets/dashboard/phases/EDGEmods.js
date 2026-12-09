@@ -748,10 +748,10 @@ window.EDGE_PHASES["EDGEmods"] = {
   },
   "BD": {
    "summary": "Browser Deck: a mod manager in the browser, for players who want nothing to install. In Chrome or Edge, pick the game folder once, add mods from EDGEmods, turn them on and press Deploy; the browser puts their files in the game, and Undo deploy takes them out again.",
-   "built": "Asked for by the owner on 2026-12-05; the name, page first and the deck kept in the browser decided on 2026-12-08, and BD1 and BD2 built that day on main at `/deck` (6d77443): the game folder, search and Add, Add to Browser Deck on a mod's page, requirements, on/off and order, Deploy with a manifest and backups, Undo deploy, a zip of the .dll files Chrome will not write, the frameworks seen by their folders, downloads kept in the browser. EDGEdeck's placement rules written again for the browser. Tested against stand-ins, and by script in headless Chrome with the real test mod.",
+   "built": "Asked for by the owner on 2026-12-05; the name, page first and the deck kept in the browser decided on 2026-12-08, and BD1 and BD2 built that day on main at `/deck` (6d77443): the game folder, search and Add, Add to Browser Deck on a mod's page, requirements, on/off and order, Deploy with a manifest and backups, Undo deploy, a zip of the .dll files Chrome will not write, the frameworks seen by their folders, downloads kept in the browser. EDGEdeck's placement rules written again for the browser. Tested against stand-ins, and by script in headless Chrome with the real test mod. The owner looked on 2026-12-09: \"it looks good. Please continue.\" BD3's flag built that day (93703e1): the release check runs the deck's placement rules and records whether Browser Deck can install each download, so a mod's page, the deck, the cards and `mods_info` say it before anything downloads.",
    "left": [
-    "Hand test 8, the owner's (MD14): the folder picker and the real game folder need a person",
-    "BD3: the server's \"installs from the browser\" flag, and the deck saved with the account",
+    "Hand test 8's steps 1, 2, 6 and 7, the owner's (MD14): the folder picker and the real game folder need a person; their look (step 10) passed",
+    "BD3's other half: the deck saved with the account",
     "BD4: the frameworks bundle; BD5: an extension wrapper, only if wanted",
     "Test cases shared with EDGEdeck, through a request issue once the design is agreed"
    ],
@@ -768,7 +768,7 @@ window.EDGE_PHASES["EDGEmods"] = {
      "url": "https://edgemodders.github.io/EDGEmods/testing.html#8-browser-deck"
     }
    ],
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "tests": [
     {
      "name": "Browser Deck: pick the game folder, add the test mod, Deploy, turn it off and Deploy, Undo deploy, and a look at the page (BD1, BD2)",
