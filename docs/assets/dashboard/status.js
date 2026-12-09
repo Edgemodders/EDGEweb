@@ -5425,7 +5425,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEchat",
    "code": "EC",
-   "ownerSeq": 4,
+   "ownerSeq": 5,
    "group": "Specialist toolkits",
    "role": "The EDGE plugin for Claude Code: modding skills, commands and the EDGE MCP servers in one install",
    "stage": "released",
@@ -5559,6 +5559,15 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "owner",
      "note": "2026-11-25: all six steps (REDagent 0.4.6, REDnode 0.73.1, EDGEchat 0.2.0 from the checkout); EDGEchat #8 closed"
+    },
+    {
+     "name": "Codex: EDGEchat in a signed-in Codex session (branch codex-test)",
+     "steps": 10,
+     "status": "partly run",
+     "ranBy": "owner",
+     "note": "The script part passed 2026-12-08: installed from EDGEchat's marketplace (a clone and GitHub), seven servers listed, the six on this PC answer a read under Codex's environment. Steps 1 to 10 need your Codex sign-in in a scratch CODEX_HOME, and the game for steps 8 and 9 (EC5). Holds up no release: Codex support is being built on the branch (the owner's go, 2026-12-09)",
+     "waits": "owner",
+     "ref": "EC5"
     }
    ],
    "ownerSpotTests": [],
@@ -5572,6 +5581,31 @@ window.EDGE_STATUS = {
      "who": "REDcode",
      "what": "A redcode-mcp release with game_start and game_stop flagged to ask (done on REDcode's main, dcc0312, checked by EDGEchat on a local build 2026-12-03); the plugin stays at redcode-mcp 0.7.0 until it is on npm",
      "ref": "REDcode#44"
+    },
+    {
+     "who": "REDcode",
+     "what": "MCP tool annotations on redcode-mcp's tools, so Codex asks only before changes (all ask today)",
+     "ref": "REDcode#49"
+    },
+    {
+     "who": "EDGEmat",
+     "what": "MCP tool annotations on edgemat-mcp's tools, so Codex asks only before changes (all ask today)",
+     "ref": "EDGEmat#24"
+    },
+    {
+     "who": "EDGEfab",
+     "what": "MCP tool annotations on edgefab-mcp's tools, so Codex asks only before changes (all ask today)",
+     "ref": "EDGEfab#12"
+    },
+    {
+     "who": "EDGEquest",
+     "what": "MCP tool annotations on edgequest-mcp's tools, so Codex asks only before changes (all ask today)",
+     "ref": "EDGEquest#10"
+    },
+    {
+     "who": "EDGEhack",
+     "what": "hack_new, hack_edit and hack_script ask in Claude Code but not in Codex: destructiveHint, or say they need not",
+     "ref": "EDGEhack#5"
     }
    ],
    "ownerActions": [
@@ -5579,13 +5613,18 @@ window.EDGE_STATUS = {
      "ref": "EC4",
      "what": "Sign in to Claude Code once in a VS Code started with the scratch CLAUDE_CONFIG_DIR of the \"Update from GitHub\" test (EDGEchat docs/testing.md), so the nightly run can see whether the settings form opens after an update; or run that update yourself",
      "since": "2026-11-27"
+    },
+    {
+     "ref": "EC5",
+     "what": "Run EDGEchat's Codex test, steps 1 to 10 (EDGEchat docs/testing.md on the branch codex-test, section Codex): sign in to Codex with your OpenAI or ChatGPT account in a scratch CODEX_HOME, then the session steps; the game running for steps 8 and 9 (REDnode's sign-in, api_call asking)",
+     "since": "2026-12-09"
     }
    ],
    "risks": [
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-05 (open hand tests matched to owner items: Update from GitHub is EC4; the OAuth token exchange spike row removed, superseded by the passed REDnode sign-in tests)"
+   "checkedBy": "EDGEchat session, 2026-12-09 (the Codex test added as EC5 and the five annotation issues as waits, on the owner's answers)"
   },
   {
    "name": "REDsave",
