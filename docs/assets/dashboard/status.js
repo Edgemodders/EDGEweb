@@ -4248,11 +4248,16 @@ window.EDGE_STATUS = {
     "needs": [
      "The owner's Nexus account fix, then the owner's go",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
-     "Clear coat in the 3D view passed: REDcode's CC1 to CC3 with EDGEmat's build (CC1 and CC2 by script, CC3 the owner's look)",
+     "Clear coat in the 3D view passed: CC1 and CC2 ran by script; the owner's looks (CC1, CC3) are left",
+     "Mesh decals in the 3D view passed: REDcode's DC1 to DC4 with EDGEmat's build (DC1 to DC3 by script, DC4 the owner's look)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ],
     "state": "gated",
     "gates": [
+     {
+      "what": "Mesh decals in the 3D view (M5 step 4): REDcode's DC1 to DC4 with EDGEmat's build; DC1 to DC3 by EDGEweb's script, then DC4, the owner's look",
+      "refs": []
+     },
      {
       "what": "Clear coat in the 3D view (M5 step 4): REDcode's CC1 to CC3 with EDGEmat's build; CC1 and CC2 by EDGEweb's script, then CC3, the owner's look",
       "refs": []
@@ -4286,12 +4291,20 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Mesh decals in the 3D view",
+     "waits": "script",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-09 (fad6c3e, VSIX dist\\edgemat-main-fad6c3e.vsix), M5 step 4 on REDcode #48 (REDcode main 4ffac3e): REDcode's DC1 to DC4 with this build, on the dumpster medium_dumpster_a.mesh, look appearance_4. DC1 to DC3 by script; DC4 a look for the owner. Decal view check (npm run decal-view-check, 4 steps) passed. Joins 0.4.0's gate."
+    },
+    {
      "name": "Clear coat in the 3D view",
      "waits": "script",
      "steps": 3,
      "status": "partly run",
      "ranBy": "EDGEweb session, by script, 2026-12-08 night",
-     "note": "REDcode's CC1 to CC3 with EDGEmat's build, on the Quadra Turbo-R's body. CC1 (55c0714, REDcode c511007): the coat sent (clearcoat 1, a map, coatTint) and drawn on the paint only, a moving band of sheen under Fixed light; its look is the owner's. CC2 cannot run as written (the world has only proxies); a reworded CC2 on the parked proxy in ep1\\exterior_-54_6_0_0 (#362) proposed on REDcode #46, to rerun on c727342, where the proxy's white glow it found is fixed. CC3 the owner's. Coat check (6 steps) passed."
+     "note": "REDcode's CC1 to CC3 with EDGEmat's build, on the Quadra Turbo-R's body. CC1 (55c0714): the coat sent and drawn on the paint only; CC2 as reworded (the parked proxy in ep1\\exterior_-54_6_0_0, #362) passed on c727342 (REDcode 8409a4f): its own paint, no glow, no coat. Left: the owner's looks, CC1's question and CC3 against an in-game picture. Coat check (6 steps) passed."
     },
     {
      "name": "Calibration pictures",
@@ -4496,7 +4509,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "REDcode",
-     "what": "An answer on mesh decals in the 3D view (M5 step 4 after #46; EDGEfab's decal patches): optional alphaMap and decal on a rendered material; EDGEmat bakes mesh_decal and gradient-recolor decals into them when REDcode agrees the shape",
+     "what": "A release with #48 (built on REDcode main 4ffac3e), so decals show in the 3D view for modders; EDGEmat sends alphaMap and decal since 2026-12-09 and older REDcodes ignore them",
      "ref": "REDcode #48"
     },
     {
@@ -4577,7 +4590,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-09 (mesh decals in the 3D view asked as REDcode #48, 2170d2e; the clear coat's run recorded, c727342)"
+   "checkedBy": "EDGEmat session, 2026-12-09 (mesh decals and cut-outs in the 3D view built, fad6c3e, decal view check passed; the reworded CC2 passed; Mesh decals in the 3D view joins 0.4.0's gate)"
   },
   {
    "name": "EDGEquest",
