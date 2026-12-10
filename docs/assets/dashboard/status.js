@@ -722,7 +722,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.7",
     "needs": [
-     "0.4.7 is built (a close button on its window, 2026-11-27), not yet checked in the game; then the Nexus fix and the owner's go"
+     "0.4.7 is built (a close button on its window, 2026-11-27), not yet checked in the game; then the owner's go (the Nexus account is fixed since 2026-12-10)"
     ],
     "state": "gated",
     "gates": [
@@ -730,18 +730,19 @@ window.EDGE_STATUS = {
       "what": "0.4.7's close button checked in the game (no test written yet; a short check for REDnode's next in-game session)"
      },
      {
-      "what": "The owner's Nexus account fixed: no tool's release updates Nexus until then",
+      "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
       "refs": [
        "ER2"
       ],
-      "go": true
+      "go": true,
+      "done": "2026-12-10"
      },
      {
       "what": "The owner's go",
       "go": true
      }
     ],
-    "gatesBy": "REDnode session (Claude), 2026-12-08"
+    "gatesBy": "REDnode session (Claude), 2026-12-10"
    },
    "handTests": [
     {
@@ -5131,11 +5132,12 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The owner's Nexus account fixed: no tool's release updates Nexus until then",
+      "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
       "refs": [
        "ER2"
       ],
-      "go": true
+      "go": true,
+      "done": "2026-12-10"
      },
      {
       "what": "The owner's go",
@@ -5147,7 +5149,7 @@ window.EDGE_STATUS = {
       "after": true
      }
     ],
-    "gatesBy": "REDnode session (Claude), 2026-12-08"
+    "gatesBy": "REDnode session (Claude), 2026-12-10"
    },
    "handTests": [
     {
