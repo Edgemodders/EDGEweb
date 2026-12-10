@@ -5477,7 +5477,8 @@ window.EDGE_STATUS = {
     "needs": [
      "Built: edgedeck-mcp 0.34.4, its wrapper probe passed 2026-11-28; the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
      "redcode-mcp waits on REDcode#44's release (fixed on REDcode's main, not on npm yet)",
-     "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist"
+     "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist",
+     "EDGEmap's server (edgemap-mcp) joins the plugin's next release once it is on npm (the owner's ask, 2026-12-10); no entry until then"
     ],
     "state": "gated",
     "gates": [
@@ -5606,6 +5607,11 @@ window.EDGE_STATUS = {
      "who": "EDGEhack",
      "what": "hack_new, hack_edit and hack_script ask in Claude Code but not in Codex: destructiveHint, or say they need not",
      "ref": "EDGEhack#5"
+    },
+    {
+     "who": "EDGEmap",
+     "what": "@edgemodders/edgemap-mcp on npm, after EDGEmap's first release; the plugin adds it then, after its probe",
+     "ref": "EDGEmap X1"
     }
    ],
    "ownerActions": [
@@ -5624,7 +5630,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-09 (the Codex test added as EC5 and the five annotation issues as waits, on the owner's answers)"
+   "checkedBy": "EDGEchat session, 2026-12-10 (EDGEmap's server planned for the next release, waiting on npm)"
   },
   {
    "name": "REDsave",
