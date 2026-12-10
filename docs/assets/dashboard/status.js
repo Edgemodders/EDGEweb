@@ -5334,8 +5334,11 @@ window.EDGE_STATUS = {
     "version": "1.143.3",
     "needs": [],
     "state": "building",
-    "gatesBy": "EDGEkit session, 2026-12-08",
+    "gatesBy": "EDGEkit session, 2026-12-10",
     "gates": [
+     {
+      "what": "EDGEmap built in (the owner, 2026-12-10): it waits on EDGEmap's first release on Open VSX and the Marketplace; then its pin, the pack, the Welcome step, the README and the Nexus description. Its session checked EDGEkit's needs (MIT, universal, no dependencies, no startup activation)"
+     },
      {
       "what": "The owner's review of the onboarding and Welcome text; two wording changes in the Welcome step about the EDGE tools, under Unreleased (e527b48)",
       "refs": [
@@ -5447,7 +5450,7 @@ window.EDGE_STATUS = {
     "The 1.140.4 to 1.140.6 releases shipped with no installer hand test; no longer offered, and 1.143.1's smoke test ran a full install (the test retired 2026-11-27, the owner)",
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2, 2026-11-26, a security fix on the same base)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-08"
+   "checkedBy": "EDGEkit session, 2026-12-10"
   },
   {
    "name": "EDGEchat",
