@@ -3636,9 +3636,9 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.14.1",
     "needs": [
-     "Prepared on main 2026-12-03 (7ca5163): Open in REDcode and Tools switched on. One test added 2026-12-04, the scene's name in Selected Scene, passed in game the same day on test 34. The Nexus hold ended on 2026-12-10; the release waits on the owner's go"
+     "Prepared on main 2026-12-03 (7ca5163): Open in REDcode and Tools switched on. One test added 2026-12-04, the scene's name in Selected Scene, passed in game the same day on test 34. The Nexus hold ended on 2026-12-10; the same day the owner held EDGEbuilder's release until RED4ext, redscript and Codeware support game 2.51, then it waits on the owner's go"
     ],
-    "state": "ready",
+    "state": "gated",
     "gates": [
      {
       "what": "Prepared on main (7ca5163): every 0.14.1 test passed in the game (tests 32 to 34), Open in REDcode and Tools switched on",
@@ -3656,7 +3656,10 @@ window.EDGE_STATUS = {
       "done": "2026-12-10"
      },
      {
-      "what": "The owner's go in EDGEbuilder's chat, with two answers: whether the 2.51 hold (no release until RED4ext, redscript and Codeware support game 2.51, chosen 2026-12-10 for Hong Kong, EDGEmap and REDnode) holds for EDGEbuilder too, and whether the Preview drawer fix (EB5) rides in 0.14.1 (then its step 4 gates it)",
+      "what": "Held until RED4ext, redscript and Codeware support game 2.51 (the owner's word in EDGEbuilder's chat, 2026-12-10, as for Hong Kong, EDGEmap and REDnode)"
+     },
+     {
+      "what": "The owner's go in EDGEbuilder's chat, with whether the Preview drawer fix (EB5) rides in 0.14.1 (then its step 4 gates it)",
       "go": true
      },
      {
@@ -3966,7 +3969,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
+   "checkedBy": "EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
   },
   {
    "name": "EDGEwave",
