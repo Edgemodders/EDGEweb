@@ -8039,7 +8039,9 @@ window.EDGE_STATUS = {
     {
      "ref": "ER2",
      "what": "Fix your Nexus account, then tell a session the hold is over. Until then no tool's release updates Nexus (your word, 2026-12-05): no uploads, descriptions or changelogs",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-10",
+     "outcome": "The owner said in the REDnode session on 2026-12-10 that the account is fixed, so the hold on Nexus updates is over (relayed by the Hong Kong and EDGEmap session). The same day the owner chose to make no release of Hong Kong, EDGEmap or REDnode until RED4ext, redscript and Codeware support game 2.51"
     }
    ],
    "risks": [
