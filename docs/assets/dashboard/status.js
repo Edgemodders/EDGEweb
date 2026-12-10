@@ -1135,7 +1135,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.88.0",
     "needs": [
-     "The owner's Nexus account fix, then the owner's go (RN23)",
+     "The owner's go (RN23). The Nexus account is fixed (the owner, 2026-12-10); the owner chose that day to wait for RED4ext, redscript and Codeware to support game 2.51 before any release",
      "Main is 0.90.0 with the untested input spike (0.89.0) and Drop where I click (0.90.0): release 0.88.0 from a release/0.88.0 branch at 0d6c4bd, or after both runs"
     ],
     "state": "ready",
@@ -1155,7 +1155,7 @@ window.EDGE_STATUS = {
       "go": true
      },
      {
-      "what": "The owner's Nexus account fix, then the owner's go (0.88.0 with Mod Editor for REDnode 0.3.1)",
+      "what": "The owner's go (0.88.0 with Mod Editor for REDnode 0.3.1). The Nexus account is fixed (the owner, 2026-12-10); the owner chose that day to wait for the frameworks' support of game 2.51 before any release",
       "refs": [
        "RN23",
        "ER2"
@@ -1767,7 +1767,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RN23",
-     "what": "Fix the Nexus account, then say go in REDnode's chat for the 0.88.0 release with Mod Editor for REDnode 0.3.1 (every in-game test for it has passed: Edit in a title bar, test sessions, a window on a surface, world.move on a person)",
+     "what": "Say go in REDnode's chat for the 0.88.0 release with Mod Editor for REDnode 0.3.1 (every in-game test for it has passed: Edit in a title bar, test sessions, a window on a surface, world.move on a person). The Nexus account is fixed (2026-12-10); you chose that day to wait for the frameworks' support of game 2.51 before any release",
      "since": "2026-12-07"
     },
     {
@@ -7668,8 +7668,12 @@ window.EDGE_STATUS = {
       "what": "E5's own work: the docs, the pictures, the Nexus page's text and the changelog's release section: not started"
      },
      {
-      "what": "The owner's word that Nexus uploads may go on (the extension's Nexus page exists since 2026-12-10, mod 41085, pulled; its description is still the repo's draft, not pushed)",
-      "go": true
+      "what": "The owner's word that Nexus uploads may go on: given on 2026-12-10 (the account is fixed). The extension's Nexus page is mod 41085; its description is still the repo's draft, not pushed",
+      "go": true,
+      "done": "2026-12-10"
+     },
+     {
+      "what": "RED4ext, redscript and Codeware supporting game 2.51 (the owner, 2026-12-10: no release before, in case it changes anything). Then, in the order agreed that day: the Hong Kong mod's GitHub release (it carries the starter), the owner's test of EDGEmap from a local build with the real starter download, EDGEmap's release, both Nexus pages published, then the EDGE plugin (EDGEchat) and EDGEkit"
      },
      {
       "what": "The owner's choice of the dragged marker's height rule (one of three; the one built was chosen in the owner's place)",
