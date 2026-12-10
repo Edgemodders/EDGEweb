@@ -7690,7 +7690,7 @@ window.EDGE_STATUS = {
      "steps": 14,
      "status": "not run",
      "ranBy": "owner",
-     "note": "docs/testing.md. The packed test project deployed through EDGEdeck with Maps test off and the Hong Kong map left on under it: MAPS in the hub, HONG KONG's screen with its markers, districts and gang rows, travel in and back. All 14 steps are left, and nothing of it has run in the game. Deployed on 2026-12-05 at the owner's yes (EDGEdeck mod hongkong, above hong-kong-map-17, maps-test-2 off); the 14 steps wait for the owner (MP4). If icons are given in the editor's test, the project is packed again before this one",
+     "note": "docs/testing.md. The packed test project deployed through EDGEdeck with Maps test off and the Hong Kong map left on under it: MAPS in the hub, HONG KONG's screen with its markers, districts and gang rows, travel in and back. All 14 steps are left, and nothing of it has run in the game. Deployed on 2026-12-05 at the owner's yes (EDGEdeck mod hongkong, above hong-kong-map-17, maps-test-2 off); the 14 steps wait for the owner (MP4). On 2026-12-10 the deployed map became the Hong Kong mod's own build (EDGEdeck mod hong-kong-0-0-1-player-mod-test-1: baked again with its icons, the new ground check, and its own ground and city as a REDnode app), with hongkong, hong-kong-map-17 and hong-kong-roads-5 switched off; the same 14 steps hold. It cannot run until RED4ext, redscript and Codeware support game 2.51",
      "waits": "owner",
      "ref": "MP4"
     },
