@@ -7592,7 +7592,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-09",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-07 (a Project view built on main, its editor-only test waits on a script run; E3 Add to Project built in 0.2.0 with the script half of E4; the two editor tests ran by script as expected, the owner's three hand tests not run; nothing of it in the game yet)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-10 (Open the Hong Kong Starter built on main, its editor-only test not run; the Nexus page exists, mod 41085; before that: a Project view, E3 Add to Project in 0.2.0 with the script half of E4, the owner's three hand tests not run, nothing of it in the game yet)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -7657,7 +7657,7 @@ window.EDGE_STATUS = {
       "what": "E5's own work: the docs, the pictures, the Nexus page's text and the changelog's release section: not started"
      },
      {
-      "what": "The extension's Nexus page, which the owner makes when the release is near (nexus/ has no page number yet), and the owner's word that Nexus uploads may go on",
+      "what": "The owner's word that Nexus uploads may go on (the extension's Nexus page exists since 2026-12-10, mod 41085, pulled; its description is still the repo's draft, not pushed)",
       "go": true
      },
      {
@@ -7665,9 +7665,17 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDnode session (EDGEmap is worked from it), 2026-12-08"
+    "gatesBy": "REDnode session (EDGEmap is worked from it), 2026-12-10"
    },
    "handTests": [
+    {
+     "name": "The Hong Kong starter (0.2.0, on main)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Editor only, no game. Open the Hong Kong Starter fetches a finished map's project (a file of the Hong Kong mod's GitHub release), unpacks it into a folder the modder picks and opens the map; offered once on a first run. Until the Hong Kong mod has a release, step 1 points the setting edgemap.starter at HongKong\\out\\HongKong-starter.zip, which node tools/build.mjs in the HongKong repo writes. Checked without the editor on 2026-12-10: the zip reader's unit tests, and a script that unpacked the built starter, fetched a release file through GitHub's redirect and got 'not out yet' from the starter's address. The command, its messages and the side bar's links have not run. Step 7 is a look for the owner, in the sitting of the editor's tests (MP3)",
+     "waits": "script"
+    },
     {
      "name": "Add to Project in the editor (E3, 0.2.0)",
      "steps": 9,
