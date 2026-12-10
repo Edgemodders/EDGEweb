@@ -3369,6 +3369,14 @@ window.EDGE_STATUS = {
      "note": "For 0.35.0 (#17), at 6032811. Run by script on 2026-12-04 at 6032811 (EDGEweb), as expected; (Game Folder) on deployed mods run by script on 2026-12-05 (EDGEweb, code as at a3a5af3), as expected (the tree's one level of folder nodes is by design; the step had assumed a deeper one); nothing left for a script; left: the owner's own run (ED9)",
      "waits": "owner",
      "ref": "ED9"
+    },
+    {
+     "name": "53 Sort by a column heading; the resize line",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "note": "For 0.35.0, asked for by the owner 2026-12-10, at 3468fc9 (docs/testing.md, 53). Checked by EDGEdeck's session in Chrome against the page rendered with made-up mods, not in VS Code; smoke covers the click cycle. Editor only: a script can run every step in a trial window, and take the picture for its one Look: step (the dim line on each column edge)",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [],
