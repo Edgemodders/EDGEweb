@@ -7592,7 +7592,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-09",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-10 (Open the Hong Kong Starter built on main, its editor-only test not run; the Nexus page exists, mod 41085; before that: a Project view, E3 Add to Project in 0.2.0 with the script half of E4, the owner's three hand tests not run, nothing of it in the game yet)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-10 (an MCP server for assistants built on main, phase X1; travel waits for a spawned ground; Open the Hong Kong Starter built on main, its editor-only test not run; the Nexus page exists, mod 41085; before that: a Project view, E3 Add to Project in 0.2.0 with the script half of E4, the owner's three hand tests not run, nothing of it in the game yet)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -7626,6 +7626,11 @@ window.EDGE_STATUS = {
       "id": "E5",
       "title": "First release",
       "status": "planned"
+     },
+     {
+      "id": "X1",
+      "title": "Assistant tools: an MCP server that finds, reads, makes and changes map files, sets district and gang icons (SVG the assistant writes, or a picture file), and runs Add to Project. On main; run as an MCP client by script with a real bake; not on npm or in the EDGE plugin yet, and no assistant has used it on a real map",
+      "status": "built, tests pending"
      }
     ]
    },
