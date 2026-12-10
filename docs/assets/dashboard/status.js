@@ -4321,7 +4321,8 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.0",
     "needs": [
-     "The owner's go (the Nexus account fixed 2026-12-10); before it, the owner says whether the 2.51 hold on releases holds for EDGEmat",
+     "RED4ext, redscript and Codeware support game 2.51 (the owner's hold, which holds for EDGEmat, 2026-12-10)",
+     "The owner's go (the Nexus account fixed 2026-12-10)",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
      "Clear coat in the 3D view passed: CC1 and CC2 passed (CC1 the owner's yes on the pictures, 2026-12-09); CC3, the owner's side-by-side with the game once it runs on 2.51, is left (EM13)",
      "Mesh decals in the 3D view passed: DC1 to DC3 ran by script; DC4, the owner's look side by side with the game once it runs on 2.51, is left (EM13)",
@@ -4355,7 +4356,11 @@ window.EDGE_STATUS = {
       "done": "2026-12-10"
      },
      {
-      "what": "The owner's go in EDGEmat's chat, after saying whether the hold on releases until RED4ext, redscript and Codeware support 2.51 (said 2026-12-10 for Hong Kong, EDGEmap and REDnode) holds for EDGEmat (at the go the EDGEmat session draws the README's status line and badge for 0.4.0, then starts the run)",
+      "what": "The owner's hold (2026-12-10, in EDGEmat's chat): no EDGEmat release until RED4ext, redscript and Codeware support game 2.51",
+      "refs": []
+     },
+     {
+      "what": "The owner's go in EDGEmat's chat, after the 2.51 hold lifts (at the go the EDGEmat session draws the README's status line and badge for 0.4.0, then starts the run)",
       "refs": [
        "EM10"
       ],
@@ -4372,7 +4377,7 @@ window.EDGE_STATUS = {
       "after": true
      }
     ],
-    "gatesBy": "EDGEmat session, 2026-12-10 (the Nexus gate met; the go asks about the 2.51 hold), EDGEmat session, 2026-12-08 (from docs/testing.md and docs/progress.md: every test for 0.4.0 has passed but step 5's look, EM11; Wardrobe Designer 0.1.0 is its own release, and EM12's calibration pictures do not hold 0.4.0)"
+    "gatesBy": "EDGEmat session, 2026-12-10 (the Nexus gate met; the owner's 2.51 hold holds for EDGEmat, said in its chat), EDGEmat session, 2026-12-08 (from docs/testing.md and docs/progress.md: every test for 0.4.0 has passed but step 5's look, EM11; Wardrobe Designer 0.1.0 is its own release, and EM12's calibration pictures do not hold 0.4.0)"
    },
    "handTests": [
     {
@@ -4633,7 +4638,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EM10",
-     "what": "Say go in EDGEmat's chat for the 0.4.0 release, and whether your 2.51 hold on releases (said 2026-12-10 for Hong Kong, EDGEmap and REDnode) holds for EDGEmat; the Nexus account fixed 2026-12-10 (every test for it has passed but the owner's looks: step 5 in Layers on a prop's part, EM11, and CC3 and DC4, EM13, CC3 once the game runs on 2.51; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "what": "Say go in EDGEmat's chat for the 0.4.0 release once RED4ext, redscript and Codeware support 2.51 (your hold, which holds for EDGEmat, 2026-12-10); the Nexus account fixed 2026-12-10 (every test for it has passed but the owner's looks: step 5 in Layers on a prop's part, EM11, and CC3 and DC4, EM13, CC3 once the game runs on 2.51; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
      "since": "2026-12-04"
     },
     {
@@ -4687,7 +4692,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
