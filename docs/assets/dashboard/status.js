@@ -3330,7 +3330,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.35.0 (#18): redMod.exe never read a game folder with a space (all 59 of EDGEdeck's runs said No mods found). Fixed at 6032811; checked by EDGEdeck's session against a scratch root with the real redMod.exe, not on the real game. The real game is the owner's (ED8); it holds up closing #18",
+     "note": "For 0.35.0 (#18): redMod.exe never read a game folder with a space (all 59 of EDGEdeck's runs said No mods found). Fixed at 6032811; checked by EDGEdeck's session against a scratch root with the real redMod.exe, not on the real game. Released in 0.35.0 (2026-12-10); #18 closed by the owner's word the same day. The real game is the owner's (ED8): the first check of the fix on a real install",
      "waits": "owner",
      "ref": "ED8"
     },
@@ -3395,7 +3395,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ED8",
-     "what": "Run hand test 50 on your real game (docs/testing.md, #18) with a test build or 0.35.0: the game closed and a REDmod mod on (for example EDGEquest Q2), Deploy; the toast says 1 REDmod mod prepared and the log Found mod and Stage 5/5, with no No root specified; then the game with -modded loads the mod's .xl. Holds up closing #18",
+     "what": "Run hand test 50 on your real game (docs/testing.md, #18) with a test build or 0.35.0: the game closed and a REDmod mod on (for example EDGEquest Q2), Deploy; the toast says 1 REDmod mod prepared and the log Found mod and Stage 5/5, with no No root specified; then the game with -modded loads the mod's .xl. The first check of 0.35.0's REDmod fix on a real install (#18 is closed)",
      "since": "2026-12-05"
     },
     {
