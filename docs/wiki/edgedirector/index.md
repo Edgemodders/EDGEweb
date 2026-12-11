@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdirector
 order: 0
 description: "EDGEdirector, a director's tool for Cyberpunk 2077: lay out what the game's people do over time on a timeline in VS Code, watch it in 3D, and play and adjust it in the running game with its app there. What it is, what it can do, and where it stands."
-reviewed: 2026-12-08
+reviewed: 2026-12-10
 ---
 
 # EDGE<span class="y">director</span>
@@ -88,7 +88,7 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.52 with the game app 0.9.0, not released (2026-12-09).** The game was updated to 2.51 on 2026-12-08: nothing can be tested in the game until the frameworks it needs (RED4ext, redscript, Codeware, then REDnode) support that version. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.53 with the game app 0.9.0, not released (2026-12-10).** The game was updated to 2.51 on 2026-12-08: nothing can be tested in the game until the frameworks it needs (RED4ext, redscript, Codeware, then REDnode) support that version. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
