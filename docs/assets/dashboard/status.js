@@ -7656,7 +7656,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-09",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-10 (an MCP server for assistants built on main, phase X1; travel waits for a spawned ground; Open the Hong Kong Starter built on main, its editor-only test not run; the Nexus page exists, mod 41085; before that: a Project view, E3 Add to Project in 0.2.0 with the script half of E4, the owner's three hand tests not run, nothing of it in the game yet)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-10 (the three choices of 2026-12-09 built on main, cb8cbf8, their editor-only test not run; the starter test's step 2 changed with them: no untitled map opens; before that the same day: an MCP server for assistants, phase X1; travel waits for a spawned ground; Open the Hong Kong Starter; the Nexus page exists, mod 41085)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -7799,6 +7799,13 @@ window.EDGE_STATUS = {
      "ranBy": "script",
      "note": "docs/testing.md. Editor only. Script run by EDGEweb's session on the night of 2026-12-07 (main 74c5e12): all 7 steps as expected (on a roof Z 52.71, off every model the marker kept its Z, a marker at 0 stayed at 0). The rule itself was chosen by EDGEweb's nightly run in the owner's place and is still the owner's to choose between three; one constant in src/markerDrop.ts",
      "waits": "nothing"
+    },
+    {
+     "name": "Icons, clashing ids and the side bar (0.2.0, on main)",
+     "steps": 8,
+     "status": "not run",
+     "note": "docs/testing.md. Editor only, no Look step. The owner's three choices of 2026-12-09, built on 2026-12-10 (cb8cbf8): a picked icon from outside the map's folder is copied into icons/ and stored relative; two map files with one id both show in the Project view with a warning; the side bar opens a saved map or nothing, never an untitled one. Unit tests only so far (52 pass)",
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [],
