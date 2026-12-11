@@ -7669,7 +7669,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-09",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-10 (the three choices of 2026-12-09 built on main, cb8cbf8, their editor-only test not run; the starter test's step 2 changed with them: no untitled map opens; before that the same day: an MCP server for assistants, phase X1; travel waits for a spawned ground; Open the Hong Kong Starter; the Nexus page exists, mod 41085)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-11 (EDGEweb's script runs of 2026-12-10 recorded: the starter's steps 1 to 6 as expected, its look left to the owner under MP3; the three choices' test, 8 steps as expected; New Map's doubled file ending fixed at 65e4876; before that, 2026-12-10: the three choices built at cb8cbf8, an MCP server for assistants, travel waits for a spawned ground, Open the Hong Kong Starter, the Nexus page, mod 41085)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -7757,10 +7757,11 @@ window.EDGE_STATUS = {
     {
      "name": "The Hong Kong starter (0.2.0, on main)",
      "steps": 7,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only, no game. Open the Hong Kong Starter fetches a finished map's project (a file of the Hong Kong mod's GitHub release), unpacks it into a folder the modder picks and opens the map; offered once on a first run. Until the Hong Kong mod has a release, step 1 points the setting edgemap.starter at HongKong\\out\\HongKong-starter.zip, which node tools/build.mjs in the HongKong repo writes. Checked without the editor on 2026-12-10: the zip reader's unit tests, and a script that unpacked the built starter, fetched a release file through GitHub's redirect and got 'not out yet' from the starter's address. The command, its messages and the side bar's links have not run. Step 7 is a look for the owner, in the sitting of the editor's tests (MP3)",
-     "waits": "script"
+     "note": "docs/testing.md. Editor only, no game. Script run by EDGEweb's session on the night of 2026-12-10 (EDGEmap fa91b3d, the built starter zip read in place): steps 1 to 6 as expected (the offer once, the folder made with 20 files, the map open with 8 models, 3 markers, 5 districts and 3 gangs, a second run finding the map, 'not out yet' with the setting cleared); the new step 2 (no untitled map) as expected at cb8cbf8. A script run, not the owner's. Left: step 7, the owner's look (does the starter's map look like the Hong Kong map of the test project?), in the sitting of the editor's tests (MP3); a picture is on EDGEweb's results page",
+     "waits": "owner",
+     "ref": "MP3"
     },
     {
      "name": "Add to Project in the editor (E3, 0.2.0)",
@@ -7816,9 +7817,10 @@ window.EDGE_STATUS = {
     {
      "name": "Icons, clashing ids and the side bar (0.2.0, on main)",
      "steps": 8,
-     "status": "not run",
-     "note": "docs/testing.md. Editor only, no Look step. The owner's three choices of 2026-12-09, built on 2026-12-10 (cb8cbf8): a picked icon from outside the map's folder is copied into icons/ and stored relative; two map files with one id both show in the Project view with a warning; the side bar opens a saved map or nothing, never an untitled one. Unit tests only so far (52 pass)",
-     "waits": "script"
+     "status": "passed",
+     "note": "docs/testing.md. Editor only, no Look step. The owner's three choices of 2026-12-09, built on 2026-12-10 (cb8cbf8). Script run by EDGEweb's session the same night: all 8 steps as expected. Two steps' wording corrected after it (the offered place is maps\\first; the Project view needs a .cpmodproj in the folder), and one fault it met fixed at 65e4876, not run again: VS Code's own file dialog saved a new map as first.edgemap.json.edgemap.json. A script run, not the owner's",
+     "waits": "nothing",
+     "ranBy": "script"
     }
    ],
    "ownerSpotTests": [],
