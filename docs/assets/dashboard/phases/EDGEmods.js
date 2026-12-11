@@ -912,7 +912,8 @@ window.EDGE_PHASES["EDGEmods"] = {
       {
        "n": "5",
        "do": "Search the folder (Ctrl+Shift+F) for a word you know is there",
-       "expect": "Every file with it"
+       "expect": "Every file with it",
+       "done": "As expected by script with a stand-in folder, 2026-12-10 (EDGEweb's nightly run)"
       },
       {
        "n": "6",
