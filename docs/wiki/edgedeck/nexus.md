@@ -4,7 +4,7 @@ nav_title: Nexus Mods
 section: EDGEdeck
 order: 7
 description: "Sign EDGEdeck in to Nexus Mods with a personal API key, send Mod manager download to EDGEdeck, watch and cancel downloads, check for updates, update everything at once, and keep several files from one page."
-reviewed: 2026-12-10
+reviewed: 2026-12-11
 ---
 
 # Nexus <span class="y">Mods</span>
@@ -95,13 +95,14 @@ After a mod comes in from Nexus (a **Mod manager download**, or an update), EDGE
 - **Nothing reaches the game** until you [deploy](deploying.html).
 - **Asking needs no sign-in.**
 
-A mod that's on and lacks a requirement says `needs 2 mods` in red, first in its status, and its icon in the Mods view turns red. On the EDGEdeck page the words are a link to the same question, and the **Needs mods** chip lists every such mod. The mod's detail panel has a **Needs** list with a tick for each one you have. Requirements outside Nexus are listed for you to get by hand, and Phantom Liberty is checked against your game folder.
+A mod that's on and lacks a requirement says `needs 2 mods` in red, first in its status, and its icon in the Mods view turns red. On the EDGEdeck page the words are a link to the same question, and the **Needs mods** chip lists every such mod. The mod's detail panel has a **Needs** list with a tick for each one you have. Since 0.36.0 that list also shows the **Version** in your library that meets each requirement (Nexus doesn't say which version a mod needs), a requirement's name opens that mod's own page in EDGEdeck, and **From** links to its Nexus page. Requirements outside Nexus are listed for you to get by hand, and Phantom Liberty is checked against your game folder.
 
 {% include shot.html caption="A mod that needs others" shows="A mod row saying needs 2 mods in red, and the question with Get them, Choose... and Not now." %}
 
 Good to know:
 
 - **For mods added before 0.35.0**, or added from a file, right-click the mod and choose **Check requirements** (it needs the mod's Nexus id). It's also in the detail panel.
+- **A framework you built yourself counts.** If your library holds two of one framework, say the Nexus download switched off and your own build switched on, the one that's on meets the requirement (since 0.36.0; before, such a mod still said it needed the framework).
 - **Once a day** EDGEdeck asks again about the mods that are on. The setting `edgedeck.checkRequirements` turns that, and the question after a download, off; **Check requirements** still asks.
 - **Tested so far** by script against Nexus; the developer's own tests with a Premium and a free account are still to come.
 

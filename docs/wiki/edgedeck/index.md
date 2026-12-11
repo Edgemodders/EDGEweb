@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdeck
 order: 0
 description: "EDGEdeck, the EDGE platform's mod manager for Cyberpunk 2077: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-12-10
+reviewed: 2026-12-11
 ---
 
 # EDGE<span class="y">deck</span>
@@ -55,12 +55,14 @@ EDGEdeck is the part of EDGE that puts mods into the game. It works on its own, 
 
 ## Status
 
-**Released.** The latest is EDGEdeck 0.35.0 (2026-12-10), for Windows only, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgedeck), [Open VSX](https://open-vsx.org/extension/edgemodders/edgedeck) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35420). It updates itself. It is young: its developer uses it daily on two PCs, so expect rough edges and [report them](https://github.com/Edgemodders/EDGEdeck/issues).
+**Released.** The latest is EDGEdeck 0.36.0 (2026-12-11), for Windows only, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgedeck), [Open VSX](https://open-vsx.org/extension/edgemodders/edgedeck) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35420). It updates itself. It is young: its developer uses it daily on two PCs, so expect rough edges and [report them](https://github.com/Edgemodders/EDGEdeck/issues).
 
 | | |
 |---|---|
 | **In daily use** | The library, deploy, undo, conflicts, loadouts |
 | **Passed the developer's tests, little use beyond them** | Nexus downloads and updates, Get the frameworks, REDmod deploys |
+| **New in 0.36.0** | A mod's [Needs list](nexus.html#requirements) shows the version in your library that meets each requirement, a requirement's name opens that mod's page, and a From column links to Nexus (passed the developer's test). For mod makers, the [EDGEdeck page](mods-view.html#the-edgedeck-page-part-by-part) marks the open REDcode project's row, or offers to add the project (not yet tested by the developer) |
+| **Fixed in 0.36.0** | A framework you built yourself, switched on beside its Nexus download switched off, now meets requirements; mods no longer say they need it (passed the developer's test) |
 | **New in 0.35.0** | [Requirements](nexus.html#requirements): after a Nexus download, EDGEdeck says what the mod needs that your library lacks and can get it for you, and a mod that lacks one says `needs N mods` in red. Run by script against Nexus; the developer's own tests are still to come. On the [EDGEdeck page](mods-view.html#the-edgedeck-page), a click on a column heading sorts by it (passed the developer's test). No longer marked as a preview in the stores |
 | **Fixed in 0.35.0** | REDmod mods were never prepared when the game's path has a space, as every Steam install has (checked with REDmod's own tool, not yet on a real game). Adding a folder that holds a WolvenKit project adds the project. Mods imported from Vortex arrive on. Installing a FOMOD mod again with other options no longer stops with `EPERM` (passed the developer's test) |
 | **Fixed in 0.34.4** | Files in folders under `r6`, such as the settings a mod keeps in `r6\storages`, were left out when adding the mod; now they are placed. A mod added before needs removing and adding again ([Troubleshooting](troubleshooting.html#adding-mods)) |
