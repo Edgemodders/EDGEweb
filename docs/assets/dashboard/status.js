@@ -6859,7 +6859,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB6) The owner's, in the game; all 19 steps left; it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02"
+     "note": "(MB6) The owner's, in the game; all 19 steps left; held until the frameworks support game 2.51 and REDnode moves (see waitingOn); it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -6947,8 +6947,13 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "REDnode #67: EDGEphone's screen drawn onto the phone prop's screen face during V's phone clip, so it looks part of the phone; an investigation first (the game's world UI, a material's dynamic texture, or a quad projected in the overlay). Filed 2026-12-02, for the launch. The owner, 2026-12-04: the overlay route (C) is enough for the first release",
+     "what": "REDnode #67: EDGEphone's screen drawn onto the phone prop's screen face during V's phone clip, so it looks part of the phone; an investigation first (the game's world UI, a material's dynamic texture, or a quad projected in the overlay). Filed 2026-12-02, for the launch. The owner, 2026-12-04: the overlay route (C) is enough for the first release. R67-1 (world.surface) passed in the game 2026-12-05 with REDnode 0.87.1; the phone's screen face on crowd_cellphone measured by REDcode 2026-12-08 (design.md, Phone clip). Closed once EDGEphone's screen shows on the phone in V's hand in the game",
      "ref": "https://github.com/Edgemodders/REDnode/issues/67"
+    },
+    {
+     "who": "Frameworks",
+     "what": "Game 2.51 (on the owner's PC since about 2026-12-08): RED4ext, redscript and Codeware must support it and REDnode move before any in-game test, so the C3 test (MB6), and C4 after it, wait",
+     "ref": "https://github.com/wopss/RED4ext"
     }
    ],
    "ownerActions": [
@@ -6974,7 +6979,7 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "checkedBy": "EDGEmobile session, 2026-12-04 (the C3 phase page written; MB6 says 19 steps; route C enough for #67 in the first release; the C3 test is next)"
+   "checkedBy": "EDGEmobile session, 2026-12-10 (game 2.51 holds the C3 test; #67's R67-1 passed and the screen face measured)"
   },
   {
    "name": "EDGEmods",
