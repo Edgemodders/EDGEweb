@@ -7818,7 +7818,7 @@ window.EDGE_STATUS = {
      "name": "Icons, clashing ids and the side bar (0.2.0, on main)",
      "steps": 8,
      "status": "passed",
-     "note": "docs/testing.md. Editor only, no Look step. The owner's three choices of 2026-12-09, built on 2026-12-10 (cb8cbf8). Script run by EDGEweb's session the same night: all 8 steps as expected. Two steps' wording corrected after it (the offered place is maps\\first; the Project view needs a .cpmodproj in the folder), and one fault it met fixed at 65e4876, not run again: VS Code's own file dialog saved a new map as first.edgemap.json.edgemap.json. A script run, not the owner's",
+     "note": "docs/testing.md. Editor only, no Look step. The owner's three choices of 2026-12-09, built on 2026-12-10 (cb8cbf8). Script run by EDGEweb's session the same night: all 8 steps as expected. Two steps' wording corrected after it (the offered place is maps\\first; the Project view needs a .cpmodproj in the folder), and one fault it met fixed at 65e4876 and rechecked by EDGEweb's script the same night, as expected: VS Code's own file dialog had saved a new map as first.edgemap.json.edgemap.json. A script run, not the owner's",
      "waits": "nothing",
      "ranBy": "script"
     }
