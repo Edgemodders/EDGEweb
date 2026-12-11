@@ -4,7 +4,7 @@ nav_title: Adding and removing mods
 section: EDGEdeck
 order: 4
 description: "Add mods to EDGEdeck from zip, 7z and rar files, single mod files, folders, Nexus Mods and Vortex; pick a FOMOD installer's options; keep several versions; remove a mod; and how EDGEdeck decides where each file goes."
-reviewed: 2026-11-27
+reviewed: 2026-12-10
 ---
 
 # Adding and removing <span class="y">mods</span>
@@ -65,7 +65,7 @@ A mod added from Nexus remembers its Nexus page, so EDGEdeck can check it for up
 
 ## From a REDcode project
 
-For mod makers: **Add from REDcode project** adds your own project as a mod that follows the project. See [EDGEdeck and REDcode](redcode.html).
+For mod makers: **Add from REDcode project** adds your own project as a mod that follows the project. See [EDGEdeck and REDcode](redcode.html). Since 0.35.0, **Add mod** with a folder that holds a project (a `.cpmodproj` file) does the same: it takes only the project's packed files, never its test builds or sources.
 
 ## Mods with an installer (FOMOD)
 

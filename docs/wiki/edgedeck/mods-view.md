@@ -4,7 +4,7 @@ nav_title: The Mods view and page
 section: EDGEdeck
 order: 9
 description: "Find your way around EDGEdeck: a short tour of the Mods view and the wide EDGEdeck page, then a reference for every status, button, column, filter and section control."
-reviewed: 2026-11-23
+reviewed: 2026-12-10
 ---
 
 # The Mods view and the <span class="y">EDGEdeck page</span>
@@ -86,7 +86,7 @@ Press **Open EDGEdeck**, the first button in the Mods view's title bar.
 The page shows the same mods as a table, one row per mod, with buttons on every row. What it adds to the Mods view:
 
 - **Search and filters.** Type in the search box, or press a chip such as **Off** or **Update available**, to narrow the list.
-- **Sorting.** **Largest first** finds what uses your disk space. **Newest update first** shows what changed lately.
+- **Sorting.** Click any column heading to sort by it. **Largest first** finds what uses your disk space. **Newest update first** shows what changed lately.
 - **Buttons on every row**: deploy this mod alone, move it, put it in a section, check it for an update, remove it.
 - **Sections**: your own groups, such as "Visuals" or "Testing".
 - **Loadouts**: named sets of which mods are on.
@@ -118,6 +118,7 @@ Click a mod's name for its detail panel, which opens in the middle of the window
 | `changed in game folder` | The game's copy of one of its files was altered by something other than EDGEdeck, such as a Steam verify or a game update | Deploy. EDGEdeck asks what to keep. See [Changes made outside EDGEdeck](deploying.html#changes-made-outside-edgedeck) |
 | `changed, deploy again` | The mod is in the game, but some of its files still need to go in: its copy in the library changed (for example your own project was packed again), a file went missing from the game, or it now wins a file it used to lose | Deploy |
 | `..., 2 conflicts` | Added after any status: the mod shares files with other mods | Nothing, unless the wrong mod wins. See [Conflicts](conflicts.html) |
+| `needs 2 mods` | In red, before the rest: the mod is on and lacks mods its Nexus page lists as requirements, or has them switched off | Click it, or right-click the mod and choose **Check requirements**, to get them. See [Requirements](nexus.html#requirements) |
 | `update 1.2 available` | Nexus has a newer version | Click it to update. See [Updates](nexus.html#updates) |
 | `options to review` | An update of a mod with a FOMOD installer is downloaded, but its installer changed, so your choices no longer fit. The old version stays in use | Click it to pick again. See [Mods with an installer](adding-mods.html#mods-with-an-installer-fomod) |
 | `loses 3 archive files` | Another mod replaces 3 of the things (models, textures and so on) packed inside this mod's archives, so this mod's versions of them won't show in the game | Check [Conflicts](conflicts.html) if that's not what you want |
@@ -127,6 +128,7 @@ The icon before the name has a color too, so you can tell without reading to the
 
 | Color | Means |
 |---|---|
+| Red | On, and lacks a mod it needs (`needs 2 mods`). Red comes before every other color |
 | Yellow, a warning sign or a pencil | Something needs a look: a conflict, or a file changed in the game folder |
 | Cyan | Changes wait for a deploy: not deployed yet, changed, or off but still in the game |
 | Green | On, and Nexus has a newer version |
@@ -161,7 +163,7 @@ The **`...`** at the end of the title bar holds the rest:
 | Looking | **Show conflicts**, **Show pending changes** |
 | Getting mods | **Nexus sign in**, **Import from Vortex**, **Get the frameworks...**, **Update all**, **Nexus: add from a link**, **Add from REDcode project** |
 | Undoing | **Undo deploy**, once something is deployed |
-| Folders and tools | **Get REDbridge**, **Open library folder**, **Move library...**, **Pick the game folder...**, **Show log** |
+| Folders and tools | **Get REDbridge**, **Reveal Library in File Explorer**, **Move library...**, **Pick the game folder...**, **Show log** |
 | Loadouts | **Switch loadout...**, **Save as new loadout...**, **Export the active loadout...**, **Import a loadout...** |
 
 Every one of these is also in the command palette (`Ctrl+Shift+P`, then type `EDGEdeck`). [Settings and commands](settings.html#commands) says what each does.
@@ -177,7 +179,8 @@ Right-click a mod for:
 | **Details** | Opens the detail panel |
 | **Open on Nexus Mods** | Opens the mod's Nexus page |
 | **Reveal in File Explorer** | Opens the mod's copy in the library |
-| **Reveal in Game Folder** | Shows where the mod sits in the game. Works on a folder or a file too |
+| **Reveal in File Explorer (Game Folder)** | Shows where the mod sits in the game. Works on a folder or a file too |
+| **Check requirements** | For a mod from Nexus: asks Nexus what it needs and offers to get what's missing. See [Requirements](nexus.html#requirements) |
 | **Add to REDcode project** | For mod makers, when a REDcode project is open. See [EDGEdeck and REDcode](redcode.html) |
 | **Rename...** | A name of your own for the mod |
 | **Remove** | Deletes the mod from the library. See [Removing a mod](adding-mods.html#removing-a-mod) |
@@ -192,11 +195,12 @@ The Frameworks group's header has two buttons of its own when you hover it: **Ge
 | **Set up** | A strip of buttons for the [Set up steps](install.html#the-set-up-steps) still to do |
 | **Loadout** | A dropdown of your [loadouts](loadouts.html) (saved sets of which mods are on), with buttons to make, rename, export, import and delete one. **Library**, at the right of the row, counts your mods and versions; click it to open the library folder |
 | **Search** | Matches name, version, kind and status. `fomod` lists the mods from a [FOMOD installer](adding-mods.html#mods-with-an-installer-fomod) |
-| **Filter chips** | **All**, **On** and **Off** are always there. **Deployed**, **Not deployed**, **Needs deploy**, **Changed in game folder**, **Conflicts**, **Update available** and **Options to review** appear when at least one mod fits. Each shows its count |
-| **Largest first** | Lists every mod by size, across every section |
-| **Newest update first** | Lists every mod by when the version in use came into the library, newest on top. While either sort is on, rows can't be dragged |
+| **Filter chips** | **All**, **On** and **Off** are always there. **Deployed**, **Not deployed**, **Needs deploy**, **Changed in game folder**, **Conflicts**, **Update available**, **Needs mods** and **Options to review** appear when at least one mod fits. Each shows its count |
+| **Column headings** | Click one to sort every mod by that column: Size and the dates put the largest or newest first, the others go A to Z (versions in number order). Click again to reverse, a third time to go back to your order. An arrow marks the sorted column. A sorted list has no sections, and rows can't be dragged while it's sorted |
+| **Largest first** | Sorts by Size, largest first, across every section |
+| **Newest update first** | Sorts by Updated: when the version in use came into the library, newest on top |
 | **Columns** | A button that picks which columns show: Version, Kind, Size, Added, Updated and Status. The mod's box, its name and its buttons always show. Added and Updated start hidden. **Added** is when the mod first came into your library; **Updated** is when the version in use did |
-| **Column widths** | Drag the edge of a column heading to resize it. Double-click the edge for automatic widths. EDGEdeck remembers both |
+| **Column widths** | Drag the edge of a column heading, the dim line, to resize it. Double-click the edge for automatic widths. EDGEdeck remembers both |
 | **The version cell** | A dropdown when the library holds several versions of a mod, or Nexus has a newer one. Pick a version to switch to it, or **Get x.y from Nexus** |
 | **The status cell** | When a mod has changes waiting, click its status to see which files the next deploy will add, replace or remove for that mod, and why |
 | **Actions** | Icon buttons on each row, in this order: **Deploy** or **Undeploy** this mod alone (yellow while its changes wait; see [Deploying one mod](deploying.html#deploying-one-mod)), Details, Move up, Move down, Section, Open folder, **Check for an update** and **Update** (for a mod from Nexus; Update only while one waits), Open on Nexus, Remove |

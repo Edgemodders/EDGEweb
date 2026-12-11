@@ -4,7 +4,7 @@ nav_title: Assistants and command line
 section: EDGEdeck
 order: 13
 description: "Let Claude or another AI assistant manage your mods through EDGEdeck: what you can ask, what it can and can't do, how to connect it with EDGEchat or by hand, and the edgedeck command line."
-reviewed: 2026-11-21
+reviewed: 2026-12-10
 ---
 
 # Assistants and the <span class="y">command line</span>
@@ -39,7 +39,7 @@ Once an assistant is connected, ask in plain words:
 
 | It can | It can't, yet |
 |---|---|
-| List your mods and look at one in full: files, sizes, where it came from, conflicts | Download from Nexus, sign in to Nexus, check for updates or update mods |
+| List your mods and look at one in full: files, sizes, where it came from, conflicts, and what a Nexus mod needs (since 0.35.0) | Download from Nexus, sign in to Nexus, check for updates or update mods |
 | Add a mod from a file or folder on your PC | Get the frameworks |
 | Add or refresh your own REDcode or WolvenKit project | See conflicts inside archives. It sees conflicts by file path only |
 | Turn mods on or off, move them in the order, rename, remove | Make or change sections |
@@ -102,6 +102,7 @@ Add `--json` to any command for output a script can read.
 | `changes` | Files changed in the game folder since the last deploy |
 | `pending` | What the next deploy would do, and why |
 | `conflicts` | Conflicts by file path |
+| `requirements <id>` | What a mod needs, down every level, as Nexus lists it, and whether the library has each on, off or not at all. A mod id or a Nexus id; no sign-in |
 | `loadout save <name>`, `loadout load <name or file>`, `loadout list` | Loadouts. `load` makes one active (a file is imported first); `list` marks the active one |
 | `vortex list`, `vortex import` | See and import Vortex's mods |
 | `mcp` | Start the server that assistants connect to |
