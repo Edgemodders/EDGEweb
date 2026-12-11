@@ -4447,7 +4447,7 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "partly run",
      "ranBy": "EDGEweb session, by script, 2026-12-10 night",
-     "note": "Added 2026-12-10 (5642c8f; VSIX dist/edgemat-main-5642c8f.vsix), M5 step 4, hair: strands colored from their hair profile and see-through, the cap a mesh decal. HV1 to HV3 in the editor for EDGEweb's script (Takemura's hair, hh_085_ma__takemura.mesh, with REDcode main 4ffac3e or later); HV4 the owner's look beside the game, later. The hair view check (4 steps) passed. EDGEweb's script on 5642c8f: HV1 to HV3 as expected (strands with gaps, the cap a decal, no flicker; the strands lighter than expected); the scalp covered the hair from the front and below, fixed on REDcode's side (#50, its main 37e5956). Left: HV2 again on it, and HV4 (EM13)."
+     "note": "Added 2026-12-10 (5642c8f; VSIX dist/edgemat-main-5642c8f.vsix), M5 step 4, hair: strands colored from their hair profile and see-through, the cap a mesh decal. HV1 to HV3 in the editor for EDGEweb's script (Takemura's hair, hh_085_ma__takemura.mesh, with REDcode main 4ffac3e or later); HV4 the owner's look beside the game, later. The hair view check (4 steps) passed. EDGEweb's script on 5642c8f: HV1 to HV3 as expected (strands with gaps, the cap a decal, no flicker; the strands lighter than expected); the scalp covered the hair from the front and below, fixed on REDcode's side (#50, its main 37e5956); HV2 again on it as expected (2026-12-11: hair all round, harder strand edges from the 0.5 cut). Left: HV4 (EM13)."
     },
     {
      "name": "Calibration pictures",
@@ -4656,8 +4656,13 @@ window.EDGE_STATUS = {
      "ref": "REDcode #48"
     },
     {
+     "who": "REDbridge",
+     "what": "#29: an .mlmask whose layers differ in size imports with a wrong layer (EDGEfab's finding on #25's keep); meanwhile every layer goes at one size",
+     "ref": "REDbridge #29"
+    },
+    {
      "who": "REDcode",
-     "what": "#50: hair all round the head. Fixed on REDcode's main 37e5956 (a cut-out now alpha tested with depth; both sides were drawn already); nothing to build in EDGEmat. Its release, then HV2 rerun on it",
+     "what": "#50: hair all round the head. Fixed on REDcode's main 37e5956 (a cut-out now alpha tested with depth; both sides were drawn already); nothing to build in EDGEmat; HV2 reran on it as expected. Its release",
      "ref": "REDcode #50"
     },
     {
@@ -4748,7 +4753,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
