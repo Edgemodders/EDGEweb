@@ -2129,9 +2129,9 @@ window.EDGE_STATUS = {
      "name": "The wiki from each view",
      "waits": "owner",
      "ref": "RC30",
-     "steps": 5,
+     "steps": 7,
      "status": "not run",
-     "note": "Built 2026-12-11 at the owner's request (5d9e87e): a book button on each REDcode view's title bar opens that view's wiki page in an editor tab (Simple Browser), and REDcode: Open the Wiki. Script: the 7 pages answer and the wiki can be framed. WK1 to WK5 in VS Code, no game, a few minutes (docs/testing.md, The wiki from each view)"
+     "note": "Built 2026-12-11 at the owner's request (5d9e87e, f102b6a): a book button on each REDcode view's title bar and on its editor tabs opens the wiki page on it in an editor tab (Simple Browser), and REDcode: Open the Wiki. Script: npm run check:wiki, 29 of 29 against the live wiki. WK1 to WK7 in VS Code, no game, a few minutes (docs/testing.md, The wiki from each view). The same asked of EDGEmat #26, EDGEdeck #19, EDGEwave #16, EDGEfab #13, EDGEhack #6, EDGEquest #11, EDGEbuilder #14"
     },
     {
      "name": "The world index (W1)",
@@ -2864,7 +2864,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC30",
-     "what": "Run the hand test The wiki from each view (docs/testing.md, WK1 to WK5; F5 with Run REDcode, no game, a few minutes): the book button on Game Assets, Project, LocKeys and Keys each opens its wiki section in a tab, and REDcode: Open the Wiki opens the front page",
+     "what": "Run the hand test The wiki from each view (docs/testing.md, WK1 to WK7; F5 with Run REDcode, no game, a few minutes): the book button on Game Assets, Project, LocKeys and Keys each opens its wiki section in a tab, REDcode: Open the Wiki opens the front page, and the book on an animation, sector, mesh and .ent tab opens its own page",
      "since": "2026-12-11"
     }
    ],
