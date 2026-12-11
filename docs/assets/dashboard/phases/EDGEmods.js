@@ -798,9 +798,9 @@ window.EDGE_PHASES["EDGEmods"] = {
       },
       {
        "n": "3",
-       "do": "Open http://localhost:8800/mods/edgemods-test-mod and press **Add to Browser Deck**",
-       "expect": "Back on Browser Deck, a row for EDGEmods Test Mod, **Off**, \"Also needs Cyber Engine Tweaks (not on EDGEmods)\"",
-       "done": "As expected by script, 2026-12-08"
+       "do": "Open http://localhost:8800/mods/edgemods-test-mod, then press **Add to Browser Deck**",
+       "expect": "Under **Add to Browser Deck**, \"Browser Deck can install this.\" (BD3's flag, added 2026-12-10). Then back on Browser Deck, a row for EDGEmods Test Mod, **Off**, \"Also needs Cyber Engine Tweaks (not on EDGEmods)\"",
+       "done": "As expected by script, 2026-12-08, before BD3's line existed; the line itself is not yet seen on the page"
       },
       {
        "n": "4",
