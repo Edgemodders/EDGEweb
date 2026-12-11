@@ -5641,17 +5641,17 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "MCP tool annotations on redcode-mcp's tools, so Codex asks only before changes (all ask today)",
+     "what": "MCP tool annotations on redcode-mcp's tools, so Codex asks only before changes: built on REDcode's main (406b7a1), waits on the next redcode-mcp release; EDGEchat probes it then",
      "ref": "REDcode#49"
     },
     {
      "who": "EDGEmat",
-     "what": "MCP tool annotations on edgemat-mcp's tools, so Codex asks only before changes (all ask today)",
+     "what": "MCP tool annotations on edgemat-mcp's tools, so Codex asks only before changes: built on EDGEmat's main (5642c8f, issue closed), waits on edgemat-mcp 0.4.0 on npm; EDGEchat probes it then",
      "ref": "EDGEmat#24"
     },
     {
      "who": "EDGEfab",
-     "what": "MCP tool annotations on edgefab-mcp's tools, so Codex asks only before changes (all ask today)",
+     "what": "MCP tool annotations on edgefab-mcp's tools, so Codex asks only before changes: built on EDGEfab's main (aa6acc3), waits on edgefab-mcp 0.2.2 on npm; EDGEchat probes it then",
      "ref": "EDGEfab#12"
     },
     {
@@ -5661,7 +5661,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "EDGEhack",
-     "what": "hack_new, hack_edit and hack_script ask in Claude Code but not in Codex: destructiveHint, or say they need not",
+     "what": "hack_new, hack_edit and hack_script ask in Claude Code but not in Codex: marked destructiveHint on EDGEhack's main (3758c66), waits on EDGEhack's next release; EDGEchat probes it then",
      "ref": "EDGEhack#5"
     },
     {
@@ -5686,7 +5686,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-10 (edgedeck-mcp 0.35.0 after its probe: the next release is 0.2.4; EDGEmap's server planned, waiting on npm)"
+   "checkedBy": "EDGEchat session, 2026-12-10 (edgedeck-mcp 0.35.0 after its probe: the next release is 0.2.4; EDGEmap's server planned, waiting on npm; four of the five annotation requests built on their repos' main)"
   },
   {
    "name": "REDsave",
