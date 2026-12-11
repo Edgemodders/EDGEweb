@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEdeck
 order: 1
 description: "What EDGEdeck needs, installing it in VS Code or getting it with EDGEkit, the Set up steps, where it keeps your mods, updating and uninstalling."
-reviewed: 2026-11-13
+reviewed: 2026-12-10
 ---
 
 # Install and set up <span class="y">EDGEdeck</span>

@@ -4,7 +4,7 @@ nav_title: The EDGE platform
 section: Start here
 order: 0
 description: "An introduction to EDGE, the modding platform for Cyberpunk 2077 where you and an AI assistant build mods together, and the way into the EDGEmodders wiki."
-reviewed: 2026-12-05
+reviewed: 2026-12-10
 ---
 
 # The EDGE <span class="y">platform</span>
