@@ -444,6 +444,24 @@ window.EDGE_STATUS = {
    "updated": "2026-12-01"
   },
   {
+   "repo": "REDbridge",
+   "number": 29,
+   "title": "modkit.import: an .mlmask with layers of different sizes comes back with a wrong layer (from EDGEmat and EDGEfab)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
+   "repo": "REDbridge",
+   "number": 30,
+   "title": "sector.nodes: 4 game sectors do not read (\"not a CR2W file\", a serialization error), found by REDcode's world index",
+   "labels": [],
+   "created": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
    "repo": "REDcode",
    "number": 35,
    "title": "Sector view: a plugin contract, so EDGEbuilder (and other tools) can add features to it",
@@ -569,6 +587,16 @@ window.EDGE_STATUS = {
    "title": "redcode-mcp: MCP tool annotations, so Codex asks only before changes",
    "labels": [],
    "created": "2026-12-09",
+   "updated": "2026-12-11"
+  },
+  {
+   "repo": "REDcode",
+   "number": 50,
+   "title": "3D view: hair cards drawn from both sides (doubleSided; M5 step 4 after #48)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-11",
    "updated": "2026-12-11"
   },
   {
@@ -1866,7 +1894,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
    "lastCommit": "2026-12-11",
-   "commitsSinceTag": 116,
+   "commitsSinceTag": 118,
    "sessions": [
     "REDcode"
    ],
@@ -4282,7 +4310,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-11",
-   "commitsSinceTag": 74,
+   "commitsSinceTag": 78,
    "sessions": [
     "EDGEmat"
    ],
@@ -5856,7 +5884,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-11",
-   "commitsSinceTag": 56,
+   "commitsSinceTag": 59,
    "sessions": [
     "EDGEfab"
    ],
@@ -8201,7 +8229,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-11",
-   "commitsSinceTag": 1241,
+   "commitsSinceTag": 1247,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
