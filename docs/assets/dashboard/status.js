@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-11",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -221,7 +221,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-17",
-   "updated": "2026-12-04"
+   "updated": "2026-12-11"
   },
   {
    "repo": "EDGEbuilder",
@@ -251,7 +251,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-24",
-   "updated": "2026-12-04"
+   "updated": "2026-12-11"
   },
   {
    "repo": "EDGEbuilder",
@@ -261,37 +261,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-28",
-   "updated": "2026-12-04"
-  },
-  {
-   "repo": "EDGEbuilder",
-   "number": 13,
-   "title": "Library rules draft 5: a 'weathering' kind (EDGEfab's weathering recipes)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "repo": "EDGEdeck",
-   "number": 17,
-   "title": "Reveal in File Explorer: the EDGE tools' shared wording and icon for opening File Explorer",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-04",
-   "updated": "2026-12-04"
-  },
-  {
-   "repo": "EDGEdeck",
-   "number": 18,
-   "title": "A WolvenKit project folder added as a folder deploys its tests/ build and story file; a REDmod mod's .xl not read (REDmod: No mods found)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-11"
   },
   {
    "repo": "EDGEdirector",
@@ -314,6 +284,22 @@ window.EDGE_STATUS = {
    "updated": "2026-12-09"
   },
   {
+   "repo": "EDGEfab",
+   "number": 12,
+   "title": "edgefab-mcp: MCP tool annotations, so Codex asks only before changes",
+   "labels": [],
+   "created": "2026-12-09",
+   "updated": "2026-12-11"
+  },
+  {
+   "repo": "EDGEhack",
+   "number": 5,
+   "title": "edgehack-mcp: hack_new, hack_edit and hack_script ask in Claude Code but not in Codex",
+   "labels": [],
+   "created": "2026-12-09",
+   "updated": "2026-12-11"
+  },
+  {
    "repo": "EDGEkit",
    "number": 1,
    "title": "EDGE extensions: status",
@@ -321,7 +307,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-08"
+   "updated": "2026-12-10"
   },
   {
    "repo": "EDGEkit",
@@ -330,6 +316,26 @@ window.EDGE_STATUS = {
    "labels": [],
    "created": "2026-10-26",
    "updated": "2026-11-29"
+  },
+  {
+   "repo": "EDGEkit",
+   "number": 10,
+   "title": "Remote control: EDGEkit in a browser from another device, paired the way EDGEmobile pairs a phone",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-09",
+   "updated": "2026-12-10"
+  },
+  {
+   "repo": "EDGEmobile",
+   "number": 3,
+   "title": "Remote control in EDGEkit would reuse your tunnel and pairing: share them, or copy them?",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-09",
+   "updated": "2026-12-10"
   },
   {
    "repo": "EDGEquest",
@@ -350,6 +356,14 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-11-07",
    "updated": "2026-12-06"
+  },
+  {
+   "repo": "EDGEquest",
+   "number": 10,
+   "title": "edgequest-mcp: MCP tool annotations, so Codex asks only before changes",
+   "labels": [],
+   "created": "2026-12-09",
+   "updated": "2026-12-09"
   },
   {
    "repo": "EDGEwave",
@@ -548,6 +562,14 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-09",
    "updated": "2026-12-09"
+  },
+  {
+   "repo": "REDcode",
+   "number": 49,
+   "title": "redcode-mcp: MCP tool annotations, so Codex asks only before changes",
+   "labels": [],
+   "created": "2026-12-09",
+   "updated": "2026-12-11"
   },
   {
    "repo": "REDnode",
@@ -859,8 +881,8 @@ window.EDGE_STATUS = {
    "version": "0.90.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-09",
-   "commitsSinceTag": 68,
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 72,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -1843,8 +1865,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-09",
-   "commitsSinceTag": 110,
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 116,
    "sessions": [
     "REDcode"
    ],
@@ -3114,10 +3136,10 @@ window.EDGE_STATUS = {
    "role": "Mod manager: a library of mods outside the game folder, deployed with hardlinks; extension, command line and MCP server",
    "stage": "released",
    "version": "0.35.0",
-   "lastTag": "v0.34.4",
-   "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-06",
-   "commitsSinceTag": 25,
+   "lastTag": "v0.35.0",
+   "lastTagDate": "2026-12-11",
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 1,
    "sessions": [
     "EDGEdeck"
    ],
@@ -3449,8 +3471,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-09",
-   "commitsSinceTag": 46,
+   "lastCommit": "2026-12-10",
+   "commitsSinceTag": 49,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -4259,8 +4281,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-09",
-   "commitsSinceTag": 68,
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 74,
    "sessions": [
     "EDGEmat"
    ],
@@ -5102,8 +5124,8 @@ window.EDGE_STATUS = {
    "version": "0.1.4",
    "lastTag": "v0.1.3",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-08",
-   "commitsSinceTag": 12,
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 13,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -5488,8 +5510,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-08",
-   "commitsSinceTag": 25,
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 27,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -5820,8 +5842,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-09",
-   "commitsSinceTag": 46,
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 56,
    "sessions": [
     "EDGEfab"
    ],
@@ -6255,11 +6277,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdirector",
    "code": "DR",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.52",
+   "version": "0.0.53",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-09",
@@ -6737,7 +6759,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-09",
+   "lastCommit": "2026-12-10",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -7027,7 +7049,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-09",
+   "lastCommit": "2026-12-11",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -7689,7 +7711,7 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-09",
+   "lastCommit": "2026-12-11",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode maps session (Claude), 2026-12-11 (EDGEweb's script runs of 2026-12-10 recorded: the starter's steps 1 to 6 as expected, its look left to the owner under MP3; the three choices' test, 8 steps as expected; New Map's doubled file ending fixed at 65e4876; before that, 2026-12-10: the three choices built at cb8cbf8, an MCP server for assistants, travel waits for a spawned ground, Open the Hong Kong Starter, the Nexus page, mod 41085)",
@@ -8163,8 +8185,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-09",
-   "commitsSinceTag": 1180,
+   "lastCommit": "2026-12-11",
+   "commitsSinceTag": 1241,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
