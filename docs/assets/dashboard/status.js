@@ -5846,7 +5846,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "FM",
-      "title": "Looks, weathering, live in the game: a part of a game mesh or a Desk prop given a game material, weathering as a new look, seen on a copy in the running game (added by the owner 2026-11-29; started 2026-12-06 at the owner's go, in five stages FMa to FMe; built: FMa weathering on a part, into a project and the Library through EDGEmat #22; FMb decals on a part; FMc weathering recipes in the Library (2026-12-09); FMd and FMe next)",
+      "title": "Looks, weathering, live in the game: a part of a game mesh or a Desk prop given a game material, weathering as a new look, seen on a copy in the running game (added by the owner 2026-11-29; started 2026-12-06 at the owner's go, in five stages FMa to FMe; built: FMa weathering on a part, into a project and the Library through EDGEmat #22; FMb decals on a part; FMc weathering recipes in the Library (2026-12-09); FMd a game prop in EDGEfab, steps 1 and 2 (2026-12-10: Open a Game Prop on the Desk, a layered game part weathered on top of its own layers), its step 3 into a project next with EDGEmat #25; FMe after)",
       "status": "in progress"
      },
      {
@@ -5919,7 +5919,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.2.2",
     "needs": [
-     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words; then FM so far: Weather a Part and Remove Weathering (FMa, fab_weather), a look carried into a project and the Library through EDGEmat's layerPart, Put a Decal On (FMb, fab_decal), the Project view. Every hand test since 0.2.1 must pass before a release (the gates)",
+     "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words; then FM so far: Weather a Part and Remove Weathering (FMa, fab_weather), a look carried into a project and the Library through EDGEmat's layerPart, Put a Decal On (FMb, fab_decal), weathering recipes (FMc), the Project view, Open a Game Prop and Open in EDGEfab on a .mesh (FMd steps 1 and 2, fab_open), MCP tool annotations for Codex (EDGEfab #12). Every hand test since 0.2.1 must pass before a release (the gates)",
      "Next work: FM (looks and weathering on a part, layers and decals as a new look, seen live in the game; added by the owner 2026-11-29), clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26 and 29; 1.0 is props, clothing and NPC looks); a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
     ],
     "state": "gated",
@@ -5978,11 +5978,29 @@ window.EDGE_STATUS = {
      {
       "what": "The Library's shared rules, draft 5, with the kind weathering (EDGEbuilder #13): the owner said yes 2026-12-09; written the same day in EDGEbuilder's docs/library.md (d790490) and the wiki's Library page (09198af), #13 closed",
       "done": "2026-12-09"
+     },
+     {
+      "what": "FMd A game prop in EDGEfab: part B, 6 VS Code steps by script (step 5's Look), on dist/edgefab-0.2.1-d55469d.vsix"
      }
     ],
     "gatesBy": "EDGEfab session, 2026-12-08 (0.2.2 is what is on main since 0.2.1: F3 and FM so far, FMa, FMb, the Project view; the release gate takes every test since 0.2.1, so F3 can't go alone. EF1 and EF2 gate nothing: 0.2.0 and 0.2.1 went out without them)"
    },
    "handTests": [
+    {
+     "name": "FMd A game prop in EDGEfab (Open a Game Prop on the Desk, Open in EDGEfab on a .mesh, Weather a Part on its own game layers)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code; no game, no key; step 5's Look by the owner",
+     "waits": "script",
+     "note": "Built 2026-12-10 (d55469d). Part A offline by Claude passed (gameprop-check.mjs, 42 checks: the game's air conditioner onto a scratch Desk through REDbridge, its body layered with 4 own masks, weathered on top, Rename, the refusals, fab_open through the MCP server). Part B: testing.md \"FMd: A game prop in EDGEfab\", 6 steps on dist/edgefab-0.2.1-d55469d.vsix. Into a project is step 3, next (EDGEmat #25 for layered parts)"
+    },
+    {
+     "name": "MCP tool annotations (EDGEfab #12, for EDGEchat's Codex version)",
+     "steps": 1,
+     "status": "passed",
+     "ranBy": "Claude, offline (the built MCP server's tools/list)",
+     "note": "Passed 2026-12-10 (aa6acc3; again with fab_open on d55469d, 18 checks): reads read-only, work on this PC closed-world, fab_picture, fab_make and fab_tripo open world, so Codex asks only before those. #12 closes at the next release"
+    },
     {
      "name": "FMa Weathering on a part (Weather a Part and Remove Weathering on the Desk; a preview look in 3D)",
      "steps": 6,
@@ -6177,6 +6195,11 @@ window.EDGE_STATUS = {
      "who": "REDcode",
      "what": "Not blocking: the kind weathering among other tools' kinds in its Library, with a label. Built on REDcode's main (5f9ad3a), in REDcode 0.10.19",
      "ref": "REDcode #47"
+    },
+    {
+     "who": "EDGEmat",
+     "what": "Not blocking FMd's Desk steps: layerPart keeps a layered part's own layers (keep), so Add to Project of a weathered game prop (FMd step 3) keeps the game's surfaces under the weathering",
+     "ref": "EDGEmat #25"
     }
    ],
    "ownerActions": [
@@ -6227,7 +6250,7 @@ window.EDGE_STATUS = {
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
     "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-10 (vehicles agreed by the owner: FVa Vehicle appearances right after FM and in 1.0, FVb Vehicles whole after F7a); 2026-12-09 (draft 5 gate met: EDGEbuilder d790490, EDGEweb 09198af, #13 closed; FMb part B passed: the owner said yes to step 2's Look; the owner's yes to draft 5 recorded, the gate met when EDGEbuilder adds the row; FMc part B passed by script on 84c116a, its gate met; Put a Decal On warns of a spot hidden or deep in a recess, c0f7efc, from EDGEweb's mesh decal run; FMc part B by EDGEweb's script: 4 of 5 as expected, step 2's button fixed in 84c116a, to run again; FMc Weathering recipes built on 43d8924, part A passed, part B for a script, its game step in EF8; two gates added; EDGEweb's runs on eb931a1 recorded: FMa step 5 and FMb part B as expected, FMb's Look added to EF9, its game test EF10; three findings fixed in c48e36b; EDGEbuilder #13 answered, REDcode #47 built); 2026-12-08 (EDGEbuilder #13 and REDcode #47 asked for FMc, a weathering kind in the Library; the release gates for 0.2.2 set from testing.md: gated, eight gates, EDGEmat 0.4.0 among them; FMb Decals built, part A passed, part B for a script on eb931a1, EDGEmat #23 asked; Add to Library carries looks, FMa's step 5 for the script; the Project view passed: step 6 again on 9ac30c5 by EDGEweb's script; earlier that day, EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
+   "checkedBy": "EDGEfab session, 2026-12-10 (FMd steps 1 and 2 built, part A passed, part B queued for EDGEweb's script; EDGEfab #12 built; EDGEmat #25 filed); EDGEfab session, 2026-12-10 (vehicles agreed by the owner: FVa Vehicle appearances right after FM and in 1.0, FVb Vehicles whole after F7a); 2026-12-09 (draft 5 gate met: EDGEbuilder d790490, EDGEweb 09198af, #13 closed; FMb part B passed: the owner said yes to step 2's Look; the owner's yes to draft 5 recorded, the gate met when EDGEbuilder adds the row; FMc part B passed by script on 84c116a, its gate met; Put a Decal On warns of a spot hidden or deep in a recess, c0f7efc, from EDGEweb's mesh decal run; FMc part B by EDGEweb's script: 4 of 5 as expected, step 2's button fixed in 84c116a, to run again; FMc Weathering recipes built on 43d8924, part A passed, part B for a script, its game step in EF8; two gates added; EDGEweb's runs on eb931a1 recorded: FMa step 5 and FMb part B as expected, FMb's Look added to EF9, its game test EF10; three findings fixed in c48e36b; EDGEbuilder #13 answered, REDcode #47 built); 2026-12-08 (EDGEbuilder #13 and REDcode #47 asked for FMc, a weathering kind in the Library; the release gates for 0.2.2 set from testing.md: gated, eight gates, EDGEmat 0.4.0 among them; FMb Decals built, part A passed, part B for a script on eb931a1, EDGEmat #23 asked; Add to Library carries looks, FMa's step 5 for the script; the Project view passed: step 6 again on 9ac30c5 by EDGEweb's script; earlier that day, EDGEweb's script runs recorded: FMa into the project, steps 1, 2, 4 as expected, step 3's Look the owner's, EF9; the Project view, step 6's first half fixed in 9ac30c5, to run again); 2026-12-07 (FMa into the project built on EDGEmat's layerPart, part A passed, part B for a script, part C the owner's EF8; FW Wearables added; FMa part B passed, its findings fixed; the Project view built, part B for a script; buildings (FS) right after FM, the owner's word; 2026-12-06:FM started at the owner's go: its checks offline, FMa's EDGEfab side built, part A passed, part B for a script; EDGEmat #22 asked; 2026-12-05: each open hand test names its owner item: F3a, F3b, F3c EF5, F3d EF7; 2026-12-04: F3 marked built, tests pending, and its phase page written: phases/EDGEfab.js; nothing open runs in the editor alone; earlier, 2026-12-02: a model without normals made smooth with sharp edges: its test passed, offline and in VS Code by EDGEweb's script; FM waits on the owner's go; earlier: EDGEweb's 2026-12-01 run recorded, F3c's two fixes seen in VS Code)"
   },
   {
    "name": "EDGEdirector",
