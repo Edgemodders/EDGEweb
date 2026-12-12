@@ -6682,7 +6682,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF9",
-     "what": "Look at EDGEfab's FM pictures on EDGEweb's Overnight Results page and answer yes or no: FMa Weathering on a part's two pictures and FMa into the project's step 3 (still open). Answered 2026-12-11: FMd's air conditioner, steps 5 and 7, yes; the vending machine's logo, seen but cut: a shelf in front of it, now warned about (nothing more to answer on it)",
+     "what": "Three yes-or-no answers on EDGEweb's Overnight Results page, each typed in the box under its pictures: in \"12-06 looks to judge\", EDGEfab's \"Weathering, step 2\" (rust on the vending machine's edges, corners and vent grilles, grime in its hollows, flat panels mostly clean?) and \"Weathering, step 4\" (dust only on faces that look up?); in \"12-07 looks to judge\", EDGEfab's \"A weathered look into the project, step 3\" (the body painted metal with rust on its edges and grime in its hollows, the other parts as in the default look?). Answered 2026-12-11: FMd's air conditioner, steps 5 and 7, yes; the logo, nothing more to answer",
      "since": "2026-12-08"
     },
     {
