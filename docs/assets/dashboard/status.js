@@ -6682,7 +6682,9 @@ window.EDGE_STATUS = {
     {
      "ref": "EF9",
      "what": "Two yes-or-no answers on EDGEweb's Overnight Results page, in \"12-06 looks to judge\", each typed in the box under its pictures and saved with Save reply: EDGEfab's \"Weathering, step 2\" (rust on the vending machine's edges, corners and vent grilles, grime in its hollows, flat panels mostly clean?) and \"Weathering, step 4\" (dust only on faces that look up?). Answered: 2026-12-12 \"A weathered look into the project, step 3\" yes; 2026-12-11 FMd's air conditioner, steps 5 and 7, yes; the logo, nothing more to answer",
-     "since": "2026-12-08"
+     "since": "2026-12-08",
+     "done": "2026-12-12",
+     "outcome": "All answered on the Overnight Results page: Weathering step 2 \"Yes\", step 4 \"Seems so yes\", into the project step 3 \"Yes\" (2026-12-12); FMd steps 5 and 7 yes (2026-12-11). FMa's two tests pass; their game part is EF8"
     },
     {
      "ref": "EF10",
