@@ -5754,9 +5754,9 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.2.4",
+    "version": "0.2.5",
     "needs": [
-     "Built: edgedeck-mcp 0.35.0, its wrapper probe passed 2026-12-10 (plugin 0.2.4; 0.2.2 and 0.2.3 were never released); the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
+     "Built: edgedeck-mcp 0.36.0, its wrapper probe passed 2026-12-11 on game 2.51 (plugin 0.2.5; 0.2.2 to 0.2.4 were never released); the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
      "redcode-mcp waits on REDcode#44's release (fixed on REDcode's main, not on npm yet)",
      "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist",
      "EDGEmap's server (edgemap-mcp) joins the plugin's next release once it is on npm (the owner's ask, 2026-12-10); no entry until then"
@@ -5764,7 +5764,7 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
-      "what": "Update from GitHub, the VS Code half: the owner signs in once under the scratch config, then steps 3 to 6 run by script (EDGEweb). The test was run after 0.2.1 and has not passed, so it holds 0.2.4",
+      "what": "Update from GitHub, the VS Code half: the owner signs in once under the scratch config, then steps 3 to 6 run by script (EDGEweb). The test was run after 0.2.1 and has not passed, so it holds 0.2.5",
       "refs": [
        "EC4"
       ]
@@ -5777,7 +5777,7 @@ window.EDGE_STATUS = {
       "go": true
      },
      {
-      "what": "redcode-mcp 0.8.x with game_start and game_stop asking first, on npm (REDcode#44, fixed on REDcode's main). It does not hold 0.2.4, which keeps redcode-mcp 0.7.0: it joins 0.2.4 if it is out first, otherwise a later version",
+      "what": "redcode-mcp 0.8.x with game_start and game_stop asking first, on npm (REDcode#44, fixed on REDcode's main). It does not hold 0.2.5, which keeps redcode-mcp 0.7.0: it joins 0.2.5 if it is out first, otherwise a later version",
       "after": true
      }
     ],
@@ -5817,7 +5817,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "script",
-     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.4 release",
+     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.5 release",
      "waits": "owner",
      "ref": "EC4"
     },
@@ -5911,7 +5911,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-10 (edgedeck-mcp 0.35.0 after its probe: the next release is 0.2.4; EDGEmap's server planned, waiting on npm; four of the five annotation requests built on their repos' main)"
+   "checkedBy": "EDGEchat session, 2026-12-11 (edgedeck-mcp 0.36.0 after its probe on game 2.51: the next release is 0.2.5)"
   },
   {
    "name": "REDsave",
