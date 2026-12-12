@@ -4704,7 +4704,7 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "Skin in the 3D view (M5 step 4, built 2026-12-11): SK1 and SK3 as expected by script; SK2 again by script after the senna fix (093232b), then SK4, the owner's look beside the game",
+      "what": "Skin in the 3D view (M5 step 4, built 2026-12-11): SK1 to SK3 as expected by script (SK2 on its rerun after the senna fix, 093232b); SK4, the owner's look beside the game, is left",
       "refs": [
        "EM13"
       ]
@@ -4782,11 +4782,12 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Skin in the 3D view",
-     "waits": "script",
+     "waits": "owner",
+     "ref": "EM13",
      "steps": 4,
      "status": "partly run",
-     "ranBy": "EDGEweb session, by script, 2026-12-11 night",
-     "note": "Added 2026-12-11 (0393600; VSIX dist/edgemat-main-dc0b0d1.vsix has it too), M5 step 4, skin tones: a head's skin-tone looks each in their own tone (TintColor at TintScale through TintColorMask; unverified). SK1 to SK3 in the editor for EDGEweb's script (Takemura's head, h0_001_ma_a__takemura.mesh, looks 01_ca_pale, 06_bl_dark, 03_ca_senna); SK4 the owner's look beside the game. The skin view check (3 steps) passed. EDGEweb's script on b9514c8: SK1 and SK3 as expected, SK2 failed (senna paler than pale), fixed 2026-12-12 with a multiply (093232b). Left: SK2 again by script, then SK4 (EM13)."
+     "ranBy": "EDGEweb session, by script, 2026-12-11 and 2026-12-12 nights",
+     "note": "Added 2026-12-11 (0393600; VSIX dist/edgemat-main-dc0b0d1.vsix has it too), M5 step 4, skin tones: a head's skin-tone looks each in their own tone (TintColor at TintScale through TintColorMask; unverified). SK1 to SK3 in the editor for EDGEweb's script (Takemura's head, h0_001_ma_a__takemura.mesh, looks 01_ca_pale, 06_bl_dark, 03_ca_senna); SK4 the owner's look beside the game. The skin view check (3 steps) passed. EDGEweb's script on b9514c8: SK1 and SK3 as expected, SK2 failed (senna paler than pale), fixed 2026-12-12 with a multiply (093232b); SK2's rerun on 093232b (REDcode 957102f) as expected, senna between pale and dark (forehead luminance 165, 133, 51). Left: SK4 (EM13)."
     },
     {
      "name": "Wiki buttons",
@@ -5108,7 +5109,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
