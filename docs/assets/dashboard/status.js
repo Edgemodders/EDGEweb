@@ -3906,7 +3906,7 @@ window.EDGE_STATUS = {
      "ranBy": "script, then owner",
      "waits": "owner",
      "ref": "EB5",
-     "note": "Found by the owner on 2026-12-08: with a person (Judy) picked, the Preview drawer's 3D picture stayed empty with no sign whether it was loading. People have no 3D preview yet; the reason is now written in the middle of the empty picture, and a spinner turns there while a model loads. Built the same day (3e4fd20). Steps 1 to 3 ran by script the same night in REDnode's host (EDGEweb, main 77a20e3), all as expected; their three Looks (1, 2a, 2b) passed by the owner on the results page on 2026-12-09; step 2 was then split into 2a and 2b. Step 4, in game, waits for the owner. docs/testing.md, \"The Preview drawer's empty picture\""
+     "note": "Found by the owner on 2026-12-08: with a person (Judy) picked, the Preview drawer's 3D picture stayed empty with no sign whether it was loading. People have no 3D preview yet; the reason is now written in the middle of the empty picture, and a spinner turns there while a model loads. Built the same day (3e4fd20). Steps 1 to 3 ran by script the same night in REDnode's host (EDGEweb, main 77a20e3), all as expected; their three Looks (1, 2a, 2b) passed by the owner on the results page on 2026-12-09; step 2 was then split into 2a and 2b. Step 4, in game, waits for the owner; it uses Pick under the cursor, which needs REDnode's world node registry, off on game 2.51 for now (2026-12-11), so it waits for the registry too. docs/testing.md, \"The Preview drawer's empty picture\""
     },
     {
      "name": "Drops with no scene open (0.14.1, in game)",
@@ -4194,7 +4194,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
+   "checkedBy": "EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
   },
   {
    "name": "EDGEwave",
