@@ -13,7 +13,7 @@ reviewed: 2026-12-12
 
 An actor can have spoken lines beside the body's clips. They go on a **line lane**, a lane of its own under the actor's track, so a line starts and ends at its own times while the body goes on with its clips.
 
-**Only the editor's half is built (0.0.54), and it has not been tested in VS Code yet.** Lines do not play in the game yet, and the preview does not speak them yet. The plan for the whole feature is on [EDGEdirector's own site](https://edgemodders.github.io/EDGEdirector/lines.html).
+**Only the editor's half is built (0.0.56).** Lines do not play in the game yet, and the preview shows their words without the voice. The line lane and its lines passed a test by script in VS Code on 2026-12-12 (0.0.55); writing the lines' game scenes (0.0.56) has not been tested in VS Code yet. The plan for the whole feature is on [EDGEdirector's own site](https://edgemodders.github.io/EDGEdirector/lines.html).
 
 ## Add a line lane
 
@@ -46,12 +46,22 @@ The line lands as a clip as long as its voice, labelled with its words. **Change
 
 In the game each line will be a small scene of its own, and a person is in one scene at a time. So the same actor needs about 3 seconds after a line before the next one. A line that starts sooner says so under **In the game** in the inspector and in its tooltip. It stays where you put it.
 
+## In the preview
+
+While the playhead is in a line, the line at the bottom of the preview starts with who speaks and the words. The voice is not heard yet, and the face does not move.
+
+## The lines' game scenes
+
+In the game each line is a small scene of the game's own kind. When you save a scene that has lines, EDGEdirector writes those scenes and packs them into a `lines` folder beside the scene's file. It needs [EDGEquest](../edgequest/) with its speaking scene writer (EDGEquest 0.2.0 or later; not released yet). Without it the lines stay on their lane and nothing is written; the output channel says so.
+
+**EDGEdirector: Write the Lines' Scenes** in the Command Palette does the same on demand and says how it went. A scene speaks 32 lines at most in the game. A line added with 0.0.54 or 0.0.55 says to delete it and add it again.
+
 ## Not built yet
 
 | | |
 |---|---|
-| The voice heard and the words shown in the preview | Planned next |
-| Lines in the game, with lips, voice and subtitle | Waits on parts of EDGEquest and REDnode |
+| The voice heard in the preview | No way to play the game's voice files in VS Code yet |
+| Lines in the game, with lips, voice and subtitle | The next part; its scenes are written already |
 | Lines you write yourself, with a made voice | Later |
 | V speaking | Later |
 
