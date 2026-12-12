@@ -5255,7 +5255,8 @@ window.EDGE_STATUS = {
       "what": "Speaking scenes for other tools (#12, built 2026-12-12): in-game test 13 passed with REDnode's session, or they are left out of 0.2.0 (the owner, 2026-12-12: ship them in 0.2.0 if tested)",
       "refs": [
        "EQ16"
-      ]
+      ],
+      "done": "2026-12-12"
      },
      {
       "what": "The owner asks for the release run when all of the above are met",
@@ -5346,10 +5347,9 @@ window.EDGE_STATUS = {
     {
      "name": "In-game test 13: a speaking scene written for another tool (#12)",
      "steps": 5,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Built 2026-12-12 (150d135; EDGEquest #12, the owner's go the same day): writeSpeakingFiles / quest_write_scene. Run in the game by REDnode's session with the owner, through REDnode 0.92.3's scenes.play: Angie found by her tag says a game line with voice, subtitle and lips, the scene ends and gives her back to her workspot, plays again, and V's registered made line plays on her. npm run unit 61 of 61, smoke 40 of 40",
-     "waits": "owner",
+     "note": "Passed 2026-12-12 (REDnode's session with the owner; game 2.51, REDnode 0.92.3, the frameworks' 2.51 fork builds): files from the writer at 150d135 with no errors or warnings, merged by ArchiveXL. Angie, found by her tag, said a game line with voice, subtitle and lips at the default 1000 ms, went back to her workspot, scenes.play answered 5.6 s after the call; it played again; V's registered line with REDcode's clip spoke on her with lips. With Angie removed, scenes.play refused and nothing started. Found: a line registered mid-game is read only after a game restart (docs/api.md). npm run unit 63 of 63, smoke 40 of 40",
      "ref": "EQ16"
     }
    ],
@@ -5416,11 +5416,6 @@ window.EDGE_STATUS = {
      "who": "EDGEdeck",
      "what": "A project folder added as a plain folder deployed its tests/ build and the story file into r6/tweaks; a REDmod mod's .xl was not read (REDmod: No mods found). Not blocking: the test quest plays with its archive and .xl also in archive/pc/mod",
      "ref": "EDGEdeck #18"
-    },
-    {
-     "who": "REDnode",
-     "what": "Run in-game test 13 with the owner: speaking scenes written by EDGEquest (#12), spawned people and scenes.play are REDnode's",
-     "ref": "EDGEquest #12"
     }
    ],
    "ownerActions": [
@@ -5500,14 +5495,15 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EQ16",
-     "what": "Run in-game test 13 with REDnode's session (docs/testing.md): Angie, spawned with her tag in a workspot, says a game line through a scene EDGEquest wrote, with voice, subtitle and lips; the scene ends and she is back in her workspot; it plays again; V's registered made line plays on her",
-     "since": "2026-12-12"
+     "what": "Run in-game test 13 with REDnode's session (docs/testing.md): Angie, spawned with her tag in a workspot, says a game line through a scene EDGEquest wrote, with voice, subtitle and lips; the scene ends and she is back in her workspot; it plays again; V's registered made line plays on her. Passed 2026-12-12",
+     "since": "2026-12-12",
+     "done": "2026-12-12"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
