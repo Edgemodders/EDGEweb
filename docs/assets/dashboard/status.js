@@ -6499,11 +6499,11 @@ window.EDGE_STATUS = {
     {
      "name": "F3d Assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server; fab_edit 'last' and EDGEfab's checks after each save)",
      "steps": 6,
-     "status": "not run",
-     "ranBy": "owner (needs a Blender MCP server, Blender Lab's recommended, installed by the owner, and Claude Code)",
+     "status": "partly run",
+     "ranBy": "owner (Blender Lab's MCP server, installed 2026-12-12, and Claude Code)",
      "waits": "owner",
      "ref": "EF7",
-     "note": "Part A offline by Claude passed 2026-11-30 (24 checks: a stand-in assistant in Blender's window on a crate: the right Blender file, a handle on each side, a badge left floating (checked), a body too fine (refused in plain words, a fix found by this check), twice as big and much heavier (checked), a part without UVs (refused); fab_edit 'last' through the MCP server; F3c's check 53 of 53 with it). Latest build 7e67fde (dist/edgefab-0.2.1-7e67fde.vsix). Part B not run: the owner's (EF7), since it needs a Blender MCP server the owner installs; it holds up F3 and the next release"
+     "note": "Part A offline by Claude passed 2026-11-30 (24 checks: a stand-in assistant in Blender's window on a crate: the right Blender file, a handle on each side, a badge left floating (checked), a body too fine (refused in plain words, a fix found by this check), twice as big and much heavier (checked), a part without UVs (refused); fab_edit 'last' through the MCP server; F3c's check 53 of 53 with it). Latest build 7e67fde (dist/edgefab-0.2.1-7e67fde.vsix). Part B step 1 done 2026-12-12: the owner installed Blender Lab's add-on (mcp 1.0.3) and Claude's Blender connector; Claude registered the server with Claude Code and checked it against the open Blender (26 tools, the scene read). Steps 2 to 6 are the owner's (EF7); it holds up F3 and the next release"
     },
     {
      "name": "F3c Edit in Blender (a Desk prop opened in Blender by hand, each save back on the Desk, Undo Blender Edits)",
@@ -6671,7 +6671,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF7",
-     "what": "F3d's hand test (testing.md, \"F3d: Assistants in Blender\", part B, 6 steps): install Blender Lab's MCP add-on in Blender 5.3 and register its server with Claude Code (design.md, \"Blender and Blender MCP\"), then ask Claude Code to add a handle on each side of a Desk prop in Blender; with another Blender open first, it should ask you to close it",
+     "what": "F3d's hand test (testing.md, \"F3d: Assistants in Blender\", part B, steps 2 to 6; step 1, the setup, done 2026-12-12: Blender Lab's add-on in Blender 5.3 and its server registered with Claude Code as blender). In a new Claude Code session, ask it to add a handle on each side of a Desk prop in Blender; with another Blender open first, it should ask you to close it",
      "since": "2026-11-30"
     },
     {
