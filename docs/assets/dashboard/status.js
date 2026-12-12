@@ -53,7 +53,8 @@ window.EDGE_STATUS = {
    "RC25",
    "RC26",
    "RC27",
-   "RC28"
+   "RC28",
+   "RN28"
   ],
   "tests": {
    "RN1": 4,
@@ -93,7 +94,8 @@ window.EDGE_STATUS = {
    "RC25": 1,
    "RC26": 4,
    "RC27": 4,
-   "RC28": 1
+   "RC28": 1,
+   "RN28": 1
   },
   "steps": {
    "RN1": 38,
@@ -133,7 +135,8 @@ window.EDGE_STATUS = {
    "RC25": 7,
    "RC26": 19,
    "RC27": 8,
-   "RC28": 5
+   "RC28": 5,
+   "RN28": 10
   }
  },
  "shots": {
