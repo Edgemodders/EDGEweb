@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdirector
 order: 0
 description: "EDGEdirector, a director's tool for Cyberpunk 2077: lay out what the game's people do over time on a timeline in VS Code, watch it in 3D, and play and adjust it in the running game with its app there. What it is, what it can do, and where it stands."
-reviewed: 2026-12-10
+reviewed: 2026-12-12
 ---
 
 # EDGE<span class="y">director</span>
@@ -88,7 +88,7 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.53 with the game app 0.9.0, not released (2026-12-10).** The game was updated to 2.51 on 2026-12-08: nothing can be tested in the game until the frameworks it needs (RED4ext, redscript, Codeware, then REDnode) support that version. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.54 with the game app 0.10.0, not released (2026-12-12).** The game was updated to 2.51 on 2026-12-08, and EDGEdirector's tests in the game have not been run on it yet; the frameworks it needs (RED4ext, redscript, Codeware, then REDnode) have no released builds for that version from their authors yet. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
@@ -127,5 +127,6 @@ What is known not to match yet between the preview and the game is listed on [Pl
 | [Adjusting and pins](adjust.html) | Moving actors and the scene in the game, and named places |
 | [Weather](weather.html) | The weather track |
 | [Sound](sound.html) | Audio tracks: sound files and the game's own sounds |
+| [Spoken lines](lines.html) | An actor's line lane and the game's own lines on it (the editor's half; not in the game yet) |
 | [Settings, commands and keys](settings.html) | Every setting, command, view and key |
 | [Troubleshooting](troubleshooting.html) | When something does not work |

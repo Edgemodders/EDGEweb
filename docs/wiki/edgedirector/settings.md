@@ -2,7 +2,7 @@
 title: Settings, commands and keys
 nav_title: Settings, commands and keys
 section: EDGEdirector
-order: 12
+order: 13
 description: "Every setting, view, command and key of EDGEdirector in VS Code, the buttons of the game app's window, and where EDGEdirector keeps its files on your PC."
 reviewed: 2026-12-08
 ---

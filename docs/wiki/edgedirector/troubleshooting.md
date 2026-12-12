@@ -2,7 +2,7 @@
 title: Troubleshooting EDGEdirector
 nav_title: Troubleshooting
 section: EDGEdirector
-order: 13
+order: 14
 description: "What to do when EDGEdirector or the game app does not do what you expect: the game is not read, the preview is empty, an animation will not play, Play in Game says the game app is missing, nobody appears in the game."
 reviewed: 2026-12-08
 ---
