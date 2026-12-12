@@ -7389,7 +7389,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "BD",
-      "title": "Browser Deck: a mod manager in the browser at /deck, for players who want nothing to install (asked 2026-12-05; the name, page first and the deck in the browser decided 2026-12-08; BD1 and BD2 built that day; the owner's look 2026-12-09, \"it looks good. Please continue\"; BD3's flag built that day, so a mod's page says before a download whether Browser Deck can install it; the deck with the account, BD4 and BD5 later)",
+      "title": "Browser Deck: a mod manager in the browser at /deck, for players who want nothing to install (asked 2026-12-05; the name, page first and the deck in the browser decided 2026-12-08; BD1 and BD2 built that day; the owner's look 2026-12-09, \"it looks good. Please continue\"; BD3's flag built that day, so a mod's page says before a download whether Browser Deck can install it; BD3's other half, the deck saved with the account, built 2026-12-11 after the owner's \"Yes, go on with the second half\"; BD4 and BD5 later)",
       "status": "built, tests pending"
      },
      {
@@ -7631,13 +7631,13 @@ window.EDGE_STATUS = {
      "note": "Passed by EDGEweb's script on 2026-12-07 at 769e401: all five steps as expected (scratch site, no sign-in). The search lines did not say \"new, its files still being checked\", as the step text guessed: the site ran with EDGEMODS_SHOW_UNCHECKED=1, which counts every release as checked, so that was the note's slip, not a fault. Automated: extensions/edgemods 51, rednode 11"
     },
     {
-     "name": "Browser Deck: pick the game folder, add the test mod, Deploy, turn it off and Deploy, Undo deploy, and a look at the page (BD1, BD2)",
+     "name": "Browser Deck: pick the game folder, add the test mod, Deploy, turn it off and Deploy, Undo deploy, a look at the page, and the deck on a second browser (BD1, BD2, BD3)",
      "waits": "owner",
      "ref": "MD14",
      "steps": "docs/testing.md, test 8",
      "status": "partly run",
      "ranBy": "script",
-     "note": "Built 2026-12-08 at 6d77443. Scripted run that day by the EDGEmods session in headless Chrome, with a stand-in game folder in the browser's private file system (the folder picker needs a person): steps 3 and 5 and step 9's Undo deploy as expected with the real test mod (\"1 mod in, 0 out, 1 KB to download.\", \"Deployed: 2 files written, 0 removed.\", \"Undone: 2 files taken out.\"); a second run that evening added steps 8 and 9 in full (\"0 mods in, 1 out, nothing to download.\", then Off and the mod's folder gone; ticked again, \"nothing to download\"). Steps 1, 2, 6, 7 and 10 (a look) are the owner's (MD14). The owner's look, 2026-12-09, on the Overnight Results page: \"I looked at browser deck and it looks good. Please continue.\" Step 10 passed; the answer does not say whether steps 1, 2, 6 and 7 ran with a real game folder, so they stay open (MD14). Automated: packages/server 171 and packages/checks 37 at 93703e1 (BD3's flag added)"
+     "note": "Built 2026-12-08 at 6d77443. Scripted run that day by the EDGEmods session in headless Chrome, with a stand-in game folder in the browser's private file system (the folder picker needs a person): steps 3 and 5 and step 9's Undo deploy as expected with the real test mod (\"1 mod in, 0 out, 1 KB to download.\", \"Deployed: 2 files written, 0 removed.\", \"Undone: 2 files taken out.\"); a second run that evening added steps 8 and 9 in full (\"0 mods in, 1 out, nothing to download.\", then Off and the mod's folder gone; ticked again, \"nothing to download\"). Steps 1, 2, 6, 7 and 10 (a look) are the owner's (MD14). The owner's look, 2026-12-09, on the Overnight Results page: \"I looked at browser deck and it looks good. Please continue.\" Step 10 passed; the answer does not say whether steps 1, 2, 6 and 7 ran with a real game folder, so they stay open (MD14). Steps 11 and 12 added 2026-12-11 at 13ac181 (the deck saved with the account, on a second browser); a script ran them that day with three headless Chrome profiles and a throwaway account, as expected, the first tab told of the change at its next save; the owner's run is MD14. Automated: packages/server 178 at 13ac181"
     },
     {
      "name": "Editor: open a mod folder in EDGEkit in the browser, edit and save a file, search, reload, Open VSX, and a look (ED1)",
@@ -7734,7 +7734,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD14",
-     "what": "Browser Deck with your own game folder: hand test 8's steps 1, 2, 6 and 7 in Chrome or Edge at http://localhost:8800/deck (pick the folder, the frameworks line, the test mod in the game with CET, and whether a reload keeps the folder or asks to Reconnect). Your look (step 10) is done: \"it looks good\" on 2026-12-09; if you already ran these with your folder, just say so (docs/testing.md, test 8)",
+     "what": "Browser Deck with your own game folder: hand test 8's steps 1, 2, 6 and 7 in Chrome or Edge at http://localhost:8800/deck (pick the folder, the frameworks line, the test mod in the game with CET, and whether a reload keeps the folder or asks to Reconnect), and steps 11 and 12: your deck on a second browser or a Guest window, signed in with the same account (added 2026-12-11). Your look (step 10) is done: \"it looks good\" on 2026-12-09; if you already ran these with your folder, just say so (docs/testing.md, test 8)",
      "since": "2026-12-08"
     },
     {
@@ -7747,7 +7747,7 @@ window.EDGE_STATUS = {
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-11 (BD3's deck saved with the account built at 13ac181; hand test 8 gains steps 11 and 12, MD14 widened), EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",

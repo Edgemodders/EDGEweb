@@ -748,11 +748,11 @@ window.EDGE_PHASES["EDGEmods"] = {
   },
   "BD": {
    "summary": "Browser Deck: a mod manager in the browser, for players who want nothing to install. In Chrome or Edge, pick the game folder once, add mods from EDGEmods, turn them on and press Deploy; the browser puts their files in the game, and Undo deploy takes them out again.",
-   "built": "Asked for by the owner on 2026-12-05; the name, page first and the deck kept in the browser decided on 2026-12-08, and BD1 and BD2 built that day on main at `/deck` (6d77443): the game folder, search and Add, Add to Browser Deck on a mod's page, requirements, on/off and order, Deploy with a manifest and backups, Undo deploy, a zip of the .dll files Chrome will not write, the frameworks seen by their folders, downloads kept in the browser. EDGEdeck's placement rules written again for the browser. Tested against stand-ins, and by script in headless Chrome with the real test mod. The owner looked on 2026-12-09: \"it looks good. Please continue.\" BD3's flag built that day (93703e1): the release check runs the deck's placement rules and records whether Browser Deck can install each download, so a mod's page, the deck, the cards and `mods_info` say it before anything downloads.",
+   "built": "Asked for by the owner on 2026-12-05; the name, page first and the deck kept in the browser decided on 2026-12-08, and BD1 and BD2 built that day on main at `/deck` (6d77443): the game folder, search and Add, Add to Browser Deck on a mod's page, requirements, on/off and order, Deploy with a manifest and backups, Undo deploy, a zip of the .dll files Chrome will not write, the frameworks seen by their folders, downloads kept in the browser. EDGEdeck's placement rules written again for the browser. Tested against stand-ins, and by script in headless Chrome with the real test mod. The owner looked on 2026-12-09: \"it looks good. Please continue.\" BD3's flag built that day (93703e1): the release check runs the deck's placement rules and records whether Browser Deck can install each download, so a mod's page, the deck, the cards and `mods_info` say it before anything downloads. BD3's other half built 2026-12-11 (13ac181), after the owner's \"Yes, go on with the second half\": for a signed-in player the deck (which mods, on or off, the order) is saved with the account and follows them to another browser; a deck built signed out joins it at the bottom; two browsers never overwrite each other unseen. Checked by script with three browser profiles.",
    "left": [
     "Hand test 8's steps 1, 2, 6 and 7, the owner's (MD14): the folder picker and the real game folder need a person; their look (step 10) passed",
-    "BD3's other half: the deck saved with the account",
-    "BD4: the frameworks bundle; BD5: an extension wrapper, only if wanted",
+    "Hand test 8's steps 11 and 12, the owner's (MD14): the deck on a second browser",
+    "BD4: the frameworks bundle (its sources from EDGEdeck's list, which may offer the owner's 2.51 forks); BD5: an extension wrapper, only if wanted",
     "Test cases shared with EDGEdeck, through a request issue once the design is agreed"
    ],
    "refs": [
@@ -768,21 +768,22 @@ window.EDGE_PHASES["EDGEmods"] = {
      "url": "https://edgemodders.github.io/EDGEmods/testing.html#8-browser-deck"
     }
    ],
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "tests": [
     {
-     "name": "Browser Deck: pick the game folder, add the test mod, Deploy, turn it off and Deploy, Undo deploy, and a look at the page (BD1, BD2)",
+     "name": "Browser Deck: pick the game folder, add the test mod, Deploy, turn it off and Deploy, Undo deploy, a look at the page, and the deck on a second browser (BD1, BD2, BD3)",
      "status": "partly run",
      "ranBy": "owner",
      "where": "on this PC, in Chrome or Edge",
      "ref": "MD14",
-     "time": "about 10 minutes, 15 with the game",
+     "time": "about 15 minutes, 20 with the game",
      "cost": "nothing",
-     "what": "A mod goes from EDGEmods into the game folder from the browser, with nothing installed, and comes out again.",
+     "what": "A mod goes from EDGEmods into the game folder from the browser, with nothing installed, and comes out again; the deck follows the account to another browser.",
      "needs": [
       "Chrome or Edge, at `http://localhost:8800` (the folder picker works only on a secure address, and `localhost` counts)",
       "Any account",
-      "The game folder; your real one is fine: Browser Deck only removes files it wrote itself, and says so if EDGEdeck manages the folder too"
+      "The game folder; your real one is fine: Browser Deck only removes files it wrote itself, and says so if EDGEdeck manages the folder too",
+      "For steps 11 and 12, a second browser or Chrome profile (a Guest window will do)"
      ],
      "before": "The website on this PC (EDGEmods docs/testing.md, \"The website on this PC\"), opened as http://localhost:8800.",
      "steps": [
@@ -837,10 +838,22 @@ window.EDGE_PHASES["EDGEmods"] = {
        "n": "10",
        "do": "Look at the page as a whole, then make the window narrow",
        "expect": "**Look:** does Browser Deck read as part of EDGEmods, wide and narrow?"
+      },
+      {
+       "n": "11",
+       "do": "With EDGEmods Test Mod still ticked from step 9 (tick it if not; it need not be deployed), look at **Your deck** under the list",
+       "expect": "\"Saved with your account, last on <today, now>\"",
+       "done": "As expected by script, 2026-12-11, three headless Chrome profiles and a throwaway account"
+      },
+      {
+       "n": "12",
+       "do": "In a second browser or Chrome profile, open http://localhost:8800/deck and sign in with the same account; untick the test mod there, then go back to the first browser's tab",
+       "expect": "EDGEmods Test Mod in the deck, ticked, **Your deck** says saved with your account, and its status is that browser's own (no folder picked: **Not deployed yet**). After unticking, unticked in the first tab too once it is in view (reload if not, and say so)",
+       "done": "As expected by script, 2026-12-11, except that a headless tab is never out of view: the first tab was told \"Your deck was changed in another browser\" at its next save instead"
       }
      ],
-     "report": "The step that went otherwise with a screenshot, step 7's answer, step 10's answer, and anything you would change.",
-     "result": "Partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3, 5, 8 and 9 as expected with the real test mod (steps 8 and 9 in a second run that evening). Automated: 163 server tests at 1b45ab8 (`packages/server/test/deck.test.mjs` for Browser Deck, its placement rules compared with EDGEdeck's).",
+     "report": "The step that went otherwise with a screenshot, step 7's answer, step 10's answer, step 12's answer (did the first tab change by itself?), and anything you would change.",
+     "result": "Partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3, 5, 8 and 9 as expected with the real test mod (steps 8 and 9 in a second run that evening); steps 11 and 12 by script on 2026-12-11 at 13ac181 with three browser profiles. Automated: 178 server tests at 13ac181 (`packages/server/test/deck.test.mjs` for Browser Deck, its placement rules compared with EDGEdeck's).",
      "source": "EDGEmods docs/testing.md, test 8"
     }
    ]
