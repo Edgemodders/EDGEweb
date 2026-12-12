@@ -2824,9 +2824,9 @@ window.EDGE_STATUS = {
     {
      "name": "Lip Sync L2 probe: a made line written as the game's .anims (#51)",
      "waits": "other",
-     "steps": 2,
+     "steps": 3,
      "status": "partly run",
-     "note": "For #51 (the owner's word through the REDnode session, 2026-12-12). Step 1 as expected (this session, 2026-12-12, REDbridge 0.23.0, game 2.51): tools/probes/lipsync-write/make.mjs wrote Judy's EDGEwave take already on disk as lipsyncprobe\\lipsync\\en-us\\judy.anims, clip f_460553C31DCD2A04 (3.92 s, 414 tracks, 1,978 keys), read back with every key at most 0.0013 off. Step 2, P-line in the game, is the REDnode session's run in its own test scene with the owner watching: not run (handed over 2026-12-12)."
+     "note": "For #51 (the owner's word through the REDnode session, 2026-12-12). Step 1 as expected (this session, 2026-12-12, REDbridge 0.23.0, game 2.51): tools/probes/lipsync-write/make.mjs wrote Judy's EDGEwave take already on disk as lipsyncprobe\\lipsync\\en-us\\judy.anims, clip f_460553C31DCD2A04 (3.92 s, 414 tracks, 1,978 keys), read back with every key at most 0.0013 off. Step 2, P-line, passed in the game on the second try (the REDnode session, 2026-12-12): with a stand-in id registered nowhere, the speaker's name only, no subtitle or lips; renamed to a registered line's id (EDGEquest_Q2's 47D34481EC97E33C), voice, subtitle and moving lips. So a made line needs its registration (.wem, voice-over map, subtitle). Step 3 as expected (this session, 2026-12-12): align.mjs timed V's registered take with no service spent, and f_47D34481EC97E33C (3.6 s, 2,171 keys, read back within 0.0008) went to the REDnode session; its look in the game is the REDnode session's run with the owner watching: not run."
     }
    ],
    "ownerSpotTests": [],
