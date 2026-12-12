@@ -802,12 +802,13 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.7",
     "needs": [
-     "0.4.7 is built (a close button on its window, 2026-11-27), not yet checked in the game; then the owner's go (the Nexus account is fixed since 2026-12-10)"
+     "0.4.7 is built and checked in the game (a close button and a resizable window, passed 2026-12-11 on the dev PC with REDnode 0.92.1 on game 2.51); only the owner's go is left"
     ],
-    "state": "gated",
+    "state": "ready",
     "gates": [
      {
-      "what": "0.4.7's close button checked in the game (no test written yet; a short check for REDnode's next in-game session)"
+      "what": "0.4.7's window checked in the game: its close button, and resizing (added 2026-12-11)",
+      "done": "2026-12-11"
      },
      {
       "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
@@ -822,7 +823,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDnode session (Claude), 2026-12-10"
+    "gatesBy": "REDnode session (Claude), 2026-12-11"
    },
    "handTests": [
     {
@@ -903,7 +904,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-21"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)"
+   "checkedBy": "REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)"
   },
   {
    "name": "REDnode",
