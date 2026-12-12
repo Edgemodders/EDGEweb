@@ -4641,8 +4641,7 @@ window.EDGE_STATUS = {
      "Clear coat in the 3D view passed: CC1 and CC2 passed (CC1 the owner's yes on the pictures, 2026-12-09); CC3, the owner's side-by-side with the game once it runs on 2.51, is left (EM13)",
      "Eyes in the 3D view passed: EV1 to EV3 by script; EV4, the owner's look beside the game",
      "Skin in the 3D view passed: SK1 to SK3 by script; SK4, the owner's look beside the game",
-     "Wiki buttons passed: WB1 to WB5 by script",
-     "Hair in the 3D view passed: HV1 to HV3 ran by script; HV4, the owner's look beside the game, is left (EM13)",
+          "Hair in the 3D view passed: HV1 to HV3 ran by script; HV4, the owner's look beside the game, is left (EM13)",
      "Mesh decals in the 3D view passed: DC1 to DC3 ran by script; DC4, the owner's look side by side with the game once it runs on 2.51, is left (EM13)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ],
@@ -4661,16 +4660,16 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "Eyes in the 3D view (M5 step 4, built 2026-12-11): EV1 to EV3 by EDGEweb's script, then EV4, the owner's look beside the game",
-      "refs": []
+      "what": "Eyes in the 3D view (M5 step 4, built 2026-12-11): EV1 to EV3 as expected by script; EV4, the owner's look beside the game, is left",
+      "refs": [
+       "EM13"
+      ]
      },
      {
-      "what": "Skin in the 3D view (M5 step 4, built 2026-12-11): SK1 to SK3 by EDGEweb's script, then SK4, the owner's look beside the game",
-      "refs": []
-     },
-     {
-      "what": "Wiki buttons (#26, built 2026-12-11): WB1 to WB5 by EDGEweb's script",
-      "refs": []
+      "what": "Skin in the 3D view (M5 step 4, built 2026-12-11): SK1 and SK3 as expected by script; SK2 again by script after the senna fix (093232b), then SK4, the owner's look beside the game",
+      "refs": [
+       "EM13"
+      ]
      },
      {
       "what": "Hair in the 3D view (M5 step 4, built 2026-12-10): HV1 to HV3 as expected by EDGEweb's script (2026-12-10); HV4, the owner's look beside the game, is left",
@@ -4736,27 +4735,27 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Eyes in the 3D view",
-     "waits": "script",
+     "waits": "owner",
+     "ref": "EM13",
      "steps": 4,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Added 2026-12-11 (b9514c8; VSIX dist/edgemat-main-b9514c8.vsix, which has skin and the wiki buttons too), M5 step 4, eyes: the iris colored from its gradient, the wet shadow shell a decal instead of a plain cover. EV1 to EV3 in the editor for EDGEweb's script (Takemura's eyes, he_001_ma_a__takemura.mesh); EV4 the owner's look beside the game. The eye view check (3 steps) passed."
+     "status": "partly run",
+     "ranBy": "EDGEweb session, by script, 2026-12-11 night",
+     "note": "Added 2026-12-11 (b9514c8; VSIX dist/edgemat-main-b9514c8.vsix, which has skin and the wiki buttons too), M5 step 4, eyes: the iris colored from its gradient, the wet shadow shell a decal instead of a plain cover. EV1 to EV3 in the editor for EDGEweb's script (Takemura's eyes, he_001_ma_a__takemura.mesh); EV4 the owner's look beside the game. The eye view check (3 steps) passed. EDGEweb's script on b9514c8: EV1 to EV3 as expected (EV1 reworded: the red eyeball is the eye texture's outer part, hidden in the game by the socket; the lashes specks without lids). Left: EV4 (EM13)."
     },
     {
      "name": "Skin in the 3D view",
      "waits": "script",
      "steps": 4,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Added 2026-12-11 (0393600; VSIX dist/edgemat-main-dc0b0d1.vsix has it too), M5 step 4, skin tones: a head's skin-tone looks each in their own tone (TintColor at TintScale through TintColorMask; unverified). SK1 to SK3 in the editor for EDGEweb's script (Takemura's head, h0_001_ma_a__takemura.mesh, looks 01_ca_pale, 06_bl_dark, 03_ca_senna); SK4 the owner's look beside the game. The skin view check (3 steps) passed."
+     "status": "partly run",
+     "ranBy": "EDGEweb session, by script, 2026-12-11 night",
+     "note": "Added 2026-12-11 (0393600; VSIX dist/edgemat-main-dc0b0d1.vsix has it too), M5 step 4, skin tones: a head's skin-tone looks each in their own tone (TintColor at TintScale through TintColorMask; unverified). SK1 to SK3 in the editor for EDGEweb's script (Takemura's head, h0_001_ma_a__takemura.mesh, looks 01_ca_pale, 06_bl_dark, 03_ca_senna); SK4 the owner's look beside the game. The skin view check (3 steps) passed. EDGEweb's script on b9514c8: SK1 and SK3 as expected, SK2 failed (senna paler than pale), fixed 2026-12-12 with a multiply (093232b). Left: SK2 again by script, then SK4 (EM13)."
     },
     {
      "name": "Wiki buttons",
-     "waits": "script",
      "steps": 5,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Added 2026-12-11 (dc0b0d1; VSIX dist/edgemat-main-dc0b0d1.vsix), #26: a book button on each view and editor tab, EDGEmat: Open the Wiki. WB1 to WB5 in the editor for EDGEweb's script. npm run check:wiki passed against the live wiki."
+     "status": "passed",
+     "ranBy": "EDGEweb session, by script, 2026-12-11 night",
+     "note": "Added 2026-12-11 (dc0b0d1; VSIX dist/edgemat-main-dc0b0d1.vsix), #26: a book button on each view and editor tab, EDGEmat: Open the Wiki. WB1 to WB5 in the editor for EDGEweb's script. npm run check:wiki passed against the live wiki. Passed by EDGEweb's script on b9514c8, all 5 steps (WB3's wording fixed since)."
     },
     {
      "name": "Hair in the 3D view",
@@ -5002,7 +5001,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EM13",
-     "what": "Answer three looks side by side with the game, once it runs on 2.51: hair's HV4 (Takemura's hair, hh_085_ma__takemura.mesh, in REDcode's 3D view beside the game: do its color and its darker or lighter ends read as in the game?), the clear coat's CC3 (the Quadra Turbo-R V-Tech in its stock paint beside the same body in REDcode's 3D view: does the lacquer read like the game's?) and the decals' DC4 (the dumpster: do the decals sit on the metal as in the game?), by REDcode's steps GS1 to GS7, \"Side by side with the game (CC3, DC4)\" in REDcode's docs/testing.md. Two of 0.4.0's tests wait only on these. CC1 answered yes on the pictures, 2026-12-09",
+     "what": "Answer five looks side by side with the game, now that it runs on 2.51: skin's SK4 (a dark skin tone in the game beside REDcode's view: how dark, how warm; does the skin look waxy?), eyes' EV4 (does the iris color read the same?), hair's HV4 (Takemura's hair, hh_085_ma__takemura.mesh, in REDcode's 3D view beside the game: do its color and its darker or lighter ends read as in the game?), the clear coat's CC3 (the Quadra Turbo-R V-Tech in its stock paint beside the same body in REDcode's 3D view: does the lacquer read like the game's?) and the decals' DC4 (the dumpster: do the decals sit on the metal as in the game?), by REDcode's steps GS1 to GS7, \"Side by side with the game (CC3, DC4)\" in REDcode's docs/testing.md. Two of 0.4.0's tests wait only on these. CC1 answered yes on the pictures, 2026-12-09",
      "since": "2026-12-09"
     },
     {
@@ -5071,7 +5070,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
