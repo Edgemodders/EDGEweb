@@ -7134,7 +7134,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB6) The owner's, in the game; all 19 steps left; held until the frameworks support game 2.51 and REDnode moves (see waitingOn); it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02"
+     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; unverified on 2.51: the fight events for step 12 and REDbridge for steps 17 to 19); it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -7227,8 +7227,9 @@ window.EDGE_STATUS = {
     },
     {
      "who": "Frameworks",
-     "what": "Game 2.51 (on the owner's PC since about 2026-12-08): RED4ext, redscript and Codeware must support it and REDnode move before any in-game test, so the C3 test (MB6), and C4 after it, wait",
-     "ref": "https://github.com/wopss/RED4ext"
+     "what": "Game 2.51 (on the owner's PC since about 2026-12-08): RED4ext, redscript and Codeware must support it and REDnode move before any in-game test, so the C3 test (MB6), and C4 after it, wait. Over on 2026-12-11: the game runs on 2.51 with the owner's framework builds and REDnode 0.92.0 (EDGEweb). EDGEmobile has no native game code, so nothing to rebuild",
+     "ref": "https://github.com/wopss/RED4ext",
+     "done": "2026-12-11"
     }
    ],
    "ownerActions": [
@@ -7254,7 +7255,7 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "checkedBy": "EDGEmobile session, 2026-12-10 (game 2.51 holds the C3 test; #67's R67-1 passed and the screen face measured)"
+   "checkedBy": "EDGEmobile session, 2026-12-11 (game 2.51's hold over: the C3 test can go on)"
   },
   {
    "name": "EDGEmods",
