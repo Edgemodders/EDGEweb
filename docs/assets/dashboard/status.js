@@ -3367,10 +3367,20 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Nothing gathered since 0.36.0 (released 2026-12-11). Hand tests carry on after it: ED8 (test 50), ED9 (45 to 47, 49, 51, 52) and ED10 (36, 37, 40 to 44, and 55 from 0.36.0)"
+     "The wiki button (#19, filed by REDcode on the owner's ask): built on main 2026-12-11, hand test 56 waits for the owner (ED11). Other hand tests carry on: ED8 (test 50), ED9 (45 to 47, 49, 51, 52) and ED10 (36, 37, 40 to 44, 55)"
     ],
-    "state": "nothing gathered",
-    "gates": [],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "Hand test 56, the wiki button (#19), in an F5 window from main",
+      "refs": [
+       "ED11"
+      ],
+      "go": false,
+      "after": false,
+      "done": null
+     }
+    ],
     "gatesBy": "EDGEdeck session, 2026-12-11"
    },
    "handTests": [
@@ -3599,6 +3609,15 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "ED10",
      "note": "Released in 0.36.0 (2026-12-11). Checked by EDGEdeck's session in Chrome against the page rendered with made-up mods; the owner's F5 run of 12-11 had it in the build, their words were about the Needs table only. Has a Look: step. The owner's (ED10)"
+    },
+    {
+     "name": "56 The wiki button (#19)",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "waits": "owner",
+     "ref": "ED11",
+     "note": "Built on main 2026-12-11 (df68dd3), not released. Checked by EDGEdeck's session: the tab mapping in a real VS Code and every page and heading on the live wiki (npm run check:wiki, 15 of 15); the full UI test stopped at its deploy step while the game ran. Has a Look: step. The owner's (ED11)"
     }
    ],
    "ownerSpotTests": [],
@@ -3648,13 +3667,18 @@ window.EDGE_STATUS = {
      "ref": "ED10",
      "what": "Run the released hand tests 36, 37 and 40 to 44 (0.33.0 to 0.34.4, docs/testing.md), one sitting: 36 and 40 to 44 ran by script as expected (43 with a made-up zip: the real HUD Painter is left); 37 (an edgemods:// link from the browser, then stop and handle links) has never run. They hold up no release or phase; your run is what marks them passed; and test 55 (0.36.0: the open project's mark and the add line on the EDGEdeck page, with a Look: step)",
      "since": "2026-12-05"
+    },
+    {
+     "ref": "ED11",
+     "what": "Run hand test 56 (docs/testing.md): the book button on the Mods view and on EDGEdeck's tabs opens the wiki page for that part, as REDcode's does, in an F5 window from main. Then say when to release it",
+     "since": "2026-12-11"
     }
    ],
    "risks": [
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "FOMOD updates with saved choices (tests 34 and 35) are left to the field: no FOMOD mod could be made to update on demand"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-11 (0.36.0 released on the owner's go, run 48896715605: built frameworks meet requirements, the Needs table's Version and From columns, the open project on the page; test 54 passed by the owner, 55 added under ED10), EDGEdeck session, 2026-12-10 (nightly: the notes of 45 to 49 say released in 0.35.0; nothing left for a script), EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing; each unpassed test's waits and ref set (EDGEweb's rule of 2026-12-05); night of 2026-12-05: test 52's (Game Folder) script run recorded (4912f35); 2026-12-10: sort by a column heading and the resize line (3468fc9), test 53 passed by the owner; 0.35.0 released the same day on the owner's go (run 48680649012: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded); its gates cleared, wiki and site brought to 0.35.0"
+   "checkedBy": "EDGEdeck session, 2026-12-11 (nightly: the wiki button, #19, built on main, df68dd3; hand test 56 added under ED11; next release gated on it), EDGEdeck session, 2026-12-11 (0.36.0 released on the owner's go, run 48896715605: built frameworks meet requirements, the Needs table's Version and From columns, the open project on the page; test 54 passed by the owner, 55 added under ED10), EDGEdeck session, 2026-12-10 (nightly: the notes of 45 to 49 say released in 0.35.0; nothing left for a script), EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing; each unpassed test's waits and ref set (EDGEweb's rule of 2026-12-05); night of 2026-12-05: test 52's (Game Folder) script run recorded (4912f35); 2026-12-10: sort by a column heading and the resize line (3468fc9), test 53 passed by the owner; 0.35.0 released the same day on the owner's go (run 48680649012: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded); its gates cleared, wiki and site brought to 0.35.0"
   },
   {
    "name": "EDGEbuilder",
