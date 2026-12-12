@@ -6452,11 +6452,10 @@ window.EDGE_STATUS = {
     {
      "name": "FMa a weathered look into the project (Add to Project through EDGEmat's layerPart), in VS Code",
      "steps": 5,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key",
-     "waits": "owner",
-     "ref": "EF9",
-     "note": "Built 2026-12-07. Part A offline passed (look-add-check.mjs, 28 checks since 2026-12-09, with Add to Library). Part B by EDGEweb's script: 2026-12-07 on 0e20365, steps 1, 2 and 4 as expected; 2026-12-08 on eb931a1, steps 1, 2, 4 again and step 5 (Add to Library, then the Library's Add to Project) as expected. Step 3's Look pictures wait for the owner's answer (EF9). Two findings from the 2026-12-08 run fixed 2026-12-09 in c48e36b (the Library's Add to Project names the look; a part left as it is leaves no mask behind), checked offline. testing.md \"FMa: a weathered look into the project\""
+     "waits": "nothing",
+     "note": "Passed 2026-12-12: step 3's Look answered \"Yes\" by the owner on the Overnight Results page. Built 2026-12-07. Part A offline passed (look-add-check.mjs, 28 checks since 2026-12-09, with Add to Library). Part B by EDGEweb's script: 2026-12-07 on 0e20365, steps 1, 2 and 4 as expected; 2026-12-08 on eb931a1, steps 1, 2, 4 again and step 5 (Add to Library, then the Library's Add to Project) as expected. Part C, the game, is EF8. Two findings from the 2026-12-08 run fixed 2026-12-09 in c48e36b (the Library's Add to Project names the look; a part left as it is leaves no mask behind), checked offline. testing.md \"FMa: a weathered look into the project\""
     },
     {
      "name": "FMc Weathering recipes (Weather a Part from a recipe, Save Weathering as a Recipe, recipes in the Library view)",
@@ -6682,7 +6681,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF9",
-     "what": "Three yes-or-no answers on EDGEweb's Overnight Results page, each typed in the box under its pictures: in \"12-06 looks to judge\", EDGEfab's \"Weathering, step 2\" (rust on the vending machine's edges, corners and vent grilles, grime in its hollows, flat panels mostly clean?) and \"Weathering, step 4\" (dust only on faces that look up?); in \"12-07 looks to judge\", EDGEfab's \"A weathered look into the project, step 3\" (the body painted metal with rust on its edges and grime in its hollows, the other parts as in the default look?). Answered 2026-12-11: FMd's air conditioner, steps 5 and 7, yes; the logo, nothing more to answer",
+     "what": "Two yes-or-no answers on EDGEweb's Overnight Results page, in \"12-06 looks to judge\", each typed in the box under its pictures and saved with Save reply: EDGEfab's \"Weathering, step 2\" (rust on the vending machine's edges, corners and vent grilles, grime in its hollows, flat panels mostly clean?) and \"Weathering, step 4\" (dust only on faces that look up?). Answered: 2026-12-12 \"A weathered look into the project, step 3\" yes; 2026-12-11 FMd's air conditioner, steps 5 and 7, yes; the logo, nothing more to answer",
      "since": "2026-12-08"
     },
     {
