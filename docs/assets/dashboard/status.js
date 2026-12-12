@@ -7932,7 +7932,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-11",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-11 (EDGEweb's script runs of 2026-12-10 recorded: the starter's steps 1 to 6 as expected, its look left to the owner under MP3; the three choices' test, 8 steps as expected; New Map's doubled file ending fixed at 65e4876; before that, 2026-12-10: the three choices built at cb8cbf8, an MCP server for assistants, travel waits for a spawned ground, Open the Hong Kong Starter, the Nexus page, mod 41085)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-11 (the starter test passed: the owner's look, Yes; the framework's and the baked Hong Kong map's scripts compile against game 2.51, 0 errors with redscript-cli and scc.exe; no native code, nothing to rebuild; before that: EDGEweb's script runs of 2026-12-10 recorded, the three choices built at cb8cbf8)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8020,11 +8020,10 @@ window.EDGE_STATUS = {
     {
      "name": "The Hong Kong starter (0.2.0, on main)",
      "steps": 7,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only, no game. Script run by EDGEweb's session on the night of 2026-12-10 (EDGEmap fa91b3d, the built starter zip read in place): steps 1 to 6 as expected (the offer once, the folder made with 20 files, the map open with 8 models, 3 markers, 5 districts and 3 gangs, a second run finding the map, 'not out yet' with the setting cleared); the new step 2 (no untitled map) as expected at cb8cbf8. A script run, not the owner's. Left: step 7, the owner's look (does the starter's map look like the Hong Kong map of the test project?), in the sitting of the editor's tests (MP3); a picture is on EDGEweb's results page",
-     "waits": "owner",
-     "ref": "MP3"
+     "note": "docs/testing.md. Editor only, no game. Steps 1 to 6 as expected by EDGEweb's script on the night of 2026-12-10 (EDGEmap fa91b3d; the new step 2 at cb8cbf8); step 7, the look, answered by the owner on 2026-12-11 on EDGEweb's results page: \"Yes\". The fetch from a real release waits for the Hong Kong mod's first release",
+     "waits": "nothing"
     },
     {
      "name": "Add to Project in the editor (E3, 0.2.0)",
