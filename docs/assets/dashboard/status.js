@@ -7000,9 +7000,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Lines, in the editor",
-     "steps": 15,
-     "status": "not run",
-     "note": "New in 0.0.54 (2026-12-12), LN1 of the lines plan: a line lane under an actor's track, a voice of the game chosen for it, and the game's own lines picked onto it; the lane goes, moves and is copied with its actor; a line is not trimmed or split; a line too soon after the one before says so. Needs the game's files and REDbridge. Step 15 is a Look. Asked of EDGEweb's script",
+     "steps": 17,
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "LN1 of the lines plan (0.0.54, 2026-12-12): a line lane under an actor's track, a voice of the game chosen for it, and the game's own lines picked onto it. Round 1 by script (EDGEweb, 0.0.54): steps 1 to 14 as expected; step 15 is a Look on the owner's page, not answered. One fault found (a Japanese line showed the game's markup as its words), fixed in 0.0.55 with the words of a line shown in the preview: steps 16 and 17, not run yet",
      "waits": "script"
     },
     {
