@@ -4555,6 +4555,8 @@ window.EDGE_STATUS = {
      "The owner's go (the Nexus account fixed 2026-12-10)",
      "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
      "Clear coat in the 3D view passed: CC1 and CC2 passed (CC1 the owner's yes on the pictures, 2026-12-09); CC3, the owner's side-by-side with the game once it runs on 2.51, is left (EM13)",
+     "Skin in the 3D view passed: SK1 to SK3 by script; SK4, the owner's look beside the game",
+     "Wiki buttons passed: WB1 to WB5 by script",
      "Hair in the 3D view passed: HV1 to HV3 ran by script; HV4, the owner's look beside the game, is left (EM13)",
      "Mesh decals in the 3D view passed: DC1 to DC3 ran by script; DC4, the owner's look side by side with the game once it runs on 2.51, is left (EM13)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
@@ -4572,6 +4574,14 @@ window.EDGE_STATUS = {
       "refs": [
        "EM13"
       ]
+     },
+     {
+      "what": "Skin in the 3D view (M5 step 4, built 2026-12-11): SK1 to SK3 by EDGEweb's script, then SK4, the owner's look beside the game",
+      "refs": []
+     },
+     {
+      "what": "Wiki buttons (#26, built 2026-12-11): WB1 to WB5 by EDGEweb's script",
+      "refs": []
      },
      {
       "what": "Hair in the 3D view (M5 step 4, built 2026-12-10): HV1 to HV3 as expected by EDGEweb's script (2026-12-10); HV4, the owner's look beside the game, is left",
@@ -4634,6 +4644,22 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "EDGEweb session, by script, 2026-12-08 night",
      "note": "REDcode's CC1 to CC3 with EDGEmat's build, on the Quadra Turbo-R's body. CC1 (55c0714): the coat sent and drawn on the paint only; CC2 as reworded (the parked proxy in ep1\\exterior_-54_6_0_0, #362) passed on c727342 (REDcode 8409a4f): its own paint, no glow, no coat. CC1: the owner's yes on the pictures, 2026-12-09 (a look in the editor kept for later, EM14, not a gate). Left: CC3, the owner's side-by-side with the game once it runs on 2.51 (EM13; REDcode's GS1 to GS7, its docs/testing.md, ae75722). Coat check (6 steps) passed."
+    },
+    {
+     "name": "Skin in the 3D view",
+     "waits": "script",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Added 2026-12-11 (0393600; VSIX dist/edgemat-main-dc0b0d1.vsix has it too), M5 step 4, skin tones: a head's skin-tone looks each in their own tone (TintColor at TintScale through TintColorMask; unverified). SK1 to SK3 in the editor for EDGEweb's script (Takemura's head, h0_001_ma_a__takemura.mesh, looks 01_ca_pale, 06_bl_dark, 03_ca_senna); SK4 the owner's look beside the game. The skin view check (3 steps) passed."
+    },
+    {
+     "name": "Wiki buttons",
+     "waits": "script",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Added 2026-12-11 (dc0b0d1; VSIX dist/edgemat-main-dc0b0d1.vsix), #26: a book button on each view and editor tab, EDGEmat: Open the Wiki. WB1 to WB5 in the editor for EDGEweb's script. npm run check:wiki passed against the live wiki."
     },
     {
      "name": "Hair in the 3D view",
@@ -4948,7 +4974,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
