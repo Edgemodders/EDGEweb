@@ -5106,7 +5106,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 15,
+   "ownerSeq": 16,
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
    "stage": "released",
@@ -5243,6 +5243,12 @@ window.EDGE_STATUS = {
       "done": "2026-12-08"
      },
      {
+      "what": "Speaking scenes for other tools (#12, built 2026-12-12): in-game test 13 passed with REDnode's session, or they are left out of 0.2.0 (the owner, 2026-12-12: ship them in 0.2.0 if tested)",
+      "refs": [
+       "EQ16"
+      ]
+     },
+     {
       "what": "The owner asks for the release run when all of the above are met",
       "refs": [
        "EQ3"
@@ -5250,7 +5256,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "EDGEquest session, 2026-12-08 (from docs/design.md's order, if agreed, and 0.1.0's rule that every test passes first; 0.2.0 is the design's name for it)"
+    "gatesBy": "EDGEquest session, 2026-12-12 (from docs/design.md's order, if agreed, and 0.1.0's rule that every test passes first; 0.2.0 is the design's name for it; #12's gate added on the owner's word of 2026-12-12)"
    },
    "handTests": [
     {
@@ -5327,6 +5333,15 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "script",
      "note": "Built 2026-12-07 (4afaf80; the EDGE Project view convention, EDGEweb for the owner). Run by script 2026-12-07 at 3f2d936: 6 of 7 steps as expected; step 5 differed (a deleted made file stayed until Refresh), fixed 2026-12-08 (dfec203: the made files are watched; one Refresh in the palette). Step 5 rerun by script 2026-12-08 at 56acceb: as expected (8 to 7 in 0.7 s, no Refresh). All seven steps passed. npm run unit 34 of 34"
+    },
+    {
+     "name": "In-game test 13: a speaking scene written for another tool (#12)",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-12-12 (150d135; EDGEquest #12, the owner's go the same day): writeSpeakingFiles / quest_write_scene. Run in the game by REDnode's session with the owner, through REDnode 0.92.3's scenes.play: Angie found by her tag says a game line with voice, subtitle and lips, the scene ends and gives her back to her workspot, plays again, and V's registered made line plays on her. npm run unit 61 of 61, smoke 40 of 40",
+     "waits": "owner",
+     "ref": "EQ16"
     }
    ],
    "ownerSpotTests": [
@@ -5392,6 +5407,11 @@ window.EDGE_STATUS = {
      "who": "EDGEdeck",
      "what": "A project folder added as a plain folder deployed its tests/ build and the story file into r6/tweaks; a REDmod mod's .xl was not read (REDmod: No mods found). Not blocking: the test quest plays with its archive and .xl also in archive/pc/mod",
      "ref": "EDGEdeck #18"
+    },
+    {
+     "who": "REDnode",
+     "what": "Run in-game test 13 with the owner: speaking scenes written by EDGEquest (#12), spawned people and scenes.play are REDnode's",
+     "ref": "EDGEquest #12"
     }
    ],
    "ownerActions": [
@@ -5468,12 +5488,17 @@ window.EDGE_STATUS = {
      "ref": "EQ15",
      "what": "Agree the plans for phone calls and Copy Scene in EDGEquest's session (docs/design.md, Phone calls and Copy Scene) and answer their three questions: a rejected or muted call (ring again, or go to another beat), how much Copy Scene's first build cleans, and the order (phone calls, Copy Scene, tests 11 and 12, then 0.2.0)",
      "since": "2026-12-06"
+    },
+    {
+     "ref": "EQ16",
+     "what": "Run in-game test 13 with REDnode's session (docs/testing.md): Angie, spawned with her tag in a workspot, says a game line through a scene EDGEquest wrote, with voice, subtitle and lips; the scene ends and she is back in her workspot; it plays again; V's registered made line plays on her",
+     "since": "2026-12-12"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-08 (release gates for 0.2.0 set; EQ15, agree the phone call and Copy Scene plans, added)"
+   "checkedBy": "EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
