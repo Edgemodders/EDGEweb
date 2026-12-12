@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: REDnode
 order: 12
 description: "Fixes for common REDnode problems: no launcher tab, missing windows, crashed mods, the Console, archive swaps, Claude Code not connecting, the logs, and the UI Tools pack's UI Workbench."
-reviewed: 2026-11-30
+reviewed: 2026-12-11
 ---
 
 # Troubleshooting <span class="y">REDnode</span>
@@ -13,7 +13,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 
 | Where you are stuck | |
 |---|---|
-| [Starting up](#starting-up) | No REDNODE tab, GAME OFF, the game won't start, Vortex's "Invalid package", Linux under Proton |
+| [Starting up](#starting-up) | **"Script validation has failed" after a game update**, no REDNODE tab, GAME OFF, the game won't start, Vortex's "Invalid package", Linux under Proton |
 | [Windows and the overlay](#windows-and-the-overlay) | A window is missing, flicker, the cursor, the pause menu, app keys, slow game, F9 |
 | [Packages and mods](#packages-and-mods) | Not in the launcher, CRASHED, NEEDS, a feature does nothing, a call that is not allowed |
 | [The Console](#the-console) | Errors, and commands that do nothing |
@@ -25,6 +25,20 @@ Find the part where you are stuck, then what you see in the left column. If it i
 | [Building from source](#building-from-source) | For developers working on REDnode itself |
 
 ## Starting up
+
+### After a game update: "Script validation has failed"
+
+> **Important: the game closes at start after a game update, with RED4ext's "Script validation has failed for an unknown reason".**
+>
+> Seen when Steam updated a modded game from 2.5 to 2.51. RED4ext's newest log in `red4ext\logs` said `Script validation error: Missing native class 'RenderScriptInterface'`. No mod caused it. With mods installed, the game builds their scripts over its own copy of the base scripts in `r6\cache\modded`, and the update left the old version's copies there.
+>
+> To fix it, with the game closed, in the game folder:
+>
+> 1. Move `final.redscripts`, `tweakdb.bin` and `tweakdb_ep1.bin` out of `r6\cache\modded` into a backup folder.
+> 2. Copy the same three files from `r6\cache` into `r6\cache\modded`.
+> 3. Start the game.
+>
+> Steam's **Verify integrity of game files** may not fix it, since Steam doesn't manage that folder. So far this has been seen on one PC (2026-12-11).
 
 ### No REDNODE tab
 

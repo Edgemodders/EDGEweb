@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: REDnode
 order: 1
 description: "Install REDnode into Cyberpunk 2077 from its release zip, check it works, try a first widget, and update or remove it."
-reviewed: 2026-12-08
+reviewed: 2026-12-11
 ---
 
 # Install and set up <span class="y">REDnode</span>
@@ -175,6 +175,8 @@ Updating replaces REDnode's own files and the samples. Your other packages, REDa
 **If you extract by hand and come from 0.59.1 or earlier:** you can delete the old file `red4ext\plugins\REDnode\host\resources\app.asar`. Newer versions don't use it.
 
 Before you update the game itself, check that REDnode supports the new game version. Today that is 2.5.
+
+> **Important after any game update:** if the game then closes at start with RED4ext's "Script validation has failed", the update probably left the old version's script and TweakDB copies in `r6\cache\modded`. [After a game update: "Script validation has failed"](troubleshooting.html#after-a-game-update-script-validation-has-failed) has the three-file fix.
 
 ## Removing REDnode
 
