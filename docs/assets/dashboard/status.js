@@ -8233,7 +8233,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmap",
    "code": "MP",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
@@ -8243,7 +8243,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-12",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-12 (the owner's gate for the first release: script passes count, The baked map in the game dropped, MP4 closed; left for the owner: MP3 and, after the Hong Kong mod's GitHub release, EDGEmap from a local build with the real starter; the Release workflow publishes the MCP server to npm, 5bbd9a5; 2026-12-11: the starter test passed, scripts compile against game 2.51)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the owner's runs: the two editor tests passed, MP3 done; the Hong Kong mod's 14 steps in the game passed but step 12, fixed in the framework's script at c581222 with a 4-step retest, MP6; two editor fixes with a 5-step recheck for the script)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8329,6 +8329,23 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "The map's message gives the map its cursor back (the framework's script, on main)",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "HongKong docs/testing.md, Retest. In the game. The Hong Kong mod's first run in the game (the owner, 2026-12-13, game 2.51) passed every one of its 14 steps but step 12: after the \"not in the world yet\" message closed, the map had no cursor and would not move until another screen was opened and closed. Fixed in the framework's script (c581222: the map takes its cursor back when the message closes, and leaves presses alone while it shows); compiles against 2.51 with redscript-cli and the game's compiler; not run in the game. The Hong Kong mod is built again with it, not deployed yet",
+     "waits": "owner",
+     "ref": "MP6"
+    },
+    {
+     "name": "Add-a-gang by Enter, and a map moved into its project (0.2.0, on main)",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md, under the map editor's test: Recheck of the two fixes. Editor only, no game, no Look step. The two things the owner saw on 2026-12-12, fixed at c581222: a district's add-a-gang box takes a typed new name with Enter; Add to Project asks, for a map kept outside the project, whether to move the map's file into it (unit tests for the move, 54 passing)",
+     "waits": "script"
+    },
+    {
      "name": "The Hong Kong starter (0.2.0, on main)",
      "steps": 7,
      "status": "passed",
@@ -8339,11 +8356,10 @@ window.EDGE_STATUS = {
     {
      "name": "Add to Project in the editor (E3, 0.2.0)",
      "steps": 9,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/testing.md. F5, open Projects\\HongKongEDGEmap, give icons, press Add to Project, look at what it wrote. The same bake was run from a command line on that map (9 meshes, 935,390 triangles, 49 s; mesh boxes match the Hong Kong meshes proven in game; scripts compile with redscript-cli and the game's compiler). Run by script on the night of 2026-12-04 by EDGEweb's session, in VS Code on a scratch project: all 9 steps as expected, 44 s, the icon sheet drawn right. Left for the owner (MP3): the 9 steps by hand, in the same sitting as the editor's test, no game needed",
-     "waits": "owner",
-     "ref": "MP3"
+     "note": "docs/testing.md. Run by the owner on 2026-12-12, on their own new map and the project Documents\\EDGEmap_Tests, not on the Hong Kong test project: the bake wrote its files (nine mesh files, the map entity, the map screen, the icons, the scripts). Two notes: Place in the world read 0, 0, 0, as built for a new map (the step's -12000, 0, 30 is the Hong Kong test map's); and a second Add to Project writes every file again over the first set (one set in the folder; writing only what changed is not built, and what the owner meant by \"copies\" is open). Also run by script on the night of 2026-12-04 by EDGEweb's session: all 9 steps as expected",
+     "waits": "nothing"
     },
     {
      "name": "The baked map in the game (E3, 0.2.0)",
@@ -8356,11 +8372,10 @@ window.EDGE_STATUS = {
     {
      "name": "The map editor, markers, districts and gangs (E1 and E2, 0.1.0)",
      "steps": 17,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "docs/testing.md. F5 in the EDGEmap repo, then the EDGEmap icon: the editor, loading the Hong Kong GLB files, markers, the filter, districts, gangs, save and reopen. The page alone was looked at outside VS Code with the Hong Kong models; run by script on the night of 2026-12-04 by EDGEweb's session, inside VS Code with real mouse events: all 17 steps as expected. Left for the owner (MP3): the 17 steps by hand, no game needed; above all step 3, whether the look is close enough to the game's map, which a script cannot judge, and picking several files at once in the Load model dialog",
-     "waits": "owner",
-     "ref": "MP3"
+     "note": "docs/testing.md. Run by the owner on 2026-12-12 (a local build of main, a new map kept in Documents, the eight Hong Kong models): all 17 steps as written. Two things seen and fixed on 2026-12-13 (c581222), with a recheck of their own below: add-a-gang from a district's button could not be finished with Enter, and a map kept outside the project it was added to was not in the project afterwards. Also run by script on the night of 2026-12-04 by EDGEweb's session: all 17 steps as expected",
+     "waits": "nothing"
     },
     {
      "name": "The Project view (0.2.0, on main)",
@@ -8416,7 +8431,8 @@ window.EDGE_STATUS = {
     {
      "ref": "MP3",
      "what": "Run EDGEmap's two editor tests in one sitting, in VS Code, no game needed: The map editor, markers, districts and gangs (17 steps) and Add to Project in the editor (9 steps). Both ran by script as expected; yours is the run by hand, and step 3 of the first: is the look close enough to the game's map? (EDGEmap docs/testing.md)",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-13"
     },
     {
      "ref": "MP4",
@@ -8429,6 +8445,11 @@ window.EDGE_STATUS = {
      "what": "Moved to REDnode's RN20, where the test is listed: the look at the second road build (hong-kong-roads-5), REDnode's test Maps: road fill F1",
      "since": "2026-12-05",
      "done": "2026-12-05"
+    },
+    {
+     "ref": "MP6",
+     "what": "Say yes to deploying the rebuilt Hong Kong mod through EDGEdeck (the game closed), then run the 4-step retest in the game: with Hong Kong switched off, click the pier's fast travel pin, close the message, and see that the map's cursor is there and the map moves (HongKong docs/testing.md, Retest)",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
