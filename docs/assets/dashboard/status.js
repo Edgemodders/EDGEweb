@@ -8233,7 +8233,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmap",
    "code": "MP",
-   "ownerSeq": 7,
+   "ownerSeq": 9,
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
@@ -8243,7 +8243,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-12",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the message retest passed in the game, MP6 done; the Hong Kong mod built again with the road tests' streets and eight more fast travel points, a 7-step test for the owner, MP7; earlier the same day: the two editor tests passed, MP3 done, two editor fixes with a 5-step recheck for the script)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the Hong Kong mod's streets test passed, MP7 done; both first releases prepared: Hong Kong 0.0.1 ready but for the owner's go, MP8, and the page's permissions, MP9; EDGEmap's Nexus text written, its release still waits for the 5-step recheck by script and the local-build test after Hong Kong's GitHub release)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8331,11 +8331,10 @@ window.EDGE_STATUS = {
     {
      "name": "The Hong Kong mod: streets and more fast travel points (HongKong 0.0.1, built 2026-12-13)",
      "steps": 7,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "HongKong docs/testing.md. In the game, with two Look steps. Asked for by the owner after the retest: the road tests' streets round the Star Ferry Pier are packed into the mod (54 runs, 5.9 km, with collision; a world sector ArchiveXL adds, so the mod needs ArchiveXL now), and the map has eight more fast travel markers, four on those streets and one in each other district. Built (HongKong 1bfbbc1) and in the dev PC's game since 2026-12-13 at the owner's yes (EDGEdeck mod hong-kong-0-0-1-player-mod-test-3). The foggy weather the owner saw is REDnode's weather calls being off on game 2.51, not the mod's",
-     "waits": "owner",
-     "ref": "MP7"
+     "note": "HongKong docs/testing.md. In the game. Passed: the owner, 2026-12-13, game 2.51, all 7 steps as written (EDGEdeck mod hong-kong-0-0-1-player-mod-test-3): the road tests' streets round the Star Ferry Pier packed into the mod (a world sector ArchiveXL adds, so the mod needs ArchiveXL), and nine fast travel points, four on those streets and one in each other district. The foggy weather seen earlier is REDnode's weather calls being off on game 2.51, not the mod's",
+     "waits": "nothing"
     },
     {
      "name": "The map's message gives the map its cursor back (the framework's script, on main)",
@@ -8463,6 +8462,17 @@ window.EDGE_STATUS = {
     {
      "ref": "MP7",
      "what": "Run the Hong Kong mod's 7-step test in the game (the new build is deployed since 2026-12-13, at your yes): the nine fast travel points, V standing on the streets round the pier, and a landing in each other district (HongKong docs/testing.md, Streets and more fast travel points)",
+     "since": "2026-12-13",
+     "done": "2026-12-13"
+    },
+    {
+     "ref": "MP8",
+     "what": "Say go for the Hong Kong mod's first release (0.0.1: GitHub with both zips, and its Nexus page 41086). It is prepared and every test passed. To weigh first: it is tested on game 2.51 only, and players have no REDnode for 2.51 yet (REDnode's last release, 0.84.0, is for 2.5) and no RED4ext release for 2.51",
+     "since": "2026-12-13"
+    },
+    {
+     "ref": "MP9",
+     "what": "On the Hong Kong mod's Nexus page (41086), set the permissions by hand, since Nexus's API cannot: the map's models are under the Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/), credit \"© OpenStreetMap contributors\" (https://www.openstreetmap.org/copyright), share-alike; the rest of the mod is MIT",
      "since": "2026-12-13"
     }
    ],
