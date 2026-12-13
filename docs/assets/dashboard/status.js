@@ -7038,17 +7038,19 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Lines, in the game app",
-     "steps": 8,
-     "status": "not run",
-     "note": "LN4 of the lines plan (0.0.58 with the game app 0.11.0, 2026-12-13): against the stand-in for the game and REDnode's channel, with EDGEquest's writer in VS Code: the swap before the spawn, the speaker's tag, each line started at its time, Stop waiting for a line to end, the lines left out with a reason when a part is missing. Asked of EDGEweb's script. In the game it is the owner's Test K",
+     "steps": 10,
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "LN4 of the lines plan (0.0.58 with the game app 0.11.0, 2026-12-13), against the stand-in for the game and REDnode's channel, with EDGEquest's writer in VS Code. Round 1 by script (EDGEweb): steps 1 to 8 as expected (the swap before the spawn, the speaker's tag, each line started a second before its time, Stop waiting for a line to end, the lines left out when a part is missing), with one fault: the play's notes were shown nowhere. Fixed in 0.0.59 with the game app 0.11.1: steps 9 and 10, not run yet. In the game it is the owner's Test K",
      "waits": "script"
     },
     {
      "name": "Lines, the scenes",
      "steps": 10,
-     "status": "not run",
-     "note": "LN3 of the lines plan (0.0.56, 2026-12-12; step 10 is 0.0.57's: every slot and the phase in each archive): at a save each line is written as a small game scene by EDGEquest's writer and packed into a lines folder beside the scene's file. Needs the game's files, REDbridge and EDGEquest's main (e2242a3 or later) in the same VS Code. The request was accepted by EDGEquest's real writer in a script. Asked of EDGEweb's script",
-     "waits": "script"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "LN3 of the lines plan (0.0.56, 2026-12-12; step 10 is 0.0.57's: every slot and the phase in each archive): at a save each line is written as a small game scene by EDGEquest's writer and packed into a lines folder beside the scene's file. By script (EDGEweb, 2026-12-12 and 13): 10 of 10 as expected. Found in it, EDGEquest's: with REDcode in the window its writer warns on every write that the line has no subtitle entry (a bridge with no locLines); the scenes are written all the same",
+     "waits": "nothing"
     },
     {
      "name": "Copy and paste across scenes",
