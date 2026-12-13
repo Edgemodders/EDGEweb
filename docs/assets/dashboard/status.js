@@ -1309,22 +1309,22 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "N2a: entities and the type filter (#24, REDnode 0.93.0, World nodes test 0.2.0)",
+     "name": "N2a: entities and the type filter (#24, REDnode 0.93.2, World nodes test 0.2.0)",
      "steps": 10,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "waits": "owner",
      "ref": "RN36",
-     "note": "Built 2026-12-13, not deployed: the registry starts on game 2.51 (the sector destructor found in its vtable, hidden nodes hidden again each frame), world.pick names what its line hit (an entity, a node) and puts that node first, entities outlined and hidden, exclude, world.nodeKinds, \"worldNodes\": true. The registry's first run on 2.51. REDnode docs/world.md, \"N2a test\""
+     "note": "Run 2026-12-13 on the dev PC (game 2.51), the registry's first run there: 1,242 sectors, no bad ones. 0.93.0 put a sector's shared collision first (fixed in 0.93.1); on 0.93.1 steps 1 to 5 and 7 to 10 passed (a street lamp and a bench picked, outlined, hidden, still hidden after a fast travel; decals left out; kinds). Step 6 failed (the line passed through cars and people): 0.93.2 also casts over Vehicle, AI and Ragdoll, not deployed; step 6 to run again. REDnode docs/world.md, \"N2a test: results\""
     },
     {
      "name": "world.speak: a made line spoken by a spawned person (#69, REDnode 0.92.4, Speak spike 0.4.7)",
      "steps": 4,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "RN35",
-     "note": "Deployed 2026-12-13 with REDswap 1.1.2, both built on the SDK fork's ccc12ca3 (their first run): Speak setup, a restart, then Write and swap, A1w and Speak: does Angie say the made line with lips, and again? REDnode docs/world.md, the world.speak test"
+     "note": "Passed 2026-12-13 on the dev PC (REDnode 0.93.0, which carries 0.92.4's world.speak, with Speak spike 0.4.7; the first run of the framework builds on SDK ccc12ca3): after the setup and a restart, Angie said and mouthed the made line both times. REDnode docs/world.md, the world.speak results"
     },
     {
      "name": "scenes.play and the matched clip (#69, REDnode 0.92.3)",
@@ -1356,11 +1356,11 @@ window.EDGE_STATUS = {
     {
      "name": "Esc ends only a pin drop (0.92.2)",
      "steps": 1,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "RN31",
-     "note": "Built 2026-12-11 (e30a923); deployed 2026-12-13 in REDnode 0.92.4: the plugin's PinPlaceEsc ends Drop where I click on Esc and leaves the overlay's mode alone"
+     "note": "Passed 2026-12-13 on REDnode 0.93.0: Esc ended Drop where I click and left the overlay open"
     },
     {
      "name": "#69 round 2: the lips (Speak spike 0.2.0)",
@@ -2040,16 +2040,18 @@ window.EDGE_STATUS = {
     {
      "ref": "RN31",
      "what": "REDnode 0.92.4 is deployed (2026-12-13): in the Pins window press Drop where I click and Esc: does only the yellow pin go, with the overlay left open, and does a second Esc close it as usual? REDnode docs/world.md, \"Drop where I click: results\" (Esc retest)",
-     "since": "2026-12-11"
+     "since": "2026-12-11",
+     "done": "2026-12-13"
     },
     {
      "ref": "RN35",
      "what": "In the game (REDnode 0.92.4 deployed 2026-12-13), Speak spike 0.4.7: load a save, press Speak setup (then restart), restart and load, then Write and swap, A1w and Speak: the made line, twice. Does Angie say \"Home. Something feels different.\" with lips each time? REDnode docs/world.md, the world.speak test",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-13"
     },
     {
      "ref": "RN36",
-     "what": "After the speak tests, with the game closed, say go in REDnode's chat to deploy REDnode 0.93.0, then run N2a's 10 steps with World nodes test 0.2.0 (a street lamp picked, outlined and hidden; a car or person; decals left out; a hidden object across a fast travel). REDnode docs/world.md, \"N2a test\"",
+     "what": "With the game closed, say go in REDnode's chat to deploy REDnode 0.93.2, then N2a's step 6 again: aim at a parked car, Pick (the \"it hit:\" line should say entity), Choose the hit entity, Outline, Hide, Show all hidden; then the same with a person. REDnode docs/world.md, \"N2a test\"",
      "since": "2026-12-13"
     },
     {
@@ -2091,7 +2093,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-13 (N2a built in REDnode 0.93.0 with the registry's start on 2.51, not deployed; RN36), REDnode session (Claude), 2026-12-13 (REDnode 0.92.4 and REDswap 1.1.2 on the SDK fork's ccc12ca3 deployed with the owner's yes; RN35 world.speak and RN31 waiting on the owner; the owner chose to wait for RED4ext's release), REDnode session (Claude), 2026-12-12 (RN34 passed; EDGEquest test 13 passed; try ids: a swapped voice file plays, new ids need a restart), REDnode session (Claude), 2026-12-12 (scenes.play built in 0.92.3 and deployed with the owner's yes; RN34), REDnode session (Claude), 2026-12-12 (P-line passed: a made lip clip speaks in the game; REDnode 0.92.3 and REDswap 1.1.1 built on SDK e40ca883, not deployed), REDnode session (Claude), 2026-12-12 (#69's ask works: lips with a written workspot; a scene swapped in live is read again), REDnode session (Claude), 2026-12-12 (#69 round 3 passed: lips, voice and subtitle from REDnode's Angie in our scene; REDcode's test archives out of the game; RN33 done), REDnode session (Claude), 2026-12-11 (#69 faces by spawn route built in Speak spike 0.4.0, 2f27bed, RN33), REDnode session (Claude), 2026-12-11 (RN32 done: #69 round 3 ran; line and subtitle in our scene, lips hidden by an open-jaw face every REDnode spawn has), REDnode session (Claude), 2026-12-11 (#69 round 3, a scene of our own, built, 0b25258, RN32), REDnode session (Claude), 2026-12-11 (RN25 passed; Esc ends only a pin drop built in 0.92.2, RN31), REDnode session (Claude), 2026-12-11 (RN30 done: #69 round 2 ran; subtitles yes, lips not yet), REDnode session (Claude), 2026-12-11 (RN24 done: the Input spike answered on 2.51, raw input is the route), REDnode session (Claude), 2026-12-11 (#69 round 2, the lips, built in Speak spike 0.2.0, 15bced2, RN30), REDnode session (Claude), 2026-12-11 (RN26 done: the Speak spike answered on 2.51; voice yes, lips no), REDnode session (Claude), 2026-12-11 (G3 passed: archive swaps on 2.51; RN29 done, RN26 runnable), REDnode session (Claude), 2026-12-11 (RN27 passed; 0.92.1 deployed for G3, RN29), REDnode session (Claude), 2026-12-11 (REDswap 1.1.0 for 2.51 built, 63bee62, RN29), REDnode session (Claude), 2026-12-11 (G2 passed on game 2.51, RN28 done), REDnode session (Claude), 2026-12-11 (0.92.0 deployed to the dev PC for G2, RN28), REDnode session (Claude), 2026-12-11 (0.92.0 built for game 2.51, 4a05e3e, RN28), REDnode session (Claude), 2026-12-11 (Get REDagent in the Mod Manager built in 0.91.0, 17ffd1c, RN27), REDnode session (Claude), 2026-12-08 (#69's Speak spike built, 519228b, RN26; game 2.51 holds every in-game run), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (Drop where I click built in 0.90.0, 850fda6; RN25 for its run), REDnode session (Claude), 2026-12-07 (#57 step 3's input spike built in 0.89.0, 79e9af3; RN24 for its run), REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-13 (RN35 world.speak and RN31 Esc passed; N2a partly run, 0.93.2 built for step 6; RN36), REDnode session (Claude), 2026-12-13 (N2a built in REDnode 0.93.0 with the registry's start on 2.51, not deployed; RN36), REDnode session (Claude), 2026-12-13 (REDnode 0.92.4 and REDswap 1.1.2 on the SDK fork's ccc12ca3 deployed with the owner's yes; RN35 world.speak and RN31 waiting on the owner; the owner chose to wait for RED4ext's release), REDnode session (Claude), 2026-12-12 (RN34 passed; EDGEquest test 13 passed; try ids: a swapped voice file plays, new ids need a restart), REDnode session (Claude), 2026-12-12 (scenes.play built in 0.92.3 and deployed with the owner's yes; RN34), REDnode session (Claude), 2026-12-12 (P-line passed: a made lip clip speaks in the game; REDnode 0.92.3 and REDswap 1.1.1 built on SDK e40ca883, not deployed), REDnode session (Claude), 2026-12-12 (#69's ask works: lips with a written workspot; a scene swapped in live is read again), REDnode session (Claude), 2026-12-12 (#69 round 3 passed: lips, voice and subtitle from REDnode's Angie in our scene; REDcode's test archives out of the game; RN33 done), REDnode session (Claude), 2026-12-11 (#69 faces by spawn route built in Speak spike 0.4.0, 2f27bed, RN33), REDnode session (Claude), 2026-12-11 (RN32 done: #69 round 3 ran; line and subtitle in our scene, lips hidden by an open-jaw face every REDnode spawn has), REDnode session (Claude), 2026-12-11 (#69 round 3, a scene of our own, built, 0b25258, RN32), REDnode session (Claude), 2026-12-11 (RN25 passed; Esc ends only a pin drop built in 0.92.2, RN31), REDnode session (Claude), 2026-12-11 (RN30 done: #69 round 2 ran; subtitles yes, lips not yet), REDnode session (Claude), 2026-12-11 (RN24 done: the Input spike answered on 2.51, raw input is the route), REDnode session (Claude), 2026-12-11 (#69 round 2, the lips, built in Speak spike 0.2.0, 15bced2, RN30), REDnode session (Claude), 2026-12-11 (RN26 done: the Speak spike answered on 2.51; voice yes, lips no), REDnode session (Claude), 2026-12-11 (G3 passed: archive swaps on 2.51; RN29 done, RN26 runnable), REDnode session (Claude), 2026-12-11 (RN27 passed; 0.92.1 deployed for G3, RN29), REDnode session (Claude), 2026-12-11 (REDswap 1.1.0 for 2.51 built, 63bee62, RN29), REDnode session (Claude), 2026-12-11 (G2 passed on game 2.51, RN28 done), REDnode session (Claude), 2026-12-11 (0.92.0 deployed to the dev PC for G2, RN28), REDnode session (Claude), 2026-12-11 (0.92.0 built for game 2.51, 4a05e3e, RN28), REDnode session (Claude), 2026-12-11 (Get REDagent in the Mod Manager built in 0.91.0, 17ffd1c, RN27), REDnode session (Claude), 2026-12-08 (#69's Speak spike built, 519228b, RN26; game 2.51 holds every in-game run), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (Drop where I click built in 0.90.0, 850fda6; RN25 for its run), REDnode session (Claude), 2026-12-07 (#57 step 3's input spike built in 0.89.0, 79e9af3; RN24 for its run), REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
