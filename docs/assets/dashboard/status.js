@@ -3782,7 +3782,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEbuilder",
    "code": "EB",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
    "stage": "released",
@@ -4314,6 +4314,11 @@ window.EDGE_STATUS = {
      "ref": "EB5",
      "what": "Run EDGEbuilder's test \"The Preview drawer's empty picture\", step 4 (in game; steps 1 to 3 and their Looks passed) once a build with it is deployed: a node picked with Pick under the cursor whose file has no 3D preview says why in the middle of the picture",
      "since": "2026-12-08"
+    },
+    {
+     "ref": "EB6",
+     "what": "Say go (and when: now, or after the next phase) for the wiki button (#14): a book button on each tab and drawer opens its wiki page in a left drawer in the game, with Open in browser (the form the owner chose on 2026-12-12)",
+     "since": "2026-12-12"
     }
    ],
    "risks": [
@@ -4322,7 +4327,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
+   "checkedBy": "EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
   },
   {
    "name": "EDGEwave",
