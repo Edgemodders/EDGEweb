@@ -5776,10 +5776,10 @@ window.EDGE_STATUS = {
     "version": "1.143.3",
     "needs": [],
     "state": "building",
-    "gatesBy": "EDGEkit session, 2026-12-10",
+    "gatesBy": "EDGEkit session, 2026-12-13",
     "gates": [
      {
-      "what": "EDGEmap built in (the owner, 2026-12-10): it waits on EDGEmap's first release on Open VSX and the Marketplace; then its pin, the pack, the Welcome step, the README and the Nexus description. Its session checked EDGEkit's needs (MIT, universal, no dependencies, no startup activation)"
+      "what": "EDGEmap built in (the owner, 2026-12-10): it waits on EDGEmap's first release on Open VSX and the Marketplace (expected 2026-12-13, the owner). Every EDGEkit change for it is ready on a local branch (edgemap, bdbe725): its pin, pack 0.8.0, the Welcome step, the README, the docs, the Nexus description and the banner; merged once EDGEmap is on both registries. Its session checked EDGEkit's needs (MIT, universal, no dependencies, no startup activation)"
      },
      {
       "what": "The owner's review of the onboarding and Welcome text; two wording changes in the Welcome step about the EDGE tools, under Unreleased (e527b48)",
@@ -5789,10 +5789,11 @@ window.EDGE_STATUS = {
       "done": "2026-12-05"
      },
      {
-      "what": "Pins raised to the latest on Open VSX (today REDcode 0.10.13 to 0.10.18, EDGEdeck 0.34.2 to 0.34.4, EDGEmat 0.3.3 to 0.3.4, EDGEwave 0.2.0 to 0.3.0, EDGEhack 0.1.2 to 0.1.3, EDGEfab 0.1.0 to 0.2.1; EDGEdeck's src/nxm.ts checked against the installer's forwarder)"
+      "what": "Pins raised to the latest on Open VSX (a58dee1): REDcode 0.10.18, EDGEdeck 0.36.0 (its src/nxm.ts unchanged since 0.34.2, so the installer's forwarder matches), EDGEmat 0.3.4, EDGEwave 0.3.0, EDGEhack 0.1.3, EDGEfab 0.2.1, and Redscript IDE 0.4.1 (built from source in the scratchpad first)",
+      "done": "2026-12-13"
      },
      {
-      "what": "Release notes: version.json 1.143.3, the CHANGELOG section with its Nexus summary, the README status line and badge"
+      "what": "Release notes: version.json 1.143.3 (a58dee1); the CHANGELOG section with its Nexus summary (checked), the README status line and badge ready on the edgemap branch"
      },
      {
       "what": "An unticked Release run builds it and check-build passes with every pin"
@@ -5885,6 +5886,11 @@ window.EDGE_STATUS = {
      "ref": "EK4",
      "what": "Code signing: the owner leans to a commercial certificate in Edgemodders' name, which needs Edgemodders registered as a company (a GitHub organization is not enough); decide when it comes up",
      "since": "2026-11-18"
+    },
+    {
+     "ref": "EK5",
+     "what": "Remote control (#10, EDGEmods' ask): the six decisions in EDGEkit's design, \"Remote control (proposed)\": the server inside the installer or downloaded, the tray as a second EDGEkit.exe process, shared or copied pairing (EDGEmobile#3), the webview origin, TOTP with the password, the loader's origin. Design only, nothing built",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
@@ -5892,7 +5898,7 @@ window.EDGE_STATUS = {
     "The 1.140.4 to 1.140.6 releases shipped with no installer hand test; no longer offered, and 1.143.1's smoke test ran a full install (the test retired 2026-11-27, the owner)",
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2, 2026-11-26, a security fix on the same base)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-10"
+   "checkedBy": "EDGEkit session, 2026-12-13"
   },
   {
    "name": "EDGEchat",
