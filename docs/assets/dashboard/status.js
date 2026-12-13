@@ -8333,7 +8333,7 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "not run",
      "ranBy": "owner",
-     "note": "HongKong docs/testing.md, Retest. In the game. The Hong Kong mod's first run in the game (the owner, 2026-12-13, game 2.51) passed every one of its 14 steps but step 12: after the \"not in the world yet\" message closed, the map had no cursor and would not move until another screen was opened and closed. Fixed in the framework's script (c581222: the map takes its cursor back when the message closes, and leaves presses alone while it shows); compiles against 2.51 with redscript-cli and the game's compiler; not run in the game. The Hong Kong mod is built again with it, not deployed yet",
+     "note": "HongKong docs/testing.md, Retest. In the game. The Hong Kong mod's first run in the game (the owner, 2026-12-13, game 2.51) passed every one of its 14 steps but step 12: after the \"not in the world yet\" message closed, the map had no cursor and would not move until another screen was opened and closed. Fixed in the framework's script (c581222: the map takes its cursor back when the message closes, and leaves presses alone while it shows); compiles against 2.51 with redscript-cli and the game's compiler; not run in the game. The Hong Kong mod, built again with it, is in the dev PC's game since 2026-12-13 at the owner's yes (EDGEdeck mod hong-kong-0-0-1-player-mod-test-2)",
      "waits": "owner",
      "ref": "MP6"
     },
@@ -8448,7 +8448,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP6",
-     "what": "Say yes to deploying the rebuilt Hong Kong mod through EDGEdeck (the game closed), then run the 4-step retest in the game: with Hong Kong switched off, click the pier's fast travel pin, close the message, and see that the map's cursor is there and the map moves (HongKong docs/testing.md, Retest)",
+     "what": "Run the 4-step retest in the game (the rebuilt Hong Kong mod is deployed since 2026-12-13, at your yes): with Hong Kong switched off in the launcher, click the pier's fast travel pin, close the message, and see that the map's cursor is there and the map moves (HongKong docs/testing.md, Retest)",
      "since": "2026-12-13"
     }
    ],
