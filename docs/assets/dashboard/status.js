@@ -7216,7 +7216,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "DR20",
-     "what": "Run Test K in the game: spoken lines (docs/testing.md, 11 steps, 20 minutes). Before it: the game app 0.11.0 in the game with its two files in archive\\pc\\mod (edgedirector_lines.archive and its .archive.xl; not deployed, say the word in EDGEdirector's session), REDnode 0.92.3 or later, ArchiveXL, a save loaded after the install, and EDGEquest with its speaking scene writer in VS Code",
+     "what": "Run Test K in the game: spoken lines (docs/testing.md, 11 steps, 20 minutes). Before it: deploy the game app 0.11.0 from your EDGEdeck (EDGEdirector app 0.11.0 (test), on since 2026-12-13; the 0.9.0 test build is off), which also puts edgedirector_lines.archive and its .archive.xl into archive\\pc\\mod; REDnode 0.92.3 or later, ArchiveXL, a save loaded after the install, and EDGEquest with its speaking scene writer in VS Code",
      "since": "2026-12-13"
     }
    ],
