@@ -6081,6 +6081,11 @@ window.EDGE_STATUS = {
      "ref": "EDGEhack#5"
     },
     {
+     "who": "EDGEdeck",
+     "what": "edgedeck-mcp to read EDGEdeck's Library Path setting when it gets no --library, so Codex users can use a library outside the default (Codex has no plugin options)",
+     "ref": "EDGEdeck#20"
+    },
+    {
      "who": "EDGEmap",
      "what": "@edgemodders/edgemap-mcp on npm, after EDGEmap's first release; the plugin adds it then, after its probe",
      "ref": "EDGEmap X1"
@@ -6102,7 +6107,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-11 (edgedeck-mcp 0.36.0 after its probe on game 2.51: the next release is 0.2.5)"
+   "checkedBy": "EDGEchat session, 2026-12-13 (EDGEdeck#20 filed for Codex's library; the next release is still 0.2.5)"
   },
   {
    "name": "REDsave",
