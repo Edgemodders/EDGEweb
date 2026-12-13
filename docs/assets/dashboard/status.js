@@ -8243,7 +8243,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-12",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the Hong Kong mod's streets test passed, MP7 done; both first releases prepared: Hong Kong 0.0.1 ready but for the owner's go, MP8, and the page's permissions, MP9; EDGEmap's Nexus text written, its release still waits for the 5-step recheck by script and the local-build test after Hong Kong's GitHub release)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the owner: both first releases wait for the frameworks' game 2.51 releases, MP8 answered; Hong Kong 0.0.1 is prepared, every test passed; EDGEmap's release also waits for the 5-step recheck by script and the local-build test after Hong Kong's GitHub release; MP9, the page's permissions, is open)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8467,8 +8467,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP8",
-     "what": "Say go for the Hong Kong mod's first release (0.0.1: GitHub with both zips, and its Nexus page 41086). It is prepared and every test passed. To weigh first: it is tested on game 2.51 only, and players have no REDnode for 2.51 yet (REDnode's last release, 0.84.0, is for 2.5) and no RED4ext release for 2.51",
-     "since": "2026-12-13"
+     "what": "Answered on 2026-12-13: wait for the frameworks. Was: say go for the Hong Kong mod's first release (0.0.1: GitHub with both zips, and its Nexus page 41086); it is prepared and every test passed, but players have no REDnode and no RED4ext release for game 2.51 yet",
+     "since": "2026-12-13",
+     "done": "2026-12-13"
     },
     {
      "ref": "MP9",
