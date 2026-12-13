@@ -8440,19 +8440,19 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 3,
+   "ownerSeq": 4,
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
-   "stage": "research",
-   "version": "0.0.1",
+   "stage": "in development",
+   "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-13",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode session (Claude), 2026-12-13 (the repo set up at the owner's word; the entry made with it)",
+   "checkedBy": "REDnode session (Claude), 2026-12-13 (E1 and E2 built, hand tests written and not run; the owner's design choices recorded)",
    "plan": {
-    "name": "Research and the first design",
+    "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
     "phases": [
      {
@@ -8466,8 +8466,18 @@ window.EDGE_STATUS = {
       "status": "built, tests pending"
      },
      {
-      "id": "D1",
-      "title": "The design: the level file, then the phases (a bake from one model, entering and leaving, the editor with its preview, the sky dome and the sun, the look)",
+      "id": "E1",
+      "title": "The level editor: the level file (format 1), one editor tab per level, the ground as a sparse grid, objects as points sampled from their models, a sky and a sun, a Blackwall edge, markers and zip lines, and the Level, Models and Properties views",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "E2",
+      "title": "The Desk, the Project view and the Library, for levels",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "B1",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. Waits on the spike",
       "status": "planned"
      }
     ]
@@ -8490,11 +8500,30 @@ window.EDGE_STATUS = {
      "note": "The README of Projects\\CyberspaceSpike on the dev PC (outside every repo). In REDnode's Console: the game's own point cloud spawned outside its quest, our cloud at two scales, a metal floor piece and a glowing cube as a sun (6 steps); then the Jack-in spike app: a netrunner chair and V's sitting poses (5 steps). The archive and the app are in the dev PC's game",
      "waits": "owner",
      "ref": "ES3"
+    },
+    {
+     "name": "E1: the level editor (0.1.0)",
+     "steps": 36,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); nothing was run inside VS Code",
+     "waits": "owner",
+     "ref": "ES4"
+    },
+    {
+     "name": "E2: the Desk, the Project view and the Library (0.1.0)",
+     "steps": 22,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/testing.md. In VS Code, no game needed, after E1: a level from the Desk into a scratch WolvenKit project and into the EDGE Library, and back",
+     "waits": "owner",
+     "ref": "ES4"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of the spike in the game (ES3): whether our points draw decides the whole approach"
+    "The owner's run of the spike in the game (ES3): whether our points draw decides the bake",
+    "The owner's hand tests of the editor, E1 and E2 (ES4)"
    ],
    "ownerActions": [
     {
@@ -8511,10 +8540,16 @@ window.EDGE_STATUS = {
      "ref": "ES3",
      "what": "Run the cyberspace spike in the game: the Console lines and the Jack-in spike app, 11 steps in the README of Projects\\CyberspaceSpike. Look: do our points draw, do their colours show, does the metal piece hide and reflect them, does the glowing cube work as a sun, and does V sit in the chair?",
      "since": "2026-12-13"
+    },
+    {
+     "ref": "ES4",
+     "what": "Run EDGEspace's two editor tests in one sitting, in VS Code, no game needed: E1, the level editor (36 steps) and E2, the Desk, the Project view and the Library (22 steps). EDGEspace docs/testing.md",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
     "Unverified until the spike runs: that a mod's own points draw with the game's cyberspace material",
+    "The editor has never run inside VS Code: built and checked by unit tests and a headless page only",
     "The point cloud has no collision: walkable ground is unseen box colliders, so sloped or curved floors are approximations",
     "The glitch post effects (pixel sorting, datamoshing), V's cyberspace body and the reveal animations are not researched"
    ]
