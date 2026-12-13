@@ -8233,7 +8233,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmap",
    "code": "MP",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
@@ -8243,7 +8243,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-12",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the owner's runs: the two editor tests passed, MP3 done; the Hong Kong mod's 14 steps in the game passed but step 12, fixed in the framework's script at c581222 with a 4-step retest, MP6; two editor fixes with a 5-step recheck for the script)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the message retest passed in the game, MP6 done; the Hong Kong mod built again with the road tests' streets and eight more fast travel points, a 7-step test for the owner, MP7; earlier the same day: the two editor tests passed, MP3 done, two editor fixes with a 5-step recheck for the script)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8329,13 +8329,21 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "The map's message gives the map its cursor back (the framework's script, on main)",
-     "steps": 4,
+     "name": "The Hong Kong mod: streets and more fast travel points (HongKong 0.0.1, built 2026-12-13)",
+     "steps": 7,
      "status": "not run",
      "ranBy": "owner",
-     "note": "HongKong docs/testing.md, Retest. In the game. The Hong Kong mod's first run in the game (the owner, 2026-12-13, game 2.51) passed every one of its 14 steps but step 12: after the \"not in the world yet\" message closed, the map had no cursor and would not move until another screen was opened and closed. Fixed in the framework's script (c581222: the map takes its cursor back when the message closes, and leaves presses alone while it shows); compiles against 2.51 with redscript-cli and the game's compiler; not run in the game. The Hong Kong mod, built again with it, is in the dev PC's game since 2026-12-13 at the owner's yes (EDGEdeck mod hong-kong-0-0-1-player-mod-test-2)",
+     "note": "HongKong docs/testing.md. In the game, with two Look steps. Asked for by the owner after the retest: the road tests' streets round the Star Ferry Pier are packed into the mod (54 runs, 5.9 km, with collision; a world sector ArchiveXL adds, so the mod needs ArchiveXL now), and the map has eight more fast travel markers, four on those streets and one in each other district. Built (HongKong 1bfbbc1) and in EDGEdeck's library as hong-kong-0-0-1-player-mod-test-3; not deployed while the game runs. The foggy weather the owner saw is REDnode's weather calls being off on game 2.51, not the mod's",
      "waits": "owner",
-     "ref": "MP6"
+     "ref": "MP7"
+    },
+    {
+     "name": "The map's message gives the map its cursor back (the framework's script, on main)",
+     "steps": 4,
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "HongKong docs/testing.md, Retest. In the game. Passed: the owner, 2026-12-13, all 4 steps, with the Hong Kong mod built again on the framework's fixed script (c581222: the map takes its cursor back when the \"not in the world yet\" message closes, and leaves presses alone while it shows). The fault was step 12 of the Hong Kong mod's first run in the game the same day, whose other 13 steps passed",
+     "waits": "nothing"
     },
     {
      "name": "Add-a-gang by Enter, and a map moved into its project (0.2.0, on main)",
@@ -8449,6 +8457,12 @@ window.EDGE_STATUS = {
     {
      "ref": "MP6",
      "what": "Run the 4-step retest in the game (the rebuilt Hong Kong mod is deployed since 2026-12-13, at your yes): with Hong Kong switched off in the launcher, click the pier's fast travel pin, close the message, and see that the map's cursor is there and the map moves (HongKong docs/testing.md, Retest)",
+     "since": "2026-12-13",
+     "done": "2026-12-13"
+    },
+    {
+     "ref": "MP7",
+     "what": "Close the game and say so, so the new Hong Kong build can be deployed; then run its 7-step test in the game: the nine fast travel points, V standing on the streets round the pier, and a landing in each other district (HongKong docs/testing.md, Streets and more fast travel points)",
      "since": "2026-12-13"
     }
    ],
