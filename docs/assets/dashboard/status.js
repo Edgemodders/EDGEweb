@@ -8333,7 +8333,7 @@ window.EDGE_STATUS = {
      "steps": 7,
      "status": "not run",
      "ranBy": "owner",
-     "note": "HongKong docs/testing.md. In the game, with two Look steps. Asked for by the owner after the retest: the road tests' streets round the Star Ferry Pier are packed into the mod (54 runs, 5.9 km, with collision; a world sector ArchiveXL adds, so the mod needs ArchiveXL now), and the map has eight more fast travel markers, four on those streets and one in each other district. Built (HongKong 1bfbbc1) and in EDGEdeck's library as hong-kong-0-0-1-player-mod-test-3; not deployed while the game runs. The foggy weather the owner saw is REDnode's weather calls being off on game 2.51, not the mod's",
+     "note": "HongKong docs/testing.md. In the game, with two Look steps. Asked for by the owner after the retest: the road tests' streets round the Star Ferry Pier are packed into the mod (54 runs, 5.9 km, with collision; a world sector ArchiveXL adds, so the mod needs ArchiveXL now), and the map has eight more fast travel markers, four on those streets and one in each other district. Built (HongKong 1bfbbc1) and in the dev PC's game since 2026-12-13 at the owner's yes (EDGEdeck mod hong-kong-0-0-1-player-mod-test-3). The foggy weather the owner saw is REDnode's weather calls being off on game 2.51, not the mod's",
      "waits": "owner",
      "ref": "MP7"
     },
@@ -8462,7 +8462,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP7",
-     "what": "Close the game and say so, so the new Hong Kong build can be deployed; then run its 7-step test in the game: the nine fast travel points, V standing on the streets round the pier, and a landing in each other district (HongKong docs/testing.md, Streets and more fast travel points)",
+     "what": "Run the Hong Kong mod's 7-step test in the game (the new build is deployed since 2026-12-13, at your yes): the nine fast travel points, V standing on the streets round the pier, and a landing in each other district (HongKong docs/testing.md, Streets and more fast travel points)",
      "since": "2026-12-13"
     }
    ],
