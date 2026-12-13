@@ -5590,7 +5590,9 @@ window.EDGE_STATUS = {
       "what": "The Project view test (0.1.4): the owner's answer to step 6's Look",
       "refs": [
        "EH5"
-      ]
+      ],
+      "go": true,
+      "done": "2026-12-12"
      },
      {
       "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
@@ -5616,10 +5618,10 @@ window.EDGE_STATUS = {
     {
      "name": "Project view (EDGEhack 0.1.4), editor only",
      "steps": 12,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "waits": "owner",
-     "note": "Every step ran as expected by EDGEweb's script on the fixed builds (2026-12-07 and 08: bd5f75e, f9f7c42 for EDGEhack #4, b0868a4), #4 closed. Left: the owner's answer to step 6's Look on the Overnight Results page (EH5). docs/testing.md, \"Project view\"",
+     "waits": "nothing",
+     "note": "Every step ran as expected by EDGEweb's script on the fixed builds (2026-12-07 and 08: bd5f75e, f9f7c42 for EDGEhack #4, b0868a4), #4 closed. Step 6's Look answered \"Yes\" by the owner on the Overnight Results page on 2026-12-12 (EH5). docs/testing.md, \"Project view\"",
      "ref": "EH5"
     },
     {
@@ -5707,14 +5709,15 @@ window.EDGE_STATUS = {
     {
      "ref": "EH5",
      "what": "Answer step 6's Look of EDGEhack's Project view test on the Overnight Results page: after the folder icon, is a File Explorer window open on the tweaks folder with the quickhack's .yaml selected? (the picture is on the page). It is the test's last open step",
-     "since": "2026-12-08"
+     "since": "2026-12-08",
+     "done": "2026-12-12"
     }
    ],
    "risks": [
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
+   "checkedBy": "REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)"
   },
   {
    "name": "EDGEkit",
