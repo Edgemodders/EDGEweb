@@ -4,7 +4,7 @@ nav_title: The Mods view and page
 section: EDGEdeck
 order: 9
 description: "Find your way around EDGEdeck: a short tour of the Mods view and the wide EDGEdeck page, then a reference for every status, button, column, filter and section control."
-reviewed: 2026-12-11
+reviewed: 2026-12-13
 ---
 
 # The Mods view and the <span class="y">EDGEdeck page</span>
@@ -153,6 +153,7 @@ The row of icons at the top of the view. Hover one to see its name.
 | **Switch loadout...** | Makes another [loadout](loadouts.html) active |
 | **Refresh** | Reads the library and the game folder again |
 | **Hide mods that are off** | The eye. The list then shows only the mods that are on, and a line above it says how many are hidden. Press it again (**Show all mods**) to see them all. EDGEdeck remembers the choice. The EDGEdeck page has its own filters and isn't affected |
+| **Open the Mods View in the Wiki** | The book. Opens this page in an editor tab. Since 0.37.0. EDGEdeck's own tabs (the EDGEdeck page, a mod's detail panel, Pending changes, Conflicts, the FOMOD installer) have the same book in the editor's title bar, and it opens the page about that tab |
 
 ### The ... menu
 
@@ -193,7 +194,7 @@ The Frameworks group's header has two buttons of its own when you hover it: **Ge
 |---|---|
 | **Toolbar** | **+ Add mod**. **Check updates**, which reads **Nexus sign in** until you are signed in. **Update all**, greyed out while nothing waits and with a count when something does; it reads **Update shown** while a search or filter narrows the list. **Conflicts**, with a count. **Undo deploy**, once something is deployed. The number of changes waiting: click it to list them. **Deploy**, which reads **Deployed** when nothing waits. **Run game** |
 | **Set up** | A strip of buttons for the [Set up steps](install.html#the-set-up-steps) still to do |
-| **Open project** | Since 0.36.0, for mod makers: with a [REDcode project](redcode.html) open in VS Code, its mod's row has an **open project** tag. While the project isn't in your library yet, a line above the loadouts says so, with **Add from REDcode project**. Not yet tested by its developer |
+| **Open project** | Since 0.36.0, for mod makers: with a [REDcode project](redcode.html) open in VS Code, its mod's row has an **open project** tag. While the project isn't in your library yet, a line above the loadouts says so, with **Add from REDcode project**; when the project has no packed files yet (no `packed` folder, or an empty one), the line says to pack it in REDcode first |
 | **Loadout** | A dropdown of your [loadouts](loadouts.html) (saved sets of which mods are on), with buttons to make, rename, export, import and delete one. **Library**, at the right of the row, counts your mods and versions; click it to open the library folder |
 | **Search** | Matches name, version, kind and status. `fomod` lists the mods from a [FOMOD installer](adding-mods.html#mods-with-an-installer-fomod) |
 | **Filter chips** | **All**, **On** and **Off** are always there. **Deployed**, **Not deployed**, **Needs deploy**, **Changed in game folder**, **Conflicts**, **Update available**, **Needs mods** and **Options to review** appear when at least one mod fits. Each shows its count |

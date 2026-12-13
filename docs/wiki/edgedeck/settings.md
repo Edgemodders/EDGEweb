@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEdeck
 order: 14
 description: "Every EDGEdeck setting with its default and when to change it, every EDGEdeck command, and the buttons that exist only on the EDGEdeck page."
-reviewed: 2026-12-10
+reviewed: 2026-12-13
 ---
 
 # Settings and <span class="y">commands</span>
@@ -58,6 +58,7 @@ Commands that act on one mod aren't in the command palette. They are on the mod'
 | Show conflicts | Opens the Conflicts page |
 | Refresh | Reads the library and the game folder again |
 | Hide mods that are off, Show all mods | The eye in the Mods view's title bar. Shows only the mods that are on, or all of them again |
+| Open the Wiki | Opens EDGEdeck's front page of this wiki in an editor tab. The book button in the Mods view's title bar, and on EDGEdeck's own tabs, opens the page about that view or tab instead; those two have no entry in the command palette |
 
 ### A single mod
 
