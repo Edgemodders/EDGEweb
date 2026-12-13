@@ -5888,7 +5888,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEchat",
    "code": "EC",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "Specialist toolkits",
    "role": "The EDGE plugin for Claude Code: modding skills, commands and the EDGE MCP servers in one install",
    "stage": "released",
@@ -5936,19 +5936,24 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.2.5",
+    "version": "0.2.6",
     "needs": [
-     "Built: edgedeck-mcp 0.36.0, its wrapper probe passed 2026-12-11 on game 2.51 (plugin 0.2.5; 0.2.2 to 0.2.4 were never released); the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
+     "Built: edgemap-mcp 0.2.0 added 2026-12-13 (EDGEmap's first release; its server test passed: every option empty, map_icon sends the icon as a picture; Claude Code connects it from the checkout), edgedeck-mcp 0.36.0, its wrapper probe passed 2026-12-11 on game 2.51 (plugin 0.2.6; 0.2.2 to 0.2.5 were never released); the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
      "redcode-mcp waits on REDcode#44's release (fixed on REDcode's main, not on npm yet)",
-     "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist",
-     "EDGEmap's server (edgemap-mcp) joins the plugin's next release once it is on npm (the owner's ask, 2026-12-10); no entry until then"
+     "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "Update from GitHub, the VS Code half: the owner signs in once under the scratch config, then steps 3 to 6 run by script (EDGEweb). The test was run after 0.2.1 and has not passed, so it holds 0.2.5",
+      "what": "Update from GitHub, the VS Code half: the owner signs in once under the scratch config, then steps 3 to 6 run by script (EDGEweb). The test was run after 0.2.1 and has not passed, so it holds 0.2.6",
       "refs": [
        "EC4"
+      ]
+     },
+     {
+      "what": "edgemap in a session: /edge:setup shows eight rows and the folder map_find uses, a new map with no prompt, and the icon shows in the chat (EDGEchat docs/testing.md, \"edgemap in a session\")",
+      "refs": [
+       "EC6"
       ]
      },
      {
@@ -5959,11 +5964,11 @@ window.EDGE_STATUS = {
       "go": true
      },
      {
-      "what": "redcode-mcp 0.8.x with game_start and game_stop asking first, on npm (REDcode#44, fixed on REDcode's main). It does not hold 0.2.5, which keeps redcode-mcp 0.7.0: it joins 0.2.5 if it is out first, otherwise a later version",
+      "what": "redcode-mcp 0.8.x with game_start and game_stop asking first, on npm (REDcode#44, fixed on REDcode's main). It does not hold 0.2.6, which keeps redcode-mcp 0.7.0: it joins 0.2.6 if it is out first, otherwise a later version",
       "after": true
      }
     ],
-    "gatesBy": "EDGEchat session, 2026-12-08 (from EDGEchat's CLAUDE.md and docs/testing.md)"
+    "gatesBy": "EDGEchat session, 2026-12-13 (from EDGEchat's CLAUDE.md and docs/testing.md)"
    },
    "handTests": [
     {
@@ -5999,7 +6004,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "script",
-     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.5 release",
+     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.6 release",
      "waits": "owner",
      "ref": "EC4"
     },
@@ -6026,12 +6031,28 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Codex: EDGEchat in a signed-in Codex session (branch codex-test)",
-     "steps": 10,
+     "steps": 11,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "The script part passed 2026-12-08: installed from EDGEchat's marketplace (a clone and GitHub), seven servers listed, the six on this PC answer a read under Codex's environment. Steps 1 to 10 need your Codex sign-in in a scratch CODEX_HOME, and the game for steps 8 and 9 (EC5). Holds up no release: Codex support is being built on the branch (the owner's go, 2026-12-09)",
+     "note": "The script part passed 2026-12-08: installed from EDGEchat's marketplace (a clone and GitHub), seven servers listed, the six on this PC answer a read under Codex's environment; again 2026-12-13 with edgemap (plugin 0.2.6): Codex lists it, started in the plugin's folder. Steps 1 to 11 need your Codex sign-in in a scratch CODEX_HOME, the game for steps 8 and 9, and step 11 checks which folder edgemap looks in (EC5). Holds up no release: Codex support is being built on the branch (the owner's go, 2026-12-09)",
      "waits": "owner",
      "ref": "EC5"
+    },
+    {
+     "name": "edgemap server, every option empty",
+     "steps": 4,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-13, edgemap-mcp 0.2.0: map_find and map_marker_kinds answer; map_new, map_edit and map_icon in a scratch folder; map_icon and map_icon_sheet send the icon as a PNG; annotations on all 8 tools"
+    },
+    {
+     "name": "edgemap in a session: /edge:setup, a new map, its icon in the chat",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Plugin 0.2.6 from main in VS Code, no game needed. Step 3 is a Look: does the icon show in the chat as a picture? Holds up the 0.2.6 release",
+     "waits": "owner",
+     "ref": "EC6"
     }
    ],
    "ownerSpotTests": [],
@@ -6075,11 +6096,6 @@ window.EDGE_STATUS = {
      "who": "EDGEdeck",
      "what": "edgedeck-mcp to read EDGEdeck's Library Path setting when it gets no --library, so Codex users can use a library outside the default (Codex has no plugin options)",
      "ref": "EDGEdeck#20"
-    },
-    {
-     "who": "EDGEmap",
-     "what": "@edgemodders/edgemap-mcp on npm, after EDGEmap's first release; the plugin adds it then, after its probe",
-     "ref": "EDGEmap X1"
     }
    ],
    "ownerActions": [
@@ -6090,15 +6106,20 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EC5",
-     "what": "Run EDGEchat's Codex test, steps 1 to 10 (EDGEchat docs/testing.md on the branch codex-test, section Codex): sign in to Codex with your OpenAI or ChatGPT account in a scratch CODEX_HOME, then the session steps; the game running for steps 8 and 9 (REDnode's sign-in, api_call asking)",
+     "what": "Run EDGEchat's Codex test, steps 1 to 11 (EDGEchat docs/testing.md on the branch codex-test, section Codex): sign in to Codex with your OpenAI or ChatGPT account in a scratch CODEX_HOME, then the session steps; the game running for steps 8 and 9 (REDnode's sign-in, api_call asking)",
      "since": "2026-12-09"
+    },
+    {
+     "ref": "EC6",
+     "what": "Run EDGEchat's \"edgemap in a session\" test (docs/testing.md, 4 steps, no game): update the plugin to 0.2.6 from main and reload VS Code, run /edge:setup, ask for a new EDGEmap map with one district and an icon for it, and say whether the icon shows in the chat",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-13 (EDGEdeck#20 filed for Codex's library; the next release is still 0.2.5)"
+   "checkedBy": "EDGEchat session, 2026-12-13 (edgemap-mcp 0.2.0 added after its probe: the next release is 0.2.6; edgemap in a session waits on the owner, EC6)"
   },
   {
    "name": "REDsave",
