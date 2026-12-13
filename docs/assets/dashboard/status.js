@@ -5115,7 +5115,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
    "stage": "released",
@@ -5498,12 +5498,17 @@ window.EDGE_STATUS = {
      "what": "Run in-game test 13 with REDnode's session (docs/testing.md): Angie, spawned with her tag in a workspot, says a game line through a scene EDGEquest wrote, with voice, subtitle and lips; the scene ends and she is back in her workspot; it plays again; V's registered made line plays on her. Passed 2026-12-12",
      "since": "2026-12-12",
      "done": "2026-12-12"
+    },
+    {
+     "ref": "EQ17",
+     "what": "Say go (or not) in EDGEquest's session for two small requests: #10, MCP tool annotations so Codex asks only before changes (EDGEchat), and #11, a wiki book button on each view and editor tab, as REDcode has (REDcode). Both could ship in 0.2.0",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
