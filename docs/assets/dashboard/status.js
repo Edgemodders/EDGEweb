@@ -3147,7 +3147,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-07",
    "commitsSinceTag": 4,
    "sessions": [
-    "REDnode, EDGEHack & REDagent"
+    "REDbridge (GPL borders)"
    ],
    "wiki": "wiki/redbridge/",
    "plan": {
@@ -3456,7 +3456,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
   },
   {
    "name": "EDGEdeck",
