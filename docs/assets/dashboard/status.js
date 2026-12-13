@@ -3785,7 +3785,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEbuilder",
    "code": "EB",
-   "ownerSeq": 6,
+   "ownerSeq": 8,
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
    "stage": "released",
@@ -3949,7 +3949,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B4c",
-      "title": "Quest places",
+      "title": "Quest places (#3): asked for now by the owner on 2026-12-13; plan docs/quest-places.md draft 1 (probe B4c-0, then places, bake, the happening's stage) waits for their agreement (EB8)",
       "status": "planned"
      },
      {
@@ -4015,7 +4015,7 @@ window.EDGE_STATUS = {
       "what": "Held until RED4ext, redscript and Codeware support game 2.51 (the owner's word in EDGEbuilder's chat, 2026-12-10, as for Hong Kong, EDGEmap and REDnode)"
      },
      {
-      "what": "The owner's go in EDGEbuilder's chat, with whether the Preview drawer fix (EB5) rides in 0.14.1 (then its step 4 gates it)",
+      "what": "The owner's go in EDGEbuilder's chat, with whether the Preview drawer fix (EB5) and the wiki button (#14, EB7) ride in 0.14.1 (then their tests gate it; a release before the wiki test passes switches Features.wiki off)",
       "go": true
      },
      {
@@ -4030,6 +4030,15 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEbuilder session, 2026-12-10"
    },
    "handTests": [
+    {
+     "name": "The wiki from each tab and drawer (#14, Unreleased, in REDnode's host, then in game)",
+     "steps": 10,
+     "status": "not run",
+     "ranBy": "script, then owner",
+     "waits": "script",
+     "ref": "EB7",
+     "note": "Built 2026-12-13 at the owner's go (473229f), in the form they chose on 2026-12-12: a book beside Edit and in each drawer opens its wiki page in a drawer at the screen's left, with Open in browser. npm run check:wiki passed against the live wiki; steps 1, 2, 4 and 5 were checked in REDnode's host the same day, not as the test. Steps 1 to 6 are for EDGEweb's script in REDnode's host (Looks in 1, 2 and 4); 7 to 10 then wait for the owner in game (EB7). docs/testing.md, \"The wiki from each tab and drawer\""
+    },
     {
      "name": "The Preview drawer's empty picture (Unreleased, in REDnode's host, then in game)",
      "steps": 5,
@@ -4321,16 +4330,27 @@ window.EDGE_STATUS = {
     {
      "ref": "EB6",
      "what": "Say go (and when: now, or after the next phase) for the wiki button (#14): a book button on each tab and drawer opens its wiki page in a left drawer in the game, with Open in browser (the form the owner chose on 2026-12-12)",
-     "since": "2026-12-12"
+     "since": "2026-12-12",
+     "done": "2026-12-13"
+    },
+    {
+     "ref": "EB7",
+     "what": "Run steps 7 to 10 of EDGEbuilder's test \"The wiki from each tab and drawer\" in game once a build with it is deployed (after EDGEweb's script runs steps 1 to 6 in REDnode's host): links and scrolling inside the drawer, no window opening, Open in browser, the app key",
+     "since": "2026-12-13"
+    },
+    {
+     "ref": "EB8",
+     "what": "Agree the B4c Quest places plan (#3) in EDGEbuilder's chat: docs/quest-places.md draft 1, ten numbered recommendations (probe first; spots, trigger areas and map markers first, people with the happening's stage later; B4-4 and B5-4 move back)",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
     "Import is slow: about 2 minutes for a 4096 px model",
     "Watch (B2d-2) cannot work until EDGEfab #6 keeps unchanged textures",
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
-    "EDGEbuilder #3 (quest places) waits on purpose: it is phase B4c, planned with EDGEquest's Q4"
+    "B4c Quest places (#3): the owner asked to build it now (2026-12-13), ahead of B4-4 and B5-4; its probe needs a game where a baked sector loads, unproven on the owner's 2.51 build (REDbridge writes 2.5 sectors)"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
+   "checkedBy": "EDGEbuilder session, 2026-12-13 (the wiki button built at the owner's go, 473229f, EB6 done; its hand test added, waits for the script, then EB7; B4c's plan drafted, 1905b0f, waits for the owner's agreement, EB8), EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
   },
   {
    "name": "EDGEwave",
