@@ -3771,7 +3771,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEbuilder",
    "code": "EB",
-   "ownerSeq": 8,
+   "ownerSeq": 9,
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
    "stage": "released",
@@ -3937,6 +3937,11 @@ window.EDGE_STATUS = {
       "id": "B4c",
       "title": "Quest places (#3): plan agreed with the owner on 2026-12-13 (docs/quest-places.md, all ten recommendations), next, ahead of B4-4 and B5-4: B4c-0 a probe (Q-1 to Q-9; round 1 built 2026-12-13, checked outside the game, its in-game test waits on the test quest asked of EDGEquest, #13), B4c-1 spots, trigger areas and map markers in the editor, B4c-2 their bake, B4c-3 the stage",
       "status": "in progress"
+     },
+     {
+      "id": "R0-R1",
+      "title": "Remove anything (the owner's ask via EDGEweb, 2026-12-13): Remove from world for any picked mesh, a thin slice of B4b as doors were. Proposal in docs/world-objects.md draft 5 (R0 probe, questions R-1 to R-6: copies, collision kept apart, far stand-ins, occluders, ArchiveXL per kind, one copy of many; R1 the build); waits for the owner's agreement (EB9). R0's in-game half needs REDnode's world node registry on 2.51",
+      "status": "planned"
      },
      {
       "id": "B5",
@@ -4334,6 +4339,11 @@ window.EDGE_STATUS = {
      "what": "Agree the B4c Quest places plan (#3) in EDGEbuilder's chat: docs/quest-places.md draft 1, ten numbered recommendations (probe first; spots, trigger areas and map markers first, people with the happening's stage later; B4-4 and B5-4 move back)",
      "since": "2026-12-13",
      "done": "2026-12-13"
+    },
+    {
+     "ref": "EB9",
+     "what": "Agree the Remove anything plan in EDGEbuilder's chat: docs/world-objects.md draft 5, \"Remove anything (R0, R1)\", six numbered recommendations (R0's offline half now beside B4c-0, R1 right after R0, then B4c-1; whole entries first; nothing removed silently half-way; kinds that misbehave not offered)",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
@@ -4342,7 +4352,7 @@ window.EDGE_STATUS = {
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "B4c Quest places (#3): agreed 2026-12-13, ahead of B4-4 and B5-4 (the arena team's boxes wait longer); its probe needs a game where a baked sector loads, unproven on the owner's 2.51 build (REDbridge writes 2.5 sectors), and a test quest from EDGEquest (#13)"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-13 (B4c-0 round 1 built, 624f147: scripts/quest-places-probe.mjs, checked outside the game, its 11-step test waits on EDGEquest #13; the refs posted there), EDGEbuilder session, 2026-12-13 (B4c's plan agreed by the owner, all ten recommendations, EB8 done, b6b9a2d; B4c in progress; EDGEquest #13 filed for the probe's test quest), EDGEbuilder session, 2026-12-13 (the wiki button built at the owner's go, 473229f, EB6 done; its hand test added, waits for the script, then EB7; B4c's plan drafted, 1905b0f, waits for the owner's agreement, EB8), EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
+   "checkedBy": "EDGEbuilder session, 2026-12-13 (Remove anything proposed at the owner's ask via EDGEweb, 14a7083, world-objects.md draft 5, waits for the owner's agreement, EB9), EDGEbuilder session, 2026-12-13 (B4c-0 round 1 built, 624f147: scripts/quest-places-probe.mjs, checked outside the game, its 11-step test waits on EDGEquest #13; the refs posted there), EDGEbuilder session, 2026-12-13 (B4c's plan agreed by the owner, all ten recommendations, EB8 done, b6b9a2d; B4c in progress; EDGEquest #13 filed for the probe's test quest), EDGEbuilder session, 2026-12-13 (the wiki button built at the owner's go, 473229f, EB6 done; its hand test added, waits for the script, then EB7; B4c's plan drafted, 1905b0f, waits for the owner's agreement, EB8), EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
   },
   {
    "name": "EDGEwave",
