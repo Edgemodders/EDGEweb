@@ -8580,7 +8580,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-13",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode session (Claude), 2026-12-13 (E1 and E2 built, hand tests written and not run; the owner's design choices recorded)",
+   "checkedBy": "REDnode session (Claude), 2026-12-13 (the spike partly run in the game: our own point cloud showed; the jack-in chair not run)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -8592,7 +8592,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SP",
-      "title": "The spike: a point cloud of our own in the game's format, a metal piece and a stand-in sun beside it, and a netrunner chair V sits in. The offline half is done (the game's position texture decoded, our own written through REDbridge); the in-game half is not run",
+      "title": "The spike: a point cloud of our own in the game's format, a metal piece and a stand-in sun beside it, and a netrunner chair V sits in. In the game on 2026-12-13 our own 262,144 points showed, in their colours; the game's Blackwall did not show outside its scene (parked: the boundary will be a cloud of our own); the chair is not run",
       "status": "built, tests pending"
      },
      {
@@ -8625,9 +8625,9 @@ window.EDGE_STATUS = {
     {
      "name": "The cyberspace spike in the game",
      "steps": 11,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC (outside every repo). In REDnode's Console: the game's own point cloud spawned outside its quest, our cloud at two scales, a metal floor piece and a glowing cube as a sun (6 steps); then the Jack-in spike app: a netrunner chair and V's sitting poses (5 steps). The archive and the app are in the dev PC's game",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC (outside every repo). In REDnode's Console: the game's own point cloud spawned outside its quest, our cloud at two scales, a metal floor piece and a glowing cube as a sun (6 steps); then the Jack-in spike app: a netrunner chair and V's sitting poses (5 steps). The archive and the app are in the dev PC's game. Run on 2026-12-13 (game 2.51), four rounds: the game's cloud entity and our own cloud (through an entity file with an instance count) showed, colours right, points still; the metal floor and the sun at 400 m showed; a bare mesh spawn of a cloud draws nothing; the game's Blackwall did not show, even as a copy on the Default layer. Left: the Jack-in spike app (5 steps), and whether metal hides and reflects points and the sun glows",
      "waits": "owner",
      "ref": "ES3"
     },
@@ -8652,7 +8652,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of the spike in the game (ES3): whether our points draw decides the bake",
+    "The rest of the spike (ES3): the Jack-in spike app",
     "The owner's hand tests of the editor, E1 and E2 (ES4)"
    ],
    "ownerActions": [
@@ -8668,7 +8668,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES3",
-     "what": "Run the cyberspace spike in the game: the Console lines and the Jack-in spike app, 11 steps in the README of Projects\\CyberspaceSpike. Look: do our points draw, do their colours show, does the metal piece hide and reflect them, does the glowing cube work as a sun, and does V sit in the chair?",
+     "what": "Finish the cyberspace spike in the game: the Jack-in spike app, 5 steps in the README of Projects\\CyberspaceSpike (the Console half ran on 2026-12-13: our points draw). Look: does V sit in the chair, facing the right way, and stand up again?",
      "since": "2026-12-13"
     },
     {
@@ -8678,7 +8678,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [
-    "Unverified until the spike runs: that a mod's own points draw with the game's cyberspace material",
+    "The game's Blackwall entity does not show outside its scene (cause not found): the boundary needs a wall of our own",
     "The editor has never run inside VS Code: built and checked by unit tests and a headless page only",
     "The point cloud has no collision: walkable ground is unseen box colliders, so sloped or curved floors are approximations",
     "The glitch post effects (pixel sorting, datamoshing), V's cyberspace body and the reveal animations are not researched"
