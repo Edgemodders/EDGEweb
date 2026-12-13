@@ -5796,7 +5796,7 @@ window.EDGE_STATUS = {
       "what": "Release notes: version.json 1.143.3 (a58dee1); the CHANGELOG section with its Nexus summary (checked), the README status line and badge ready on the edgemap branch"
      },
      {
-      "what": "An unticked Release run builds it and check-build passes with every pin"
+      "what": "An unticked Release run builds it and check-build passes with every pin. Run 49112101773 at a58dee1 passed with the raised pins (2026-12-13, 19 minutes); the last one runs after EDGEmap is merged"
      },
      {
       "what": "The owner's go: the Release workflow with Make a release ticked",
