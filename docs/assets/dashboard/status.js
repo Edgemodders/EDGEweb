@@ -3935,8 +3935,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B4c",
-      "title": "Quest places (#3): asked for now by the owner on 2026-12-13; plan docs/quest-places.md draft 1 (probe B4c-0, then places, bake, the happening's stage) waits for their agreement (EB8)",
-      "status": "planned"
+      "title": "Quest places (#3): plan agreed with the owner on 2026-12-13 (docs/quest-places.md, all ten recommendations), next, ahead of B4-4 and B5-4: B4c-0 a probe (Q-1 to Q-9) with a test quest asked of EDGEquest (#13), B4c-1 spots, trigger areas and map markers in the editor, B4c-2 their bake, B4c-3 the stage",
+      "status": "in progress"
      },
      {
       "id": "B5",
@@ -4293,6 +4293,11 @@ window.EDGE_STATUS = {
      "who": "REDcode",
      "what": "A plugin contract in its sector view, so EDGEbuilder for VS Code adds scenes on top of it: designed, agreed 2026-12-04, not built (P1 then P2, after REDcode's world index unless E1 to E4 are scheduled sooner)",
      "ref": "REDcode #35"
+    },
+    {
+     "who": "EDGEquest",
+     "what": "A test quest for B4c-0, the quest places probe: a map marker, trigger areas (with and without a quest prefab), a community, an empty crowd area and a prefab variant on the probe's NodeRefs (filed 2026-12-13)",
+     "ref": "EDGEquest #13"
     }
    ],
    "ownerActions": [
@@ -4327,16 +4332,17 @@ window.EDGE_STATUS = {
     {
      "ref": "EB8",
      "what": "Agree the B4c Quest places plan (#3) in EDGEbuilder's chat: docs/quest-places.md draft 1, ten numbered recommendations (probe first; spots, trigger areas and map markers first, people with the happening's stage later; B4-4 and B5-4 move back)",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-13"
     }
    ],
    "risks": [
     "Import is slow: about 2 minutes for a 4096 px model",
     "Watch (B2d-2) cannot work until EDGEfab #6 keeps unchanged textures",
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
-    "B4c Quest places (#3): the owner asked to build it now (2026-12-13), ahead of B4-4 and B5-4; its probe needs a game where a baked sector loads, unproven on the owner's 2.51 build (REDbridge writes 2.5 sectors)"
+    "B4c Quest places (#3): agreed 2026-12-13, ahead of B4-4 and B5-4 (the arena team's boxes wait longer); its probe needs a game where a baked sector loads, unproven on the owner's 2.51 build (REDbridge writes 2.5 sectors), and a test quest from EDGEquest (#13)"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-13 (the wiki button built at the owner's go, 473229f, EB6 done; its hand test added, waits for the script, then EB7; B4c's plan drafted, 1905b0f, waits for the owner's agreement, EB8), EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
+   "checkedBy": "EDGEbuilder session, 2026-12-13 (B4c's plan agreed by the owner, all ten recommendations, EB8 done, b6b9a2d; B4c in progress; EDGEquest #13 filed for the probe's test quest), EDGEbuilder session, 2026-12-13 (the wiki button built at the owner's go, 473229f, EB6 done; its hand test added, waits for the script, then EB7; B4c's plan drafted, 1905b0f, waits for the owner's agreement, EB8), EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
   },
   {
    "name": "EDGEwave",
