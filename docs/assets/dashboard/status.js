@@ -4681,7 +4681,6 @@ window.EDGE_STATUS = {
     "needs": [
      "RED4ext, redscript and Codeware support game 2.51 (the owner's hold, which holds for EDGEmat, 2026-12-10)",
      "The owner's go (the Nexus account fixed 2026-12-10)",
-     "Layers on a prop's part (#22) passed: only step 5's look is left, the owner's (EM11)",
      "Clear coat in the 3D view passed: CC1 and CC2 passed (CC1 the owner's yes on the pictures, 2026-12-09); CC3, the owner's side-by-side with the game once it runs on 2.51, is left (EM13)",
      "Eyes in the 3D view passed: EV1 to EV3 by script; EV4, the owner's look beside the game",
      "Skin in the 3D view passed: SK1 to SK3 by script; SK4, the owner's look beside the game",
@@ -4719,12 +4718,6 @@ window.EDGE_STATUS = {
       "what": "Hair in the 3D view (M5 step 4, built 2026-12-10): HV1 to HV3 as expected by EDGEweb's script (2026-12-10); HV4, the owner's look beside the game, is left",
       "refs": [
        "EM13"
-      ]
-     },
-     {
-      "what": "Layers on a prop's part (#22): the owner's answer to step 5's look",
-      "refs": [
-       "EM11"
       ]
      },
      {
@@ -4829,12 +4822,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Layers on a prop's part (#22)",
-     "waits": "owner",
-     "ref": "EM11",
      "steps": 6,
-     "status": "partly run",
-     "ranBy": "EDGEweb by script, 2026-12-06",
-     "note": "Built 2026-12-06 (d6acaff) for EDGEfab's FM. EDGEweb by script 2026-12-06: every step as expected, step 4 after its fix (c5c3a3c: the setup editor reads the project's own mask; rerun the same night). Step 5's look waits on the owner (EM11, on Looks to judge). The in-game look is EDGEfab's FMa."
+     "status": "passed",
+     "ranBy": "EDGEweb by script, 2026-12-06; step 5's look the owner, 2026-12-12",
+     "note": "Built 2026-12-06 (d6acaff) for EDGEfab's FM. EDGEweb by script 2026-12-06: every step as expected, step 4 after its fix (c5c3a3c: the setup editor reads the project's own mask; rerun the same night). Step 5's look: the owner's yes on Overnight Results, 2026-12-12 (EM11). The in-game look is EDGEfab's FMa."
     },
     {
      "name": "Reveal in File Explorer (#21)",
@@ -5056,12 +5047,13 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EM11",
-     "what": "Answer step 5's look in \"Layers on a prop's part\" (#22) on the Overnight Results page's Looks to judge: two pictures of the vending machine in REDcode's 3D view, weathered then default; is the body a patchwork of rust, dirt and red while every other part looks the same? The last open step for 0.4.0",
-     "since": "2026-12-06"
+     "what": "Answer step 5's look in \"Layers on a prop's part\" (#22) on the Overnight Results page's Looks to judge: two pictures of the vending machine in REDcode's 3D view, weathered then default; is the body a patchwork of rust, dirt and red while every other part looks the same? The last open step for 0.4.0. Done: the owner answered Yes",
+     "since": "2026-12-06",
+     "done": "2026-12-12"
     },
     {
      "ref": "EM10",
-     "what": "Say go in EDGEmat's chat for the 0.4.0 release once RED4ext, redscript and Codeware support 2.51 (your hold, which holds for EDGEmat, 2026-12-10); the Nexus account fixed 2026-12-10 (every test for it has passed but the owner's looks: step 5 in Layers on a prop's part, EM11, and CC3 and DC4, EM13, CC3 once the game runs on 2.51; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
+     "what": "Say go in EDGEmat's chat for the 0.4.0 release once RED4ext, redscript and Codeware support 2.51 (your hold, which holds for EDGEmat, 2026-12-10); the Nexus account fixed 2026-12-10 (every test for it has passed but the owner's looks beside the game, EM13: SK4, EV4, HV4, CC3, DC4; step 5 in Layers on a prop's part, EM11, passed 2026-12-12; README status and badge first; then the test build's install, the Marketplace install and Connect an assistant)",
      "since": "2026-12-04"
     },
     {
@@ -5115,7 +5107,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
