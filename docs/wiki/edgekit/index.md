@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEkit
 order: 0
 description: "EDGEkit, the EDGEmodders editor: one free app for Windows with the EDGE modding tools already installed, and an extension pack that installs them in VS Code."
-reviewed: 2026-11-27
+reviewed: 2026-12-13
 ---
 
 # EDGE<span class="y">kit</span>
@@ -35,6 +35,7 @@ Both give you the same tools. The app adds Claude Code, the AI assistant, at its
 | EDGEquest | Read the game's quests and write your own | [EDGEquest](../edgequest/) |
 | EDGEhack | Change the game's quickhacks and make new ones | [EDGEhack](../edgehack/) |
 | EDGEfab | Turn a 3D model, or your own words, into a prop the game can use | [EDGEfab](../edgefab/) |
+| EDGEmap | Make a new city for the game's map screen, with markers, districts and gangs, baked into a mod | [EDGEmap](../edgemap/) |
 | REDsave | Search your save games, keep sets of them and name them | [REDsave's docs](https://edgemodders.github.io/REDsave/) |
 | Redscript IDE, by jac3km4 | Help with redscript, the game's scripting language, for those who write it | |
 | REDnode HUD | The dark theme EDGEkit starts in | |
@@ -68,8 +69,8 @@ EDGEkit and the EDGE tools are free and open source. Claude Code is Anthropic's,
 
 | | |
 |---|---|
-| **The app** | A preview. The latest is 1.143.2 (2026-11-26), for Windows x64: a security fix for Nexus Mods download links (see [Install the app](install.html#2-the-nexus-mods-box)). 1.143.1 (2026-11-19) moved to a newer Code - OSS and added EDGEfab |
-| **The extension pack** | A preview. The latest is 0.7.1 (2026-11-20), on the VS Code Marketplace and Open VSX |
+| **The app** | A preview. The latest is 1.143.3 (2026-12-13), for Windows x64: it adds EDGEmap and brings every built-in tool up to its latest release. 1.143.2 (2026-11-26) was a security fix for Nexus Mods download links (see [Install the app](install.html#2-the-nexus-mods-box)) |
+| **The extension pack** | A preview. The latest is 0.8.0 (2026-12-13), with EDGEmap, on the VS Code Marketplace and Open VSX |
 | **Good to know** | The installer isn't signed yet, so Windows may warn before it runs. Updating with **Restart to Update** is tested: a released 1.143.1 updated itself to 1.143.2 with one click (2026-11-27) |
 | **Next** | Following newer releases of Code - OSS, the open-source editor EDGEkit is built from. A Linux build may come later |
 

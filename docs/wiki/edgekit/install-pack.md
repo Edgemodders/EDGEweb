@@ -4,7 +4,7 @@ nav_title: Install the extension pack
 section: EDGEkit
 order: 3
 description: "Install the EDGEkit extension pack in VS Code or VSCodium to get the EDGE tools there in one go: what it installs in each editor, first steps, updates and uninstalling."
-reviewed: 2026-11-26
+reviewed: 2026-12-13
 ---
 
 # Install the <span class="y">EDGEkit</span> extension pack
@@ -32,6 +32,7 @@ The EDGEkit extension pack is one extension that installs the published EDGE ext
 | [EDGEquest](../edgequest/) | The quest maker: read the game's quests, write your own | Yes | Yes |
 | [EDGEhack](../edgehack/) | The quickhack editor | Yes (from pack 0.7.1) | Yes |
 | [EDGEfab](../edgefab/) | The asset maker: props from a 3D model or your words | Yes | Yes |
+| [EDGEmap](../edgemap/) | The map maker: new cities for the game's map screen, baked into a mod | Yes (from pack 0.8.0) | Yes (from pack 0.8.0) |
 | [REDsave](https://edgemodders.github.io/REDsave/) | The save game manager | Yes | Yes |
 | REDnode HUD | A dark theme in the EDGE house style | Yes | Yes |
 | Redscript IDE, by jac3km4 | Language support for redscript, the game's scripting language | Yes | No |
@@ -48,7 +49,7 @@ New EDGE tools join the pack as they are published. If you installed an older pa
 2. Search for **EDGEkit** and pick the one published by Edgemodders (id `edgemodders.edgekit`).
 3. Press **Install**. VS Code installs the pack and every extension in it.
 
-When it finishes, each tool has its own icon in the activity bar, the strip down the left edge of the window: REDcode, EDGEdeck, EDGEmat, EDGEwave, EDGEquest, EDGEhack, EDGEfab and REDsave.
+When it finishes, each tool has its own icon in the activity bar, the strip down the left edge of the window: REDcode, EDGEdeck, EDGEmat, EDGEwave, EDGEquest, EDGEhack, EDGEfab, EDGEmap and REDsave.
 
 Or install it from a terminal:
 
@@ -73,11 +74,12 @@ The pack installs the extensions; each still has its own first steps.
 | EDGEquest | See [Install and set up EDGEquest](../edgequest/install.html) |
 | EDGEhack | Needs REDcode set up. See [Install and set up EDGEhack](../edgehack/install.html) |
 | EDGEfab | Needs Windows x64. A Tripo key only to make props from words. See [Install EDGEfab](../edgefab/install.html) |
+| EDGEmap | Click its icon, then **New Map**. Add to Project needs REDbridge, which REDcode fetches. See [EDGEmap](../edgemap/) |
 | REDnode HUD | Optional: pick it with **Preferences: Color Theme** |
 
 ## Updates
 
-Each extension updates itself, as VS Code extensions normally do. When a new EDGE tool is published, a new version of the pack adds it. The latest pack is 0.7.1 (2026-11-20): 0.7.0 added EDGEfab, and 0.7.1 EDGEhack in VS Code.
+Each extension updates itself, as VS Code extensions normally do. When a new EDGE tool is published, a new version of the pack adds it. The latest pack is 0.8.0 (2026-12-13), which added EDGEmap. Before it, 0.7.0 added EDGEfab, and 0.7.1 EDGEhack in VS Code.
 
 ## Uninstalling
 
