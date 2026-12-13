@@ -4,7 +4,7 @@ nav_title: Spoken lines
 section: EDGEdirector
 order: 12
 description: "EDGEdirector's line lane: an actor's spoken lines on a lane under their track, picked from the game's own lines by a voice. Adding the lane, choosing a voice and a line, the rules of a line clip, and what is not built yet."
-reviewed: 2026-12-12
+reviewed: 2026-12-13
 ---
 
 # <span class="y">Spoken</span> lines
@@ -13,7 +13,7 @@ reviewed: 2026-12-12
 
 An actor can have spoken lines beside the body's clips. They go on a **line lane**, a lane of its own under the actor's track, so a line starts and ends at its own times while the body goes on with its clips.
 
-**Only the editor's half is built (0.0.56).** Lines do not play in the game yet, and the preview shows their words without the voice. The line lane and its lines passed a test by script in VS Code on 2026-12-12 (0.0.55); writing the lines' game scenes (0.0.56) has not been tested in VS Code yet. The plan for the whole feature is on [EDGEdirector's own site](https://edgemodders.github.io/EDGEdirector/lines.html).
+**Built, and not tested in the game yet (0.0.58 with the game app 0.11.0).** The line lane and its lines passed a test by script in VS Code on 2026-12-12 (0.0.55). Writing the lines' game scenes (0.0.56) and saying them in the game (0.0.58) have not been tested yet, in VS Code or in the game. The preview shows a line's words without the voice. The plan for the whole feature is on [EDGEdirector's own site](https://edgemodders.github.io/EDGEdirector/lines.html).
 
 ## Add a line lane
 
@@ -56,13 +56,32 @@ In the game each line is a small scene of the game's own kind. When you save a s
 
 **EDGEdirector: Write the Lines' Scenes** in the Command Palette does the same on demand and says how it went. A scene speaks 32 lines at most in the game. A line added with 0.0.54 or 0.0.55 says to delete it and add it again.
 
+## In the game
+
+**Not tested in the game yet.** With the game app 0.11.0, **Play** in the game app and **Play in Game** in VS Code have each actor say their lines, with lips, voice and subtitle, while the body goes on with its clips.
+
+| It needs | |
+|---|---|
+| REDnode 0.92.3 or later | It starts each line's scene and swaps the scene's lines into the game |
+| ArchiveXL | It adds the lines' phase to the game |
+| The game app 0.11.0 | Its download also puts `edgedirector_lines.archive` and `edgedirector_lines.archive.xl` into the game's `archive\pc\mod`. Load a save once after installing: the game reads them then |
+| The lines' scenes written | Save the scene in VS Code with EDGEquest installed (above) |
+
+When a part is missing, the scene plays without its lines and the game app's notes say which.
+
+| Know | |
+|---|---|
+| Stop | A line that has started is let end before the cast is removed: the window reads "Waiting for a line to end" |
+| Two lines of one actor | The second must start about 3 seconds after the first has ended, or it is left out, with a note |
+| A play from the middle, or a jump into a line | That line is not said part way in |
+| Saving the game | Do not save while a line is being said: a save made then may leave lines silent until the game is started again (likely, not proven) |
+
 ## Not built yet
 
 | | |
 |---|---|
 | The voice heard in the preview | No way to play the game's voice files in VS Code yet |
-| Lines in the game, with lips, voice and subtitle | The next part; its scenes are written already |
 | Lines you write yourself, with a made voice | Later |
 | V speaking | Later |
 
-An older game app (0.9.0 and before) refuses a scene that has a line lane: it needs the game app 0.10.0.
+An older game app (0.9.0 and before) refuses a scene that has a line lane: it needs the game app 0.10.0 or later.
