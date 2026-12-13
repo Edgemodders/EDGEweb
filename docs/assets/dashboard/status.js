@@ -8220,7 +8220,7 @@ window.EDGE_STATUS = {
    "ownerSeq": 11,
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
-   "stage": "in development",
+   "stage": "released",
    "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
@@ -8270,46 +8270,29 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.2.0",
     "needs": [
-     "The hand test of the editor (E1, E2)",
-     "The hand tests of Add to Project: in the editor, and the baked map in the game",
-     "Several map mods installed together (each replaces the game's menu list today)"
+     "Nexus pages 41085 (EDGEmap) and 41086 (Hong Kong) published by the owner, once the frameworks support game 2.51"
     ],
-    "state": "building",
+    "state": "gated",
     "gates": [
      {
-      "what": "The editor's hand tests, by the owner: the map editor, markers, districts and gangs (E1, E2) and Add to Project in the editor (E3). Both ran as expected by script",
-      "refs": [
-       "MP3"
-      ]
-     },
-     {
-      "what": "The baked map in the game (E3, and the script half of E4, the hub's Maps list): its first run in the game, then the fixes it calls for",
-      "refs": [
-       "MP4"
-      ]
-     },
-     {
-      "what": "E4's spike, several map mods installed together (each replaces the game's menu list today): not built"
-     },
-     {
-      "what": "E5's own work: the docs, the pictures, the Nexus page's text and the changelog's release section: not started"
-     },
-     {
-      "what": "The owner's word that Nexus uploads may go on: given on 2026-12-10 (the account is fixed). The extension's Nexus page is mod 41085; its description is still the repo's draft, not pushed",
+      "what": "Every hand test of 0.2.0 passed (the owner's and the script's)",
       "go": true,
-      "done": "2026-12-10"
+      "done": "2026-12-13"
      },
      {
-      "what": "RED4ext, redscript and Codeware supporting game 2.51 (the owner, 2026-12-10: no release before, in case it changes anything). Then, in the order agreed that day: the Hong Kong mod's GitHub release (it carries the starter), the owner's test of EDGEmap from a local build with the real starter download, EDGEmap's release, both Nexus pages published, then the EDGE plugin (EDGEchat) and EDGEkit"
+      "what": "The owner's go",
+      "go": true,
+      "done": "2026-12-13"
      },
      {
-      "what": "The owner's choice of the dragged marker's height rule (one of three; the one built was chosen in the owner's place)",
-      "go": true
+      "what": "Both Nexus pages published by the owner (the releases uploaded to them unpublished)",
+      "refs": [
+       "MP11"
+      ]
      }
-    ],
-    "gatesBy": "REDnode session (EDGEmap is worked from it), 2026-12-10"
+    ]
    },
    "handTests": [
     {
