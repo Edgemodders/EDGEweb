@@ -8418,6 +8418,88 @@ window.EDGE_STATUS = {
    ]
   },
   {
+   "name": "EDGEspace",
+   "code": "ES",
+   "ownerSeq": 3,
+   "group": "In development",
+   "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
+   "stage": "research",
+   "version": "0.0.1",
+   "lastTag": null,
+   "lastTagDate": null,
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 0,
+   "sessions": [],
+   "checkedBy": "REDnode session (Claude), 2026-12-13 (the repo set up at the owner's word; the entry made with it)",
+   "plan": {
+    "name": "Research and the first design",
+    "source": "docs/design.md, docs/index.md",
+    "phases": [
+     {
+      "id": "S0",
+      "title": "Repo and scaffold",
+      "status": "done"
+     },
+     {
+      "id": "SP",
+      "title": "The spike: a point cloud of our own in the game's format, a metal piece and a stand-in sun beside it, and a netrunner chair V sits in. The offline half is done (the game's position texture decoded, our own written through REDbridge); the in-game half is not run",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "D1",
+      "title": "The design: the level file, then the phases (a bake from one model, entering and leaving, the editor with its preview, the sky dome and the sun, the look)",
+      "status": "planned"
+     }
+    ]
+   },
+   "nextRelease": {
+    "version": null,
+    "needs": [
+     "Still research: nothing to install yet, and no release plan"
+    ],
+    "state": "no release planned",
+    "gates": [],
+    "gatesBy": "REDnode session (Claude), 2026-12-13"
+   },
+   "handTests": [
+    {
+     "name": "The cyberspace spike in the game",
+     "steps": 11,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC (outside every repo). In REDnode's Console: the game's own point cloud spawned outside its quest, our cloud at two scales, a metal floor piece and a glowing cube as a sun (6 steps); then the Jack-in spike app: a netrunner chair and V's sitting poses (5 steps). The archive and the app are in the dev PC's game",
+     "waits": "owner",
+     "ref": "ES3"
+    }
+   ],
+   "ownerSpotTests": [],
+   "waitingOn": [
+    "The owner's run of the spike in the game (ES3): whether our points draw decides the whole approach"
+   ],
+   "ownerActions": [
+    {
+     "ref": "ES1",
+     "what": "Upload the GitHub social preview (docs/assets/brand/social.png, Settings > General)",
+     "since": "2026-12-13"
+    },
+    {
+     "ref": "ES2",
+     "what": "Check that the organisation secrets VSCE_PAT, OVSX_PAT and NEXUS_KEY reach the EDGEspace repo (needed only at a first release)",
+     "since": "2026-12-13"
+    },
+    {
+     "ref": "ES3",
+     "what": "Run the cyberspace spike in the game: the Console lines and the Jack-in spike app, 11 steps in the README of Projects\\CyberspaceSpike. Look: do our points draw, do their colours show, does the metal piece hide and reflect them, does the glowing cube work as a sun, and does V sit in the chair?",
+     "since": "2026-12-13"
+    }
+   ],
+   "risks": [
+    "Unverified until the spike runs: that a mod's own points draw with the game's cyberspace material",
+    "The point cloud has no collision: walkable ground is unseen box colliders, so sloped or curved floors are approximations",
+    "The glitch post effects (pixel sorting, datamoshing), V's cyberspace body and the reveal animations are not researched"
+   ]
+  },
+  {
    "name": "VATS",
    "code": "VA",
    "ownerSeq": 3,
