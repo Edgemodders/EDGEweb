@@ -8217,7 +8217,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmap",
    "code": "MP",
-   "ownerSeq": 9,
+   "ownerSeq": 10,
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "in development",
@@ -8227,7 +8227,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-12",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the owner: both first releases wait for the frameworks' game 2.51 releases, MP8 answered; Hong Kong 0.0.1 is prepared, every test passed; EDGEmap's release also waits for the 5-step recheck by script and the local-build test after Hong Kong's GitHub release; MP9, the page's permissions, is open)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (the Hong Kong mod 0.0.1 released at the owner's ask: GitHub v0.0.1 with both zips, and its Nexus page's first file, the page kept unpublished by the owner until the frameworks support game 2.51; EDGEmap's last two tests are the owner's, MP10; MP9, the Hong Kong page's permissions, is open)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8313,6 +8313,15 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "EDGEmap from a local build, with the real starter (0.2.0, the last test before the first release)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "docs/testing.md. Editor only, no game, one Look step. The extension installed from its VSIX (edgemap-0.2.0.vsix at the repo's root, built from main on 2026-12-13), fetching the starter from the Hong Kong mod's release, out since 2026-12-13, then Add to Project on it",
+     "waits": "owner",
+     "ref": "MP10"
+    },
+    {
      "name": "The Hong Kong mod: streets and more fast travel points (HongKong 0.0.1, built 2026-12-13)",
      "steps": 7,
      "status": "passed",
@@ -8332,9 +8341,10 @@ window.EDGE_STATUS = {
      "name": "Add-a-gang by Enter, and a map moved into its project (0.2.0, on main)",
      "steps": 5,
      "status": "not run",
-     "ranBy": "script",
-     "note": "docs/testing.md, under the map editor's test: Recheck of the two fixes. Editor only, no game, no Look step. The two things the owner saw on 2026-12-12, fixed at c581222: a district's add-a-gang box takes a typed new name with Enter; Add to Project asks, for a map kept outside the project, whether to move the map's file into it (unit tests for the move, 54 passing)",
-     "waits": "script"
+     "ranBy": "owner",
+     "note": "docs/testing.md, under the map editor's test: Recheck of the two fixes. Editor only, no game, no Look step. The two things the owner saw on 2026-12-12, fixed at c581222: a district's add-a-gang box takes a typed new name with Enter; Add to Project asks, for a map kept outside the project, whether to move the map's file into it (unit tests for the move, 54 passing). The owner said on 2026-12-13 they will run it by hand",
+     "waits": "owner",
+     "ref": "MP10"
     },
     {
      "name": "The Hong Kong starter (0.2.0, on main)",
@@ -8458,6 +8468,11 @@ window.EDGE_STATUS = {
     {
      "ref": "MP9",
      "what": "On the Hong Kong mod's Nexus page (41086), set the permissions by hand, since Nexus's API cannot: the map's models are under the Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/), credit \"© OpenStreetMap contributors\" (https://www.openstreetmap.org/copyright), share-alike; the rest of the mod is MIT",
+     "since": "2026-12-13"
+    },
+    {
+     "ref": "MP10",
+     "what": "Run EDGEmap's last two tests in VS Code, no game: EDGEmap from a local build with the real starter (6 steps: install edgemap-0.2.0.vsix, Open the Hong Kong Starter, Add to Project) and the recheck of the two editor fixes (5 steps: add-a-gang with Enter, a map moved into its project). Then say go for EDGEmap's release (EDGEmap docs/testing.md)",
      "since": "2026-12-13"
     }
    ],
