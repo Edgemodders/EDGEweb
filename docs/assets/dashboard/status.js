@@ -8580,7 +8580,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-13",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode session (Claude), 2026-12-13 (the spike partly run in the game: our own point cloud showed; the jack-in chair not run)",
+   "checkedBy": "REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -8592,8 +8592,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SP",
-      "title": "The spike: a point cloud of our own in the game's format, a metal piece and a stand-in sun beside it, and a netrunner chair V sits in. In the game on 2026-12-13 our own 262,144 points showed, in their colours; the game's Blackwall did not show outside its scene (parked: the boundary will be a cloud of our own); the chair is not run",
-      "status": "built, tests pending"
+      "title": "The spike: a point cloud of our own in the game's format, a metal piece and a stand-in sun beside it, and a netrunner chair V sits in. In the game on 2026-12-13 our own 262,144 points showed, in their colours; the game's Blackwall did not show outside its scene (parked: the boundary will be a cloud of our own); polished metal reflects the sun and never the points; V sits with the game's poses, the ice tub pose best, chairs needing their height worked out",
+      "status": "done"
      },
      {
       "id": "E1",
@@ -8625,10 +8625,9 @@ window.EDGE_STATUS = {
     {
      "name": "The cyberspace spike in the game",
      "steps": 11,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC (outside every repo). In REDnode's Console: the game's own point cloud spawned outside its quest, our cloud at two scales, a metal floor piece and a glowing cube as a sun (6 steps); then the Jack-in spike app: a netrunner chair and V's sitting poses (5 steps). The archive and the app are in the dev PC's game. Run on 2026-12-13 (game 2.51), four rounds: the game's cloud entity and our own cloud (through an entity file with an instance count) showed, colours right, points still; the metal floor and the sun at 400 m showed; a bare mesh spawn of a cloud draws nothing; the game's Blackwall did not show, even as a copy on the Default layer. Left: the Jack-in spike app (5 steps), and whether metal hides and reflects points and the sun glows",
-     "waits": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC (outside every repo). In REDnode's Console: the game's own point cloud spawned outside its quest, our cloud at two scales, a metal floor piece and a glowing cube as a sun (6 steps); then the Jack-in spike app: a netrunner chair and V's sitting poses (5 steps). The archive and the app are in the dev PC's game. Run on 2026-12-13 (game 2.51), four rounds: the game's cloud entity and our own cloud (through an entity file with an instance count) showed, colours right, points still; the metal floor and the sun at 400 m showed; a bare mesh spawn of a cloud draws nothing; the game's Blackwall did not show, even as a copy on the Default layer. A polished metal floor of our own reflects the sun, not the points; the sun has a halo; a solid hides points behind it. The Jack-in spike app: the game's poses play and V is given back; the ice tub pose looks good with no tub; on the chairs V floats above the seat or clips. A spike: every step run, its findings in EDGEspace docs/design.md",
      "ref": "ES3"
     },
     {
@@ -8652,7 +8651,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The rest of the spike (ES3): the Jack-in spike app",
     "The owner's hand tests of the editor, E1 and E2 (ES4)"
    ],
    "ownerActions": [
@@ -8669,7 +8667,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES3",
      "what": "Finish the cyberspace spike in the game: the Jack-in spike app, 5 steps in the README of Projects\\CyberspaceSpike (the Console half ran on 2026-12-13: our points draw). Look: does V sit in the chair, facing the right way, and stand up again?",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-13"
     },
     {
      "ref": "ES4",
