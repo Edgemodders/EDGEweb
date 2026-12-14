@@ -1241,8 +1241,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "N2",
-      "title": "World nodes, full (#24), with #52 (an entity shown again after a load) and #51 step 2 (a scene's removals applied); several days",
-      "status": "planned"
+      "title": "World nodes, full (#24), with #52 (an entity shown again after a load) and #51 step 2 (a scene's removals applied): N2a to N2e passed in game on game 2.51, 2026-12-12 to 2026-12-14 (REDnode 0.93.3 to 0.97.0); #24, #51 and #52 closed",
+      "status": "done"
      },
      {
       "id": "#50",
@@ -1307,27 +1307,27 @@ window.EDGE_STATUS = {
      {
       "id": "N2a",
       "title": "World nodes: entities picked (a street lamp), the type filter (world.nodeKinds, exclude), entities outlined and hidden (#24)",
-      "status": "planned"
+      "status": "done"
      },
      {
       "id": "N2b",
       "title": "Scene removals: a format 3 scene's remove edits through the node registry (#51 step 2)",
-      "status": "planned"
+      "status": "done"
      },
      {
       "id": "N2c",
       "title": "World nodes: lists near a point, lookups by reference, faster picks, MCP tools (#24)",
-      "status": "planned"
+      "status": "done"
      },
      {
       "id": "N2d",
       "title": "world.observer: the world streamed around a point, behind a new stream permission (#24)",
-      "status": "planned"
+      "status": "done"
      },
      {
       "id": "N2e",
       "title": "#52 research: an entity node's entity back after a load",
-      "status": "planned"
+      "status": "done"
      }
     ]
    },
@@ -1371,11 +1371,11 @@ window.EDGE_STATUS = {
     {
      "name": "N2e: a hidden door across a load (#52, REDnode 0.97.0, World nodes test 0.5.1)",
      "steps": 5,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "waits": "owner",
      "ref": "RN41",
-     "note": "Built and deployed 2026-12-13: a hidden entity node is hidden again only once its entity is in the world, so V's door hidden across a save load should come back working when shown. REDnode docs/world.md, \"N2e test\""
+     "note": "Passed in game 2026-12-14 (dev PC, game 2.51, all 5 steps): the door's entity came in 65 ms after its node and it was hidden again; shown again, it was the working door and opened for V. REDnode docs/world.md, \"N2e test: results\". #52 and #24 closed"
     },
     {
      "name": "N2d both places (#24, REDnode 0.96.2, World nodes test 0.5.0)",
@@ -1937,7 +1937,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     {
      "who": "other",
-     "what": "Game 2.51 (2026-12-08): REDnode 0.92.1 runs on it with the owner's 2.51 fork frameworks; G2 (the first run) and G3 (archive swaps through REDswap 1.1.0) passed on 2026-12-11. Still off on 2.51: sound archive swaps and the world node registry, each needing more reading of 2.51's code. No release until upstream RED4ext, redscript and Codeware support 2.51 (the owner's choice of 2026-12-10, kept on 2026-12-13: RED4ext's 2.51 support is merged on its main but not released; Codeware, ArchiveXL and TweakXL have public 2.51 betas). REDnode 0.92.4 and REDswap 1.1.2, built on the SDK fork's ccc12ca3, deployed 2026-12-13; once RED4ext releases, rebuild on the official SDK, a short check in game, then release",
+     "what": "Game 2.51 (2026-12-08): REDnode 0.92.1 runs on it with the owner's 2.51 fork frameworks; G2 (the first run) and G3 (archive swaps through REDswap 1.1.0) passed on 2026-12-11. Still off on 2.51: sound archive swaps (2.51 opens its sound paks a new way). The world node registry runs on 2.51 (N2a to N2e passed, 2026-12-12 to 2026-12-14). No release until upstream RED4ext, redscript and Codeware support 2.51 (the owner's choice of 2026-12-10, kept on 2026-12-13: RED4ext's 2.51 support is merged on its main but not released; Codeware, ArchiveXL and TweakXL have public 2.51 betas). REDnode 0.92.4 and REDswap 1.1.2, built on the SDK fork's ccc12ca3, deployed 2026-12-13; once RED4ext releases, rebuild on the official SDK, a short check in game, then release",
      "since": "2026-12-08"
     },
     {
@@ -2187,7 +2187,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RN41",
      "what": "REDnode 0.97.0 is deployed: at V's door, Look up #q001_door_v_flat, Hide, save, load, Show all hidden: does the working door open for V? REDnode docs/world.md, \"N2e test\" (5 steps).",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-14",
+     "outcome": "Passed, all 5 steps: the door came back working and opened for V"
     },
     {
      "ref": "RN32",
@@ -2228,7 +2230,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-25"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-13 (0.97.0 deployed for N2e, RN41). REDnode session (Claude), 2026-12-13 (N2e built in 0.97.0, not deployed; RN41), REDnode session (Claude), 2026-12-13 (N2d both places passed on 0.96.2, RN40; N2a to N2d done), REDnode session (Claude), 2026-12-13 (N2d both places built in 0.96.2, not deployed; RN40), REDnode session (Claude), 2026-12-13 (N2d passed on 0.96.1, RN39), REDnode session (Claude), 2026-12-13 (N2d partly run on 0.96.1, RN39; RED4ext still has no 2.51 release), REDnode session (Claude), 2026-12-13 (N2d built in 0.96.0, not deployed; RN39), REDnode session (Claude), 2026-12-13 (N2c follow-up passed on 0.95.3; N2d next), REDnode session (Claude), 2026-12-13 (N2c passed on 0.95.0, RN38), REDnode session (Claude), 2026-12-13 (N2c built in 0.95.0, not deployed; RN38; the release gate met for 0.94.1 apart from RED4ext's release), REDnode session (Claude), 2026-12-13 (N2b passed on 0.94.1, RN37; N2c next), REDnode session (Claude), 2026-12-13 (N2b built in 0.94.0, not deployed; RN37; REDbridge now has its own session, so this session no longer keeps REDbridge's entry), REDnode session (Claude), 2026-12-13 (N2a passed on 0.93.3, RN36; N2b next), REDnode session (Claude), 2026-12-13 (RN35 world.speak and RN31 Esc passed; N2a partly run, 0.93.2 built for step 6; RN36), REDnode session (Claude), 2026-12-13 (N2a built in REDnode 0.93.0 with the registry's start on 2.51, not deployed; RN36), REDnode session (Claude), 2026-12-13 (REDnode 0.92.4 and REDswap 1.1.2 on the SDK fork's ccc12ca3 deployed with the owner's yes; RN35 world.speak and RN31 waiting on the owner; the owner chose to wait for RED4ext's release), REDnode session (Claude), 2026-12-12 (RN34 passed; EDGEquest test 13 passed; try ids: a swapped voice file plays, new ids need a restart), REDnode session (Claude), 2026-12-12 (scenes.play built in 0.92.3 and deployed with the owner's yes; RN34), REDnode session (Claude), 2026-12-12 (P-line passed: a made lip clip speaks in the game; REDnode 0.92.3 and REDswap 1.1.1 built on SDK e40ca883, not deployed), REDnode session (Claude), 2026-12-12 (#69's ask works: lips with a written workspot; a scene swapped in live is read again), REDnode session (Claude), 2026-12-12 (#69 round 3 passed: lips, voice and subtitle from REDnode's Angie in our scene; REDcode's test archives out of the game; RN33 done), REDnode session (Claude), 2026-12-11 (#69 faces by spawn route built in Speak spike 0.4.0, 2f27bed, RN33), REDnode session (Claude), 2026-12-11 (RN32 done: #69 round 3 ran; line and subtitle in our scene, lips hidden by an open-jaw face every REDnode spawn has), REDnode session (Claude), 2026-12-11 (#69 round 3, a scene of our own, built, 0b25258, RN32), REDnode session (Claude), 2026-12-11 (RN25 passed; Esc ends only a pin drop built in 0.92.2, RN31), REDnode session (Claude), 2026-12-11 (RN30 done: #69 round 2 ran; subtitles yes, lips not yet), REDnode session (Claude), 2026-12-11 (RN24 done: the Input spike answered on 2.51, raw input is the route), REDnode session (Claude), 2026-12-11 (#69 round 2, the lips, built in Speak spike 0.2.0, 15bced2, RN30), REDnode session (Claude), 2026-12-11 (RN26 done: the Speak spike answered on 2.51; voice yes, lips no), REDnode session (Claude), 2026-12-11 (G3 passed: archive swaps on 2.51; RN29 done, RN26 runnable), REDnode session (Claude), 2026-12-11 (RN27 passed; 0.92.1 deployed for G3, RN29), REDnode session (Claude), 2026-12-11 (REDswap 1.1.0 for 2.51 built, 63bee62, RN29), REDnode session (Claude), 2026-12-11 (G2 passed on game 2.51, RN28 done), REDnode session (Claude), 2026-12-11 (0.92.0 deployed to the dev PC for G2, RN28), REDnode session (Claude), 2026-12-11 (0.92.0 built for game 2.51, 4a05e3e, RN28), REDnode session (Claude), 2026-12-11 (Get REDagent in the Mod Manager built in 0.91.0, 17ffd1c, RN27), REDnode session (Claude), 2026-12-08 (#69's Speak spike built, 519228b, RN26; game 2.51 holds every in-game run), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (Drop where I click built in 0.90.0, 850fda6; RN25 for its run), REDnode session (Claude), 2026-12-07 (#57 step 3's input spike built in 0.89.0, 79e9af3; RN24 for its run), REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
+   "checkedBy": "REDnode session (Claude), 2026-12-14 (N2e passed, RN41; N2 done, #24 and #52 closed). REDnode session (Claude), 2026-12-13 (0.97.0 deployed for N2e, RN41). REDnode session (Claude), 2026-12-13 (N2e built in 0.97.0, not deployed; RN41), REDnode session (Claude), 2026-12-13 (N2d both places passed on 0.96.2, RN40; N2a to N2d done), REDnode session (Claude), 2026-12-13 (N2d both places built in 0.96.2, not deployed; RN40), REDnode session (Claude), 2026-12-13 (N2d passed on 0.96.1, RN39), REDnode session (Claude), 2026-12-13 (N2d partly run on 0.96.1, RN39; RED4ext still has no 2.51 release), REDnode session (Claude), 2026-12-13 (N2d built in 0.96.0, not deployed; RN39), REDnode session (Claude), 2026-12-13 (N2c follow-up passed on 0.95.3; N2d next), REDnode session (Claude), 2026-12-13 (N2c passed on 0.95.0, RN38), REDnode session (Claude), 2026-12-13 (N2c built in 0.95.0, not deployed; RN38; the release gate met for 0.94.1 apart from RED4ext's release), REDnode session (Claude), 2026-12-13 (N2b passed on 0.94.1, RN37; N2c next), REDnode session (Claude), 2026-12-13 (N2b built in 0.94.0, not deployed; RN37; REDbridge now has its own session, so this session no longer keeps REDbridge's entry), REDnode session (Claude), 2026-12-13 (N2a passed on 0.93.3, RN36; N2b next), REDnode session (Claude), 2026-12-13 (RN35 world.speak and RN31 Esc passed; N2a partly run, 0.93.2 built for step 6; RN36), REDnode session (Claude), 2026-12-13 (N2a built in REDnode 0.93.0 with the registry's start on 2.51, not deployed; RN36), REDnode session (Claude), 2026-12-13 (REDnode 0.92.4 and REDswap 1.1.2 on the SDK fork's ccc12ca3 deployed with the owner's yes; RN35 world.speak and RN31 waiting on the owner; the owner chose to wait for RED4ext's release), REDnode session (Claude), 2026-12-12 (RN34 passed; EDGEquest test 13 passed; try ids: a swapped voice file plays, new ids need a restart), REDnode session (Claude), 2026-12-12 (scenes.play built in 0.92.3 and deployed with the owner's yes; RN34), REDnode session (Claude), 2026-12-12 (P-line passed: a made lip clip speaks in the game; REDnode 0.92.3 and REDswap 1.1.1 built on SDK e40ca883, not deployed), REDnode session (Claude), 2026-12-12 (#69's ask works: lips with a written workspot; a scene swapped in live is read again), REDnode session (Claude), 2026-12-12 (#69 round 3 passed: lips, voice and subtitle from REDnode's Angie in our scene; REDcode's test archives out of the game; RN33 done), REDnode session (Claude), 2026-12-11 (#69 faces by spawn route built in Speak spike 0.4.0, 2f27bed, RN33), REDnode session (Claude), 2026-12-11 (RN32 done: #69 round 3 ran; line and subtitle in our scene, lips hidden by an open-jaw face every REDnode spawn has), REDnode session (Claude), 2026-12-11 (#69 round 3, a scene of our own, built, 0b25258, RN32), REDnode session (Claude), 2026-12-11 (RN25 passed; Esc ends only a pin drop built in 0.92.2, RN31), REDnode session (Claude), 2026-12-11 (RN30 done: #69 round 2 ran; subtitles yes, lips not yet), REDnode session (Claude), 2026-12-11 (RN24 done: the Input spike answered on 2.51, raw input is the route), REDnode session (Claude), 2026-12-11 (#69 round 2, the lips, built in Speak spike 0.2.0, 15bced2, RN30), REDnode session (Claude), 2026-12-11 (RN26 done: the Speak spike answered on 2.51; voice yes, lips no), REDnode session (Claude), 2026-12-11 (G3 passed: archive swaps on 2.51; RN29 done, RN26 runnable), REDnode session (Claude), 2026-12-11 (RN27 passed; 0.92.1 deployed for G3, RN29), REDnode session (Claude), 2026-12-11 (REDswap 1.1.0 for 2.51 built, 63bee62, RN29), REDnode session (Claude), 2026-12-11 (G2 passed on game 2.51, RN28 done), REDnode session (Claude), 2026-12-11 (0.92.0 deployed to the dev PC for G2, RN28), REDnode session (Claude), 2026-12-11 (0.92.0 built for game 2.51, 4a05e3e, RN28), REDnode session (Claude), 2026-12-11 (Get REDagent in the Mod Manager built in 0.91.0, 17ffd1c, RN27), REDnode session (Claude), 2026-12-08 (#69's Speak spike built, 519228b, RN26; game 2.51 holds every in-game run), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (Drop where I click built in 0.90.0, 850fda6; RN25 for its run), REDnode session (Claude), 2026-12-07 (#57 step 3's input spike built in 0.89.0, 79e9af3; RN24 for its run), REDnode session (Claude), 2026-12-07 (sweep: #50 done, #67 R67-1 passed, version 0.88.0, open requests), REDnode session (Claude), 2026-12-07 (0.88.0 meets the release gate; the release waits on the Nexus fix, RN23), REDnode session (Claude), 2026-12-07 (RN19 passed: Edit in a title bar; the next release's tests all passed), REDnode session (Claude), 2026-12-07 (RN18 passed: test sessions, #57 step 2), REDnode session (Claude), 2026-12-07 (RN22 done: the N2 plan agreed, every recommendation), REDnode session (Claude), 2026-12-07 (RN21 passed: world.move on a person, 0.88.0), REDnode session (Claude), 2026-12-07 (0.88.0 deployed for RN21), REDnode session (Claude), 2026-12-06 (nightly: MD3 passed at the owner's word; the N2 plan written, RN22), REDnode session (Claude), 2026-12-06 (world.move on a person built in 0.88.0, RN21 added), REDnode session (Claude), 2026-12-06 (A move that holds passed, RN17 done), REDnode session (Claude), 2026-12-05 (R67-1 passed, RN16 done), REDnode session (Claude), 2026-12-05 (R67-1's retest recorded; the suitcase left), REDnode session (Claude), 2026-12-05 (R67-1's first run recorded, 0.87.1 built), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (R67-1 built in 0.87.0 and deployed to the dev PC with the Surface spike and Scene spike 0.2.0 for the move that holds; 0.86.0 and 0.87.0 tests not run); maps session (Claude), 2026-12-04 (road fill F1: first run failed, second build deployed as hong-kong-roads-5)"
   },
   {
    "name": "REDcode",
