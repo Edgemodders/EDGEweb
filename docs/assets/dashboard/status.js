@@ -3283,6 +3283,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDbridge",
    "code": "RB",
+   "currentTests": "https://claude.ai/artifact/7UF72jReidJ7uaYuodTqjq",
    "ownerSeq": 4,
    "group": "Core toolkits",
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
