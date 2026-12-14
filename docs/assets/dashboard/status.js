@@ -6613,6 +6613,7 @@ window.EDGE_STATUS = {
   },
   {
    "name": "EDGEfab",
+   "currentTests": "https://claude.ai/artifact/Eh6L3xUiZmSctv3PLjYqq2",
    "code": "EF",
    "ownerSeq": 10,
    "group": "Specialist toolkits",
