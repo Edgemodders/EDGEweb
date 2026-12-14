@@ -1330,8 +1330,11 @@ window.EDGE_STATUS = {
      "The owner's go (RN23). The Nexus account is fixed (the owner, 2026-12-10); the owner chose that day to wait for RED4ext, redscript and Codeware to support game 2.51 before any release",
      "Main is 0.90.0 with the untested input spike (0.89.0) and Drop where I click (0.90.0): release 0.88.0 from a release/0.88.0 branch at 0d6c4bd, or after both runs"
     ],
-    "state": "ready",
+    "state": "gated",
     "gates": [
+     {
+      "what": "RED4ext, redscript and Codeware released with game 2.51 support: the owner chose on 2026-12-10 to release nothing until then (RED4ext still 1.31.1 on 2026-12-13)"
+     },
      {
       "what": "Every in-game test for 0.88.0 passed: a window on a surface, test sessions, Edit in a title bar, world.move on a person",
       "refs": [
@@ -1355,7 +1358,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDnode session (Claude), 2026-12-08"
+    "gatesBy": "REDnode session (Claude), 2026-12-13"
    },
    "handTests": [
     {
@@ -5862,6 +5865,9 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
+      "what": "RED4ext, redscript and Codeware released with game 2.51 support: the owner chose on 2026-12-10 to release nothing until then (RED4ext still 1.31.1 on 2026-12-13)"
+     },
+     {
       "what": "The Project view test (0.1.4): the owner's answer to step 6's Look",
       "refs": [
        "EH5"
@@ -5887,7 +5893,7 @@ window.EDGE_STATUS = {
       "after": true
      }
     ],
-    "gatesBy": "REDnode session (Claude), 2026-12-10"
+    "gatesBy": "REDnode session (Claude), 2026-12-13"
    },
    "handTests": [
     {
@@ -6453,18 +6459,19 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The owner's Nexus account fixed: no tool's release updates Nexus until then",
+      "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
       "refs": [
        "ER2"
       ],
-      "go": true
+      "go": true,
+      "done": "2026-12-10"
      },
      {
       "what": "The owner's go",
       "go": true
      }
     ],
-    "gatesBy": "REDnode session (Claude), 2026-12-08"
+    "gatesBy": "REDnode session (Claude), 2026-12-13"
    },
    "handTests": [
     {
