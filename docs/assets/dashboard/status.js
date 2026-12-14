@@ -7158,7 +7158,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdirector",
    "code": "DR",
-   "currentTests": "https://claude.ai/artifact/S4zrVCFkjpH7AsjpWSuZJY",
+   "currentTests": "https://claude.ai/artifact/S4zrVCFkjpH7AsjpWSuZJY#edgedirector",
    "ownerSeq": 20,
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
