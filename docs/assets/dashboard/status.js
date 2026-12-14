@@ -3012,7 +3012,7 @@ window.EDGE_STATUS = {
      "waits": "script",
      "steps": 6,
      "status": "not run",
-     "note": "Built 2026-12-14 (dc96116): made lines listed above the game's, every kept take of the same words as a button (a kept take is free), Add to Project, Try in Game. Checks pass: unit 103 of 103, a scratch run of the redcode REDnode package 0.5.0 against a stand-in world (needs setup, setup, restart, said, the stand-in removed), the page's script parses. MW1 to MW6 run in VS Code with EDGEwave and the LipSyncProbe project, on Panam's two kept takes, so no credits are spent (do not press New Take). docs/testing.md, Made lines W3"
+     "note": "Built 2026-12-14 (dc96116): made lines listed above the game's, every kept take of the same words as a button (a kept take is free), Add to Project, Try in Game. Checks pass: unit 103 of 103, a scratch run of the redcode REDnode package 0.5.0 against a stand-in world (needs setup, setup, restart, said, the stand-in removed), the page's script parses. MW1 to MW6 run in VS Code with EDGEwave and a copy of the LipSyncProbe project, on Judy's kept take, which matches her current voice, so no credits are spent. Panam's kept takes were made on earlier voices and would spend. MW2 needs a second kept take, copied in a scratch EDGEWAVE_HOME. Do not press New Take. docs/testing.md, Made lines W3 (4c3714a)"
     },
     {
      "name": "Made lines W3: Try in Game (#51), MW7 to MW11 in the game",
