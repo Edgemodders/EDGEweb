@@ -2235,6 +2235,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
+   "currentTests": "https://claude.ai/artifact/KCh3uSLHdNmSKefZGGQDcs",
    "ownerSeq": 35,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
@@ -2402,7 +2403,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.10.19",
     "needs": [
-     "REDcode 0.10.19 is gathered on main (CHANGELOG Unreleased), needing REDbridge 0.23.0 (released 2026-12-05): workspots in the animation view, Make for V, the Camera track and Eyes, Shot, Props (a phone in V's hand), Freeze, Loop and Repeat, Exit Clip, hand poses, choosing bones, copy and paste across clips, EDGEmat's live materials (#43), Show in 3D and Back and Forward in a sector's tree, EDGEwave's sounds in the Library view (#45), REDbridge restarted after a crash. It goes out with redcode-mcp (#44: game_start and game_stop ask first; anim_edit's prop and view steps), @edgemodders/world-view and the EDGEanim pack (Stop plays the exit clip, V held still while a clip plays)",
+     "REDcode 0.10.19 is gathered on main (CHANGELOG Unreleased), needing REDbridge 0.24.0 (released 2026-12-14, the minimum since 0dc378f): workspots in the animation view, Make for V, the Camera track and Eyes, Shot, Props (a phone in V's hand), Freeze, Loop and Repeat, Exit Clip, hand poses, choosing bones, copy and paste across clips, EDGEmat's live materials (#43), Show in 3D and Back and Forward in a sector's tree, EDGEwave's sounds in the Library view (#45), REDbridge restarted after a crash. It goes out with redcode-mcp (#44: game_start and game_stop ask first; anim_edit's prop and view steps), @edgemodders/world-view and the EDGEanim pack (Stop plays the exit clip, V held still while a clip plays)",
      "In progress: the owner's phone scene for EDGEmobile's Chooms. Next in it is the camera composition probe in the game (RC28), then the fix to where Eyes puts V's eye, then phone_ws_v applied again and its exit clip made again"
     ],
     "state": "gated",
@@ -2486,7 +2487,7 @@ window.EDGE_STATUS = {
      "waits": "nothing",
      "steps": 7,
      "status": "passed",
-     "note": "Built 2026-12-10 and 11 (c61f008, eaec700): REDcode: Build World Index and Rebuild World Index, with progress, Cancel and going on after a stop. Unit check 103 of 103; the whole game built against REDbridge 0.23.0 by the probe w1.mjs in 30 min, 8.28 M things, 913 MB, a 268 m box in 89 ms; 4 sectors failed (REDbridge #30). WI1, WI3, WI4 and WI7 as expected by EDGEweb's script on 2026-12-11 (a scratch index folder, f102b6a), WI2 partly (the count seen). WI1, WI2's second half, WI5 and WI6 as expected by EDGEweb's script on 2026-12-14 (75c08b6, a scratch index): a game file opened during the build, the whole build in 20 min, 8,276,698 things, the same 4 sectors named in the log, Show Folder. Passed. The jumping time left is fixed (54ed5d3: the whole build's pace)"
+     "note": "Built 2026-12-10 and 11 (c61f008, eaec700): REDcode: Build World Index and Rebuild World Index, with progress, Cancel and going on after a stop. Unit check 103 of 103; the whole game built against REDbridge 0.23.0 by the probe w1.mjs in 30 min, 8.28 M things, 913 MB, a 268 m box in 89 ms; 4 sectors failed (REDbridge #30). On REDbridge 0.24.0 (2026-12-14) a whole build read 26,350 of 26,350 sectors, 0 failed, 8,287,382 things, 914 MB, in 21 min; REDbridge #30 closed.WI1, WI3, WI4 and WI7 as expected by EDGEweb's script on 2026-12-11 (a scratch index folder, f102b6a), WI2 partly (the count seen). WI1, WI2's second half, WI5 and WI6 as expected by EDGEweb's script on 2026-12-14 (75c08b6, a scratch index): a game file opened during the build, the whole build in 20 min, 8,276,698 things, the same 4 sectors named in the log, Show Folder. Passed. The jumping time left is fixed (54ed5d3: the whole build's pace)"
     },
     {
      "name": "Hair cards (#50)",
