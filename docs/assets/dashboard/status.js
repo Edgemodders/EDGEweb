@@ -7988,8 +7988,8 @@ window.EDGE_STATUS = {
     "Relies on Cloudflare quick tunnels: a private web address",
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
-   "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ",
-   "checkedBy": "EDGEmobile session, 2026-12-14 (the Current Tests page made, with the C3 test, MB6)"
+   "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
+   "checkedBy": "EDGEmobile session, 2026-12-14 (the Current Tests page made, with the C3 test, MB6; anchors #edgemobile and #MB6)"
   },
   {
    "name": "EDGEmods",
