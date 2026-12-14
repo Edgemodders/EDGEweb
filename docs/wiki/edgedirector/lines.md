@@ -13,7 +13,7 @@ reviewed: 2026-12-13
 
 An actor can have spoken lines beside the body's clips. They go on a **line lane**, a lane of its own under the actor's track, so a line starts and ends at its own times while the body goes on with its clips.
 
-**Built, and not tested in the game yet (0.0.58 with the game app 0.11.0).** The line lane and its lines passed a test by script in VS Code on 2026-12-12 (0.0.55). Writing the lines' game scenes (0.0.56) and saying them in the game (0.0.58) have not been tested yet, in VS Code or in the game. The preview shows a line's words without the voice. The plan for the whole feature is on [EDGEdirector's own site](https://edgemodders.github.io/EDGEdirector/lines.html).
+**Built, and not tested in the game yet (0.0.59 with the game app 0.11.1).** The line lane and its lines passed a test by script in VS Code on 2026-12-12 (0.0.55), and writing the lines' game scenes passed one on 2026-12-13 (0.0.57). Saying the lines was tried by script against a stand-in for the game (0.0.58): the steps went as expected, but the play's notes were shown nowhere, which 0.0.59 fixes and which is not tested again yet. Nothing of lines has run in the game itself. The preview shows a line's words without the voice. The plan for the whole feature is on [EDGEdirector's own site](https://edgemodders.github.io/EDGEdirector/lines.html).
 
 ## Add a line lane
 
@@ -58,16 +58,16 @@ In the game each line is a small scene of the game's own kind. When you save a s
 
 ## In the game
 
-**Not tested in the game yet.** With the game app 0.11.0, **Play** in the game app and **Play in Game** in VS Code have each actor say their lines, with lips, voice and subtitle, while the body goes on with its clips.
+**Not tested in the game yet.** With the game app 0.11.0 or later, **Play** in the game app and **Play in Game** in VS Code have each actor say their lines, with lips, voice and subtitle, while the body goes on with its clips.
 
 | It needs | |
 |---|---|
 | REDnode 0.92.3 or later | It starts each line's scene and swaps the scene's lines into the game |
 | ArchiveXL | It adds the lines' phase to the game |
-| The game app 0.11.0 | Its download also puts `edgedirector_lines.archive` and `edgedirector_lines.archive.xl` into the game's `archive\pc\mod`. Load a save once after installing: the game reads them then |
+| The game app 0.11.0 or later | Its download also puts `edgedirector_lines.archive` and `edgedirector_lines.archive.xl` into the game's `archive\pc\mod`. Load a save once after installing: the game reads them then |
 | The lines' scenes written | Save the scene in VS Code with EDGEquest installed (above) |
 
-When a part is missing, the scene plays without its lines and the game app's notes say which.
+When a part is missing, the scene plays without its lines and says which: the game app's window lists the play's notes first, in yellow (the game app 0.11.1), and in VS Code the scene's tab counts them, with each note in the output channel (0.0.59).
 
 | Know | |
 |---|---|
