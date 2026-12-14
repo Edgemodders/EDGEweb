@@ -8930,7 +8930,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
    "stage": "in development",
@@ -9008,6 +9008,15 @@ window.EDGE_STATUS = {
      "ref": "ES6"
     },
     {
+     "name": "The trip spike (Jack-in spike 0.4.1)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. The app parses; nothing of it was run. In the dev PC's game since 2026-12-14",
+     "waits": "owner",
+     "ref": "ES7"
+    },
+    {
      "name": "E1: the level editor (0.1.0)",
      "steps": 36,
      "status": "not run",
@@ -9063,6 +9072,11 @@ window.EDGE_STATUS = {
      "what": "Run the door spike in the game: Jack-in spike 0.3.0, 6 steps in the README of Projects\\CyberspaceSpike (\"The door spike\"). Look: does a dialog choice \"Jack in\" show near the tub, and does taking it put V in the tub?",
      "since": "2026-12-14",
      "done": "2026-12-14"
+    },
+    {
+     "ref": "ES7",
+     "what": "Run the trip spike in the game: Jack-in spike 0.4.1, 8 steps in the README of Projects\\CyberspaceSpike (\"The trip spike\"). Look: is there ice in the tub, does the curtain fall, and does V stand in the room and come back?",
+     "since": "2026-12-14"
     }
    ],
    "risks": [
