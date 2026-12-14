@@ -8930,7 +8930,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
    "stage": "in development",
@@ -9000,6 +9000,15 @@ window.EDGE_STATUS = {
      "ref": "ES5"
     },
     {
+     "name": "The door spike (Jack-in spike 0.3.0)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The door spike\". In the game: with the tub placed and V walking freely, a dialog choice \"Jack in\" shows near the tub (a script of the spike's own writes the game's dialog list and hears the game's choice key); taking it puts V on the start spot and plays the tub pose. The script compiles with 0 errors alone, beside Codeware and with the game's own compiler (game 2.51); the app parses; nothing was run in the game. The script and the app are in the dev PC's game since 2026-12-14",
+     "waits": "owner",
+     "ref": "ES6"
+    },
+    {
      "name": "E1: the level editor (0.1.0)",
      "steps": 36,
      "status": "not run",
@@ -9048,6 +9057,11 @@ window.EDGE_STATUS = {
     {
      "ref": "ES5",
      "what": "Run the second jack-in spike in the game: Jack-in spike 0.2.0, 8 steps in the README of Projects\\CyberspaceSpike (\"The second spike\"). Look: can the bathtub be moved until V sits in it, seen from the outside view?",
+     "since": "2026-12-14"
+    },
+    {
+     "ref": "ES6",
+     "what": "Run the door spike in the game: Jack-in spike 0.3.0, 6 steps in the README of Projects\\CyberspaceSpike (\"The door spike\"). Look: does a dialog choice \"Jack in\" show near the tub, and does taking it put V in the tub?",
      "since": "2026-12-14"
     }
    ],
