@@ -106,7 +106,7 @@ EDGEmap ships no game data. Add to Project reads the game's own map screen from 
 | **Limits** | One map mod installed at a time. At most six districts on a baked map. A district's colour shows in the editor only. GLB models only |
 | **Not there yet** | Roads and buildings laid in the editor. The in-game app. EDGEmap's tools inside EDGEchat and REDagent |
 
-A baked map needs redscript, Codeware and TweakXL in builds for your game version. When this page was last reviewed, the public builds for game 2.51 were not all out; until they are, a baked map cannot run on 2.51 and EDGEmap's Nexus Mods page stays unpublished.
+A baked map needs redscript, Codeware and TweakXL in builds for your game version. For game 2.51 those are RED4ext 1.32.0, Codeware 1.22.0 and TweakXL 1.13.0 or later, all released on 2026-12-14. EDGEmap's tests ran on earlier 2.51 builds of the same frameworks. Its Nexus Mods page is not published yet.
 
 Each version's changes are in EDGEmap's [changelog](https://github.com/Edgemodders/EDGEmap/blob/main/CHANGELOG.md).
 

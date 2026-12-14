@@ -42,7 +42,7 @@ That is all the map editor needs. You can make, edit and save maps with no game 
 
 **The quick way to get the frameworks:** in EDGEdeck, **Get the frameworks...** fetches them in one go. Then close the game and deploy. See [Getting the frameworks](../edgedeck/frameworks.html#getting-the-frameworks).
 
-**Check the game version.** A framework must be a build for your game version. When this page was last reviewed, the public builds for game 2.51 were not all out, so a baked map cannot run on 2.51 until they are.
+**Check the game version.** A framework must be a build for your game version. For game 2.51 that means RED4ext 1.32.0, Codeware 1.22.0 and TweakXL 1.13.0 or later, all released on 2026-12-14.
 
 **Sharing your mod?** Whoever installs it needs the frameworks in the last-but-one row. They don't need EDGEmap, REDcode or VS Code.
 

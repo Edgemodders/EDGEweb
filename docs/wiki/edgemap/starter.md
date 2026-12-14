@@ -89,9 +89,9 @@ A fast travel marker takes V from Night City to the Star Ferry Pier, and one of 
 
 | It needs | |
 |---|---|
-| RED4ext, redscript, Codeware, TweakXL, ArchiveXL | In builds for game 2.51 |
-| [REDnode](../rednode/) | For the walkable city: the mod's own REDnode app places the ground and the city after each load |
+| RED4ext, redscript, Codeware, TweakXL, ArchiveXL | In builds for game 2.51: RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0 and ArchiveXL 1.29.0 or later, all released on 2026-12-14 |
+| [REDnode](../rednode/) 0.97.0 or later, its first release for game 2.51 | For the walkable city: the mod's own REDnode app places the ground and the city after each load |
 
-The downloads are on its [releases page](https://github.com/Edgemodders/HongKong/releases): the mod's zip, and `HongKong-starter.zip`, which is the starter this page is about. When this page was last reviewed, the frameworks' public builds for game 2.51 were not all out, so the mod's Nexus Mods page was not published yet.
+The downloads are on its [releases page](https://github.com/Edgemodders/HongKong/releases): the mod's zip, and `HongKong-starter.zip`, which is the starter this page is about. The mod was tested on earlier 2.51 builds of the frameworks and of REDnode. Its Nexus Mods page is not published yet.
 
 The mod's repo also shows how a map mod is put together for release: a build script that packs the baked project, and the REDnode app that makes the place walkable.
