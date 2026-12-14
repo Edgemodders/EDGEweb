@@ -8991,11 +8991,11 @@ window.EDGE_STATUS = {
      "ref": "ES3"
     },
     {
-     "name": "The second jack-in spike (Jack-in spike 0.2.3)",
+     "name": "The second jack-in spike (Jack-in spike 0.2.4)",
      "steps": 8,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The second spike\". In the game: a bathtub or a chair spawned at V's feet, V seated with the game's tub and chair poses, the seat moved under V in small steps with the values shown, and V seen from outside (a spawned camera with V's third-person body). App 0.2.3 is in the dev PC's game since 2026-12-14 (it parses; no other check). Partly run that day on game 2.51: the poses play; Ice tub 1 has an entry animation and loops, Ice tub 2 and the Voodoo Boys' ice tub end after a few seconds; the outside view shows V seated only with V's third-person body switched off (with it on V shows crouched); the scavengers' bathtub is too wide. Found in the game's files: the tub the pose was made for is a chest freezer (2.25 x 0.88 x 0.90 m), now the app's first seat. Still to run: the fit of the freezer under V (the FIT and DOOR lines), the chairs, the solid tub",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The second spike\". In the game: a bathtub or a chair spawned at V's feet, V seated with the game's tub and chair poses, the seat moved under V in small steps with the values shown, and V seen from outside (a spawned camera with V's third-person body). App 0.2.4 is in the dev PC's game since 2026-12-14 (it parses; no other check). Partly run that day on game 2.51: the poses play; Ice tub 1 has an entry animation and loops, Ice tub 2 and the Voodoo Boys' ice tub end after a few seconds; the outside view shows V seated only with V's third-person body switched off (with it on V shows crouched); the scavengers' bathtub is too wide. Found in the game's files: the tub the pose was made for is a chest freezer (2.25 x 0.88 x 0.90 m), now the app's first seat; the owner fitted it under Ice tub 1 by hand (0.80 m back, 0.05 m down, turned 90 degrees, no resizing), and app 0.2.4, which starts with that fit, seats V in it with no nudging (a good fit, the owner). Still to run: the chairs, the solid tub",
      "waits": "owner",
      "ref": "ES5"
     },
