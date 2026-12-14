@@ -3286,8 +3286,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#24",
-      "title": "cr2w.getNode, getNodes, search and patch walk into parsed buffer classes (worldInstancedMeshNodeBuffer, WorldTransformsBuffer and the rest), for REDcode's CR2W editor; released in 0.20.0 on 2026-11-26",
-      "status": "built, tests pending"
+      "title": "cr2w.getNode, getNodes, search and patch walk into parsed buffer classes (worldInstancedMeshNodeBuffer, WorldTransformsBuffer and the rest), for REDcode's CR2W editor; released in 0.20.0 on 2026-11-26; REDcode's R9 passed with the owner on 2026-12-04 and REDcode asks for 0.23.0 or later; closed",
+      "status": "done"
      },
      {
       "id": "#23",
@@ -3296,20 +3296,35 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#25",
-      "title": "sector.nodes: occluder copies from their buffer, a box per copy (instanceBounds) and where each box came from (boundsFrom), for REDcode's sector overlaps; and hide distances per mesh (hide: near and far), for REDcode's sector view; released in 0.21.0 on 2026-11-29",
-      "status": "built, tests pending"
+      "title": "sector.nodes: occluder copies from their buffer, a box per copy (instanceBounds) and where each box came from (boundsFrom), for REDcode's sector overlaps; and hide distances per mesh (hide: near and far), for REDcode's sector view; released in 0.21.0 on 2026-11-29; REDcode's O1-R2 and O1-R3 came out as expected by EDGEweb's script on 2026-12-05 and REDcode asks for 0.23.0 or later; closed",
+      "status": "done"
      },
      {
       "id": "#28",
-      "title": "Every request on a thread with a 256 MB stack, so deep files such as woman_base_deformations.animgraph convert instead of killing REDbridge (from REDcode); fixed on main 2026-12-03 (15de384), tools/deep-json-check.py and the probe pass; not released; 0.23.0 prepared with it on 2026-12-04 (the probe, keys-check, the deep JSON check 20 of 20 and REDcode's smoke test passed on its build)",
+      "title": "Every request on a thread with a 256 MB stack, so deep files such as woman_base_deformations.animgraph convert instead of killing REDbridge (from REDcode); fixed on main 2026-12-03 (15de384), tools/deep-json-check.py and the probe pass; not released; 0.23.0 prepared with it on 2026-12-04 (the probe, keys-check, the deep JSON check 20 of 20 and REDcode's smoke test passed on its build); released in 0.23.0 on 2026-12-05; closed",
+      "status": "done"
+     },
+     {
+      "id": "#26",
+      "title": "window.*: per-monitor DPI on every window call's thread, a refused process-wide DPI call logged, window.reclip; released in 0.22.0 on 2026-11-30; not tried with the real game yet, which waits on REDcode's Game view moving to window.* (as #22)",
       "status": "built, tests pending"
+     },
+     {
+      "id": "#29",
+      "title": "modkit.import of an .mlmask with three or more layer sizes: WolvenKit's importer keeps only two (largest and smallest) and writes a third size wrong; fix agreed on the issue: REDbridge scales the middle sizes up to the largest and says so in the result. Waited behind REDnode's move to 2.51, which passed on 2026-12-11; started 2026-12-13",
+      "status": "in progress"
+     },
+     {
+      "id": "#30",
+      "title": "sector.nodes: 4 of 26,350 game sectors do not read (a WolvenKit 10.0.0-beta.1 read fault, also in 0.19.0, not REDbridge's own code); to find which archive entry the three base paths read and where the Phantom Liberty sector stops. Waited behind REDnode's move to 2.51, which passed on 2026-12-11; started 2026-12-13",
+      "status": "in progress"
      }
     ]
    },
    "nextRelease": {
     "version": null,
     "needs": [
-     "REDbridge 0.23.0 released 2026-12-05 (#28's fix); the wiki brought to 0.23.0 the same day. Nothing is gathered for the next release yet"
+     "REDbridge 0.23.0 released 2026-12-05 (#28's fix); the wiki brought to 0.23.0 the same day. Nothing is gathered for the next release yet; #29's fix will be the first, once built"
     ],
     "state": "nothing gathered",
     "gates": [],
@@ -3406,7 +3421,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Waits on REDcode: raising its minimum to 0.20.0 (#24), and using #23 with a test written for it. #24: REDcode's A modder's report test (R9, a copy's transform edited inside a WorldTransformsBuffer) passed with the owner on 2026-12-04; left: REDcode raising its minimum to 0.20.0. #23: REDcode does not use it yet, no test written",
+     "note": "#24's part passed: REDcode's R9 (a copy's transform edited inside a WorldTransformsBuffer) with the owner on 2026-12-04, and REDcode's main asks for REDbridge 0.23.0 or later; #24 closed. Left: #23, which REDcode does not use yet, with no test written",
      "waits": "other"
     },
     {
@@ -3419,10 +3434,9 @@ window.EDGE_STATUS = {
     {
      "name": "REDcode's use of #25 (sector overlaps)",
      "steps": null,
-     "status": "not run",
-     "ranBy": "owner",
-     "note": "Waits on REDcode: #25 shipped in REDbridge 0.21.0 (2026-11-29); REDcode has to raise its minimum and write the test. The old note's wait for a release is over. Waits for a REDbridge release with #25 and REDcode raising its minimum",
-     "waits": "other"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-05, EDGEweb's script, REDcode 6cfae3e with REDbridge 0.23.0: O1-R2 (exterior_-11_11_0_1's Overlaps: 30 sectors reach in, 1,216 things against 3,189 sectors, 0 left out) and O1-R3 (a 0.21.0 refused with Update REDbridge) came out as expected; REDcode's main asks for 0.23.0 or later; #25 closed 2026-12-06"
     },
     {
      "name": "window-check.mjs (#22) on the 0.20.0 release",
@@ -3466,13 +3480,19 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "Use 0.20.0 for its sector layers (#23) and edits inside sector buffers (#24), raising its minimum; each issue closes once REDcode's use passes",
-     "ref": "REDbridge #23, #24"
+     "what": "Use 0.20.0's variants with their ranges and mods' sectors in its sector layers, with a test written for it; the issue closes once that passes (#24's part passed and closed on 2026-12-06)",
+     "ref": "REDbridge #23"
     },
     {
      "who": "REDcode",
      "what": "Use #25's occluder copies, instanceBounds and boundsFrom in its sector overlaps, now that 0.21.0 carries them, raising its minimum; the issue closes once that passes",
-     "ref": "REDbridge #25"
+     "ref": "REDbridge #25",
+     "done": "2026-12-06"
+    },
+    {
+     "who": "REDcode",
+     "what": "Its Game view on window.* run with the real game and the owner, which also tries #26's DPI and reclip fixes; #26 closes then",
+     "ref": "REDbridge #26"
     }
    ],
    "ownerActions": [
@@ -3503,20 +3523,30 @@ window.EDGE_STATUS = {
      "what": "Open requests: #14 (EDGEfab, waits on its F7a), #21 (the wiki rule: followed for 0.19.0, not yet written in its CLAUDE.md), #22 (built, waits on REDcode's Game view), #23 (REDcode's sector layers: variants with their ranges and mods' sectors; its item 3 dropped after REDcode's probe), #24 (cr2w walking into parsed buffers such as worldInstancedMeshNodeBuffer, from a modder's report)",
      "done": "2026-11-25"
     },
-    "Open requests: #14 (EDGEfab, waits on its F7a), #22 (built, waits on REDcode's Game view), #23 and #24 (built on main 2026-11-25, wait for REDcode to use them and a release)",
+    {
+     "what": "Open requests: #14 (EDGEfab, waits on its F7a), #22 (built, waits on REDcode's Game view), #23 and #24 (built on main 2026-11-25, wait for REDcode to use them and a release)",
+     "done": "2026-12-13"
+    },
+    "Open requests: #14 (EDGEfab, waits on its F7a), #22 and #26 (released, wait on REDcode's Game view with the game), #23 (released, waits on REDcode's sector layers), #29 (an .mlmask with three layer sizes imports a wrong layer; started 2026-12-13), #30 (4 game sectors do not read, a WolvenKit fault; started 2026-12-13)",
     {
      "what": "#22's window.* is on main after 0.19.0: the next release carries it",
      "done": "2026-11-25"
     },
-    "#22, #23 and #24 are on main after 0.19.0: the next release carries them",
-    "No session of its own: the REDnode session releases it",
+    {
+     "what": "#22, #23 and #24 are on main after 0.19.0: the next release carries them",
+     "done": "2026-11-26"
+    },
+    {
+     "what": "No session of its own: the REDnode session releases it",
+     "done": "2026-12-13"
+    },
     "Built on a WolvenKit beta",
     {
      "what": "Two of its four open requests (#15, #16) are done and only left open; #11 waits on a later EDGEbuilder phase",
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-13 nightly (#24, #25, #28 done and closed; #26, #29, #30 added; #29 and #30 started now that REDnode is on 2.51), REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
   },
   {
    "name": "EDGEdeck",
