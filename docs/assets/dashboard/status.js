@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -217,7 +217,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-21",
-   "updated": "2026-11-28"
+   "updated": "2026-12-13"
   },
   {
    "repo": "EDGEbuilder",
@@ -277,17 +277,27 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-11",
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
-   "repo": "EDGEdeck",
-   "number": 19,
-   "title": "Wiki button on each view and editor tab, as REDcode has",
+   "repo": "EDGEbuilder",
+   "number": 15,
+   "title": "Request from REDcode: a removals command for Remove in REDcode's sector view",
    "labels": [
     "request"
    ],
-   "created": "2026-12-11",
-   "updated": "2026-12-11"
+   "created": "2026-12-13",
+   "updated": "2026-12-14"
+  },
+  {
+   "repo": "EDGEdeck",
+   "number": 20,
+   "title": "edgedeck-mcp: read edgedeck.libraryPath from VS Code's settings when --library is not given (for Codex)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-13",
+   "updated": "2026-12-14"
   },
   {
    "repo": "EDGEdirector",
@@ -298,6 +308,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-06",
    "updated": "2026-12-07"
+  },
+  {
+   "repo": "EDGEdirector",
+   "number": 4,
+   "title": "Lines with lips: scenes baked into the mod, swapped in on edit (from REDnode #69)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-12",
+   "updated": "2026-12-12"
   },
   {
    "repo": "EDGEfab",
@@ -353,7 +373,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-11"
+   "updated": "2026-12-13"
   },
   {
    "repo": "EDGEkit",
@@ -367,16 +387,6 @@ window.EDGE_STATUS = {
    "repo": "EDGEkit",
    "number": 10,
    "title": "Remote control: EDGEkit in a browser from another device, paired the way EDGEmobile pairs a phone",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-09",
-   "updated": "2026-12-10"
-  },
-  {
-   "repo": "EDGEmobile",
-   "number": 3,
-   "title": "Remote control in EDGEkit would reuse your tunnel and pairing: share them, or copy them?",
    "labels": [
     "request"
    ],
@@ -422,6 +432,26 @@ window.EDGE_STATUS = {
    "updated": "2026-12-11"
   },
   {
+   "repo": "EDGEquest",
+   "number": 12,
+   "title": "A scene writer other tools can call: actors found by tag, game lines with lips (from REDnode #69)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "repo": "EDGEquest",
+   "number": 13,
+   "title": "A test quest for EDGEbuilder's quest places probe (B4c-0): a marker, trigger areas, a community, a crowd area and a variant on our NodeRefs",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
    "repo": "EDGEwave",
    "number": 5,
    "title": "Voice a list of dialogue lines for another tool, and the .wem route (for EDGEquest Q4)",
@@ -460,6 +490,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-11",
    "updated": "2026-12-11"
+  },
+  {
+   "repo": "EDGEwave",
+   "number": 17,
+   "title": "A .wem from one speakLine take, for a made line with lips (from REDcode #51)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-12",
+   "updated": "2026-12-12"
   },
   {
    "repo": "EDGEweb",
@@ -666,6 +706,26 @@ window.EDGE_STATUS = {
    "updated": "2026-12-12"
   },
   {
+   "repo": "REDcode",
+   "number": 51,
+   "title": "Lip Sync L2 now: a made line written as the game's .anims, for the speaking scene end to end (from REDnode #69)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-12",
+   "updated": "2026-12-12"
+  },
+  {
+   "repo": "REDcode",
+   "number": 52,
+   "title": "Weapons: V's arm clips and a gun's clips edited together (reload, cocking), for EDGEfab's FG",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-12",
+   "updated": "2026-12-14"
+  },
+  {
    "repo": "REDnode",
    "number": 24,
    "title": "World node registry: which sector and node a world object comes from, outline, hide, stream around a point (for EDGEbuilder's inspector)",
@@ -673,7 +733,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-30",
-   "updated": "2026-12-07"
+   "updated": "2026-12-13"
   },
   {
    "repo": "REDnode",
@@ -707,16 +767,6 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDnode",
-   "number": 51,
-   "title": "world.load: read scene format 3 (world edits), for EDGEbuilder's D1",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-20",
-   "updated": "2026-11-28"
-  },
-  {
-   "repo": "REDnode",
    "number": 52,
    "title": "setVisible: an entity node shown again after a load brings back its proxy, not the entity (from EDGEbuilder's D1a)",
    "labels": [
@@ -743,7 +793,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-25",
-   "updated": "2026-11-25"
+   "updated": "2026-12-13"
   },
   {
    "repo": "REDnode",
@@ -976,8 +1026,8 @@ window.EDGE_STATUS = {
    "version": "0.97.0",
    "lastTag": "v0.84.0",
    "lastTagDate": "2026-12-01",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 115,
+   "lastCommit": "2026-12-14",
+   "commitsSinceTag": 163,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2180,8 +2230,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 125,
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 142,
    "sessions": [
     "REDcode"
    ],
@@ -3209,8 +3259,8 @@ window.EDGE_STATUS = {
    "version": "0.23.0",
    "lastTag": "v0.23.0",
    "lastTagDate": "2026-12-05",
-   "lastCommit": "2026-12-07",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 5,
    "sessions": [
     "REDbridge (GPL borders)"
    ],
@@ -3561,10 +3611,10 @@ window.EDGE_STATUS = {
    "role": "Mod manager: a library of mods outside the game folder, deployed with hardlinks; extension, command line and MCP server",
    "stage": "released",
    "version": "0.37.0",
-   "lastTag": "v0.36.0",
-   "lastTagDate": "2026-12-11",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 4,
+   "lastTag": "v0.37.0",
+   "lastTagDate": "2026-12-13",
+   "lastCommit": "2026-12-14",
+   "commitsSinceTag": 2,
    "sessions": [
     "EDGEdeck"
    ],
@@ -3938,8 +3988,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 50,
+   "lastCommit": "2026-12-14",
+   "commitsSinceTag": 60,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -4814,8 +4864,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 81,
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 85,
    "sessions": [
     "EDGEmat"
    ],
@@ -5329,8 +5379,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-08",
-   "commitsSinceTag": 37,
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 41,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -5737,8 +5787,8 @@ window.EDGE_STATUS = {
    "version": "0.1.4",
    "lastTag": "v0.1.3",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-11",
-   "commitsSinceTag": 13,
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 14,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -5952,10 +6002,10 @@ window.EDGE_STATUS = {
    "role": "The Edgemodders editor: a branded Code - OSS build with the EDGE extensions built in, and an extension pack",
    "stage": "released",
    "version": "1.143.3",
-   "lastTag": "v1.143.2",
-   "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-05",
-   "commitsSinceTag": 10,
+   "lastTag": "v1.143.3",
+   "lastTagDate": "2026-12-13",
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 2,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -6106,8 +6156,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 28,
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 30,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -6472,8 +6522,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 63,
+   "lastCommit": "2026-12-14",
+   "commitsSinceTag": 75,
    "sessions": [
     "EDGEfab"
    ],
@@ -6963,10 +7013,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.53",
+   "version": "0.0.59",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-12",
+   "lastCommit": "2026-12-13",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -7488,7 +7538,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-10",
+   "lastCommit": "2026-12-14",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -7779,7 +7829,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-12",
+   "lastCommit": "2026-12-14",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -8444,10 +8494,10 @@ window.EDGE_STATUS = {
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "released",
    "version": "0.2.0",
-   "lastTag": null,
-   "lastTagDate": null,
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 0,
+   "lastTag": "v0.2.0",
+   "lastTagDate": "2026-12-13",
+   "lastCommit": "2026-12-13",
+   "commitsSinceTag": 1,
    "sessions": [],
    "checkedBy": "REDnode maps session (Claude), 2026-12-13 (EDGEmap 0.2.0 and the Hong Kong mod 0.0.1 are released; nextRelease cleared at EDGEweb's ask; the owner set the Nexus page's version back to 0.2.0 after a stale edit form saved 1.0 and the draft text over the release's, and the page text was pushed again at the owner's yes; left for the owner: MP9, the Hong Kong page's permissions, and MP11, publishing both Nexus pages once the frameworks support 2.51)",
    "plan": {
@@ -9066,8 +9116,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-12",
-   "commitsSinceTag": 1286,
+   "lastCommit": "2026-12-14",
+   "commitsSinceTag": 1381,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
