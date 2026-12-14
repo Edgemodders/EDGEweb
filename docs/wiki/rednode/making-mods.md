@@ -4,7 +4,7 @@ nav_title: Making mods and apps
 section: REDnode
 order: 5
 description: "Where to start making something for REDnode, and what a package is: Node mods, overlay apps and HUD widgets, the rednode-app.json manifest, the apps folder, permissions, requirements, mod services, the samples, and sharing your package."
-reviewed: 2026-12-01
+reviewed: 2026-12-14
 ---
 
 # Making mods and <span class="y">apps</span>
@@ -403,4 +403,4 @@ Before you upload:
 | Say in `description` why you need each permission | Players decide with it |
 | Test the zip as a player: install it in a game where your working copy is not a development folder | You see what they will see: a package with a NEW badge, switched on or off as your `open` says |
 | On the mod's page, list REDnode as a requirement, the way CET mods list CET | Players need it first |
-| Say which game version you tested on | REDnode's current releases are for game version 2.5 |
+| Say which game version you tested on | REDnode's current release, 0.97.0, is for game version 2.51 |

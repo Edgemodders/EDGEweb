@@ -4,7 +4,7 @@ nav_title: Mod Editor
 section: REDnode
 order: 9.5
 description: "Mod Editor for REDnode, an optional pack for mod makers: a code editor inside the game for REDnode mods, with errors as you type, Save to run, the mod's log beside it, its debuggers a button away, and new mods from templates."
-reviewed: 2026-12-01
+reviewed: 2026-12-14
 ---
 
 # Mod <span class="y">Editor</span>
@@ -13,7 +13,7 @@ reviewed: 2026-12-01
 
 | You want to | Use |
 |---|---|
-| Change a mod you have | **Edit** in the [Mod Manager](mod-manager.html#a-packages-details), or pick it in the Mod Editor's list |
+| Change a mod you have | **Edit in Mod Editor** in the mod's own title bar, **Edit** in the [Mod Manager](mod-manager.html#a-packages-details), or pick it in the Mod Editor's list |
 | Start a new mod | [New mod](#new-mod), from a template |
 | See your change | [Save](#save-runs-it): the mod restarts and its window reloads |
 | Find out why it doesn't work | The [log under the editor](#the-log-and-the-debuggers), errors as you type, and **Debug** |
@@ -21,15 +21,15 @@ reviewed: 2026-12-01
 
 It edits REDnode mods: page apps, Node mods, HUD widgets and services, in JavaScript, HTML, CSS and JSON. Not redscript, Cyber Engine Tweaks or archive mods.
 
-**Status:** released, version **0.3.0** (2026-12-01), for game 2.5. It passed its tests in the game on Windows. It is a preview. New in 0.3.0: API Docs, F1, completion as you type and hover help.
+**Status:** released, version **0.3.1** (2026-12-14), with REDnode 0.97.0 for game 2.51. It is a preview. New in 0.3.1: **Edit in Mod Editor** in every app's title bar. Its tests passed in the game on Windows on game 2.5, with REDnode test builds; with REDnode 0.97.0 on 2.51 it is untested. For game 2.5, keep 0.3.0 with REDnode 0.84.0.
 
 ## Install
 
 | You need | |
 |---|---|
-| Cyberpunk 2077 **game version 2.5** | |
-| REDnode 0.80.0 or later, so 0.81.0 or later among releases | [Install REDnode](install.html) first |
-| The pack's zip, `Mod-Editor-for-REDnode-0.3.0.zip` | From [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40125) or [REDnode's releases](https://github.com/Edgemodders/REDnode/releases/tag/v0.84.0) |
+| Cyberpunk 2077 **game version 2.51** | |
+| REDnode 0.85.0 or later, so 0.97.0 or later among releases | [Install REDnode](install.html) first |
+| The pack's zip, `Mod-Editor-for-REDnode-0.3.1.zip` | From [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40125) or [REDnode's releases](https://github.com/Edgemodders/REDnode/releases/tag/v0.97.0) |
 
 1. With the game closed, add the zip to EDGEdeck or Vortex and deploy, or extract it into the game folder. Its two apps land in REDnode's apps folder as `mod-editor` and `api-docs`.
 2. Start the game, press **F10** and open the [Mod Manager](mod-manager.html).
@@ -71,6 +71,8 @@ To go back to the installed version, switch the copy off, or delete its folder f
 **Errors as you type.** JavaScript and JSON are checked while you write: a red wavy line where the code goes wrong, and the error named under the log's head, such as `mod.mjs line 12: Unexpected token`.
 
 The window is resizable. Its ✕ asks first when you have unsaved changes; **Keep editing** keeps it open.
+
+**From any app's title bar** (since 0.3.1, with REDnode 0.97.0): every app's title bar has **Edit in Mod Editor**, in its **⋯** menu or as a pencil icon when there is room. It opens that app here at once. An installed app is first copied to `Documents\REDnode\Mods`, and the copy runs instead of it, with no question. REDnode's own windows and the Mod Editor itself have none.
 
 ## Save runs it
 

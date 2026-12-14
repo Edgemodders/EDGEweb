@@ -3,17 +3,17 @@ title: "REDswap: swapping archives into the running game"
 nav_title: REDswap
 section: REDnode
 order: 8.5
-description: "REDswap, the plugin that loads a changed archive into the running game on version 2.5: what it does, a first swap to try, how to use it from REDnode, AI assistants and your own tools, and what to do when a swap does not show."
-reviewed: 2026-11-13
+description: "REDswap, the plugin that loads a changed archive into the running game on version 2.51: what it does, a first swap to try, how to use it from REDnode, AI assistants and your own tools, and what to do when a swap does not show."
+reviewed: 2026-12-14
 ---
 
 # RED<span class="y">swap</span>
 
 **REDswap** loads a changed `.archive` into the running game. An archive is a packed mod file: meshes, materials, textures. Edit one of those, pack it, swap it in, and see it on V or in the world a moment later, with no restart.
 
-REDswap is a small RED4ext plugin for game version **2.5**. It comes inside REDnode, which uses it for every archive swap. It also has its own [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/36172), for tools and players who want it without REDnode.
+REDswap is a small RED4ext plugin for game version **2.51**. It comes inside REDnode, which uses it for every archive swap. It also has its own [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/36172), for tools and players who want it without REDnode.
 
-> **Status:** released. The current REDswap is 1.0.3, and it comes with REDnode. Passed in game on 2.5: a swap takes about 50 ms. Archives that change the game's sound are untested on 2.5.
+> **Status:** released. The current REDswap is 1.1.2 (2026-12-14), for game 2.51 with RED4ext 1.32.0 or later, and it comes with REDnode 0.97.0. Passed in game on 2.51: a swap takes about 50 to 120 ms. For game 2.5, REDswap 1.0.3. REDnode refuses archives that change the game's sound on 2.51 for now.
 
 | On this page | |
 |---|---|
@@ -96,11 +96,11 @@ Your mod manager did not put that file there, so EDGEdeck or Vortex won't list i
 | You have | What to do |
 |---|---|
 | REDnode | Nothing: REDswap comes with it, in `red4ext\plugins\REDswap` |
-| No REDnode | Install REDswap from its [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/36172) with [EDGEdeck](../edgedeck/) or Vortex, or extract its zip into the game folder. It needs RED4ext 1.31 or later |
+| No REDnode | Install REDswap from its [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/36172) with [EDGEdeck](../edgedeck/) or Vortex, or extract its zip into the game folder. It needs RED4ext 1.32.0 or later |
 | Both | They carry the same files. If your mod manager shows a conflict, either copy works; let the newer one win |
 | RED Hot Tools too | Fine. They can sit side by side, and REDnode uses REDswap |
 
-**About RED Hot Tools.** Before game 2.5, REDnode swapped archives through RED Hot Tools, a plugin by psiberx. RED Hot Tools has no build for game 2.5, so on 2.5 you don't need it and REDnode doesn't use it. Only a game kept on 2.31, with REDnode 0.37.0, still swaps through RED Hot Tools 1.3 or later.
+**About RED Hot Tools.** Before game 2.5, REDnode swapped archives through RED Hot Tools, a plugin by psiberx. RED Hot Tools has no build for game 2.5 or 2.51, so there you don't need it and REDnode doesn't use it. Only a game kept on 2.31, with REDnode 0.37.0, still swaps through RED Hot Tools 1.3 or later.
 
 ## When a swap does not show
 
@@ -114,7 +114,7 @@ Your mod manager did not put that file there, so EDGEdeck or Vortex won't list i
 | A package's swap is refused | Allow its "swapping archives" permission in the [Mod Manager](mod-manager.html#permissions) |
 | My test archive is still in the game | See [A swap is not temporary](#a-swap-is-not-temporary) |
 
-**Sound mods.** An archive that changes the game's sound swaps through REDnode too, which pauses the game for a moment around the swap. This is untested on game 2.5.
+**Sound mods.** On game 2.51, REDnode refuses archives that change the game's sound for now, and says why: the 2.51 game opens its sound files in a new way. Restart the game to see a sound change. On 2.5, such an archive swapped through REDnode, which paused the game for a moment around the swap.
 
 ## For mod makers
 

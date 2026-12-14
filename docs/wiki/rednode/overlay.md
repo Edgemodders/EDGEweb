@@ -3,7 +3,7 @@ title: Using the overlay
 section: REDnode
 order: 2
 description: "REDnode's overlay in the game: F10 and the three modes, the pause menu, the launcher, moving and closing windows, app keys, HUD widgets, the Pins window, themes, the Console and keyboard shortcuts."
-reviewed: 2026-12-01
+reviewed: 2026-12-14
 ---
 
 # Using the <span class="y">overlay</span>
@@ -174,6 +174,7 @@ Mods, AI assistants and you can put **pins** in the world: glowing posts with a 
 | The list | Every pin, nearest first, with its colour, where it comes from (one of your sets, a mod, an assistant) and its distance. A filter box narrows it |
 | **Go there** | Moves V beside the pin, about 2.5 m from it, facing it |
 | The name box and **Drop a pin here** | Puts a pin with that name at V's feet, in the set in use, and saves the way V faces. **Enter** in the box drops one too. Every pin keeps an id when you rename it, so a tool that uses your pins, such as EDGEdirector, still finds it (since 0.70.0) |
+| **Drop where I click** | Since 0.97.0. A yellow pin follows the mouse over the game, where the line from the camera through the cursor meets the world. A click drops a pin there, named from the name box; **Shift**+click drops another and goes on (Name 2, Name 3). A right click, **Esc**, **F10** or the button again stops; Esc leaves the overlay open |
 | **✕** on one of your pins | Removes it from its set and its file at once. There is no undo |
 | **Click a pin to go there** | Off by default. On, a click on a pin's label or post in the world, in interactive mode, moves V there |
 | **Hide all** | Takes every pin out of the world for now. The list shows them dimmed |

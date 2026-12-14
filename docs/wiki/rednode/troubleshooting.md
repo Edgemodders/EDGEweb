@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: REDnode
 order: 12
 description: "Fixes for common REDnode problems: no launcher tab, missing windows, crashed mods, the Console, archive swaps, Claude Code not connecting, the logs, and the UI Tools pack's UI Workbench."
-reviewed: 2026-12-11
+reviewed: 2026-12-14
 ---
 
 # Troubleshooting <span class="y">REDnode</span>
@@ -45,7 +45,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 The tab sits at the lower left of the screen. Work down this list:
 
 1. **Press F10 once, wait a second, and press it again if needed.** F10 goes round three modes, and in hidden mode the tab is hidden too. If **Open at start** is switched off in REDnode's settings, the tab also waits for your first F10.
-2. **Check your game version against REDnode's.** REDnode 0.38.1 and later are for game **2.5**, and 0.37.0 is for **2.31**. A REDnode made for the other version won't load. RED4ext must match too: 1.31 or later for 2.5.
+2. **Check your game version against REDnode's.** REDnode 0.97.0 and later are for game **2.51**, 0.38.1 to 0.84.0 for **2.5**, and 0.37.0 for **2.31**. A REDnode made for another version won't load. RED4ext must match too: 1.32.0 or later for 2.51, 1.31 for 2.5.
 3. **Check that RED4ext loaded REDnode.** Close the game and open the newest `red4ext-*.log` in `red4ext\logs` in the game folder. Look for a line saying REDnode `has been loaded`.
 
 | In the RED4ext log | Do this |
@@ -136,8 +136,10 @@ Work down this list:
 | The swap worked but nothing changed | See [When a swap does not show](redswap.html#when-a-swap-does-not-show) |
 | The game closed at the swap | A broken archive crashes the game at the swap, as it would at the start. See [When a swap does not show](redswap.html#when-a-swap-does-not-show) |
 | A test archive is still in my game days later | A swapped archive stays installed. Remove it from `archive\pc\mod` when you're done testing. See [A swap is not temporary](redswap.html#a-swap-is-not-temporary) |
+| A sound archive is refused on game 2.51 | Expected for now: the 2.51 game opens its sound files in a new way. Restart the game to hear the change |
+| A mod's weather call says the weather is not available | Expected on game 2.51 for now: the weather calls are off there until their place in 2.51's code is found |
 
-You don't need RED Hot Tools on game 2.5. It has no build for 2.5, and REDnode swaps through its own REDswap. Only a game kept on 2.31, with REDnode 0.37.0, swaps through [RED Hot Tools](https://github.com/psiberx/cp2077-red-hot-tools/releases) 1.3 or later; there, a message about upper- and lowercase names means you need the [Edgemodders build](https://github.com/CyberbuildsAI/cp2077-red-hot-tools/releases) of it.
+You don't need RED Hot Tools on game 2.5 or 2.51. It has no build for them, and REDnode swaps through its own REDswap. Only a game kept on 2.31, with REDnode 0.37.0, swaps through [RED Hot Tools](https://github.com/psiberx/cp2077-red-hot-tools/releases) 1.3 or later; there, a message about upper- and lowercase names means you need the [Edgemodders build](https://github.com/CyberbuildsAI/cp2077-red-hot-tools/releases) of it.
 
 ## Claude Code
 
