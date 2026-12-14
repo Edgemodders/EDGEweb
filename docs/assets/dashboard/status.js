@@ -8194,13 +8194,18 @@ window.EDGE_STATUS = {
      "ref": "MD15",
      "what": "Try the Editor: hand test 9 in Chrome or Edge at http://localhost:8800/editor with a copy of a mod folder, steps 1 to 8 (a script ran steps 1 to 4 and 7 on a stand-in folder); step 8 asks whether you would use it for a quick change, and what to add or take out (docs/testing.md, test 9)",
      "since": "2026-12-09"
+    },
+    {
+     "ref": "MD16",
+     "what": "Answer the Editor's three open questions for reaching EDGEkit on your PC from another device (docs/editor.md, \"Open questions for the owner\"): the authenticator code required (proposed) or optional; finding the PC through My PCs on EDGEmods (proposed, EDGEmobile would share it, EDGEmobile#3) or named Cloudflare tunnels; a server-only install not now (proposed) or later. Also: keep or remove the old EDGEmods registry GitHub App, unused since the registry moved into the website on 2026-12-07",
+     "since": "2026-12-10"
     }
    ],
    "risks": [
     "No release and no live site yet; the design is still a proposal",
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-11 (BD3's deck saved with the account built at 13ac181; hand test 8 gains steps 11 and 12, MD14 widened), EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-13 (nothing built since 13ac181; MD16 added for the Editor's open questions and the old registry App), EDGEmods session, 2026-12-11 (BD3's deck saved with the account built at 13ac181; hand test 8 gains steps 11 and 12, MD14 widened), EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",
