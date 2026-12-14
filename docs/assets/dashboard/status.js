@@ -9000,12 +9000,11 @@ window.EDGE_STATUS = {
      "ref": "ES5"
     },
     {
-     "name": "The door spike (Jack-in spike 0.3.0)",
+     "name": "The door spike (Jack-in spike 0.3.1)",
      "steps": 6,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The door spike\". In the game: with the tub placed and V walking freely, a dialog choice \"Jack in\" shows near the tub (a script of the spike's own writes the game's dialog list and hears the game's choice key); taking it puts V on the start spot and plays the tub pose. The script compiles with 0 errors alone, beside Codeware and with the game's own compiler (game 2.51); the app parses; nothing was run in the game. The script and the app are in the dev PC's game since 2026-12-14",
-     "waits": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The door spike\". In the game: with the tub placed and V walking freely, a dialog choice \"Jack in\" shows near the tub (a script of the spike's own writes the game's dialog list and hears the game's choice key); taking it puts V on the start spot and plays the tub pose. The script compiles with 0 errors alone, beside Codeware and with the game's own compiler (game 2.51); the app parses. Passed in the game on 2026-12-14 (game 2.51): the choice shows near the tub and hides on walking away, the game's key takes it, V ends in the tub lined up, and it shows again after Stand up. With 0.3.0 V jumped twice before the pose played; 0.3.1 fades to black around both (a black sheet on the HUD layer, held 1 s after the pose starts), and the owner saw neither jump",
      "ref": "ES6"
     },
     {
@@ -9062,7 +9061,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES6",
      "what": "Run the door spike in the game: Jack-in spike 0.3.0, 6 steps in the README of Projects\\CyberspaceSpike (\"The door spike\"). Look: does a dialog choice \"Jack in\" show near the tub, and does taking it put V in the tub?",
-     "since": "2026-12-14"
+     "since": "2026-12-14",
+     "done": "2026-12-14"
     }
    ],
    "risks": [
