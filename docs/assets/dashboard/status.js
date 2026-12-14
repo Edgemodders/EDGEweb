@@ -5532,7 +5532,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "currentTests": "https://claude.ai/artifact/9n5GF3pSfiatQ25ubPdfbP",
+   "currentTests": "https://claude.ai/artifact/9n5GF3pSfiatQ25ubPdfbP#edgequest",
    "ownerSeq": 19,
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
