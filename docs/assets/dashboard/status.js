@@ -3444,7 +3444,12 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SC",
-      "title": "sector.build: collision objects (boxes, spheres, capsules, each with its size, place, turn and physics material, under one of the game's collision presets) and a collision box fitted to a mesh or entity, written as the game's plain collision node with the values 2.51's own collision holds. Built on main 2026-12-14 (99ef23f), checked by the probe, not released, not yet tried in the game: whether 2.51 loads a plain collision node from a mod's sector is unverified (the game keeps its own only cooked). For EDGEbuilder's B5-4 and EDGEmap's ground. In-place edits of the game's nodes are proposed next",
+      "title": "sector.build: collision objects (boxes, spheres, capsules, each with its size, place, turn and physics material, under one of the game's collision presets) and a collision box fitted to a mesh or entity, written as the game's plain collision node with the values 2.51's own collision holds. Built on main 2026-12-14 (99ef23f), checked by the probe, not released, not yet tried in the game: whether 2.51 loads a plain collision node from a mod's sector is unverified (the game keeps its own only cooked). For EDGEbuilder's B5-4 and EDGEmap's ground.",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "SE",
+      "title": "sector.build: the game's own world edited in place through ArchiveXL (changes: a node moved, turned, scaled, given another resource, appearance or spawner record, single instanced copies and collision actors moved, a moved entity's proxy meshes with it; removals of single copies or actors), each checked against its 2.51 sector; sector.nodes lists collision actors. Built on main 2026-12-14 (1603254), checked by the probe, not released, not yet tried in the game. For EDGEbuilder's edits of the game's world. Next proposed: copying a game node into a new sector",
       "status": "built, tests pending"
      }
     ]
@@ -3452,12 +3457,12 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "On main since 0.24.0: sector.build's particle, effect, decal and occluder objects and a light's hide distance (b508286), and collision objects with a fitted box for meshes (99ef23f), checked by the probe"
+     "On main since 0.24.0: sector.build's particle, effect, decal and occluder objects and a light's hide distance (b508286), collision objects with a fitted box for meshes (99ef23f), and in-place edits of the game's own nodes (1603254), checked by the probe"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "The probe and REDcode's smoke test on the release build, as before every REDbridge release (both passed on 99ef23f's build on 2026-12-14)"
+      "what": "The probe and REDcode's smoke test on the release build, as before every REDbridge release (both passed on 1603254's build on 2026-12-14)"
      },
      {
       "what": "The owner's go for the release run",
@@ -3624,6 +3629,13 @@ window.EDGE_STATUS = {
      "note": "2026-12-14, game 2.51, 99ef23f: each shape read back with PhysX sizes, the fitted box matches the mesh's bounds, unknown names warned, bad shapes refused; REDcode's smoke test and mask-check also pass"
     },
     {
+     "name": "Probe on sector.build's in-place edits (changes, part removals, a door moved with its proxy)",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-14, game 2.51, 1603254: the .xl's mutations and part deletions as ArchiveXL reads them, wrong parts and kinds refused, V's door moved with its proxy in another sector; the whole probe (61.7 s) and REDcode's smoke test pass"
+    },
+    {
      "name": "REDnode's Get REDbridge under Proton takes the self-contained zip",
      "steps": null,
      "status": "passed",
@@ -3726,7 +3738,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (collision built on main, the owner's yes; Current Tests anchor), REDbridge session (GPL borders), 2026-12-14 (sector.build's new kinds built on main, the owner's yes), REDbridge session (GPL borders), 2026-12-14 (#30 closed: REDcode's world index reads every sector with 0.24.0; REDcode needs 0.24.0), REDbridge session (GPL borders), 2026-12-14 (0.24.0 released with #29 and #30, at the owner's word; probe, mask-check and smoke test passed on its build), REDbridge session (GPL borders), 2026-12-14 (#29 and #30 built on main, checked by script), REDbridge session (GPL borders), 2026-12-13 nightly (#24, #25, #28 done and closed; #26, #29, #30 added; #29 and #30 started now that REDnode is on 2.51), REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (in-place edits built on main, the owner's yes)"
   },
   {
    "name": "EDGEdeck",
