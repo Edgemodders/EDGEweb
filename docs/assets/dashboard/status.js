@@ -3408,15 +3408,30 @@ window.EDGE_STATUS = {
       "id": "#30",
       "title": "sector.nodes: 4 game sectors did not read, on 2.5 and 2.51 alike. Three: WolvenKit's types refuse a device's skill checks stored as another container class, now left empty and named in warnings (sector.nodes only, never cr2w.open). One: an occluder WolvenKit reads out of step gave infinities that failed REDbridge's answer, now left out with a warning. Built on main 2026-12-14 (a4a8125); the probe reads all four; released in 0.24.0 on 2026-12-14; REDcode's world index read all 26,350 sectors of 2.51 with it, 0 failed; closed 2026-12-14",
       "status": "done"
+     },
+     {
+      "id": "SK",
+      "title": "sector.build: particle, effect, decal and occluder objects, and a light's hide distance (9 times its radius), with the defaults game 2.51's own sectors hold. Built on main 2026-12-14 (b508286), checked by the probe, not released, not yet tried in the game (whether 2.51 draws a plain decal node is unverified: the game keeps its own decals only cooked). For EDGEbuilder's B5-1 to B5-3 and EDGEfx. Next agreed with the owner: only this step; collision nodes and in-place edits of the game's nodes are proposed after it",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
     "version": null,
     "needs": [
-     "REDbridge 0.24.0 released 2026-12-14 (#29, #30; run 49254605639). Nothing gathered on main since"
+     "On main since 0.24.0: sector.build's particle, effect, decal and occluder objects and a light's hide distance (b508286), checked by the probe"
     ],
-    "state": "nothing gathered"
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The probe and REDcode's smoke test on the release build, as before every REDbridge release (both passed on b508286's build on 2026-12-14)"
+     },
+     {
+      "what": "The owner's go for the release run",
+      "go": true
+     }
+    ],
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-14"
    },
    "handTests": [
     {
@@ -3562,6 +3577,13 @@ window.EDGE_STATUS = {
      "note": "2026-12-14, game 2.51, on the Release build before release run 49254605639"
     },
     {
+     "name": "Probe on the scene kinds (particle, effect, decal, occluder, light hide distance)",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-14, game 2.51, b508286: each kind written and read back with its defaults, sector.nodes reads them, bad scenes refused; REDcode's smoke test and mask-check also pass"
+    },
+    {
      "name": "REDnode's Get REDbridge under Proton takes the self-contained zip",
      "steps": null,
      "status": "passed",
@@ -3664,7 +3686,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (#30 closed: REDcode's world index reads every sector with 0.24.0; REDcode needs 0.24.0), REDbridge session (GPL borders), 2026-12-14 (0.24.0 released with #29 and #30, at the owner's word; probe, mask-check and smoke test passed on its build), REDbridge session (GPL borders), 2026-12-14 (#29 and #30 built on main, checked by script), REDbridge session (GPL borders), 2026-12-13 nightly (#24, #25, #28 done and closed; #26, #29, #30 added; #29 and #30 started now that REDnode is on 2.51), REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (sector.build's new kinds built on main, the owner's yes), REDbridge session (GPL borders), 2026-12-14 (#30 closed: REDcode's world index reads every sector with 0.24.0; REDcode needs 0.24.0), REDbridge session (GPL borders), 2026-12-14 (0.24.0 released with #29 and #30, at the owner's word; probe, mask-check and smoke test passed on its build), REDbridge session (GPL borders), 2026-12-14 (#29 and #30 built on main, checked by script), REDbridge session (GPL borders), 2026-12-13 nightly (#24, #25, #28 done and closed; #26, #29, #30 added; #29 and #30 started now that REDnode is on 2.51), REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
   },
   {
    "name": "EDGEdeck",
