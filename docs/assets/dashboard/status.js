@@ -6044,7 +6044,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEchat",
    "code": "EC",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "Specialist toolkits",
    "role": "The EDGE plugin for Claude Code: modding skills, commands and the EDGE MCP servers in one install",
    "stage": "released",
@@ -6113,7 +6113,10 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls)"
+      "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls)",
+      "refs": [
+       "EC7"
+      ]
      },
      {
       "what": "The owner asks for the release",
@@ -6269,13 +6272,18 @@ window.EDGE_STATUS = {
      "ref": "EC6",
      "what": "Run EDGEchat's \"edgemap in a session\" test (docs/testing.md, 4 steps, no game): update the plugin to 0.2.6 from main and reload VS Code, run /edge:setup, ask for a new EDGEmap map with one district and an icon for it, and say whether the icon shows in the chat",
      "since": "2026-12-13"
+    },
+    {
+     "ref": "EC7",
+     "what": "Say yes or no to running EDGEchat's evals again before 0.2.6: about $11 of API calls on your account (claude plugin eval, the whole suite, judge Sonnet; EDGEchat docs/testing.md, \"Evals: the whole suite\"). Holds up the 0.2.6 release",
+     "since": "2026-12-13"
     }
    ],
    "risks": [
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-13 (edgemap-mcp 0.2.0 added after its probe: the next release is 0.2.6; edgemap in a session waits on the owner, EC6)"
+   "checkedBy": "EDGEchat session, 2026-12-13 (EC7: the evals rerun's spend as an owner item, on EDGEweb's ask; the next release is 0.2.6)"
   },
   {
    "name": "REDsave",
