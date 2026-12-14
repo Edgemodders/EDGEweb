@@ -6,5 +6,6 @@
  "platform.html|rednode|Game API reference": "game",
  "wiki/rednode/proton-tools.md|Proton Tools: Paths": "game",
  "wiki/rednode/mod-editor.md|API Docs": "game",
- "wiki/rednode/save-manager.md|Save here": "game"
+ "wiki/rednode/save-manager.md|Save here": "game",
+ "wiki/edgemap/editor.md|The editor on a loaded city": "editor"
 }
