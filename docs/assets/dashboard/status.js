@@ -7113,6 +7113,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdirector",
    "code": "DR",
+   "currentTests": "https://claude.ai/artifact/S4zrVCFkjpH7AsjpWSuZJY",
    "ownerSeq": 20,
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
@@ -7472,8 +7473,8 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [
     {
      "id": "A",
-     "feature": "The editor: timeline, play, save, the Desk (S1, S2: passed on 2026-12-07, on 0.0.38), and a clip's tooltip (S16, new in 0.0.39: not run)",
-     "status": "partly run",
+     "feature": "The editor: timeline, play, save, the Desk (S1, S2: passed on 2026-12-07, on 0.0.38), and part 2 in the F5 window on 2026-12-08: the viewpoint, copy and paste, the clip's tooltip (S16), all passed",
+     "status": "passed",
      "ref": "DR5",
      "since": "2026-11-18"
     },
@@ -7493,14 +7494,14 @@ window.EDGE_STATUS = {
     },
     {
      "id": "D",
-     "feature": "Sets, what the game will not match, pins in the editor (S11, S12, S15)",
-     "status": "not run",
+     "feature": "Sets, what the game will not match, pins in the editor (S11, S12, S15): passed on 2026-12-08, in the F5 window on 0.0.44 and 0.0.45",
+     "status": "passed",
      "ref": "DR8",
      "since": "2026-11-18"
     },
     {
      "id": "E",
-     "feature": "The game app in the game: open and play a scene (E1, E2, E3, E5 pass on 2026-11-20, the first run in the game; the rest not run)",
+     "feature": "The game app in the game: open and play a scene (E1 to E9 and E11 run by 2026-12-08, as expected but E8b, Pause and Resume, a fault filed as REDnode #68; open: E10, E12 to E16)",
      "status": "partly run",
      "ref": "DR9",
      "since": "2026-11-20"
@@ -7521,15 +7522,15 @@ window.EDGE_STATUS = {
     },
     {
      "id": "H",
-     "feature": "Weather: in the editor, then in the game (8 steps)",
-     "status": "not run",
+     "feature": "Weather: in the editor, then in the game (H1 to H3 and H9's Looks passed in the editor; H4 to H8 in the game not run: REDnode's weather call is off on game 2.51)",
+     "status": "partly run",
      "ref": "DR12",
      "since": "2026-11-18"
     },
     {
      "id": "I",
-     "feature": "Sound: in the editor, then in the game (9 steps)",
-     "status": "not run",
+     "feature": "Sound: in the editor, then in the game (I1 to I5 passed in the editor on 2026-12-08; open: I10 by ear in the editor, I6 to I9 in the game)",
+     "status": "partly run",
      "since": "2026-11-26",
      "ref": "DR13"
     },
@@ -7630,7 +7631,7 @@ window.EDGE_STATUS = {
     "How the game's own join at a jump compares with the preview's transitions is not measured yet",
     "Known (REDnode's scene spike, 2026-11-27): a person cannot be moved while they play a workspot, so the game app's Adjust does not move a playing actor in the game; the change is saved and holds at the next Play. Stop, move, play again did not move him either (2026-11-30): Adjust waits for a move from REDnode that holds"
    ],
-   "checkedBy": "EDGEdirector session, 2026-12-14 (0.0.59's steps passed by script: Lines, in the game app is passed), EDGEdirector session, 2026-12-13 (LN4 built as 0.0.58 with the game app 0.11.0 at the owner's yes to the app's lines archive; Test K and DR20; the sandstorm Look passed), EDGEdirector session, 2026-12-12 (LN1 passed by script but for the Look, DR19; LN3 built as 0.0.56, its test for a script), EDGEdirector session, 2026-12-12 (the owner agreed the lines plan, DR18 done; LN1 built as 0.0.54 with the game app 0.10.0, its test for a script), EDGEdirector session, 2026-12-12 (the plan for Lines written for EDGEdirector #4, phase LN planned, DR18 for the owner's answers), EDGEdirector session, 2026-12-09 (the plan for V as an actor written at the owner's yes, phase VA planned, DR17 for the owner's answers), EDGEdirector session, 2026-12-08 (the viewpoint built as 0.0.48 with the game app 0.9.0, agreed by the owner that day, not run; E8b filed as REDnode #68; the game app 0.9.0 is in the owner's EDGEdeck, on, not deployed; Test E's E15 and E16 are new), EDGEdirector session, 2026-12-08 (the owner's Test E in the game on the game app 0.7.3: E1 to E9 and E11 run, as expected but E8b, a fault that stays open: Pause holds late and Resume does not go on in place; E10 and E12 to E14 open; 0.0.47 has the clip tooltip's Speed and Loops lines and its frame fixed; the game app 0.8.0 is in the owner's EDGEdeck as a test build, not deployed; before that:the owner's Test D passed, in the F5 window on 0.0.44 and 0.0.45, S11 and S15 once their steps were reworded; 0.0.46 has copy and paste across scenes' tabs and of a whole track, asked for by the owner, its round by script not run; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
+   "checkedBy": "EDGEdirector session, 2026-12-14 (the Current Tests page linked; the lettered tests' rows brought up to docs/testing.md), EDGEdirector session, 2026-12-14 (0.0.59's steps passed by script: Lines, in the game app is passed), EDGEdirector session, 2026-12-13 (LN4 built as 0.0.58 with the game app 0.11.0 at the owner's yes to the app's lines archive; Test K and DR20; the sandstorm Look passed), EDGEdirector session, 2026-12-12 (LN1 passed by script but for the Look, DR19; LN3 built as 0.0.56, its test for a script), EDGEdirector session, 2026-12-12 (the owner agreed the lines plan, DR18 done; LN1 built as 0.0.54 with the game app 0.10.0, its test for a script), EDGEdirector session, 2026-12-12 (the plan for Lines written for EDGEdirector #4, phase LN planned, DR18 for the owner's answers), EDGEdirector session, 2026-12-09 (the plan for V as an actor written at the owner's yes, phase VA planned, DR17 for the owner's answers), EDGEdirector session, 2026-12-08 (the viewpoint built as 0.0.48 with the game app 0.9.0, agreed by the owner that day, not run; E8b filed as REDnode #68; the game app 0.9.0 is in the owner's EDGEdeck, on, not deployed; Test E's E15 and E16 are new), EDGEdirector session, 2026-12-08 (the owner's Test E in the game on the game app 0.7.3: E1 to E9 and E11 run, as expected but E8b, a fault that stays open: Pause holds late and Resume does not go on in place; E10 and E12 to E14 open; 0.0.47 has the clip tooltip's Speed and Loops lines and its frame fixed; the game app 0.8.0 is in the owner's EDGEdeck as a test build, not deployed; before that:the owner's Test D passed, in the F5 window on 0.0.44 and 0.0.45, S11 and S15 once their steps were reworded; 0.0.46 has copy and paste across scenes' tabs and of a whole track, asked for by the owner, its round by script not run; earlier:0.0.43's fixes passed their rerun; 0.0.44 stops REDbridge processes being left behind with an unreadable game folder, and its count by script passed, so nothing by script is open; before that: the four rounds by script of 0.0.39 to 0.0.42 recorded: the clip tooltip passed, the other three as expected but for two faults in Play in Game, fixed in 0.0.43 with two small changes, rerun asked; the owner began Tests A to J on 2026-12-07: A, B and C passed; the Animations filter built as 0.0.42 at the owner's ask; the Library and Project views agreed with the owner and built as 0.0.41, with the names scene, set and EDGEbuilder scene settled; the owner agreed the plan for Play in Game through REDnode, W1 to W4 as recommended, and it is built as 0.0.40 with the game app 0.8.0; a clip's tooltip built as 0.0.39 at the owner's ask; DR15 answered and closed)"
   },
   {
    "name": "EDGEmobile",
