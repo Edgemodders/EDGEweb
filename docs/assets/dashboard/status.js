@@ -3726,7 +3726,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdeck",
    "code": "ED",
-   "currentTests": "https://claude.ai/artifact/WUP9P4waxikbah9PzGR7v4",
+   "currentTests": "https://claude.ai/artifact/WUP9P4waxikbah9PzGR7v4#edgedeck",
    "ownerSeq": 12,
    "group": "Core toolkits",
    "role": "Mod manager: a library of mods outside the game folder, deployed with hardlinks; extension, command line and MCP server",
