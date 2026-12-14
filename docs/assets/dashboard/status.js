@@ -6242,7 +6242,8 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-13"
+   "checkedBy": "EDGEkit session, 2026-12-14 (Current Tests page made: none open), EDGEkit session, 2026-12-13",
+   "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd"
   },
   {
    "name": "EDGEchat",
@@ -8586,7 +8587,8 @@ window.EDGE_STATUS = {
     "The other windows do not pass calls yet: the first window opened answers, focused or not",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-08"
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-14 (Current Tests page made: EG4 and EG5), EDGEkit session (EDGEguide), 2026-12-08",
+   "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd"
   },
   {
    "name": "EDGEmap",
