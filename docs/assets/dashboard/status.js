@@ -8867,7 +8867,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 4,
+   "ownerSeq": 5,
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
    "stage": "in development",
@@ -8877,7 +8877,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-13",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
+   "checkedBy": "REDnode session (Claude), 2026-12-14 (the second jack-in spike built and in the dev PC's game, ES5), REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -8928,6 +8928,15 @@ window.EDGE_STATUS = {
      "ref": "ES3"
     },
     {
+     "name": "The second jack-in spike (Jack-in spike 0.2.0)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The second spike\". In the game: a bathtub or a chair spawned at V's feet, V seated with the game's tub and chair poses, the seat moved under V in small steps with the values shown, and V seen from outside (a spawned camera with V's third-person body). The app is in the dev PC's game since 2026-12-14; it parses, nothing more was checked",
+     "waits": "owner",
+     "ref": "ES5"
+    },
+    {
      "name": "E1: the level editor (0.1.0)",
      "steps": 36,
      "status": "not run",
@@ -8948,7 +8957,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's hand tests of the editor, E1 and E2 (ES4)"
+    "The owner's hand tests of the editor, E1 and E2 (ES4)",
+    "The owner's run of the second jack-in spike (ES5)"
    ],
    "ownerActions": [
     {
@@ -8971,6 +8981,11 @@ window.EDGE_STATUS = {
      "ref": "ES4",
      "what": "Run EDGEspace's two editor tests in one sitting, in VS Code, no game needed: E1, the level editor (36 steps) and E2, the Desk, the Project view and the Library (22 steps). EDGEspace docs/testing.md",
      "since": "2026-12-13"
+    },
+    {
+     "ref": "ES5",
+     "what": "Run the second jack-in spike in the game: Jack-in spike 0.2.0, 8 steps in the README of Projects\\CyberspaceSpike (\"The second spike\"). Look: can the bathtub be moved until V sits in it, seen from the outside view?",
+     "since": "2026-12-14"
     }
    ],
    "risks": [
