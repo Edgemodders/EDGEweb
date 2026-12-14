@@ -3315,7 +3315,7 @@ window.EDGE_STATUS = {
    "name": "REDbridge",
    "code": "RB",
    "currentTests": "https://claude.ai/artifact/7UF72jReidJ7uaYuodTqjq#redbridge",
-   "ownerSeq": 4,
+   "ownerSeq": 5,
    "group": "Core toolkits",
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
@@ -3478,6 +3478,14 @@ window.EDGE_STATUS = {
     "gatesBy": "REDbridge session (GPL borders), 2026-12-14"
    },
    "handTests": [
+    {
+     "name": "sector.build in the game: new objects, collision, copies and edits of the game's own things (hall outside V's apartment, test mod REDbridge Scene Test)",
+     "steps": 13,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "RB5",
+     "note": "Built from main e329054 (steps 1 to 4), deployed through EDGEdeck 2026-12-14 as redbridge-scene-test; steps on the Current Tests page"
+    },
     {
      "name": "Probe and REDcode's smoke test on the 0.15.0 build",
      "steps": null,
@@ -3693,6 +3701,11 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "RB5",
+     "what": "Run the in-game test of sector.build (13 steps in the hall outside V's apartment, on the Current Tests page)",
+     "since": "2026-12-14"
+    },
+    {
      "ref": "RB1",
      "what": "Decide when to schedule Linux support",
      "since": "2026-11-16",
@@ -3751,7 +3764,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (copies built on main, the owner's yes; REDcode #53 filed for MCP tools)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (in-game test of steps 1 to 4 deployed, RB5)"
   },
   {
    "name": "EDGEdeck",
