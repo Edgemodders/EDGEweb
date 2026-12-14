@@ -1024,6 +1024,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDnode",
    "code": "RN",
+   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95",
    "ownerSeq": 41,
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
