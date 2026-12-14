@@ -4103,7 +4103,7 @@ window.EDGE_STATUS = {
    "name": "EDGEbuilder",
    "code": "EB",
    "ownerSeq": 14,
-   "currentTests": "https://claude.ai/artifact/8eynFUj1dYAzmpiLPjwz7u",
+   "currentTests": "https://claude.ai/artifact/8eynFUj1dYAzmpiLPjwz7u#edgebuilder",
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
    "stage": "released",
