@@ -3369,22 +3369,22 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#29",
-      "title": "modkit.import of an .mlmask with three or more layer sizes: WolvenKit's importer keeps only two (largest and smallest) and writes a third size wrong; fix agreed on the issue: REDbridge scales the middle sizes up to the largest and says so in the result. Waited behind REDnode's move to 2.51, which passed on 2026-12-11; started 2026-12-13",
-      "status": "in progress"
+      "title": "modkit.import of an .mlmask with three or more layer sizes: WolvenKit's importer keeps only two (largest and smallest) and writes a third size wrong; fix agreed on the issue: REDbridge scales the middle sizes up to the largest and says so in the result. Built on main 2026-12-13 (96f47d4): the answer's mask lists the sizes and each scaled layer; tools/mask-check.py passes (and shows the bug on 0.23.0); not released; closes once a release carries it and EDGEmat or EDGEfab imports a three-size mask",
+      "status": "built, tests pending"
      },
      {
       "id": "#30",
-      "title": "sector.nodes: 4 of 26,350 game sectors do not read (a WolvenKit 10.0.0-beta.1 read fault, also in 0.19.0, not REDbridge's own code); to find which archive entry the three base paths read and where the Phantom Liberty sector stops. Waited behind REDnode's move to 2.51, which passed on 2026-12-11; started 2026-12-13",
-      "status": "in progress"
+      "title": "sector.nodes: 4 game sectors did not read, on 2.5 and 2.51 alike. Three: WolvenKit's types refuse a device's skill checks stored as another container class, now left empty and named in warnings (sector.nodes only, never cr2w.open). One: an occluder WolvenKit reads out of step gave infinities that failed REDbridge's answer, now left out with a warning. Built on main 2026-12-14 (a4a8125); the probe reads all four; not released; closes once a release carries it and REDcode's world index reads every sector",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
     "version": null,
     "needs": [
-     "REDbridge 0.23.0 released 2026-12-05 (#28's fix); the wiki brought to 0.23.0 the same day. Nothing is gathered for the next release yet; #29's fix will be the first, once built"
+     "REDbridge 0.23.0 released 2026-12-05 (#28's fix). Gathered on main for the next release: #29 (96f47d4) and #30 (a4a8125), both checked by script; a release waits for the owner's go"
     ],
-    "state": "nothing gathered",
+    "state": "gathered on main",
     "gates": [],
     "gatesBy": "REDnode session (Claude), 2026-12-08"
    },
@@ -3511,6 +3511,20 @@ window.EDGE_STATUS = {
      "note": "2026-11-30, game 2.5, before release run 46441836597"
     },
     {
+     "name": "mask-check.py and the probe on #29's build",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-13, game 2.51: 21 checks (64, 128, 512 px layers imported and read back; on 0.23.0 the 128 px layer comes back 64 px); the probe passes in full on 2.51 (its door step now finds V's door by hash, since 2.51 renumbered that sector)"
+    },
+    {
+     "name": "The probe and an occluder scan of every sector on #30's build",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-14, game 2.51: the probe reads the four sectors; the scan of 26,385 sectors (11,966 occluders, 38,884 copies) left out only entry 774 of ep1\\exterior_-40_-38_0_0"
+    },
+    {
      "name": "REDnode's Get REDbridge under Proton takes the self-contained zip",
      "steps": null,
      "status": "passed",
@@ -3598,13 +3612,14 @@ window.EDGE_STATUS = {
      "what": "No session of its own: the REDnode session releases it",
      "done": "2026-12-13"
     },
+    "Game 2.51 renumbered some sectors (V's door sector: 853 entries to 895, the door from entry 288 to 238), so a sector.build removal baked on 2.5 names the wrong entry count on 2.51; ArchiveXL's expectedNodes should refuse it rather than remove the wrong object (unverified in game)",
     "Built on a WolvenKit beta",
     {
      "what": "Two of its four open requests (#15, #16) are done and only left open; #11 waits on a later EDGEbuilder phase",
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-13 nightly (#24, #25, #28 done and closed; #26, #29, #30 added; #29 and #30 started now that REDnode is on 2.51), REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (#29 and #30 built on main, checked by script), REDbridge session (GPL borders), 2026-12-13 nightly (#24, #25, #28 done and closed; #26, #29, #30 added; #29 and #30 started now that REDnode is on 2.51), REDbridge session (GPL borders), 2026-12-13 (the owner gave REDbridge to its own session; the licence is GPL-3.0-only and the border rule is in REDbridge's CLAUDE.md, b470242), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (RB1 closed at the owner's word: Linux goes by Proton, REDbridge's side shipped)"
   },
   {
    "name": "EDGEdeck",
