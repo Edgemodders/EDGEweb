@@ -3385,9 +3385,16 @@ window.EDGE_STATUS = {
     "needs": [
      "REDbridge 0.23.0 released 2026-12-05 (#28's fix). Gathered on main for the next release: #29 (96f47d4) and #30 (a4a8125), both checked by script; a release waits for the owner's go"
     ],
-    "state": "gathered on main",
-    "gates": [],
-    "gatesBy": "REDnode session (Claude), 2026-12-08"
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The probe and REDcode's smoke test on the release build, as before every REDbridge release (the probe passed on main a4a8125 on 2026-12-14; the smoke test not run on it yet)"
+     },
+     {
+      "what": "The owner's go for the release run"
+     }
+    ],
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-14"
    },
    "handTests": [
     {
