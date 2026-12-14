@@ -8876,7 +8876,7 @@ window.EDGE_STATUS = {
     "Two map mods installed together clash: each replaces the game's menu list and carries the framework's script",
     "The Hong Kong scene is real map data (OpenStreetMap under ODbL, SRTM): not for release as it is"
    ],
-   "currentTests": "https://claude.ai/artifact/7JxcG3bnRrNRd5ZJrsZ1Lg"
+   "currentTests": "https://claude.ai/artifact/7JxcG3bnRrNRd5ZJrsZ1Lg#edgemap"
   },
   {
    "name": "EDGEspace",
