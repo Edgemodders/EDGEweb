@@ -6370,7 +6370,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "script",
-     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.6 release",
+     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). The scratch config was made again 2026-12-14 (it had been cleared): edge 0.2.6 installed, the test update now 0.2.7-test. Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.6 release",
      "waits": "owner",
      "ref": "EC4"
     },
@@ -6490,7 +6490,8 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-13 (EC7: the evals rerun's spend as an owner item, on EDGEweb's ask; the next release is 0.2.6)"
+   "checkedBy": "EDGEchat session, 2026-12-14 (Current Tests page made: EC4, EC5, EC6 open; EC4's scratch config made again)",
+   "currentTests": "https://claude.ai/artifact/XP4KnYzjUpkG9jKYFHXJhZ"
   },
   {
    "name": "REDsave",
