@@ -2258,7 +2258,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "currentTests": "https://claude.ai/artifact/KCh3uSLHdNmSKefZGGQDcs",
+   "currentTests": "https://claude.ai/artifact/KCh3uSLHdNmSKefZGGQDcs#redcode",
    "ownerSeq": 35,
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
