@@ -9017,12 +9017,11 @@ window.EDGE_STATUS = {
      "ref": "ES7"
     },
     {
-     "name": "The landscape, piece 1 (Jack-in spike 0.5.0)",
+     "name": "The landscape, pieces 1 and 2 (Jack-in spike 0.5.1)",
      "steps": 6,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The landscape\". In the game: an unseen solid ground 4 km square (one box collider, in the spike's archive) put 0 to 6 km straight above V with the test cloud and polished floor on it; V is sent up and brought back, and buttons step through the weather states. Asks: does V stand, does Night City show from height, which weather empties the sky. The app parses and the archive packed; nothing was run. In the dev PC's game since 2026-12-14",
-     "waits": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The landscape\". In the game: an unseen solid ground 4 km square (one box collider, in the spike's archive) put 0 to 6 km straight above V with the test cloud and polished floor on it; V is sent up and brought back, and buttons step through the weather states. Asks: does V stand, does Night City show from height, which weather empties the sky. Passed in the game on 2026-12-14 (game 2.51): V stands on the ground 1.5 km and 3 km up; Night City shows in the distance from both, so height alone does not hide it; REDnode's weather call does not work on 2.51. Piece 2 (0.5.1, the game's own meshes): a round sun and a dome (the game's sky hemisphere, or its inward-facing sphere) draw and hide the city; at 5 km the owner saw an opening below the dome, not explained",
      "ref": "ES8"
     },
     {
@@ -9090,7 +9089,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES8",
      "what": "Run piece 1 of the landscape in the game: Jack-in spike 0.5.0, 6 steps in the README of Projects\\CyberspaceSpike (\"The landscape\"). Look: does V stand on the ground 1.5 km up, and does Night City still show?",
-     "since": "2026-12-14"
+     "since": "2026-12-14",
+     "done": "2026-12-14"
     }
    ],
    "risks": [
