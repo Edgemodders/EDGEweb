@@ -1020,12 +1020,12 @@ window.EDGE_STATUS = {
     }
    ],
    "checkedBy": "REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
-   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95"
+   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redagent"
   },
   {
    "name": "REDnode",
    "code": "RN",
-   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95",
+   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#rednode",
    "ownerSeq": 42,
    "group": "Core toolkits",
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
@@ -6136,7 +6136,7 @@ window.EDGE_STATUS = {
     "Try Live cannot change names: the game reads its text tables at load"
    ],
    "checkedBy": "REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)",
-   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95"
+   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#edgehack"
   },
   {
    "name": "EDGEkit",
@@ -6658,7 +6658,7 @@ window.EDGE_STATUS = {
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
    "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
-   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95"
+   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redsave"
   },
   {
    "name": "EDGEfab",
