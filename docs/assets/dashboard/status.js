@@ -6310,7 +6310,7 @@ window.EDGE_STATUS = {
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
    "checkedBy": "EDGEkit session, 2026-12-14 (Current Tests page made: none open), EDGEkit session, 2026-12-13",
-   "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd"
+   "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
    "name": "EDGEchat",
@@ -8658,7 +8658,7 @@ window.EDGE_STATUS = {
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
    "checkedBy": "EDGEkit session (EDGEguide), 2026-12-14 (Current Tests page made: EG4 and EG5), EDGEkit session (EDGEguide), 2026-12-08",
-   "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd"
+   "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide"
   },
   {
    "name": "EDGEmap",
