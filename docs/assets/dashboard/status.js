@@ -6554,8 +6554,8 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-14 (Current Tests page made: EC4, EC5, EC6 open; EC4's scratch config made again)",
-   "currentTests": "https://claude.ai/artifact/XP4KnYzjUpkG9jKYFHXJhZ"
+   "checkedBy": "EDGEchat session, 2026-12-14 (Current Tests page with anchors: #edgechat, and #EC4, #EC5, #EC6 per test; EC4's scratch config made again)",
+   "currentTests": "https://claude.ai/artifact/XP4KnYzjUpkG9jKYFHXJhZ#edgechat"
   },
   {
    "name": "REDsave",
