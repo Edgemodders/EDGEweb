@@ -8930,7 +8930,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 8,
+   "ownerSeq": 9,
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
    "stage": "in development",
@@ -9025,6 +9025,15 @@ window.EDGE_STATUS = {
      "ref": "ES8"
     },
     {
+     "name": "The landscape: a sky and floor of our own (Jack-in spike 0.6.0)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The landscape\", piece 4. In the game: a baked sky of our own on the game's sky dome (dark, a horizon glow, a set sun, stars; written both ways up, since the dome's mapping was not read) and a polished floor with glowing grid lines, 12 km across under a 5 km dome. Asks: which way up the sky lies, whether the floor hides the dome's foot, whether it reads as a horizon. The app parses and the archive packed (14 files); nothing was run. In the dev PC's game since 2026-12-14",
+     "waits": "owner",
+     "ref": "ES9"
+    },
+    {
      "name": "E1: the level editor (0.1.0)",
      "steps": 36,
      "status": "not run",
@@ -9091,6 +9100,11 @@ window.EDGE_STATUS = {
      "what": "Run piece 1 of the landscape in the game: Jack-in spike 0.5.0, 6 steps in the README of Projects\\CyberspaceSpike (\"The landscape\"). Look: does V stand on the ground 1.5 km up, and does Night City still show?",
      "since": "2026-12-14",
      "done": "2026-12-14"
+    },
+    {
+     "ref": "ES9",
+     "what": "Run the sky and floor look in the game: Jack-in spike 0.6.0, 6 steps on the Current Tests page (ES9). Look: is it a dark sky with a glow at the horizon, and does the floor meeting it read as a horizon?",
+     "since": "2026-12-14"
     }
    ],
    "risks": [
