@@ -8370,7 +8370,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-12",
    "commitsSinceTag": 0,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (EDGEmap 0.2.0 released at the owner's ask after its last two tests passed: Marketplace, Open VSX, GitHub, Nexus page 41085's first file, and the MCP server on npm; the Hong Kong mod 0.0.1 released the same day; left for the owner: the Hong Kong page's permissions, MP9, and publishing both Nexus pages once the frameworks support 2.51, MP11; a first wiki page for EDGEmap added)",
+   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (EDGEmap 0.2.0 and the Hong Kong mod 0.0.1 are released; nextRelease cleared at EDGEweb's ask; the owner set the Nexus page's version back to 0.2.0 after a stale edit form saved 1.0 and the draft text over the release's, and the page text was pushed again at the owner's yes; left for the owner: MP9, the Hong Kong page's permissions, and MP11, publishing both Nexus pages once the frameworks support 2.51)",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8413,29 +8413,13 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.2.0",
+    "version": null,
     "needs": [
-     "Nexus pages 41085 (EDGEmap) and 41086 (Hong Kong) published by the owner, once the frameworks support game 2.51"
+     "EDGEmap 0.2.0 released 2026-12-13 (run 49142038358, the owner's go): Marketplace, Open VSX, GitHub, npm and Nexus page 41085, which stays unpublished until the frameworks support game 2.51 (MP11). Nothing is gathered for a next release"
     ],
-    "state": "gated",
-    "gates": [
-     {
-      "what": "Every hand test of 0.2.0 passed (the owner's and the script's)",
-      "go": true,
-      "done": "2026-12-13"
-     },
-     {
-      "what": "The owner's go",
-      "go": true,
-      "done": "2026-12-13"
-     },
-     {
-      "what": "Both Nexus pages published by the owner (the releases uploaded to them unpublished)",
-      "refs": [
-       "MP11"
-      ]
-     }
-    ]
+    "state": "nothing gathered",
+    "gates": [],
+    "gatesBy": "REDnode maps session, 2026-12-13"
    },
    "handTests": [
     {
