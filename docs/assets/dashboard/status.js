@@ -3449,7 +3449,12 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SE",
-      "title": "sector.build: the game's own world edited in place through ArchiveXL (changes: a node moved, turned, scaled, given another resource, appearance or spawner record, single instanced copies and collision actors moved, a moved entity's proxy meshes with it; removals of single copies or actors), each checked against its 2.51 sector; sector.nodes lists collision actors. Built on main 2026-12-14 (1603254), checked by the probe, not released, not yet tried in the game. For EDGEbuilder's edits of the game's world. Next proposed: copying a game node into a new sector",
+      "title": "sector.build: the game's own world edited in place through ArchiveXL (changes: a node moved, turned, scaled, given another resource, appearance or spawner record, single instanced copies and collision actors moved, a moved entity's proxy meshes with it; removals of single copies or actors), each checked against its 2.51 sector; sector.nodes lists collision actors. Built on main 2026-12-14 (1603254), checked by the probe, not released, not yet tried in the game. For EDGEbuilder's edits of the game's world.",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "SP",
+      "title": "sector.build: copies of the game's own things (a copy object names a game entry; entities, lights, sound emitters, particles, effects, decals, occluders and meshes, cooked parts made plain), streaming at the original's distance. Built on main 2026-12-14 (e329054), checked by the probe (a copied light equal to the game's), not released, not yet tried in the game. MCP tools for sector.build asked of REDcode (REDcode #53). Next proposed: doors with their behaviour, after an in-game probe",
       "status": "built, tests pending"
      }
     ]
@@ -3457,12 +3462,13 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "On main since 0.24.0: sector.build's particle, effect, decal and occluder objects and a light's hide distance (b508286), collision objects with a fitted box for meshes (99ef23f), and in-place edits of the game's own nodes (1603254), checked by the probe"
+     "On main since 0.24.0: sector.build's particle, effect, decal and occluder objects and a light's hide distance (b508286), collision objects with a fitted box for meshes (99ef23f), in-place edits of the game's own nodes (1603254) and copies of game objects (e329054), checked by the probe",
+      "Before the release, the owner's ask: REDbridge's wiki pages, README and method docs brought up to these, with snippets and a short tutorial for new readers (the wiki changes with the release)"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "The probe and REDcode's smoke test on the release build, as before every REDbridge release (both passed on 1603254's build on 2026-12-14)"
+      "what": "The probe and REDcode's smoke test on the release build, as before every REDbridge release (both passed on e329054's build on 2026-12-14)"
      },
      {
       "what": "The owner's go for the release run",
@@ -3636,6 +3642,13 @@ window.EDGE_STATUS = {
      "note": "2026-12-14, game 2.51, 1603254: the .xl's mutations and part deletions as ArchiveXL reads them, wrong parts and kinds refused, V's door moved with its proxy in another sector; the whole probe (61.7 s) and REDcode's smoke test pass"
     },
     {
+     "name": "Probe on sector.build's copies (seven kinds from 2.51 sectors, bad copies refused)",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-14, game 2.51, e329054: each copy read back with its original's resource and streaming distance, the copied light's node equal to the game's value for value; the whole probe (59.5 s) and REDcode's smoke test pass"
+    },
+    {
      "name": "REDnode's Get REDbridge under Proton takes the self-contained zip",
      "steps": null,
      "status": "passed",
@@ -3738,7 +3751,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (in-place edits built on main, the owner's yes)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (copies built on main, the owner's yes; REDcode #53 filed for MCP tools)"
   },
   {
    "name": "EDGEdeck",
