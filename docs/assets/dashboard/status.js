@@ -8598,7 +8598,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-13",
    "commitsSinceTag": 1,
    "sessions": [],
-   "checkedBy": "REDnode maps session (Claude), 2026-12-13 (EDGEmap 0.2.0 and the Hong Kong mod 0.0.1 are released; nextRelease cleared at EDGEweb's ask; the owner set the Nexus page's version back to 0.2.0 after a stale edit form saved 1.0 and the draft text over the release's, and the page text was pushed again at the owner's yes; left for the owner: MP9, the Hong Kong page's permissions, and MP11, publishing both Nexus pages once the frameworks support 2.51)",
+   "checkedBy": "REDnode maps session, 2026-12-14: the Current Tests page added (no test open for EDGEmap or Hong Kong); the wiki section written in full (ten pages) for 0.2.0; MP9 and MP11 left for the owner",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -8821,7 +8821,8 @@ window.EDGE_STATUS = {
     "The map framework has its game script only; its REDnode side is not defined yet",
     "Two map mods installed together clash: each replaces the game's menu list and carries the framework's script",
     "The Hong Kong scene is real map data (OpenStreetMap under ODbL, SRTM): not for release as it is"
-   ]
+   ],
+   "currentTests": "https://claude.ai/artifact/7JxcG3bnRrNRd5ZJrsZ1Lg"
   },
   {
    "name": "EDGEspace",
