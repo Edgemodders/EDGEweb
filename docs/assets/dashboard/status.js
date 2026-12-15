@@ -9387,7 +9387,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 2,
+   "ownerSeq": 3,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "planned",
@@ -9399,11 +9399,11 @@ window.EDGE_STATUS = {
    "sessions": [],
    "plan": {
     "name": "Two probes, then change a game effect, then new effects",
-    "source": "docs/design.md (draft 2, 2026-12-15: the four open questions settled by the owner, the phases not agreed yet)",
+    "source": "docs/design.md (draft 3, 2026-12-15: the four open questions settled by the owner, the probe's results in, the phases not agreed yet)",
     "phases": [
      {
       "id": "X0",
-      "title": "The two probes answered, then the extension skeleton: effect and particle files written back with nothing lost (P-F: the files half passed 2026-12-15, 91 of 91 library files), and a changed effect replayed in the game without a restart (P-P: probe built, not run)",
+      "title": "The two probes answered, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; ten effects of different kinds still to play), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15)",
       "status": "in progress"
      },
      {
@@ -9441,7 +9441,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Nothing of the tool is built: the two probes come first, then the phases are agreed"
+     "Nothing of the tool is built: the phases are to be agreed first"
     ],
     "state": "no release planned",
     "gates": []
@@ -9457,16 +9457,15 @@ window.EDGE_STATUS = {
     {
      "name": "P-F play and P-P: changed sparks in the game, and a swap without a restart (EDGEfx probe 0.1.0)",
      "steps": 12,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX2",
-     "note": "Built 2026-12-15 in Projects\\EDGEfx_Probe, outside every repo; runs from a development folder, and its first button adds the test archive to the game. Steps on the Current Tests page"
+     "note": "2026-12-15, game 2.51, all 12 steps. The game plays an emitter's packed copy: size changed in the modules alone did not show, in both it did. Hue changed in the material showed. A swap of about 0.14 s showed the changed effect with no restart"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of the probe in the game (FX2)",
-    "The owner's agreement to the phases X0 to X6, after the probe"
+    "The owner's agreement to the phases X0 to X6 (FX3)"
    ],
    "ownerActions": [
     {
@@ -9478,12 +9477,18 @@ window.EDGE_STATUS = {
     {
      "ref": "FX2",
      "what": "Run the EDGEfx probe in the game (P-F play and P-P), all 12 steps: changed copies of a spark effect played side by side, then one swapped without a restart. Its first button adds edgefx_probe.archive to the game's archive/pc/mod",
+     "since": "2026-12-15",
+     "done": "2026-12-15"
+    },
+    {
+     "ref": "FX3",
+     "what": "Agree the phases X0 to X6 in EDGEfx's design (docs/design.md, draft 3), now that the probe's results are in",
      "since": "2026-12-15"
     }
    ],
    "risks": [
-    "Whether a changed effect can be replayed without restarting the game is not known; the tool's feel depends on it",
-    "Every emitter holds its settings twice, in readable modules and in a packed copy whose format is not fully decoded; if the game plays the packed copy, EDGEfx must write it",
+    "The game plays an emitter's packed copy, so EDGEfx must write it, and its format is not fully decoded",
+    "Only one spark was tried in the game; other kinds of effect, and stopping one that loops, were not",
     "A picture sheet from words whose frames read as one motion is not tried",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
