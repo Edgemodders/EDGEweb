@@ -7960,7 +7960,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; REDnode session: the #61 fight events load on 2.51 but no fight has run yet, so step 12 is their first check; REDbridge from a REDnode app works through the shared bridge, kernel.bridge() itself not yet called, for steps 17 to 19); it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02. Deployed again for the test on 2026-12-12 at the owner's ask (main bdb156f: EDGEmobile and EDGEphone 0.1.0, Chooms! 0.2.0, beside REDnode 0.92.0 and REDagent 0.4.7)"
+     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; REDnode session: the #61 fight events load on 2.51 but no fight has run yet, so step 12 is their first check; REDbridge from a REDnode app works through the shared bridge, kernel.bridge() itself not yet called, for steps 17 to 19); it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02. Deployed again for the test on 2026-12-12 at the owner's ask (main bdb156f: EDGEmobile and EDGEphone 0.1.0, Chooms! 0.2.0, beside REDnode 0.92.0 and REDagent 0.4.7). Stands as written with REDnode 0.98.1 in the game (2026-12-14): nothing in REDnode's changelog since 0.84.0 touches what Chooms! calls"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -8082,7 +8082,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-14 (the Current Tests page made, with the C3 test, MB6; anchors #edgemobile and #MB6)"
+   "checkedBy": "EDGEmobile session, 2026-12-14 (nightly: MB6 stands with REDnode 0.98.1; the Current Tests page names it)"
   },
   {
    "name": "EDGEmods",
