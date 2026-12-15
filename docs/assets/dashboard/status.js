@@ -9385,7 +9385,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 1,
+   "ownerSeq": 2,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "planned",
@@ -9397,12 +9397,12 @@ window.EDGE_STATUS = {
    "sessions": [],
    "plan": {
     "name": "Two probes, then change a game effect, then new effects",
-    "source": "docs/design.md (draft 1, 2026-12-15, not agreed)",
+    "source": "docs/design.md (draft 2, 2026-12-15: the four open questions settled by the owner, the phases not agreed yet)",
     "phases": [
      {
       "id": "X0",
-      "title": "The extension skeleton; the two probes answered: effect and particle files written back with nothing lost (P-F), and a changed effect replayed in the game without a restart (P-P)",
-      "status": "planned"
+      "title": "The two probes answered, then the extension skeleton: effect and particle files written back with nothing lost (P-F: the files half passed 2026-12-15, 91 of 91 library files), and a changed effect replayed in the game without a restart (P-P: probe built, not run)",
+      "status": "in progress"
      },
      {
       "id": "X1",
@@ -9439,32 +9439,54 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Nothing is built: the design is a draft the owner has not agreed"
+     "Nothing of the tool is built: the two probes come first, then the phases are agreed"
     ],
     "state": "no release planned",
     "gates": []
    },
-   "handTests": [],
+   "handTests": [
+    {
+     "name": "P-F, files: effect and particle files written back with nothing lost",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-15, REDbridge 0.23.0, game 2.51: all 91 library files read back with every value the same; nothing played in the game"
+    },
+    {
+     "name": "P-F play and P-P: changed sparks in the game, and a swap without a restart (EDGEfx probe 0.1.0)",
+     "steps": 12,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX2",
+     "note": "Built 2026-12-15 in Projects\\EDGEfx_Probe, outside every repo; runs from a development folder, and its first button adds the test archive to the game. Steps on the Current Tests page"
+    }
+   ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's agreement to the design draft",
-    "A session of its own: none is open yet",
-    "The two probes, which are REDbridge's and REDnode's work"
+    "The owner's run of the probe in the game (FX2)",
+    "The owner's agreement to the phases X0 to X6, after the probe"
    ],
    "ownerActions": [
     {
      "ref": "FX1",
      "what": "Read EDGEfx's design draft (docs/design.md in the EDGEfx repo) and settle the four open questions at its end, in a new session opened in the EDGEfx folder",
+     "since": "2026-12-15",
+     "done": "2026-12-15"
+    },
+    {
+     "ref": "FX2",
+     "what": "Run the EDGEfx probe in the game (P-F play and P-P), all 12 steps: changed copies of a spark effect played side by side, then one swapped without a restart. Its first button adds edgefx_probe.archive to the game's archive/pc/mod",
      "since": "2026-12-15"
     }
    ],
    "risks": [
     "Whether a changed effect can be replayed without restarting the game is not known; the tool's feel depends on it",
-    "The particle modules, how a material plays a sheet of frames, and how the game starts an effect were not read yet",
+    "Every emitter holds its settings twice, in readable modules and in a packed copy whose format is not fully decoded; if the game plays the packed copy, EDGEfx must write it",
     "A picture sheet from words whose frames read as one motion is not tried",
-    "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool",
-    "The entry is a first pass by the EDGEweb session, which wrote the draft; no session of the tool's own has checked it"
-   ]
+    "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
+   ],
+   "checkedBy": "EDGEfx session (Claude), 2026-12-15",
+   "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
    "name": "VATS",
