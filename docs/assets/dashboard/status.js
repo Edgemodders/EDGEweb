@@ -3856,12 +3856,12 @@ window.EDGE_STATUS = {
     "needs": [
      "#20, edgedeck-mcp and the command line take the library and game from EDGEdeck's settings in VS Code when given no --library or --game (for EDGEchat's Codex setup), built on main 2026-12-13 (bf986ac), covered by smoke",
      "The Deploying notification at the click, its count moving (fc3a609, test 57), and Get the frameworks offering the official 2.51 releases in place of your own builds (bebd973, test 58), built 2026-12-15",
-     "Possibly the warning for files placed by hand in the game folder, if the owner says yes (ED14)"
+     "The warning for files in the game folder EDGEdeck did not put there, with Take out of the game (2e838f5, test 59), built 2026-12-15 on the owner's yes (ED14)"
     ],
     "state": "building",
     "gates": [
      {
-      "what": "Tests 57 and 58 on the owner's own library",
+      "what": "Tests 57, 58 and 59 on the owner's own library",
       "refs": [
        "ED13"
       ],
@@ -4130,6 +4130,15 @@ window.EDGE_STATUS = {
      "note": "For 0.37.1, built in bebd973 on the owner's yes of 2026-12-15: Get the frameworks offers the official 2.51 releases in place of the owner's fork builds of Codeware, ArchiveXL and TweakXL, each on where the build was, the build kept off. Covered by smoke against a fake GitHub; needs the owner's own library",
      "waits": "owner",
      "ref": "ED13"
+    },
+    {
+     "name": "59 Files in the game not from EDGEdeck",
+     "steps": null,
+     "status": "not run",
+     "ranBy": null,
+     "note": "For 0.37.1, built in 2e838f5 on the owner's report and yes of 2026-12-15 (REDnode off, its hand copies still in the game): the yellow status with Take out of the game, the page's list of folders of no mod, the deploy message and Run game's question; taken-out files go to the library's taken-out folder. Smoke and the UI test pass; a read-only scan of the owner's game found REDnode (9,212 files), REDswap.dll, EDGEhack_Test1 and 25 folders and archives of no mod. Needs the owner's own library and game; one Look",
+     "waits": "owner",
+     "ref": "ED13"
     }
    ],
    "ownerSpotTests": [],
@@ -4188,25 +4197,26 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ED12",
-     "what": "Say when to release EDGEdeck's next version (0.37.1): #20, the MCP server and command line use the library set in VS Code when started with no --library, which EDGEchat's Codex setup needs. Covered by smoke. Since 2026-12-15 also the deploy notification at the click and the official frameworks in place of your own builds (tests 57 and 58, ED13), and files placed by hand if you say yes (ED14)",
+     "what": "Say when to release EDGEdeck's next version (0.37.1): #20, the MCP server and command line use the library set in VS Code when started with no --library, which EDGEchat's Codex setup needs. Covered by smoke. Since 2026-12-15 also the deploy notification at the click and the official frameworks in place of your own builds (tests 57 and 58, ED13), and the warning for files in the game not from EDGEdeck (test 59, ED13)",
      "since": "2026-12-13"
     },
     {
      "ref": "ED13",
-     "what": "Run hand tests 57 and 58 on your own library, the game closed (docs/testing.md): Deploy after a change, does the notification show at the click (Look); then Get the frameworks, your fork builds of Codeware, ArchiveXL and TweakXL replaced by the official 2.51 releases, deploy and start the game. Use a test build (Release run without Make a release) or an F5 window",
+     "what": "Run hand tests 57, 58 and 59 on your own library, the game closed (docs/testing.md; the Current Tests page's Sitting 4): Deploy after a change, does the notification show at the click (Look); Get the frameworks, your fork builds of Codeware, ArchiveXL and TweakXL replaced by the official 2.51 releases, deploy and start the game; then the warnings for REDnode's hand copies and the folders of no mod, and Take out. In an F5 window from the repo at main, or a test build",
      "since": "2026-12-15"
     },
     {
      "ref": "ED14",
-     "what": "Answer in EDGEdeck's chat: build the warning for files in the game folder that EDGEdeck did not place (a mod that is off whose files are still there, like your REDnode: status, deploy message, Take out of the game moving them to the library's backups; folders that belong to no mod, like REDswap: listed on the page with Move out, Run game warns), for 0.37.1? And should the REDnode session install its builds through EDGEdeck from now on?",
-     "since": "2026-12-15"
+     "what": "Answer in EDGEdeck's chat: build the warning for files in the game folder that EDGEdeck did not place, for 0.37.1? And should the REDnode session install its builds through EDGEdeck from now on? Done: the owner's \"yes, build both and tell the REDnode session\"; built in 2e838f5 (test 59), the REDnode session told and now adds its builds through EDGEdeck",
+     "since": "2026-12-15",
+     "done": "2026-12-15"
     }
    ],
    "risks": [
     "0.27.0 to 0.32.0: a crafted nxm:// link could run code through EDGEdeck's PowerShell forwarder; fixed in 0.33.0 (advisory GHSA-crv2-8m58-wxvv), players on older versions stay exposed until they update",
     "FOMOD updates with saved choices (tests 34 and 35) are left to the field: no FOMOD mod could be made to update on demand"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-15 (the owner's report and yes: deploy notification at the click, fc3a609; official frameworks in place of own builds, bebd973; tests 57 and 58 as ED13; files placed by hand asked as ED14; 0.37.1 building), EDGEdeck session, 2026-12-14 (Current Tests page made: the 14 tests of ED8, ED9 and ED10, test 38's rest inside 47), EDGEdeck session, 2026-12-13 (nightly: #20 built, bf986ac: without --library the MCP server and CLI read edgedeck.libraryPath from VS Code's settings; next release 0.37.1 ready, the owner's go left as ED12), EDGEdeck session, 2026-12-13 (0.37.0 released on the owner's go, run 49140263625: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded; the wiki button (#19, closed) and the two page fixes; ED11 done, gates cleared; wiki and site brought to 0.37.0), EDGEdeck session, 2026-12-13 (tests 55 and 56 passed: EDGEweb's script run and the owner's Looks, counted as passed on the owner's word; next release ready, the owner's go left), EDGEdeck session, 2026-12-13 (the owner's Looks for tests 55 and 56, \"Yes\" on 12-12, recorded: both partly run; dfcac55 fixed the row's yellow Deploy square and the empty packed folder), EDGEdeck session, 2026-12-11 (nightly: the wiki button, #19, built on main, df68dd3; hand test 56 added under ED11; next release gated on it), EDGEdeck session, 2026-12-11 (0.36.0 released on the owner's go, run 48896715605: built frameworks meet requirements, the Needs table's Version and From columns, the open project on the page; test 54 passed by the owner, 55 added under ED10), EDGEdeck session, 2026-12-10 (nightly: the notes of 45 to 49 say released in 0.35.0; nothing left for a script), EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing; each unpassed test's waits and ref set (EDGEweb's rule of 2026-12-05); night of 2026-12-05: test 52's (Game Folder) script run recorded (4912f35); 2026-12-10: sort by a column heading and the resize line (3468fc9), test 53 passed by the owner; 0.35.0 released the same day on the owner's go (run 48680649012: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded); its gates cleared, wiki and site brought to 0.35.0"
+   "checkedBy": "EDGEdeck session, 2026-12-15 (files not from EDGEdeck built on the owner's yes, 2e838f5, test 59 under ED13; ED14 done; the REDnode session adds its builds through EDGEdeck), EDGEdeck session, 2026-12-15 (the owner's report and yes: deploy notification at the click, fc3a609; official frameworks in place of own builds, bebd973; tests 57 and 58 as ED13; files placed by hand asked as ED14; 0.37.1 building), EDGEdeck session, 2026-12-14 (Current Tests page made: the 14 tests of ED8, ED9 and ED10, test 38's rest inside 47), EDGEdeck session, 2026-12-13 (nightly: #20 built, bf986ac: without --library the MCP server and CLI read edgedeck.libraryPath from VS Code's settings; next release 0.37.1 ready, the owner's go left as ED12), EDGEdeck session, 2026-12-13 (0.37.0 released on the owner's go, run 49140263625: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded; the wiki button (#19, closed) and the two page fixes; ED11 done, gates cleared; wiki and site brought to 0.37.0), EDGEdeck session, 2026-12-13 (tests 55 and 56 passed: EDGEweb's script run and the owner's Looks, counted as passed on the owner's word; next release ready, the owner's go left), EDGEdeck session, 2026-12-13 (the owner's Looks for tests 55 and 56, \"Yes\" on 12-12, recorded: both partly run; dfcac55 fixed the row's yellow Deploy square and the empty packed folder), EDGEdeck session, 2026-12-11 (nightly: the wiki button, #19, built on main, df68dd3; hand test 56 added under ED11; next release gated on it), EDGEdeck session, 2026-12-11 (0.36.0 released on the owner's go, run 48896715605: built frameworks meet requirements, the Needs table's Version and From columns, the open project on the page; test 54 passed by the owner, 55 added under ED10), EDGEdeck session, 2026-12-10 (nightly: the notes of 45 to 49 say released in 0.35.0; nothing left for a script), EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing; each unpassed test's waits and ref set (EDGEweb's rule of 2026-12-05); night of 2026-12-05: test 52's (Game Folder) script run recorded (4912f35); 2026-12-10: sort by a column heading and the resize line (3468fc9), test 53 passed by the owner; 0.35.0 released the same day on the owner's go (run 48680649012: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded); its gates cleared, wiki and site brought to 0.35.0"
   },
   {
    "name": "EDGEbuilder",
