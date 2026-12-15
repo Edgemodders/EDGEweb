@@ -1317,8 +1317,18 @@ window.EDGE_STATUS = {
     ],
     "state": "gated",
     "gates": [
-     "RN44: V held while acting, not run",
-     "RN45: Weather on game 2.51, not run"
+     {
+      "what": "V held while acting (#70), not run",
+      "refs": [
+       "RN44"
+      ]
+     },
+     {
+      "what": "Weather on game 2.51, not run",
+      "refs": [
+       "RN45"
+      ]
+     }
     ],
     "gatesBy": "REDnode session (Claude), 2026-12-14"
    },
