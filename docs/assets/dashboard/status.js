@@ -9389,7 +9389,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 3,
+   "ownerSeq": 4,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "planned",
@@ -9401,11 +9401,11 @@ window.EDGE_STATUS = {
    "sessions": [],
    "plan": {
     "name": "Two probes, then change a game effect, then new effects",
-    "source": "docs/design.md (draft 3, 2026-12-15: the four open questions settled by the owner, the probe's results in, the phases not agreed yet)",
+    "source": "docs/design.md (draft 3, 2026-12-15: the four open questions settled by the owner, the probe's results in, the phases agreed)",
     "phases": [
      {
       "id": "X0",
-      "title": "The two probes answered, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; ten effects of different kinds still to play), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15)",
+      "title": "The two probes answered, the packed format worked out, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; ten effects of different kinds still to play), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right); how many particles and the rest beside them come next",
       "status": "in progress"
      },
      {
@@ -9443,7 +9443,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Nothing of the tool is built: the phases are to be agreed first"
+     "The extension is not started: the packed format and the ten-effect test come first"
     ],
     "state": "no release planned",
     "gates": []
@@ -9467,7 +9467,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's agreement to the phases X0 to X6 (FX3)"
+    "Its own work: the rest of the packed format, then the ten-effect test in the game"
    ],
    "ownerActions": [
     {
@@ -9485,11 +9485,17 @@ window.EDGE_STATUS = {
     {
      "ref": "FX3",
      "what": "Agree the phases X0 to X6 in EDGEfx's design (docs/design.md, draft 3), now that the probe's results are in",
+     "since": "2026-12-15",
+     "done": "2026-12-15"
+    },
+    {
+     "ref": "FX4",
+     "what": "Upload EDGEfx's social preview: docs/assets/brand/social.png, in the GitHub repo's Settings > General > Social preview (GitHub has no API for it)",
      "since": "2026-12-15"
     }
    ],
    "risks": [
-    "The game plays an emitter's packed copy, so EDGEfx must write it, and its format is not fully decoded",
+    "The game plays an emitter's packed copy: EDGEfx can write the modules' values, checked by bytes, but only a change of size has been played in the game",
     "Only one spark was tried in the game; other kinds of effect, and stopping one that loops, were not",
     "A picture sheet from words whose frames read as one motion is not tried",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
