@@ -6455,15 +6455,21 @@ window.EDGE_STATUS = {
      "ref": "EK5",
      "what": "Remote control (#10, EDGEmods' ask): the six decisions in EDGEkit's design, \"Remote control (proposed)\": the server inside the installer or downloaded, the tray as a second EDGEkit.exe process, shared or copied pairing (EDGEmobile#3), the webview origin, TOTP with the password, the loader's origin. Design only, nothing built",
      "since": "2026-12-13"
+    },
+    {
+     "ref": "EK6",
+     "what": "Linux build (#11, REDbridge's ask for the owner's test): the four decisions in EDGEkit's design, \"Linux (proposed)\": a Node build script, extensions with no Linux build left out (REDcode, EDGEdeck, EDGEmat and EDGEfab are win32-x64 only on Open VSX) with a VSIX override for the test, no AppImage at first, nxm links never taken by the package. Then L1 builds a .deb, .rpm and .tar.gz on a linux branch, build only. Design only, nothing built",
+     "since": "2026-12-15"
     }
    ],
    "risks": [
     "The installer is not signed, so Windows SmartScreen may warn",
+    "A Linux build is designed (#11) but the owner's test needs Linux builds of REDcode and EDGEdeck first (REDcode#54, EDGEdeck#21)",
     "The 1.140.4 to 1.140.6 releases shipped with no installer hand test; no longer offered, and 1.143.1's smoke test ran a full install (the test retired 2026-11-27, the owner)",
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-14 (Current Tests page made: none open), EDGEkit session, 2026-12-13",
+   "checkedBy": "EDGEkit session, 2026-12-15 (Linux design, #11: EK6 for the owner; extension issues filed), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
