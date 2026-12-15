@@ -1,19 +1,18 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEfab"] = {
- "checkedBy": "EDGEfab session, 2026-12-04",
+ "checkedBy": "EDGEfab session, 2026-12-15 (F3d passed), EDGEfab session, 2026-12-04",
  "phases": {
   "F3": {
    "summary": "Props from Blender. A `.blend`, FBX or OBJ file becomes a prop on EDGEfab's Desk, and a prop can be tidied by Blender (Fix Mesh), changed in Blender by hand (Edit in Blender), or changed in Blender by an assistant such as Claude. Every change comes back to the Desk and goes into a project with **Add to Project** as before.",
    "built": "All four stages are on main, not released (0.2.1, released 2026-11-25, has none of them): F3a Blender files onto the Desk (2026-11-26), F3b Fix Mesh (2026-11-28), F3c Edit in Blender (2026-11-29), F3d assistants in Blender (2026-11-30). Every offline check has passed. The latest build is `dist\\edgefab-0.2.1-7e67fde.vsix` in EDGEfab's folder (main since then changed only docs).",
    "left": [
     "The in-game steps: F3a step 5, F3b step 5, F3c step 6 (the owner's ref EF5). The steps before them in VS Code ran by script and went as expected.",
-    "F3d's hand test, 6 steps with a real assistant and a Blender MCP server (EF7).",
     "Then a release (0.2.2 or 0.3.0) when the owner asks."
    ],
    "waitsOn": [
-    "The owner: the in-game steps, and installing a Blender MCP server for F3d (it is someone else's software, so EDGEfab does not install it)"
+    "The owner: the in-game steps"
    ],
-   "refs": ["EF5", "EF7"],
+   "refs": ["EF5"],
    "notes": "Install the test build with **Extensions: Install from VSIX...** in VS Code, then reload. It needs REDcode (for the project, Pack and Play) and Blender 5.1 or later; EDGEfab finds Blender by itself, or set **EDGEfab: Blender Path**. No API key is used by any F3 test.",
    "links": [
     { "label": "The tests in EDGEfab's repo", "url": "https://edgemodders.github.io/EDGEfab/testing.html" },
@@ -106,7 +105,7 @@ window.EDGE_PHASES["EDGEfab"] = {
     },
     {
      "name": "F3d Assistants in Blender (an assistant changes a Desk prop in Blender through a Blender MCP server; fab_edit 'last' and EDGEfab's checks after each save)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the editor, Blender and Claude Code",
      "ref": "EF7",
@@ -129,7 +128,7 @@ window.EDGE_PHASES["EDGEfab"] = {
      ],
      "after": "Remove the Blender MCP server if you don't want to keep it (`claude mcp remove blender`, and turn off its add-on in Blender).",
      "report": "Pass or fail by step, and the assistant's words where they differed.",
-     "result": "Part A offline passed 2026-11-30 (24 checks, a stand-in assistant in Blender's window). Part B not run.",
+     "result": "Part A offline passed 2026-11-30 (24 checks, a stand-in assistant in Blender's window). Part B passed: step 1 on 2026-12-12, steps 2 to 6 on 2026-12-15, all as expected (the optional look in the game not done).",
      "source": "EDGEfab docs/testing.md, \"F3d: Assistants in Blender\", Part B"
     }
    ]
