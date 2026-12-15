@@ -4160,7 +4160,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEbuilder",
    "code": "EB",
-   "ownerSeq": 14,
+   "ownerSeq": 16,
    "currentTests": "https://claude.ai/artifact/8eynFUj1dYAzmpiLPjwz7u#edgebuilder",
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
@@ -4330,7 +4330,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "R0-R1",
-      "title": "Remove anything (the owner's ask via EDGEweb, 2026-12-13): Remove from world for any picked mesh, a thin slice of B4b as doors were. Agreed 2026-12-13 (docs/world-objects.md draft 5, all six recommendations, EB9). R0's half outside the game done the same day (scripts/remove-probe.mjs): instanced entries place several copies; ArchiveXL can delete single copies and single cooked collision actors; far stand-ins are merged, so they cannot go per object. R0's in-game half (testing.md, 9 steps) can run on REDnode 0.97.0, released for 2.51 with the registry on 2026-12-14, once its targets are written; R1 after it",
+      "title": "Remove anything (the owner's ask via EDGEweb, 2026-12-13): Remove from world for any picked mesh, a thin slice of B4b as doors were. Agreed 2026-12-13 (docs/world-objects.md draft 5, all six recommendations, EB9). R0's half outside the game done the same day (scripts/remove-probe.mjs): instanced entries place several copies; ArchiveXL can delete single copies and single cooked collision actors; far stand-ins are merged, so they cannot go per object. R0's in-game half (testing.md, 9 steps): its targets written 2026-12-15 from 2.51's sector (a crate, three trash cans, four soda cans, an ad stand and its collision actor) and scripts/remove-probe-bake.mjs for step 7 through REDbridge main's removals of some copies or actors (4a33d5c); steps 1 to 6 ready on test 36 (EB16). R1 started 2026-12-15 at the owner's word, before R0 has run: find-again built first (9ba43e5, EB13 yes, test EB15); then the parts that need no R0 answer (one copy and collision actors in a removal, the panel's lines); refused kinds and live hiding of one copy after R0",
       "status": "in progress"
      },
      {
@@ -4403,9 +4403,10 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "If the owner says yes to EB13: find-again for removals built and its test passed in game, since 0.14.1 is the first EDGEbuilder on 2.51, where sector entries were renumbered",
+      "what": "Find-again for removals (the owner's yes to EB13, 2026-12-15), since 0.14.1 is the first EDGEbuilder on 2.51, where sector entries were renumbered: built 2026-12-15 (9ba43e5), checked outside the game against 2.51; its test passes in game",
       "refs": [
-       "EB13"
+       "EB13",
+       "EB15"
       ]
      },
      {
@@ -4450,6 +4451,24 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "EB14",
      "note": "Found in EB10's run on 2026-12-14: a baked crate's sector record was looked for in the game's archives only. Fixed in d5554fb: the mod archive index keeps each archive's sectors and sector.nodes gets the archive, or the project's loose files; checked with REDbridge 0.23.0 on the deployed archive. Deployed as 0.14.1 test 36; steps 1 and 2 the owner's, step 3 the session's through REDnode's MCP tools. docs/testing.md, \"A bake's sector record\""
+    },
+    {
+     "name": "Find again after a game update (Unreleased, in game; R1, EB13)",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "EB15",
+     "note": "Built 2026-12-15 (9ba43e5) at the owner's yes to EB13: each removal is checked against the node at its number (REDnode's registry live, REDbridge's sector.nodes for a bake), by global id or by class, file and place, found again and renumbered, or marked not found and left out. Checked outside the game with REDbridge 0.24.0 on 2.51: the Library's removed_doors scene (made on 2.5) has V's door found at 238, where 288 is now trash packaging. Not deployed yet: needs test 37, with the game closed. docs/testing.md, \"Find again after a game update\""
+    },
+    {
+     "name": "R0 Remove anything: the probe in game (in game; R0)",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "EB16",
+     "note": "Targets written 2026-12-15 from game 2.51's sector exterior_-23_18_0_0 on the Watson street (4a33d5c): T1 a cargo crate (entry 2614, its collision kept apart), T2 three trash cans (3232), T3 four soda cans (1410), T4 an ad stand and its collision actor. Steps 1 to 6 (live removals, a look from 300 m) run on test 36 as deployed; step 7 is the session's bake (scripts/remove-probe-bake.mjs, REDbridge from its main, checked outside the game), deployed with the game closed; 8 and 9 after it. docs/testing.md, \"R0 Remove anything: the probe in game\""
     },
     {
      "name": "The wiki from each tab and drawer (#14, Unreleased, in REDnode's host, then in game)",
@@ -4797,22 +4816,33 @@ window.EDGE_STATUS = {
     {
      "ref": "EB13",
      "what": "Say yes or no in EDGEbuilder's chat: build find-again for removals before 0.14.1 (recommended: yes). Game 2.51 renumbered sector entries (V's door went from 288 to 238), and EDGEbuilder hides a removed node by its number alone, so a scene made on 2.5 would hide the wrong object on 2.51. The fix finds each removal again by its id, else its file, appearance and place, before every hide and bake, and refuses with a reason when it is gone. Until then keep the two door-removal scenes (removed_doors, edgefab_f1_test) off on 2.51. docs/world-objects.md, R-7",
-     "since": "2026-12-14"
+     "since": "2026-12-14",
+     "done": "2026-12-15"
     },
     {
      "ref": "EB14",
      "what": "Run two short EDGEbuilder tests in game on 0.14.1 test 36 (deployed 2026-12-14 with the game closed): \"Outlines after an unpick\" (5 steps: pick and unpick rocks with Pick under the cursor on, F10, Edit off and on; no outline left behind) and \"A bake's sector record\" (steps 1 and 2: pick a box_scene crate, at x -1942, y -2768, z 80; its sector shown, no 'sector record was not read' line in the log; step 3 is the session's, through REDnode's MCP tools). docs/testing.md",
      "since": "2026-12-14"
+    },
+    {
+     "ref": "EB15",
+     "what": "Tell EDGEbuilder's session when the game is closed, so it deploys 0.14.1 test 37 (find-again for removals); then run \"Find again after a game update\" (5 steps, in game, a save near V's apartment: open the Library's Removed Doors scene, V's door and the painted-on sliding door gone and nothing else; Restore and Undo; a copy with a moved place marked not found; a bake). docs/testing.md",
+     "since": "2026-12-15"
+    },
+    {
+     "ref": "EB16",
+     "what": "Run R0 Remove anything steps 1 to 6 in game on test 36 as deployed (the Watson street, x -1450, y 1208, z 19; the session can teleport V): with Meshes on, remove a cargo crate, the middle of three trash cans and one of four soda cans, walk where the crate stood, look from 300 m, restore. Steps 7 to 9 (a bake the session writes, deployed with the game closed) follow. docs/testing.md, \"R0 Remove anything: the probe in game\"",
+     "since": "2026-12-15"
     }
    ],
    "risks": [
-    "Game 2.51 renumbered sector entries: a removal kept by number hides the wrong object on 2.51 until find-again is built (EB13); old bakes' expectedNodes no longer match (R-7)",
+    "Game 2.51 renumbered sector entries: find-again (built 2026-12-15, EB15) keeps a removal on its node, but until its test passes in game the two door-removal scenes stay off on 2.51; old bakes' expectedNodes no longer match, so they must be baked again (R-7)",
     "Import is slow: about 2 minutes for a 4096 px model",
     "Watch (B2d-2) cannot work until EDGEfab #6 keeps unchanged textures",
     "Tripo models look rough up close in the game: EDGEfab's quality research, not a B2d blocker",
     "B4c Quest places (#3): agreed 2026-12-13, ahead of B4-4 and B5-4 (the arena team's boxes wait longer); its probe needs a game where a baked sector loads (shown on the owner's 2.51 build on 2026-12-14: a Solid bake loads and is solid, EB10) and a test quest from EDGEquest (#13)"
    ],
-   "checkedBy": "EDGEbuilder session, 2026-12-14 (EDGEweb's nightly round: the frameworks hold on 0.14.1 met, RED4ext 1.32.0, Codeware 1.22.0, redscript 1.0.5 running on 2.51; the test-36 fixes' tests added as a gate, EB14; 0.14.1 keeps REDnode 0.81.0 or later so 2.5 still works), EDGEbuilder session, 2026-12-14 (REDnode 0.97.0 released for 2.51 with the registry: REDnode #24 met, R0 needs only its targets written, af200b6), EDGEbuilder session, 2026-12-14 (Current Tests page made, EDGEweb's ask: four tests open on test 36, EB14, EB7, EB5), EDGEbuilder session, 2026-12-14 (a bake's sector read from its mod, d5554fb, test added; test 36 with both fixes deployed with the game closed at the owner's ask, EB14), EDGEbuilder session, 2026-12-14 (EB10 passed in game, all five steps, on a box_scene crate: a Solid bake is still solid on 2.51; REDnode #60 closed; its find, an outline left after an unpick, fixed in 2c2a8cc with a new hand test, not run, waits for the next deploy), EDGEbuilder session, 2026-12-14 (the wiki test's steps 1 to 6 by EDGEweb's script, all as expected: partly run, waits for the owner, EB7; the show-through in step 4 fixed, bbb3b5d), EDGEbuilder session, 2026-12-14 (REDbridge's finding: 2.51 renumbered sector entries; R-7 on world-objects.md, ca1a333; EB13 asks whether find-again is built before 0.14.1, a conditional gate there; a risk line), EDGEbuilder session, 2026-12-13 (#15 answered on the issue, EB12 for the owner's agreement; test 35 deployed at the owner's ask for EB10; README's next line brought up to date, b5eaca5; EB11 kept for R0 in game), EDGEbuilder session, 2026-12-13 (REDnode's ask: Pick passes world.pick's groups and dropped its own line, 086cbac, hand test added, EB10; REDnode's registry passed on its main on 2.51, so R0's steps 1 to 6 and EB5's step 4 can run with REDnode's main), EDGEbuilder session, 2026-12-13 (Remove anything agreed by the owner, EB9 done; R0's half outside the game done, 9e4e768; its in-game half waits on REDnode's registry on 2.51), EDGEbuilder session, 2026-12-13 (Remove anything proposed at the owner's ask via EDGEweb, 14a7083, world-objects.md draft 5, waits for the owner's agreement, EB9), EDGEbuilder session, 2026-12-13 (B4c-0 round 1 built, 624f147: scripts/quest-places-probe.mjs, checked outside the game, its 11-step test waits on EDGEquest #13; the refs posted there), EDGEbuilder session, 2026-12-13 (B4c's plan agreed by the owner, all ten recommendations, EB8 done, b6b9a2d; B4c in progress; EDGEquest #13 filed for the probe's test quest), EDGEbuilder session, 2026-12-13 (the wiki button built at the owner's go, 473229f, EB6 done; its hand test added, waits for the script, then EB7; B4c's plan drafted, 1905b0f, waits for the owner's agreement, EB8), EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
+   "checkedBy": "EDGEbuilder session, 2026-12-15 (the owner's word: R0's targets written, 4a33d5c, steps 1 to 6 ready on test 36, EB16; R1 started with find-again, 9ba43e5, EB13 done, its test EB15 needs test 37), EDGEbuilder session, 2026-12-14 (EDGEweb's nightly round: the frameworks hold on 0.14.1 met, RED4ext 1.32.0, Codeware 1.22.0, redscript 1.0.5 running on 2.51; the test-36 fixes' tests added as a gate, EB14; 0.14.1 keeps REDnode 0.81.0 or later so 2.5 still works), EDGEbuilder session, 2026-12-14 (REDnode 0.97.0 released for 2.51 with the registry: REDnode #24 met, R0 needs only its targets written, af200b6), EDGEbuilder session, 2026-12-14 (Current Tests page made, EDGEweb's ask: four tests open on test 36, EB14, EB7, EB5), EDGEbuilder session, 2026-12-14 (a bake's sector read from its mod, d5554fb, test added; test 36 with both fixes deployed with the game closed at the owner's ask, EB14), EDGEbuilder session, 2026-12-14 (EB10 passed in game, all five steps, on a box_scene crate: a Solid bake is still solid on 2.51; REDnode #60 closed; its find, an outline left after an unpick, fixed in 2c2a8cc with a new hand test, not run, waits for the next deploy), EDGEbuilder session, 2026-12-14 (the wiki test's steps 1 to 6 by EDGEweb's script, all as expected: partly run, waits for the owner, EB7; the show-through in step 4 fixed, bbb3b5d), EDGEbuilder session, 2026-12-14 (REDbridge's finding: 2.51 renumbered sector entries; R-7 on world-objects.md, ca1a333; EB13 asks whether find-again is built before 0.14.1, a conditional gate there; a risk line), EDGEbuilder session, 2026-12-13 (#15 answered on the issue, EB12 for the owner's agreement; test 35 deployed at the owner's ask for EB10; README's next line brought up to date, b5eaca5; EB11 kept for R0 in game), EDGEbuilder session, 2026-12-13 (REDnode's ask: Pick passes world.pick's groups and dropped its own line, 086cbac, hand test added, EB10; REDnode's registry passed on its main on 2.51, so R0's steps 1 to 6 and EB5's step 4 can run with REDnode's main), EDGEbuilder session, 2026-12-13 (Remove anything agreed by the owner, EB9 done; R0's half outside the game done, 9e4e768; its in-game half waits on REDnode's registry on 2.51), EDGEbuilder session, 2026-12-13 (Remove anything proposed at the owner's ask via EDGEweb, 14a7083, world-objects.md draft 5, waits for the owner's agreement, EB9), EDGEbuilder session, 2026-12-13 (B4c-0 round 1 built, 624f147: scripts/quest-places-probe.mjs, checked outside the game, its 11-step test waits on EDGEquest #13; the refs posted there), EDGEbuilder session, 2026-12-13 (B4c's plan agreed by the owner, all ten recommendations, EB8 done, b6b9a2d; B4c in progress; EDGEquest #13 filed for the probe's test quest), EDGEbuilder session, 2026-12-13 (the wiki button built at the owner's go, 473229f, EB6 done; its hand test added, waits for the script, then EB7; B4c's plan drafted, 1905b0f, waits for the owner's agreement, EB8), EDGEbuilder session, 2026-12-13 (the wiki button's form, #14: A, the owner on 2026-12-12; its go is EB6), EDGEbuilder session, 2026-12-11 (README back to 0.14.0 released at the owner's yes, 449d335; EB5 step 4 also waits for REDnode's registry on 2.51), EDGEbuilder session, 2026-12-10 (the owner: 0.14.1 held until RED4ext, redscript and Codeware support 2.51), EDGEbuilder session, 2026-12-10 (the Nexus gate done, ER2; the release waits on the owner's go and the 2.51 question), EDGEbuilder session, 2026-12-09 (the Preview drawer test's three Looks passed by the owner, EB5 narrowed to step 4)"
   },
   {
    "name": "EDGEwave",
