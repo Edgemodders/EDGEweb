@@ -53,6 +53,8 @@ To look round: drag with the left button to move, turn the wheel to zoom, drag w
 
 4. In Properties, type its name and a description. The game shows both when the player points at the marker.
 
+On the map, a marker's name shows under its pin only while the marker is selected. The Markers view always lists it by name.
+
 To move it, drag it.
 
 ## 4. Draw a district
@@ -74,7 +76,7 @@ To move it, drag it.
 
 Then save with `Ctrl+S`.
 
-{% include shot.html src="/assets/shots/edgemap/first-map-done.webp" caption="The finished first map" shows="The map editor with a small city loaded, one fast travel marker with its name, and one district outline with its name label and icon. In the side bar, the Districts view shows the district with one gang under it, and Properties shows the district's sheet." %}
+{% include shot.html src="/assets/shots/edgemap/first-map-done.webp" caption="The finished first map" shows="The map editor with a small city loaded, one fast travel marker's pin, and one district outline with its name label and icon. In the side bar, the Districts view shows the district with one gang under it, the Markers view lists the marker by name, and Properties shows the district's sheet." %}
 
 ## 6. Add it to a project
 

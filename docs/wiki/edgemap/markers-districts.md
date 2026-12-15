@@ -20,7 +20,7 @@ What goes on top of the city: the pins a player can point at, the districts the 
 
 ## Markers
 
-A marker is a pin with a name and a description. In the game it becomes a real map pin of its kind, with the game's own icon, and its name and description are its tooltip.
+A marker is a pin with a name and a description. In the game it becomes a real map pin of its kind, with the game's own icon, and its name and description are its tooltip. In the editor, the name shows under the pin only while the marker is selected.
 
 | To | Do |
 |---|---|
