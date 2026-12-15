@@ -6317,7 +6317,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEkit",
    "code": "EK",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "Specialist toolkits",
    "role": "The Edgemodders editor: a branded Code - OSS build with the EDGE extensions built in, and an extension pack",
    "stage": "released",
