@@ -2448,9 +2448,10 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The camera composition probe in the game (K0 to K4), then the fix to where Eyes and the Camera track put V's eye, and C-R4 after it (the fix is not built yet)",
+      "what": "The camera composition probe in the game (K0 to K4, done 2026-12-14), then the fix to where Eyes and the Camera track put V's eye (built 2026-12-14, 391cca2; phone_ws_v applied again by script), and C-R4 after it, now CP3: the game's view against Eyes (the owner's)",
       "refs": [
-       "RC28"
+       "RC28",
+       "RC27"
       ]
      },
      {
