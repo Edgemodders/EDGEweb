@@ -9406,7 +9406,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
@@ -9427,8 +9427,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X1",
-      "title": "Read: find a game effect, see its timeline and emitters, described in plain words",
-      "status": "planned"
+      "title": "Read: the game's 4,382 effects by kind, found by words, each with a page that says what it plays in plain words, its timeline, emitters and picture sheets; and Play in the Game, brought forward from X2. Built 2026-12-15 (EDGEfx 0.0.2), hand test not run",
+      "status": "built, tests pending"
      },
      {
       "id": "X2",
@@ -9460,12 +9460,20 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The extension is a skeleton: the first thing a modder can use is X1 (find and read the game's effects)"
+     "X1 (find, read and play the game's effects) is built in 0.0.2, its hand test not run"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
+    {
+     "name": "X1: find, read and play (EDGEfx 0.0.2, with its REDnode app 0.1.0)",
+     "steps": 13,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX6",
+     "note": "Built 2026-12-15; by script, 13 of 13 checks in a VS Code of its own with the real game files and stand-ins for REDcode and the running game. Steps on the Current Tests page"
+    },
     {
      "name": "The skeleton, 0.0.1: installs from its .vsix, and the side bar opens",
      "steps": null,
@@ -9500,7 +9508,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "Its own work: X1, after its plan is agreed with the owner"
+    "The owner's run of X1's hand test (FX6)"
    ],
    "ownerActions": [
     {
@@ -9531,6 +9539,11 @@ window.EDGE_STATUS = {
      "what": "Run EDGEfx's ten-effect test in the game, all 14 steps: ten game effects beside EDGEfx's copies of them, seven also with four times the particles, then a looping fire ended softly and stopped at once",
      "since": "2026-12-15",
      "done": "2026-12-15"
+    },
+    {
+     "ref": "FX6",
+     "what": "Run EDGEfx's X1 hand test, all 13 steps: install edgefx-0.0.2.vsix, find and read the game's effects in VS Code (7 steps), then play them in the game through EDGEfx's REDnode app (6 steps)",
+     "since": "2026-12-15"
     }
    ],
    "risks": [
