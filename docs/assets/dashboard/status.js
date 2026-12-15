@@ -3508,10 +3508,10 @@ window.EDGE_STATUS = {
     {
      "name": "sector.build in the game: new objects, collision, copies and edits of the game's own things (hall outside V's apartment, test mod REDbridge Scene Test)",
      "steps": 13,
-     "status": "not run",
+     "status": "partly run",
      "waits": "owner",
      "ref": "RB5",
-     "note": "Built from main e329054 (steps 1 to 4), deployed through EDGEdeck 2026-12-14 as redbridge-scene-test; steps on the Current Tests page"
+     "note": "First run 2026-12-15 on the dev PC: steps 2 to 9 passed (particle, effect, decal, a collision block V stands on, a crate with a fitted collision box, copies of a cooked mesh, a destructible and an entity). Step 1, the light, not seen: baked lights lit no channel, fixed on main (ba33698, unverified). Steps 10 to 13, edits of the game's own objects, could not be judged (ArchiveXL applied them all, but the steps did not lead to the objects). A second version, each edited object with an untouched copy beside it, a marker and a map, waits on the owner's screenshots of the hall"
     },
     {
      "name": "Probe and REDcode's smoke test on the 0.15.0 build",
@@ -3729,7 +3729,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "RB5",
-     "what": "Run the in-game test of sector.build (13 steps in the hall outside V's apartment, on the Current Tests page)",
+     "what": "Send two screenshots of the hall outside V's apartment door (from the door looking out, and of the elevator), so the in-game test's second version can place its edits; then run it",
      "since": "2026-12-14"
     },
     {
@@ -3791,7 +3791,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-14 (in-game test of steps 1 to 4 deployed, RB5)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-15 (RB5 first run recorded; light fix on main)"
   },
   {
    "name": "EDGEdeck",
