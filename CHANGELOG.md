@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Dashboard: two planned tools, EDGEworld (world building in VS Code, the companion to EDGEbuilder) and EDGEfx (an effects editor). Nothing is built; each card shows its draft plan and what it waits on: https://edgemodders.ai/dashboard.html
 - Dashboard: a link to each tool's Current Tests page, the private page where its session lists the tests it asks of the owner right now. It shows on the tool's card and on the tool's open rows in "Waiting on the owner", for a tool whose entry has `currentTests`: https://edgemodders.ai/dashboard.html
 - Dashboard: a Backburner. A button on each open row of "Waiting on the owner" sets the item aside: it moves to a Backburner section with its own tool list, sort and totals, and leaves the waiting numbers. A Backburner block at the top counts the items and opens the section. The browser keeps the list: https://edgemodders.ai/dashboard.html#backburner
 - Dashboard: the "Waiting on the owner" table sorts by any column. Click a heading to sort upwards, again for downwards, and a third time for the list's own order: https://edgemodders.ai/dashboard.html

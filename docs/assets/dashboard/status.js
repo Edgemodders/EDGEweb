@@ -6795,7 +6795,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 10,
+   "ownerSeq": 12,
    "currentTests": "https://claude.ai/artifact/Eh6L3xUiZmSctv3PLjYqq2#edgefab",
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
@@ -9242,6 +9242,173 @@ window.EDGE_STATUS = {
     "The editor has never run inside VS Code: built and checked by unit tests and a headless page only",
     "The point cloud has no collision: walkable ground is unseen box colliders, so sloped or curved floors are approximations",
     "The glitch post effects (pixel sorting, datamoshing), V's cyberspace body and the reveal animations are not researched"
+   ]
+  },
+  {
+   "name": "EDGEworld",
+   "code": "WD",
+   "ownerSeq": 1,
+   "group": "In development",
+   "role": "World building in VS Code, the companion to EDGEbuilder: a map of the whole world, the same scenes and Library EDGEbuilder edits in the game, over REDcode's sector view; ground, roads and navigation each only after a probe in the game",
+   "stage": "planned",
+   "version": null,
+   "lastTag": null,
+   "lastTagDate": null,
+   "lastCommit": "2026-12-15",
+   "commitsSinceTag": 0,
+   "sessions": [],
+   "plan": {
+    "name": "The VS Code companion first, large constructs after their probes",
+    "source": "docs/design.md (draft 1, 2026-12-15, not agreed)",
+    "phases": [
+     {
+      "id": "W0",
+      "title": "The extension skeleton, workflows and docs site; requests filed",
+      "status": "planned"
+     },
+     {
+      "id": "W1",
+      "title": "World map: every sector's box, a level filter, drill-down, open in REDcode's sector view (EDGEbuilder's E1)",
+      "status": "planned"
+     },
+     {
+      "id": "W2",
+      "title": "Scenes outside the game: Library scenes over the sector, add, move, delete, Open in Game (EDGEbuilder's E3). Needs REDcode's sector plugin contract, P1 and P2 (REDcode #35), and scene writes through EDGEbuilder's own code",
+      "status": "planned"
+     },
+     {
+      "id": "W3",
+      "title": "Library view: folders, bakes, Include in project, rebake after a game patch (EDGEbuilder's E4)",
+      "status": "planned"
+     },
+     {
+      "id": "W4",
+      "title": "Ground pieces. Needs the ground probe (P-G)",
+      "status": "planned"
+     },
+     {
+      "id": "W5",
+      "title": "Roads: the surface (probe P-R); traffic lanes only if their probe (P-T) allows",
+      "status": "planned"
+     },
+     {
+      "id": "W6",
+      "title": "Navigation, only if its probe (P-N) allows",
+      "status": "planned"
+     }
+    ]
+   },
+   "nextRelease": {
+    "version": null,
+    "needs": [
+     "Nothing is built: the design is a draft the owner has not agreed"
+    ],
+    "state": "no release planned",
+    "gates": []
+   },
+   "handTests": [],
+   "ownerSpotTests": [],
+   "waitingOn": [
+    "The owner's agreement to the design draft",
+    "A session of its own: none is open yet",
+    "REDcode's sector plugin contract (REDcode #35): designed, not built; W2 cannot start before its P2"
+   ],
+   "ownerActions": [
+    {
+     "ref": "WD1",
+     "what": "Read EDGEworld's design draft (docs/design.md in the EDGEworld repo) and settle the five open questions at its end, in a new session opened in the EDGEworld folder",
+     "since": "2026-12-15"
+    }
+   ],
+   "risks": [
+    "Traffic lanes live in whole-city files, not in sectors: new lanes may not be possible without replacing files other mods need",
+    "REDbridge's sector.build refuses terrain and navigation today; where the game keeps its walkable areas is not known",
+    "EDGEbuilder's own plan lists the world map, scenes outside the game and the Library view as its phases (E1, E3, E4): who owns them is not settled",
+    "The entry is a first pass by the EDGEweb session, which wrote the draft; no session of the tool's own has checked it"
+   ]
+  },
+  {
+   "name": "EDGEfx",
+   "code": "FX",
+   "ownerSeq": 1,
+   "group": "In development",
+   "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
+   "stage": "planned",
+   "version": null,
+   "lastTag": null,
+   "lastTagDate": null,
+   "lastCommit": "2026-12-15",
+   "commitsSinceTag": 0,
+   "sessions": [],
+   "plan": {
+    "name": "Two probes, then change a game effect, then new effects",
+    "source": "docs/design.md (draft 1, 2026-12-15, not agreed)",
+    "phases": [
+     {
+      "id": "X0",
+      "title": "The extension skeleton; the two probes answered: effect and particle files written back with nothing lost (P-F), and a changed effect replayed in the game without a restart (P-P)",
+      "status": "planned"
+     },
+     {
+      "id": "X1",
+      "title": "Read: find a game effect, see its timeline and emitters, described in plain words",
+      "status": "planned"
+     },
+     {
+      "id": "X2",
+      "title": "Change: Clone and Modify, colour, size, count and timing in plain terms, Try in Game, Add to Project",
+      "status": "planned"
+     },
+     {
+      "id": "X3",
+      "title": "Pictures: another sheet picked, or one made from words through EDGEmat",
+      "status": "planned"
+     },
+     {
+      "id": "X4",
+      "title": "New: an effect from nothing; emitters added and removed",
+      "status": "planned"
+     },
+     {
+      "id": "X5",
+      "title": "Use: hand an effect to EDGEbuilder, EDGEdirector and EDGEhack",
+      "status": "planned"
+     },
+     {
+      "id": "X6",
+      "title": "Screen effects: to design, after its own probe",
+      "status": "planned"
+     }
+    ]
+   },
+   "nextRelease": {
+    "version": null,
+    "needs": [
+     "Nothing is built: the design is a draft the owner has not agreed"
+    ],
+    "state": "no release planned",
+    "gates": []
+   },
+   "handTests": [],
+   "ownerSpotTests": [],
+   "waitingOn": [
+    "The owner's agreement to the design draft",
+    "A session of its own: none is open yet",
+    "The two probes, which are REDbridge's and REDnode's work"
+   ],
+   "ownerActions": [
+    {
+     "ref": "FX1",
+     "what": "Read EDGEfx's design draft (docs/design.md in the EDGEfx repo) and settle the four open questions at its end, in a new session opened in the EDGEfx folder",
+     "since": "2026-12-15"
+    }
+   ],
+   "risks": [
+    "Whether a changed effect can be replayed without restarting the game is not known; the tool's feel depends on it",
+    "The particle modules, how a material plays a sheet of frames, and how the game starts an effect were not read yet",
+    "A picture sheet from words whose frames read as one motion is not tried",
+    "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool",
+    "The entry is a first pass by the EDGEweb session, which wrote the draft; no session of the tool's own has checked it"
    ]
   },
   {
