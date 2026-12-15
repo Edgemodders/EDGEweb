@@ -4,7 +4,7 @@ nav_title: Sound Tools
 section: REDnode
 order: 4.6
 description: "REDnode's optional Sound Tools pack: see every sound the game plays as it plays, search and play the game's sound events, and swap an archive into the running game with Hot swap."
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 ---
 
 # Sound <span class="y">Tools</span>
@@ -19,7 +19,7 @@ reviewed: 2026-12-14
 
 A **sound event** is the game's name for something to play, such as a footstep on concrete. One event can have several recordings.
 
-**Status:** released, for game 2.5. All three apps passed a check in the game. Swapping an archive that changes the game's *sound* is untested on game 2.5, and refused on 2.51 by REDnode 0.97.0 for now, so **Hot swap** says why; other archives swap as on [REDswap](redswap.html)'s page.
+**Status:** released, for game 2.5. All three apps passed a check in the game. Swapping an archive that changes the game's *sound* is untested on game 2.5, and refused on 2.51 by REDnode 0.97.0 and later for now, so **Hot swap** says why; other archives swap as on [REDswap](redswap.html)'s page.
 
 ## Install
 

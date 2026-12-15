@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEkit
 order: 0
 description: "EDGEkit, the EDGEmodders editor: one free app for Windows with the EDGE modding tools already installed, and an extension pack that installs them in VS Code."
-reviewed: 2026-12-13
+reviewed: 2026-12-15
 ---
 
 # EDGE<span class="y">kit</span>
@@ -36,7 +36,7 @@ Both give you the same tools. The app adds Claude Code, the AI assistant, at its
 | EDGEhack | Change the game's quickhacks and make new ones | [EDGEhack](../edgehack/) |
 | EDGEfab | Turn a 3D model, or your own words, into a prop the game can use | [EDGEfab](../edgefab/) |
 | EDGEmap | Make a new city for the game's map screen, with markers, districts and gangs, baked into a mod | [EDGEmap](../edgemap/) |
-| REDsave | Search your save games, keep sets of them and name them | [REDsave's docs](https://edgemodders.github.io/REDsave/) |
+| REDsave | Search your save games, keep sets of them, name them, and clear old ones out of the game's list | [REDsave's docs](https://edgemodders.github.io/REDsave/) |
 | Redscript IDE, by jac3km4 | Help with redscript, the game's scripting language, for those who write it | |
 | REDnode HUD | The dark theme EDGEkit starts in | |
 | Claude Code | Anthropic's AI assistant. The app installs it at the first start, with your OK | [EDGEchat](../edgechat/) |

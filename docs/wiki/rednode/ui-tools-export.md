@@ -4,7 +4,7 @@ nav_title: "UI Tools: Export"
 section: REDnode
 order: 10.6
 description: "Turn a UI Workbench project into a zip that installs as a mod of its own: where the zip goes, what is in it, how a player installs it, and testing it on your own PC."
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 ---
 
 # UI Workbench: <span class="y">Export</span>
@@ -60,7 +60,7 @@ Upload the zip to Nexus Mods or anywhere else. Before you do:
 | Do | Why |
 |---|---|
 | Test the zip as a player first: see [the next section](#install-it-on-your-own-pc) | You see what players will see |
-| On the mod's page, list **REDnode** (name the version you tested with) and **Codeware** as requirements, and say which game version you tested on (REDnode 0.97.0 is for 2.51) | Players need both first |
+| On the mod's page, list **REDnode** (name the version you tested with) and **Codeware** as requirements, and say which game version you tested on (REDnode 0.97.0 and later are for 2.51) | Players need both first |
 | Say what the panel shows, and that its controls are in a window that opens with **F10** | A player who sees only a HUD panel won't guess there is a controls window |
 
 See also [Sharing your package](making-mods.html#sharing-your-package).

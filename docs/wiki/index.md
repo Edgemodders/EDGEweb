@@ -44,7 +44,7 @@ More toolkits build on those five for particular jobs:
 
 EDGE is made for **game version 2.5** on Windows. A **preview** is released and usable, but young. Each toolkit's Overview has a **Status** section: what was tested in the game, what was not, and what comes next. [Getting started](getting-started.html#how-each-tool-installs-today) says where each tool installs from, and the [FAQ](faq.html#which-game-versions-and-stores-does-it-work-with) covers a game kept on 2.31.
 
-REDsave, a save game manager, is built into EDGEkit too. It has no section here yet: see [REDsave's docs](https://edgemodders.github.io/REDsave/).
+REDsave, a save game manager (0.2.0, a preview), is built into EDGEkit too. It finds saves, keeps sets of them outside the game, clears old ones out of the game's list, and has tools for AI assistants that ask before each move. It has no section here yet: see [REDsave's docs](https://edgemodders.github.io/REDsave/).
 
 ## Platform benefits
 

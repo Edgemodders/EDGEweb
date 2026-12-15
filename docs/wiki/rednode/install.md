@@ -4,16 +4,16 @@ nav_title: Install and set up
 section: REDnode
 order: 1
 description: "Install REDnode into Cyberpunk 2077 from its release zip, check it works, try a first widget, and update or remove it."
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 ---
 
 # Install and set up <span class="y">REDnode</span>
 
-REDnode comes as one zip, laid out like the game folder, so you can install it with Vortex, [EDGEdeck](../edgedeck/) or by hand. The current release is **0.97.0** (2026-12-14), for **game version 2.51**. Allow about fifteen minutes.
+REDnode comes as one zip, laid out like the game folder, so you can install it with Vortex, [EDGEdeck](../edgedeck/) or by hand. The current release is **0.98.1** (2026-12-15), for **game version 2.51**. Allow about fifteen minutes.
 
 If you kept your game on version 2.5, install REDnode **0.84.0** instead, the last release for 2.5; on 2.31, REDnode **0.37.0**. They don't mix: a REDnode made for one game version won't load on another.
 
-**Game 2.51:** REDnode 0.97.0 needs RED4ext **1.32.0** or later, the first RED4ext for 2.51. Codeware, ArchiveXL and TweakXL have 2.51 builds as betas for now; install those if a package asks for them, and update them when their final versions come out. On 2.51, swapping archives that change the game's sound, and the weather calls, are off for now and say why when a mod uses them.
+**Game 2.51:** REDnode 0.97.0 and later need RED4ext **1.32.0** or later, the first RED4ext for 2.51. Codeware 1.22, ArchiveXL 1.29 and TweakXL 1.13 are the first full releases for 2.51; install them if a package asks for them. On 2.51, swapping archives that change the game's sound is off for now and says why when a mod uses it.
 
 **On Linux,** the same zip runs under Steam's Proton, with two extra steps (a Visual C++ runtime in the game's prefix, and a launch option). They are on [Proton Tools](proton-tools.html#set-up-rednode-under-proton).
 

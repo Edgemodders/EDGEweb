@@ -4,7 +4,7 @@ nav_title: The world
 section: REDnode
 order: 8.2
 description: "Place things in Cyberpunk 2077's world from a REDnode package: spawn a box in front of V, people and props, moving and removing, objects far from V, EDGEbuilder scenes, what is near V, animations on the people you spawn and on V, lines they speak, the weather, a skeleton's live pose, the world's own objects, and labelled pins over places and objects."
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 ---
 
 # The world: objects, scenes and <span class="y">pins</span>
@@ -19,7 +19,7 @@ The `world` part of the `rednode` package puts things into the running game: a p
 | [Animations on people you spawn](#animations-on-people-you-spawn) | Codeware; REDnode 0.67.3 or later. [Your own workspots](#your-own-workspots) also need REDbridge and two permissions | Passed in game |
 | [Lines spoken by people you spawn](#lines-spoken-by-people-you-spawn) | Codeware; REDnode 0.97.0 or later; REDbridge and two permissions | Experimental. Passed in game on 2.51 |
 | [V as an actor](#v-as-an-actor) | Codeware; REDnode 0.81.0 or later. A workspot written for V also needs REDbridge and two permissions | Passed in game. The scene tier option is experimental |
-| [Weather](#weather) | REDnode 0.67.3 or later | Passed in game on 2.5. Off on game 2.51 for now |
+| [Weather](#weather) | REDnode 0.67.3 or later; 0.98.1 or later on game 2.51 | Passed in game, on 2.5 and 2.51 |
 | [The world's own objects](#the-worlds-own-objects) | REDnode 0.97.0 or later on game 2.51. Streaming round another point needs the `stream` permission | Experimental. Passed in game on 2.51 |
 | [Bones](#bones) | Codeware; REDnode 0.81.0 or later | Passed in game |
 | [Places by name](#places-by-name) | REDnode 0.84.0 or later; REDbridge for places far from V | Passed in game |
@@ -271,6 +271,7 @@ await world.stopWorkspot('player');
 | `world.jumpWorkspot("player", name)` | Moves V to another animation at once. `false` when V isn't in a workspot your package started |
 | `world.workspotState("player")` | As for a person, plus V's scene tier |
 | `world.stopWorkspot("player")` | Ends it and gives V back |
+| `world.stopWorkspot("player", { atEnd: true })` | Since 0.98.1, experimental. Lets the animation V is playing finish first (for a looping one, the loop V is in), then gives V back. Jump to the animation by name first, so REDnode knows which one is playing |
 
 **V is always given back:** when the workspot ends by itself, at `stopWorkspot`, when a save loads, and when your package stops, crashes or is switched off. REDnode takes V out of the workspot before it removes anything else your package spawned.
 
@@ -278,11 +279,12 @@ await world.stopWorkspot('player');
 |---|---|
 | First person | V plays it in first person, so you see V's arms. A third-person view of V acting passed a test as a spike, and is not a call yet |
 | V's own workspots | Write them on V's skeleton: `rig: 'base\\characters\\entities\\player\\player_woman_skeleton.rig'`, or `player_man_skeleton.rig` for a man's body, with clips from V's own animation sets under `base\animations\player\`. See [Your own workspots](#your-own-workspots) |
+| `restrictions` and `blockAim`, experimental, since 0.98.1 | Keep the player from breaking the scene without raising the tier, so the view stays with the animation's own camera. `restrictions: ['GameplayRestriction.NoCombat']` stops V drawing, swapping or firing a weapon; `blockAim: true` stops aiming, which no restriction does and which would take a phone out of V's hand. Both are lifted whenever V is given back, and a save made meanwhile doesn't keep them |
 | `tier`, experimental | Raises V's **scene tier** while the workspot plays, as the game's own scenes do, from 2 to 5. At tier 3 the player can look round but can't walk V out of it or draw a weapon; tiers 4 and 5 only shifted the view slightly in the test. It goes back to tier 1 when V is given back |
 
 ## Weather
 
-**Off on game 2.51 for now:** the calls (and the MCP tools `world_weather` and `world_weather_set`) refuse with the reason, since their place in 2.51's code isn't found yet. What follows passed in game on 2.5.
+On game 2.51 this needs REDnode **0.98.1** or later: 0.97.0 refuses the calls there, and the MCP tools `world_weather` and `world_weather_set`, with the reason.
 
 Set the weather and hold it, as a quest does, then give it back:
 
@@ -308,10 +310,10 @@ await world.resetWeather();                                 // back to the weath
 | Good to know | |
 |---|---|
 | When your mod stops | REDnode gives the weather back the same way. The Console is a package too: closing it gives back what you set from it |
-| Saves | A save made while REDnode held the weather doesn't stay stuck: REDnode lets go when that save loads |
+| Saves | REDnode lets go of a weather it held when a save made meanwhile loads. In one check on 0.98.1 it missed: if the sky stays stuck after a load, `await world.resetWeather()` in the Console lets go |
 | Needs | No permission. V must be in the world |
 | Assistants | `world_weather` reads the weather without asking; `world_weather_set` sets it or gives it back, and asks first |
-| How | Game 2.5 has no script call for the weather. REDnode does what the game's own quest weather does |
+| How | The game has no script call for the weather. REDnode does what the game's own quest weather does |
 
 ## The world's own objects
 

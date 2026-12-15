@@ -4,7 +4,7 @@ nav_title: REDswap
 section: REDnode
 order: 8.5
 description: "REDswap, the plugin that loads a changed archive into the running game on version 2.51: what it does, a first swap to try, how to use it from REDnode, AI assistants and your own tools, and what to do when a swap does not show."
-reviewed: 2026-12-14
+reviewed: 2026-12-15
 ---
 
 # RED<span class="y">swap</span>
@@ -13,7 +13,7 @@ reviewed: 2026-12-14
 
 REDswap is a small RED4ext plugin for game version **2.51**. It comes inside REDnode, which uses it for every archive swap. It also has its own [Nexus page](https://www.nexusmods.com/cyberpunk2077/mods/36172), for tools and players who want it without REDnode.
 
-> **Status:** released. The current REDswap is 1.1.2 (2026-12-14), for game 2.51 with RED4ext 1.32.0 or later, and it comes with REDnode 0.97.0. Passed in game on 2.51: a swap takes about 50 to 120 ms. For game 2.5, REDswap 1.0.3. REDnode refuses archives that change the game's sound on 2.51 for now.
+> **Status:** released. The current REDswap is 1.1.2 (2026-12-14), for game 2.51 with RED4ext 1.32.0 or later, and it comes with REDnode 0.97.0 and 0.98.1. Passed in game on 2.51: a swap takes about 50 to 120 ms. For game 2.5, REDswap 1.0.3. REDnode refuses archives that change the game's sound on 2.51 for now.
 
 | On this page | |
 |---|---|

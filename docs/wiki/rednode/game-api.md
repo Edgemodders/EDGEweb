@@ -4,7 +4,7 @@ nav_title: Game API
 section: REDnode
 order: 8
 description: "How REDnode packages call the game: trying a call in the Console, the game helper, waiting for V to be in the world, calling any game function and finding the one you need, how values look in JavaScript, and the rules worth knowing. With a map of the other API pages."
-reviewed: 2026-11-25
+reviewed: 2026-12-15
 ---
 
 # The game <span class="y">API</span>
@@ -35,7 +35,7 @@ The `rednode` package has more than fits on one page. This table is the map. "Pa
 | <a id="placing-things-in-the-world"></a><a id="objects-far-from-v"></a><a id="scenes-and-whats-near-v"></a>`world` | Spawn, move and remove objects; load scenes; see what's near V | [Codeware](https://github.com/psiberx/cp2077-codeware) 1.14 or later | Passed in game | [The world](world.html) |
 | `world.pin` | Labelled pins over places and objects; moving V to one; pin sets in files | REDnode 0.59.1 or later; `goTo` and `pinSet` 0.65.3 | Passed in game | [The world](world.html#pins) |
 | `world.useWorkspot`, `world.writeWorkspot` | Animations on people you spawned: the game's workspots, and your own | Codeware; REDnode 0.67.3 or later. Writing your own also needs REDbridge and the `bridge` and `archives` permissions | Passed in game | [The world](world.html#animations-on-people-you-spawn) |
-| `world.weather`, `world.setWeather` | Read the weather, set and hold it, give it back | REDnode 0.67.3 or later | Passed in game | [The world](world.html#weather) |
+| `world.weather`, `world.setWeather` | Read the weather, set and hold it, give it back | REDnode 0.67.3 or later; 0.98.1 or later on game 2.51 | Passed in game | [The world](world.html#weather) |
 | `world.pick` | The world's own objects: find, outline and hide what the game placed | REDnode 0.67.3 or later | Experimental. Passed in game on static objects; not yet on objects placed as entities, such as street lamps | [The world](world.html#the-worlds-own-objects) |
 | `quests`, `journal` | Quest facts and journal entries | Nothing | Passed in game | [More of the game](more-apis.html#quests-and-the-journal) |
 | `t`, `loc` | Text in the player's language | Nothing | Passed in game | [More of the game](more-apis.html#text-in-the-players-language) |
