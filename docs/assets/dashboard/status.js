@@ -6345,7 +6345,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEkit",
    "code": "EK",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "Specialist toolkits",
    "role": "The Edgemodders editor: a branded Code - OSS build with the EDGE extensions built in, and an extension pack",
    "stage": "released",
@@ -6397,13 +6397,13 @@ window.EDGE_STATUS = {
      },
      {
       "id": "L2",
-      "title": "Linux: EDGEkit's names and icons in the packages, no Microsoft apt repository",
-      "status": "planned"
+      "title": "Linux: EDGEkit's names and icons in the packages, no Microsoft apt repository (run 49664811444, 2026-12-15)",
+      "status": "done"
      },
      {
       "id": "L3",
-      "title": "Linux: the owner's test on the Linux laptop, before REDbridge's linux-native merges",
-      "status": "planned"
+      "title": "Linux: the owner's test on the Linux laptop, before REDbridge's linux-native merges (part 1, EDGEkit alone, ready: EK7)",
+      "status": "in progress"
      }
     ]
    },
@@ -6465,6 +6465,15 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "session",
      "note": "2026-11-26 on the dev PC, run 45851893012's installer silent: the old PowerShell forwarder for this EDGEkit replaced with the direct command; another editor's links left alone; released 2026-11-26 (run 45892239933)"
+    },
+    {
+     "name": "EDGEkit on the Linux laptop, part 1: the .deb installs, starts, signs in to GitHub, installs Claude Code, opens an edgekit:// link",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "EK7",
+     "note": "The .deb of run 49664811444 (linux branch, 66390a8; artifact kept to 2027-01-14). GitHub's Ubuntu 22.04 runner installed, started and uninstalled it by script; no real desktop yet. Steps 7.1 to 7.9 in EDGEkit's design, \"The owner's test, part 1\""
     }
    ],
    "ownerSpotTests": [],
@@ -6519,16 +6528,21 @@ window.EDGE_STATUS = {
      "since": "2026-12-15",
      "done": "2026-12-15",
      "outcome": "All four as recommended; L1 built the same day (run 49613745971)"
+    },
+    {
+     "ref": "EK7",
+     "what": "Install EDGEkit's .deb on the Linux laptop and run steps 7.1 to 7.9 (EDGEkit alone; REDcode and EDGEdeck have no Linux build yet). Only the .deb of run 49664811444: earlier ones add Microsoft's apt repository",
+     "since": "2026-12-15"
     }
    ],
    "risks": [
     "The installer is not signed, so Windows SmartScreen may warn",
-    "The Linux build (#11, linux branch) has never been installed or started; its .deb still has Microsoft's names and apt repository until L2, and the owner's test needs Linux builds of REDcode and EDGEdeck (REDcode#54, EDGEdeck#21)",
+    "The Linux build (#11, linux branch) has run only on GitHub's runner, not on a real desktop; the second part of the owner's test, with REDbridge and the game, needs Linux builds of REDcode and EDGEdeck (REDcode#54, EDGEdeck#21)",
     "The 1.140.4 to 1.140.6 releases shipped with no installer hand test; no longer offered, and 1.143.1's smoke test ran a full install (the test retired 2026-11-27, the owner)",
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-15 (Linux L1 built, EK6 decided), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
