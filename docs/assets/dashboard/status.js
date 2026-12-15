@@ -9399,7 +9399,7 @@ window.EDGE_STATUS = {
    "ownerSeq": 5,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
-   "stage": "planned",
+   "stage": "early build",
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
@@ -9412,8 +9412,8 @@ window.EDGE_STATUS = {
     "phases": [
      {
       "id": "X0",
-      "title": "The two probes answered, the packed format worked out, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; nine of ten effects written by EDGEfx look the same as the game's own), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right), and so can how many particles and the other settings beside them",
-      "status": "in progress"
+      "title": "The two probes answered, the packed format worked out, the extension skeleton built (EDGEfx 0.0.1, 2026-12-15): effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; nine of ten effects written by EDGEfx look the same as the game's own), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right), and so can how many particles and the other settings beside them",
+      "status": "done"
      },
      {
       "id": "X1",
@@ -9450,12 +9450,19 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The extension is not started: its skeleton is next"
+     "The extension is a skeleton: the first thing a modder can use is X1 (find and read the game's effects)"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
+    {
+     "name": "The skeleton, 0.0.1: installs from its .vsix, and the side bar opens",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-15, npm run smoke: a VS Code 1.150.0 of its own with a scratch profile, 6 of 6 checks"
+    },
     {
      "name": "P-F, files: effect and particle files written back with nothing lost",
      "steps": null,
@@ -9483,7 +9490,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "Its own work: the extension skeleton"
+    "Its own work: X1, after its plan is agreed with the owner"
    ],
    "ownerActions": [
     {
