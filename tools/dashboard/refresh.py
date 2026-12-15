@@ -125,6 +125,10 @@ def release_check(data):
         if state not in STATES:
             found.append(f'{tool["name"]}: nextRelease.state is {json.dumps(state)}, not one of {", ".join(STATES)}')
             continue
+        plain = [g for g in gates if not isinstance(g, dict)]
+        if plain:
+            found.append(f'{tool["name"]}: {len(plain)} gate(s) are plain text, not {{what, refs, ...}}: {str(plain[0])[:60]}')
+            gates = [g for g in gates if isinstance(g, dict)]
         hard = [g for g in gates if not g.get("done") and not g.get("go") and not g.get("after")]
         if state == "ready" and hard:
             found.append(f'{tool["name"]}: ready, but a gate is open that is not the owner\'s go: {hard[0].get("what", "")[:60]}')
