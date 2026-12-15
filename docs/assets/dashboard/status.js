@@ -3320,6 +3320,8 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC34",
+     "done": "2026-12-15",
+     "outcome": "The settings fix works (RS-1 to RS-3): a .reds file opens highlighted with no toasts, and the redscript server runs. RS-4, the owner's decision: no EDGE redscript language server in REDcode for now; #36 closed as fixed by the settings.",
      "what": "Try the redscript settings fix for REDcode #36 (the redscript extension's crashes): set redscript.gameDir to the real game folder and remove redscript.idePath, so the extension fetches the current redscript-ide; then open a .reds file and say whether the toasts stop. Then decide whether an EDGE language server for redscript is still wanted, and if so whether it lives in REDcode or in an extension of its own (REDcode's comment on #36, 2026-11-27)",
      "since": "2026-11-27"
     },
