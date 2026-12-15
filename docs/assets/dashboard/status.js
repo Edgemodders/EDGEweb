@@ -6791,22 +6791,23 @@ window.EDGE_STATUS = {
      {
       "id": "S5",
       "title": "MCP tools for assistants (save_search, save_loadouts, save_old read only; save_move, save_swap, save_clear_old, save_undo asking first) and Clear Old Saves (the newest of each playthrough stay, the rest to an Old saves loadout); agreed with the owner 2026-12-04, built in REDsave 0.2.0 the same day",
-      "status": "built, tests pending"
+      "status": "done"
      }
     ]
    },
    "nextRelease": {
     "version": "0.2.0",
     "needs": [
-     "S5's hand test"
+     "The owner's go"
     ],
-    "state": "gated",
+    "state": "ready",
     "gates": [
      {
       "what": "S5's hand test, Assistants and old saves",
       "refs": [
        "RS3"
-      ]
+      ],
+      "done": "2026-12-15"
      },
      {
       "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
@@ -6821,16 +6822,16 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDnode session (Claude), 2026-12-13"
+    "gatesBy": "REDnode session (Claude), 2026-12-15"
    },
    "handTests": [
     {
      "name": "S5 Assistants and old saves",
      "steps": 14,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "note": "Owner item (RS3). Not run by the owner. EDGEweb's script run (2026-12-04, scratch profile, a copy of the test folders, a script MCP client in place of Claude Code): steps 0 to 11 as expected, 13 not run; it found the server's UTC dates, fixed in be00279 (the .vsix rebuilt as 0.2.0)",
-     "waits": "owner",
+     "note": "Passed by the owner on 2026-12-15, all 14 steps, REDsave 0.2.0 in VS Code and Claude Code on the test copy. REDsave docs/testing.md",
+     "waits": "nothing",
      "ref": "RS3"
     },
     {
@@ -6861,13 +6862,15 @@ window.EDGE_STATUS = {
     {
      "ref": "RS3",
      "what": "Run S5 Assistants and old saves: 14 steps, REDsave docs/testing.md, in VS Code and Claude Code on the test copy (EDGEweb's script run covered steps 0 to 11; 12 and 13 are left, and the run as a player). Holds up REDsave 0.2.0's release",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-15",
+     "outcome": "Passed, all 14 steps"
     }
    ],
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
+   "checkedBy": "REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redsave"
   },
   {
