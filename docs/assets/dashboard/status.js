@@ -9408,11 +9408,11 @@ window.EDGE_STATUS = {
    "sessions": [],
    "plan": {
     "name": "Two probes, then change a game effect, then new effects",
-    "source": "docs/design.md (draft 3, 2026-12-15: the four open questions settled by the owner, the probe's results in, the phases agreed)",
+    "source": "docs/design.md (draft 4, 2026-12-15: the four open questions settled by the owner, the probe's results in, the phases agreed)",
     "phases": [
      {
       "id": "X0",
-      "title": "The two probes answered, the packed format worked out, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; the ten-effect test is built, not run), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right), and so can how many particles and the other settings beside them",
+      "title": "The two probes answered, the packed format worked out, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; nine of ten effects written by EDGEfx look the same as the game's own), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right), and so can how many particles and the other settings beside them",
       "status": "in progress"
      },
      {
@@ -9450,7 +9450,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The extension is not started: the ten-effect test comes first"
+     "The extension is not started: its skeleton is next"
     ],
     "state": "no release planned",
     "gates": []
@@ -9472,17 +9472,18 @@ window.EDGE_STATUS = {
      "note": "2026-12-15, game 2.51, all 12 steps. The game plays an emitter's packed copy: size changed in the modules alone did not show, in both it did. Hue changed in the material showed. A swap of about 0.14 s showed the changed effect with no restart"
     },
     {
-     "name": "P-F play, ten effects: the game's own beside EDGEfx's copies, four times the particles, ending and stopping a loop (EDGEfx ten effects 0.1.0)",
+     "name": "P-F play, ten effects: the game's own beside EDGEfx's copies, four times the particles, ending and stopping a loop (EDGEfx ten effects 0.3.0)",
      "steps": 14,
-     "status": "not run",
-     "waits": "owner",
+     "status": "partly run",
+     "waits": "nothing",
+     "ranBy": "owner",
      "ref": "FX5",
-     "note": "Built 2026-12-15 in Projects\\EDGEfx_Probe, outside every repo; its first button replaces the first probe's archive in the game. Steps on the Current Tests page"
+     "note": "2026-12-15, game 2.51: every step run. Two looks are not a yes: the flies were seen but too small and fast to compare, and End softly looked like Stop at once on the fire. Neither holds up a phase; a soft end can be looked at again on the steam"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of the ten-effect test in the game (FX5)"
+    "Its own work: the extension skeleton"
    ],
    "ownerActions": [
     {
@@ -9511,12 +9512,13 @@ window.EDGE_STATUS = {
     {
      "ref": "FX5",
      "what": "Run EDGEfx's ten-effect test in the game, all 14 steps: ten game effects beside EDGEfx's copies of them, seven also with four times the particles, then a looping fire ended softly and stopped at once",
-     "since": "2026-12-15"
+     "since": "2026-12-15",
+     "done": "2026-12-15"
     }
    ],
    "risks": [
-    "The game plays an emitter's packed copy: EDGEfx can write the modules' values, checked by bytes, but only a change of size has been played in the game",
-    "Only one spark was tried in the game; other kinds of effect, and stopping one that loops, were not",
+    "The game plays an emitter's packed copy: EDGEfx can write the modules' values, checked by bytes; size, hue and how many have been played changed in the game, other changes not",
+    "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "A picture sheet from words whose frames read as one motion is not tried",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
