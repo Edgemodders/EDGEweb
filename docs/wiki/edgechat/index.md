@@ -15,7 +15,7 @@ EDGEchat makes mods with you by chat. It is the EDGE plugin (an add-on) for [Cla
 
 **What it costs.** EDGEchat is free. Claude Code needs a paid Claude plan that includes it, which you buy from Anthropic.
 
-{% include shot.html caption="EDGEchat in Claude Code" shows="VS Code with Claude Code's panel open on its MCP servers list, searched for plugin:edge so only the plugin's seven connections show: rednode, redcode, edgedeck, edgemat, edgefab, edgehack and edgequest, all connected (the game running, so rednode is too)." %}
+{% include shot.html caption="EDGEchat in Claude Code: its seven connections, under Plugin in the MCP servers list. The four under User were added by hand on this PC." shows="VS Code with Claude Code's panel open on its MCP servers list: the plugin's seven connections, rednode, redcode, edgedeck, edgemat, edgefab, edgehack and edgequest, all connected (the game running, so rednode is too)." src="/assets/shots/edgechat/index-edgechat-in-claude-code.png" alt="VS Code with EDGEchat's README on the left and Claude Code's panel on the right. Its MCP servers dialog lists seven connections under Plugin, from plugin:edge:edgedeck to plugin:edge:rednode, each marked Connected, and four more under User." %}
 
 | On this page | |
 |---|---|

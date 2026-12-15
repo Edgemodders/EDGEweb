@@ -143,12 +143,12 @@ window.EDGE_STATUS = {
   }
  },
  "shots": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 280,
-  "missing": 70,
+  "taken": 282,
+  "missing": 69,
   "game": 43,
-  "editor": 27,
+  "editor": 26,
   "byTool": [
    {
     "tool": "REDnode",
@@ -158,7 +158,7 @@ window.EDGE_STATUS = {
    {
     "tool": "EDGEchat",
     "game": 4,
-    "editor": 10
+    "editor": 9
    },
    {
     "tool": "EDGEdeck",
