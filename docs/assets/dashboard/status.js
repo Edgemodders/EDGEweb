@@ -7071,7 +7071,7 @@ window.EDGE_STATUS = {
      "ranBy": "the owner in the game, Claude driving REDnode",
      "waits": "owner",
      "ref": "EF13",
-     "note": "Built 2026-12-15: the test project's look (dark blue, Rusty edges and Dust on top, militech 01 on the front left door, the roof flag off) added with Add to Project and packed into tests\\edgefab_carlook (20 files at EDGEfab's own paths, the .xl and the TweakXL YAML), in EDGEdeck's library as edgefab-fva4-car-look-test, on, not deployed. Waits for the owner's yes to deploy, then the game"
+     "note": "Built 2026-12-15: the test project's look (dark blue, Rusty edges and Dust on top, militech 01 on the front left door, the roof flag off) added with Add to Project and packed into tests\\edgefab_carlook (20 files at EDGEfab's own paths, the .xl and the TweakXL YAML), in EDGEdeck's library as edgefab-fva4-car-look-test, deployed by the owner 2026-12-15 (3 files, no conflicts); on the Current Tests page (#EF13). Waits for the game to run"
     },
     {
      "name": "FVa3 A car look into a project (Add to Project... in Change Look...: the look's own .app, ArchiveXL patches for the game's meshes and .ent, a TweakXL Vehicle record; Take Out of the Project...)",
@@ -7378,7 +7378,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF13",
-     "what": "FVa4 in the game (testing.md, \"FVa4: A car look in the game\", 6 steps, Claude driving REDnode): first say yes to deploying EDGEdeck's edgefab-fva4-car-look-test (3 files: the test archive with its .xl, and a TweakXL file; nothing of the game's replaced), then start the game with V outside. Claude spawns the Type-66 \"Night Rider\" beside the game's Jen Rowley; say whether it is dark blue with rust and dust, the Militech logo on the driver's door and no roof flag, the Jen Rowley unchanged; then call it from the phone once Claude makes it V's. The game's ArchiveXL and TweakXL are the 2.51 fork builds",
+     "what": "FVa4 in the game (testing.md, \"FVa4: A car look in the game\", 6 steps, Claude driving REDnode; on the Current Tests page, #EF13): deployed by the owner 2026-12-15 (EDGEdeck's edgefab-fva4-car-look-test, 3 files); start the game with V outside and tell Claude it's running. Claude spawns the Type-66 \"Night Rider\" beside the game's Jen Rowley; say whether it is dark blue with rust and dust, the Militech logo on the driver's door and no roof flag, the Jen Rowley unchanged; then call it from the phone once Claude makes it V's. The game's ArchiveXL and TweakXL are the 2.51 fork builds",
      "since": "2026-12-15"
     }
    ],
