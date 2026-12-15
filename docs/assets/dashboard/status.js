@@ -6339,7 +6339,7 @@ window.EDGE_STATUS = {
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
-    "name": "Phases K0 to K5",
+    "name": "Phases K0 to K5, and Linux L1 to L3",
     "source": "docs/design.md, docs/index.md",
     "phases": [
      {
@@ -6371,6 +6371,21 @@ window.EDGE_STATUS = {
       "id": "K5",
       "title": "Track upstream (first move, 1.140.0 to 1.143.1, released 2026-11-19; the next when needed)",
       "status": "in progress"
+     },
+     {
+      "id": "L1",
+      "title": "Linux: the .deb, .rpm and .tar.gz build on the linux branch, build only (#11; run 49613745971, 2026-12-15)",
+      "status": "done"
+     },
+     {
+      "id": "L2",
+      "title": "Linux: EDGEkit's names and icons in the packages, no Microsoft apt repository",
+      "status": "planned"
+     },
+     {
+      "id": "L3",
+      "title": "Linux: the owner's test on the Linux laptop, before REDbridge's linux-native merges",
+      "status": "planned"
      }
     ]
    },
@@ -6435,7 +6450,20 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [],
+   "waitingOn": [
+    {
+     "who": "REDcode",
+     "what": "A linux-x64 build, and REDbridge's Linux zip: the owner's Linux test (L3) needs it",
+     "ref": "REDcode #54",
+     "since": "2026-12-15"
+    },
+    {
+     "who": "EDGEdeck",
+     "what": "A linux-x64 build, and REDbridge's Linux zip: the owner's Linux test (L3) needs it",
+     "ref": "EDGEdeck #21",
+     "since": "2026-12-15"
+    }
+   ],
    "ownerActions": [
     {
      "ref": "EK1",
@@ -6470,17 +6498,19 @@ window.EDGE_STATUS = {
     {
      "ref": "EK6",
      "what": "Linux build (#11, REDbridge's ask for the owner's test): the four decisions in EDGEkit's design, \"Linux (proposed)\": a Node build script, extensions with no Linux build left out (REDcode, EDGEdeck, EDGEmat and EDGEfab are win32-x64 only on Open VSX) with a VSIX override for the test, no AppImage at first, nxm links never taken by the package. Then L1 builds a .deb, .rpm and .tar.gz on a linux branch, build only. Design only, nothing built",
-     "since": "2026-12-15"
+     "since": "2026-12-15",
+     "done": "2026-12-15",
+     "outcome": "All four as recommended; L1 built the same day (run 49613745971)"
     }
    ],
    "risks": [
     "The installer is not signed, so Windows SmartScreen may warn",
-    "A Linux build is designed (#11) but the owner's test needs Linux builds of REDcode and EDGEdeck first (REDcode#54, EDGEdeck#21)",
+    "The Linux build (#11, linux branch) has never been installed or started; its .deb still has Microsoft's names and apt repository until L2, and the owner's test needs Linux builds of REDcode and EDGEdeck (REDcode#54, EDGEdeck#21)",
     "The 1.140.4 to 1.140.6 releases shipped with no installer hand test; no longer offered, and 1.143.1's smoke test ran a full install (the test retired 2026-11-27, the owner)",
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-15 (Linux design, #11: EK6 for the owner; extension issues filed), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-15 (Linux L1 built, EK6 decided), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
