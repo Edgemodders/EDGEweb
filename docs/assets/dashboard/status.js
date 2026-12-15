@@ -9389,7 +9389,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 4,
+   "ownerSeq": 5,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "planned",
@@ -9405,7 +9405,7 @@ window.EDGE_STATUS = {
     "phases": [
      {
       "id": "X0",
-      "title": "The two probes answered, the packed format worked out, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; ten effects of different kinds still to play), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right); how many particles and the rest beside them come next",
+      "title": "The two probes answered, the packed format worked out, then the extension skeleton: effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; the ten-effect test is built, not run), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right), and so can how many particles and the other settings beside them",
       "status": "in progress"
      },
      {
@@ -9443,7 +9443,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The extension is not started: the packed format and the ten-effect test come first"
+     "The extension is not started: the ten-effect test comes first"
     ],
     "state": "no release planned",
     "gates": []
@@ -9463,11 +9463,19 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "ref": "FX2",
      "note": "2026-12-15, game 2.51, all 12 steps. The game plays an emitter's packed copy: size changed in the modules alone did not show, in both it did. Hue changed in the material showed. A swap of about 0.14 s showed the changed effect with no restart"
+    },
+    {
+     "name": "P-F play, ten effects: the game's own beside EDGEfx's copies, four times the particles, ending and stopping a loop (EDGEfx ten effects 0.1.0)",
+     "steps": 14,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX5",
+     "note": "Built 2026-12-15 in Projects\\EDGEfx_Probe, outside every repo; its first button replaces the first probe's archive in the game. Steps on the Current Tests page"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "Its own work: the rest of the packed format, then the ten-effect test in the game"
+    "The owner's run of the ten-effect test in the game (FX5)"
    ],
    "ownerActions": [
     {
@@ -9491,6 +9499,11 @@ window.EDGE_STATUS = {
     {
      "ref": "FX4",
      "what": "Upload EDGEfx's social preview: docs/assets/brand/social.png, in the GitHub repo's Settings > General > Social preview (GitHub has no API for it)",
+     "since": "2026-12-15"
+    },
+    {
+     "ref": "FX5",
+     "what": "Run EDGEfx's ten-effect test in the game, all 14 steps: ten game effects beside EDGEfx's copies of them, seven also with four times the particles, then a looping fire ended softly and stopped at once",
      "since": "2026-12-15"
     }
    ],
