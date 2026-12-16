@@ -2538,6 +2538,7 @@ window.EDGE_STATUS = {
      },
      {
       "what": "Make for V: V3 to V6 and G1 in the game, the timeline retests (V-R1 to V-R5, T-R1 to T-R5), and Loop, Repeat and Blend back (L2 to L5, G2 in the game)",
+      "done": "2026-12-16",
       "refs": [
        "RC26"
       ]
@@ -2550,8 +2551,15 @@ window.EDGE_STATUS = {
      },
      {
       "what": "The Camera track, Eyes and the Exit clip: C-R6 in the game, ready since 2026-12-15 on REDnode 0.98.1 (L5, X1, X6 and CP3 passed 2026-12-15; the looks C2 and X3 2026-12-12)",
+      "done": "2026-12-16",
       "refs": [
        "RC27"
+      ]
+     },
+     {
+      "what": "Freeze's end stops on the pose the game holds (found and fixed 2026-12-16): F-R3 to F-R5 on phone_ws_v",
+      "refs": [
+       "RC36"
       ]
      },
      {
