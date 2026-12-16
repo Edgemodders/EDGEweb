@@ -2514,7 +2514,8 @@ window.EDGE_STATUS = {
       "done": "2026-12-10"
      },
      {
-      "what": "RED4ext, redscript and Codeware support game 2.51: no REDcode release until then (the owner in REDcode's chat, 2026-12-10, as for Hong Kong, EDGEmap and REDnode)"
+      "what": "RED4ext, redscript and Codeware support game 2.51: no REDcode release until then (the owner in REDcode's chat, 2026-12-10, as for Hong Kong, EDGEmap and REDnode). Met: RED4ext 1.32.0 and Codeware 1.22.0 are out for 2.51, and the owner accepts redscript 1.0.5 as ready for it (REDcode's chat, 2026-12-15)",
+      "done": "2026-12-15"
      },
      {
       "what": "The owner's go for REDcode with redcode-mcp, world-view and the EDGEanim pack",
