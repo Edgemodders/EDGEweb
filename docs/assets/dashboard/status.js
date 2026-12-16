@@ -9485,7 +9485,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
@@ -9511,8 +9511,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change: Clone and Modify, colour, size, count and timing in plain terms, Try in Game, Add to Project",
-      "status": "planned"
+      "title": "Change: colour, size, count and timing in plain terms, Try in Game. Its first part is built 2026-12-15 (EDGEfx 0.0.3), hand test not run: the Desk, Project and Library views the EDGE tools share, Clone to the Desk and Add to Project. Add to Library is hidden until the Library's rules have the kind effect (EDGEbuilder #16)",
+      "status": "in progress"
      },
      {
       "id": "X3",
@@ -9539,12 +9539,21 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "X1 (find, read and play the game's effects) is built in 0.0.2, its hand test not run"
+     "X1 (find, read and play the game's effects) is built in 0.0.2, its hand test not run",
+     "The Desk, Project and Library views are built in 0.0.3, their hand test not run"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
+    {
+     "name": "The Desk, Project and Library views: clone an effect, take it into a project (EDGEfx 0.0.3)",
+     "steps": 9,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX7",
+     "note": "Built 2026-12-15; by script, 32 of 32 checks in a VS Code of its own with the real game files and stand-ins for REDcode and the running game, and all 4,382 game effects cloned and read back with the same values. Steps on the Current Tests page"
+    },
     {
      "name": "X1: find, read and play (EDGEfx 0.0.2, with its REDnode app 0.1.0)",
      "steps": 13,
@@ -9587,7 +9596,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of X1's hand test (FX6)"
+    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)",
+    "EDGEbuilder #16: the kind effect in the Library's shared rules, before EDGEfx adds anything to the Library"
    ],
    "ownerActions": [
     {
@@ -9621,7 +9631,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX6",
-     "what": "Run EDGEfx's X1 hand test, all 13 steps: install edgefx-0.0.2.vsix, find and read the game's effects in VS Code (7 steps), then play them in the game through EDGEfx's REDnode app (6 steps)",
+     "what": "Run EDGEfx's X1 hand test, all 13 steps: install edgefx-0.0.3.vsix, find and read the game's effects in VS Code (7 steps), then play them in the game through EDGEfx's REDnode app (6 steps)",
+     "since": "2026-12-15"
+    },
+    {
+     "ref": "FX7",
+     "what": "Run EDGEfx's test of the Desk, Project and Library views, all 9 steps, in VS Code with the game closed: clone an effect to the Desk, add it to a REDcode project, duplicate and remove it",
      "since": "2026-12-15"
     }
    ],
