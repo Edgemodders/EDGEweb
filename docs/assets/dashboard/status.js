@@ -9408,18 +9408,18 @@ window.EDGE_STATUS = {
     {
      "name": "E1: the level editor (0.1.0)",
      "steps": 36,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); nothing was run inside VS Code",
+     "note": "First run by script on 2026-12-15 (EDGEweb's session, a trial EDGEkit on scratch folders, the editor's first run inside VS Code): all 36 steps ran and nothing failed outright; one fault found and fixed on main (a label stayed behind after Frame), small notes in docs/testing.md. Its five looks (3, 6, 13, 22, 30) have pictures and wait for the owner. docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); nothing was run inside VS Code",
      "waits": "owner",
      "ref": "ES4"
     },
     {
      "name": "E2: the Desk, the Project view and the Library (0.1.0)",
      "steps": 22,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "docs/testing.md. In VS Code, no game needed, after E1: a level from the Desk into a scratch WolvenKit project and into the EDGE Library, and back",
+     "note": "First run by script on 2026-12-15 (EDGEweb's session, scratch folders): 19 of 22 steps as expected; steps 15, 17 and 22 were stopped at their question, since they move files to the real Recycle Bin. docs/testing.md. In VS Code, no game needed, after E1: a level from the Desk into a scratch WolvenKit project and into the EDGE Library, and back",
      "waits": "owner",
      "ref": "ES4"
     }
