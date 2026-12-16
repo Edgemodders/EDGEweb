@@ -4,12 +4,14 @@ nav_title: Overview
 section: EDGEdirector
 order: 0
 description: "EDGEdirector, a director's tool for Cyberpunk 2077: lay out what the game's people do over time on a timeline in VS Code, watch it in 3D, and play and adjust it in the running game with its app there. What it is, what it can do, and where it stands."
-reviewed: 2026-12-13
+reviewed: 2026-12-15
 ---
 
 # EDGE<span class="y">director</span>
 
-EDGEdirector is a director's tool for Cyberpunk 2077. You make a **scene**: a timeline that says what each person does, and when. You pick the game's own characters as **actors**, give them the game's own **animations** as clips, join the clips so they move as one, and watch it all in a 3D view. Then you play the scene in the running game, on real people, where it belongs.
+EDGEdirector is a director's tool for Cyberpunk 2077. You make a **scene**: a timeline that says what each person does, and when. You pick the game's own characters as **actors** and give them **animations** as clips. The point is to make them move in new ways, for the scene you have in mind: the clips can be animations you made yourself, in [REDcode's animation view](../redcode/animations.html) or with [EDGEanim](../redcode/edgeanim.html), and any of the game's own animations beside them. You join the clips so they move as one, and watch it all in a 3D view. Then you play the scene in the running game, on real people, where it belongs.
+
+One limit for now: an animation you made plays in the 3D view, and **not yet in the game from EDGEdirector**, which leaves such a clip out there and says so. The game's own animations play in both. See [Actors and animations](actors.html#animations-made-in-edgefab).
 
 It has two halves that work on the same scene:
 
