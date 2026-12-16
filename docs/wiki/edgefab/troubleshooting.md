@@ -116,4 +116,4 @@ Look in the log first: **EDGEfab: Show Log** in the command palette (`Ctrl+Shift
 
 ## Still stuck
 
-Ask on the [EDGEmodders Discord](https://discord.gg/NpdwWXSHz), or open an [issue](https://github.com/Edgemodders/EDGEfab/issues). Say what you did and what you saw, and paste the lines from **Show Log**. Check them for your Windows user name in paths before you post.
+Ask on the [EDGEmodders Discord](https://discord.gg/63qP3Erw43), or open an [issue](https://github.com/Edgemodders/EDGEfab/issues). Say what you did and what you saw, and paste the lines from **Show Log**. Check them for your Windows user name in paths before you post.

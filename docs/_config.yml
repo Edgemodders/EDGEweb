@@ -8,7 +8,7 @@ url: https://edgemodders.ai
 baseurl: ""
 repo: https://github.com/Edgemodders/EDGEweb
 # Community Discord invite. index.html and platform.html hard-code the same URL: update all three together.
-discord: https://discord.gg/NpdwWXSHz
+discord: https://discord.gg/63qP3Erw43
 
 # Screenshots waiting to be checked are never published.
 exclude:
@@ -57,6 +57,6 @@ nav:
   - title: Get involved
     url: /community.html
   - title: Discord
-    url: https://discord.gg/NpdwWXSHz
+    url: https://discord.gg/63qP3Erw43
   - title: GitHub
     url: https://github.com/Edgemodders

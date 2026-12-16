@@ -15,7 +15,7 @@ The community is just starting. Here is how to take part today.
 
 | Place | Use it for |
 |---|---|
-| [Discord](https://discord.gg/NpdwWXSHz) | Chat, questions, showing off what you made, finding people to build with |
+| [Discord](https://discord.gg/63qP3Erw43) | Chat, questions, showing off what you made, finding people to build with |
 | [github.com/Edgemodders](https://github.com/Edgemodders) | Source code, issues and pull requests for every tool |
 | Issues in each repo | Bugs, feature ideas, "I got stuck here" reports |
 
