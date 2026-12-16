@@ -9510,7 +9510,7 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-15",
+   "lastCommit": "2026-12-16",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -9529,7 +9529,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change: colour, size, count and timing in plain terms, Try in Game. Its first part is built 2026-12-15 (EDGEfx 0.0.3), hand test not run: the Desk, Project and Library views the EDGE tools share, Clone to the Desk and Add to Project. Add to Library is hidden until the Library's rules have the kind effect (EDGEbuilder #16)",
+      "title": "Change: colour, size, count and timing in plain terms, Try in Game. Its first part is built 2026-12-15 (EDGEfx 0.0.3 to 0.0.5), hand test partly run: the Desk, Project and Library views the EDGE tools share, Clone to the Desk, Add to Project and Add to Library",
       "status": "in progress"
      },
      {
@@ -9558,19 +9558,19 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "X1 (find, read and play the game's effects) is built in 0.0.2, its hand test not run",
-     "The Desk, Project and Library views are built in 0.0.3, their hand test not run"
+     "The Desk, Project and Library views are built in 0.0.5, their hand test partly run"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
     {
-     "name": "The Desk, Project and Library views: clone an effect, take it into a project (EDGEfx 0.0.3)",
-     "steps": 9,
+     "name": "The Desk, Project and Library views: clone an effect, take it into a project and the Library (EDGEfx 0.0.5)",
+     "steps": 13,
      "status": "partly run",
      "waits": "owner",
      "ref": "FX7",
-     "note": "All 9 steps ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Left for the owner: step 8 to its end, since it uses their Recycle Bin, and step 1's look, from a picture. Also all 4,382 game effects cloned and read back with the same values"
+     "note": "Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Left for the owner: step 8 to its end and steps 10 to 13 (Add to Library, new in 0.0.5), since they use their own Library and Recycle Bin, and step 1's look, from a picture. Also all 4,382 game effects cloned and read back with the same values"
     },
     {
      "name": "X1: find, read and play (EDGEfx 0.0.2, with its REDnode app 0.1.0)",
@@ -9614,8 +9614,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)",
-    "EDGEbuilder #16: the kind effect in the Library's shared rules, before EDGEfx adds anything to the Library"
+    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)"
    ],
    "ownerActions": [
     {
@@ -9649,12 +9648,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX6",
-     "what": "Run the game half of EDGEfx's X1 hand test (steps 8 to 13): install edgefx-0.0.4.vsix, then play the game's effects in front of V through EDGEfx's REDnode app. Steps 1 to 7 ran by script; their two looks are on the night's results page",
+     "what": "Run the game half of EDGEfx's X1 hand test (steps 8 to 13): install edgefx-0.0.5.vsix, then play the game's effects in front of V through EDGEfx's REDnode app. Steps 1 to 7 ran by script; their two looks are on the night's results page",
      "since": "2026-12-15"
     },
     {
      "ref": "FX7",
-     "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: remove a test effect from a project and from the Desk, to the Recycle Bin (step 8). The rest ran by script; its one look is on the night's results page",
+     "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: add a test effect to the Library, take it into a project from there, then remove it everywhere, to the Recycle Bin (steps 8 and 10 to 13). The rest ran by script; its one look is on the night's results page",
      "since": "2026-12-15"
     }
    ],
@@ -9664,7 +9663,7 @@ window.EDGE_STATUS = {
     "A picture sheet from words whose frames read as one motion is not tried",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-15",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-16",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
