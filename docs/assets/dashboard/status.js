@@ -7263,6 +7263,14 @@ window.EDGE_STATUS = {
      "note": "Part C of testing.md \"FMa: a weathered look into the project\", after part B. Holds up FMa and the next release"
     },
     {
+     "name": "Game Assets, the Project view's meshes and a game prop's click (the game's meshes onto the Desk from EDGEfab, the project's own meshes listed, REDcode's editor on a click)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code; no game, no key",
+     "waits": "script",
+     "note": "Built 2026-12-15 (707424f). Part A passed offline (project-view-check.mjs, 23 checks; gameprop-check.mjs) and the main path seen in a scratch VS Code by the session. Part C, 7 steps, no Look, on dist/edgefab-0.2.1-4a1e00e.vsix: testing.md \"The Project view\", Part C"
+    },
+    {
      "name": "The Project view (the open REDcode project's EDGEfab props, from the Desk and the Library)",
      "steps": 7,
      "status": "passed",
