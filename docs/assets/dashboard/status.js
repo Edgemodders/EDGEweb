@@ -9554,9 +9554,9 @@ window.EDGE_STATUS = {
      "name": "The Desk, Project and Library views: clone an effect, take it into a project (EDGEfx 0.0.3)",
      "steps": 9,
      "status": "not run",
-     "waits": "owner",
+     "waits": "script",
      "ref": "FX7",
-     "note": "Built 2026-12-15; by script, 32 of 32 checks in a VS Code of its own with the real game files and stand-ins for REDcode and the running game, and all 4,382 game effects cloned and read back with the same values. Steps on the Current Tests page"
+     "note": "Offered to EDGEweb's nightly run of 2026-12-15, with the real REDcode; step 1's look stays the owner's. Built 2026-12-15; by EDGEfx's own smoke test, 32 of 32 checks in a VS Code of its own with the real game files and stand-ins for REDcode and the running game, and all 4,382 game effects cloned and read back with the same values. Steps on the Current Tests page"
     },
     {
      "name": "X1: find, read and play (EDGEfx 0.0.2, with its REDnode app 0.1.0)",
