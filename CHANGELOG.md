@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Wiki: The EDGE Library lists effects, the kind EDGEfx (planned) will keep there: an effect made from one of the game's, taken into any project later: https://edgemodders.ai/wiki/library.html
 - Dashboard: two planned tools, EDGEworld (world building in VS Code, the companion to EDGEbuilder) and EDGEfx (an effects editor). Nothing is built; each card shows its draft plan and what it waits on: https://edgemodders.ai/dashboard.html
 - Dashboard: a link to each tool's Current Tests page, the private page where its session lists the tests it asks of the owner right now. It shows on the tool's card and on the tool's open rows in "Waiting on the owner", for a tool whose entry has `currentTests`: https://edgemodders.ai/dashboard.html
 - Dashboard: a Backburner. A button on each open row of "Waiting on the owner" sets the item aside: it moves to a Backburner section with its own tool list, sort and totals, and leaves the waiting numbers. A Backburner block at the top counts the items and opens the section. The browser keeps the list: https://edgemodders.ai/dashboard.html#backburner
