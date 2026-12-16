@@ -6469,11 +6469,11 @@ window.EDGE_STATUS = {
     {
      "name": "EDGEkit on the Linux laptop, part 1: the .deb installs, starts, signs in to GitHub, installs Claude Code, opens an edgekit:// link",
      "steps": 9,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "waits": "owner",
      "ref": "EK7",
-     "note": "The .deb of run 49664811444 (linux branch, 66390a8; artifact kept to 2027-01-14). GitHub's Ubuntu 22.04 runner installed, started and uninstalled it by script; no real desktop yet. Steps 7.1 to 7.9 in EDGEkit's design, \"The owner's test, part 1\""
+     "note": "The .deb of run 49664811444 (linux branch, 66390a8; artifact kept to 2027-01-14). GitHub's Ubuntu 22.04 runner installed, started and uninstalled it by script. 7.1 passed on the laptop on 2026-12-15 (installed, 1.143.3); it found that the edgekit command stops when NODE_OPTIONS is set, fixed on the linux branch (659513a). 7.2 to 7.9 left. Steps 7.1 to 7.9 in EDGEkit's design, \"The owner's test, part 1\""
     }
    ],
    "ownerSpotTests": [],
