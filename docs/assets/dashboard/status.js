@@ -4160,7 +4160,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "For 0.37.1, built in fc3a609 on the owner's report of 2026-12-15 (no sign of a deploy for some seconds after the click): the Deploying notification opens at the click and says each step, the count moves while files go in. Run by script on 2026-12-15 at 5ec32d3 (EDGEweb): the title bar's Deploy as expected (0.18 s); a mod's own button on the page took 1.7 to 2.1 s, fixed in e000de0, to be timed again. Needs the owner's own large library and the game closed; one Look",
+     "note": "For 0.37.1, built in fc3a609 on the owner's report of 2026-12-15 (no sign of a deploy for some seconds after the click): the Deploying notification opens at the click and says each step, the count moves while files go in. Run by script on 2026-12-15 at 5ec32d3 (EDGEweb): the title bar's Deploy as expected (0.18 s); a mod's own button on the page took 1.7 to 2.1 s, fixed in e000de0 and timed again by script on 2026-12-16: 0.07 to 0.23 s, as expected. Needs the owner's own large library and the game closed; one Look",
      "waits": "owner",
      "ref": "ED13"
     },
