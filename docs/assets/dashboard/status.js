@@ -5717,7 +5717,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 19,
+   "ownerSeq": 20,
    "currentTests": "https://claude.ai/artifact/9n5GF3pSfiatQ25ubPdfbP#edgequest",
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
@@ -6116,12 +6116,17 @@ window.EDGE_STATUS = {
      "ref": "EQ19",
      "what": "Say whether EDGEquest's CLAUDE.md drops the ?v= bump from its Dashboard section (EDGEweb removed it 2026-12-08); a session edits CLAUDE.md only on the owner's word",
      "since": "2026-12-13"
+    },
+    {
+     "ref": "EQ20",
+     "what": "Say go (or not) in EDGEquest's session for #7 item 3: a line whose voice id changed takes back its old take from voice.json when the words are the same, so it need not be voiced (and paid for) again. The id change was seen once, 2026-11-06, and never reproduced. EDGEquest recommends yes, in 0.2.0",
+     "since": "2026-12-15"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
