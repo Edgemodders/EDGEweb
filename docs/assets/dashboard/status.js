@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -262,7 +262,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-24",
-   "updated": "2026-12-11"
+   "updated": "2026-12-15"
   },
   {
    "repo": "EDGEbuilder",
@@ -295,6 +295,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-14"
   },
   {
+   "repo": "EDGEchat",
+   "number": 9,
+   "title": "Linux: POSIX launchers for the MCP servers and a Node.js check (for EDGEkit's Linux test, EDGEkit#11)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
    "repo": "EDGEdeck",
    "number": 20,
    "title": "edgedeck-mcp: read edgedeck.libraryPath from VS Code's settings when --library is not given (for Codex)",
@@ -303,6 +313,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-13",
    "updated": "2026-12-14"
+  },
+  {
+   "repo": "EDGEdeck",
+   "number": 21,
+   "title": "Linux: a linux-x64 build, REDbridge's Linux zip, Steam library, no PowerShell, nxm links (for EDGEkit's Linux test, EDGEkit#11)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "repo": "EDGEdirector",
@@ -353,6 +373,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-12"
   },
   {
+   "repo": "EDGEfab",
+   "number": 14,
+   "title": "Linux: a linux-x64 build and REDbridge as REDbridge (for EDGEkit's Linux test, EDGEkit#11)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
    "repo": "EDGEhack",
    "number": 5,
    "title": "edgehack-mcp: hack_new, hack_edit and hack_script ask in Claude Code but not in Codex",
@@ -378,7 +408,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "repo": "EDGEkit",
@@ -407,6 +437,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-14",
    "updated": "2026-12-14"
+  },
+  {
+   "repo": "EDGEmat",
+   "number": 27,
+   "title": "Linux: a linux-x64 build and REDbridge as REDbridge (for EDGEkit's Linux test, EDGEkit#11)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "repo": "EDGEquest",
@@ -517,6 +557,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-12"
   },
   {
+   "repo": "EDGEwave",
+   "number": 18,
+   "title": "Linux: find REDbridge as REDbridge, not REDbridge.exe (for EDGEkit's Linux test, EDGEkit#11)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
    "repo": "EDGEweb",
    "number": 6,
    "title": "A home for the rules EDGE tools follow to work together (packages, extension APIs, MCP, REDbridge), from EDGEfab's proposal",
@@ -583,16 +633,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-11-23",
    "updated": "2026-12-04"
-  },
-  {
-   "repo": "REDcode",
-   "number": 36,
-   "title": "A redscript language server in REDcode (the redscript-ide extension keeps crashing)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-26",
-   "updated": "2026-11-27"
   },
   {
    "repo": "REDcode",
@@ -743,6 +783,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-15"
   },
   {
+   "repo": "REDcode",
+   "number": 54,
+   "title": "Linux: a linux-x64 build, REDbridge's Linux zip, files in the Proton prefix (for EDGEkit's Linux test, EDGEkit#11)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-15",
+   "updated": "2026-12-16"
+  },
+  {
    "repo": "REDnode",
    "number": 46,
    "title": "A written .workspot for an actor's clips, timed jumps, and setting the weather (a spike for EDGEdir's D0)",
@@ -750,7 +800,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-16",
-   "updated": "2026-12-01"
+   "updated": "2026-12-16"
   },
   {
    "repo": "REDnode",
@@ -770,7 +820,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "repo": "REDnode",
@@ -790,7 +840,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-16"
   },
   {
    "repo": "REDnode",
@@ -800,7 +850,17 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-14",
-   "updated": "2026-12-14"
+   "updated": "2026-12-16"
+  },
+  {
+   "repo": "REDnode",
+   "number": 71,
+   "title": "world.setEnvironment: an .envparam of a mod's own applied to the world, for EDGEfab's Shadow Box and EDGEspace",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-15",
+   "updated": "2026-12-16"
   }
  ],
  "tools": [
@@ -1003,10 +1063,10 @@ window.EDGE_STATUS = {
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
    "version": "0.98.1",
-   "lastTag": "v0.97.0",
-   "lastTagDate": "2026-12-14",
-   "lastCommit": "2026-12-15",
-   "commitsSinceTag": 7,
+   "lastTag": "v0.98.1",
+   "lastTagDate": "2026-12-15",
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 5,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2299,8 +2359,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-15",
-   "commitsSinceTag": 162,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 183,
    "sessions": [
     "REDcode"
    ],
@@ -3160,10 +3220,10 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC25",
-     "done": "2026-12-15",
-     "outcome": "W1 to W7 pass: any of the game's workspots opens on the animation view, plays through on V, and lends its clips to a made one",
      "what": "Run the hand test Workspots in the animation view (docs/testing.md, W1 to W7; F5 with Run REDcode, no game): REDcode: Find Workspots..., open generic__stand_ground_cellphone__check_phone__01, Play Through on V, switch to woman_base, Read Clip Names, copy a clip's motion into a made clip",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-15",
+     "outcome": "W1 to W7 pass: any of the game's workspots opens on the animation view, plays through on V, and lends its clips to a made one"
     },
     {
      "ref": "RC24",
@@ -3363,10 +3423,10 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC34",
-     "done": "2026-12-15",
-     "outcome": "The settings fix works (RS-1 to RS-3): a .reds file opens highlighted with no toasts, and the redscript server runs. RS-4, the owner's decision: no EDGE redscript language server in REDcode for now; #36 closed as fixed by the settings.",
      "what": "Try the redscript settings fix for REDcode #36 (the redscript extension's crashes): set redscript.gameDir to the real game folder and remove redscript.idePath, so the extension fetches the current redscript-ide; then open a .reds file and say whether the toasts stop. Then decide whether an EDGE language server for redscript is still wanted, and if so whether it lives in REDcode or in an extension of its own (REDcode's comment on #36, 2026-11-27)",
-     "since": "2026-11-27"
+     "since": "2026-11-27",
+     "done": "2026-12-15",
+     "outcome": "The settings fix works (RS-1 to RS-3): a .reds file opens highlighted with no toasts, and the redscript server runs. RS-4, the owner's decision: no EDGE redscript language server in REDcode for now; #36 closed as fixed by the settings."
     },
     {
      "ref": "RC35",
@@ -3391,8 +3451,8 @@ window.EDGE_STATUS = {
    "version": "0.24.0",
    "lastTag": "v0.24.0",
    "lastTagDate": "2026-12-14",
-   "lastCommit": "2026-12-14",
-   "commitsSinceTag": 9,
+   "lastCommit": "2026-12-15",
+   "commitsSinceTag": 10,
    "sessions": [
     "REDbridge (GPL borders)"
    ],
@@ -3846,8 +3906,8 @@ window.EDGE_STATUS = {
    "version": "0.37.0",
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-14",
-   "commitsSinceTag": 2,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 9,
    "sessions": [
     "EDGEdeck"
    ],
@@ -4276,8 +4336,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-15",
-   "commitsSinceTag": 68,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 72,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -5228,8 +5288,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-14",
-   "commitsSinceTag": 87,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 93,
    "sessions": [
     "EDGEmat"
    ],
@@ -6148,8 +6208,8 @@ window.EDGE_STATUS = {
    "version": "0.1.5",
    "lastTag": "v0.1.3",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-15",
-   "commitsSinceTag": 20,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 21,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -6377,8 +6437,8 @@ window.EDGE_STATUS = {
    "version": "1.143.3",
    "lastTag": "v1.143.3",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-13",
-   "commitsSinceTag": 2,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 10,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -6823,10 +6883,10 @@ window.EDGE_STATUS = {
    "role": "Save game manager: finds saves, keeps loadouts of saves outside the game, swaps them in and titles them",
    "stage": "released",
    "version": "0.2.0",
-   "lastTag": "v0.1.1",
-   "lastTagDate": "2026-11-08",
-   "lastCommit": "2026-12-14",
-   "commitsSinceTag": 12,
+   "lastTag": "v0.2.0",
+   "lastTagDate": "2026-12-15",
+   "lastCommit": "2026-12-15",
+   "commitsSinceTag": 1,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -6925,7 +6985,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 12,
+   "ownerSeq": 14,
    "currentTests": "https://claude.ai/artifact/Eh6L3xUiZmSctv3PLjYqq2#edgefab",
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
@@ -6933,8 +6993,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-15",
-   "commitsSinceTag": 83,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 100,
    "sessions": [
     "EDGEfab"
    ],
@@ -7527,7 +7587,7 @@ window.EDGE_STATUS = {
    "version": "0.0.59",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-15",
+   "lastCommit": "2026-12-16",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -8836,7 +8896,7 @@ window.EDGE_STATUS = {
    "version": "0.0.6",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-05",
+   "lastCommit": "2026-12-15",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -9249,7 +9309,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-14",
+   "lastCommit": "2026-12-15",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode session (Claude), 2026-12-14 (the second jack-in spike built and in the dev PC's game, ES5), REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
@@ -9516,7 +9576,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": null,
+   "version": "0.0.5",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-16",
@@ -9951,8 +10011,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-15",
-   "commitsSinceTag": 1473,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 1547,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
