@@ -59,11 +59,22 @@ For anything that is part of the city. EDGEbuilder's camera flies free while V s
 
 **Try it.** Open `exterior_-6_4_0_2.streamingsector` in REDcode and find `neon_24_open_arrow_a.mesh`, a glowing arrow high over Little China. Change the colour of its flat frame a few times with the loop. This is how the loop was first tested, on game 2.51: four changes to that sign in about eight minutes, with V almost 4 km away and no restart.
 
+## Try, then keep
+
+EDGEmat's [Save to Project](edgemat/setup-editor.html#save-to-project) asks how to save a changed material. For live editing the choice matters, because one of them is gone after a restart. Both were tested on the sign above.
+
+| Save to Project | Shows live | After a game restart | Use it to |
+|---|---|---|---|
+| **In place of the game's setup** | Yes | Gone: the game goes back to its own, unless the Material Texture Override mod is installed | Try one colour after another |
+| **As a new setup** | Through Pack and Play too | **Stays**, with no other mod | Keep it, or share the mod |
+
+So try colours in place, and when you like one, save it **As a new setup**. Then delete the setup you saved in place from your project: it has done its job. Restart the game once and look again before you share the mod.
+
 ## Good to know
 
 - **Every copy changes.** You are changing the game's own file, so the same sign looks new everywhere in the city. Changing only one of them is planned.
 - **The mod stays in the game.** A swap puts your mod's archive in the game folder, and it is still there next time. See [A swap is not temporary](rednode/redswap.html#a-swap-is-not-temporary).
-- **How to save from EDGEmat.** In [Save to Project](edgemat/setup-editor.html#save-to-project), the test used **In place of the game's setup**. That is handy for trying things out: the change shows live through Pack and Play. But it was **gone after a game restart**. At its start the game goes back to its own setup, unless the Material Texture Override mod is installed. Press Pack and Play to see yours again. For a mod you keep or share, save **As a new setup** once you are happy: it needs no other mod. That choice has not been tried on a thing in the city yet.
+- **Save it the right way to keep it.** See [Try, then keep](#try-then-keep).
 - **V is next to it?** Fast travel to another district and come back. The game lets go of the place on the way.
 
 ## If your change doesn't show
@@ -74,7 +85,7 @@ For anything that is part of the city. EDGEbuilder's camera flies free while V s
 | Did you switch **Edit** off before the swap, or at least before going back? | If the camera stayed, the game still shows what it had loaded |
 | Is V far away? | Near the place, the game never lets go of it |
 | Does the thing itself not show, not even the old one? | Your project may hold an old copy of that sector. Run **REDcode: Check Sector Copies** |
-| Did it show before, and is gone since you restarted the game? | It was saved in place of the game's setup. Pack and Play brings it back, or save it **As a new setup** |
+| Did it show before, and is gone since you restarted the game? | It was saved in place of the game's setup. Pack and Play brings it back for now; save it **As a new setup** to keep it. [Try, then keep](#try-then-keep) |
 | Does it show from close by only? | That is how the game saves work: small things are drawn only from near |
 
 ## Where each part is explained
