@@ -9688,7 +9688,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 7,
+   "ownerSeq": 8,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
@@ -9750,6 +9750,14 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.1.0)",
+     "steps": 9,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX8",
+     "note": "A probe for a mod idea of the owner's, built 2026-12-17: three of the game's ribbon and fire effects with changed values, and a REDnode app. The files read back as asked and the app ran outside the game; nothing seen in the game yet"
+    },
+    {
      "name": "The Desk, Project and Library views: clone an effect, take it into a project and the Library (EDGEfx 0.0.5)",
      "steps": 13,
      "status": "partly run",
@@ -9799,7 +9807,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)"
+    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)",
+    "The owner's run of the signs in the air (FX8)"
    ],
    "ownerActions": [
     {
@@ -9840,6 +9849,11 @@ window.EDGE_STATUS = {
      "ref": "FX7",
      "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: add a test effect to the Library, take it into a project from there, then remove it everywhere, to the Recycle Bin (steps 8 and 13). The rest is done",
      "since": "2026-12-15"
+    },
+    {
+     "ref": "FX8",
+     "what": "Run EDGEfx's test of signs in the air, all 9 steps, in the game: a neon, electric and burning heart that draw themselves, then a line from V's right hand. Its first button adds edgefx_trail.archive to the game's archive/pc/mod",
+     "since": "2026-12-17"
     }
    ],
    "risks": [
