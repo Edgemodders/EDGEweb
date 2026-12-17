@@ -9755,7 +9755,7 @@ window.EDGE_STATUS = {
     "phases": [
      {
       "id": "X0",
-      "title": "The two probes answered, the packed format worked out, the extension skeleton built (EDGEfx 0.0.1, 2026-12-15): effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; nine of ten effects written by EDGEfx look the same as the game's own), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 42,271 emitters come out right), and so can how many particles and the other settings beside them",
+      "title": "The two probes answered, the packed format worked out, the extension skeleton built (EDGEfx 0.0.1, 2026-12-15): effect and particle files written back with nothing lost (P-F: 91 of 91 library files, and one changed spark plays changed; nine of ten effects written by EDGEfx look the same as the game's own), and a changed effect replayed in the game without a restart (P-P: passed 2026-12-15). The packed copy the game plays can be written for the modules' values (98.6% of the game's 44,804 emitters come out right), and so can how many particles and the other settings beside them",
       "status": "done"
      },
      {
@@ -9899,7 +9899,7 @@ window.EDGE_STATUS = {
     "A picture sheet from words whose frames read as one motion is not tried",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-16",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-17",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
