@@ -5209,9 +5209,9 @@ window.EDGE_STATUS = {
      "Re-Voice and Speak Line's Line menu (the line sent, fixed at open) and new tracks on top of the lanes, the owner's finding of 2026-12-05: built on main 9c3546f; unit tests pass; the smoke passed on 551494a (EDGEweb, 2026-12-05, after a fix to its own sideways drag); V1 hand test step 12 passed 2026-12-05 (the owner, EW10)",
      "The .wem step (V2 step 5), built on main 2026-11-27 and checked with the real Wwise 2023.1.14 by script: hand test V2 steps 14 to 16 ran by script 2026-11-27 (EDGEweb), two findings fixed 2026-11-28; their retest by script 2026-11-28 as expected, but its .wem were PCM (the scratch Wwise project had lost its factory conversions), fixed on main de9f28c and retested by script the same night as expected, so steps 14 to 16 have all run by script as expected; 17 passed 2026-12-05 (the owner): a voiced line heard in the game with its subtitle, through EDGEquest main's voice-over map (776324f)",
      "Voice Lines' .wem line counts the panel's lines, and the quest's when they differ ('8 of 8 takes here, 16 of 16 in the quest'): EDGEquest's finding of 2026-12-05, fixed on main 551494a; as expected by script the same night (EDGEweb, V2 round 6)",
-     "Nexus: both files' descriptions under Nexus's 255 characters (#15, closed; main f41a177); they reach Nexus with this release, after the owner's Nexus hold"
+     "Nexus: both files' descriptions under Nexus's 255 characters (#15, closed; main f41a177). The hold ended 2026-12-10; the texts are to be rewritten first, since they name ElevenLabs (the owner's rule of 2026-12-17; EW12)"
     ],
-    "state": "gated",
+    "state": "ready",
     "gates": [
      {
       "what": "The hand tests of what is gathered on main passed: #13 speakLine, Pick a game sound to replace, the Line menu and new tracks on top, the .wem step with a voiced line heard in the game (the owner, 2026-12-05); the .wem count (V2 round 6, by script, 2026-12-05) and Reveal in File Explorer on named sounds (Desk step 17, by script, 2026-12-07)",
@@ -5222,25 +5222,33 @@ window.EDGE_STATUS = {
       "done": "2026-12-08"
      },
      {
-      "what": "The packaged test (npm run vsix-test, release step 3): last passed 2026-11-30 on 0.3.0; to run on main's .vsix before the go. It installs REDcode from the Marketplace and drives a VS Code window, so it runs with the PC left alone, at the owner's yes (given 2026-12-08, EW11: EDGEweb runs it in that night's run)",
+      "what": "The packaged test (npm run vsix-test): passed 2026-12-08 on main 6fe87df's .vsix with REDcode 0.10.18 (EDGEweb's nightly run, on the owner's yes, EW11). Release step 3 runs it again on the 0.4.0 .vsix",
       "refs": [
        "EW11"
-      ]
+      ],
+      "done": "2026-12-08"
      },
      {
       "what": "The owner's go for 0.4.0 (Marketplace, Open VSX, GitHub release)",
       "go": true
      },
      {
-      "what": "Nexus: the owner's Nexus hold lifted, then the 0.4.0 files, changelog and the shorter descriptions (#15) go to Nexus. The stores can go first, with Update Nexus Mods unticked",
+      "what": "The owner's Nexus hold lifted",
       "refs": [
        "ER2"
+      ],
+      "done": "2026-12-10"
+     },
+     {
+      "what": "Nexus: the page and the Voice file's description name ElevenLabs, which the owner's rule of 2026-12-17 (no paid service on Nexus) forbids. Rewrite them without the voice tools, then the 0.4.0 files go up. The stores can go first, with Update Nexus Mods unticked",
+      "refs": [
+       "EW12"
       ],
       "go": true,
       "after": true
      }
     ],
-    "gatesBy": "EDGEwave, 2026-12-08"
+    "gatesBy": "EDGEwave, 2026-12-17"
    },
    "handTests": [
     {
@@ -5374,10 +5382,15 @@ window.EDGE_STATUS = {
      "what": "Say yes to EDGEwave's packaged test (npm run vsix-test) before 0.4.0: it builds the .vsix from main, installs it with REDcode from the Marketplace in a clean portable VS Code and opens, renders and reaches Add to Project. Leave the PC alone for its few minutes (it drives a VS Code window). No credits, nothing published. Done: the owner, 2026-12-08, typed in EDGEweb's chat and relayed by EDGEweb: \"yes to EW11, run it tonight\"; the yes covers the test's fallback (REDcode installed by the installed VS Code's CLI). EDGEweb runs it in the nightly run of 2026-12-08",
      "since": "2026-12-08",
      "done": "2026-12-08"
+    },
+    {
+     "ref": "EW12",
+     "what": "Decide two things about EDGEwave on Nexus, under your rule of 2026-12-17 that no Nexus page names a paid service. The live page (35493) names ElevenLabs throughout. 1: should the rewritten page, without the voice tools, go up now, or with 0.4.0? 2: should EDGEwave Voice for REDnode, the optional file there, come off Nexus? It does nothing without an ElevenLabs account; it stays on the GitHub releases",
+     "since": "2026-12-17"
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2026-12-08 (the owner's yes to EW11, relayed by EDGEweb: the packaged test runs in tonight's nightly run, EDGEweb, on main as it is then; its gate stays open until it passes. Earlier the same day: release gates: 0.4.0 is gated on the packaged test, which waited on the owner's yes, EW11; then the owner's go; Nexus after the hold, ER2. Earlier the same day: Desk, Project and Library step 17 as expected by script, EDGEweb on 4fdcde3, so the test is passed again. Earlier, 2026-12-07: the Project view convention: Reveal in File Explorer on named sounds, fbaa0fd; step 17 added. Earlier, 2026-12-06:the smoke passed on 551494a, EDGEweb, after a fix to its own sideways drag; Voice Lines' .wem line counts the panel's lines and the quest's, 551494a, as expected by script; #15 closed, the Nexus descriptions shortened, f41a177; #5, #10 and #13 close with the next release, the owner's word. Earlier, 2026-12-05: the owner closed EW9: A3 step 14 passed in the game, so PK is done; every EDGEwave owner item is done. The owner closed EW8: V2 step 17 passed, a voiced line heard in the game with its subtitle, so V2 is done. The owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
+   "checkedBy": "EDGEwave session, 2026-12-17 (the packaged test passed 2026-12-08, so 0.4.0 waits only on the owner's go; the Nexus hold is over, but the Nexus texts name ElevenLabs and need a rewrite, EW12. Earlier, 2026-12-08: the owner's yes to EW11, relayed by EDGEweb: the packaged test runs in tonight's nightly run, EDGEweb, on main as it is then; its gate stays open until it passes. Earlier the same day: release gates: 0.4.0 is gated on the packaged test, which waited on the owner's yes, EW11; then the owner's go; Nexus after the hold, ER2. Earlier the same day: Desk, Project and Library step 17 as expected by script, EDGEweb on 4fdcde3, so the test is passed again. Earlier, 2026-12-07: the Project view convention: Reveal in File Explorer on named sounds, fbaa0fd; step 17 added. Earlier, 2026-12-06:the smoke passed on 551494a, EDGEweb, after a fix to its own sideways drag; Voice Lines' .wem line counts the panel's lines and the quest's, 551494a, as expected by script; #15 closed, the Nexus descriptions shortened, f41a177; #5, #10 and #13 close with the next release, the owner's word. Earlier, 2026-12-05: the owner closed EW9: A3 step 14 passed in the game, so PK is done; every EDGEwave owner item is done. The owner closed EW8: V2 step 17 passed, a voiced line heard in the game with its subtitle, so V2 is done. The owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)"
   },
   {
    "name": "EDGEmat",
