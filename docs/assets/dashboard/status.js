@@ -2390,7 +2390,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "EA",
-      "title": "EDGEanim as its own extension (the owner, 2026-12-15; docs/design/edgeanim-extension.md, agreed the same day with all six recommendations): the animator moves out of REDcode with its own icon, sidebar and store page, REDcode keeps the Tree and a simple clip player, and the two tabs follow each other. Stages X1 to X5; starts after REDcode 0.10.19 is released and RC25 and RC26 are finished",
+      "title": "EDGEanim, an extension of its own (docs/design/edgeanim-extension.md, draft 2 of 2026-12-16, its shape agreed by the owner; the page is the owner's to read before anything is built): an icon, a Desk that starts from a description, Project, Library and Game Animations, over REDcode's animation editor, which stays in REDcode unchanged (the plan of 2026-12-15 moved it out). Stages E1 to E3; starts after REDcode 0.10.19 is released",
       "status": "planned"
      },
      {
