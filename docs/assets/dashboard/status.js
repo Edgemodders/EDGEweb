@@ -9763,12 +9763,12 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.1.0)",
-     "steps": 9,
-     "status": "not run",
+     "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.2.0)",
+     "steps": 10,
+     "status": "partly run",
      "waits": "owner",
      "ref": "FX8",
-     "note": "A probe for a mod idea of the owner's, built 2026-12-17: three of the game's ribbon and fire effects with changed values, and a REDnode app. The files read back as asked and the app ran outside the game; nothing seen in the game yet"
+     "note": "The owner's first run, 2026-12-17, on 0.1.0: a neon and a burning shape drew themselves in the air and stayed. Half of each ribbon showed late (its picture fades along its length), the lightning drew nothing (its emitter stops after 0.12 s) and V's hand was not reached (the app's own mistake). All three changed in 0.2.0, which waits on the owner"
     },
     {
      "name": "The Desk, Project and Library views: clone an effect, take it into a project and the Library (EDGEfx 0.0.5)",
@@ -9865,7 +9865,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX8",
-     "what": "Run EDGEfx's test of signs in the air, all 9 steps, in the game: a neon, electric and burning heart that draw themselves, then a line from V's right hand. Its first button adds edgefx_trail.archive to the game's archive/pc/mod",
+     "what": "Run the second round of EDGEfx's signs in the air (0.2.0), all 10 steps, in the game: a neon, electric and burning heart that draw themselves, then a line from V's right hand. Its first button adds edgefx_trail.archive to the game's archive/pc/mod",
      "since": "2026-12-17"
     }
    ],
