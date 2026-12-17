@@ -5909,7 +5909,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 20,
+   "ownerSeq": 21,
    "currentTests": "https://claude.ai/artifact/9n5GF3pSfiatQ25ubPdfbP#edgequest",
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
@@ -6009,7 +6009,10 @@ window.EDGE_STATUS = {
       "done": "2026-12-16"
      },
      {
-      "what": "Phone calls in quests built, and in-game test 11 passed (a call rings after the arrival, V answers, two lines and a choice; then rejected)"
+      "what": "Phone calls in quests (built 2026-12-16, 296eca4): in-game test 11 passed (a call rings after the arrival, V answers, two lines and a choice; then rejected)",
+      "refs": [
+       "EQ21"
+      ]
      },
      {
       "what": "Copy Scene built, and in-game test 12 passed (a game scene copied into a quest plays from a beat with the game's own voice, on by each exit)"
@@ -6147,6 +6150,23 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "note": "Passed 2026-12-12 (REDnode's session with the owner; game 2.51, REDnode 0.92.3, the frameworks' 2.51 fork builds): files from the writer at 150d135 with no errors or warnings, merged by ArchiveXL. Angie, found by her tag, said a game line with voice, subtitle and lips at the default 1000 ms, went back to her workspot, scenes.play answered 5.6 s after the call; it played again; V's registered line with REDcode's clip spoke on her with lips. With Angie removed, scenes.play refused and nothing started. Found: a line registered mid-game is read only after a game restart (docs/api.md). npm run unit 63 of 63, smoke 40 of 40",
      "ref": "EQ16"
+    },
+    {
+     "name": "Phone calls on the Storyboard (+ Step > Phone call, changing who calls)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Planned 2026-12-16: in the editor only, on a copy of `Projects\\EDGEquest_Calls`; steps in EDGEquest's docs/testing.md",
+     "waits": "script"
+    },
+    {
+     "name": "In-game test 11: a phone call (Judy calls; rejected, answered, interrupted)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-16 (296eca4); `Projects\\EDGEquest_Calls` is made and packed, not installed in the game: that waits for the owner's yes (EQ21)",
+     "waits": "owner",
+     "ref": "EQ21"
     }
    ],
    "ownerSpotTests": [
@@ -6316,12 +6336,17 @@ window.EDGE_STATUS = {
      "what": "Say go (or not) in EDGEquest's session for #7 item 3: a line whose voice id changed takes back its old take from voice.json when the words are the same, so it need not be voiced (and paid for) again. The id change was seen once, 2026-11-06, and never reproduced. EDGEquest recommends yes, in 0.2.0",
      "since": "2026-12-15",
      "done": "2026-12-16"
+    },
+    {
+     "ref": "EQ21",
+     "what": "Say yes to installing EDGEquest's call test quest (Projects\\EDGEquest_Calls, one archive and its .xl) in the game, then run in-game test 11: Judy calls; reject her, answer her, and start a fight during the call",
+     "since": "2026-12-17"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
