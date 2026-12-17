@@ -62,8 +62,8 @@ For anything that is part of the city. EDGEbuilder's camera flies free while V s
 ## Good to know
 
 - **Every copy changes.** You are changing the game's own file, so the same sign looks new everywhere in the city. Changing only one of them is planned.
-- **It stays.** A swap puts your mod's archive in the game folder, and it is still there next time. See [A swap is not temporary](rednode/redswap.html#a-swap-is-not-temporary).
-- **How to save from EDGEmat.** In [Save to Project](edgemat/setup-editor.html#save-to-project), the test used **In place of the game's setup**, and the change showed live through Pack and Play. Whether it still shows after a game restart, without the Material Texture Override mod, has not been checked. For a mod other people install, choose **As a new setup**: it needs no other mod. That choice has not been tried with this loop yet.
+- **The mod stays in the game.** A swap puts your mod's archive in the game folder, and it is still there next time. See [A swap is not temporary](rednode/redswap.html#a-swap-is-not-temporary).
+- **How to save from EDGEmat.** In [Save to Project](edgemat/setup-editor.html#save-to-project), the test used **In place of the game's setup**. That is handy for trying things out: the change shows live through Pack and Play. But it was **gone after a game restart**. At its start the game goes back to its own setup, unless the Material Texture Override mod is installed. Press Pack and Play to see yours again. For a mod you keep or share, save **As a new setup** once you are happy: it needs no other mod. That choice has not been tried on a thing in the city yet.
 - **V is next to it?** Fast travel to another district and come back. The game lets go of the place on the way.
 
 ## If your change doesn't show
@@ -74,6 +74,7 @@ For anything that is part of the city. EDGEbuilder's camera flies free while V s
 | Did you switch **Edit** off before the swap, or at least before going back? | If the camera stayed, the game still shows what it had loaded |
 | Is V far away? | Near the place, the game never lets go of it |
 | Does the thing itself not show, not even the old one? | Your project may hold an old copy of that sector. Run **REDcode: Check Sector Copies** |
+| Did it show before, and is gone since you restarted the game? | It was saved in place of the game's setup. Pack and Play brings it back, or save it **As a new setup** |
 | Does it show from close by only? | That is how the game saves work: small things are drawn only from near |
 
 ## Where each part is explained
