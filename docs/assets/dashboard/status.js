@@ -9765,10 +9765,10 @@ window.EDGE_STATUS = {
     {
      "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.2.0)",
      "steps": 10,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX8",
-     "note": "The owner's first run, 2026-12-17, on 0.1.0: a neon and a burning shape drew themselves in the air and stayed. Half of each ribbon showed late (its picture fades along its length), the lightning drew nothing (its emitter stops after 0.12 s) and V's hand was not reached (the app's own mistake). All three changed in 0.2.0, which waits on the owner"
+     "note": "2026-12-17, game 2.51, the owner's runs on 0.1.0 and 0.2.0: neon, lightning and fire draw a shape in the air that stays, and a neon line follows V's right hand, attached to the slot fx_right_hand. Lifting the pen and fire from the hand were not pressed. Next: the fingertip, with an animation of the owner's"
     },
     {
      "name": "The Desk, Project and Library views: clone an effect, take it into a project and the Library (EDGEfx 0.0.5)",
@@ -9820,8 +9820,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)",
-    "The owner's run of the signs in the air (FX8)"
+    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)"
    ],
    "ownerActions": [
     {
@@ -9866,7 +9865,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX8",
      "what": "Run the second round of EDGEfx's signs in the air (0.2.0), all 10 steps, in the game: a neon, electric and burning heart that draw themselves, then a line from V's right hand. Its first button adds edgefx_trail.archive to the game's archive/pc/mod",
-     "since": "2026-12-17"
+     "since": "2026-12-17",
+     "done": "2026-12-17"
     }
    ],
    "risks": [
