@@ -9744,7 +9744,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX7",
-     "note": "Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Left for the owner: step 8 to its end and steps 10 to 13 (Add to Library, new in 0.0.5), since they use their own Library and Recycle Bin, and step 1's look, from a picture. Also all 4,382 game effects cloned and read back with the same values"
+     "note": "Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Left for the owner: step 8 to its end and steps 10 to 13 (Add to Library, new in 0.0.5), since they use their own Library and Recycle Bin. Step 1's look is a yes from the owner, 2026-12-16. Also all 4,382 game effects cloned and read back with the same values"
     },
     {
      "name": "X1: find, read and play (EDGEfx 0.0.2, with its REDnode app 0.1.0)",
@@ -9752,7 +9752,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX6",
-     "note": "Steps 1 to 7 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13; the looks of steps 4 and 6 are the owner's, from pictures. Steps 8 to 13, in the game, wait on the owner (build 0.0.4). Steps on the Current Tests page"
+     "note": "Steps 1 to 7 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13; the looks of steps 4 and 6 are a yes from the owner, 2026-12-16. Steps 8 to 13, in the game, wait on the owner (build 0.0.5). Steps on the Current Tests page"
     },
     {
      "name": "The skeleton, 0.0.1: installs from its .vsix, and the side bar opens",
@@ -9822,12 +9822,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX6",
-     "what": "Run the game half of EDGEfx's X1 hand test (steps 8 to 13): install edgefx-0.0.5.vsix, then play the game's effects in front of V through EDGEfx's REDnode app. Steps 1 to 7 ran by script; their two looks are on the night's results page",
+     "what": "Run the game half of EDGEfx's X1 hand test (steps 8 to 13): install edgefx-0.0.5.vsix, then play the game's effects in front of V through EDGEfx's REDnode app. Steps 1 to 7 are done",
      "since": "2026-12-15"
     },
     {
      "ref": "FX7",
-     "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: add a test effect to the Library, take it into a project from there, then remove it everywhere, to the Recycle Bin (steps 8 and 10 to 13). The rest ran by script; its one look is on the night's results page",
+     "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: add a test effect to the Library, take it into a project from there, then remove it everywhere, to the Recycle Bin (steps 8 and 10 to 13). The rest is done",
      "since": "2026-12-15"
     }
    ],
