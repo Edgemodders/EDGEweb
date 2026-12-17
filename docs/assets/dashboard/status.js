@@ -5980,7 +5980,8 @@ window.EDGE_STATUS = {
       "refs": [
        "EQ15"
       ],
-      "go": true
+      "go": true,
+      "done": "2026-12-16"
      },
      {
       "what": "Phone calls in quests built, and in-game test 11 passed (a call rings after the arrival, V answers, two lines and a choice; then rejected)"
@@ -6261,7 +6262,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ15",
      "what": "Agree the plans for phone calls and Copy Scene in EDGEquest's session (docs/design.md, Phone calls and Copy Scene) and answer their three questions: a rejected or muted call (ring again, or go to another beat), how much Copy Scene's first build cleans, and the order (phone calls, Copy Scene, tests 11 and 12, then 0.2.0)",
-     "since": "2026-12-06"
+     "since": "2026-12-06",
+     "done": "2026-12-16"
     },
     {
      "ref": "EQ16",
@@ -6287,13 +6289,14 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ20",
      "what": "Say go (or not) in EDGEquest's session for #7 item 3: a line whose voice id changed takes back its old take from voice.json when the words are the same, so it need not be voiced (and paid for) again. The id change was seen once, 2026-11-06, and never reproduced. EDGEquest recommends yes, in 0.2.0",
-     "since": "2026-12-15"
+     "since": "2026-12-15",
+     "done": "2026-12-16"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
