@@ -54,7 +54,7 @@ Click a thing to pick it. It is outlined, and the Properties view shows its entr
 |---|---|
 | **Show in Tree** | Goes to the thing's entry in the file |
 | **Show in Game** | Shows the thing in the running game. See [In the game](#in-the-game) |
-| **Open Mesh** | Opens its mesh in the [3D mesh view](viewers.html#meshes-in-3d) |
+| **View in 3D** | Opens its mesh on its own in the [3D mesh view](viewers.html#meshes-in-3d), on the appearance it has here |
 | **Open in EDGEmat** | Puts the mesh on [EDGEmat](../edgemat/)'s Desk, at the appearance this thing uses |
 | **Add Mesh to Project** | Copies the mesh into your project. It asks first, because a change to the mesh then shows everywhere the game uses it |
 
@@ -129,7 +129,7 @@ In the list, click a row to fly to it and make it the current one. Hover a row f
 | **Fly To** | Flies the camera to it |
 | **Show in Tree** | Goes to its entry in the file |
 | **Only** | Keeps just the selected things that draw this row's mesh |
-| **Open Mesh**, **Open in EDGEmat**, **Add Mesh to Project** | As on the [picked line](#picking-a-thing-and-its-materials) |
+| **View in 3D**, **Open in EDGEmat**, **Add Mesh to Project** | As on the [picked line](#picking-a-thing-and-its-materials) |
 | **Take Out** | Takes it out of the selection |
 
 The buttons above the list act on the whole selection. They are icons too:
