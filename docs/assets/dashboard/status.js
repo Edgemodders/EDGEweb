@@ -2556,7 +2556,7 @@ window.EDGE_STATUS = {
      "REDcode 0.10.19 is gathered on main (CHANGELOG Unreleased), needing REDbridge 0.24.0 (released 2026-12-14, the minimum since 0dc378f): workspots in the animation view, Make for V, the Camera track and Eyes, Shot, Props (a phone in V's hand), Freeze, Loop and Repeat, Exit Clip, hand poses, choosing bones, copy and paste across clips, EDGEmat's live materials (#43), Show in 3D and Back and Forward in a sector's tree, EDGEwave's sounds in the Library view (#45), REDbridge restarted after a crash. It goes out with redcode-mcp (#44: game_start and game_stop ask first; anim_edit's prop and view steps), @edgemodders/world-view and the EDGEanim pack (Stop plays the exit clip, V held still while a clip plays)",
      "In progress: the owner's phone scene for EDGEmobile's Chooms. The camera composition probe ran in the game on 2026-12-14 (RC28: the game turns the camera about a point 20 cm ahead, not the eye) and the fix is built (391cca2); next the owner's CP1 to CP3, REDnode #70 for weapons, aiming and the stop's hitch on V, then phone_ws_v applied again and its exit clip made again"
     ],
-    "state": "gated",
+    "state": "ready",
     "gates": [
      {
       "what": "Workspots in the animation view: W1 to W7, no game",
