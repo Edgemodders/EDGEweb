@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -446,7 +446,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-15",
-   "updated": "2026-12-15"
+   "updated": "2026-12-17"
   },
   {
    "repo": "EDGEquest",
@@ -466,7 +466,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-07",
-   "updated": "2026-12-06"
+   "updated": "2026-12-17"
   },
   {
    "repo": "EDGEquest",
@@ -793,6 +793,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-16"
   },
   {
+   "repo": "REDcode",
+   "number": 55,
+   "title": "Pack and Play through REDnode's editor channel, so it works with the MCP server off",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
    "repo": "REDnode",
    "number": 46,
    "title": "A written .workspot for an actor's clips, timed jumps, and setting the weather (a spike for EDGEdir's D0)",
@@ -861,6 +871,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-15",
    "updated": "2026-12-16"
+  },
+  {
+   "repo": "REDnode",
+   "number": 72,
+   "title": "world_spawn with a vehicle's .ent as the template crashes the game (from REDcode)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-17",
+   "updated": "2026-12-17"
   }
  ],
  "tools": [
@@ -1065,8 +1085,8 @@ window.EDGE_STATUS = {
    "version": "0.98.1",
    "lastTag": "v0.98.1",
    "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 5,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 7,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2360,7 +2380,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 37,
+   "ownerSeq": 39,
    "currentTests": "https://claude.ai/artifact/KCh3uSLHdNmSKefZGGQDcs#redcode",
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
@@ -2368,8 +2388,8 @@ window.EDGE_STATUS = {
    "version": "0.10.18",
    "lastTag": "v0.10.18",
    "lastTagDate": "2026-12-02",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 183,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 207,
    "sessions": [
     "REDcode"
    ],
@@ -3996,8 +4016,8 @@ window.EDGE_STATUS = {
    "version": "0.37.0",
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 9,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 10,
    "sessions": [
     "EDGEdeck"
    ],
@@ -4434,7 +4454,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-12-16",
-   "commitsSinceTag": 72,
+   "commitsSinceTag": 74,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -5392,8 +5412,8 @@ window.EDGE_STATUS = {
    "version": "0.3.4",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 93,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 99,
    "sessions": [
     "EDGEmat"
    ],
@@ -5897,8 +5917,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-14",
-   "commitsSinceTag": 42,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 44,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -6745,8 +6765,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-14",
-   "commitsSinceTag": 32,
+   "lastCommit": "2026-12-16",
+   "commitsSinceTag": 33,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -7098,8 +7118,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 100,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 103,
    "sessions": [
     "EDGEfab"
    ],
@@ -8231,7 +8251,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-15",
+   "lastCommit": "2026-12-17",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -9431,7 +9451,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-15",
+   "lastCommit": "2026-12-17",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode session (Claude), 2026-12-14 (the second jack-in spike built and in the dev PC's game, ES5), REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
@@ -9698,10 +9718,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.5",
+   "version": "0.0.6",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-16",
+   "lastCommit": "2026-12-17",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -10133,8 +10153,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 1547,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 1579,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
