@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEhack
 order: 1
 description: "What EDGEhack needs, what each feature needs, installing it in VS Code or another editor, its three views, a first look at a quickhack, and updating and uninstalling."
-reviewed: 2026-11-22
+reviewed: 2026-12-17
 ---
 
 # Install and set up <span class="y">EDGEhack</span>
@@ -77,19 +77,22 @@ Then open your project in REDcode: **File › Open Folder...** on the project's 
 
 ## Where it shows
 
-Click EDGEhack's icon in the activity bar. Its side bar has three views:
+Click EDGEhack's icon in the activity bar. Its side bar has four views:
 
 | View | What it lists |
 |---|---|
-| **Desk** | Quickhacks you're working on outside a project. Below them, a **Project** group with the quickhacks in the open project |
+| **Desk** | Quickhacks you're working on outside a project |
+| **Project** | The quickhacks in the project open in REDcode, each with the files EDGEhack wrote for it |
 | **Library** | Quickhacks you keep in the [EDGE Library](../library.html), in folders you made |
 | **Quickhacks** | The game's own quickhacks. **People** holds the ones V uses on enemies, in the game's four categories (Control Hack, Covert Hack, Damage Hack, Ultimate Hack), each quickhack with its icon and its number of tiers. **Devices** and **Vehicles** hold the rest, which are read-only for now |
 
-{% include shot.html src="/assets/shots/edgehack/install-views.webp" caption="EDGEhack's views" shows="VS Code's activity bar with EDGEhack's chip-and-bolt icon selected, and EDGEhack's side bar: the Desk view with a quickhack or two and a Project group, the Library view, and the Quickhacks view open on People with Control Hack and Damage Hack expanded, each family with its icon and its number of tiers." %}
+{% include shot.html src="/assets/shots/edgehack/install-views.webp" caption="EDGEhack's views, before 0.1.5 gave the project a view of its own" shows="VS Code's activity bar with EDGEhack's chip-and-bolt icon selected, and EDGEhack's side bar: the Desk view with a quickhack or two and a Project group, the Library view, and the Quickhacks view open on People with Control Hack and Damage Hack expanded, each family with its icon and its number of tiers." %}
 
 The first time the Quickhacks view opens, EDGEhack reads the game's database, which takes about 15 seconds. After that everything opens at once until VS Code restarts.
 
-Two buttons sit in the Quickhacks view's title bar. **Filter** narrows the list by words, such as `overheat` or `control`. **Refresh** reads the game again: use it after a game patch, or after you install or remove a mod that changes quickhacks.
+The **book** button on each view's title bar opens that view's page of this wiki in an editor tab. Buttons show while the pointer is over the view.
+
+Two more buttons sit in the Quickhacks view's title bar. **Filter** narrows the list by words, such as `overheat` or `control`. **Refresh** reads the game again: use it after a game patch, or after you install or remove a mod that changes quickhacks.
 
 ## Try it
 

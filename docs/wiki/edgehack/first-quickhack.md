@@ -4,7 +4,7 @@ nav_title: Your first quickhack
 section: EDGEhack
 order: 3
 description: "A walk-through with no code: a new quickhack made from Overheat, with 2 more RAM and Contagion's poison, installed and used in the game, then changed while you play."
-reviewed: 2026-11-13
+reviewed: 2026-12-17
 ---
 
 # Your first <span class="y">quickhack</span>
@@ -42,7 +42,7 @@ In this walk-through you make **Static Bloom**: a new quickhack that sits beside
 |---|---|
 | A new tab | The editor, titled Static Bloom, with "A new quickhack, started from the game's Overheat, which it leaves as it is." |
 | A message in the corner | The files EDGEhack added to your project, with an **Open** button |
-| In the **Desk** view | A **Project** group with Static Bloom, marked `new, from Overheat` |
+| In the **Project** view | Static Bloom, marked `new, from Overheat` |
 
 EDGEhack saved the new quickhack as a small file in your project (its **document**) and wrote the mod files the game needs beside it.
 
@@ -138,7 +138,7 @@ When you like the numbers, close the game and press **Pack and Play** again, so 
 | To remove | Do this |
 |---|---|
 | The mod from the game | In REDcode's Project view, open the **`...`** menu and choose **Uninstall**: see [Uninstall](../redcode/pack-install.html#uninstall) |
-| Static Bloom from the project | In the Desk view's **Project** group, hover it and click the trash can (**Remove from Project...**). A list shows what goes to the Recycle Bin |
+| Static Bloom from the project | In the **Project** view, hover it and click the trash can (**Remove from Project...**). A list shows what goes to the Recycle Bin |
 
 What the game does with a Static Bloom that V still carries in a save, once the mod is gone, has not been tested. To be safe, sell or drop it before you uninstall.
 

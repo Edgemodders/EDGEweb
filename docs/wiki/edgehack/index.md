@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEhack
 order: 0
 description: "EDGEhack, a quickhack editor for Cyberpunk 2077 in VS Code: what it is, what it can do, the words you'll meet, what it needs from the other EDGE tools, and where it stands."
-reviewed: 2026-11-25
+reviewed: 2026-12-17
 ---
 
 # EDGE<span class="y">hack</span>
@@ -105,14 +105,13 @@ EDGEhack ships no game data. It reads the quickhacks from your own game each tim
 
 ## Status
 
-**A preview, released.** The latest is EDGEhack 0.1.3 (2026-11-22), for game 2.5, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgehack), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/37293), [Open VSX](https://open-vsx.org/extension/edgemodders/edgehack) and [GitHub](https://github.com/Edgemodders/EDGEhack/releases). Windows only. 0.1.3 keeps the OpenAI key in REDcode's Keys, the key store every EDGE tool shares, and needs REDcode 0.10.16.
+**A preview, released.** The latest is EDGEhack 0.1.5 (2026-12-17), for game 2.5 and 2.51, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgehack), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/37293), [Open VSX](https://open-vsx.org/extension/edgemodders/edgehack) and [GitHub](https://github.com/Edgemodders/EDGEhack/releases). Windows only. New in 0.1.5: the [Project view](desk-library.html#the-project-group), with your open project's quickhacks and their files, and a book button that opens this wiki from every view and editor tab. It needs REDcode 0.10.16 or later.
 
 | | |
 |---|---|
-| **Works, and seen in the game** | Changing a game quickhack. New quickhacks. Added and built effects. Selling and crafting (Get it). Uploaded and generated icons. Feature lines. Scripts. Try Live |
+| **Works, and seen in the game** | Changing a game quickhack. New quickhacks. Added and built effects. Selling and crafting (Get it). Uploaded and generated icons. Feature lines. Scripts. Try Live. [REDagent](../redagent/), the assistant inside the game, making a quickhack while you play |
 | **Works, tested in VS Code** | Reading quickhacks, the Desk and the EDGE Library, which don't change the game. Claude Code finding, making, changing and packing quickhacks. Its Try Live tool has not been tested with Claude Code yet |
 | **Not there yet** | Changing device and vehicle quickhacks. On a new quickhack: spreading to nearby enemies, and separate numbers against bosses. Names and icons in Try Live (they need Pack and Play) |
-| **Coming** | [REDagent](../redagent/), the assistant inside the game, making quickhacks while you play. It is built and passed its test in the game, and waits for the next REDnode and REDagent releases |
 
 Each version's changes are in EDGEhack's [changelog](https://github.com/Edgemodders/EDGEhack/blob/main/CHANGELOG.md).
 

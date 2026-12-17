@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEhack
 order: 8
 description: "Ask Claude Code to find, make and change quickhacks with EDGEhack: what an assistant can do, which assistants work today, how to connect one, and what it asks before changing anything."
-reviewed: 2026-12-04
+reviewed: 2026-12-17
 ---
 
 # EDGEhack with <span class="y">assistants</span>
@@ -121,6 +121,6 @@ With Claude Code connected, start a new session in your project's folder and ask
 | Claude Code looks first | It reads Overheat and Contagion's effects without asking |
 | Then it asks | Once before making the quickhack, and again before each change |
 | Its answer | The name of the file it wrote, ending `static_bloom.quickhack.json` |
-| In VS Code | Static Bloom in the Desk view's **Project** group. Click it to see the RAM and the poison on its page |
+| In VS Code | Static Bloom in the **Project** view. Click it to see the RAM and the poison on its page |
 
 Then get it into the game with [Pack and Play](try-live.html#pack-and-play).

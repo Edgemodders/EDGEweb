@@ -4,7 +4,7 @@ nav_title: Change a game quickhack
 section: EDGEhack
 order: 2
 description: "A five-minute walk-through with no code: open the game's Overheat in EDGEhack, make every tier cost 1 RAM less, see the new cost in the game, and put it back."
-reviewed: 2026-11-13
+reviewed: 2026-12-17
 ---
 
 # Change a game <span class="y">quickhack</span>
@@ -44,7 +44,7 @@ Press **Edit...** near the top of the page.
 |---|---|
 | A new tab | The editor: Texts and Icons at the top, then a **Numbers** table with a column for each tier |
 | Under the title | "A change to the game's Overheat. Empty fields keep the game's value." |
-| In EDGEhack's **Desk** view | A **Project** group with one row: Overheat, marked `changes Overheat` |
+| In EDGEhack's **Project** view | One row: Overheat, marked `changes Overheat` |
 
 EDGEhack has made a small file in your project for this change. It calls that file a **document**. There is one per quickhack you change, so pressing **Edit...** on Overheat again opens this same one.
 
@@ -112,7 +112,7 @@ await game.player.addItem("Items.OverheatLvl2Program")
 |---|---|
 | Try Live | Press **Stop** on the page. The game's numbers go back |
 | One number | Clear its field, or type the grey value, and save. The change is taken out of the document |
-| The whole change | In the Desk view's **Project** group, hover Overheat and click the trash can (**Remove from Project...**). The document and its mod file go to the Recycle Bin |
+| The whole change | In the **Project** view, hover Overheat and click the trash can (**Remove from Project...**). The document and its mod file go to the Recycle Bin |
 | The installed mod | In REDcode's Project view, open the **`...`** menu and choose **Uninstall**: see [Uninstall](../redcode/pack-install.html#uninstall) |
 
 ## Try next

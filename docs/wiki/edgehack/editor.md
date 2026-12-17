@@ -4,12 +4,12 @@ nav_title: The editor
 section: EDGEhack
 order: 4
 description: "Every part of a quickhack's page in EDGEhack: the buttons at the top, texts, feature lines, icons of your own, numbers, cooldown, added and built effects, Get it, and the files a save writes."
-reviewed: 2026-11-22
+reviewed: 2026-12-17
 ---
 
 # The EDGEhack <span class="y">editor</span>
 
-The editor is the page where you change a quickhack. It opens when you press **Edit...** or **Clone and Modify...** on one of the game's quickhacks, or click one of your own in the **Desk** view, its **Project** group or the **Library** view.
+The editor is the page where you change a quickhack. It opens when you press **Edit...** or **Clone and Modify...** on one of the game's quickhacks, or click one of your own in the **Desk**, **Project** or **Library** view. The **book** button on the editor's tab opens this page.
 
 New to it? Do [Change a game quickhack](edit-quickhack.html) first. This page is for looking things up.
 
@@ -212,7 +212,7 @@ Your document stores the number you typed. From it, each save writes the mod's f
 |---|---|---|
 | Your document | `source\raw\edgehack\<name>.quickhack.json` | What you changed, as you typed it |
 | A TweakXL file | `source\resources\r6\tweaks\<mod>\<name>.yaml` | The changes for the game |
-| Texts | The project's text file, with an ArchiveXL `.xl` file beside it | Names, descriptions and wheel texts of your own |
+| Texts | The project's text file, with an ArchiveXL `.xl` file beside it. In a project with a quest made by EDGEquest, a text file of EDGEhack's own, so the quest's stay as EDGEquest made them | Names, descriptions and wheel texts of your own |
 | Icons | Under `source\archive` | Pictures of your own |
 | A redscript file | `source\resources\r6\scripts\EDGEhack\NewQuickhacks.reds` | New quickhacks only: lets enemies be targeted by them. The same file in every EDGEhack mod |
 

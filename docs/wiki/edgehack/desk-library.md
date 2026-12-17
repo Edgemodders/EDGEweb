@@ -3,8 +3,8 @@ title: The EDGEhack Desk and the Library
 nav_title: The Desk and the Library
 section: EDGEhack
 order: 7
-description: "EDGEhack's Desk for quickhacks in progress outside a project, the Project group, and the EDGE Library for quickhacks you keep: Add to Project, Add to Library, the Library view and Refresh from Library."
-reviewed: 2026-11-13
+description: "EDGEhack's Desk for quickhacks in progress outside a project, the Project view, and the EDGE Library for quickhacks you keep: Add to Project, Add to Library, the Library view and Refresh from Library."
+reviewed: 2026-12-17
 ---
 
 # The Desk and the <span class="y">Library</span>
@@ -27,7 +27,7 @@ Neither has mod files. A quickhack gets its mod files when you add it to a proje
 | On this page | |
 |---|---|
 | [The Desk](#the-desk) | Work with no project open |
-| [The Project group](#the-project-group) | The open project's quickhacks, and removing one |
+| [The Project view](#the-project-group) | The open project's quickhacks and their files, and removing one |
 | [Add to Library](#add-to-library) | Keeping a quickhack |
 | [The Library view](#the-library-view) | Using a kept quickhack |
 | [Refresh from Library](#refresh-from-library) | Taking a newer version into a project |
@@ -51,17 +51,23 @@ Hover a Desk quickhack for its buttons, or right-click it for the same actions b
 | **Duplicate...** | Right-click only, on a new quickhack: a second copy on the Desk under another name |
 | **Remove from the Desk...** (the trash can) | Moves it to the Recycle Bin, after asking. A copy you added to a project stays in the project |
 
-{% include shot.html src="/assets/shots/edgehack/desk-view.webp" caption="The Desk view" shows="The Desk view with three quickhacks, one hovered with its Add to Project, Add to Library and trash icons, and the Project group below with the project's quickhacks." %}
+{% include shot.html src="/assets/shots/edgehack/desk-view.webp" caption="The Desk view, before 0.1.5 moved the project's quickhacks to their own view" shows="The Desk view with three quickhacks, one hovered with its Add to Project, Add to Library and trash icons, and the Project group below with the project's quickhacks." %}
 
-## The Project group
+## The Project view
+{: #the-project-group}
 
-Below the Desk's quickhacks, the **Project** group lists the quickhacks in the project open in REDcode. Each is marked `new, from Overheat` or `changes Overheat`. Click one to open it.
+The **Project** view, between the Desk and the Library, lists the quickhacks in the project open in REDcode. Each is marked `new, from Overheat` or `changes Overheat`. Click one to open it in the editor. (Before 0.1.5 this was a group at the bottom of the Desk view.)
+
+Open a quickhack's row to see the files EDGEhack wrote for it: its TweakXL file and its own icons. **Shared files** lists what the project's quickhacks use together: the texts, the script new quickhacks need, and the files for scripts of your own. A click opens a file in VS Code.
+
+The view reads the project's own folder, `source\raw\edgehack`, so a quickhack put there by hand or by another tool shows too. It says when no project is open, or when the project has no quickhack.
 
 | Action | What it does |
 |---|---|
 | **Add to Library** (right-click) | Keeps a copy in the EDGE Library |
 | **Refresh from Library** | Shown when the Library has a newer version: see [below](#refresh-from-library) |
-| **Remove from Project...** (the trash can) | Takes the quickhack out of the project. A list shows what goes to the Recycle Bin: its document, its TweakXL file and its icons. Its texts are taken out of the project's text file. A script file you wrote stays |
+| **Remove from Project...** (the trash can) | Takes the quickhack out of the project. A list shows what goes to the Recycle Bin: its document, its TweakXL file and its icons. Its texts are taken out of the project's text file. A script file you wrote stays. If the Recycle Bin can't take the files, as on a network drive, it offers **Delete Permanently** |
+| **Reveal in File Explorer**, **Copy Path** (right-click) | On every row: shows the file in its folder, or copies where it is |
 
 Removing a quickhack from the project does not take it out of the game. Press **Pack and Play** again afterwards, or uninstall the mod.
 
@@ -96,11 +102,11 @@ The view shows the Library folders that hold quickhacks, and each quickhack with
 
 ## Refresh from Library
 
-A project keeps its own copy of a Library quickhack. When you later change the Library's one, the project's copy is marked **newer in the Library (v3)** in the Project group, with the Library's version number.
+A project keeps its own copy of a Library quickhack. When you later change the Library's one, the project's copy is marked **newer in the Library (v3)** in the Project view, with the Library's version number.
 
 **Refresh from Library** on that row takes the new version, after asking. Changes you made to the project's copy since you added it are lost. Its mod files are written again.
 
-{% include shot.html src="/assets/shots/edgehack/library-newer.webp" caption="A newer version in the Library" shows="The Desk view's Project group with a quickhack marked newer in the Library (v3), and its Refresh from Library icon." %}
+{% include shot.html src="/assets/shots/edgehack/library-newer.webp" caption="A newer version in the Library, before 0.1.5 gave the project a view of its own" shows="The Desk view's Project group with a quickhack marked newer in the Library (v3), and its Refresh from Library icon." %}
 
 ## Try it
 
@@ -110,14 +116,14 @@ You need a project open in REDcode.
 2. Hover it and choose **Add to Library**. Pick **New Folder...** and type `Quickhacks/Test`.
 3. In the **Library** view, hover Desk Spark and choose **Add to Project**.
 4. Click Desk Spark in the Library view, change a number and save.
-5. In the Desk view's **Project** group, press **Refresh from Library** on Desk Spark.
+5. In the **Project** view, press **Refresh from Library** on Desk Spark.
 
 | What you should see | |
 |---|---|
 | After step 1 | Desk Spark on the Desk, and its page with **Add to Project** where Pack and Play would be |
 | After step 2 | Desk Spark in the Library view, under Quickhacks, then Test |
-| After step 3 | Desk Spark in the Project group, and a message listing the mod files added |
-| After step 4 | The Project group's Desk Spark marked **newer in the Library**, with the new version |
+| After step 3 | Desk Spark in the Project view, and a message listing the mod files added |
+| After step 4 | The Project view's Desk Spark marked **newer in the Library**, with the new version |
 | After step 5 | The mark gone |
 
-Clean up with the trash cans: in the Project group, on the Desk, and in the Library.
+Clean up with the trash cans: in the Project view, on the Desk, and in the Library.
