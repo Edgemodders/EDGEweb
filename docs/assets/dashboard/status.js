@@ -5998,7 +5998,7 @@ window.EDGE_STATUS = {
      "Phone calls in quests",
      "Copy Scene from a game scene into a quest"
     ],
-    "state": "building",
+    "state": "gated",
     "gates": [
      {
       "what": "The owner agrees the plans for phone calls and Copy Scene (docs/design.md, Phone calls and Copy Scene) and answers their questions: a rejected or muted call, how much Copy Scene's first build cleans, the order",
@@ -6015,7 +6015,10 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "Copy Scene built, and in-game test 12 passed (a game scene copied into a quest plays from a beat with the game's own voice, on by each exit)"
+      "what": "Copy Scene (built 2026-12-17, 27efd27): in-game test 12 passed (a game scene copied into a quest plays from a beat with the game's own voice, on by each exit)",
+      "refs": [
+       "EQ21"
+      ]
      },
      {
       "what": "The #7 hand test's last step: hear that ▶ F and ▶ M play the right take on each line (the rest passed by script 2026-12-05)",
@@ -6154,10 +6157,9 @@ window.EDGE_STATUS = {
     {
      "name": "Phone calls on the Storyboard (+ Step > Phone call, changing who calls)",
      "steps": 7,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Planned 2026-12-16: in the editor only, on a copy of `Projects\\EDGEquest_Calls`; steps in EDGEquest's docs/testing.md",
-     "waits": "script"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Run by script 2026-12-17 (EDGEweb's session) at 296eca4: all 7 steps as expected. Before the quest index was built the list's names came from ids, so \"regina\" found nobody; fixed the same night (6cae97a)"
     },
     {
      "name": "In-game test 11: a phone call (Judy calls; rejected, answered, interrupted)",
@@ -6165,6 +6167,23 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Built 2026-12-16 (296eca4); `Projects\\EDGEquest_Calls` is made and packed, not installed in the game: that waits for the owner's yes (EQ21)",
+     "waits": "owner",
+     "ref": "EQ21"
+    },
+    {
+     "name": "Copy Scene in the editor (a scene's page, the Storyboard, its ways out)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Planned 2026-12-17: in the editor only, on a copy of `Projects\\EDGEquest_Calls`, with EDGEquest main (the built-in 0.1.1 switched off); steps in EDGEquest's docs/testing.md",
+     "waits": "script"
+    },
+    {
+     "name": "In-game test 12: a copied game scene (Mr. Hands' briefing)",
+     "steps": 6,
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-17 (27efd27); `Projects\\EDGEquest_Copy` is made and packed, not installed in the game: that waits for the owner's yes (EQ21)",
      "waits": "owner",
      "ref": "EQ21"
     }
@@ -6339,14 +6358,14 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EQ21",
-     "what": "Say yes to installing EDGEquest's call test quest (Projects\\EDGEquest_Calls, one archive and its .xl) in the game, then run in-game test 11: Judy calls; reject her, answer her, and start a fight during the call",
+     "what": "Say yes to installing EDGEquest's two small test quests in the game (Projects\\EDGEquest_Calls and Projects\\EDGEquest_Copy, an archive and an .xl each), then run in-game tests 11 and 12: Judy calls (reject her, answer her, start a fight during the call); Mr. Hands calls in a scene copied from the game",
      "since": "2026-12-17"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-17 (Copy Scene built, 27efd27: 0.2.0 is all built; EQ21 for tests 11 and 12), EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
