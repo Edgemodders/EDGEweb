@@ -68,7 +68,7 @@ Without this, REDagent can chat and read your mods' files, but it can't see the 
 
 While you're there, **Pin to launcher** gives REDagent its own entry in the launcher, so you can show and hide its window in one click. It's optional.
 
-{% include shot.html caption="Allowing REDnode's tools" shows="REDnode's Mod Manager with REDagent selected: its details panel with the permission REDnode's tools for AI agents and its Allowed switch on, and the Pin to launcher button." %}
+{% include shot.html caption="Allowing REDnode's tools" shows="REDnode's Mod Manager with REDagent selected: its details panel with the permission REDnode's tools for AI agents and its Allowed switch on, and the Pin to launcher button." src="/assets/shots/redagent/install-allowing-rednode-s-tools.png" alt="REDnode's Mod Manager with REDagent selected in the list. Its details panel shows the switches Open, Pin to launcher and Pin to HUD on, and under Permissions the line Asks for REDnode's tools for AI agents with its Allowed switch on." %}
 
 ### Give it your key
 
@@ -76,7 +76,7 @@ Press **Set up the key** in REDagent. REDnode's **Key request** window opens. Co
 
 REDnode now keeps the key, encrypted for your Windows account, and shares it with the EDGE tools you allow. If REDnode already has an Anthropic key, from its Settings or from another EDGE tool, REDagent only asks you to allow it.
 
-{% include shot.html caption="The Key request window" shows="REDnode's Key request window, opened by REDagent: it names REDagent and the Anthropic key, with the box to paste the key into and the Allow and Deny buttons." %}
+{% include shot.html caption="The Key request window" shows="REDnode's Key request window, opened by REDagent: it names REDagent and the Anthropic key, with the box to paste the key into and the Allow and Deny buttons." src="/assets/shots/redagent/install-the-key-request-window.png" alt="A small REDnode window titled A mod asks for your key: REDagent asks to use your Anthropic key, a note that no key is saved yet, an empty box to paste the key into, and the buttons Deny and Allow." %}
 
 ### Check it worked
 
