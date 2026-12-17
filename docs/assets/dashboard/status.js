@@ -2553,7 +2553,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.10.20",
     "needs": [
-     "Released 2026-12-17: REDcode 0.10.19, redcode-mcp 0.9.0, world-view 0.3.0 and EDGEanim 0.2.0 (Marketplace, Open VSX, npm, GitHub). REDcode's own Nexus page still has 0.10.18, until the owner says to send it; EDGEanim stays off Nexus for good",
+     "Released 2026-12-17: REDcode 0.10.19, redcode-mcp 0.9.0, world-view 0.3.0 and EDGEanim 0.2.0 (Marketplace, Open VSX, npm, GitHub, and Nexus for REDcode); EDGEanim stays off Nexus for good",
      "Next: EDGEanim as a small extension over REDcode's animation editor (docs/design/edgeanim-extension.md, E1 to E3), and Pack and Play over REDnode's editor channel (#55, after REDnode 0.101.0 is out and tested)"
     ],
     "state": "nothing gathered",
