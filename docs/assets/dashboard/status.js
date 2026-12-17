@@ -2609,6 +2609,7 @@ window.EDGE_STATUS = {
      },
      {
       "what": "The game tools ask first (#44, Q1 to Q4), for redcode-mcp, which goes out with REDcode",
+      "done": "2026-12-17",
       "refs": [
        "RC22"
       ]
@@ -2715,11 +2716,12 @@ window.EDGE_STATUS = {
     },
     {
      "name": "The game tools ask first (#44)",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "RC22",
      "steps": 4,
-     "status": "not run",
-     "note": "Built 2026-12-03 (dcc0312, redcode-mcp Unreleased): game_start and game_stop make Claude Code ask before every call, in every permission mode, auto included; game_status does not. Checked by an MCP client only. Needs the game; a Claude Code session in the REDcode folder after npm run mcp:build, in auto mode (docs/testing.md, The game tools ask first (#44), Q1 to Q4) Needs the owner, with the game: owner item (REF:game44)."
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "Built 2026-12-03 (dcc0312, redcode-mcp Unreleased): game_start and game_stop make Claude Code ask before every call, in every permission mode, auto included; game_status does not. Checked by an MCP client only. Needs the game; a Claude Code session in the REDcode folder after npm run mcp:build, in auto mode (docs/testing.md, The game tools ask first (#44), Q1 to Q4) Q1 to Q4 passed by the owner, 2026-12-17."
     },
     {
      "name": "Sector materials M2 (EDGEmat's Desk edits on the picked thing)",
@@ -3363,7 +3365,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RC22",
      "what": "Run the hand test The game tools ask first (#44), Q1 to Q4 (docs/testing.md): with the game closed, npm run mcp:build, then a Claude Code session in the REDcode folder in auto mode; game_start and game_stop must ask before each call, game_status not. Holds up closing #44 with the next release",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-17",
+     "outcome": "Passed: Claude Code asks before starting and before closing the game, in auto mode too"
     },
     {
      "ref": "RC13",
