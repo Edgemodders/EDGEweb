@@ -87,6 +87,7 @@ Pick what you came for. Each of these is a walkthrough that ends with something 
 | Write a small quest | [Your first quest](edgequest/first-quest.html) | EDGEkit, or VS Code with EDGEquest |
 | Rename an item, by hand | [Your first mod with REDcode](redcode/first-mod.html) | EDGEkit, or VS Code with REDcode |
 | Place objects in Night City | [Your first scene](edgebuilder/first-scene.html) | REDnode and EDGEbuilder, in the game |
+| See every change without restarting the game | [Live editing](live-editing.html) | REDnode in the game, and REDcode |
 | Look up which tool does what | [Getting started](getting-started.html) | |
 
 Stuck on a word? The [Glossary](glossary.html) explains it. Stuck on a step? Ask on [Discord]({{ site.discord }}): someone can walk you through it.

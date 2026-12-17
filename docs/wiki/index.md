@@ -81,6 +81,7 @@ Each toolkit's docs site is its reference: every setting, the design, the API. T
 | [FAQ](faq.html) | You have a question about cost, safety, saves or compatibility |
 | [Glossary](glossary.html) | A word like archive, framework or MCP stopped you |
 | [Connect Claude Code](connect-claude-code.html) | You want Claude Code on your PC to use the EDGE tools. [EDGEchat](edgechat/) does most of it in one install |
+| [Live editing](live-editing.html) | You want to see each change in the running game, with no restart |
 | [The EDGE Library](library.html) | You want to keep scenes and quickhacks for good, outside any one mod, and use them in several |
 
 The wiki is curated: pages are checked against each toolkit's docs, and each one shows when it was last reviewed. To suggest a page or report a mistake, see [Contribute](contribute.html), or come and talk on [Discord]({{ site.discord }}).

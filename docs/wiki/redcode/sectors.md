@@ -337,6 +337,8 @@ With the game running with [REDnode](../rednode/) and a save loaded, REDcode and
 | **Show in Game**, on the picked line and on each selected row | [EDGEbuilder](../edgebuilder/) flies its camera to the thing in the running game, with Edit on. A thing too far away says it's not streamed in yet | REDnode with its MCP server on, and EDGEbuilder 0.13.2 or later in the game |
 | A pick in REDcode | EDGEbuilder's Sector drawer picks the same thing | The same |
 
+**Change it and see it live.** Show in Game is also how you see a changed material without restarting: change it in EDGEmat, switch EDGEbuilder's Edit off, press Pack and Play, and press Show in Game again. [Live editing](../live-editing.html#the-camera-loop) has the steps.
+
 It also works from the game's side: EDGEbuilder's **Open in REDcode**, or an assistant in the game, opens a sector in REDcode at a thing, through REDcode's REDnode package. The REDcode window you used last with a project opens it.
 
 If the game isn't running, **Show in Game** says so and offers **Run Game**. When the game has REDnode but no EDGEbuilder, REDcode offers EDGEbuilder's Nexus page, once.

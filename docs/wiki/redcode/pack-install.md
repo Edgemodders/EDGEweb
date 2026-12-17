@@ -139,8 +139,9 @@ Your project is untouched. Pack and Install puts the mod back.
 | Clothing V is wearing | Nothing: REDnode refreshes it |
 | Another item | Unequip it and equip it again |
 | Something in the world: a car, a prop, a character | Walk away until it is out of sight, and come back, so the game loads it again |
+| Something that is part of the city: a sign, a wall | [The camera loop](../live-editing.html#the-camera-loop): EDGEbuilder's camera goes there and back while V stays far away |
 
-More in [What a swap does](../rednode/redswap.html#what-a-swap-does).
+You will do this often, so it has its own page: [Live editing](../live-editing.html). More in [What a swap does](../rednode/redswap.html#what-a-swap-does).
 
 {% include shot.html caption="Pack and Play through REDnode" shows="REDcode's notification after Pack and Play with the game running: REDnode swapped the project's archive, and how long it took." %}
 
