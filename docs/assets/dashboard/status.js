@@ -9751,7 +9751,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX7",
-     "note": "Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Left for the owner: step 8 to its end and steps 10 to 13 (Add to Library, new in 0.0.5), since they use their own Library and Recycle Bin. Step 1's look is a yes from the owner, 2026-12-16. Also all 4,382 game effects cloned and read back with the same values"
+     "note": "Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Steps 10 to 12 (Add to Library) ran by script on 2026-12-16 on 0.0.5, as expected. Left for the owner: removing to the Recycle Bin, steps 8 and 13, since it is their own. Step 1's look is a yes from the owner, 2026-12-16. Also all 4,382 game effects cloned and read back with the same values"
     },
     {
      "name": "X1: find, read and play (EDGEfx 0.0.2, with its REDnode app 0.1.0)",
@@ -9834,7 +9834,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX7",
-     "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: add a test effect to the Library, take it into a project from there, then remove it everywhere, to the Recycle Bin (steps 8 and 10 to 13). The rest is done",
+     "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: add a test effect to the Library, take it into a project from there, then remove it everywhere, to the Recycle Bin (steps 8 and 13). The rest is done",
      "since": "2026-12-15"
     }
    ],
