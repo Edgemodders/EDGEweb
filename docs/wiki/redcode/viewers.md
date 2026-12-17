@@ -3,7 +3,7 @@ title: Textures, meshes and sounds
 section: REDcode
 order: 7
 description: "See and hear what a mod is made of in REDcode: the texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's 73,000 sound effects, and replacing one. Animations and streaming sectors have their own pages."
-reviewed: 2026-12-05
+reviewed: 2026-12-17
 ---
 
 # Textures, meshes and <span class="y">sounds</span>
@@ -62,7 +62,9 @@ Two words first. A mesh is made of parts, called **submeshes**, and each part ha
 Good to know:
 
 - Game meshes are **coloured by material**, not textured.
-- With [EDGEmat](../edgemat/) installed, the view shows the materials as EDGEmat renders them, approximately. Once EDGEmat sends them, see-through materials are drawn as glass and glowing parts glow, lit or not. See [EDGEmat in 3D](../edgemat/view-in-3d.html).
+- With [EDGEmat](../edgemat/) installed, the view shows the materials as EDGEmat renders them, approximately. See [EDGEmat in 3D](../edgemat/view-in-3d.html).
+- REDcode 0.10.19 can also draw glass and glowing parts, car paint with its mirror finish, graffiti and stickers as their shapes, hair as strands, and layered materials sharp up close, redrawn as you drag a slider in EDGEmat. EDGEmat sends these from its next version, after 0.3.4.
+- The view comes back on the appearance you were looking at after a window reload.
 - Another tool can open the view on a given look, or switch an open tab to it, such as EDGEmat's **View in 3D** on a look's row.
 - The view shows the **saved** file. Save to see your edits.
 - `.glb` and `.gltf` files, such as a mesh you exported to Raw, open in the same viewer. A model that carries its own materials and textures, such as one from Blender, shows them; **Shading** switches to flat colours.
@@ -75,6 +77,7 @@ The mesh, animation and sector views light a model more like the game does. Ther
 |---|---|
 | **Light** | Sets the brightness, from 0.5× to 2.5×. A dark material is easier to read at 1.5× or more |
 | **Fixed light** | Keeps the light still while you turn the model, to see how shine moves over it |
+| **Room** or **Outdoors** | What shiny things reflect: a soft white room, or a street with sky, towers and ground. Polished car paint only looks polished with something to reflect, so it starts in **Outdoors**. Everything else starts in **Room**, until you pick |
 
 The light you pick is the one the next 3D view opens with, in the same window.
 

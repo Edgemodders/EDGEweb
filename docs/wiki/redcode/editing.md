@@ -3,7 +3,7 @@ title: Editing game files
 section: REDcode
 order: 6
 description: "Change game files in REDcode's CR2W editor: reading the tree, the property grid, search and going to a path, the table and atlas views, a sector's nodeData, instanced copies and positions in metres, the Properties view, undo and save, and editing as JSON."
-reviewed: 2026-12-01
+reviewed: 2026-12-17
 ---
 
 # Editing game <span class="y">files</span>
@@ -77,6 +77,10 @@ The search box in the editor's footer finds values and property names anywhere i
 
 On a sector's 3D view, the same box selects what it finds in the view: see [Search](sectors.html#search) on the sector view's page.
 
+### Back and Forward
+
+The arrows in the tree's heading go back to where you were, and forward again, after you open a copy, a reference or a search hit. **Alt+Left**, **Alt+Right** and the mouse's side buttons do the same.
+
 ### Go to a path
 
 The same box also goes straight to a place in the file. Paste a path, such as `nodes.179.Data.buffer.Data` or `nodes[179].Data`, and press Enter: the tree opens there and selects it, switching from the 3D view if you were on it. Text that isn't a path searches as before.
@@ -141,7 +145,7 @@ Select an entry under `nodeData` > `Data`. Below its own fields:
 | **nodeIdx 179 → nodes[179]** | The node it names, with its fields. In a project's copy of the sector you can edit them here: the edit lands on that node, and `Ctrl+Z` takes it back |
 | **instanceIndex 541 → InnerNodes[541]** | For an instanced mesh: the instance it names, from the node's buffer, with its mesh |
 
-**Show in tree** on any section goes to that place in the tree. **Show in Tree** on one copy in the [sector view](sectors.html#copies-of-an-instanced-mesh) marks that copy's line and scrolls to it.
+**Show in 3D**, on the entry or in its right-click menu, picks what it places in the [sector view](sectors.html); **3D** on one copy's line picks that copy alone. **Show in tree** on any section goes to that place in the tree. **Show in Tree** on one copy in the [sector view](sectors.html#copies-of-an-instanced-mesh) marks that copy's line and scrolls to it.
 
 **Instanced mesh buffers.** Some nodes draw one mesh many times, such as railings or ceiling panels. Their copies live in buffers, `buffer` and `cookedWorldTransformsBuffer`. They open as a tree like any list: the inner nodes, the transform ranges and the transforms, 200 at a time with **Load more**. A transform's row says where the copy stands, such as `1541 at -1299.93, 1212.94, 61.55 m`.
 

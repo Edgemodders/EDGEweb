@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: REDcode
 order: 13
 description: "Every REDcode setting with its default and when to change it, the Keys view for the AI service keys the EDGE tools share, every REDcode command with its icon, the keyboard shortcuts, and the editors it adds to Open With."
-reviewed: 2026-11-29
+reviewed: 2026-12-17
 ---
 
 # Settings and <span class="y">commands</span>
@@ -42,6 +42,7 @@ Open VS Code's settings (`Ctrl+,`) and search for `redcode`. Most people never c
 | `redcode.author` | empty | Your name, written into new projects | Set it once |
 | `redcode.pack.clean` | on | Empties `packed` before packing, so a file you removed doesn't linger in the mod | Rarely. Keep it on |
 | `redcode.pack.redmod` | off | Packs the project as a REDmod under `packed/mods/<mod name>` | You want to ship a REDmod. See [Packing as a REDmod](pack-install.html#packing-as-a-redmod) |
+| `redcode.statusBar.runGame` | on | Shows the **Run Game** button in the status bar, at the bottom of the window | You don't want it there |
 | `redcode.launch` | `auto` | How Run Game starts the game: `auto` (through Steam for a Steam install, else the exe), `steam` or `exe` | Steam doesn't start the game the way you want |
 | `redcode.rednode.installPackage` | on | When the game has REDnode, installs and updates REDcode's small REDnode package, `redcode`, in REDnode's apps folder. It tells REDnode mods, such as EDGEbuilder, and assistants which project is open in REDcode | You don't want REDcode to add anything to the game folder |
 | `redcode.loc.language` | `en-us` | The language of the texts in the LocKeys view and the LocKey hover, and of the text file Add to Project Onscreens writes to. **LocKey Language...** sets it | You play or mod in another language |
@@ -193,9 +194,10 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 
 | Command | Icon | Does |
 |---|---|---|
-| Generate an Animation with Uthana | A sparkle | Asks the rig, the words and the length, makes the clip with Uthana and opens it. Paid, with your own key. Needs a project. See [Making a clip](animations.html#making-a-clip) |
+| Generate an Animation from Words | A sparkle | Asks the rig, the words and the length, makes the clip with Uthana and opens it. Paid, with your own key. Needs a project. See [Making a clip](animations.html#making-a-clip) |
 | Add a Clip from GLB | | Makes a clip from a `.glb` on the game's rig, in a set of its own. Needs a project. Also on a `.glb` in the Project view |
 | Replace a Game Clip | | Puts a clip from Uthana or a `.glb` in place of one of the game's clips, in a copy of its set. Needs a project |
+| Find Workspots... | | Searches the game's workspots by words and opens one on its animations. See [Workspots](animations.html#workspots) |
 
 The **Make** panel, in the animation view's **Clip** tab, does all three with buttons. Editing a made clip is in its **Edit** tab: see [Editing a made clip](animations.html#editing-a-made-clip).
 
@@ -221,6 +223,16 @@ The **Make** panel, in the animation view's **Clip** tab, does all three with bu
 | Update REDbridge | Checks for a newer REDbridge and installs it |
 | Restart REDbridge | Stops and starts REDbridge |
 | Show REDbridge log | Opens REDcode's log. Clicking the status bar item does the same |
+| Open the Wiki | Opens this guide in an editor tab. The **book** button on a view's title bar, or on one of REDcode's editor tabs, opens the page about that view or tab. A view's buttons show when the pointer is over it |
+
+### The world
+
+| Command | Does |
+|---|---|
+| Open Sector Here | Opens the sector V stands in. See [In the game](sectors.html#in-the-game) |
+| Build World Index | Reads every sector of the game once, so overlaps answer in a second or two. See [The world index](sectors.html#the-world-index) |
+| Rebuild World Index | Starts the index again from nothing |
+| Check Sector Copies | Looks for sectors in your project copied before a game update. See [Old copies after a game update](sectors.html#old-copies-after-a-game-update) |
 
 ### For other tools
 

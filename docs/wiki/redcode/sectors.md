@@ -3,7 +3,7 @@ title: The sector view
 section: REDcode
 order: 7.3
 description: "A piece of the game's world in 3D in REDcode: moving round, picking a thing, its copies, links and materials (with EDGEmat's live edits), selecting many things, searching, the sectors that reach into this one as layers, changing what the selection shares at once, sector scripts, the tree beside the view, and the running game: Open Sector Here and Show in Game."
-reviewed: 2026-12-05
+reviewed: 2026-12-17
 ---
 
 # The sector <span class="y">view</span>
@@ -21,11 +21,12 @@ The view draws the sector; it does not move things. To change values, use the [P
 | [More in the toolbar](#more-in-the-toolbar) | Markers, By material, Streamed, Coarser levels |
 | [Selecting many things](#selecting-many-things) | Ctrl+click, a box, a Volume, the list, Only, Back and Forward |
 | [Search](#search) | Select what a word finds |
-| [Overlaps: the sectors that reach in](#overlaps-the-sectors-that-reach-in) | Other sectors in the same place, as layers, and why each is listed |
+| [Overlaps: the sectors that reach in](#overlaps-the-sectors-that-reach-in) | Other sectors in the same place, as layers, why each is listed, and [the world index](#the-world-index) that makes it quick |
 | [Changing many at once: the Properties tab](#changing-many-at-once-the-properties-tab) | What the selection shares, set on all of it |
 | [Sector scripts](#sector-scripts) | Small JavaScript files that find, select or change nodes, here and in layers |
 | [The tree beside the view](#the-tree-beside-the-view) | To Tab, and the Sector tab in the bottom panel |
 | [In the game](#in-the-game) | Open the sector where V stands; show a thing in the running game |
+| [Old copies after a game update](#old-copies-after-a-game-update) | Finding and updating them |
 
 **Try it.** Search game files for `exterior_-22_7_0_0.streamingsector` and open it: about 105 meshes drawn nearly 9,000 times, and 202 markers. Click the cardboard and bottles on the street, then turn on **Materials**: the cardboard is drawn with its own texture. Then Shift+drag a box over part of the street, and the list fills.
 
@@ -58,7 +59,7 @@ Click a thing to pick it. It is outlined, and the Properties view shows its entr
 | **Open in EDGEmat** | Puts the mesh on [EDGEmat](../edgemat/)'s Desk, at the appearance this thing uses |
 | **Add Mesh to Project** | Copies the mesh into your project. It asks first, because a change to the mesh then shows everywhere the game uses it |
 
-**Materials**, in the toolbar, draws the picked thing with its own materials, textures included. With EDGEmat installed, EDGEmat renders them; without it, REDcode does, with EDGEmat's renderer. A note says which. Like the mesh view's colours, it is approximate. The world's **multilayered** materials, on most buildings and the pavement, still come out a flat grey. Once EDGEmat sends them, see-through materials are drawn as glass and glowing parts glow.
+**Materials**, in the toolbar, draws the picked thing with its own materials, textures included. With EDGEmat installed, EDGEmat renders them; without it, REDcode does, with EDGEmat's renderer. A note says which. Like the mesh view's colours, it is approximate. The world's **multilayered** materials, on most buildings and the pavement, still come out a flat grey. Parts whose material can't be drawn show plain grey. EDGEmat's next version, after 0.3.4, adds these layered materials, glass, glowing signs, graffiti and stickers.
 
 On a project's copy of a sector, a thing whose mesh is in the project too is drawn with the project's own materials.
 
@@ -103,9 +104,10 @@ It works the other way too: in the tree, right-click a node or one of its inner 
 - **Markers** shows the things that aren't meshes, such as entities, decals and lights, as markers.
 - **By material** colours each thing by the materials its appearance names, instead of by mesh. Things that share a material share a colour: the tall buildings of a plaza are often one. The first time, a line counts the meshes as their material names are read.
 - **Streamed** shows only what the game would draw from where the camera is. Fly closer and more appears. With REDbridge 0.21.0 or later it also goes by each mesh's hide distances: a stand-in for far away goes when you come close, as in the game, and a mesh goes when you fly farther away than the game shows it.
-- **Coarser levels** adds the sectors that hold what is seen from far away over this one. There can be hundreds, so a bar over the view counts them as they are read, then as their meshes export. On a big street that can take half an hour: click **Coarser levels** again to stop it and take them away. Hover the counts under the view to see each sector's own things, so you can tell whether one sector is drawn whole.
+- **Coarser levels** adds the sectors that hold what is seen from far away over this one. There can be hundreds, so a bar over the view counts them as they are read, then as their meshes export. On a big street that can take several minutes the first time: click **Coarser levels** again to stop it and take them away. Hover the counts under the view to see each sector's own things, so you can tell whether one sector is drawn whole.
 - **Light** and **Fixed light** work as in the [mesh view](viewers.html#the-light).
 - The first time, each mesh is exported, which takes a few seconds for a busy sector (Coarser levels can take minutes). After that a sector opens at once.
+- After a window reload, the view comes back where you left it: the camera, what you had selected, and **Materials**.
 
 ## Selecting many things
 
@@ -186,6 +188,15 @@ Above the list, these change what counts:
 
 A box that is plainly wrong, such as an occluder placed at the world's origin, is left out, and the status line says so.
 
+### The world index
+
+**REDcode: Build World Index** reads every sector of the game once, and writes down what stands where. It takes about half an hour and about 900 MB on your PC. After that, Overlaps answers in a second or two anywhere in the city, and it also finds things that reach out past their own sector.
+
+- A notification shows how far it is. You can keep working, and **Cancel** it: the next build goes on from where it stopped.
+- The first time you search without it, REDcode asks whether to build it, once per session. **Build World Index** also stays in the Overlaps tab.
+- A game update makes it out of date, and REDcode says so. **REDcode: Rebuild World Index** starts it again from nothing.
+- The other EDGE tools and your assistant can use the same index. Nothing from the game is shared or uploaded: it's made on your PC, from your own game.
+
 ### Why a sector is listed
 
 Click a row to open its **Why** lines: each of that sector's things beside the opened sector's thing it meets. Hover a line for both boxes. Click a line to select both things and frame them; if the layer was off, it's turned on first.
@@ -209,7 +220,8 @@ A layer draws only its things that matched, so turning one on is quick and the v
 | Open a layer's sector | The open icon on its row, or **Open Its Sector** in a picked thing's [Links](#links): the sector opens in its own tab |
 | Change a layer's things | Run a [script](#sector-scripts) on **This Sector and Its Layers On** |
 
-- The first look at a place takes about a minute and a half, because REDcode reads every sector that might reach in. It keeps what it found, so the next time takes about a second.
+- Without the [world index](#the-world-index), the first look at a place takes about a minute and a half, because REDcode reads every sector that might reach in. It keeps what it found, so the next time takes about a second. With the index, every place answers in a second or two.
+- **Search Again** beside the count runs the same search on the files as they are now.
 - Every layer starts **Off** when you open a sector. Layers are not kept when the tab closes.
 - A layer is drawn from your project's copy of its sector when the project has one. Its matches are worked out on the game's copy, so use **Full** if you have moved things in the project's.
 - The [Properties tab](#changing-many-at-once-the-properties-tab) changes only the opened sector's own things.
@@ -334,7 +346,7 @@ With the game running with [REDnode](../rednode/) and a save loaded, REDcode and
 | Command or button | Does | Needs |
 |---|---|---|
 | **REDcode: Open Sector Here**, in the Command Palette | Opens the sector V stands in, in the sector view, with the thing nearest V picked: the interior when V is inside one, else the street's level 0 sector. Your project's copy when the project has one | REDnode |
-| **Show in Game**, on the picked line and on each selected row | [EDGEbuilder](../edgebuilder/) flies its camera to the thing in the running game, with Edit on. A thing too far away says it's not streamed in yet | REDnode with its MCP server on, and EDGEbuilder 0.13.2 or later in the game |
+| **Show in Game**, on the picked line and on each selected row | [EDGEbuilder](../edgebuilder/) flies its camera to the thing in the running game, with Edit on. A thing too far away says it's not streamed in yet. If EDGEbuilder is closed in the game, **Open EDGEbuilder** opens it first | REDnode with its MCP server on, and EDGEbuilder 0.13.2 or later in the game |
 | A pick in REDcode | EDGEbuilder's Sector drawer picks the same thing | The same |
 
 **Change it and see it live.** Show in Game is also how you see a changed material without restarting: change it in EDGEmat, switch EDGEbuilder's Edit off, press Pack and Play, and press Show in Game again. [Live editing](../live-editing.html#the-camera-loop) has the steps.
@@ -349,3 +361,15 @@ If the game isn't running, **Show in Game** says so and offers **Run Game**. Whe
 2. In VS Code, open the Command Palette (`Ctrl+Shift+P`) and run **REDcode: Open Sector Here**. The street's sector opens, with a thing near V picked.
 3. With EDGEbuilder in the game, press **Show in Game** on the picked line. In the game, EDGEbuilder's camera flies to it.
 4. Pick something else in REDcode: EDGEbuilder picks it too.
+
+## Old copies after a game update
+
+When the game updates, it can renumber what's inside a sector. A copy you put in your project before the update then no longer fits: things can be missing in the game, or a change lands on the wrong one.
+
+REDcode looks for this when a project opens. If it finds an old copy, it says so:
+
+1. Press **Review and Update...**. It shows which sectors are old and what differs.
+2. Confirm. REDcode puts the game's current sector in place of your copy, and keeps the old one in the project's `.redcode\backup\sectors`.
+3. Make your own changes again in the new copy. They aren't carried over.
+
+**REDcode: Check Sector Copies** looks again at any time.

@@ -4,7 +4,7 @@ nav_title: EDGEanim
 section: REDcode
 order: 7.5
 description: "EDGEanim, REDcode's animations in the game: a small REDnode app where you pick a character or V, say what they should do, and watch them do it in the running game a minute later. Every clip is kept, ready to play again or to pack into a mod."
-reviewed: 2026-12-02
+reviewed: 2026-12-17
 ---
 
 # EDGE<span class="y">anim</span>
@@ -22,7 +22,7 @@ Every clip you make is kept. You can play it again later, open it in [REDcode's 
 
 Both put their clips in the same place, the project open in REDcode, so a clip made in one shows in the other.
 
-Get it on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40375), where its page is titled Animation Tools so searches find it, or from REDcode's [releases page](https://github.com/Edgemodders/REDcode/releases) (its releases are named `edgeanim-v<version>`).
+Get it from REDcode's [releases page on GitHub](https://github.com/Edgemodders/REDcode/releases): the newest is [EDGEanim 0.2.0](https://github.com/Edgemodders/REDcode/releases/tag/edgeanim-v0.2.0). Download `EDGEanim-0.2.0.zip` under **Assets**. It isn't on Nexus Mods.
 
 **Status:** 0.1.0, released on 2026-12-02, for game 2.5. Clips for NPCs passed a full test in the game, and clips for V passed theirs. V plays them in first person only for now.
 
@@ -40,7 +40,7 @@ Get it on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40375), wher
 
 | You need | |
 |---|---|
-| REDnode 0.68.0 or later | [Install REDnode](../rednode/install.html) first. Clips for V need **REDnode 0.78.0 or later** |
+| REDnode 0.98.1 or later | [Install REDnode](../rednode/install.html) first |
 | [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780) 1.14 or later | Most players have it already |
 | [REDbridge](../redbridge/) | It reads and writes the game's animation files. REDcode installs it, or REDnode's Mod Manager offers [Get REDbridge](../rednode/mod-manager.html#get-redbridge) |
 | An Uthana account and its key | From [uthana.com](https://uthana.com). Set it once in REDnode's or REDcode's [Keys view](settings.html#the-keys-view); the first Generate asks for it if it isn't set |
@@ -70,7 +70,7 @@ To remove it, remove it in your mod manager, or delete the `edgeanim` folder. Yo
 | **Upper body only** | Holds the legs still. For a wave, a shrug or a phone call |
 | **Play when made** | Plays the clip as soon as it's made. On at first |
 | **Generate, $0.50** | Makes the clip. The button shows the price for the model and length you picked. While it works, it shows a spinner, the stage and the time so far, with a progress bar and a line saying what it's doing. The other buttons wait until it ends |
-| **Custom animations** | The clips made for this character's body, newest first, with their words. Pick one and **Play**; **Stop** returns the character to standing (or gives V back to you) |
+| **Custom animations** | The clips made for this character's body, newest first, with their words. Pick one and **Play**; **Stop** returns the character to standing, or gives V back to you. They stay listed after you close REDcode |
 
 ## Try it: your first animation
 
@@ -88,12 +88,23 @@ About $0.50 on your Uthana account.
 
 ## Try it: an animation for V
 
-Needs REDnode 0.78.0 or later. About $0.50.
+About $0.50.
 
 1. Pick **V (woman's body)** or **V (man's body)**, whichever your V has. **Spawn** isn't needed: it says V is already here.
 2. In **What it shows**, type `stands relaxed and stretches both arms above the head, then relaxes`, and press **Generate**.
 3. When it's made, V plays it. You see it in first person, from V's eyes: V's arms rise into view.
 4. Press **Stop**. V is yours again and can walk.
+
+While a clip plays, V is held: no walking, no turning the view with the mouse, and no drawing or firing a weapon. You get it all back when it ends.
+
+A clip you worked on in REDcode can do more:
+
+| In REDcode you | In the game |
+|---|---|
+| Made an [exit clip](animations.html#how-a-clip-ends) | **Stop** plays it first: V lowers the phone and puts it away, then is yours again |
+| Set a part to [loop](animations.html#how-a-clip-ends) | The clip plays once, then that part repeats until you press **Stop** |
+| Added a [Camera track](animations.html#where-v-looks) | V's view follows it, such as a look down at a phone |
+| Put [an item in V's hand](animations.html#a-phone-in-vs-hand) | V takes it out and puts it away at those moments |
 
 The game won't play an NPC's clip on V, so clips for V are made on V's own skeleton. Pick the body your V has: a clip made for the other body may play oddly.
 

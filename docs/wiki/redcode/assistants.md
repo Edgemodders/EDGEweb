@@ -3,7 +3,7 @@ title: Assistants and MCP
 section: REDcode
 order: 11
 description: "Let Claude Code or another AI assistant work on your mod with REDcode's tools: which assistant fits, what it can do (game files, animations, lip sync, sectors and sector scripts), the easy way to connect it with EDGEchat, and how to connect redcode-mcp by hand."
-reviewed: 2026-12-05
+reviewed: 2026-12-17
 ---
 
 # Assistants and <span class="y">MCP</span>
@@ -79,12 +79,14 @@ Then you take over: open the file in the [CR2W editor](editing.html) to check th
 | TweakDB | List record types and records, read a record or one value, search by words |
 | Texts | Find the game's on-screen texts (LocKeys) by key or words, in any of its languages, including the texts your project changes |
 | Sounds | Find sound effect events by name or tag, save their sounds as `.opus` files, and replace sound effects in your project from WAV files |
-| Animations | Make a clip from words with [Uthana](../glossary.html#uthana) (it costs you money, so the assistant asks you first), from a `.glb`, or in place of a game clip, for an NPC or for V on V's own skeleton; list your made clips. Then edit a made clip as REDcode's [Edit tab](animations.html#editing-a-made-clip) does: read its steps and where its feet slide, and add, change or remove steps (trim, loop, key a bone, pin a foot or hand, layer another clip). Steps you changed in REDcode and haven't applied are kept: the assistant sees them and asks you before it would drop them |
-| Lip sync | List the characters with lip sync and a character's lines, scene by scene; read one line's clip as curves; and turn a spoken line, with its timing from [EDGEwave](../edgewave/assistants.html), into mouth shapes and the game's lip sync tracks. See [the Lip Sync editor](lipsync.html) |
+| Animations | Make a clip from words with [Uthana](../glossary.html#uthana) (it costs you money, so the assistant asks you first), from a `.glb`, or in place of a game clip, for an NPC or for V on V's own skeleton; list your made clips. Then edit a made clip as REDcode's [Edit tab](animations.html#editing-a-made-clip) does: read its steps and where its feet slide, and add, change or remove steps (trim, loop, key a bone, pin a foot or hand, layer another clip, put an item in V's hand, turn V's view). Steps you changed in REDcode and haven't applied are kept: the assistant sees them and asks you before it would drop them |
+| Lip sync | List the characters with lip sync and a character's lines, scene by scene; read one line's clip as curves; and turn a spoken line, with its timing from [EDGEwave](../edgewave/assistants.html), into mouth shapes and the game's lip sync tracks, and write it into your project. See [the Lip Sync editor](lipsync.html) |
 | Sectors | List a sector's nodes, filtered by class, mesh, a value (such as a streaming distance under 45) or a box in the world; read one in full; change values in a project's copy. The game's copy is refused |
+| The whole world | With the [world index](sectors.html#the-world-index) built: list what stands in a box anywhere in the city, by kind or by file, and find the sectors that reach into one |
+| World building | Bake an [EDGEbuilder](../edgebuilder/) scene into a project, with meshes, entities, lights, decals and collision, and take out or change things the game placed. Some kinds need a REDbridge later than 0.24.0, and the assistant is told when yours is too old |
 | Sector scripts | List and run your [sector scripts](sectors.html#sector-scripts), read one, and write a new one, which REDcode's **Scripts** menu lists at once. A new script runs in REDcode only after you say yes. It also picks up the requests your scripts hand to an assistant, and marks them done |
 | EDGE Library | Save a game file or a project file, with the files it needs, as an item in the [EDGE Library](../library.html), a made animation clip included |
-| The game | Start Cyberpunk 2077 for a test, windowed at a small size or in REDcode's game tab, wait until REDnode answers, and close it again, putting your window mode and size back. It asks you before starting or stopping the game |
+| The game | Start Cyberpunk 2077 for a test, windowed at a small size or in REDcode's game tab, wait until REDnode answers, and close it again, putting your window mode and size back. Claude Code asks you every time before it starts or closes the game, in every permission mode |
 
 It never changes the game's archives. When it edits a game file, it writes a changed copy: into your project, or wherever you ask. Every edit can be reversed: ask the assistant to undo its last change.
 
@@ -151,7 +153,7 @@ claude mcp add redcode -- npx -y @edgemodders/redcode-mcp --bridge "D:\Tools\RED
 - If REDbridge stops, the next call starts it again. Files the assistant had open for editing are closed by that, so it has to open them again.
 - It works with the REDbridge that REDcode installs.
 - `redcode-mcp` needs no key of its own. The assistant you connect it to has its own account and its own costs.
-- `redcode-mcp` 0.8.0 is the latest, released with REDcode 0.10.18. It works with REDbridge 0.18.0, as REDcode does. The animation tools take your Uthana key from the shared store you set in the [Keys view](settings.html#the-keys-view), or from the `UTHANA_API_KEY` environment variable.
+- `redcode-mcp` 0.9.0 is the latest, released with REDcode 0.10.19. It needs REDbridge 0.24.0, as REDcode does. Every tool now says whether it only reads or also changes something, for assistants such as Codex that ask by that. The animation tools take your Uthana key from the shared store you set in the [Keys view](settings.html#the-keys-view), or from the `UTHANA_API_KEY` environment variable.
 - REDnode adds two more tools when REDcode is open, through REDnode's own MCP server: `redcode__project`, the project open in REDcode, and `redcode__display`, the game's window mode and resolution with the sizes it offers. See [REDnode](other-tools.html#rednode).
 
 ## Tips for working with an assistant

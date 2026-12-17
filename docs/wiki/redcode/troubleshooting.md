@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: REDcode
 order: 14
 description: "What to do when REDcode can't find REDbridge or the game, a view is empty, an edit vanishes, a clip won't make or edit, a sector script asks before it runs, lip sync shows no head, a tool gets no key, an import isn't offered, a mod doesn't show in the game, or Pack and Play installs instead of swapping."
-reviewed: 2026-11-25
+reviewed: 2026-12-17
 ---
 
 # Troubleshooting <span class="y">REDcode</span>
@@ -56,7 +56,12 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | A sector shows markers but few or no meshes, the first time | Its meshes are still exporting: the line under the view counts them. A busy sector takes a few seconds, **Coarser levels** can take minutes. After that it opens at once. If the count stops, press **Show REDbridge log** |
 | With **Materials** on, a building or the pavement is flat grey | Normal for now. The world's multilayered materials don't render yet; smaller things with plain materials do |
 | Shift+drag in a sector no longer pans | Shift+drag now selects in a box. Pan with the middle button, or with the left and Ctrl held |
-| **Overlaps** takes about a minute | Normal the first time at a place: REDcode reads every sector that might reach in. It keeps what it found, so the next time takes about a second |
+| **Overlaps** takes about a minute | Normal the first time at a place, without the [world index](sectors.html#the-world-index): REDcode reads every sector that might reach in. Build the index once, and every place answers in a second or two |
+| REDcode says a sector in my project was copied from another version of the game | The game's update changed that sector. Press **Review and Update...**: it keeps your old copy as a backup. See [Old copies after a game update](sectors.html#old-copies-after-a-game-update) |
+| **Show in Game** says to open EDGEbuilder | EDGEbuilder is in the game but closed. Press **Open EDGEbuilder**, and it opens and flies to the thing |
+| Car paint looks like a mirror, or too plain | It reflects what's round it. Pick **Outdoors** or **Room** beside the light. See [The light](viewers.html#the-light) |
+| The **Game Assets** filter says the search stopped | Too many files match. Type more letters in a row |
+| REDcode says REDbridge stopped, and starts it again | REDbridge crashed. REDcode starts it again by itself; do the same thing once more. If it keeps happening, press **Show REDbridge log** and [tell us](https://github.com/Edgemodders/REDcode/issues) |
 | A change in the **Properties** tab leaves a layer's things alone | Normal for now: the Properties tab and scripts change only the opened sector's own things. Open the layer's sector with the open icon on its row, and change it there |
 | The **Properties** tab shows **mixed** | The selected things have different values there. A value you set goes on all of them |
 | A value I want to change isn't in the **Properties** tab | It shows only when every selected thing has it, as a plain value. Select fewer kinds of thing, or change it in the tree or with a [script](sectors.html#sector-scripts). `nodeIdx` and `instanceIndex` are left out on purpose |
@@ -77,6 +82,10 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 |---|---|
 | There's no **Make** button in the animation view's bar | Since REDcode 0.10.17 the Make panel is in the side column's **Clip** tab, and editing in its **Edit** tab |
 | The **Edit** tab has nothing to edit | It works on a clip REDcode made as a **New Clip**, opened from its own set in your project. Game clips can't be edited there yet |
+| A clip says it was made with a newer REDcode | Update REDcode. It names the steps this version doesn't know, and leaves the clip as it is |
+| A clip doesn't move | A line under the view says why: it holds one pose, or it only moves the whole rig. Turn on **Root motion** |
+| In the game, V's view is about 15 cm off from **Eyes** | The clip was applied before REDcode 0.10.19. Open it and press **Apply** again |
+| **Try in Game** says the speaking slots were installed in this run | Quit and start the game once. It's needed only the first time |
 | An edit doesn't show | A step changes nothing until **Apply**. Steps not applied yet show in the accent colour |
 | A key I added in Blender is a one-frame flick | The clip has a key on every frame, so your key changes that frame only. Delete the bone's keys around the moment first, or key a few frames |
 | **Make** says why it can't make a clip | It works on a man's or a woman's animations (the ones that play on the base body), with a project open. Open such a file, or a project |

@@ -3,8 +3,8 @@ title: "Animations: play, make and edit clips"
 nav_title: Animations
 section: REDcode
 order: 7.4
-description: "REDcode's animation view: play any animation on a body with its muscles, a synced set together, make clips from words or a GLB for an NPC or for V, edit them in steps or on the Animation Timeline (grab a joint, make a fist, lay a game clip on a hand), in Blender, and keep them in the EDGE Library."
-reviewed: 2026-12-02
+description: "REDcode's animation view: play any animation on a body with its muscles, a synced set together, make clips from words or a GLB for an NPC or for V, edit them in steps or on the Animation Timeline (hand poses, loops, exit clips, V's camera, a phone in V's hand), in Blender, open the game's workspots, and keep clips in the EDGE Library."
+reviewed: 2026-12-17
 ---
 
 # Animations: play, make and <span class="y">edit</span>
@@ -17,7 +17,10 @@ An animation file (`.anims`) opens in REDcode on a 3D view of a body playing it.
 | [Synced sets](#synced-sets) | Several characters' clips played together |
 | [Making a clip](#making-a-clip) | From words with Uthana, or from a GLB, for an NPC or for V |
 | [Editing a made clip](#editing-a-made-clip) | Steps: pin a sliding foot, turn the head, lay another clip on a hand |
-| [The Animation Timeline](#the-animation-timeline) | Tracks and blocks, grabbing a joint, Fist and Curl, game clips by words |
+| [The Animation Timeline](#the-animation-timeline) | Tracks and blocks, grabbing a joint, the game's hand poses, game clips by words, copying between clips |
+| [How a clip ends](#how-a-clip-ends) | Loop, Repeat, Freeze, and an exit clip that puts things away |
+| [V's eyes and V's hands](#vs-eyes-and-vs-hands) | Seeing a clip through V's eyes, saying where V looks, and putting a phone in V's hand |
+| [Workspots](#workspots) | The game's sitting, leaning and smoking spots, played through, and made into clips for V |
 | [Try it: walkthroughs](#try-it-walkthroughs) | Five short ones, from first clip to fist |
 | [Edit in Blender](#edit-in-blender) | Pose the clip in Blender, back in REDcode on save |
 | [Keeping a clip](#keeping-a-clip) | The EDGE Library, packing, the game |
@@ -35,7 +38,7 @@ The column at the side has three tabs, and a fourth, **Edit**, on a clip you mad
 | **Clip** | The Make panel, to [make a clip](#making-a-clip) |
 | **Edit** | The Edit panel, to [edit a made clip](#editing-a-made-clip). A clip you have edited opens on it |
 | **Animations** | The file's animations, with their lengths, a **Use** button on each, and a [synced set](#synced-sets) when there is one |
-| **Bones** | Every bone of the rig as a tree, with a filter. A click selects the bone in the view |
+| **Bones** | Every bone of the rig as a tree, with a filter. A click chooses a bone and lights it in the view. See [Choosing bones](#choosing-bones) |
 
 What's on the view:
 
@@ -46,6 +49,7 @@ What's on the view:
 - **Root motion** moves the whole rig through the scene as the animation moves it, such as a soldier dropping from an AV and walking off, and the view follows. It's off at first, and REDcode remembers your choice.
 - Under the view are the media buttons: jump to the beginning, step back a frame, play backward, stop, play forward, step forward a frame, jump to the end. **Play** and **Play Backward** turn into **Pause** while they play, and **Stop** goes back to the start. Beside them are a bar to drag through the animation, **Loop** and the speed.
 - With the 3D view clicked, `Space` plays or stops, the arrow keys step a frame, and `Home` and `End` jump to the beginning and the end.
+- When a clip moves no bones, a line under the view says so: it holds one pose, or it only carries the whole rig and shows with **Root motion** on.
 - On a character's [lip sync](lipsync.html) set, **Open in Lip Sync** in the bar opens the Lip Sync editor at the picked clip's line.
 - **Tree** shows the file's data; **Animations** goes back to where you were.
 - A large file takes about a minute to open the first time, and is quick after that.
@@ -97,7 +101,8 @@ While a clip is made, the panel's inputs are off and the button shows a spinner,
 - **Clips for V.** The game won't play an NPC's clip on V, so **For: V (man)** or **V (woman)** puts the clip on V's own skeleton. It's made from the same Uthana motion, with V's hand and foot targets and first-person camera worked out from the body, and shows on V's body. To play it on V in the game, use [EDGEanim](edgeanim.html#try-it-an-animation-for-v).
 - A name that's taken gets `_2`. If you type the name of a clip you made before, REDcode asks first, before anything is paid: **Make It Again** (it keeps its id) or **Keep Both**.
 - Every made clip faces the way the game's own clips do, and Uthana is asked for feet that stay on the ground. A foot that still slides a little can be pinned in [Edit](#editing-a-made-clip).
-- The same is in the Command Palette: **Generate an Animation with Uthana**, **Add a Clip from GLB** (also in the Project view's right-click menu on a `.glb`) and **Replace a Game Clip**.
+- **Make for V**, in the view's bar on a game clip, makes a new clip for V from the game's own, with no AI service and no cost. See [Workspots](#workspots).
+- The same is in the Command Palette: **Generate an Animation from Words**, **Add a Clip from GLB** (also in the Project view's right-click menu on a `.glb`) and **Replace a Game Clip**.
 
 {% include shot.html caption="The Make panel" src="/assets/shots/redcode/animations-make.png" alt="An animation view with the Clip tab open: Make a Clip with the picked clip's name in yellow, a sentence typed in, the model and length lists, In place, Upper body only and As written, New Clip and Replace Clip, the For list and the Name box, and the Generate, $0.50 and From a GLB buttons." shows="An animation view with the Clip tab open: the words typed in, the model and length, In place, Upper body only and As written, New Clip and Replace Clip, For and Name, and the Generate, $0.50 and From a GLB buttons." %}
 
@@ -116,7 +121,10 @@ Open a made clip from your project (its set under `anims` in the Project view). 
 | **Revert** | Back to the steps applied last, without rebuilding |
 | **Undo**, **Redo** | The steps before the last Apply, and back again. Kept while VS Code runs |
 | **Clear** | No steps: the clip as made, after **Apply** |
+| **Exit Clip** | Makes the clip played backwards, to end it by putting things away. See [How a clip ends](#how-a-clip-ends) |
 | **Edit in Blender** | Opens the clip in Blender. See [Edit in Blender](#edit-in-blender) |
+
+Clicking a step here selects its block on the timeline, and clicking a block marks its step here.
 
 The steps:
 
@@ -154,13 +162,28 @@ Click near a joint in the 3D view to grab it. Its buttons show in the view's top
 |---|---|
 | **Move** (W) | Drag the arrows. A hand or foot moves and its arm or leg bends after it. Only for a hand, a foot, the root or the hips |
 | **Turn** (E) | Drag the rings to turn the bone. A finger, the spine, a forearm or the head only turns |
-| **Curl** | On a finger: bends that finger's joints together. Drag right to close, left to open |
-| **Fist** | On a hand or a finger: closes or opens the whole hand, fingers and thumb |
+| **Curl** | On a finger: closes it as the game's own fist does, knuckle included, and opens it as the game's open hand. Drag right to close, left to open |
+| **Pose** | On a hand: one of the game's own hands, **Fist**, **Relaxed**, **Open** or **Phone grip**. **Amount** turns the hand toward it, and **Wrist** takes the pose's wrist turn too |
 | **Let Go** (Esc) | Lets the joint go |
 
 A drag sets a **key at the playhead**. If a move block for that bone is under the playhead, the key goes in it. Otherwise REDcode makes a new move around the playhead (1 s either side) on a free track, with a short blend after it, so the body flows back into the motion instead of snapping.
 
 The **Bones** tab finds a bone by name: type in its filter, click a bone, and it's selected in the view. **Add Clip** there puts a short move and its blend for that bone on the selected track, at the time marker.
+
+### Choosing bones
+
+In the **Bones** tab you can choose several bones at once, to copy their motion or to lay a clip on just those.
+
+| To | Do |
+|---|---|
+| Choose one bone | Click it |
+| Add a bone, or take one out | Ctrl+click it, in the tree or on its joint in the view |
+| Choose a run of bones | Shift+click |
+| Choose a whole part | **Group…**, such as the right hand or the spine |
+| Take in the bones around, or fewer | **Grow**, **Shrink**, or **Children** for everything below a bone |
+| Start again | **Only** keeps the bone you last clicked; **Clear** keeps none |
+
+Chosen bones are lit yellow in the tree and in the view.
 
 ### Working with blocks and tracks
 
@@ -171,7 +194,12 @@ The **Bones** tab finds a bone by name: type in its filter, click a bone, and it
 | Move a key | Drag its diamond |
 | Split a block | Put the playhead in it and press **S** |
 | Delete a block | Select it and press **Delete** |
-| Copy and paste | **Ctrl+C**, **Ctrl+V** (pastes at the playhead) |
+| Copy and paste | **Ctrl+C**, **Ctrl+V** (pastes at the playhead). It works [across clips](#copying-from-one-clip-to-another) too |
+| Go from block to block | **\|◂** and **▸\|**, or **[** and **]** |
+| Play one block round and round | **Play Block**, or **B** |
+| See what a block is | Hover it: its clip, its file, its track and times |
+| Cut a track at the playhead | Right-click it, **Trim Left** or **Trim Right**; **All Tracks** does the whole clip |
+| Keep a copy of a track aside | Right-click it, **Duplicate Track**. The copy is turned off |
 | Undo | **Ctrl+Z** and **Ctrl+Y**, or ↶ and ↷ in the bar |
 | Add a track | Right-click a lane, **New Track Above** or **New Track Below** |
 | Remove a track | Right-click it, **Remove Track**; or click an empty part of its lane and press **Delete** |
@@ -201,11 +229,93 @@ The game's own clips are a good source of hand poses, gestures and small movemen
 - **By words:** **Add…**, **Animation: a game clip…**, and type words such as `fist`, `wave` or `phone call`. Clips whose rig fits the body come first, with their length. A click fills the form, **Add** puts it at the time marker, and **Open** shows it on its own body in a tab. The first search offers **Read Clips**, which reads the game's 14,000 animation files once. That takes about two minutes, and again after a game patch.
 - **From another file:** open any `.anims`, and in its **Animations** tab press **Use** on a clip. It goes on the timeline of the made clip you last worked on, at its time marker, on a new track.
 
-Set **On** to a group, such as the right hand, to lay the clip on those bones only.
+Set **On** to a group, such as the right hand, or to the bones you have [chosen](#choosing-bones), to lay the clip on those only.
+
+### Copying from one clip to another
+
+A good hand in one clip can go straight onto another. Both clips are open in their own tabs.
+
+1. In the clip with the good part, open the **Bones** tab and [choose the bones](#choosing-bones), such as the **right hand** group.
+2. Put the playhead at the pose you want and press **Ctrl+C**. To copy a motion instead, mark a range first: **I** and **O** set its start and end, or Shift+drag on the ruler.
+3. In your made clip, put the playhead where it should go and press **Ctrl+V**.
+
+A pose is held for a second, with a blend in and out. A motion arrives as a block of that clip on those bones. Bones are matched by name, and any your clip's rig doesn't have are named and left out.
+
+### Applying
 
 When it looks right, press **Apply**. REDcode rebuilds the clip from the timeline and the steps, and the clip as made is still kept.
 
 {% include shot.html caption="The Animation Timeline" src="/assets/shots/redcode/animations-timeline.png" alt="A made clip in the animation view with the left hand grabbed: Move, Turn, Fist and Let Go in the view's corner, the arrows on the hand, and under the view the Timeline with the clip as made on track 0, a LeftHand move with a diamond key on track 1 and a hatched blend after it, the playhead and the end marker on the ruler." shows="A made clip with a hand grabbed (Move, Turn, Fist, Let Go in the view's corner; Curl shows on a finger) and the Timeline under it: the clip as made on track 0, the hand's move with keys and its hatched blend on track 1, the playhead and the end marker." %}
+
+## How a clip ends
+
+Select a block on the timeline, and its settings in the bar say what happens at its end:
+
+| Setting | Does |
+|---|---|
+| **Loop** | The animation plays up to this block's end, then this block repeats for as long as the animation plays, such as a phone looked at after it's pulled out. **Apply** writes the repeating part as a clip of its own, `<name>_loop`, in the same file. **Blend back** eases its end into its own start |
+| **Repeat** | The block plays that many times in a row, and what comes after moves along. Dragging its right edge changes the count |
+| **Freeze** | The animation plays up to this block's end, then holds that pose completely still. Use it where V holds something while you look at it |
+
+One block in a clip can loop or freeze. What comes after it is dimmed, because it doesn't play.
+
+**Exit Clip**, in the **Edit** tab, makes `<name>_out`: your clip as applied, played backwards, up to its loop or freeze. If V pulls out a phone, the exit puts it away the way it came. It ends by easing V's view to straight ahead, so your own view takes over without a jump. Change and **Apply** the clip again, and REDcode offers to make its exit again.
+
+In the game, [EDGEanim](edgeanim.html) plays the looping part over and over, and **Stop** plays the exit first.
+
+## V's eyes and V's hands
+
+On a clip [for V](#making-a-clip), you can see what V sees, decide where V looks, and put something in V's hand.
+
+### Eyes and Shot
+
+The picker that reads **Orbit** in the view's bar has three views:
+
+| View | Shows |
+|---|---|
+| **Orbit** | The body from outside, as usual. V's eye camera is drawn where it is and where it looks |
+| **Eyes** | The clip from V's first-person camera, with the head hidden and the body below, as the game shows it. It uses your own Field of View from the game's settings; the box beside it changes it. The part outside the game's 16:9 picture is dimmed |
+| **Shot** | A camera of your own, for watching only. In Orbit, **Key Shot** keeps the view as it is at the time marker, and Shot moves between those keys. It's never written into the clip |
+
+### Where V looks
+
+Right-click a track and choose **New Camera Track**. Its blocks move V's camera only, never V's body.
+
+| Block | Does |
+|---|---|
+| **Look** | Holds keys of where V looks. In **Eyes**, drag to aim, use the wheel to move closer or farther, right-drag to slide, then press **Key View** |
+| **Follow Head** | Takes part of the head's own turn, smoothed so small sway drops out |
+| A blend | Eases from one camera block into the next. **Add Blend Here**, where two blocks meet |
+
+**Apply** writes it into the clip, and the game shows what Eyes showed.
+
+> **Made a camera move before REDcode 0.10.19?** Open the clip and press **Apply** again. The game turned the camera about another point than REDcode did, so V's eye ended up about 15 cm off.
+
+### A phone in V's hand
+
+Right-click a track and choose **Equip an Item at the Marker…**. Type the item's name and pick the slot it goes in, the right hand first. A **Props** lane shows where the item is taken and put away. Drag the marks to move them. The 3D view shows the item in the hand between them, in Eyes too, and **Apply** writes them into the clip, so the game does the same.
+
+**Try it: V looks at a phone.** Start from a made clip for V in which a hand comes up.
+
+1. Put the playhead where the hand is up. Grab the hand in the view, pick **Phone grip** under **Pose**, and drag **Amount** to the right.
+2. Right-click a track, **Equip an Item at the Marker…**, and type `phone`.
+3. Switch the view to **Eyes**. Right-click a track, **New Camera Track**, aim down at the phone and press **Key View**.
+4. Select the last block and turn on **Freeze**, so V keeps holding it.
+5. Press **Apply**, then **Exit Clip** in the **Edit** tab.
+6. In the game, play it on V with [EDGEanim](edgeanim.html), and press **Stop**: V puts the phone away.
+
+Tested in the game by REDcode's developer, with a phone clip like this one.
+
+## Workspots
+
+A **workspot** is a place in the game where someone does something: sits on a stool, leans on a rail, smokes, types. The file (`.workspot`) says how a person gets in, what they do there and how they leave, and names the clips for each.
+
+1. Run **REDcode: Find Workspots...** from the Command Palette and type a word, such as `cellphone`. It searches the workspots' paths. **Read Clip Names**, at the top, also lets you search by the clips they play; it takes about 3 minutes, once per game version.
+2. Pick one. It opens on its animations, with its parts as a tree: the way in, the sequences, the random picks and the ways out.
+3. Pick who plays it: V's woman's or man's body, or one of the bodies it has clips for.
+4. Press **Play Through** to watch it as the game plays it for someone who walks up: in, the idle, each clip, and out. Or click one row to see only that clip.
+
+**Make for V** turns what you see into a new clip for V in your project, ready to change on the timeline. In a workspot it can be the whole walk Play Through plays, or only the clip shown. On any game clip of a man, a woman or V it works on that clip. It uses no AI service and costs nothing.
 
 ## Try it: walkthroughs
 
@@ -239,7 +349,7 @@ About $0.50 of Uthana credit.
 
 1. Put the playhead where the hand should close.
 2. Click the right wrist to grab it.
-3. Drag **Fist** in the view's corner to the right. The hand closes, as one move on all its finger bones.
+3. Under **Pose** in the view's corner, pick **Fist** and drag **Amount** to the right. The hand closes as the game's own fist does, as one move on all its finger bones.
 4. To bend one finger only, grab a finger joint and drag **Curl**.
 5. Press **Apply**.
 

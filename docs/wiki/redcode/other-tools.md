@@ -3,7 +3,7 @@ title: Working with other tools
 section: REDcode
 order: 12
 description: "How REDcode works with EDGEdeck, EDGEmat, EDGEwave, EDGEbuilder, the EDGE Library, REDnode, EDGEdirector and EDGEfab, the EDGE tools that use your AI keys, Uthana, WolvenKit, Blender and the redscript extension, and the API it offers other VS Code extensions."
-reviewed: 2026-12-05
+reviewed: 2026-12-17
 ---
 
 # Working with other <span class="y">tools</span>
@@ -49,7 +49,7 @@ Today REDcode and EDGEdeck each download their own copy of REDbridge. Sharing on
 
 **Open in EDGEwave**, in REDcode's audio player and the game sound list, hands the sound that's playing to EDGEwave. Without EDGEwave installed, it offers to install it.
 
-In REDcode's [Lip Sync editor](lipsync.html), **Adding a line** asks EDGEwave 0.3.0 or later to speak your words in the character's voice, with your ElevenLabs key; REDcode then makes the lip sync from EDGEwave's timing. EDGEwave asks once whether REDcode may spend your credits. This shipped untested. See [Adding a line](lipsync.html#adding-a-line).
+In REDcode's [Lip Sync editor](lipsync.html), **Adding a line** asks EDGEwave 0.3.0 or later to speak your words in the character's voice, with your ElevenLabs key; REDcode then makes the lip sync from EDGEwave's timing. EDGEwave asks once whether REDcode may spend your credits. A take can then go [into your mod](lipsync.html#into-your-mod-and-into-the-game). See [Adding a line](lipsync.html#adding-a-line).
 
 ## EDGEbuilder
 
@@ -78,7 +78,7 @@ The **Library** view in REDcode's sidebar shows the Library: your folders, the i
 | **Open**, **Reveal in File Explorer** | Opens an item's file, or shows it on disk |
 | **Set Up the Library...** | Makes a Library, or picks the folder of one you have, when there is none yet |
 
-Items from other tools, such as [EDGEfab](../edgefab/)'s props, show too; their own tool adds those to a project. The view doesn't rename or delete: do that in the tool that made the item, or in File Explorer. Each EDGE tool keeps its own Library view of the same Library, so you needn't switch tools to see it.
+Items from other tools, such as [EDGEfab](../edgefab/)'s props and weathering recipes, show too; their own tool adds those to a project. [EDGEwave](../edgewave/)'s sounds get **Add to Project** and **Edit on the Desk** here once EDGEwave's version after 0.3.0 is out. The view doesn't rename or delete: do that in the tool that made the item, or in File Explorer. Each EDGE tool keeps its own Library view of the same Library, so you needn't switch tools to see it.
 
 {% include shot.html caption="The Library view" src="/assets/shots/redcode/other-tools-library.png" alt="REDcode's Library view with the folders Clothing, Props and Weapons opened to their mesh items, the Add to Project button on the Osprey rifle's row with its tooltip (version, game path and Library folder), and the Refresh Project from Library button in the title bar." shows="REDcode's Library view in the sidebar: a few Library folders opened to items named in plain words, one with the Add to Project button on its row, and the Refresh Project from Library button in the title bar." %}
 
