@@ -2380,7 +2380,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 39,
+   "ownerSeq": 40,
    "currentTests": "https://claude.ai/artifact/KCh3uSLHdNmSKefZGGQDcs#redcode",
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
@@ -2615,7 +2615,11 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The release's own preparation (REDcode's session): world-view and the EDGEanim pack's versions raised with CHANGELOG sections, the Nexus summary blocks, the README's status line and badge"
+      "what": "The release's own preparation (REDcode's session): world-view and the EDGEanim pack's versions raised with CHANGELOG sections, the Nexus summary blocks, the README's status line and badge. Done 2026-12-17: redcode-mcp 0.9.0, world-view 0.3.0, EDGEanim 0.2.0; trial builds of the release workflow pass",
+      "done": "2026-12-17"
+     },
+     {
+      "what": "The last script steps, PF1 to PF4 and VD1, VD2 (car paint's finish, View in 3D), by EDGEweb's script"
      },
      {
       "what": "The owner's Nexus account fixed (no Nexus updates until then)",
@@ -3347,6 +3351,11 @@ window.EDGE_STATUS = {
      "since": "2026-12-05",
      "done": "2026-12-05",
      "outcome": "PP1 to PP4 pass. Next: TL9 and TL8 designed for the phone scene"
+    },
+    {
+     "ref": "RC40",
+     "what": "Nexus Mods removed EDGEanim's page, 40375 (\"This mod has been removed by staff\", seen 2026-12-17 when REDcode 0.10.19 was prepared). Look in your Nexus notifications and e-mail for the reason and tell REDcode's session. Until then the pack goes to GitHub only, and REDcode's own Nexus update waits, since its page describes the same feature",
+     "since": "2026-12-17"
     },
     {
      "ref": "RC20",
