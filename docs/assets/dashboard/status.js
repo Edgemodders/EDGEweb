@@ -2602,6 +2602,7 @@ window.EDGE_STATUS = {
      },
      {
       "what": "EDGEmat's glass, glow, live shader, car paint coat and decals in REDcode's views (#42, #43, #46, #48): the looks",
+      "done": "2026-12-17",
       "refs": [
        "RC20"
       ]
@@ -3223,10 +3224,11 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Mesh decals (#48)",
-     "waits": "owner",
+     "waits": "nothing",
      "steps": 4,
-     "status": "partly run",
-     "note": "Built 2026-12-09 (4ffac3e): a material EDGEmat gives an alphaMap shows only its shape, blended; with decal: true it is drawn over its surface without flicker (polygon offset), in the mesh, sector and animation views; checked by script, 14 of 14 with #46's cases. DC1 to DC4 (docs/testing.md, Mesh decals (#48)) on medium_dumpster_a.mesh wait on EDGEmat sending the fields, its side of #48; DC1 and DC2 by script then, DC4 a look for the owner. DC1 to DC3 as expected by EDGEweb's script, 2026-12-09 (4ffac3e, EDGEmat fad6c3e): the dumpster's graffiti and stickers as shapes over the metal, no flicker; DC3 on a game decal on an EDGEfab prop. Left: DC4, the owner's look against the game (RC20), run as GS5 to GS7 once the game runs on 2.51 (docs/testing.md, Side by side with the game (CC3, DC4)).",
+     "status": "passed",
+     "ranBy": "owner",
+     "note": "Built 2026-12-09 (4ffac3e): a material EDGEmat gives an alphaMap shows only its shape, blended; with decal: true it is drawn over its surface without flicker (polygon offset), in the mesh, sector and animation views; checked by script, 14 of 14 with #46's cases. DC1 to DC4 (docs/testing.md, Mesh decals (#48)) on medium_dumpster_a.mesh wait on EDGEmat sending the fields, its side of #48; DC1 and DC2 by script then, DC4 a look for the owner. DC1 to DC3 as expected by EDGEweb's script, 2026-12-09 (4ffac3e, EDGEmat fad6c3e): the dumpster's graffiti and stickers as shapes over the metal, no flicker; DC3 on a game decal on an EDGEfab prop. DC4 passed by the owner, 2026-12-17: the graffiti matches the game, the same dumpster in both (picked in its sector, reached by Show in Game).",
      "ref": "RC20"
     },
     {
@@ -3347,7 +3349,9 @@ window.EDGE_STATUS = {
     {
      "ref": "RC20",
      "what": "Look at EDGEmat's materials in REDcode's own views (docs/testing.md): the neon sign's glows and glass clips in the mesh and sector views (#42, G1 to G6) and EDGEmat's live shader (#43, L1 to L3) both passed 2026-12-16; car paint passed 2026-12-17; left are the decals (DC4). Every step ran as expected by script; the looks are yours and hold up closing #42 and #43. And #46's CC3 (docs/testing.md, Car paint's clear coat): REDcode's picture of the Quadra Type-66 Avenger's body (a car your V owns, since 2026-12-16 in place of the Turbo-R V-Tech) beside one from the game, a yes or no on whether the lacquer reads like the game's (passed 2026-12-17, good enough for now). And #48's DC4 (docs/testing.md, Mesh decals): REDcode's pictures of medium_dumpster_a's graffiti beside one from the game, a yes or no on whether the decals sit on the metal as in the game. CC3 and DC4 are a side-by-side with the game, once it runs on 2.51: GS1 to GS7 (docs/testing.md, Side by side with the game (CC3, DC4)), which also repeat CC1 in the editor. (#50's HC4 answered yes on 2026-12-11.)",
-     "since": "2026-12-05"
+     "since": "2026-12-05",
+     "done": "2026-12-17",
+     "outcome": "All pass: glass and glow, the live shader, car paint (its mirror finish matched by the owner with sliders) and decals beside the game"
     },
     {
      "ref": "RC21",
