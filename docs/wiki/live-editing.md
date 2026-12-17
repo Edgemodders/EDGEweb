@@ -63,7 +63,7 @@ For anything that is part of the city. EDGEbuilder's camera flies free while V s
 
 - **Every copy changes.** You are changing the game's own file, so the same sign looks new everywhere in the city. Changing only one of them is planned.
 - **It stays.** A swap puts your mod's archive in the game folder, and it is still there next time. See [A swap is not temporary](rednode/redswap.html#a-swap-is-not-temporary).
-- **Save in place for this.** In EDGEmat's [Save to Project](edgemat/setup-editor.html#save-to-project), the test used **In place of the game's setup**. The recommended choice, **As a new setup**, should work in the same loop, but has not been tried with it.
+- **How to save from EDGEmat.** In [Save to Project](edgemat/setup-editor.html#save-to-project), the test used **In place of the game's setup**, and the change showed live through Pack and Play. Whether it still shows after a game restart, without the Material Texture Override mod, has not been checked. For a mod other people install, choose **As a new setup**: it needs no other mod. That choice has not been tried with this loop yet.
 - **V is next to it?** Fast travel to another district and come back. The game lets go of the place on the way.
 
 ## If your change doesn't show
