@@ -181,7 +181,8 @@ In the **Bones** tab you can choose several bones at once, to copy their motion 
 | Choose a run of bones | Shift+click |
 | Choose a whole part | **Group…**, such as the right hand or the spine |
 | Take in the bones around, or fewer | **Grow**, **Shrink**, or **Children** for everything below a bone |
-| Start again | **Only** keeps the bone you last clicked; **Clear** keeps none |
+| See only those | **Only** hides the other bones and makes the body see-through. Press it again to see everything |
+| Start again | **Clear** |
 
 Chosen bones are lit yellow in the tree and in the view.
 
