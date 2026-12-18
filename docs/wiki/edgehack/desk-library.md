@@ -51,7 +51,7 @@ Hover a Desk quickhack for its buttons, or right-click it for the same actions b
 | **Duplicate...** | Right-click only, on a new quickhack: a second copy on the Desk under another name |
 | **Remove from the Desk...** (the trash can) | Moves it to the Recycle Bin, after asking. A copy you added to a project stays in the project |
 
-{% include shot.html src="/assets/shots/edgehack/desk-view.webp" caption="The Desk view, before 0.1.5 moved the project's quickhacks to their own view" shows="The Desk view with three quickhacks, one hovered with its Add to Project, Add to Library and trash icons, and the Project group below with the project's quickhacks." %}
+{% include shot.html src="/assets/shots/edgehack/desk-view.webp" caption="The Desk view" alt="EDGEhack's Desk view with five new quickhacks, each with its icon and the game quickhack it started from. Arc Flash is hovered and shows its Add to Project, Add to Library and trash icons." shows="The Desk view with a few quickhacks, one hovered with its Add to Project, Add to Library and trash icons." %}
 
 ## The Project view
 {: #the-project-group}
@@ -106,7 +106,7 @@ A project keeps its own copy of a Library quickhack. When you later change the L
 
 **Refresh from Library** on that row takes the new version, after asking. Changes you made to the project's copy since you added it are lost. Its mod files are written again.
 
-{% include shot.html src="/assets/shots/edgehack/library-newer.webp" caption="A newer version in the Library, before 0.1.5 gave the project a view of its own" shows="The Desk view's Project group with a quickhack marked newer in the Library (v3), and its Refresh from Library icon." %}
+{% include shot.html src="/assets/shots/edgehack/library-newer.webp" caption="A newer version in the Library" alt="The Project view with three quickhacks. Static Bloom is marked newer in the Library (v2) and shows its Refresh from Library and trash icons. Below, the Library view holds Static Bloom at v2 in a Fire folder." shows="The Project view with a quickhack marked newer in the Library (v2) and its Refresh from Library icon, and the Library view below with that quickhack at v2." %}
 
 ## Try it
 
