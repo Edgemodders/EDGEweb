@@ -5338,7 +5338,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmat",
    "code": "EM",
-   "ownerSeq": 14,
+   "ownerSeq": 15,
    "currentTests": "https://claude.ai/artifact/2BK6w824fva8D1Hf4NKwVY#edgemat",
    "group": "Specialist toolkits",
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
@@ -5388,8 +5388,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "M6",
-      "title": "Beyond mlsetup",
-      "status": "planned"
+      "title": "Beyond mlsetup (first step, New colors, built 2026-12-18 on the branch next)",
+      "status": "in progress"
      },
      {
       "id": "M7",
@@ -5466,6 +5466,28 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmat session, 2026-12-10 (the Nexus gate met; the owner's 2.51 hold holds for EDGEmat, said in its chat), EDGEmat session, 2026-12-08 (from docs/testing.md and docs/progress.md: every test for 0.4.0 has passed but step 5's look, EM11; Wardrobe Designer 0.1.0 is its own release, and EM12's calibration pictures do not hold 0.4.0)"
    },
    "handTests": [
+    {
+     "name": "New colors in the game",
+     "steps": 4,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "EM15",
+     "note": "Built 2026-12-18 on the branch next (after 0.4.0; not a 0.4.0 gate): does the game read a surface (.mltemplate) copied into a mod with a color added? Project EDGEmat_NewColorCheck, built and packed: the dumpster at a path of its own (edgemat\\tests\\newcolor\\dumpster_beige.mesh) with its green paint as beige, nothing of the game's replaced. NG1 install it (the owner's yes), NG2 the EDGEmat session spawns it beside a game dumpster through REDnode, NG3 the owner's look (beige, not white, with the same rust and graffiti?), NG4 compared with REDcode's 3D view."
+    },
+    {
+     "name": "New Color in the setup editor",
+     "steps": 7,
+     "status": "not run",
+     "waits": "script",
+     "note": "Built 2026-12-18 on the branch next (1c535eb; after 0.4.0, not a 0.4.0 gate): New Color... beside a layer's swatches adds a color the surface lacks to a copy of the surface in the Desk entry or project. NC1 to NC7 on the dumpster's painted iron with beige, for EDGEweb's script (Ctrl+F5, Run EDGEmat with REDcode main, on next). The new color check passed outside the game."
+    },
+    {
+     "name": "The dumpster beside the game again",
+     "steps": 3,
+     "status": "not run",
+     "waits": "script",
+     "note": "#29, built 2026-12-18 on the branch next (ca9e0de, 512bc1c; after 0.4.0): the graffiti's edges smooth (DB2) and all three hinges yellow (DB1; the live shader's masks now repeat past the UV square, where half the dumpster's surface is), for EDGEweb's script; DB3 is a Look for the owner beside their game picture of 2026-12-17 (is the rust the size it is in the game?)."
+    },
     {
      "name": "Mesh decals in the 3D view",
      "steps": 4,
@@ -5744,6 +5766,11 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "EM15",
+     "what": "New colors in the game (NG1 to NG4 in docs/testing.md; after 0.4.0, on the branch next): say yes to installing the project EDGEmat_NewColorCheck with the game closed (EDGEdeck), then a few minutes in the game while the EDGEmat session spawns a beige dumpster beside a green one through REDnode; your look: is the left one beige (not white), with the same rust and graffiti? It can share the sitting with the hair check (EM13).",
+     "since": "2026-12-18"
+    },
+    {
      "ref": "EM14",
      "what": "Look again at CC1 in the editor yourself (your ask, 2026-12-09; GS2 in REDcode's side-by-side steps, so the same sitting as EM13): the Quadra Turbo-R body (v_sport1_quadra_turbo__ext01_body_01.mesh, look player) in REDcode's 3D view under Fixed light, turned: do the grey panels show a glossy sheen that moves as the view turns, while the gold trims and the black rubber do not? Not a gate: your yes on the pictures counts for CC1",
      "since": "2026-12-09"
@@ -5820,7 +5847,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-18 (after-0.4.0 work on the branch next: #29 fixes and New colors built; three hand tests and EM15 added; M6 in progress), EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
