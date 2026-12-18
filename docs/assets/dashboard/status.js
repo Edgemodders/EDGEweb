@@ -3418,7 +3418,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC42",
-     "what": "Run New strikes and a third-person kick (docs/testing.md, S1-1 to S1-7; game 2.51 with redscript, Codeware and ArchiveXL, no REDnode needed), in the same sitting as RC41 after a restart of the game. F6 turns our strikes on and off, [ starts the kick as a strike, ] plays it with the view pulled back, \\ moves only the view. Look: does V's leg kick in first person, and does the view glide out and in?",
+     "what": "Run New strikes and a third-person kick (docs/testing.md, S1-1 to S1-7; game 2.51 with redscript, Codeware and ArchiveXL, no REDnode needed), in the same sitting as RC41 after a restart of the game. the left arrow turns our strikes on and off, [ starts the kick as a strike, ] plays it with the view pulled back, \\ moves only the view. Look: does V's leg kick in first person, and does the view glide out and in?",
      "since": "2026-12-17"
     }
    ],
