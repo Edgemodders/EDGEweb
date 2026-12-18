@@ -3164,9 +3164,9 @@ window.EDGE_STATUS = {
      "name": "Hands held on another body (P7)",
      "waits": "owner",
      "ref": "RC45",
-     "steps": 3,
+     "steps": 4,
      "status": "not run",
-     "note": "Built 2026-12-18: the game's own arm IK (IKTargetAddEvent) keeps a palm on a point of the other body while a paired animation plays, with both people swaying and both holding; the script measures how close. Decides whether the pair mode's hold points also get a live correction in the game. REDnode's IK spike (RN46's sitting) asks the same of two spawned people. docs/testing.md, Hands held on another body (P7). First run (the owner, 2026-12-18): no answer, as the two stood nose to nose and the script ended before it sent the hold; both fixed, retests P7-R1 to P7-R3"
+     "note": "Built 2026-12-18: the game's own arm IK (IKTargetAddEvent) keeps a palm on a point of the other body while a paired animation plays, with both people swaying and both holding; the script measures how close. Decides whether the pair mode's hold points also get a live correction in the game. REDnode's IK spike (RN46's sitting) asks the same of two spawned people. docs/testing.md, Hands held on another body (P7). First run (the owner, 2026-12-18): no answer, as the two stood nose to nose and the script ended before it sent the hold; both fixed, retests P7-R1 to P7-R3. Second run (P7-R1): no answer again, the script's next-frame call was lost; fixed, with a step added that tries the hold with no animation: P7-R4 to P7-R7"
     },
     {
      "name": "Make for Game (PM2)",
@@ -3502,7 +3502,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC45",
-     "what": "Run Hands held on another body (docs/testing.md, P7-R1 to P7-R3; game 2.51 with Codeware, no REDnode). Start the game, make a new save. End: V's hand on a swaying person's shoulder; Delete: their hand on V's shoulder too; Insert: the handshake with V's hand sent to their palm. Look: do the hands reach and stay? Keep the game running: the numbers are read from it. The first run stopped on two faults of the test (too close, the script ended early), fixed 15:03",
+     "what": "Run Hands held on another body (docs/testing.md, P7-R4 to P7-R7; game 2.51 with Codeware, no REDnode). Start the game, make a new save. = (equals): V's hand to V's own shoulder, no animation; End: V's hand on a swaying person's shoulder; Delete: their hand on V's shoulder too; Insert: the handshake with V's hand sent to their palm. Look: do the hands reach and stay? Keep the game running: the numbers are read from it. The first run stopped on two faults of the test (too close, the script ended early), fixed 15:03; the second run ended early too (a lost next-frame call), fixed 15:10",
      "since": "2026-12-18"
     },
     {
