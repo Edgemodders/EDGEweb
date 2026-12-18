@@ -2330,8 +2330,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "EA",
-      "title": "EDGEanim, an extension of its own (docs/design/edgeanim-extension.md, draft 2 of 2026-12-16, its shape agreed by the owner; the page is the owner's to read before anything is built): an icon, a Desk that starts from a description, Project, Library and Game Animations, over REDcode's animation editor, which stays in REDcode unchanged (the plan of 2026-12-15 moved it out). Stages E1 to E3; starts after REDcode 0.10.19 is released",
-      "status": "planned"
+      "title": "EDGEanim, an extension of its own (docs/design/edgeanim-extension.md, agreed by the owner 2026-12-18): an icon, a Desk and the project's clips over REDcode's animation editor, which stays in REDcode. E1 built 2026-12-18, its test (RC47) not run; then E2 (Library, Game Animations) and E3 (stores, release choice, wiki)",
+      "status": "in progress"
      },
      {
       "id": "SO",
