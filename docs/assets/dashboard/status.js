@@ -9724,7 +9724,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.13, hand tests not run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Solo an emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; its plan not yet agreed). Still to come: a Properties view",
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.13, hand tests not run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Solo an emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
       "status": "built, tests pending"
      },
      {
