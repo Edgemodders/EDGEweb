@@ -246,7 +246,7 @@ A pose is held for a second, with a blend in and out. A motion arrives as a bloc
 
 When it looks right, press **Apply**. REDcode rebuilds the clip from the timeline and the steps, and the clip as made is still kept.
 
-{% include shot.html caption="The Animation Timeline" src="/assets/shots/redcode/animations-timeline.png" alt="A made clip in the animation view with the left hand grabbed: Move, Turn, Fist and Let Go in the view's corner, the arrows on the hand, and under the view the Timeline with the clip as made on track 0, a LeftHand move with a diamond key on track 1 and a hatched blend after it, the playhead and the end marker on the ruler." shows="A made clip with a hand grabbed (Move, Turn, Fist, Let Go in the view's corner; Curl shows on a finger) and the Timeline under it: the clip as made on track 0, the hand's move with keys and its hatched blend on track 1, the playhead and the end marker." %}
+{% include shot.html caption="The Animation Timeline" src="/assets/shots/redcode/animations-timeline.png" alt="A made clip in the animation view with the left hand grabbed: Move, Turn, the Pose list with its Amount slider, Wrist and Let Go in the view's corner, the arrows on the hand, and under the view the Timeline with the clip as made on track 0, a LeftHand move with a diamond key on track 1 and a hatched blend after it, the playhead and the end marker on the ruler." shows="A made clip with a hand grabbed (Move, Turn, the Pose list and Amount, Let Go in the view's corner; Curl shows on a finger) and the Timeline under it: the clip as made on track 0, the hand's move with keys and its hatched blend on track 1, the playhead and the end marker." %}
 
 ## How a clip ends
 
