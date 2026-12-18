@@ -3,7 +3,7 @@ title: Install and set up EDGEhack
 nav_title: Install and set up
 section: EDGEhack
 order: 1
-description: "What EDGEhack needs, what each feature needs, installing it in VS Code or another editor, its three views, a first look at a quickhack, and updating and uninstalling."
+description: "What EDGEhack needs, what each feature needs, installing it in VS Code or another editor, its four views, a first look at a quickhack, and updating and uninstalling."
 reviewed: 2026-12-17
 ---
 
@@ -16,7 +16,7 @@ EDGEhack is an extension for VS Code, not a game mod. You install it in VS Code,
 | [What you need](#what-you-need) | To run EDGEhack |
 | [What each feature needs](#what-each-feature-needs) | Frameworks and REDnode, in one table |
 | [Install EDGEhack](#install-edgehack) | Three ways, by editor |
-| [Where it shows](#where-it-shows) | Its icon and three views |
+| [Where it shows](#where-it-shows) | Its icon and four views |
 | [Try it](#try-it) | Open Overheat. Nothing is changed |
 | [Updating](#updating), [Uninstalling](#uninstalling) | |
 

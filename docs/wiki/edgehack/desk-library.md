@@ -102,7 +102,7 @@ The view shows the Library folders that hold quickhacks, and each quickhack with
 
 ## Refresh from Library
 
-A project keeps its own copy of a Library quickhack. When you later change the Library's one, the project's copy is marked **newer in the Library (v3)** in the Project view, with the Library's version number.
+A project keeps its own copy of a Library quickhack. When you later change the Library's one, the project's copy is marked **newer in the Library (v2)** in the Project view, with the Library's version number.
 
 **Refresh from Library** on that row takes the new version, after asking. Changes you made to the project's copy since you added it are lost. Its mod files are written again.
 
