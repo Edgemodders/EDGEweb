@@ -4,7 +4,7 @@ nav_title: Mod Editor
 section: REDnode
 order: 9.5
 description: "Mod Editor for REDnode, an optional pack for mod makers: a code editor inside the game for REDnode mods, with errors as you type, Save to run, the mod's log beside it, its debuggers a button away, and new mods from templates."
-reviewed: 2026-12-14
+reviewed: 2026-12-17
 ---
 
 # Mod <span class="y">Editor</span>
@@ -117,7 +117,7 @@ Then read [Making mods and apps](making-mods.html) for what a mod can do.
 
 ## Look it up as you write
 
-{% include shot.html caption="API Docs" shows="The API Docs window beside the Mod Editor: a search for a call, the hits on the left, and the entry on the right with its signature, description and example." %}
+{% include shot.html caption="API Docs: a search for world.sp, the hits on the left, and world.spawn's entry on the right." shows="The API Docs window: a search for a call, the hits on the left, and the entry on the right with its signature, description and example." src="/assets/shots/rednode/mod-editor-api-docs.png" alt="The API Docs window with world.sp typed in its search box. Four hits are listed on the left, world.spawn, world.speak, world.spawned and world.speakSetup. On the right is world.spawn's entry: its signature, two paragraphs of description, an example with a Copy button, and a link to the docs site." %}
 
 | | What it does |
 |---|---|
