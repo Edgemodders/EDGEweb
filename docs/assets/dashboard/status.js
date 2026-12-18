@@ -9750,7 +9750,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 11,
+   "ownerSeq": 12,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
@@ -9852,12 +9852,12 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-18, from a modder's question. In VS Code only: steps 1 to 3 can run by script tonight; step 4 is a look. Over the whole game: 372 of 44,804 emitters disagree, each named"
     },
     {
-     "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.2.0)",
+     "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.3.0)",
      "steps": 10,
-     "status": "passed",
-     "ranBy": "owner",
-     "ref": "FX8",
-     "note": "2026-12-17, game 2.51, the owner's runs on 0.1.0 and 0.2.0: neon, lightning and fire draw a shape in the air that stays, and a neon line follows V's right hand, attached to the slot fx_right_hand. Lifting the pen and fire from the hand were not pressed. Next: the fingertip, with an animation of the owner's"
+     "status": "partly run",
+     "waits": "owner",
+     "ref": "FX12",
+     "note": "Shapes and V's hand passed on 2026-12-17 (0.2.0). Lifting the pen failed on 2026-12-18: the line kept drawing, likely because each ribbon's emitter runs without end and BreakLoop only ends the effect's loop. 0.3.0 adds a switch on each effect that turns its particle count to none, and a ribbon that draws 2 s and stops by itself (the way planned for V's animation); not run"
     },
     {
      "name": "The Desk, Project and Library views: clone an effect, take it into a project and the Library (EDGEfx 0.0.5)",
@@ -9970,6 +9970,11 @@ window.EDGE_STATUS = {
     {
      "ref": "FX11",
      "what": "In the game: switch on EDGEfx picture sheets, allow it to swap archives and to use REDnode's tools, press Run the test and keep still about a minute, then tell EDGEfx's session (4 steps, on the Current Tests page)",
+     "since": "2026-12-18"
+    },
+    {
+     "ref": "FX12",
+     "what": "In the game, EDGEfx signs in the air 0.3.0: add the new test archive, then lift the pen on a neon line from V's hand, and try the 2-second line (5 steps, on the Current Tests page)",
      "since": "2026-12-18"
     }
    ],
