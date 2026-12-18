@@ -9698,7 +9698,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 8,
+   "ownerSeq": 10,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
@@ -9724,8 +9724,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change: Check an effect first (does a file's packed copy agree with its modules, from a modder's questions, agreed 2026-12-18); then colour, size, count and timing in plain terms, Try in Game, Solo an emitter, Play on a surface. Its first part is built 2026-12-15 (EDGEfx 0.0.3 to 0.0.5), hand test partly run: the Desk, Project and Library views the EDGE tools share, Clone to the Desk, Add to Project and Add to Library",
-      "status": "in progress"
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.13, hand tests not run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Solo an emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; its plan not yet agreed). Still to come: a Properties view",
+      "status": "built, tests pending"
      },
      {
       "id": "X3",
@@ -9753,12 +9753,44 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "X1 (find, read and play the game's effects) is built in 0.0.2, its hand test not run",
-     "The Desk, Project and Library views are built in 0.0.5, their hand test partly run"
+     "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
+     "Check, the MCP server, Try in Game, Solo, Where V looks and Change... are built in 0.0.13, their hand tests not run"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
+    {
+     "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.13)",
+     "steps": 7,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX9",
+     "note": "Built 2026-12-18. By script: unit tests, the smoke tests (40 and 17 checks), and copies of 487 game effects with every change at once: 2,497 emitters changed, none broken, 44 left as they were with their reasons. Not seen in the game"
+    },
+    {
+     "name": "Try in Game, Solo in the Game and Where V looks (EDGEfx 0.0.13, its app for REDnode 0.2.0)",
+     "steps": 6,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX9",
+     "note": "Built 2026-12-18. By script: Solo and a Desk copy packed into EDGEfx's archive with the real REDbridge, swapped and played against a stand-in game. Not tried in the game"
+    },
+    {
+     "name": "Assistants (MCP): EDGEfx's nine tools with Claude Code (EDGEfx 0.0.13)",
+     "steps": 6,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX10",
+     "note": "Built 2026-12-18 at the owner's word, for a mod team's agents. By script: every tool over stdio with the real REDbridge and game files, 17 of 17. Not tried with Claude Code itself"
+    },
+    {
+     "name": "Check the packed copy (EDGEfx 0.0.13)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "script",
+     "note": "Built 2026-12-18, from a modder's question. In VS Code only: steps 1 to 3 can run by script tonight; step 4 is a look. Over the whole game: 372 of 44,804 emitters disagree, each named"
+    },
     {
      "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.2.0)",
      "steps": 10,
@@ -9864,6 +9896,16 @@ window.EDGE_STATUS = {
      "what": "Run the second round of EDGEfx's signs in the air (0.2.0), all 10 steps, in the game: a neon, electric and burning heart that draw themselves, then a line from V's right hand. Its first button adds edgefx_trail.archive to the game's archive/pc/mod",
      "since": "2026-12-17",
      "done": "2026-12-17"
+    },
+    {
+     "ref": "FX9",
+     "what": "In the game, EDGEfx 0.0.13: update EDGEfx's app for REDnode (it asks), then try Play on a copy of your own, Solo in the Game, Where V looks, and Change... (bigger, more, hue, longer): 13 steps, on the Current Tests page",
+     "since": "2026-12-18"
+    },
+    {
+     "ref": "FX10",
+     "what": "Connect Claude Code to EDGEfx's MCP server (Connect an Assistant) and ask it to find, describe, clone and play an effect: 6 steps, on the Current Tests page",
+     "since": "2026-12-18"
     }
    ],
    "risks": [
