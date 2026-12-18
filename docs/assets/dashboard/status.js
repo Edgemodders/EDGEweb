@@ -9701,7 +9701,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 10,
+   "ownerSeq": 11,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
@@ -9763,6 +9763,14 @@ window.EDGE_STATUS = {
     "gates": []
    },
    "handTests": [
+    {
+     "name": "Picture sheets in the game: which tile each texture animation shows, and a texture and a .particle swapped without a restart (EDGEfx picture sheets 0.1.0)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX11",
+     "note": "The two tests before X3, built 2026-12-18: one button runs it and takes the pictures, which EDGEfx's session reads. By script: both archives read back as written and agree with themselves; the app ran with stand-ins, 63 pictures. Nothing seen in the game"
+    },
     {
      "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.13)",
      "steps": 7,
@@ -9908,6 +9916,11 @@ window.EDGE_STATUS = {
     {
      "ref": "FX10",
      "what": "Connect Claude Code to EDGEfx's MCP server (Connect an Assistant) and ask it to find, describe, clone and play an effect: 6 steps, on the Current Tests page",
+     "since": "2026-12-18"
+    },
+    {
+     "ref": "FX11",
+     "what": "In the game: switch on EDGEfx picture sheets, allow it to swap archives and to use REDnode's tools, press Run the test and keep still about a minute, then tell EDGEfx's session (4 steps, on the Current Tests page)",
      "since": "2026-12-18"
     }
    ],
