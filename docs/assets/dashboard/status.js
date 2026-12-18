@@ -9724,12 +9724,12 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change: colour, size, count and timing in plain terms, Try in Game. Its first part is built 2026-12-15 (EDGEfx 0.0.3 to 0.0.5), hand test partly run: the Desk, Project and Library views the EDGE tools share, Clone to the Desk, Add to Project and Add to Library",
+      "title": "Change: Check an effect first (does a file's packed copy agree with its modules, from a modder's questions, agreed 2026-12-18); then colour, size, count and timing in plain terms, Try in Game, Solo an emitter, Play on a surface. Its first part is built 2026-12-15 (EDGEfx 0.0.3 to 0.0.5), hand test partly run: the Desk, Project and Library views the EDGE tools share, Clone to the Desk, Add to Project and Add to Library",
       "status": "in progress"
      },
      {
       "id": "X3",
-      "title": "Pictures: another sheet picked, or one made from words through EDGEmat",
+      "title": "Pictures: two tests in the game first (a texture swapped without a restart, the tile order of each animation mode); then another sheet picked, or one made from words through EDGEmat",
       "status": "planned"
      },
      {
@@ -9872,7 +9872,7 @@ window.EDGE_STATUS = {
     "A picture sheet from words whose frames read as one motion is not tried",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-17",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-18",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
