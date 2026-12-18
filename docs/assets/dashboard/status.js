@@ -383,24 +383,6 @@ window.EDGE_STATUS = {
    "updated": "2026-12-15"
   },
   {
-   "repo": "EDGEhack",
-   "number": 5,
-   "title": "edgehack-mcp: hack_new, hack_edit and hack_script ask in Claude Code but not in Codex",
-   "labels": [],
-   "created": "2026-12-09",
-   "updated": "2026-12-11"
-  },
-  {
-   "repo": "EDGEhack",
-   "number": 6,
-   "title": "Wiki button on each view and editor tab, as REDcode has",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-11",
-   "updated": "2026-12-15"
-  },
-  {
    "repo": "EDGEkit",
    "number": 1,
    "title": "EDGE extensions: status",
@@ -408,7 +390,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "repo": "EDGEkit",
@@ -446,6 +428,16 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-15",
+   "updated": "2026-12-17"
+  },
+  {
+   "repo": "EDGEmat",
+   "number": 29,
+   "title": "View in 3D: the dumpster's graffiti edges, hinges and rust beside the game (from REDcode)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-17",
    "updated": "2026-12-17"
   },
   {
@@ -646,111 +638,11 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDcode",
-   "number": 40,
-   "title": "A first-person camera layer for V's clips (where V looks), for EDGEmobile's phone clip",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-30",
-   "updated": "2026-12-15"
-  },
-  {
-   "repo": "REDcode",
-   "number": 41,
-   "title": "A prop track on the timeline: equip an item into a slot (such as WeaponRight) and take it away, as the game's WorkspotItem events",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-30",
-   "updated": "2026-12-15"
-  },
-  {
-   "repo": "REDcode",
-   "number": 42,
-   "title": "3D view: glass and glow on a rendered material (opacity, emissive; #31's later rows)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-01",
-   "updated": "2026-12-04"
-  },
-  {
-   "repo": "REDcode",
-   "number": 43,
-   "title": "3D view: a live material shader from EDGEmat (layers drawn per pixel, uniforms updated while editing)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-02",
-   "updated": "2026-12-04"
-  },
-  {
-   "repo": "REDcode",
-   "number": 44,
-   "title": "redcode-mcp: game_start and game_stop should carry the requiresUserInteraction flag",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-03",
-   "updated": "2026-12-03"
-  },
-  {
-   "repo": "REDcode",
-   "number": 45,
-   "title": "Library view: Add to Project and Edit on the Desk on EDGEwave's sound items",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-04",
-   "updated": "2026-12-05"
-  },
-  {
-   "repo": "REDcode",
-   "number": 46,
-   "title": "3D view: car paint's clear coat (clearcoat over a vehicle's layered paint; M5 step 4 after #42)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-08",
-   "updated": "2026-12-09"
-  },
-  {
-   "repo": "REDcode",
-   "number": 47,
-   "title": "Library: the kind 'weathering' as another tool's (OtherToolKinds) with a label",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "repo": "REDcode",
-   "number": 48,
-   "title": "3D view: mesh decals see-through over their surface (alphaMap, decal; M5 step 4 after #46)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-09",
-   "updated": "2026-12-09"
-  },
-  {
-   "repo": "REDcode",
    "number": 49,
    "title": "redcode-mcp: MCP tool annotations, so Codex asks only before changes",
    "labels": [],
    "created": "2026-12-09",
-   "updated": "2026-12-11"
-  },
-  {
-   "repo": "REDcode",
-   "number": 50,
-   "title": "3D view: hair cards drawn from both sides (doubleSided; M5 step 4 after #48)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-11",
-   "updated": "2026-12-12"
+   "updated": "2026-12-17"
   },
   {
    "repo": "REDcode",
@@ -780,7 +672,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-14",
-   "updated": "2026-12-15"
+   "updated": "2026-12-17"
   },
   {
    "repo": "REDcode",
@@ -870,12 +762,22 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-15",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "repo": "REDnode",
    "number": 72,
    "title": "world_spawn with a vehicle's .ent as the template crashes the game (from REDcode)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "repo": "REDnode",
+   "number": 73,
+   "title": "A package takes the mouse when it opens: ui.takeMouse (from EDGEfab's Shadow Box)",
    "labels": [
     "request"
    ],
@@ -1086,7 +988,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.98.1",
    "lastTagDate": "2026-12-15",
    "lastCommit": "2026-12-17",
-   "commitsSinceTag": 7,
+   "commitsSinceTag": 9,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2386,10 +2288,10 @@ window.EDGE_STATUS = {
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
    "stage": "released",
    "version": "0.10.19",
-   "lastTag": "v0.10.18",
-   "lastTagDate": "2026-12-02",
+   "lastTag": "v0.10.19",
+   "lastTagDate": "2026-12-17",
    "lastCommit": "2026-12-17",
-   "commitsSinceTag": 207,
+   "commitsSinceTag": 13,
    "sessions": [
     "REDcode"
    ],
@@ -3984,8 +3886,8 @@ window.EDGE_STATUS = {
    "version": "0.37.0",
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 10,
+   "lastCommit": "2026-12-18",
+   "commitsSinceTag": 12,
    "sessions": [
     "EDGEdeck"
    ],
@@ -4419,8 +4321,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 74,
+   "lastCommit": "2026-12-18",
+   "commitsSinceTag": 76,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -5128,15 +5030,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEwave",
    "code": "EW",
-   "ownerSeq": 11,
+   "ownerSeq": 12,
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
    "version": "0.3.0",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-08",
-   "commitsSinceTag": 63,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 65,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -5415,7 +5317,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-17",
-   "commitsSinceTag": 99,
+   "commitsSinceTag": 104,
    "sessions": [
     "EDGEmat"
    ],
@@ -5902,7 +5804,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
    "lastCommit": "2026-12-17",
-   "commitsSinceTag": 44,
+   "commitsSinceTag": 49,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -6358,10 +6260,10 @@ window.EDGE_STATUS = {
    "role": "Quickhack editor: edits and creates quickhacks as TweakXL and ArchiveXL files",
    "stage": "released",
    "version": "0.1.5",
-   "lastTag": "v0.1.3",
-   "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 21,
+   "lastTag": "v0.1.5",
+   "lastTagDate": "2026-12-17",
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 1,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -6560,8 +6462,8 @@ window.EDGE_STATUS = {
    "version": "1.143.3",
    "lastTag": "v1.143.3",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 10,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 12,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -6763,8 +6665,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-16",
-   "commitsSinceTag": 33,
+   "lastCommit": "2026-12-18",
+   "commitsSinceTag": 34,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -7008,8 +6910,8 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-15",
-   "commitsSinceTag": 1,
+   "lastCommit": "2026-12-17",
+   "commitsSinceTag": 3,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -7116,8 +7018,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 103,
+   "lastCommit": "2026-12-18",
+   "commitsSinceTag": 117,
    "sessions": [
     "EDGEfab"
    ],
@@ -9716,7 +9618,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.6",
+   "version": "0.0.8",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-17",
@@ -10165,8 +10067,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 1579,
+   "lastCommit": "2026-12-18",
+   "commitsSinceTag": 1621,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
