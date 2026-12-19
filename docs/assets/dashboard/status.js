@@ -7229,7 +7229,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "FM",
-      "title": "Looks, weathering, live in the game: a part of a game mesh or a Desk prop given a game material, weathering as a new look, seen on a copy in the running game (added by the owner 2026-11-29; started 2026-12-06 at the owner's go, in five stages FMa to FMe; built: FMa weathering on a part, into a project and the Library through EDGEmat #22; FMb decals on a part; FMc weathering recipes in the Library (2026-12-09); FMd a game prop in EDGEfab (2026-12-10 and 11: Open a Game Prop on the Desk, a layered game part weathered on top of its own layers, Add to Project as a copy of the game's mesh through EDGEmat's keep, #25 built); FMe becomes the Shadow Box (the owner's idea, 2026-12-15): a black room in the running game with time stopped and a lamp on one object from EDGEfab, spun and zoomed in on; built 2026-12-16 as one REDnode package that every EDGE tool can put objects in, SB1, in the game 13 of 14 steps on 2026-12-17, EF14; GM, game materials for a made prop, the owner's use case of 2026-12-18 (Tripo's flat textures replaced part by part with the game's own materials, by hand or by an assistant): GM1 game materials on a Desk prop's parts and GM4's first part, fab_material for an assistant, built 2026-12-18, EF15)",
+      "title": "Looks, weathering, live in the game: a part of a game mesh or a Desk prop given a game material, weathering as a new look, seen on a copy in the running game (added by the owner 2026-11-29; started 2026-12-06 at the owner's go, in five stages FMa to FMe; built: FMa weathering on a part, into a project and the Library through EDGEmat #22; FMb decals on a part; FMc weathering recipes in the Library (2026-12-09); FMd a game prop in EDGEfab (2026-12-10 and 11: Open a Game Prop on the Desk, a layered game part weathered on top of its own layers, Add to Project as a copy of the game's mesh through EDGEmat's keep, #25 built); FMe becomes the Shadow Box (the owner's idea, 2026-12-15): a black room in the running game with time stopped and a lamp on one object from EDGEfab, spun and zoomed in on; built 2026-12-16 as one REDnode package that every EDGE tool can put objects in, SB1, in the game 13 of 14 steps on 2026-12-17, EF14; GM, game materials for a made prop, the owner's use case of 2026-12-18 (Tripo's flat textures replaced part by part with the game's own materials, by hand or by an assistant): GM1 game materials on a Desk prop's parts, GM2 with and without them side by side in the Shadow Box, GM3's first step (the parts as Desk rows; a click in REDcode's 3D view asked as REDcode #57) and GM4's first part, fab_material for an assistant, built 2026-12-18, EF15)",
       "status": "in progress"
      },
      {
@@ -7404,15 +7404,15 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "GM1 and GM4 Game materials on a Desk prop, in VS Code (Use a Game Material... on a part: a game surface in the color closest to its paint, one of the game's materials, back to its own texture; the Desk line; its 3D view)",
-     "steps": 6,
+     "steps": 8,
      "status": "not run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code; no game, no key",
      "waits": "script",
-     "note": "Part A offline by Claude passed 2026-12-18 (partmaterials-check.mjs, 33 checks, with fab_material through the MCP server); an assistant's pass on a scratch copy of the owner's vending machine (body and back to the game's painted cast iron in its closest dark greys, the picture parts kept). Part B, 6 steps in testing.md 'GM1 and GM4: Game materials on a Desk prop'"
+     "note": "Part A offline by Claude passed 2026-12-18 (partmaterials-check.mjs, 36 checks, with fab_material through the MCP server, GM2 and GM3's part rows); an assistant's pass on a scratch copy of the owner's vending machine (body and back to the game's painted cast iron in its closest dark greys, the picture parts kept). Part B, 8 steps in testing.md 'GM1 and GM4: Game materials on a Desk prop'"
     },
     {
-     "name": "GM1 and GM4 Game materials on a Desk prop, in the game (a part's game surface in the Shadow Box, then in a project; an assistant matching the vending machine's parts)",
-     "steps": 3,
+     "name": "GM1 and GM4 Game materials on a Desk prop, in the game (a part's game surface in the Shadow Box, then in a project; an assistant matching the vending machine's parts; with and without them side by side)",
+     "steps": 4,
      "status": "not run",
      "ranBy": "the owner in the game, with Claude for step 3",
      "waits": "owner",
