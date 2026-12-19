@@ -9103,7 +9103,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Lets Claude Code show a modder the EDGE tools in the editor: open views, select items, point at buttons",
    "stage": "early build",
-   "version": "0.0.6",
+   "version": "0.0.7",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-15",
@@ -9120,7 +9120,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "G1",
-      "title": "Skeleton (built 2026-11-26: server on 41822, sign-in, ui_state, ui_open, ui_run; 11 unit tests pass)",
+      "title": "Skeleton (built 2026-11-26: server on 41822, sign-in, ui_state, ui_open, ui_run; from 0.0.7, 2026-12-18, a server in each editor window with its own port and key, no sign-in; 12 unit tests pass)",
       "status": "built, tests pending"
      },
      {
@@ -9143,13 +9143,12 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "A Deploy that completes (G1's last step); the tours' Back and Close, question titles (0.0.4), Delete (0.0.5) and Press it here (0.0.6)",
+     "A Deploy that completes (G1's last step); the tours' Back and Close, question titles (0.0.4), Delete (0.0.5), Press it here (0.0.6) and each window its own (0.0.7)",
      "In EDGEkit: the ... menu opened with the item marked, and the note beside the button (edgekit.pointAt); the Steps panel kept for VS Code",
-     "Calls going to the focused window (still the listening window)",
      "G2 built and tested; it needs the edgeguide key and a reveal command in REDcode, EDGEdeck, EDGEmat and EDGEwave (through their sessions)"
     ],
     "state": "building",
-    "gatesBy": "EDGEkit session (EDGEguide), 2026-12-08",
+    "gatesBy": "EDGEkit session (EDGEguide), 2026-12-18",
     "gates": [
      {
       "what": "A Deploy that completes (G1's last step)",
@@ -9158,13 +9157,14 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The tours' tests: Back and Close, question titles, Delete, Press it here",
+      "what": "The tours' tests: Back and Close, question titles, Delete, Press it here, and each window its own (0.0.7)",
       "refs": [
        "EG5"
       ]
      },
      {
-      "what": "Calls going to the focused window: designed, held for the owner's go or the 0.0.6 test results"
+      "what": "A server in each window, in place of calls going to the focused window (the owner's idea, 2026-12-18; 0.0.7)",
+      "done": "2026-12-18"
      },
      {
       "what": "In EDGEkit: the ... menu opened with the item marked, and the note beside the button (edgekit.pointAt), the Steps panel kept for VS Code; it reaches modders with an EDGEkit release"
@@ -9184,8 +9184,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
-     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. Needs the owner: Claude Code signed in, so no script run (EG4)",
-     "waits": "owner",
+     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask, with a scratch library and game folder and the game closed (EG4)",
+     "waits": "script",
      "ref": "EG4"
     },
     {
@@ -9200,8 +9200,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 2",
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. Needs the owner: Claude Code signed in, so no script run (EG5)",
-     "waits": "owner",
+     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
+     "waits": "script",
      "ref": "EG5"
     },
     {
@@ -9216,8 +9216,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 3",
      "status": "not run",
      "ranBy": "owner",
-     "note": "The 0.0.5 zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)",
-     "waits": "owner",
+     "note": "EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
+     "waits": "script",
      "ref": "EG5"
     },
     {
@@ -9225,13 +9225,28 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 4",
      "status": "not run",
      "ranBy": "owner",
-     "note": "The zip was sent to the owner's laptop on 2026-11-28. Needs the owner: Claude Code signed in, so no script run (EG5)",
-     "waits": "owner",
+     "note": "EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
+     "waits": "script",
+     "ref": "EG5"
+    },
+    {
+     "name": "Each window its own (0.0.7): with two editor windows open, a question shows its tour in the window it was asked in",
+     "steps": "EDGEguide docs/testing.md, test 5",
+     "status": "not run",
+     "ranBy": "script",
+     "note": "Built 2026-12-18. The parts checked by script that day in two windows of a scratch EDGEkit, with a real Claude started by the script; a question typed into the chat panel is left. EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
+     "waits": "script",
      "ref": "EG5"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
+    {
+     "who": "EDGEchat",
+     "what": "Its instructions and /edge:setup to know EDGEguide, and its server entry once EDGEguide is published",
+     "ref": "EDGEchat #10",
+     "since": "2026-12-18"
+    },
     {
      "who": "EDGEkit",
      "what": "A command to outline toolbar buttons (edgekit.pointAt), for G3",
@@ -9253,21 +9268,20 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EG4",
-     "what": "Run EDGEguide's test 1, a Deploy through EDGEguide that completes (steps 1.1 to 1.3, after setup S1 to S4), with the game closed: it deploys to EDGEdeck's game folder. EDGEguide docs/testing.md. Holds G1",
+     "what": "Run EDGEguide's test 1, a Deploy through EDGEguide that completes (steps 1.1 to 1.3, after setup S1 to S3), with the game closed: it deploys to EDGEdeck's game folder. EDGEguide docs/testing.md. Holds G1. EDGEweb tries it by script first, from the night of 2026-12-18",
      "since": "2026-12-05"
     },
     {
      "ref": "EG5",
-     "what": "Run EDGEguide's tour tests 2 to 4 in one sitting: Back and Close (2.3, 2.4), question titles and Delete (3.1 to 3.5), Press it here (4.1 to 4.5, Cancel at Deploy?). EDGEguide docs/testing.md. Holds G3's built tours",
+     "what": "Run EDGEguide 0.0.7's tests 2 to 5 in one sitting: Back and Close (2.3, 2.4), question titles and Delete (3.1 to 3.5), Press it here (4.1 to 4.5, Cancel at Deploy?), each window its own (5.1 to 5.5). EDGEguide docs/testing.md. Holds G3's built tours. EDGEweb tries them by script first, from the night of 2026-12-18",
      "since": "2026-12-05"
     }
    ],
    "risks": [
     "Built from the EDGEkit session (no session of its own)",
-    "The other windows do not pass calls yet: the first window opened answers, focused or not",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-14 (Current Tests page made: EG4 and EG5), EDGEkit session (EDGEguide), 2026-12-08",
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window), EDGEkit session (EDGEguide), 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide"
   },
   {
