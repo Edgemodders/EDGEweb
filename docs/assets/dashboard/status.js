@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -310,6 +310,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-15"
   },
   {
+   "repo": "EDGEchat",
+   "number": 10,
+   "title": "EDGEguide: know it, say when it is not connected, and carry its server once it is published",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
    "repo": "EDGEdeck",
    "number": 20,
    "title": "edgedeck-mcp: read edgedeck.libraryPath from VS Code's settings when --library is not given (for Codex)",
@@ -395,7 +405,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "repo": "EDGEkit",
@@ -433,7 +443,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-15",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "repo": "EDGEmat",
@@ -443,7 +453,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "repo": "EDGEquest",
@@ -505,43 +515,13 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "EDGEwave",
-   "number": 5,
-   "title": "Voice a list of dialogue lines for another tool, and the .wem route (for EDGEquest Q4)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-10-21",
-   "updated": "2026-12-06"
-  },
-  {
-   "repo": "EDGEwave",
-   "number": 10,
-   "title": "REDcode's Pack and Try is now Pack and Play",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-10-27",
-   "updated": "2026-12-05"
-  },
-  {
-   "repo": "EDGEwave",
-   "number": 13,
-   "title": "Speak one line with ElevenLabs' timings, for EDGEfab's Lip Sync tab (speakLine)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-21",
-   "updated": "2026-12-06"
-  },
-  {
-   "repo": "EDGEwave",
    "number": 16,
    "title": "Wiki button on each view and editor tab, as REDcode has",
    "labels": [
     "request"
    ],
    "created": "2026-12-11",
-   "updated": "2026-12-11"
+   "updated": "2026-12-19"
   },
   {
    "repo": "EDGEwave",
@@ -551,7 +531,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-12",
-   "updated": "2026-12-12"
+   "updated": "2026-12-19"
   },
   {
    "repo": "EDGEwave",
@@ -561,7 +541,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-15",
-   "updated": "2026-12-15"
+   "updated": "2026-12-19"
   },
   {
    "repo": "EDGEweb",
@@ -698,6 +678,26 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-17",
    "updated": "2026-12-17"
+  },
+  {
+   "repo": "REDcode",
+   "number": 56,
+   "title": "3D view: hair shading (strand highlight, self-shadow) and a base-color-only view (from EDGEmat, HV4)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "repo": "REDcode",
+   "number": 57,
+   "title": "3D view: actions on a clicked part, for the tool that opened the model (from EDGEfab, GM3)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-19",
+   "updated": "2026-12-19"
   },
   {
    "repo": "REDnode",
@@ -992,8 +992,8 @@ window.EDGE_STATUS = {
    "version": "0.98.1",
    "lastTag": "v0.98.1",
    "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 9,
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 16,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2308,8 +2308,8 @@ window.EDGE_STATUS = {
    "version": "0.10.19",
    "lastTag": "v0.10.19",
    "lastTagDate": "2026-12-17",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 13,
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 59,
    "sessions": [
     "REDcode"
    ],
@@ -5175,11 +5175,11 @@ window.EDGE_STATUS = {
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
-   "version": "0.3.0",
-   "lastTag": "v0.3.0",
-   "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 65,
+   "version": "0.4.0",
+   "lastTag": "v0.4.0",
+   "lastTagDate": "2026-12-19",
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 7,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -5461,10 +5461,10 @@ window.EDGE_STATUS = {
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
    "stage": "released",
    "version": "0.4.0",
-   "lastTag": "v0.3.4",
-   "lastTagDate": "2026-11-22",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 104,
+   "lastTag": "v0.4.0",
+   "lastTagDate": "2026-12-19",
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 14,
    "sessions": [
     "EDGEmat"
    ],
@@ -5894,8 +5894,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EM15",
      "what": "Two in-game looks for the after-0.4.0 work on the branch next, in one sitting (it can share the hair check's, EM13): New colors in the game (NG1 to NG4) and Composed wear in the game (CW1 to CW4) in docs/testing.md. Say yes to installing the projects EDGEmat_NewColorCheck and EDGEmat_ComposeCheck with the game closed (EDGEdeck); then a few minutes in the game while the EDGEmat session spawns a beige dumpster beside a green one and a beige weathered air conditioner beside the game's, through REDnode. Your looks: is the dumpster beige (not white) with the same rust and graffiti? Is the air conditioner beige paint with small rust scratches and dirt patches over about a third, like the picture in the project folder?",
-     "done": "2026-12-18",
-     "since": "2026-12-18"
+     "since": "2026-12-18",
+     "done": "2026-12-18"
     },
     {
      "ref": "EM14",
@@ -5905,8 +5905,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EM13",
      "what": "The hair, the last look for 0.4.0 (HV4): first a few minutes in your game, on a save you can throw away, so EDGEmat can measure a test hair (project EDGEmat_HairCheck, to deploy with the game closed; your yes in EDGEmat's chat first), then its fix, then your look at Takemura's hair. Passed: skin SK4 (2026-12-15), eyes EV4 (2026-12-16), car paint CC3 and decals DC4 (2026-12-17)",
-     "done": "2026-12-18",
-     "since": "2026-12-09"
+     "since": "2026-12-09",
+     "done": "2026-12-18"
     },
     {
      "ref": "EM12",
@@ -5988,8 +5988,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 49,
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 50,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -6647,8 +6647,8 @@ window.EDGE_STATUS = {
    "version": "1.143.3",
    "lastTag": "v1.143.3",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 12,
+   "lastCommit": "2026-12-18",
+   "commitsSinceTag": 16,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -7095,8 +7095,8 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 3,
+   "lastCommit": "2026-12-18",
+   "commitsSinceTag": 4,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -7195,7 +7195,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 14,
+   "ownerSeq": 15,
    "currentTests": "https://claude.ai/artifact/Eh6L3xUiZmSctv3PLjYqq2#edgefab",
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
@@ -7203,8 +7203,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-18",
-   "commitsSinceTag": 117,
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 122,
    "sessions": [
     "EDGEfab"
    ],
@@ -7828,7 +7828,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdirector",
    "code": "DR",
-   "ownerSeq": 20,
+   "ownerSeq": 21,
    "currentTests": "https://claude.ai/artifact/S4zrVCFkjpH7AsjpWSuZJY#edgedirector",
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
@@ -7836,7 +7836,7 @@ window.EDGE_STATUS = {
    "version": "0.0.59",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-16",
+   "lastCommit": "2026-12-19",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -8360,7 +8360,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-17",
+   "lastCommit": "2026-12-19",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -8628,7 +8628,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-14",
+   "lastCommit": "2026-12-18",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -9128,7 +9128,7 @@ window.EDGE_STATUS = {
    "version": "0.0.7",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-15",
+   "lastCommit": "2026-12-19",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -9555,7 +9555,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-17",
+   "lastCommit": "2026-12-18",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode session (Claude), 2026-12-14 (the second jack-in spike built and in the dev PC's game, ES5), REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
@@ -9822,10 +9822,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.8",
+   "version": "0.0.13",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-17",
+   "lastCommit": "2026-12-18",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -10331,8 +10331,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-18",
-   "commitsSinceTag": 1621,
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 1690,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
