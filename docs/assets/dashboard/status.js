@@ -9940,7 +9940,7 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "The MCP server, and where a group goes and the Desk's folders of 0.0.21, have not passed their hand tests. Whether the game plays replaced effects is not seen yet"
+     "The MCP server has not passed its hand test. Whether the game plays replaced effects is not seen yet"
     ],
     "state": "no release planned",
     "gates": []
@@ -9949,10 +9949,10 @@ window.EDGE_STATUS = {
     {
      "name": "Where a recoloured group goes, and folders on the Desk (EDGEfx 0.0.21)",
      "steps": 5,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX18",
-     "note": "From the owner's run: the group went into the project without asking. By script: npm run smoke, 70 of 70"
+     "note": "All worked, 2026-12-19. From the owner's run: the group went into the project without asking. By script: npm run smoke, 70 of 70"
     },
     {
      "name": "In place of the game's own, a group in one colour, and tabs that come back after a reload (EDGEfx 0.0.20)",
@@ -9995,12 +9995,12 @@ window.EDGE_STATUS = {
      "note": "The owner on 0.0.15: 'The buttons look good'. At their word since: flat, one flash of 0.1 s on the click, and no working state, since notifications show progress (0.0.17): 'the click feels right', 2026-12-19. Asked for by the owner on 2026-12-19, as the pattern for the other EDGE tools once they agree it (media/buttons.css). By script: npm run smoke reads the colours when pointed at and held, and sees five quick presses send one request"
     },
     {
-     "name": "Picture sheets in the game: which tile each texture animation shows, and a texture and a .particle swapped without a restart (EDGEfx picture sheets 0.1.0)",
+     "name": "Picture sheets in the game: which tile each texture animation shows, and a texture and a .particle swapped without a restart (EDGEfx picture sheets 0.2.0)",
      "steps": 4,
      "status": "not run",
      "waits": "owner",
      "ref": "FX11",
-     "note": "The two tests before X3, built 2026-12-18: one button runs it and takes the pictures, which EDGEfx's session reads. By script: both archives read back as written and agree with themselves; the app ran with stand-ins, 63 pictures. Nothing seen in the game"
+     "note": "Run by the owner on 2026-12-19 with 0.1.0: nothing was drawn, the test's own fault: it started its particle in a way the game's effects do not. 0.2.0 starts it two other ways, side by side, with two checks first; not run. The two tests before X3, built 2026-12-18: one button runs it and takes the pictures, which EDGEfx's session reads. By script: both archives read back as written and agree with themselves; the app ran with stand-ins, 63 pictures. Nothing seen in the game"
     },
     {
      "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.17)",
@@ -10193,7 +10193,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX18",
      "what": "EDGEfx 0.0.21, in VS Code: recolour a group into a folder on the Desk, then put the folder in a project (5 steps, on the Current Tests page)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-19"
     }
    ],
    "risks": [
