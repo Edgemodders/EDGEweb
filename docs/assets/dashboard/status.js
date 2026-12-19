@@ -9917,10 +9917,10 @@ window.EDGE_STATUS = {
     {
      "name": "One part alone, in pictures: the fire whole, with one emitter and with none, never swapped and swapped (EDGEfx one part alone 0.1.0)",
      "steps": 3,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX13",
-     "note": "Built 2026-12-19, since two runs by eye said different things. One button, about 40 s; EDGEfx's session reads the pictures. By script: every file read back as asked, and the app ran with stand-ins, 29 pictures"
+     "note": "2026-12-19, 28 pictures: with every part silenced no flame is left, so one part alone works; the part tried looks much like the whole fire. Whether a swap shows the new version is likely, not certain: FX9 tells. Built 2026-12-19, since two runs by eye said different things. One button, about 40 s; EDGEfx's session reads the pictures. By script: every file read back as asked, and the app ran with stand-ins, 29 pictures"
     },
     {
      "name": "The page's buttons: lit when pointed at, a quick flash on the click, and on while it plays (EDGEfx 0.0.17)",
@@ -10099,7 +10099,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX13",
      "what": "In the game: switch on EDGEfx one part alone, allow it to swap archives and to use REDnode's tools, press Run the test and keep still about 40 seconds, then tell EDGEfx's session (3 steps, on the Current Tests page)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX14",
