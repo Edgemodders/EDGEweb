@@ -9853,11 +9853,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 12,
+   "ownerSeq": 14,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.14",
+   "version": "0.0.15",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9879,7 +9879,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.14, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.15, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
       "status": "built, tests pending"
      },
      {
@@ -9908,12 +9908,28 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "Check, the MCP server, Try in Game, Play Only This, Where V looks and Change... are built in 0.0.14; Play Only This and Where V looks work in the game, the rest of their hand tests not run"
+     "Check, the MCP server, Try in Game, Play Only This, Where V looks and Change... are built in 0.0.15, their hand tests not passed"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
+    {
+     "name": "One part alone, in pictures: the fire whole, with one emitter and with none, never swapped and swapped (EDGEfx one part alone 0.1.0)",
+     "steps": 3,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX13",
+     "note": "Built 2026-12-19, since two runs by eye said different things. One button, about 40 s; EDGEfx's session reads the pictures. By script: every file read back as asked, and the app ran with stand-ins, 29 pictures"
+    },
+    {
+     "name": "The page's buttons: lit when pointed at, pressed, working, done, and on while it plays (EDGEfx 0.0.15)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX14",
+     "note": "Asked for by the owner on 2026-12-19, as the pattern for the other EDGE tools once they agree it (media/buttons.css). By script: npm run smoke reads the colours when pointed at and held, and sees five quick presses send one request"
+    },
     {
      "name": "Picture sheets in the game: which tile each texture animation shows, and a texture and a .particle swapped without a restart (EDGEfx picture sheets 0.1.0)",
      "steps": 4,
@@ -9931,12 +9947,12 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-18. By script: unit tests, the smoke tests (40 and 17 checks), and copies of 487 game effects with every change at once: 2,497 emitters changed, none broken, 44 left as they were with their reasons. The owner said its sitting works (2026-12-19), but the game's log has no play of its copy: open until confirmed"
     },
     {
-     "name": "Try in Game, Play Only This and Where V looks (EDGEfx 0.0.14, its app for REDnode 0.2.0)",
+     "name": "Try in Game, Play Only This and Where V looks (EDGEfx 0.0.15, its app for REDnode 0.2.1)",
      "steps": 7,
-     "status": "partly run",
+     "status": "failed",
      "waits": "owner",
      "ref": "FX9",
-     "note": "The owner's run on 0.0.13, 2026-12-19: Where V looks and one emitter alone work. A copy from the Desk, played after one emitter alone, showed only that emitter. The copy and what was sent were whole, and why the game did that is not known; 0.0.14 plays every try under one game path, the kind of swap that passed on 2026-12-15. Not run. Also new: Stop in the status bar and on each row"
+     "note": "The owner's runs, 2026-12-19. Where V looks played on the ground in place of the wall (0.0.13). A copy played after one part alone showed only that part (0.0.13), and one part alone looked like the whole fire (0.0.14), though both files sent were right. No cause is known yet. 0.0.15 aims along the game's crosshair line and says what it met, and sends one effect at a time; not run"
     },
     {
      "name": "Assistants (MCP): EDGEfx's nine tools with Claude Code (EDGEfx 0.0.14)",
@@ -10062,7 +10078,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX9",
-     "what": "In the game, EDGEfx 0.0.14: play one emitter alone and then the whole copy from the Desk, stop it from the status bar, and Change... (bigger, more, hue, longer): on the Current Tests page. Where V looks is done",
+     "what": "In the game, EDGEfx 0.0.15: Where V looks again, then a copy from the Desk, stopped from the status bar, and Change... (bigger, more, hue, longer): on the Current Tests page",
      "since": "2026-12-18"
     },
     {
@@ -10079,6 +10095,16 @@ window.EDGE_STATUS = {
      "ref": "FX12",
      "what": "In the game, EDGEfx signs in the air 0.3.0: add the new test archive, then lift the pen on a neon line from V's hand, and try the 2-second line (5 steps, on the Current Tests page)",
      "since": "2026-12-18"
+    },
+    {
+     "ref": "FX13",
+     "what": "In the game: switch on EDGEfx one part alone, allow it to swap archives and to use REDnode's tools, press Run the test and keep still about 40 seconds, then tell EDGEfx's session (3 steps, on the Current Tests page)",
+     "since": "2026-12-19"
+    },
+    {
+     "ref": "FX14",
+     "what": "Say whether the new button pattern on EDGEfx's effect page is right (4 steps, on the Current Tests page). The other EDGE tools are asked to take it after that",
+     "since": "2026-12-19"
     }
    ],
    "risks": [
