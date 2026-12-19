@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 20,
+   "ownerSeq": 21,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.25",
+   "version": "0.0.26",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9916,7 +9916,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X3",
-      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built and passed in the game on 2026-12-19 (0.0.25); next, step 2, a sheet from words: a trial on 2026-12-19 made sheets of 64 frames that are as steady as the game's own by measure, not seen in the game",
+      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built and passed in the game on 2026-12-19 (0.0.25); next, step 2, a sheet from words: its trial passed in the game on 2026-12-19, and From Words... and the Create view are built in 0.0.26, the hand test not run",
       "status": "in progress"
      },
      {
@@ -9946,12 +9946,20 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "A sheet from words, the trial: smoke and a burst of magic made from words, beside the game's own smoke",
-     "steps": 4,
+     "name": "Create a new effect from a description or a template, and From Words for an emitter's picture (EDGEfx 0.0.26)",
+     "steps": 7,
      "status": "not run",
      "waits": "owner",
+     "ref": "FX21",
+     "note": "Built 2026-12-19 at the owner's word, after EDGEanim's Create. Two of its steps cost about $0.11 each on the owner's own key. By script: npm run smoke, all passed, with a stand-in for the image service; the four plain effects read back the same. Not seen in the game: the loop, many at once and rising"
+    },
+    {
+     "name": "A sheet from words, the trial: smoke and a burst of magic made from words, beside the game's own smoke",
+     "steps": 4,
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX20",
-     "note": "Made 2026-12-19, agreed by the owner with at most US$2; US$0.77 spent. One picture of 64 frames is the way: by measure as steady as the game's own smoke. Five effects are on the owner's Desk to judge in the game"
+     "note": "All worked, the owner, 2026-12-19. Made 2026-12-19, agreed by the owner with at most US$2; US$0.77 spent. One picture of 64 frames is the way: by measure as steady as the game's own smoke. Five effects are on the owner's Desk to judge in the game"
     },
     {
      "name": "Another picture: a sheet of the game's, and an image of one's own, on an emitter (EDGEfx 0.0.25)",
@@ -10106,7 +10114,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's look at the sheets made from words (FX20)",
+    "The owner's run of Create and From Words (FX21)",
     "The owner's run of the MCP server with Claude Code (FX10)",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
@@ -10225,13 +10233,19 @@ window.EDGE_STATUS = {
     {
      "ref": "FX20",
      "what": "In the game: compare smoke and a burst of magic made from words with the game's own smoke, from the Desk folder From words (4 steps, on the Current Tests page)",
+     "since": "2026-12-19",
+     "done": "2026-12-19"
+    },
+    {
+     "ref": "FX21",
+     "what": "EDGEfx 0.0.26: make an effect from a description, start two without one, and have a fire's picture drawn from words, then see them in the game (7 steps, on the Current Tests page; about $0.22 at OpenAI)",
      "since": "2026-12-19"
     }
    ],
    "risks": [
     "The game plays an emitter's packed copy: EDGEfx can write the modules' values, checked by bytes; size, hue and how many have been played changed in the game, other changes not",
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
-    "A picture sheet from words reads as one motion on the PC; it is not seen in the game",
+    "Create makes effects in ways not seen in the game yet: its loop, many at once and rising",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
    "checkedBy": "EDGEfx session (Claude), 2026-12-19",
