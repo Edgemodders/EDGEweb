@@ -9889,7 +9889,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.24",
+   "version": "0.0.25",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9946,12 +9946,12 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "Another picture: a sheet of the game's, and an image of one's own, on an emitter (EDGEfx 0.0.24)",
+     "name": "Another picture: a sheet of the game's, and an image of one's own, on an emitter (EDGEfx 0.0.25)",
      "steps": 6,
-     "status": "not run",
+     "status": "partly run",
      "waits": "owner",
      "ref": "FX19",
-     "note": "X3's first step, agreed by the owner on 2026-12-19. By script: 894 of 901 of the game's emitters took another sheet, none broken; npm run smoke picks from the gallery and from disk, saves and plays. Nothing seen in the game"
+     "note": "X3's first step, agreed by the owner on 2026-12-19. By script: 894 of 901 of the game's emitters took another sheet, none broken; npm run smoke picks from the gallery and from disk, saves and plays. The owner is at step 5 on 2026-12-19: the effect's page could not show an image of one's own, fixed in 0.0.25, and the step named an emitter that cannot show one, changed"
     },
     {
      "name": "Where a recoloured group goes, and folders on the Desk (EDGEfx 0.0.21)",
