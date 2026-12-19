@@ -6708,8 +6708,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "R1",
-      "title": "Remote control: the agent with its tray icon, the tunnel and pairing",
-      "status": "planned"
+      "title": "Remote control: the agent with its tray icon, the gatekeeper and pairing, built and tested by script on the dev PC with a stand-in for the tunnel (2026-12-19), reviewed for security and fixed. Left: a real tunnel and the connecting page (the owner's OK), EDGEkit's installer, the owner's hand test",
+      "status": "in progress"
      }
     ]
    },
@@ -6850,7 +6850,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-19 (EK5 decided, R0 built), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
