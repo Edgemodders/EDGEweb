@@ -9889,7 +9889,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.22",
+   "version": "0.0.23",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9939,7 +9939,6 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
      "The MCP server has not passed its hand test. Whether the game plays replaced effects is not seen yet"
     ],
     "state": "no release planned",
@@ -10044,10 +10043,10 @@ window.EDGE_STATUS = {
     {
      "name": "The Desk, Project and Library views: clone an effect, take it into a project and the Library (EDGEfx 0.0.5)",
      "steps": 13,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX7",
-     "note": "Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Steps 10 to 12 (Add to Library) ran by script on 2026-12-16 on 0.0.5, as expected. Left for the owner: removing to the Recycle Bin, steps 8 and 13, since it is their own. Step 1's look is a yes from the owner, 2026-12-16. Also all 4,382 game effects cloned and read back with the same values"
+     "note": "The last steps, the removing to the Recycle Bin, passed by the owner on 2026-12-19 (0.0.22). Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Steps 10 to 12 (Add to Library) ran by script on 2026-12-16 on 0.0.5, as expected. Left for the owner: removing to the Recycle Bin, steps 8 and 13, since it is their own. Step 1's look is a yes from the owner, 2026-12-16. Also all 4,382 game effects cloned and read back with the same values"
     },
     {
      "name": "X1: find, read and play (EDGEfx 0.0.13, with its REDnode app 0.2.0)",
@@ -10091,7 +10090,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of the shared views' last steps (FX7)"
+    "The owner's looks at lifting the pen (FX12) and at the MCP server with Claude Code (FX10)"
    ],
    "ownerActions": [
     {
@@ -10132,7 +10131,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX7",
      "what": "Finish EDGEfx's test of the Desk, Project and Library views, in VS Code: add a test effect to the Library, take it into a project from there, then remove it everywhere, to the Recycle Bin (steps 8 and 13). The rest is done",
-     "since": "2026-12-15"
+     "since": "2026-12-15",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX8",
