@@ -5436,12 +5436,12 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmat",
    "code": "EM",
-   "ownerSeq": 15,
+   "ownerSeq": 16,
    "currentTests": "https://claude.ai/artifact/2BK6w824fva8D1Hf4NKwVY#edgemat",
    "group": "Specialist toolkits",
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
    "stage": "released",
-   "version": "0.3.4",
+   "version": "0.4.0",
    "lastTag": "v0.3.4",
    "lastTagDate": "2026-11-22",
    "lastCommit": "2026-12-17",
@@ -5517,51 +5517,32 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "needs": [
-     "The owner's go (the Nexus account fixed 2026-12-10)",
-     "Hair in the 3D view passed: HV1 to HV3 ran by script; HV4 failed 2026-12-15 (the owner); the main hair fixed, the temples' grey not yet: the hair check measured in the game, its fix, then HV4 again (EM13)",
+     "Its hand tests: New Color in the setup editor, Compose a Material on the Desk and The dumpster beside the game again (EDGEweb's script; DB3 the owner's look)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "Hair in the 3D view (M5 step 4, built 2026-12-10): HV1 to HV3 as expected by EDGEweb's script (2026-12-10); HV4 failed on the owner's look 2026-12-15 (grey in place of near black), the main hair fixed in a7c9ee2; left: the hair check in the game (built 2026-12-16), its fix, then HV4 again",
-      "refs": [
-       "EM13"
-      ]
+      "what": "New Color in the setup editor (NC1 to NC7, EDGEweb's script)",
+      "refs": []
      },
      {
-      "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
-      "refs": [
-       "ER2"
-      ],
-      "done": "2026-12-10"
+      "what": "Compose a Material on the Desk (CM1 to CM6, EDGEweb's script)",
+      "refs": []
      },
      {
-      "what": "The owner's hold (2026-12-10, in EDGEmat's chat): no EDGEmat release until RED4ext, redscript and Codeware support game 2.51; lifted by the owner in EDGEmat's chat, 2026-12-15",
+      "what": "The dumpster beside the game again (#29: DB1 and DB2 by script, DB3 the owner's look)",
+      "refs": []
+     },
+     {
+      "what": "The owner's go in EDGEmat's chat",
       "refs": [],
-      "done": "2026-12-15"
-     },
-     {
-      "what": "The owner's go in EDGEmat's chat, after EM13's looks pass (at the go the EDGEmat session draws the README's status line and badge for 0.4.0, then starts the run)",
-      "refs": [
-       "EM10"
-      ],
       "go": true
-     },
-     {
-      "what": "After the release: the owner installs 0.4.0 from the Marketplace in a normal VS Code and runs Connect an assistant (each release's tests; the EDGEmat session installs the release's VSIX from the CLI first)",
-      "refs": [],
-      "after": true
-     },
-     {
-      "what": "After the release: every EDGEweb page about EDGEmat brought up to 0.4.0 (the wiki section, shared rows, the index card, the platform section), by the EDGEmat session",
-      "refs": [],
-      "after": true
      }
     ],
-    "gatesBy": "EDGEmat session, 2026-12-10 (the Nexus gate met; the owner's 2.51 hold holds for EDGEmat, said in its chat), EDGEmat session, 2026-12-08 (from docs/testing.md and docs/progress.md: every test for 0.4.0 has passed but step 5's look, EM11; Wardrobe Designer 0.1.0 is its own release, and EM12's calibration pictures do not hold 0.4.0)"
+    "gatesBy": "EDGEmat session, 2026-12-18 (0.4.0 released; the next release gathers New colors, Compose a material, #29's fixes and Linux's first stage, merged from the branch next; version unverified)"
    },
    "handTests": [
     {
@@ -5650,11 +5631,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Hair in the 3D view",
-     "waits": "other",
      "steps": 4,
-     "status": "partly run",
-     "ranBy": "EDGEweb session, by script, 2026-12-10 night",
-     "note": "Added 2026-12-10 (5642c8f; VSIX dist/edgemat-main-5642c8f.vsix), M5 step 4, hair: strands colored from their hair profile and see-through, the cap a mesh decal. HV1 to HV3 in the editor for EDGEweb's script (Takemura's hair, hh_085_ma__takemura.mesh, with REDcode main 4ffac3e or later); HV4 the owner's look beside the game, later. The hair view check (4 steps) passed. EDGEweb's script on 5642c8f: HV1 to HV3 as expected (strands with gaps, the cap a decal, no flicker; the strands lighter than expected); the scalp covered the hair from the front and below, fixed on REDcode's side (#50, its main 37e5956); HV2 again on it as expected (2026-12-11: hair all round, harder strand edges from the 0.5 cut). Left: HV4 (EM13). HV4 failed on the owner's look, 2026-12-15: grey where the game shows near black; fixed in a7c9ee2 (a hair profile's short sample count, measured in the game). EDGEweb's rerun that night: HV1 to HV3 as expected, but the temples' grey runs too far back beside the owner's picture. Left: the hair check in the game (test hair in plain bands, project EDGEmat_HairCheck, built 2026-12-16), its fix, then HV4 again (EM13). 2026-12-18: the hair check (sets 1 and 2) ran in the owner's game and settled the rule: the root-to-tip gradient alone, over the whole lookup (the ID gradient does not tint hair, the sample count does not shorten it). Built on main ea0133b (hairGradientEnd removed, bakeHair without the ID multiply; the hair view check passes). HV4 is ready again: the owner's look at Takemura's hair beside the game, on dist/edgemat-main-ea0133b.vsix. Later 2026-12-18, HV4 with the owner beside the game: still not as in the game, and the gap is REDcode's hair shading (glossy, brightness following the Light control, no strand highlight or self-shadow); the owner's tuning with EDGEmat's Tune Hair Colors panel matched at one Light setting only. Asked as REDcode #56 (hair shading and a base-color-only view); HV4 waits on it unless the owner decides otherwise."
+     "status": "passed",
+     "ranBy": "EDGEweb session, by script, 2026-12-10 night; HV4 the owner, 2026-12-18",
+     "note": "Added 2026-12-10 (5642c8f; VSIX dist/edgemat-main-5642c8f.vsix), M5 step 4, hair: strands colored from their hair profile and see-through, the cap a mesh decal. HV1 to HV3 in the editor for EDGEweb's script (Takemura's hair, hh_085_ma__takemura.mesh, with REDcode main 4ffac3e or later); HV4 the owner's look beside the game, later. The hair view check (4 steps) passed. EDGEweb's script on 5642c8f: HV1 to HV3 as expected (strands with gaps, the cap a decal, no flicker; the strands lighter than expected); the scalp covered the hair from the front and below, fixed on REDcode's side (#50, its main 37e5956); HV2 again on it as expected (2026-12-11: hair all round, harder strand edges from the 0.5 cut). Left: HV4 (EM13). HV4 failed on the owner's look, 2026-12-15: grey where the game shows near black; fixed in a7c9ee2 (a hair profile's short sample count, measured in the game). EDGEweb's rerun that night: HV1 to HV3 as expected, but the temples' grey runs too far back beside the owner's picture. Left: the hair check in the game (test hair in plain bands, project EDGEmat_HairCheck, built 2026-12-16), its fix, then HV4 again (EM13). 2026-12-18: the hair check (sets 1 and 2) ran in the owner's game and settled the rule: the root-to-tip gradient alone, over the whole lookup (the ID gradient does not tint hair, the sample count does not shorten it). Built on main ea0133b (hairGradientEnd removed, bakeHair without the ID multiply; the hair view check passes). HV4 is ready again: the owner's look at Takemura's hair beside the game, on dist/edgemat-main-ea0133b.vsix. Later 2026-12-18, HV4 with the owner beside the game: still not as in the game, and the gap is REDcode's hair shading (glossy, brightness following the Light control, no strand highlight or self-shadow); the owner's tuning with EDGEmat's Tune Hair Colors panel matched at one Light setting only. Asked as REDcode #56 (hair shading and a base-color-only view); HV4 waits on it unless the owner decides otherwise. Passed 2026-12-18 at the owner's word, with REDcode's hair shading gap noted (REDcode #56, ongoing): \"we can do the release and simply push the hair shader as ongoing work\"."
     },
     {
      "name": "Calibration pictures",
@@ -5888,6 +5868,11 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "EM16",
+     "what": "Install EDGEmat 0.4.0 from the Marketplace in a normal VS Code (not the development window) and run Connect an assistant: each release's install test",
+     "since": "2026-12-18"
+    },
+    {
      "ref": "EM15",
      "what": "Two in-game looks for the after-0.4.0 work on the branch next, in one sitting (it can share the hair check's, EM13): New colors in the game (NG1 to NG4) and Composed wear in the game (CW1 to CW4) in docs/testing.md. Say yes to installing the projects EDGEmat_NewColorCheck and EDGEmat_ComposeCheck with the game closed (EDGEdeck); then a few minutes in the game while the EDGEmat session spawns a beige dumpster beside a green one and a beige weathered air conditioner beside the game's, through REDnode. Your looks: is the dumpster beige (not white) with the same rust and graffiti? Is the air conditioner beige paint with small rust scratches and dirt patches over about a third, like the picture in the project folder?",
      "done": "2026-12-18",
@@ -5901,6 +5886,7 @@ window.EDGE_STATUS = {
     {
      "ref": "EM13",
      "what": "The hair, the last look for 0.4.0 (HV4): first a few minutes in your game, on a save you can throw away, so EDGEmat can measure a test hair (project EDGEmat_HairCheck, to deploy with the game closed; your yes in EDGEmat's chat first), then its fix, then your look at Takemura's hair. Passed: skin SK4 (2026-12-15), eyes EV4 (2026-12-16), car paint CC3 and decals DC4 (2026-12-17)",
+     "done": "2026-12-18",
      "since": "2026-12-09"
     },
     {
@@ -5970,7 +5956,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-18 (HV4 beside the game: the gap is REDcode's hair shading, REDcode #56; HV4 waits on it), EDGEmat session, 2026-12-18 (the hair rule settled in the game, fixed on main ea0133b; HV4 ready), EDGEmat session, 2026-12-18 (in the game with the owner: New colors and Composed wear passed, EM15 done; the hair check ran, its rule not settled, a second check next), EDGEmat session, 2026-12-18 (Linux first stage built on next, #27; test EDGEmat on Linux), EDGEmat session, 2026-12-18 (Compose a material built on next: two hand tests; EM15 covers both in-game looks), EDGEmat session, 2026-12-18 (after-0.4.0 work on the branch next: #29 fixes and New colors built; three hand tests and EM15 added; M6 in progress), EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-18 (0.4.0 released at the owner's go, run 50414695200; HV4 passed with the hair shading gap noted, REDcode #56; next merged into main; EM16 the install test), EDGEmat session, 2026-12-18 (HV4 beside the game: the gap is REDcode's hair shading, REDcode #56; HV4 waits on it), EDGEmat session, 2026-12-18 (the hair rule settled in the game, fixed on main ea0133b; HV4 ready), EDGEmat session, 2026-12-18 (in the game with the owner: New colors and Composed wear passed, EM15 done; the hair check ran, its rule not settled, a second check next), EDGEmat session, 2026-12-18 (Linux first stage built on next, #27; test EDGEmat on Linux), EDGEmat session, 2026-12-18 (Compose a material built on next: two hand tests; EM15 covers both in-game looks), EDGEmat session, 2026-12-18 (after-0.4.0 work on the branch next: #29 fixes and New colors built; three hand tests and EM15 added; M6 in progress), EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
