@@ -9250,11 +9250,9 @@ window.EDGE_STATUS = {
     {
      "name": "Tours (0.0.2): a plain how-to question shows a short tour in the Steps panel; Next, Back and Close work",
      "steps": "EDGEguide docs/testing.md, test 2",
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
-     "waits": "owner",
-     "ref": "EG5"
+     "status": "passed",
+     "ranBy": "session",
+     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. 2026-12-18, 0.0.7, by the EDGEkit session's script in a scratch EDGEkit: Next, Back and Close work; a real Claude's answer was one or two short lines"
     },
     {
      "name": "Past tours (0.0.3): the finished panel lists past tours, numbered, and Replay shows one again",
@@ -9266,27 +9264,25 @@ window.EDGE_STATUS = {
     {
      "name": "Question titles and Delete (0.0.4, 0.0.5): each past tour is named by the question asked, and Delete takes it off the list",
      "steps": "EDGEguide docs/testing.md, test 3",
-     "status": "not run",
-     "ranBy": "owner",
-     "note": "The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
-     "waits": "owner",
-     "ref": "EG5"
+     "status": "passed",
+     "ranBy": "session",
+     "note": "2026-12-18, 0.0.7, by the EDGEkit session's script: a real Claude named both tours by the question word for word; Delete, a reload and Replay work"
     },
     {
      "name": "Press it here (0.0.6): a step about a ... menu item shows its button in the panel; pressing Deploy there asks OK first, Save as new loadout... opens its name box",
      "steps": "EDGEguide docs/testing.md, test 4",
-     "status": "not run",
-     "ranBy": "owner",
-     "note": "The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
+     "status": "partly run",
+     "ranBy": "session",
+     "note": "2026-12-18, 0.0.7, by the EDGEkit session's script: the name box opens with no question, Deploy asks first and Cancel runs nothing. Left: Claude naming the button in its own step (4.1, 4.4), in a chat (EG5)",
      "waits": "owner",
      "ref": "EG5"
     },
     {
      "name": "Each window its own (0.0.7): with two editor windows open, a question shows its tour in the window it was asked in",
      "steps": "EDGEguide docs/testing.md, test 5",
-     "status": "not run",
-     "ranBy": "script",
-     "note": "Built 2026-12-18. The parts checked by script that day in two windows of a scratch EDGEkit, with a real Claude started by the script; a question typed into the chat panel is left. The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
+     "status": "partly run",
+     "ranBy": "session",
+     "note": "Built 2026-12-18. The parts checked by script that day in two windows of a scratch EDGEkit, with a real Claude started by the script; a question typed into the chat panel is left. The windows' half of 5.1 to 5.5 passed by script that day. Left: the same typed into a chat (EG5)",
      "waits": "owner",
      "ref": "EG5"
     }
@@ -9325,7 +9321,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EG5",
-     "what": "Run EDGEguide 0.0.7's tests 2 to 5 in one sitting: Back and Close (2.3, 2.4), question titles and Delete (3.1 to 3.5), Press it here (4.1 to 4.5, Cancel at Deploy?), each window its own (5.1 to 5.5). EDGEguide docs/testing.md. Holds G3's built tours. Or say yes to EDGEweb running them with your signed-in Claude Code",
+     "what": "Ask EDGEguide 0.0.7 five questions in the chat panel, with two windows open (4.1, 4.4, 5.1, 5.2, 5.4, 5.5). Everything else in tests 2 to 5 passed by script on 2026-12-18. EDGEguide docs/testing.md. Holds G3's built tours. Or say yes to EDGEweb running them with your signed-in Claude Code",
      "since": "2026-12-05"
     }
    ],
@@ -9333,7 +9329,7 @@ window.EDGE_STATUS = {
     "Built from the EDGEkit session (no session of its own)",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window), EDGEkit session (EDGEguide), 2026-12-14",
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide"
   },
   {
