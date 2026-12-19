@@ -4,7 +4,7 @@ nav_title: "Native UI: ink markup"
 section: REDnode
 order: 7.5
 description: "A newcomer's guide to ink markup: HUD panels the game draws as its own UI, written as HTML-style .ink.html files and filled with data from a REDnode Node mod. A first panel, every tag and attribute, slots, lists, live game values and loading from script."
-reviewed: 2026-11-13
+reviewed: 2026-12-18
 ---
 
 # Native UI with <span class="y">ink markup</span>
@@ -86,7 +86,7 @@ In the markup, `anchor="left" x="80" y="-60"` puts the panel at the left edge, 8
 
 If nothing shows, open the Mod Manager (F10, then the launcher): a **NEEDS** badge on **Hello panel** means Codeware is missing or too old, and **CRASHED** means a mistake in a file, with its line in the Mod log.
 
-{% include shot.html caption="A first ink panel" shows="The game's HUD with a small panel at the left: HELLO, NIGHT CITY in the game's red label style, and Level 2 under it in grey." %}
+{% include shot.html caption="A first ink panel" src="/assets/shots/rednode/ink-markup-a-first-ink-panel.jpg" alt="The game's HUD on a rooftop plaza at dusk. At the left edge, a little above the middle, a small panel reads HELLO, NIGHT CITY in the game's red label style, with Level 2 under it in grey. The minimap and the tracked quest are at the top right." shows="The game's HUD with a small panel at the left: HELLO, NIGHT CITY in the game's red label style, and Level 2 under it in grey." %}
 
 **Try it:** with **Hot reload** on (the launcher's settings, behind the gear), change `Hello, Night City` to your own words and save the `.ink.html` file. The mod restarts and the panel comes back changed. A mistake in the file stops the mod and shows the file, line and column in the Mod log (see [Debugging](debugging.html)), for example `panel.ink.html:4:11: style: "lable" is not one of: title, subtitle, heading, ...`.
 

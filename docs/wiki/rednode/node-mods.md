@@ -3,7 +3,7 @@ title: Node mods
 section: REDnode
 order: 6
 description: "Write REDnode mods in JavaScript that run in Node beside the game: a first mod step by step, windows without HTML, game events, logs, crashes, hot reload, saving data and secrets, a page and a mod together, npm packages and TypeScript."
-reviewed: 2026-11-30
+reviewed: 2026-12-18
 ---
 
 # Node <span class="y">mods</span>
@@ -73,7 +73,7 @@ setInterval(async () => {
 | Click **Beep** | The game's menu click sound |
 | Press **Esc** to play again | The window hides. It comes back with F10 |
 
-{% include shot.html caption="My first mod" shows="The game in interactive mode with the small My first mod window at the right edge: a line with V's X, Y and Z position and a Beep button." %}
+{% include shot.html caption="My first mod" src="/assets/shots/rednode/node-mods-my-first-mod.jpg" alt="The game with the small My first mod window at the right edge, under the tracked quest: its title bar, a line reading X -1752.1 Y -2719.7 Z 83.0, and a red Beep button." shows="The game in interactive mode with the small My first mod window at the right edge: a line with V's X, Y and Z position and a Beep button." %}
 
 | If | Do this |
 |---|---|
