@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEmat
 order: 14
 description: "Every EDGEmat setting with its default and when to change it, every EDGEmat command and button, and the keyboard shortcuts."
-reviewed: 2026-11-22
+reviewed: 2026-12-18
 ---
 
 # Settings and <span class="y">commands</span>
@@ -14,7 +14,7 @@ A reference page. Most people never change a setting: with REDcode set up, EDGEm
 | On this page | |
 |---|---|
 | [Settings](#settings) | The three settings |
-| [Commands](#commands) | By view: [the Desk](#the-desk), [Game Materials](#game-materials), [Find](#find), [other views and the Explorer](#from-other-views-and-the-explorer), [saving and image services](#saving-and-image-services) |
+| [Commands](#commands) | By view: [the Desk](#the-desk), [Project](#project), [Game Materials](#game-materials), [Find](#find), [other views and the Explorer](#from-other-views-and-the-explorer), [saving and image services](#saving-and-image-services), [the wiki](#the-wiki) |
 | [Buttons on the pages](#buttons-on-the-pages) | In the setup editor and on surface pages |
 | [Keyboard shortcuts](#keyboard-shortcuts) | |
 | [Tools for assistants](#tools-for-assistants) | |
@@ -37,7 +37,7 @@ Changing any of these, or REDcode's game folder or REDbridge, makes EDGEmat reco
 
 ## Commands
 
-Open the command palette (`Ctrl+Shift+P`) and type `EDGEmat`. Most commands are also buttons in EDGEmat's views. The ones that act on a row appear only on that row, when you hover it or in its right-click menu, and are not in the palette. The views are, top to bottom, the [Desk](desk.html), [Game Materials](game-materials.html) and [Find](find.html).
+Open the command palette (`Ctrl+Shift+P`) and type `EDGEmat`. Most commands are also buttons in EDGEmat's views. The ones that act on a row appear only on that row, when you hover it or in its right-click menu, and are not in the palette. The views are, top to bottom, the [Desk](desk.html), [Project](desk.html#the-project-view), [Game Materials](game-materials.html) and [Find](find.html).
 
 ### The Desk
 
@@ -49,9 +49,21 @@ Open the command palette (`Ctrl+Shift+P`) and type `EDGEmat`. Most commands are 
 | Rename... | Right-click a line | Names a variation, such as `blue` |
 | Remove | A line (**×**), or right-click | Removes that line from the Desk. Asks first if it has edits. (Take Off the Desk before 0.3.4) |
 | View in 3D, Copy Game Path, New Material Here..., Copy REDnode Command | Rows under a line | As in [Find](#find), below, on the Desk's own copy |
-| Use a Game Surface... | A part of a mesh from your project (colors icon), or right-click | A game surface in one of its colors on that part, as a one-layer setup ([A prop's parts](desk.html#a-props-parts)) |
-| Use a Game Material... | Right-click a part of a mesh from your project | A game material that suits any shape on that part, such as glass or a glow, or any `.mi` by its path |
+| Use a Game Surface... | A part of a mesh on the Desk (colors icon), or right-click | A game surface in one of its colors on that part, as a one-layer setup. On a project's mesh it changes the project; on a game mesh, the Desk line's copy ([A prop's parts](desk.html#a-props-parts)) |
+| Use a Game Material... | Right-click a part of a mesh on the Desk | A game material that suits any shape on that part, such as glass or a glow, or any `.mi` by its path |
 | Back to the Model's Texture | Right-click a part of a prop EDGEfab made | The part wears its model's own texture again |
+| Back to the Game's Material | Right-click a part you changed on a game mesh on the Desk | The part wears the game's own material again ([A game mesh's parts](desk.html#a-game-meshs-parts)) |
+| (a click) | A part with no layers | A short menu of the commands above that fit it, since there is no setup to open |
+
+### Project
+
+| Command | Where | Does |
+|---|---|---|
+| Refresh | Project title bar | Reads the open project again ([The Project view](desk.html#the-project-view)) |
+| (a click) | A row | A mesh goes on the Desk, a setup opens in the setup editor, a material opens as a file |
+| Reveal in File Explorer | A row (open-folder icon), or right-click | File Explorer on the file's folder, the file selected |
+| Copy Path | Right-click a row | The file's full path to the clipboard |
+| Open in EDGEmat, Open Material in EDGEmat... | Right-click a mesh, or a setup | As from REDcode's Project view, below |
 
 ### Game Materials
 
@@ -64,7 +76,7 @@ Open the command palette (`Ctrl+Shift+P`) and type `EDGEmat`. Most commands are 
 | Rebuild Game Materials | Title bar (refresh), and the palette | Builds the list again from the game |
 | Set Game Folder | Title bar's **`...`** menu, and the palette | Picks the Cyberpunk 2077 install EDGEmat reads, from the ones it found or a folder you browse to |
 | Show Log | Title bar's **`...`** menu, and the palette | EDGEmat's log in the Output panel |
-| Connect an Assistant (MCP)... | Title bar's **`...`** menu, and the palette | Connects Claude Code to EDGEmat's MCP server, or copies the command or a JSON entry for another client ([Assistants](assistants.html#connect-claude-code)) |
+| Connect an Assistant (MCP)... | Title bar's **`...`** menu, and the palette | Connects Claude Code to EDGEmat's MCP server, copies the command or a JSON entry for another client, or shows the server file (**Reveal in File Explorer**) ([Assistants](assistants.html#connect-claude-code)) |
 | Open | Clicking a surface or microblend | Its [surface page](surfaces.html) |
 | Copy Game Path | A row (copy icon), or right-click | The file's game path to the clipboard |
 
@@ -76,9 +88,9 @@ Up to EDGEmat 0.3.1 the view was called Library, and three of these were **Searc
 |---|---|---|
 | Find... | The button in the empty Find view, Find's title bar (magnifier), and the palette | Searches garments by name and meshes by path |
 | Clear Find | Find's title bar and the palette, after a search | Empties the view |
-| Open Setup | Clicking a layered material | Its setup in the setup editor, with the mesh's own mask set |
+| Open Setup | Clicking a layered material | Its setup in the setup editor, with the mesh's own mask set. A material with no layers opens a short menu instead: **New Material Here...**, or put the mesh on the Desk for a game surface or material |
 | Add to Desk | A mesh row (**+**), or right-click | Puts the mesh on the [Desk](desk.html) |
-| View in 3D | A mesh row (eye), or right-click | The mesh in REDcode's 3D viewer, with its colors from EDGEmat |
+| View in 3D | A mesh row or a look row (eye), or right-click | The mesh in REDcode's 3D viewer on that look, with its materials from EDGEmat ([View in 3D](view-in-3d.html)) |
 | New Material Here... | A material row (sparkle), or right-click | The [New Material](new-material.html) page, set to that material on the garment's mesh for both body types |
 | Copy Game Path | A mesh or layered material (copy icon), or right-click | The mesh's path, or the material's setup path |
 | Copy REDnode Command | Right-click an item, a mesh, a look or a material | `addItem("Items....")` for [REDnode's Console](in-the-game.html#2-put-the-item-on-v), to give V the item |
@@ -87,7 +99,7 @@ Up to EDGEmat 0.3.1 the view was called Library, and three of these were **Searc
 
 | Command | Where | Does |
 |---|---|---|
-| Open in EDGEmat | Right-click a `.mesh` in REDcode's Game Assets or Project view, in VS Code's Explorer or on its editor tab. Also a button in REDcode's 3D view | Puts the mesh on the [Desk](desk.html), with a look open and its layered material in the setup editor. On a game `.mlsetup` in Game Assets, it puts the setup on the Desk. On an `.mltemplate`, it opens the surface's page |
+| Open in EDGEmat | Right-click a `.mesh` in REDcode's Game Assets or Project view, in VS Code's Explorer or on its editor tab. Also a button in REDcode's 3D view. In Game Assets it shows only on a `.mesh`, `.mlsetup` or `.mltemplate` (REDcode 0.10.5 or later) | Puts the mesh on the [Desk](desk.html), with a look open and its layered material in the setup editor. On a game `.mlsetup` in Game Assets, it puts the setup on the Desk. On an `.mltemplate`, it opens the surface's page |
 | Open Material in EDGEmat... | Right-click an `.mlsetup`, `.mlsetup.json` or `.mltemplate` in the Explorer or on its editor tab, or an `.mlsetup` in REDcode's Project view | A setup opens in the setup editor, a surface on its page. A plain click on an `.mlsetup` in the Explorer already opens the setup editor, which is VS Code's default editor for them |
 
 ### Saving and image services
@@ -97,6 +109,16 @@ Up to EDGEmat 0.3.1 the view was called Library, and three of these were **Searc
 | Save to Project... | The setup editor's **Save to Project** button, the save icon in its title bar, and the palette while a setup editor is in front | Saves the setup into a project ([Save to Project](setup-editor.html#save-to-project)) |
 | Set Image Service Key... | Command palette | Sets your Google Gemini or OpenAI key in REDcode's **Keys** view, shared by every EDGE tool (REDcode 0.10.16 or later). With an older REDcode, in VS Code's secret storage, after checking it looks right (an OpenAI key starts with `sk-`) |
 | Clear Image Service Key... | Command palette | Points to **Remove Key** in REDcode's Keys view. With an older REDcode, removes EDGEmat's own key after asking |
+
+### The wiki
+
+| Command | Where | Does |
+|---|---|---|
+| Open the Wiki | The palette | EDGEmat's front page of this wiki, in an editor tab |
+| Open the Desk in the Wiki, and the same for Project, Game Materials and Find | The book button at the right of each view's title bar (shown while the pointer is over the view) | That view's page. Project opens EDGEmat's front page for now |
+| Open This Page in the Wiki | The book button on the title bar of the setup editor, a surface page and New Material | That page's part of the wiki |
+
+The wiki opens in VS Code's own browser tab, with back, forward and open-in-browser buttons.
 
 ## Buttons on the pages
 

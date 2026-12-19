@@ -3,15 +3,15 @@ title: EDGEmat's Desk
 nav_title: The Desk
 section: EDGEmat
 order: 4
-description: "EDGEmat's Desk: a scratch area for the garments you are working on, with your edits and variations, kept across restarts until you add them to a mod project, and the parts of a prop, each given a game surface or a game material."
-reviewed: 2026-11-22
+description: "EDGEmat's Desk: a scratch area for the garments you are working on, with your edits and variations, kept across restarts until you add them to a mod project; the parts of a mesh, each given a game surface or a game material; and the Project view, which lists what your project holds for EDGEmat."
+reviewed: 2026-12-18
 ---
 
 # The <span class="y">Desk</span>
 
-The Desk is where you try things before they go into a mod. Put a garment's mesh on it (its 3D shape, a `.mesh` file), recolor its materials, look at it in 3D, make a second version beside it, and add the one you like to a project when you are ready. Nothing on the Desk touches your projects or the game until you say so, and the Desk keeps everything when you close VS Code.
+The Desk is where you try things before they go into a mod. Put a garment's mesh on it (its 3D shape, a `.mesh` file), recolor its materials, give a part another of the game's materials, look at it in 3D, make a second version beside it, and add the one you like to a project when you are ready. Nothing on the Desk touches your projects or the game until you say so, and the Desk keeps everything when you close VS Code.
 
-It is the first view in EDGEmat's sidebar, above [Game Materials](game-materials.html) and [Find](find.html). If your EDGEmat has a **Library** view and no Desk, it is an older version: update it in the Extensions view.
+It is the first view in EDGEmat's sidebar, above the [Project](#the-project-view) view, [Game Materials](game-materials.html) and [Find](find.html). If your EDGEmat has a **Library** view and no Desk, it is an older version: update it in the Extensions view.
 
 Each mesh or setup on the Desk is one **line**. A mesh line unfolds into its **looks** (the same shape in different materials; the game's files call them appearances), and each look into its materials.
 
@@ -23,8 +23,10 @@ Each mesh or setup on the Desk is one **line**. A mesh line unfolds into its **l
 | [Try it: two colors, side by side](#try-it-two-colors-side-by-side) | A ten-minute walkthrough |
 | [Variations](#variations) | Several versions of one garment |
 | [Add to a project](#add-to-a-project) | One line or all of them, and both body types |
-| [A prop's parts](#a-props-parts) | A game surface, a game material or the model's texture on each part of a prop |
+| [A prop's parts](#a-props-parts) | A game surface, a game material or the model's texture on each part of a prop, and [on a game mesh](#a-game-meshs-parts) |
+| [Layers on a prop's part](#layers-on-a-props-part) | A new look with rust and dirt over paint, from EDGEfab |
 | [Remove things](#remove-things), [Where it lives](#where-it-lives) | |
+| [The Project view](#the-project-view) | What your open project holds for EDGEmat |
 
 {% include shot.html caption="The Desk" src="/assets/shots/edgemat/desk.png" alt="The Desk with a line for the jeans mesh l1_012_pwa_pants__jeans_tight reading edited on the Desk, opened to its looks: leather, worn by 2 items, is open and its layered material also reads edited on the Desk; default reads no item. A second line for the same mesh sits below the list." shows="EDGEmat's Desk with two lines for the same jeans mesh, the second named 'blue', both reading 'edited on the Desk', the first unfolded to its looks (leather 'worn by 2 items', default 'no item') and leather's layered material." %}
 
@@ -44,8 +46,9 @@ The full comparison is on the Find page: [Two ways into a project](find.html#two
 | From | Do |
 |---|---|
 | [Find](find.html) | Find a garment by its name, such as `comfy rocker`. Unfold it to its mesh, hover the mesh row and press **+** (**Add to Desk**) |
-| REDcode's **Game Assets** view | Right-click a `.mesh` › **Open in EDGEmat**. Game Assets knows file paths, not in-game names: use its funnel (**Filter Game Assets**) with part of the file name, such as `l1_012_pwa` |
+| REDcode's **Game Assets** view | Right-click a `.mesh` › **Open in EDGEmat**. Game Assets knows file paths, not in-game names: use its funnel (**Filter Game Assets**) with part of the file name, such as `l1_012_pwa`. With REDcode 0.10.5 or later the command shows only on meshes, setups (`.mlsetup`) and surfaces (`.mltemplate`) |
 | REDcode's **Project** view, VS Code's Explorer, or a mesh's editor tab | Right-click a `.mesh` › **Open in EDGEmat**. A mesh from your project shows **from &lt;project&gt;** on its line |
+| EDGEmat's [Project view](#the-project-view) | Click a mesh |
 | REDcode's 3D view | **Open in EDGEmat** in its toolbar, on the mesh you are looking at. The look on screen opens |
 | A game `.mlsetup` in Game Assets | **Open in EDGEmat** puts the setup itself on the Desk and opens it |
 
@@ -67,8 +70,9 @@ The first time, the "worn by" marks take about ten seconds to appear, while EDGE
 
 EDGEmat does not ask where to save: the edit stays on the Desk. The line and the material now read **edited on the Desk**.
 
-- **View in 3D** (the eye on a mesh line) shows the Desk's edit. If you open the same mesh from Find or from REDcode's Game Assets, you still see the game's original colors.
+- **View in 3D** (the eye on a mesh line, or on one of its looks) shows the Desk's edit, on that look. If you open the same mesh from Find or from REDcode's Game Assets, you still see the game's original colors.
 - The edit lives on that Desk line only. Your projects and the game don't change.
+- A material with no layers, such as `metal_base.remt` on a shoe's lights, has no setup to open. A click on it opens a short menu of what can go on it instead: see [A game mesh's parts](#a-game-meshs-parts).
 
 ## Try it: two colors, side by side
 
@@ -77,7 +81,7 @@ You need REDcode installed, for the 3D view. No project is needed until the last
 1. In **Find**, search `comfy rocker` and unfold **Comfy rocker aramid-weave slim-fits**.
 2. Under your V's body, hover the mesh `l1_012_pwa_pants__jeans_tight.mesh` (feminine; `l1_012_pma_...` on the masculine body) and press **+**.
 3. The Desk shows the mesh with its look **leather** open, and the setup editor opens on leather's layers. Click the biggest layer, pick another color, and press `Ctrl+S`.
-4. On the Desk, hover the mesh line and press the **eye**. In the 3D view, pick **leather** in the **Appearance** list.
+4. On the Desk, hover the look **leather** and press its **eye**. The 3D view opens on leather. (With a REDcode older than 0.10.18 it opens on the first look: pick **leather** in its **Appearance** list.)
 5. Back in Find, press **+** on the same mesh again.
 6. Recolor the new line differently: unfold its look **leather**, click its layered material, pick a color, `Ctrl+S`.
 7. Right-click the new line › **Rename...**, type `blue` and press Enter.
@@ -117,10 +121,12 @@ Right-click a line › **Rename...** to give it a name, such as `blue`. The line
 
 | What you should see | |
 |---|---|
-| A message | "Added ... to &lt;project&gt;: 2 files written", with a **Pack and Play** button |
-| In REDcode's Project view | Your setup under a new name, ending in your project's name, and the mesh |
+| A message | "EDGEmat: Added ... to &lt;project&gt;: 2 files written", with **Reveal in REDcode** and **Pack and Play** buttons |
+| In REDcode's Project view | Your setup under a new name, ending in your project's name, and the mesh. **Reveal in REDcode** selects the mesh there (REDcode 0.10.10 or later) |
 
-What was written: each edited setup is saved as a **new setup**, and the mesh on that line is copied into the project and changed to use it. So the change shows in the game without any helper mod. A mesh the project already has is kept, and only changed to use the new setup.
+What was written: each edited setup is saved as a **new setup**, and the mesh on that line is copied into the project and changed to use it. So the change shows in the game without any helper mod. A mesh the project already has is kept, and only changed to use the new setup. A mesh whose parts you changed on the Desk ([A game mesh's parts](#a-game-meshs-parts)) goes in changed, with its new material files.
+
+Every EDGEmat message starts with **EDGEmat:**, so you can tell it from another tool's: EDGEfab has a Desk and an Add to Project too.
 
 **Both body types.** A Desk line is one mesh, and most garments have one mesh for the feminine body and another for the masculine. Adding one line recolors one body type only. To cover both, put both meshes on the Desk, make the same change on each, and add both. Or use the other route: [Two ways into a project](find.html#two-ways-into-a-project).
 
@@ -135,7 +141,7 @@ Then pack and install: [Your mod in the game](in-the-game.html). The **In the ga
 
 A prop is often made of parts, each with its own material: a vending machine's front, its body, its glass. A prop that [EDGEfab](../edgefab/), EDGE's asset maker, made from a 3D model has one material per part, all wearing the model's own texture. On the Desk you can give any part a surface or a material from the game instead, or give it the model's texture back.
 
-This works on a mesh in your mod project, an EDGEfab prop or any other. Put it on the Desk from the project: in REDcode's **Project** view, right-click the `.mesh` › **Open in EDGEmat**. Under its look, each part is one row, saying what it wears:
+This works on a mesh in your mod project, an EDGEfab prop or any other, and on a mesh straight from the game ([below](#a-game-meshs-parts)). Put a project's mesh on the Desk from the project: in REDcode's **Project** view, right-click the `.mesh` › **Open in EDGEmat**. Under its look, each part is one row, saying what it wears:
 
 | The row shows | The part wears |
 |---|---|
@@ -145,16 +151,16 @@ This works on a mesh in your mod project, an EDGEfab prop or any other. Put it o
 
 {% include shot.html caption="A prop's parts on the Desk" src="/assets/shots/edgemat/desk-parts.png" alt="The Desk with vending_parts.mesh from a project, its look unfolded to nine part rows: one multilayered setup, several reading the model's own texture and some wearing a game material, with the right-click menu open on a part: Copy REDnode Command, New Material Here..., Use a Game Surface..., Use a Game Material... and Back to the Model's Texture." shows="The Desk with vending_parts.mesh from a project, its look unfolded to nine part rows: most reading 'the model's own texture', one 'multilayered' car paint setup, one z_emissive_blue.mi, and the right-click menu open on a part with Use a Game Surface..., Use a Game Material..., New Material Here... and Back to the Model's Texture." %}
 
-Right-click a part's row for these commands. Hovering the row also shows two icons at its right: colors for **Use a Game Surface...** and the sparkle for **New Material Here...**.
+Right-click a part's row for these commands. Hovering the row also shows two icons at its right: colors for **Use a Game Surface...** and the sparkle for **New Material Here...**. A click on a part with no layers, such as one that wears the model's texture, opens a short menu with the same choices: it has no setup to open. A click on a layered part opens its setup.
 
 | Command | Does |
 |---|---|
 | **Use a Game Surface...** | Pick one of the game's surfaces, such as car paint or concrete, then one of its colors. EDGEmat writes a setup with that one layer for the part. The [setup editor](setup-editor.html) opens it like any other, so you can change its color or tiling later |
-| **Use a Game Material...** | Pick one of the game's materials that suit any shape: glass, glows, tiling metals and woods. Or choose **A game path...** at the top of the list and type the path of any other `.mi`, such as one from REDcode's Game Assets |
+| **Use a Game Material...** | Pick one of the game's materials that suit any shape: glass, glows, tiling metals and woods. Type words to search: every word counts, in the name, the path, "glow" for one that glows and "glass" for glass, so `glow blue` finds the blue glows. Or choose **A game path...** and type the path of any other `.mi`, such as one from REDcode's Game Assets |
 | **New Material Here...** | A material of your own, from words or a photo: [New Material](new-material.html) |
 | **Back to the Model's Texture** | Only on a prop EDGEfab made. The part wears its model's texture again |
 
-These change the project's own mesh straight away, not a Desk copy. Pack the project to see them in the game.
+On a mesh in your project, these change the project's own mesh straight away, not a Desk copy. Pack the project to see them in the game. Each message has **Reveal in REDcode**, which selects the changed mesh, or the new `.mi`, in REDcode's Project view.
 
 ### Try it: car paint on one part
 
@@ -171,7 +177,7 @@ You need a project with a prop in it, open in REDcode.
 |---|---|
 | After step 4 | A message: "... now wears car paint metallic 01, red. Tiling ..." with an **Open Setup** button. The row now has the layers icon and reads **multilayered · ...mlsetup** |
 | After step 5 | The setup editor with one layer: car paint metallic 01, red. Change it and press `Ctrl+S`: it saves in the project |
-| After step 6 | REDcode's 3D view with that part in red. The 3D view shows color, not shine, so car paint looks flat there. The game shows it glossy |
+| After step 6 | REDcode's 3D view with that part in red, with car paint's shine (REDcode 0.10.15 or later; an older one shows it flat). Still approximate: the game has the last word on the look |
 
 Then pack and install the project ([Your mod in the game](in-the-game.html)), and place the prop in the game, for example with [EDGEbuilder](../edgebuilder/).
 
@@ -180,14 +186,50 @@ Then pack and install the project ([Your mod in the game](in-the-game.html)), an
 - **Tiling.** EDGEmat sets a surface's tiling from the part's size, about one repeat a metre, and the message says the number. On a vending machine's front car paint came out at the right size in the game. If the grain looks far too big or too small, change **Tiling** in the setup editor.
 - **The first Use a Game Material** reads your game's materials once, about ten seconds, with a notification. After that the list opens at once. Its title says how many suit any shape, a few hundred.
 - **A material that may not fit.** Decals, and layered materials painted for one particular mesh, are left out of the list. A path you type that may not fit gives a warning, such as "blood_b.mi may not suit this part: made for another kind of mesh or effect (decal.remt). Use it anyway?" **Cancel** changes nothing.
+- **Decals.** A decal goes on a decal patch of its own, not on a whole part. EDGEmat writes a decal's material when an assistant asks with `mat_mesh_decal` (made for [EDGEfab](../edgefab/)'s decals): from one of the game's decals (graffiti, signs, stains, letters; one letter or frame of an atlas), or from your own PNG with see-through, such as a sticker or a logo. Road markings and effects have no mesh decal and are refused.
 - **Parts follow the model.** How the parts were split is the model's. On the test vending machine, the shelves of drinks belonged to the front, so they took the car paint too.
+
+### A game mesh's parts
+
+The same commands work on a mesh straight from the game: a garment, a shoe, a prop. Put it on the Desk with **Open in EDGEmat** in REDcode's Game Assets, or Find's **+**. Each material under its looks is a part. The change is made in the Desk line's own copy of the mesh, so the game and your projects don't change until you add the line to a project.
+
+| Command | Does |
+|---|---|
+| **Use a Game Surface...**, **Use a Game Material...** | As on a project's mesh, above, in the Desk line's copy |
+| **Back to the Game's Material** | Only on a part you changed. It wears the game's own material again |
+
+| What you should see | |
+|---|---|
+| On the part's row | **changed on the Desk**, then what it wears, such as "a game surface · red.mlsetup" or `z_emissive_blue.mi` |
+| On the mesh line | **edited on the Desk**. Its tooltip names the parts you changed |
+| In the 3D view | The change, as with any Desk edit: [Live while you edit](view-in-3d.html#live-while-you-edit) |
+
+A game surface's files go in a folder of their own beside the mesh, `<mesh folder>\edgemat\<mesh name>`, which the game doesn't have, so they never replace a game file. **Add to Project** (the new-file icon on the line) puts the changed mesh and those files into the project. If the project already has its own copy of that mesh with other materials, EDGEmat asks first: **Replace with the Desk's** or **Keep the Project's**.
+
+**Try it: blue car paint sneakers.** In REDcode's Game Assets, filter `s1_055_pwa_shoe__converse` (`s1_055_pma_...` on the masculine body), right-click the `.mesh` › **Open in EDGEmat**, and open its look **red** (worn by 3 items). Click the colors icon on its material **red**, type `car paint`, choose **car paint metallic 01**, then a blue. Add the line to a project, pack it, and give V `Items.CasualShoes_01_basic_05`, the **Street tactical-fiber high-tops**: they are in car paint in the game.
+
+## Layers on a prop's part
+
+A part of a prop can wear several of the game's surfaces in layers, each cut by a mask: rust and dirt over paint, for example. It comes as a **new look** of the mesh, so the prop's other looks stay as they were. This was made for [EDGEfab](../edgefab/)'s weathering, coming in EDGEfab's next release, which draws the mask from the part's shape. An assistant can make one with `mat_layer_part` ([Assistants](assistants.html#newer-tools)). A part that is layered already, as most game props' bodies are, can keep all its own layers, with the new ones on top.
+
+Where you see it:
+
+| Where | What |
+|---|---|
+| On the Desk | The mesh with the new look, such as `weathered`, beside its others. Under it the part's material is a layered one, with the new look's name in it |
+| The setup editor | A click on that material opens its setup: the layers, and the map drawn from the project's own mask set |
+| View in 3D | The eye on the new look shows the part in its layers, the rest of the prop as before |
+
+Pack the project and switch the prop to the new look in the game. How it looks in the game is tested with EDGEfab's weathering.
 
 ## Remove things
 
 | Button | Does |
 |---|---|
-| The **×** on a line (hover it), or right-click › **Remove** | Removes that line from the Desk. A line with edits asks first ("Remove ... from the Desk?"), because its edits are deleted. (Take Off the Desk before 0.3.4) |
+| The **×** on a line (hover it), or right-click › **Remove** | Removes that line from the Desk. A line with edits asks first ("Remove ... from the Desk?"), because its edits are deleted. If a setup from that line is open with changes not saved yet, it says so too, and closes the setup's tab. (Take Off the Desk before 0.3.4) |
 | **Clear the Desk...** in the title bar | Removes everything, edits included, after asking |
+
+**Add to Project** with **Add and Clear the Desk** also closes the tabs of setups from the Desk.
 
 Your projects keep what you added to them. If a setup tab or 3D view still has one of the Desk's files open, Windows may hold that file for a moment. The Desk is empty all the same, a note says so, and EDGEmat deletes the file when it next starts.
 
@@ -199,6 +241,32 @@ In `%LOCALAPPDATA%\EDGEmat\desk`, on your PC only, with one folder per line.
 
 EDGEmat's Desk is its own. Other EDGE tools that have a Desk keep theirs separately. The shared store for work you keep for good is the [EDGE Library](../library.html).
 
+## The Project view
+
+The **Project** view, under the Desk, lists what the open project holds for EDGEmat, in four groups with a count each. It is the same kind of view other EDGE tools have, such as EDGEwave's and EDGEhack's. It reads the project's own `source\archive` folder, every folder below it, so files another tool or you put there show too, and it keeps up as files come and go.
+
+| Group | Lists | A click |
+|---|---|---|
+| **Meshes** | `.mesh` files | Puts the mesh on the Desk, as **Open in EDGEmat** does |
+| **Setups** | `.mlsetup` files | Opens the setup in the [setup editor](setup-editor.html) |
+| **Materials** | `.mi` files | Opens the file in an editor tab |
+| **Mask sets** | `.mlmask` files | Nothing: a mask set is read through a setup |
+
+Each row is a file's name, with its folder beside it, such as `edgefab_partmaterials\props\vending_parts`.
+
+| Button | Where | Does |
+|---|---|---|
+| **Refresh** | Title bar | Reads the project again |
+| **Reveal in File Explorer** | Hover a row (the open-folder icon), or right-click | Opens File Explorer on the file's folder, with the file selected |
+| **Copy Path** | Right-click a row | Copies the file's full path |
+| **Open in EDGEmat** | Right-click a mesh | Puts it on the Desk |
+| **Open Material in EDGEmat...** | Right-click a setup | Opens it in the setup editor |
+
+| The view says | Means |
+|---|---|
+| "No project open. Open a WolvenKit project in REDcode ..." | Open your project in REDcode's Project view, or **File** › **Open Folder...** on the project's folder |
+| "The open project has nothing for EDGEmat yet ..." | No mesh, setup, material or mask set under `source\archive` yet. **Open in EDGEmat** on a game mesh, then **Add to Project** on the Desk, puts one there |
+
 ## Ask an assistant instead
 
-An assistant connected to EDGEmat can use the Desk too: "put the slim-fits on EDGEmat's Desk, then list the Desk". The tool is `mat_desk`. For a prop's parts, ask "which parts does my vending machine have, and what does each wear?" or "put red car paint on its front": the tools are `mat_parts`, `mat_materials` and `mat_apply`. They need EDGEmat's own server, not the older one that comes with EDGEchat. See [Assistants](assistants.html).
+An assistant connected to EDGEmat can use the Desk too: "put the slim-fits on EDGEmat's Desk, then list the Desk". The tool is `mat_desk`. For a prop's parts, ask "which parts does my vending machine have, and what does each wear?" or "put red car paint on its front": the tools are `mat_parts`, `mat_materials` and `mat_apply`, which also work on a game mesh on the Desk. Layers on a part are `mat_layer_part`. They need EDGEmat's own server, not the older one that comes with EDGEchat. See [Assistants](assistants.html).

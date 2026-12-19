@@ -4,14 +4,14 @@ nav_title: Find
 section: EDGEmat
 order: 3
 description: "EDGEmat's Find view: from a garment's in-game name to its meshes and materials for each body type, what to do with them, and the two ways to get a recolor into a project."
-reviewed: 2026-11-13
+reviewed: 2026-12-18
 ---
 
 # <span class="y">Find</span>
 
 "I want to recolor the punk jeans." The hard part has always been finding which files that means. Find does it for you: type the name you see in the game, and it lists the garment with its materials, ready to open.
 
-Find is the third view in EDGEmat's sidebar, below the [Desk](desk.html) and [Game Materials](game-materials.html). It is often folded at the bottom: click its **FIND** header to open it.
+Find is the last view in EDGEmat's sidebar, below the [Desk](desk.html), [Project](desk.html#the-project-view) and [Game Materials](game-materials.html). It is often folded at the bottom: click its **FIND** header to open it.
 
 | On this page | |
 |---|---|
@@ -57,7 +57,7 @@ Unfold an item and you see:
 | The item | Its in-game name, followed in grey by where it is worn (such as Legs) and its record id |
 | **Feminine body**, **Masculine body** | One row per body type. The two often wear different meshes: the punk jeans are one mesh on the feminine body (`l1_066`) and another on the masculine (`l1_062`) |
 | The mesh | The `.mesh` file that body wears. The grey text names its **look**, such as "look red_yellow_graphic", and how many of its materials are layered |
-| The materials | Each material on that mesh. A layered one has a stacked-sheets icon and names its setup file. Others name their base material, such as `metal_base.remt`; EDGEmat can't recolor those yet |
+| The materials | Each material on that mesh. A layered one has a stacked-sheets icon and names its setup file. Others name their base material, such as `metal_base.remt`; EDGEmat can't recolor those. A click on one opens a short menu with **New Material Here...**. To give it a game surface or a game material instead, put the mesh on the Desk: [A game mesh's parts](desk.html#a-game-meshs-parts) |
 
 A mesh can have several **looks**: the same shape in different materials or colors. The game's files call a look an appearance. Under an item, Find shows the look that item wears.
 
@@ -69,7 +69,8 @@ A mesh you found by its path, under **Meshes**, unfolds differently: first all i
 |---|---|
 | **Read or recolor its layers** | Click a layered material. Its setup opens in the [setup editor](setup-editor.html), with the right masks and the garment named in the header |
 | **Work on it over time, or try several versions** | Hover the mesh row and press **+** (**Add to Desk**). See [The Desk](desk.html) |
-| **See it in 3D** | Hover the mesh row and press the **eye**. See [View in 3D](view-in-3d.html) |
+| **See it in 3D** | Hover the mesh row, or a look row, and press the **eye**. See [View in 3D](view-in-3d.html) |
+| **Give a part one of the game's materials** | Put the mesh on the Desk (**+**), then right-click the part there: [A game mesh's parts](desk.html#a-game-meshs-parts) |
 | **Replace a whole material with a new one** | Hover the material and press the **sparkle**. See [New Material](new-material.html) |
 | **Know which item to wear in the game** | Hover the mesh row: its tooltip lists the items that wear this look. Or right-click the item, the mesh or a material › **Copy REDnode Command**. See [Put the item on V](in-the-game.html#2-put-the-item-on-v) |
 
@@ -101,7 +102,7 @@ All of these appear when you hover a row, and in its right-click menu.
 | Button | On | Does |
 |---|---|---|
 | **+** (Add to Desk) | Mesh rows | Puts the mesh on the [Desk](desk.html), with the look you found it under open, and its layered material in the setup editor |
-| **Eye** (View in 3D) | Mesh rows | Opens the mesh in REDcode's 3D viewer with its colors |
+| **Eye** (View in 3D) | Mesh rows and look rows | Opens the mesh in REDcode's 3D viewer on that look, with its materials |
 | **Copy** (Copy Game Path) | Mesh rows and layered materials | Copies the mesh's path, or the material's setup path, for WolvenKit, REDcode or a mod's notes |
 | **Sparkle** (New Material Here...) | Material rows | Opens [New Material](new-material.html), set to replace that material on the garment for both body types |
 | **Copy REDnode Command** (right-click only) | Items, mesh rows and materials | Copies the `addItem(...)` command that gives V the item, for [REDnode's Console](in-the-game.html#2-put-the-item-on-v). If several items wear the look, it asks which |
@@ -111,7 +112,7 @@ Hover a row for more: an item's tooltip has its entity and appearance names, and
 ## Limits
 
 - Find knows the game's own clothing. Items added by other mods (through ArchiveXL) aren't followed yet. Find their meshes by path instead.
-- Your open project isn't searched. To open one of its setups, right-click it in the Explorer or in REDcode's Project view › **Open Material in EDGEmat...**. To put one of its meshes on the Desk, right-click it › **Open in EDGEmat**.
+- Your open project isn't searched. EDGEmat's [Project view](desk.html#the-project-view) lists its meshes and setups instead: a click opens one. Or right-click a setup in the Explorer or in REDcode's Project view › **Open Material in EDGEmat...**, and a mesh › **Open in EDGEmat**.
 - Find always shows the game's original files, even after you have changed a garment. Your changes are not lost. A [new material](new-material.html) started from Find still goes onto your project's copy of the mesh, if the project has one.
 
 ## Ask an assistant instead

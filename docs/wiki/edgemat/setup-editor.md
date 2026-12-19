@@ -4,7 +4,7 @@ nav_title: The setup editor
 section: EDGEmat
 order: 5
 description: "Open a garment's setup (.mlsetup) from the game, a project, a file or another mod, see each layer in plain words and where it goes, change its surface, color and finish, and save it into your mod project."
-reviewed: 2026-11-18
+reviewed: 2026-12-18
 ---
 
 # The setup <span class="y">editor</span>
@@ -42,6 +42,7 @@ Most of the time: find the garment in [Find](find.html) and click its layered ma
 |---|---|
 | A garment's name | [Find](find.html): type the name, unfold the item, and click a layered material under one of its meshes. The setup opens with the garment's own **mask set**, the images that say where each layer goes (see [The mask set](#the-mask-set)) |
 | The Desk | Click a layered material under a mesh on the [Desk](desk.html). `Ctrl+S` then saves on the Desk, not in a project |
+| Your project | Click a setup in EDGEmat's [Project view](desk.html#the-project-view) |
 | The game, by file name | **Open Setup...** (the icon of a page with an arrow, in the Game Materials title bar) › **From the game**. Type words from the file name, such as `s1_055 red yellow`, and pick one |
 | A file on disk | **Open Setup...** › **A file on disk**: an `.mlsetup`, or WolvenKit's text form of one, `.mlsetup.json` |
 | Another mod | **Open Setup...** › **A file on disk**, pick the mod's `.archive`, then pick a setup inside it. The mod's own mask sets come along. The mod is only read, never changed |
@@ -61,7 +62,9 @@ Find and the Desk are the two starting points for a recolor. Which to use: [Two 
 
 ## The color map
 
-On the left is the garment's texture, unwrapped flat like a sewing pattern, with each layer painted in its own color where its mask puts it. It shows *where* each layer goes. It isn't the in-game look, which also has shine, bumps and lighting. For the garment in 3D, see [View in 3D](view-in-3d.html).
+On the left is the garment's texture, unwrapped flat like a sewing pattern, with each layer painted in its own color where its mask puts it. It shows *where* each layer goes. It isn't the in-game look, which also has shine, bumps and lighting. For the garment in 3D, with its shine and bumps, see [View in 3D](view-in-3d.html): it follows your edits as you make them, before you save.
+
+Layer edges on the map are smooth. Some mask sets keep a few masks small, and EDGEmat enlarges them smoothly, as the game does. A layer painted over a whole area shows solid, even when its microblend has dark specks.
 
 - **Click a spot** on the map. The layer that shows there is selected and scrolled into view in the list.
 - The switch under the map, **All layers** / **Selected layer**, shows the whole map, or dims it and lights up the selected layer's area, so you can see exactly which parts one layer covers.
@@ -90,7 +93,7 @@ Click a layer and it opens. There is one view for reading and changing: every ro
 |---|---|---|
 | Surface | Its name and category, with **Open** for its [surface page](surfaces.html) | **Change...**: another surface |
 | Color | The plain name and the swatch | Any color the surface offers, from a grid of swatches with a filter box |
-| Roughness, Roughness contrast | How matte or glossy, such as "mostly rough" | A drop-down of the surface's choices |
+| Roughness, Roughness contrast | How matte or glossy, such as "mostly rough". Where two choices share a label, it shows their range, such as "satin to rough (0.39 to 1)" | A drop-down of the surface's choices |
 | Metal, Metal contrast | Such as "not metal" | A drop-down |
 | Bumps | Such as "faint bumps" | A drop-down |
 | Tiling | How many times the surface repeats across the garment, such as ×10.1 | A number box |
@@ -119,10 +122,10 @@ Click a layer, then use the controls in its rows. Each change shows at once in t
 
 | To change | Do |
 |---|---|
-| The color | Click a swatch in the **Color** row. Type in the filter box, such as `blue` or `dark red`, to narrow the grid. A layer can only take its surface's colors: see [Colors come from a list](index.html#colors-come-from-a-list) |
+| The color | Click a swatch in the **Color** row. Type in the filter box, such as `blue` or `dark red`, to narrow the grid. A layer can only take its surface's colors: see [Colors come from a list](index.html#colors-come-from-a-list). When no color is named so, words that read as a color (`red`, `dark blue`, `#a03030`) show the surface's closest colors first, and other words get a note naming the colors the surface has. Many world surfaces, such as asphalt, concrete and most metals, have greys only. `gray` finds `grey` too |
 | The surface | **Change...** in the **Surface** row opens a searchable list of every surface. Type `leather`, `denim` or `chrome`. A new surface resets the layer's color and finish to that surface's defaults, and a line under the header says so |
 | The finish | Pick from the Roughness, Metal and Bumps drop-downs. They hold the surface's own choices, in plain words |
-| The pattern's size | Type a number in **Tiling** and press Enter. A higher number makes the pattern smaller |
+| The pattern's size | Type a number in **Tiling** and press Enter, or press the arrow keys in the box, as often as you like. A higher number makes the pattern smaller |
 | The detail pattern | **Change...** in the **Microblend** row. `default` is the plain one |
 | Hide the layer | Set **Opacity** to 0 |
 
@@ -198,7 +201,7 @@ A **mask** is a black-and-white image that says where one layer shows. A garment
 
 | The setup was opened | The mask set is |
 |---|---|
-| Through Find or the Desk | The one the mesh names: "(named by the mesh's material)". Always right |
+| Through Find or the Desk | The one the mesh names: "(named by the mesh's material)". Always right. That includes a mask set your project made itself, such as a weathered prop's |
 | Any other way | EDGEmat's best guess, by name, beside the setup: "(found beside the setup)". Usually right. If the map looks scrambled, the guess was wrong |
 
 **Change** on the "Mask set" line under the map lists the other candidates, with a search of the game and a file on disk. Picking one redraws the map.

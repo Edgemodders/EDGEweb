@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEmat
 order: 1
 description: "What EDGEmat needs, installing it from the VS Code Marketplace, the first start and the first build of Game Materials, and where EDGEmat keeps its files."
-reviewed: 2026-11-13
+reviewed: 2026-12-18
 ---
 
 # Install and set up <span class="y">EDGEmat</span>
@@ -22,7 +22,7 @@ Or get the [EDGEkit app](../edgekit/install.html), one editor with REDcode, EDGE
 |---|---|
 | [What you need](#what-you-need) | The game, VS Code, REDbridge, and what is optional |
 | [Install EDGEmat](#install-edgemat) | From the Extensions view, and other ways |
-| [First start](#first-start) | The three views, the first build, and what you should see |
+| [First start](#first-start) | The four views, the first build, and what you should see |
 | [Where EDGEmat keeps things](#where-edgemat-keeps-things) | And what is safe to delete |
 | [Updating and removing](#updating-and-removing) | |
 | [Next](#next) | Your first recolor |
@@ -34,7 +34,7 @@ Or get the [EDGEkit app](../edgekit/install.html), one editor with REDcode, EDGE
 | Cyberpunk 2077 on Windows | Steam, GOG or Epic. EDGEmat reads the game's own files and ships none of them |
 | [VS Code](https://code.visualstudio.com/) 1.70 or later | VSCodium and the EDGEkit app work too |
 | REDbridge 0.8.0 or later | The small program that reads the game's files for the EDGE tools. The easy way is [REDcode](../redcode/install.html#installing-redbridge): its **Install REDbridge** fetches REDbridge and the .NET 10 runtime it runs on, and EDGEmat then uses REDcode's copy |
-| Recommended: [REDcode](../redcode/) | With REDcode set up, EDGEmat needs no settings at all. REDcode also makes your mod project, packs it for the game, and shows garments in 3D ([View in 3D](view-in-3d.html)) |
+| Recommended: [REDcode](../redcode/) | With REDcode set up, EDGEmat needs no settings at all. REDcode also makes your mod project, packs it for the game, and shows garments in 3D ([View in 3D](view-in-3d.html)). Use REDcode 0.10.19 or later: older ones draw less in the 3D view |
 | To save your changes: a project | A folder that holds your mod's files. REDcode's **New Project** makes one ([Projects](../redcode/projects.html#make-a-new-project)). EDGEmat saves into it, and REDcode packs it into a mod ([Your mod in the game](in-the-game.html)) |
 | To wear the result: [REDnode](../rednode/install.html) 0.49.5 or later, in the game | Optional. Its Console gives V the item you changed |
 | Optional: an image service key | Only to make materials from words: your own Google Gemini or OpenAI key ([New Material](new-material.html)). Recoloring and everything else works without one |
@@ -66,11 +66,12 @@ code --install-extension edgemodders.edgemat
 
 ## First start
 
-An EDGEmat icon appears in the activity bar, the strip of icons down the far left edge of VS Code. It shows two corner brackets around a stack of layers. Click it. EDGEmat's sidebar has three views, top to bottom:
+An EDGEmat icon appears in the activity bar, the strip of icons down the far left edge of VS Code. It shows two corner brackets around a stack of layers. Click it. EDGEmat's sidebar has four views, top to bottom:
 
 | View | What it is |
 |---|---|
 | **Desk** | Garments you are working on, with your edits, until they go into a project. Empty at first. See [The Desk](desk.html) |
+| **Project** | What the open mod project holds for EDGEmat: its meshes, setups, materials and mask sets. It says "No project open" until you open one. See [The Project view](desk.html#the-project-view) |
 | **Game Materials** | Every surface and detail pattern in your game. See [Game Materials](game-materials.html) |
 | **Find** | Garments by their in-game name. Often folded at the bottom of the sidebar: click its **FIND** header to open it. See [Find](find.html) |
 

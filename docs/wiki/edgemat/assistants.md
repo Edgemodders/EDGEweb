@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEmat
 order: 13
 description: "Let an AI assistant such as Claude use EDGEmat for you: what to ask, the easy way to connect it with EDGEchat, connecting Claude Code yourself, the key for new materials, and every tool."
-reviewed: 2026-11-26
+reviewed: 2026-12-18
 ---
 
 # EDGEmat and <span class="y">assistants</span>
@@ -36,6 +36,7 @@ It works because EDGEmat comes with an **MCP server**: a small program that offe
 | "Make the Sturdy-stitched punk jeans dark green on both bodies, and save it into my project `C:\Mods\my_materials`." | The files it saved: a new setup and a mesh for each body. Then pack and install |
 | "Make a dark green snakeskin material and put it on the Light Azure composite-lined slim-fits, both bodies, in my project `C:\Mods\my_materials`." | A new material in your project, on both meshes. Needs an image service key |
 | "What parts does the vending machine in my project have? Put red car paint on its front and glass on its window." | Each part and what it wears, then the parts changed in your project. Pack it to see them |
+| "Put the Street tactical-fiber high-tops on EDGEmat's Desk and give their red material blue car paint." | The sneakers on the Desk, changed in the Desk line's own copy. Then "add that Desk line to my project" puts the changed mesh in |
 
 The assistant answers from the same data you see in EDGEmat, and names the files behind it, so you can open them yourself. Some asks match many items ("samurai" fits 19): the assistant then picks one from the list, or asks you.
 
@@ -67,11 +68,13 @@ The server comes with the EDGEmat extension. You need Claude Code installed.
 | After step 2 | "EDGEmat is connected to Claude Code, reading your image service and Tripo keys from REDcode's Keys. Start a new Claude Code session and ask it about a garment's materials." (Without the part about keys with an older REDcode.) |
 | After step 3 | Ask "Which EDGEmat tools do you have?": Claude lists tools whose names start with `mat_`. Or run `claude mcp list` in a terminal: `edgemat` shows as connected |
 
-This connects EDGEmat for every Claude Code session on your PC, whichever folder you start it in. If you connected an older EDGEmat before, this replaces that connection. You don't need to install anything else: if you don't have [Node.js](https://nodejs.org/), the server runs with the copy built into VS Code. If EDGEmat can't find Claude Code's `claude` command, it offers to copy the line for you to run yourself: see [Troubleshooting](troubleshooting.html#assistants).
+This connects EDGEmat for every Claude Code session on your PC, whichever folder you start it in. If you connected an older EDGEmat before, this replaces that connection. You don't need to install anything else: if you don't have [Node.js](https://nodejs.org/), the server runs with the copy built into VS Code. EDGEmat finds Claude Code's `claude` command where its installer puts it (`%USERPROFILE%\.local\bin`, or npm's folder), even when that folder is not on the Windows PATH. If it still can't find it, it offers to copy the line for you to run yourself: see [Troubleshooting](troubleshooting.html#assistants).
 
 The server finds your game and REDbridge the same way the extension does, so on a PC with REDcode set up it needs nothing more. It shares the extension's Game Materials list and Desk. If that list has never been built, ask the assistant: "Build the EDGEmat library." It can take a minute or two.
 
-{% include shot.html caption="Connect an Assistant" src="/assets/shots/edgemat/assistants-connect.png" alt="The Connect an Assistant (MCP) list: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file, under the hint Agents inside this editor already see EDGEmat's tools." shows="The Connect an Assistant (MCP) list in VS Code: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry, Reveal the server file, and the hint at the top." %}
+{% include shot.html caption="Connect an Assistant" src="/assets/shots/edgemat/assistants-connect.png" alt="The Connect an Assistant (MCP) list: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file, under the hint Agents inside this editor already see EDGEmat's tools." shows="The Connect an Assistant (MCP) list in VS Code: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry, Reveal in File Explorer, and the hint at the top." %}
+
+Since EDGEmat 0.4.0 the list's last choice is called **Reveal in File Explorer**, the name every EDGE tool uses (it was **Reveal the server file**). It shows the server's file in File Explorer.
 
 ## A key for new materials
 
@@ -109,16 +112,18 @@ You never have to name a tool: ask in plain words and the assistant picks. The n
 | `mat_edit` | Changes a setup's layers in words ("dark red", "glossy", "leather standard clean") and saves it into a project, as a new setup with its meshes. It picks the surface's closest color and says how close. It can also show the result without saving | [Changing a layer](setup-editor.html#changing-a-layer) and [Save to Project](setup-editor.html#save-to-project) |
 | `mat_generate` | Makes a material from words through Gemini or OpenAI with your key, and puts it on a garment's materials. It can make just the picture first, for you to look at | [New Material](new-material.html) |
 | `mat_from_image` | Makes a material from an image file, with no service or key, and puts it on a garment's materials | New Material › From an image file |
-| `mat_apply` | Puts a material that is already in your project on a garment's materials. This is how a material made earlier gets onto a garment. On a part of a prop in your project, it can also put a game surface in a color (`surface`, with `color` and `tile`), a game material (`mi`), or the model's own texture back (`model: true`). Those three need the server connected from EDGEmat, below | A garment: no button yet. A prop's part: [Use a Game Surface..., Use a Game Material... and Back to the Model's Texture](desk.html#a-props-parts) |
+| `mat_apply` | Puts a material that is already in your project on a garment's materials. This is how a material made earlier gets onto a garment. On a part of a prop in your project, it can also put a game surface in a color (`surface`, with `color` and `tile`), a game material (`mi`), or the model's own texture back (`model: true`). Given a Desk line's id (`desk_id`) in place of a project, it changes a game mesh on the Desk, and `game: true` puts the game's material back. Those need the server connected from EDGEmat, below | A garment: no button yet. A prop's part: [Use a Game Surface..., Use a Game Material... and Back to the Model's Texture](desk.html#a-props-parts); a game mesh's part: [Back to the Game's Material](desk.html#a-game-meshs-parts) |
 
 ### Newer tools
 
-These tools came with the last few releases. They are in the server you connect from EDGEmat, and in the npm package. EDGEchat has them from EDGEchat 0.2.1, which runs edgemat-mcp 0.3.4. The copy of the server inside REDnode is an earlier version and doesn't have them yet.
+These tools came with the last few releases. They are in the server you connect from EDGEmat, and in the npm package. EDGEchat 0.2.1 runs edgemat-mcp 0.3.4, so it has them all except the two new in EDGEmat 0.4.0 (`mat_layer_part` and `mat_mesh_decal`) and the Desk's `desk_id`. The copy of the server inside REDnode is an earlier version and doesn't have them yet.
 
 | Tool | Does | Needs | Tested |
 |---|---|---|---|
-| `mat_desk` | Lists the [Desk](desk.html), puts a mesh or setup on it, names, takes off and clears lines, and adds lines to a project. `mat_edit` can also save an edit on a Desk line | Nothing extra | Yes, with Claude Code |
-| `mat_parts` | Lists a prop's parts in your project and what each wears: the model's own texture, a game surface and its color, a game material, or one made in the project. Change one with `mat_apply` | Nothing extra | Outside VS Code with a test script. The same code passed in the game through the Desk's buttons |
+| `mat_desk` | Lists the [Desk](desk.html), puts a mesh or setup on it, names, takes off and clears lines, and adds lines to a project. `mat_edit` can also save an edit on a Desk line. Its list shows the parts changed on each line | Nothing extra | Yes, with Claude Code |
+| `mat_parts` | Lists a prop's parts in your project and what each wears: the model's own texture, a game surface and its color, layers through a mask, a game material, or one made in the project, with the looks that use each. With `desk_id`, a game mesh on the Desk. Change one with `mat_apply` | Nothing extra | Outside VS Code with a test script. The same code passed in the game through the Desk's buttons, on a project's prop and on a game mesh |
+| `mat_layer_part` | New in 0.4.0. Gives a prop's part several game surfaces in layers, each cut by a mask, such as rust and dirt over paint, as a new look of the mesh: [Layers on a prop's part](desk.html#layers-on-a-props-part). `keep` keeps the layers a part has already, under the new ones | A mask set in the project, such as one EDGEfab's weathering (in its next release) makes | Outside the game, and its look in REDcode's 3D view. Its look in the game is tested on EDGEfab's side |
+| `mat_mesh_decal` | New in 0.4.0. Writes a decal material into your project for a decal patch on a mesh: from one of the game's decals (graffiti, signs, stains, letters), or from your own PNG with see-through. Made for EDGEfab's decals | Nothing extra | Outside the game. Its look in the game is tested on EDGEfab's side |
 | `mat_materials` | Finds the game's materials that suit any shape, for a prop's part: glass, glows, tiling metals, woods and more, by words such as "glass" or "glow blue". Decals and materials painted for one mesh are left out. The first search reads them from your game once | Nothing extra | As `mat_parts` |
 | `mat_restyle` | Restyles a whole clothing item in one go. Asked about an item, it returns the item's look in plain words. Given changes in words ("red", "denim", "glossy"), it saves the changed setups into a project, with the item's meshes. It can also put a print such as "woodland camo" over a whole material | A print needs your Gemini or OpenAI key | From a test client, outside the game. The same code passed in the game inside Wardrobe Designer, below |
 | `mat_reshape` | A first version, experimental. Changes a garment's **shape** by words, a step at a time: it draws the item from four sides, an image service changes the picture, and Tripo, a service that makes 3D models from pictures, builds the new shape, which is fitted onto the garment. The new shape keeps the game's own materials, so every look of the item keeps its colors and can still be restyled; small parts on top, such as a hat's band and buckle, stay the game's own, bent onto the new shape. Ask for Tripo's painted texture instead and it uses that (`wears: "tripo"`). Only garments that move with one bone, such as hats, helmets and glasses, can be fitted so far. Others say so before anything is paid | An image service key (OpenAI's GPT Image by default) and your own Tripo key, in REDcode's Keys view or as `TRIPO_API_KEY`. One model costs about 60 Tripo credits | The method was seen working in the game on a cowboy hat, in three of its looks with the game's own materials (the band a little bent by the fit). The tool has not had a full test of its own |
@@ -136,11 +141,12 @@ For advanced setups. The server reads the game folder and REDbridge from VS Code
 | `--bridge <path>` | `REDBRIDGE_EXE` | `REDbridge.exe`, or its folder |
 | `--cache <folder>` | `EDGEMAT_CACHE` | Where Game Materials and the Desk live, `%LOCALAPPDATA%\EDGEmat` by default |
 
-The server file is at `%LOCALAPPDATA%\EDGEmat\mcp\edgemat-mcp.cjs`, the same path for every version. Each update of the extension refreshes it, so a connection keeps working. **Reveal the server file** in the Connect list shows it. The server reads keys from its environment first (`GEMINI_API_KEY`, `OPENAI_API_KEY` and `TRIPO_API_KEY`), then from REDcode's Keys view at each call (REDcode 0.10.16 or later; before EDGEmat 0.3.4 from its environment only).
+The server file is at `%LOCALAPPDATA%\EDGEmat\mcp\edgemat-mcp.cjs`, the same path for every version. Each update of the extension refreshes it, so a connection keeps working. **Reveal in File Explorer** in the Connect list shows it. The server reads keys from its environment first (`GEMINI_API_KEY`, `OPENAI_API_KEY` and `TRIPO_API_KEY`), then from REDcode's Keys view at each call (REDcode 0.10.16 or later; before EDGEmat 0.3.4 from its environment only).
 
 ## Good to know
 
 - The server sends no telemetry. Its only network calls go to the image service, and for `mat_reshape` to Tripo, whose key you gave it, and only when you ask for something that needs them. Claude Code talks to Claude with your own account.
 - It reads the game and never writes to it. It writes only into the project you name, and onto the Desk.
+- Each tool says whether it only reads or also changes files, so an assistant that heeds this, such as Codex, runs a read (`mat_find`, `mat_describe` and the like) without asking you each time. It still asks before `mat_desk`, whose remove and clear delete Desk work, and before the three that call an AI service on your key: `mat_generate`, `mat_reshape` and `mat_restyle`.
 - While it runs, the server starts its own REDbridge. That is normal.
 - Connected but Claude doesn't see the tools? See [Troubleshooting](troubleshooting.html#assistants).
