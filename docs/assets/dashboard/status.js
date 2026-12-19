@@ -9079,7 +9079,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD4",
-     "what": "For the deploy, what is left: the S3 bucket and its policy (step 5), the two shared secrets in GitHub (steps 6 and 7), and lifting the site's limit to your IP so GitHub can reach it. Done: DNS, the nginx site with HTTPS (2026-12-18, by the server session) and the production Auth0 tenant (2026-12-19, sign-in on with login.edgemods.ai). Worth a check: certbot renew --dry-run through the IP limit (docs/deploy.md, step 4)",
+     "what": "For the deploy, what is left: the S3 bucket and its policy (step 5), the two shared secrets in GitHub (steps 6 and 7), and lifting the site's limit to your IP so GitHub can reach it. Done: DNS, the nginx site with HTTPS (2026-12-18, by the server session) and the production Auth0 tenant (2026-12-19, sign-in on with login.edgemods.ai). Certificate renewal checked: it passes, the limit is on 443 only",
      "since": "2026-11-22"
     },
     {
