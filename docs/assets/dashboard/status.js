@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 17,
+   "ownerSeq": 18,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.20",
+   "version": "0.0.21",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9911,7 +9911,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.20, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.21, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
       "status": "built, tests pending"
      },
      {
@@ -9940,19 +9940,27 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "The MCP server, and Replace the Game's Own and Recolour as a Group of 0.0.20, have not passed their hand tests. The changes, the colour wheel, the light and Try in Game passed on 2026-12-19"
+     "The MCP server, and where a group goes and the Desk's folders of 0.0.21, have not passed their hand tests. Whether the game plays replaced effects is not seen yet"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
     {
-     "name": "In place of the game's own, a group in one colour, and tabs that come back after a reload (EDGEfx 0.0.20)",
-     "steps": 7,
+     "name": "Where a recoloured group goes, and folders on the Desk (EDGEfx 0.0.21)",
+     "steps": 5,
      "status": "not run",
      "waits": "owner",
+     "ref": "FX18",
+     "note": "From the owner's run: the group went into the project without asking. By script: npm run smoke, 70 of 70"
+    },
+    {
+     "name": "In place of the game's own, a group in one colour, and tabs that come back after a reload (EDGEfx 0.0.20)",
+     "steps": 7,
+     "status": "partly run",
+     "waits": "owner",
      "ref": "FX17",
-     "note": "For a Blackwall in another colour, as a mod. By script: npm run smoke, 66 of 66, puts a copy in place of the game's own, recolours four found effects into a project, and sees the tabs back after a reload. Not seen in the game: whether it plays the replaced ones"
+     "note": "The owner's run, 2026-12-19, on 0.0.20: steps 1 to 4 work. Steps 5 to 7, in the game, are put off at the owner's word and hold nothing up: they need the gun or a save near the attack. For a Blackwall in another colour, as a mod. By script: npm run smoke, 66 of 66, puts a copy in place of the game's own, recolours four found effects into a project, and sees the tabs back after a reload. Not seen in the game: whether it plays the replaced ones"
     },
     {
      "name": "An effect's light takes its colour, and the Blackwall's colours (EDGEfx 0.0.19)",
@@ -10179,7 +10187,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX17",
-     "what": "EDGEfx 0.0.20: recolour the Blackwall's effects as a group into a project, install it and see it in the game: the gun, then Songbird's attack (7 steps, on the Current Tests page)",
+     "what": "When there is a save for it, no hurry: install the mod with the recoloured Blackwall effects, and see the gun and Songbird's attack in the game (steps 5 to 7 of its test in EDGEfx's docs/testing.md)",
+     "since": "2026-12-19"
+    },
+    {
+     "ref": "FX18",
+     "what": "EDGEfx 0.0.21, in VS Code: recolour a group into a folder on the Desk, then put the folder in a project (5 steps, on the Current Tests page)",
      "since": "2026-12-19"
     }
    ],
