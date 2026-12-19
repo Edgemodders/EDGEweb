@@ -9916,7 +9916,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X3",
-      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built in 0.0.24, its hand test not run; next, in the plan: another sheet picked, or one made from words through EDGEmat",
+      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built and passed in the game on 2026-12-19 (0.0.25); next, in the plan: another sheet picked, or one made from words through EDGEmat",
       "status": "in progress"
      },
      {
@@ -9948,10 +9948,10 @@ window.EDGE_STATUS = {
     {
      "name": "Another picture: a sheet of the game's, and an image of one's own, on an emitter (EDGEfx 0.0.25)",
      "steps": 6,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX19",
-     "note": "X3's first step, agreed by the owner on 2026-12-19. By script: 894 of 901 of the game's emitters took another sheet, none broken; npm run smoke picks from the gallery and from disk, saves and plays. The owner is at step 5 on 2026-12-19: the effect's page could not show an image of one's own, fixed in 0.0.25, and the step named an emitter that cannot show one, changed"
+     "note": "All worked, the owner, 2026-12-19, on 0.0.25. X3's first step, agreed by the owner on 2026-12-19. By script: 894 of 901 of the game's emitters took another sheet, none broken; npm run smoke picks from the gallery and from disk, saves and plays. The owner is at step 5 on 2026-12-19: the effect's page could not show an image of one's own, fixed in 0.0.25, and the step named an emitter that cannot show one, changed"
     },
     {
      "name": "Where a recoloured group goes, and folders on the Desk (EDGEfx 0.0.21)",
@@ -10210,7 +10210,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX19",
      "what": "EDGEfx 0.0.24: give a fire's emitter another picture sheet, then an image of your own, and see both in the game (6 steps, on the Current Tests page)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-19"
     }
    ],
    "risks": [
