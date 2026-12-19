@@ -7936,13 +7936,14 @@ window.EDGE_STATUS = {
     "version": "first release",
     "needs": [
      "The owner's Tests A to D (in VS Code, about 45 minutes): begun 2026-12-07. A passed (its new spot S16, the clip tooltip, not run); B and C passed; D passed on 2026-12-08",
-     "The owner's Tests E to I (in the game, with the game app; about 85 minutes): E partly run (E1, E2, E3, E5 pass), the rest not run",
+     "The owner's sitting in the game on the Current Tests page (about 70 minutes after one Deploy): K lines, E's open steps, F adjust, G pins, I sound",
+     "The owner's four decisions: weather on game 2.51, Pause and Resume, lines needing EDGEquest's next release, and made animations in the first preview (DR21)",
      "GitHub setup: the social preview; whether the publish secrets reach the repo is unchecked (Pages is on since 2026-11-18)",
      "A Nexus page",
      "A Nexus summary block for the release's version in CHANGELOG.md (EDGEdirector #1 is done: the notes script checks it)"
     ],
     "state": "gated",
-    "gatesBy": "EDGEdirector session, 2026-12-08",
+    "gatesBy": "EDGEdirector session, 2026-12-18",
     "gates": [
      {
       "what": "The scope of the first release is what is built: timeline, cast, preview, transitions, sequences, sets, Play in Game, adjust, pins, weather, audio and the viewpoint, without the camera (D6c) and packing (D7). The owner's word of 2026-12-08",
@@ -7958,22 +7959,51 @@ window.EDGE_STATUS = {
       "done": "2026-12-09"
      },
      {
-      "what": "The game's frameworks updated for game 2.51 (the game was updated on 2026-12-08): until then the owner can run nothing in the game"
+      "what": "The game's frameworks updated for game 2.51 (the game was updated on 2026-12-08): the game runs again, and REDnode 0.97.0 is released for 2.51",
+      "done": "2026-12-14"
      },
      {
-      "what": "The game app 0.9.0 deployed into the game from the owner's EDGEdeck (the test build is there and on), so that the F5 window's Play in Game reaches it",
+      "what": "The rounds by script of spoken lines (built after the scope was set, 0.0.54 to 0.0.59 with the game app 0.11.1): every step passed but the owner's Look",
+      "done": "2026-12-14"
+     },
+     {
+      "what": "The game app 0.11.1 deployed into the game from the owner's EDGEdeck (the test build is there and on; the game has 0.11.0), so that the F5 window's Play in Game reaches it, and Test K: spoken lines in the game",
       "refs": [
-       "DR16"
+       "DR20"
       ]
      },
      {
-      "what": "The owner's Tests E to I in the game: E partly run (open: E10, E12 to E14, and E15 and E16 for the viewpoint); F adjust, G pins, H weather and I sound not run",
+      "what": "The owner's Look at the line lane",
       "refs": [
-       "DR1"
+       "DR19"
       ]
      },
      {
-      "what": "Pause and Resume in the game (Test E's E8b, a fault: the hold comes late and Resume does not go on in place). Its fix waits on REDnode #68, far down REDnode's order, so the release needs the owner's word: ship it as a known fault, hide Pause, or wait",
+      "what": "The owner's Tests E to I in the game: E partly run (open: E10, E12 to E14, and E15 and E16 for the viewpoint); F adjust, G pins and I's in-game steps not run",
+      "refs": [
+       "DR1",
+       "DR10",
+       "DR11",
+       "DR13"
+      ]
+     },
+     {
+      "what": "Weather in the game (Test H's H4 to H8) cannot be tested: REDnode's weather call is off on game 2.51. The release needs the owner's word: ship with it marked as not working on 2.51 (recommended), or wait for REDnode",
+      "go": true
+     },
+     {
+      "what": "Pause and Resume in the game (Test E's E8b, a fault; REDnode's workspot spike of 2026-12-15 confirmed that the route holds nothing). A fix waits on REDnode #68, so the release needs the owner's word: hide Pause and Resume in the preview (recommended), ship it as a known fault, or wait",
+      "go": true
+     },
+     {
+      "what": "Lines need EDGEquest's speaking scene writer, which is on EDGEquest's main and unreleased. The owner's word: release with lines marked as needing EDGEquest's next release (recommended), or wait for it",
+      "go": true
+     },
+     {
+      "what": "Made animations in the game (clips from REDcode and EDGEanim, which the owner named on 2026-12-15 as the tool's main appeal; today they play only in the preview): the plan's five questions, M5 being whether it is in the first preview (recommended: yes; then it is built, run by script, and Test L in the game)",
+      "refs": [
+       "DR21"
+      ],
       "go": true
      },
      {
