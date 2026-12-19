@@ -4,7 +4,7 @@ nav_title: Into the game
 section: EDGEwave
 order: 5
 description: "Add to Project in EDGEwave: replace one game sound, replace or silence everything an event plays through REDmod, add a new named sound, or give a REDnode package a sound. Which to pick, what to switch on, how to hear it, and how to take it out."
-reviewed: 2026-12-05
+reviewed: 2026-12-18
 ---
 
 # Into the <span class="y">game</span>
@@ -15,7 +15,7 @@ The button is at the right end of the editor's Mix bar. Up to EDGEwave 0.1.0 it 
 
 | On this page | |
 |---|---|
-| [Which should I pick?](#which-should-i-pick) | The six routes, in one table |
+| [Which should I pick?](#which-should-i-pick) | The routes, in one table |
 | [What goes in, and what it replaces](#what-goes-in-and-what-it-replaces) | Two separate choices |
 | [Replace one sound](#replace-one-sound) | An override |
 | [Replace everything an event plays](#replace-everything-an-event-plays) | Through REDmod, with the setting it needs |
@@ -37,6 +37,7 @@ The game plays sounds by **event**, such as `w_melee_katana_equip`. An event can
 | Change one recording of a sound effect | **Override sound `<hash>`** | The simplest: nothing to switch on. If the event has other variations, the game still plays those some of the time. Doesn't combine with other mods that override sounds |
 | Change everything an event plays | **Replace the event `<event>`, every variation, with REDmod** | One sound for every variation. Needs [the REDmod setting](#the-redmod-setting). Works beside other mods |
 | Make a sound go away | **Silence the event `<event>`, every variation, with REDmod** | The same, with silence |
+| Put your own sound in place of a game sound that isn't in your mix | **Pick a game sound to replace...** | Pick it from the game's list, then override it, or replace or silence its event. New in EDGEwave 0.4.0 |
 | Replace an event whose name you know, without having its sound open | **Replace a game event by name...** | As Replace, for a name you type |
 | Add a sound that replaces nothing, for a quest, a scene or a script to play | **A new sound for this project...** | Gets a name of its own. [EDGEquest](../edgequest/music-sound.html) offers it in its pickers |
 | Give a [REDnode](../rednode/) mod a sound its code plays | **In a REDnode package, for its code to play...** | No REDmod needed, and it takes voice lines too |
@@ -66,11 +67,13 @@ That makes a straight swap easy. Say track 1 is a sound file of your own, and tr
 
 1. **This project**: **A new sound for this project...**, always first.
 2. One group for each game sound effect on a ticked track, in lane order, headed `Track 2 · <event> · <hash>`. Each group has **Override sound**, **Replace the event** and **Silence the event**.
-3. **Any game event**: **Replace a game event by name...**.
+3. **Any game sound**: **Pick a game sound to replace...**, then **Replace a game event by name...**.
 4. Groups for game sounds on unticked tracks, marked **not in the mix**.
 5. **REDnode**: **In a REDnode package, for its code to play...**.
 
-The route you used last on this sound is marked **last time**. If no track holds a game sound effect, groups 2 and 4 are missing. To override a game sound with a mix made only from your own files, add the game sound with **Add Sound**, untick its lane, then open the list again.
+The route you used last on this sound is marked **last time**. If no track holds a game sound effect, groups 2 and 4 are missing.
+
+**A mix made only from your own files** can still replace a game sound: choose **Pick a game sound to replace...**, find the sound in the game's list as in **Add Sound**, and pick what to do with it. EDGEwave keeps that sound as an unticked track, so it isn't heard in your mix and is in the list next time.
 
 {% include shot.html caption="The Add to Project list" src="/assets/shots/edgewave/into-the-game-add-to-project.png" alt="The Add to Project list: A new sound for this project, Override sound 746693166, Replace the event w_melee_katana_equip, Silence the event, Replace a game event by name, and In a REDnode package." shows="The list titled 'Add to Project: what should the mix replace?': A new sound for this project at the top, a group headed Track 2 with Override sound, Replace the event and Silence the event, then Any game event, a group marked not in the mix, and In a REDnode package at the bottom, one row marked last time." %}
 
@@ -147,7 +150,7 @@ A sound played as **2D** follows the game's sound effects volume slider, even if
 A **REDnode package** is a mod that runs in the game through [REDnode](../rednode/). This route gives a package a sound that only its own code plays, beside the game's sound. It needs no REDmod and no game format, so it also takes a voice line.
 
 1. Press **Add to Project...** and choose **In a REDnode package, for its code to play...**.
-2. Pick a package EDGEwave found, or make one: **New package in the project...** (it ships with your mod) or **New package in the game folder...** (for trying a sound out; offered when REDnode is installed in the game). A new package needs an id: small letters, digits and dashes.
+2. Pick a package EDGEwave found (when two have the same name, their rows start with the id, such as `my-sounds · MyMod`), or make one: **New package in the project...** (it ships with your mod) or **New package in the game folder...** (for trying a sound out; offered when REDnode is installed in the game). A new package needs an id: small letters, digits and dashes.
 3. Name the sound. The package's code plays it by this name.
 4. Pick the volume slider it follows: **Sound effects**, **Dialogue** or **Music**.
 
@@ -176,7 +179,7 @@ The game reads its sounds once, when it starts. So after Add to Project:
 | Replace, Silence, a new sound | Steps 1 to 4, with [the REDmod setting](#the-redmod-setting) on **before** you pack, and the game started with **Run Game** | Your version every time. Started from Steam, GOG or a shortcut, the game ignores REDmods, and you hear the original |
 | A REDnode package in the game folder | Nothing more: REDnode starts it while the game runs | The sound once, when a save is loaded |
 
-**Don't swap a sound mod into a running game.** EDGEwave's message warns against it: with older tools, a sound archive swapped in crashed the game seconds later. REDcode's **Pack and Play** now swaps through REDnode, which was built to do it safely, but that has not been tested on the current game version. Install and restart.
+**With the game running,** install and restart is the tested way. After an override, EDGEwave's message also names REDcode's **Pack and Play**: with REDnode in the game, it swaps the sound into the running game, and REDnode reloads the game's sound index. A sound that just played may keep its old version until the game loads it again. EDGEwave has not tested that swap itself. With REDcode older than 0.10.4, don't: its swap used another tool, and the game crashed seconds later.
 
 If REDmod refuses a sound, its log says why: `tools\redmod\bin\REDmodLog.txt` in the game folder. No change at all? See [Troubleshooting](troubleshooting.html#in-the-game).
 
@@ -198,15 +201,15 @@ More about the format: [Packing as a REDmod](../redcode/pack-install.html#packin
 
 ## Voice lines
 
-You can open, edit and make voice lines, but EDGEwave can't yet put one back into the game **as dialogue**. The game wants dialogue in a format, `.wem`, that only Audiokinetic's Wwise tool makes, and EDGEwave can't include Wwise. When a voice line is in your mix, Add to Project says so.
+The game wants dialogue in a format, `.wem`, that only Audiokinetic's Wwise tool makes.
 
-What you can do today with a line you made:
+**A quest's own lines** can be real dialogue. [Voice Lines](voice-lines.html#real-dialogue-through-wwise) makes the `.wem` files through your own Wwise, and an EDGEquest later than 0.1.1 (not released yet) has the game play them. A line made that way was heard in the game with its subtitle on 2026-12-05.
+
+**One of the game's own lines** can't be replaced yet from Add to Project: when a voice line is in your mix, it says so. What you can do with a line you made:
 
 - play it in place of a sound event, with **Replace a game event by name...**;
 - make it **a new sound for this project**, and let a quest or a script play it;
 - give it to a **REDnode package**.
-
-Real dialogue through your own Wwise install is built, and a line made that way was heard in the game with its subtitle on 2026-12-05. It comes with EDGEwave's and EDGEquest's next releases.
 
 ## Other sound mods
 
@@ -252,11 +255,13 @@ From EDGEwave's test record, on the developer's PC:
 | What | Result |
 |---|---|
 | An override of the katana's draw sound, also from a mix where the game sound was on a later track or unticked | Heard |
+| An override from **Pick a game sound to replace...**, with a mix of the tester's own file (the katana's draw) | Heard |
+| A quest line made a `.wem` by Voice Lines, with a build of EDGEquest newer than 0.1.1 | Heard, with its subtitle |
 | An event replaced through REDmod (a vending machine's can, as **Room**) | Heard |
 | An event silenced (the katana's draw) | Silent, as it should be |
 | A new named sound, played by an EDGEquest quest from a beat and from a scene, as 2D and with a position | Heard |
 | A sound in a REDnode package made in the game folder, on the Dialogue slider | Heard |
 | A REDnode package made in the project, started after Pack and Install while the game runs | Not confirmed |
 | An override packed with the REDmod setting on | Not tested |
-| A sound mod swapped into the running game | Not tested on the current game version |
+| A sound mod swapped into the running game with Pack and Play | Not tested by EDGEwave |
 | REDmod sounds in formats other than EDGEwave's own 48 kHz, 16-bit WAV | Not tested, and EDGEwave writes no other |

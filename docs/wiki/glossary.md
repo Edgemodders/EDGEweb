@@ -3,7 +3,7 @@ title: Glossary
 section: Start here
 order: 4
 description: "Plain-language definitions of the Cyberpunk 2077 modding terms and EDGE terms this wiki uses, grouped by subject, each with its own link."
-reviewed: 2026-12-01
+reviewed: 2026-12-18
 ---
 
 # <span class="y">Glossary</span>
@@ -212,6 +212,6 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="sound-pack"></a>Sound pack (`.opuspak`) | A file that holds many of the game's sound effects packed together. An override adds one to your project |
 | <a id="take"></a>Take | One attempt from a voice tool. You keep the one you like |
 | <a id="variation"></a>Variation | One of the recordings a sound event can play. The game picks one each time, so the same action doesn't always sound the same |
-| <a id="voice-clone"></a>Voice clone | A copy of a voice, made by ElevenLabs from a recording. EDGEwave clones only your own recordings: it never sends the game's audio |
+| <a id="voice-clone"></a>Voice clone | A copy of a voice, made by ElevenLabs from a recording. EDGEwave asks whether you have the right before it sends any of the game's audio. See [Voice clones](edgewave/voices.html#voice-clones) |
 | <a id="voice-line"></a>Voice line | One spoken line of dialogue, a `.wem` file in the game |
 | <a id="wem"></a>`.wem` | The game's format for voice lines. Only Audiokinetic's Wwise tool makes it, which is why new voiced lines are not in the game yet |

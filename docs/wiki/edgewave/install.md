@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEwave
 order: 1
 description: "What EDGEwave needs, installing it from the VS Code Marketplace or Open VSX, the first start, hearing your first game sound, and where EDGEwave keeps its files."
-reviewed: 2026-11-22
+reviewed: 2026-12-18
 ---
 
 # Install and set up <span class="y">EDGEwave</span>
@@ -37,6 +37,7 @@ Or get the [EDGEkit app](../edgekit/install.html), one editor with REDcode, EDGE
 | [REDcode](../redcode/) 0.10.3 or later, set up with REDbridge | Installed with EDGEwave. EDGEwave reads every game sound through it, and does not run without it |
 | A project | A folder that holds your mod's files. REDcode's **New Project** makes one ([Projects](../redcode/projects.html#make-a-new-project)). EDGEwave saves your sounds into it, and REDcode packs it into a mod. You can listen to game sounds without one |
 | Optional: [REDnode](../rednode/install.html) in the game | For **Play in the Game**, for sounds that REDnode mods play, and for EDGEwave Voice. Not needed to replace a game sound |
+| Optional: Wwise 2023.1.14 | Only to turn a quest's voiced lines into files the game plays. Free, from Audiokinetic. See [Real dialogue, through Wwise](voice-lines.html#real-dialogue-through-wwise) |
 | Optional: an [ElevenLabs](https://elevenlabs.io) account and API key | Only for the [voice tools](voices.html). Each use spends your ElevenLabs credits. Everything else works without one. The key is kept in REDcode's Keys (REDcode 0.10.16 or later), shared by every EDGE tool |
 
 ## Install EDGEwave

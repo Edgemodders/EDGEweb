@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEwave
 order: 10
 description: "What to do when EDGEwave shows no game sounds, a sound won't play, Add to Project lacks a row, you hear no change in the game, ElevenLabs refuses your key, or an assistant can't see EDGEwave."
-reviewed: 2026-11-26
+reviewed: 2026-12-18
 ---
 
 # Troubleshooting <span class="y">EDGEwave</span>
@@ -77,13 +77,13 @@ EDGEwave updates itself, and many problems are fixed in a newer version. If some
 |---|---|
 | "Open a REDcode project first" | Open your project's folder in VS Code, or make one with **REDcode: New Project** |
 | "No track is in the mix" | Tick at least one lane's box |
-| No **Override sound** or **Replace the event** rows | No track holds a game sound effect. Add the sound you want to replace with **Add Sound**, untick its lane if it should not be heard, and open the list again. See [What goes in, and what it replaces](into-the-game.html#what-goes-in-and-what-it-replaces) |
+| No **Override sound** or **Replace the event** rows | No track holds a game sound effect. Choose **Pick a game sound to replace...** and find the sound there. See [What goes in, and what it replaces](into-the-game.html#what-goes-in-and-what-it-replaces) |
 | "Voice lines cannot replace a game line yet" | Expected: see [Voice lines](into-the-game.html#voice-lines). The list still offers the routes that work |
 | "REDcode could not import ..." | REDcode's log says why: open the Output panel and choose **REDcode**. An old REDbridge is the usual cause: run **REDcode: Update REDbridge** |
 | "REDmod custom sounds need REDcode to pack the mod as a REDmod" | Press **Open Setting** in the message and tick `redcode.pack.redmod`. See [The REDmod setting](into-the-game.html#the-redmod-setting) |
 | A question before replacing an event's sound | The project already has a sound for that event, made from another sound document. **Replace** if you mean to |
 | A name is refused for a new sound | It is the name of one of the game's own events. Pick another, or use **Replace a game event by name...** if replacing is what you want |
-| Two rows read the same in the package list | The packages have the same name. Tell them apart by the id beside each |
+| Two rows read the same in the package list | The packages have the same name. Since EDGEwave 0.4.0 such rows start with the package's id |
 
 ## In the game
 
@@ -97,7 +97,7 @@ EDGEwave updates itself, and many problems are fixed in a newer version. If some
 | A silenced event still sounds | The same: other events play with it. Test Silence on an event that sounds alone |
 | My new sound, but from one side | A sound with a position plays from V and can seem off-centre. Add it again as **The same everywhere (2D)** |
 | My sound, too loud or too quiet | Change it in the mix (**Level**, or the Master's **Gain**), then Add to Project again. The `gain` number in `info.json` has no effect that we could hear |
-| The game closes a few seconds after a sound mod was swapped in while it ran | Swapping a sound mod into a running game is untested on the current game version, and crashed it with older tools. Start the game again, and use **Pack and Install** with the game closed from then on |
+| The game closes a few seconds after a sound mod was swapped in while it ran | REDcode before 0.10.4 swapped sounds with another tool, which crashed the game. Update REDcode: its **Pack and Play** now swaps through REDnode. If it still happens, use **Pack and Install** with the game closed |
 | My recolored clothes vanished after I made a REDmod sound | The setting packs the whole project as a REDmod. Start the game with **Run Game**. See [The REDmod setting](into-the-game.html#the-redmod-setting) |
 | A REDnode package's sound doesn't play | The package plays it once, when a save is loaded. Check REDnode's launcher (**F10**) for the package and its state |
 
@@ -115,8 +115,12 @@ To take a sound mod out, see [Take it out again](into-the-game.html#take-it-out-
 | A message about quota or credits | Your ElevenLabs account has none left. That is between you and ElevenLabs: a new key does not help |
 | The log says ElevenLabs refused 48000 Hz | Nothing to do. Your plan doesn't offer that quality, and EDGEwave uses 24000 from then on |
 | "Pick a voice, or select a voice line to speak in its voice." | Choose a voice in the list. Or close the window, select a voice line's lane and open Speak Line again |
+| Re-Voice spoke the words of another take | The **Line** menu at the top of the window says which line is sent. A take you just made is a line too: pick the one you mean |
+| EDGEwave asks whether you have the right to send the game's audio | The line is from the game, and the tool would send it to ElevenLabs. **I have the right to send it** goes on, **Cancel** sends nothing. See [Voice clones](voices.html#voice-clones) |
+| "Cancelled: nothing was sent to ElevenLabs." | You said no to that question |
 | "Cancelled: no clone was made." | You said no to the question about cloning. Nothing was sent. See [Voice clones](voices.html#voice-clones) |
-| **In the selected line's voice** is off, or Re-Voice's buttons are off, saying the game's own audio is not sent | Expected: EDGEwave never sends the game's audio to ElevenLabs. Use one of your voices, or [design a character's voice](voices.html#character-voices) |
+| **In a voice line's voice** is off | The mix has no voice line. Add one, or tick **Voice line** on a recording of your own |
+| Re-Voice's buttons are off, saying the game's own audio is not sent | That is EDGEwave 0.3.0. Update: since 0.4.0 EDGEwave asks instead |
 | ElevenLabs refuses to clone a voice | ElevenLabs can block voices, and its rules forbid cloning a real person's voice without consent. EDGEwave can't change that |
 | EDGEwave asks whether a tool may spend your credits | Another EDGE tool, such as REDcode's [Lip Sync editor](../redcode/lipsync.html#adding-a-line), asked EDGEwave to speak a line. Answer once: EDGEwave keeps the answer for that tool. See [Character voices](voices.html#character-voices) |
 | "That take is gone: generate it again." | Takes live only while the window is open, and only the last 20. Generate again |
@@ -128,7 +132,9 @@ To take a sound mod out, see [Take it out again](into-the-game.html#take-it-out-
 |---|---|
 | "no quest has voice lines here yet" | **Voice Lines...** only reopens a quest voiced before. Start from EDGEquest's Storyboard: [Voice a quest](voice-lines.html#voice-a-quest) |
 | "No voice chosen for ..." | Pick a voice for that speaker at the top of the panel |
-| Voiced lines are silent in the game | Expected for now: they play as subtitles only. See [Voice a quest](voice-lines.html#voice-a-quest) |
+| Voiced lines are silent in the game | 1. The takes need their `.wem` files: the line under the panel's header counts them. 2. EDGEquest must be later than 0.1.1, which is not released yet. Until then lines are subtitles only. See [Real dialogue, through Wwise](voice-lines.html#real-dialogue-through-wwise) |
+| "Wwise 2023.1.14 was not found ..." | Press **Where to get Wwise**, install that version from Audiokinetic's Launcher, then **Look Again**. Installed elsewhere? Set `edgewave.wwise.path` ([Settings](settings.html#settings)) |
+| A take has no `.wem` mark, and the panel names it in the warning colour | Wwise refused it, and the line says why. Press **Try Again** |
 | Lines I voiced show **no take** again, and the panel lists them twice | The lines' ids changed in the story file. This happened once in testing and its cause is not known. The takes are still on disk. Please [report it](https://github.com/Edgemodders/EDGEwave/issues) with the last thing you did |
 | EDGEwave Voice: "No ElevenLabs API key yet" | Paste the key in its window in the game. A key set in VS Code doesn't reach the game |
 | EDGEwave Voice's window won't open | With a save loaded, switch EDGEwave Voice off and on in REDnode's launcher |

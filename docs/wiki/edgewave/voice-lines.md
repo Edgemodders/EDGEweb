@@ -3,8 +3,8 @@ title: Voices for quests and mods with EDGEwave
 nav_title: Voices for quests and mods
 section: EDGEwave
 order: 7
-description: "Voice Lines gives every line of an EDGEquest quest a voice through ElevenLabs. EDGEwave Voice for REDnode lets REDnode mods speak text aloud in the running game. How to set each up, what it costs, and what works in the game today."
-reviewed: 2026-11-22
+description: "Voice Lines gives every line of an EDGEquest quest a voice through ElevenLabs, and makes it real dialogue with your own Wwise. EDGEwave Voice for REDnode lets REDnode mods speak text aloud in the running game. How to set each up, what it costs, and what works in the game today."
+reviewed: 2026-12-18
 ---
 
 # Voices for quests and <span class="y">mods</span>
@@ -15,6 +15,7 @@ Two features voice many lines at once. Both use [ElevenLabs](https://elevenlabs.
 |---|---|
 | [Voice a quest](#voice-a-quest) | Voice Lines, for a quest written in EDGEquest |
 | [The Voice Lines panel](#the-voice-lines-panel) | Voices, takes, and fixing one line |
+| [Real dialogue, through Wwise](#real-dialogue-through-wwise) | The `.wem` files the game plays |
 | [How a line is spoken](#how-a-line-is-spoken) | Delivery tags and the model |
 | [EDGEwave Voice for REDnode](#edgewave-voice-for-rednode) | Mods that speak, in the running game |
 | [For mod authors](#for-mod-authors) | Calling EDGEwave Voice from your mod |
@@ -23,12 +24,13 @@ Two features voice many lines at once. Both use [ElevenLabs](https://elevenlabs.
 
 [EDGEquest](../edgequest/) is EDGE's quest maker: you write a quest's story, with its dialogue, and it builds the quest. **Voice Lines** takes that quest's lines and gives each one a spoken take.
 
-> **In the game, the lines are still subtitles only.** Voice Lines makes each take as a WAV file in your project, where you can hear and edit it. Putting those takes into the game as real dialogue needs the `.wem` format, which is not there yet ([Voice lines](into-the-game.html#voice-lines)). Voice your quest now and the takes are ready when it is.
+> **To hear the lines in the game you need two more things.** Wwise, a free sound tool on your PC, which EDGEwave uses to make each take a file the game plays ([below](#real-dialogue-through-wwise)). And an EDGEquest later than 0.1.1, which tells the game about those files: it is built, and not released yet. Until then the lines show as subtitles only. Voice your quest now, and the takes are ready.
 
 | You need | |
 |---|---|
 | EDGEquest, with a quest that has lines | The lines come from its Storyboard |
 | An ElevenLabs key | [Your key](voices.html#your-key). Every line voiced spends credits, and each of V's lines is voiced twice, once for each of V's voices |
+| Optional: Wwise 2023.1.14 | Free, from Audiokinetic. Only to make the files the game plays. See [Real dialogue, through Wwise](#real-dialogue-through-wwise) |
 
 **To start:**
 
@@ -65,6 +67,29 @@ To come back to a quest you voiced before, run **EDGEwave: Voice Lines...** from
 Your voice choices are remembered for the quest. The takes are in your project, in `source\raw\edgewave\voice\<quest>`: one WAV per take, named the way the game names voice files, and `voice.json`, the record of what was made from what. Since EDGEwave 0.3.0 each take also has `<take>.timings.json` beside it: when each letter is spoken, for lip sync later. It costs nothing extra. Takes made before 0.3.0 have none.
 
 {% include shot.html caption="The Voice Lines panel" src="/assets/shots/edgewave/voice-lines-panel.png" alt="The Voice Lines tab for the quest door_mystery: 3 lines, 3 voiced, 0 to voice, the Model menu on eleven_v3 and Generate All, a voice picked for female V and for male V, and three of V's lines marked voiced, each with F and M takes, play buttons, Use a file, Studio and Regenerate." shows="The Voice Lines tab for a quest: the header with the count of voiced lines, the Model menu and Generate All, the voice pickers for V's two voices and one other speaker, and three lines with their F and M takes, play buttons, and the Use a file, Studio, Regenerate and Previous buttons." %}
+
+## Real dialogue, through Wwise
+
+The game plays dialogue from `.wem` files, a format that only Audiokinetic's **Wwise** makes. Since EDGEwave 0.4.0, Voice Lines makes each take a `.wem` through the Wwise on your own PC. It is free, spends no credits, and nothing leaves your PC. EDGEwave can't include Wwise, so you install it yourself.
+
+1. If the panel says "Wwise 2023.1.14 was not found", press **Where to get Wwise**. Audiokinetic's page has its Launcher.
+2. In the Launcher, install **Wwise 2023.1.14**. That version exactly: it is the one the game uses. Other versions can sit beside it.
+3. Back in the panel, press **Look Again**.
+
+From then on it works by itself: after each new take, and when the panel opens.
+
+| What you should see | |
+|---|---|
+| Under the panel's header | `.wem for the game: 8 of 8 takes`, with Wwise's version. When the quest has lines this tab doesn't show, it counts both: `8 of 8 takes here, 16 of 16 in the quest` |
+| Beside a take | A small `.wem` mark. Hover over it for the file's path in the game |
+| In the project | The files under `source\archive`, in the folder EDGEquest names for your quest, so they are packed with your mod |
+
+| Good to know | |
+|---|---|
+| **Wwise somewhere else** | Set `edgewave.wwise.path` to it, or to `off` to make no `.wem` files ([Settings](settings.html#settings)) |
+| **A take changed** | Its `.wem` is made again, also after you render the take in the **Studio** |
+| **Heard in the game** | Yes: on 2026-12-05 a line voiced this way played in its voice, with its subtitle, on the developer's PC, with a build of EDGEquest newer than 0.1.1 |
+| **Lips** | EDGEwave makes the sound only. A quest's new lines have no lip movement from it |
 
 ## How a line is spoken
 
@@ -112,7 +137,7 @@ Good to know:
 - **To rename a voice** or change the default, edit `voices.json`. Running **Voices for REDnode...** again keeps the names you have.
 - **Without VS Code**, the package is also a download of its own, `edgewave-voice-<version>.zip`, on EDGEwave's [releases page](https://github.com/Edgemodders/EDGEwave/releases) and as an optional file on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493). Unzip it into the game folder. The zip has no `voices.json`: the command in step 1 makes it.
 - **A voice belongs to one ElevenLabs account.** A mod you share with other players needs their own key and voices.
-- **No game voice is cloned.** EDGEwave never sends the game's audio to ElevenLabs ([Voice clones](voices.html#voice-clones)). For a game character, use one of your voices or [design one from a description](voices.html#character-voices).
+- **For a game character,** use one of your voices or [design one from a description](voices.html#character-voices). EDGEwave sends none of the game's audio to ElevenLabs unless you confirm you have the right to ([Voice clones](voices.html#voice-clones)).
 
 The cached lines are in the package's `.cache` folder, up to 200 MB. The oldest go first.
 

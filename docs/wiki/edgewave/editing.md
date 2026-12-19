@@ -4,7 +4,7 @@ nav_title: Edit and mix
 section: EDGEwave
 order: 4
 description: "EDGEwave's sound editor, top to bottom: listening and selecting, each edit in plain words, tracks and the mix, effects and the Radio, Holocall, PA speaker and Muffled presets, the keys, and Render WAV."
-reviewed: 2026-11-13
+reviewed: 2026-12-18
 ---
 
 # Edit and <span class="y">mix</span>
@@ -97,7 +97,9 @@ Without Shift, VS Code opens a dropped file in a tab of its own, and EDGEwave ne
 
 | What you should see | |
 |---|---|
-| A new track | One more lane at the bottom, selected, named by its number and its sound: `2 · <event> · <hash>` for a sound effect, `2 · <file name>` for a file |
+| A new track | One more lane **on top**, selected, and the others move down one. Each lane is named by its number and its sound: `1 · <event> · <hash>` for a sound effect, `1 · <file name>` for a file. The mix keeps the name of its first sound |
+
+Up to EDGEwave 0.3.0 a new track went to the bottom.
 
 ### Place and shape a track
 
@@ -149,17 +151,17 @@ A reverb's echo rings on after the sound ends. EDGEwave keeps that tail when it 
 
 1. Open a game sound effect, for example the katana sound from the [tutorial](tutorial.html).
 2. In **Game Assets**, filter for `judy q307`, unfold **Voice lines** and press **+** on one of Judy's lines.
-3. Click the new lane. In the **Effects** pane, choose **Preset...**, then **Radio**.
+3. Click the new lane, on top. In the **Effects** pane, choose **Preset...**, then **Radio**.
 4. Drag the line's clip a little to the right, so it starts after the first sound.
 5. Press `Shift+Space`.
 
 | What you should see | |
 |---|---|
-| After step 2 | A second lane with the line. The header's **Voice line** box is ticked while it is selected |
+| After step 2 | A second lane, on top, with the line. The header's **Voice line** box is ticked while it is selected |
 | After step 3 | Five effects in the Effects pane |
 | After step 5 | The first sound plays clean, then Judy's line comes through a radio |
 
-Untick the first lane and press `Shift+Space` again: now only the line plays.
+Untick the first sound's lane, now the lower one, and press `Shift+Space` again: only the line plays.
 
 ## Render a WAV
 
@@ -170,7 +172,7 @@ You don't need it to get a sound into the game: **Add to Project** renders by it
 | | |
 |---|---|
 | **Where it goes** | Beside the sound document, with the same name: `<name>.wav`. For a `.wav` you opened from disk it is `<name>.edit.wav`, so your original is kept. The **Render** rows in the Master pane show the file |
-| **Sample rate** | How finely the sound is stored. Leave it on **As the first track** unless another program asks for a rate |
+| **Sample rate** | How finely the sound is stored. Leave it on the first choice unless another program asks for a rate: the WAV then gets the highest rate among the ticked tracks. (In 0.4.0 that choice still reads **As the first track**.) |
 | **What you should see** | A message "Rendered `<file>`.", and the result in the Render rows. Rendering also saves the sound document |
 
 ## Keys

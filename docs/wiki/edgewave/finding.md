@@ -4,7 +4,7 @@ nav_title: Find and play sounds
 section: EDGEwave
 order: 3
 description: "EDGEwave's Game Assets view lists the game's sound effects, voice lines and music. How to filter and hear them, open one in the editor, start a new empty sound, play an event in the running game, and what the Desk, Project and Library views show."
-reviewed: 2026-11-22
+reviewed: 2026-12-18
 ---
 
 # Find and play <span class="y">sounds</span>
@@ -200,7 +200,8 @@ A copy always stands alone: any sound file it used from another folder is copied
 | Refresh | Title bar | Reads the lists again |
 | **▶**, **Open the Mix That Made It** | Hover a project sound | Plays it; opens its mix, when EDGEwave knows it |
 | **Copy Name** | A named sound's row, or right-click | The name a quest, scene or script plays it by |
-| **Show the WAV** | Right-click a named sound | Its WAV file in the project |
+| **Show the WAV** | Right-click a named sound | Its WAV file, in VS Code's Explorer |
+| **Reveal in File Explorer** | Right-click a project sound | Its file in Windows' File Explorer. For named sounds since EDGEwave 0.4.0 |
 
 The view shows the project in the open folder: open the project's own folder in VS Code, the one with the `.cpmodproj` file directly in it.
 

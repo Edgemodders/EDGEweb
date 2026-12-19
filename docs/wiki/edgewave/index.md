@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEwave
 order: 0
 description: "EDGEwave, the EDGE platform's sound studio for Cyberpunk 2077: find a game sound, edit and mix it inside VS Code, put it into your mod, and make new sounds and voices with ElevenLabs."
-reviewed: 2026-12-05
+reviewed: 2026-12-18
 ---
 
 # EDGE<span class="y">wave</span>
@@ -48,7 +48,7 @@ EDGEwave puts those steps in one place, next to your mod project. It reads the s
 | **Put it into the game**: replace one game sound, replace or silence everything an event plays, or add a new sound that a quest or a script plays by name | [Into the game](into-the-game.html) |
 | **Make a sound from a description**, speak a line in a voice, or re-voice a line, through ElevenLabs with your own key | [Voice tools](voices.html) |
 | **Give each game character a voice**, one of yours or one designed from a description, for every tool that speaks their lines | [Character voices](voices.html#character-voices) |
-| **Voice a quest's dialogue** written in [EDGEquest](../edgequest/), line by line | [Voices for quests and mods](voice-lines.html#voice-a-quest) |
+| **Voice a quest's dialogue** written in [EDGEquest](../edgequest/), line by line, and make it real dialogue through your own Wwise | [Voices for quests and mods](voice-lines.html#voice-a-quest) |
 | **Let other REDnode mods speak** lines of text in the running game | [Voices for quests and mods](voice-lines.html#edgewave-voice-for-rednode) |
 | **Work through an AI assistant**: Claude can search sound events, make a new sound event, voice lines and speak a character's line | [Assistants](assistants.html) |
 
@@ -82,7 +82,8 @@ That gives you two ways to change a sound: replace **one recording**, or replace
 | **REDmod** | CD PROJEKT RED's own mod format. It is the only one that can add new sounds, or replace everything an event plays |
 | **Custom sound** | A WAV file in a REDmod that the game plays for an event name |
 | **Take** | One attempt from a voice tool. You keep the one you like |
-| **Voice clone** | A copy of a voice, made by ElevenLabs from a recording of your own. EDGEwave never sends the game's audio |
+| **Voice clone** | A copy of a voice, made by ElevenLabs from a recording. EDGEwave asks before it sends any of the game's audio |
+| **Wwise** | Audiokinetic's sound tool, free to install. It makes `.wem`, the format the game's dialogue is in |
 | **Character voice** | The one voice a game character speaks in, for every tool that speaks their lines |
 | **Desk** | EDGEwave's scratch space for sounds in progress |
 
@@ -111,19 +112,19 @@ More terms are in the wiki's [glossary](../glossary.html).
 | Claude and other assistants | EDGEwave's MCP server lets an AI assistant search sound events, make a sound into a new event, voice lines and speak a character's line. See [Assistants](assistants.html) |
 | [EDGEkit](../edgekit/) | The EDGEkit app has EDGEwave built in. In VS Code, the EDGEkit extension pack installs it with the other EDGE tools |
 
-EDGEwave ships no game files. It makes no network calls of its own, except to ElevenLabs when you use a voice tool, and it never sends the game's audio there.
+EDGEwave ships no game files. It makes no network calls of its own, except to ElevenLabs when you use a voice tool. It sends none of the game's audio there unless you confirm you have the right to.
 
 ## Status
 
-**A preview, released.** The latest is EDGEwave 0.3.0 (2026-11-22), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgewave), [Open VSX](https://open-vsx.org/extension/edgemodders/edgewave), [GitHub](https://github.com/Edgemodders/EDGEwave/releases) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493). The first release, 0.1.0, came out on 2026-10-20. 0.3.0 brings the Desk, the Project and Library views, character voices, lines with timings for lip sync, and the ElevenLabs key in REDcode's Keys. Windows only.
+**A preview, released.** The latest is EDGEwave 0.4.0 (2026-12-18), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgewave), [Open VSX](https://open-vsx.org/extension/edgemodders/edgewave) and [GitHub](https://github.com/Edgemodders/EDGEwave/releases). [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493) still has 0.3.0. The first release, 0.1.0, came out on 2026-10-20. 0.4.0 brings dialogue files for the game through your own Wwise, **Pick a game sound to replace**, new tracks on top, and a menu that says which line a voice tool sends. Windows only.
 
 | | |
 |---|---|
-| **Works, and heard in the game** | One game sound replaced (an override). Everything an event plays replaced, and silenced, through REDmod. A new named sound played by a quest. A sound played by a REDnode package made in the game folder. An event played in the running game from VS Code. EDGEwave Voice for REDnode speaking lines |
+| **Works, and heard in the game** | One game sound replaced (an override). A quest's line as real dialogue, made through Wwise, with a build of EDGEquest newer than 0.1.1. Everything an event plays replaced, and silenced, through REDmod. A new named sound played by a quest. A sound played by a REDnode package made in the game folder. An event played in the running game from VS Code. EDGEwave Voice for REDnode speaking lines |
 | **Works, tested in VS Code** | The editor, the mixer, effects and presets, Render WAV. Game Assets, the Desk, the Project and Library views. Generate Sound, Speak Line and Re-Voice, with a real ElevenLabs account. Character voices, designed ones too, and lines spoken with timings, also from REDcode's [Lip Sync editor](../redcode/lipsync.html#adding-a-line) (0.10.17 or later). The key in REDcode's Keys. Voice Lines with EDGEquest. The MCP server with Claude Code |
 | **Built, not confirmed in the game** | A REDnode package made inside the project, installed while the game runs. An override packed as a REDmod. Swapping a sound mod into a running game: install and restart instead |
-| **Not there yet** | Voice lines in the game as real dialogue: you can make and edit them, but the game needs a format (`.wem`) that only Audiokinetic's Wwise tool makes. **Translate**. Pitch without a change of speed |
-| **Coming next** | Dialogue into the game through your own Wwise install (built, and a line made this way was heard in the game on 2026-12-05; it comes with EDGEwave's and EDGEquest's next releases). Later, a search over all of the game's audio, with subtitles and what plays each sound |
+| **Not there yet** | Replacing one of the game's own voice lines. A quest's voiced lines in the game with a released EDGEquest: its part is built and comes with its next release. **Translate**. Pitch without a change of speed |
+| **Coming next** | Not decided. Planned for later: a search over all of the game's audio, with subtitles and what plays each sound |
 
 The tests were run by hand on the developer's PC, on EDGEwave built from its source. An automated test checks the packaged extension. Each version's changes are in EDGEwave's [changelog](https://github.com/Edgemodders/EDGEwave/blob/main/CHANGELOG.md), and every test with its result is on its [Tests page](https://edgemodders.github.io/EDGEwave/testing.html).
 

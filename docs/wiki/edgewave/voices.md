@@ -4,7 +4,7 @@ nav_title: Voice tools
 section: EDGEwave
 order: 6
 description: "Generate Sound, Speak Line and Re-Voice in EDGEwave, through ElevenLabs with your own key: what it costs and to whom, what is sent, where the key is kept, how to use each tool, character voices, and what to know about voice clones."
-reviewed: 2026-11-22
+reviewed: 2026-12-18
 ---
 
 # Voice <span class="y">tools</span>
@@ -22,7 +22,7 @@ They are optional. Everything else in EDGEwave works without an account.
 | [Speak Line](#speak-line) | Text, spoken |
 | [Re-Voice](#re-voice) | The same line in another voice |
 | [Character voices](#character-voices) | One voice per game character, for every tool that speaks their lines |
-| [Voice clones](#voice-clones) | Only from your own recordings: the game's audio is never sent |
+| [Voice clones](#voice-clones) | Copies of a voice, what is sent to make one, and the question about the game's audio |
 | [Into the game](#into-the-game) | What you can do with the result today |
 
 ## Cost, privacy and your key
@@ -31,7 +31,7 @@ They are optional. Everything else in EDGEwave works without an account.
 |---|---|
 | **Who pays, and whom** | You pay ElevenLabs. EDGEwave is free, and neither it nor EDGEmodders takes or sees any payment. What your ElevenLabs plan includes is between you and ElevenLabs |
 | **What costs** | Making sound: each **Generate**, each **Speak**, each set of Re-Voice previews and each **Re-Voice** spends credits from your ElevenLabs account. A request that fails because the key is wrong spends nothing |
-| **What is sent to ElevenLabs** | **Generate Sound**: your description and its options. **Speak Line**: the line's text and the voice you chose. **In the selected line's voice**, and **Re-Voice**: also the recording of the selected line, as you edited it, and only when it is your own recording. Nothing else leaves your PC: not your project, and never the game's own audio ([why](#voice-clones)) |
+| **What is sent to ElevenLabs** | **Generate Sound**: your description and its options. **Speak Line**: the line's text and the voice you chose. **In this line's voice**, and **Re-Voice**: also the recording of the line you pick, as you edited it. **A clone from game lines** in [Character voices](#character-voices): up to 18 of the character's lines. If any of that is the game's own audio, EDGEwave first asks whether you have the right to send it, and Cancel sends nothing ([Voice clones](#voice-clones)). Nothing else leaves your PC, and not your project |
 | **Where the key is kept** | In **REDcode's Keys**, the store every EDGE tool shares, encrypted for your Windows user. It is never written into a settings file, a sound document or your project. See [Your key](#your-key) |
 | **Which server** | `api.elevenlabs.io`, unless you change the [setting](settings.html#settings) |
 
@@ -92,7 +92,7 @@ A sound effect from a description.
 | What you should see | |
 |---|---|
 | After step 3 | "Generating...", then **Take 1** with a play button. No new track yet |
-| After step 5 | The window closes. A new track at the mix cursor, selected, with that take |
+| After step 5 | The window closes. A new track on top of the lanes, at the mix cursor, selected, with that take |
 
 Each take costs credits. Only the take you add is saved, as a WAV in a `<name>.gen` folder beside the sound document. The other takes are gone when you close the window.
 
@@ -118,13 +118,13 @@ A line of text, spoken.
 | What you should see | |
 |---|---|
 | The window | The voices from your ElevenLabs account. With no key, a line saying so, and the buttons to set one |
-| After step 4 | A new track at the mix cursor with the spoken line, marked as a voice line |
+| After step 4 | A new track on top of the lanes, at the mix cursor, with the spoken line, marked as a voice line |
 
-The other choice, **In the selected line's voice**, speaks your text in the voice of the voice line you had selected. That makes a [voice clone](#voice-clones), so it works only on a recording of your own. On a game line it is switched off, and says that the game's own audio is not sent to ElevenLabs.
+The other choice, **In this line's voice**, speaks your text in the voice of a voice line in the mix. The **Line** menu beside it names the line, such as `1 · <file> · the game's audio` or `2 · <file> · Speak Line take`: it starts on the selected track, and you can pick another. This makes a [voice clone](#voice-clones) of that line. On a line from the game, EDGEwave first asks whether you have the right to send it.
 
 ## Re-Voice
 
-The same line, said the same way, in another voice. Select a voice line's track and press **Re-Voice...**.
+The same line, said the same way, in another voice. Select a voice line's track and press **Re-Voice...**. The **Line** menu at the top names the line whose audio is sent: check it when the mix has several, since a take you just made is a line too.
 
 | Choice | What happens |
 |---|---|
@@ -133,10 +133,10 @@ The same line, said the same way, in another voice. Select a voice line's track 
 
 | What you should see | |
 |---|---|
-| The result | A new track at the same place as the original line, with the same words and timing in the new voice |
+| The result | A new track on top, at the same time as the original line, with the same words and timing in the new voice |
 | The original | Unticked, so it is out of the mix. Tick its lane to keep it in. The window's **Mute the original** box decides this |
 
-Re-Voice sends the line's recording, so it works on your own recordings and on lines ElevenLabs made for you. On a game voice line or sound effect, the window says at once that the game's own audio is not sent, and its buttons are off.
+Re-Voice sends the line's recording. Your own recordings and lines ElevenLabs made for you go without a question. On a line from the game, the window says so as it opens, and EDGEwave asks whether you have the right to send it, once per line in each window ([Voice clones](#voice-clones)).
 
 ## Character voices
 
@@ -148,6 +148,7 @@ A **character voice** is the one voice a game character speaks in, for every too
 |---|---|
 | One of your ElevenLabs voices | That voice, from your account |
 | **Design a voice for <character> from a description...** | Describe the character in your own words. ElevenLabs makes three voices speaking the same sample sentence. Click each to hear it (the list stays open), then **Keep Voice N** at the top keeps the one you heard last. It is saved in your account as `EDGEwave <character>`. Not right? **Describe again...** |
+| **Clone <character>'s voice from their game lines...** | An instant clone in your ElevenLabs account, made from up to 18 of the character's clean voice lines, about a minute and a half. It sends the game's audio to ElevenLabs, so EDGEwave first asks whether you have the right to |
 
 Voice Lines offers each speaker's voice to the list when you pick it there.
 
@@ -167,11 +168,11 @@ A character voice is a voice in your ElevenLabs account, not a sound: it has no 
 
 ## Voice clones
 
-A **voice clone** is a copy of a voice that ElevenLabs makes from a recording. **Speak Line** in the selected line's voice, and **Re-Voice** by description, clone the voice in the selected line, in your ElevenLabs account.
+A **voice clone** is a copy of a voice that ElevenLabs makes from a recording. **Speak Line** in a line's voice, and **Re-Voice** by description, clone the voice in the line you pick, in your ElevenLabs account. [Character voices](#character-voices) can clone one from a character's game lines.
 
-> **EDGEwave never sends the game's audio to ElevenLabs.** A game line's voice is a real voice actor's, so a track that plays a game voice line or sound effect can't be cloned or re-voiced: the window says so as it opens. Clone only a voice you have the right to, such as your own, or one whose owner agreed. EDGEwave asks you to confirm this once, before the first clone, with a link to [ElevenLabs' policy](https://elevenlabs.io/use-policy). Read the policy yourself: these pages don't quote it.
+> **Clone only a voice you have the right to,** such as your own, or one whose owner agreed. The game's audio is CD PROJEKT RED's, and its voices are real voice actors'. Before any of it is sent, EDGEwave asks: **I have the right to send it** goes on, **Read ElevenLabs' terms** opens them, and **Cancel** sends nothing. EDGEwave can't know what rights you have, so it asks instead of deciding for you. For a recording of your own it asks once, before your first clone, with a link to [ElevenLabs' policy](https://elevenlabs.io/use-policy). Read the policy yourself: these pages don't quote it.
 
-A sound file you exported from the game yourself isn't told apart from your own recordings. Don't use one.
+The question about the game's audio is new in EDGEwave 0.4.0. 0.3.0 never sent it. A sound file you exported from the game yourself isn't told apart from your own recordings, so EDGEwave doesn't ask about it: the same rules hold.
 
 | | |
 |---|---|
@@ -180,7 +181,7 @@ A sound file you exported from the game yourself isn't told apart from your own 
 | **Where they are** | In your ElevenLabs account, where they take up voice slots |
 | **Deleting them** | **EDGEwave: ElevenLabs Voices Made by EDGEwave...** lists the clones and saved versions EDGEwave made. Tick the ones to delete. If you delete one on the ElevenLabs site instead, EDGEwave makes it again the next time it is needed |
 
-For a game character's voice, [design one from a description](#character-voices) instead.
+For a game character's voice without sending any of the game's audio, [design one from a description](#character-voices).
 
 ## Into the game
 
@@ -189,7 +190,7 @@ A made sound or line is a track like any other: edit it, add effects, mix it.
 | You made | Into the game |
 |---|---|
 | A sound effect | Any route in [Into the game](into-the-game.html): let it replace a game sound, or make it a new sound for your project |
-| A spoken line | Not as real dialogue yet: see [Voice lines](into-the-game.html#voice-lines). Today it can replace a sound event, become a new sound a quest plays, or go into a REDnode package |
-| Lines for a whole quest | [Voice Lines](voice-lines.html#voice-a-quest) does them in one go |
+| A spoken line | It can replace a sound event, become a new sound a quest plays, or go into a REDnode package. It can't take the place of one of the game's own lines: see [Voice lines](into-the-game.html#voice-lines) |
+| Lines for a whole quest | [Voice Lines](voice-lines.html#voice-a-quest) does them in one go, and makes them real dialogue with your own Wwise |
 
 The tools ask ElevenLabs for sound at the rate in the setting `edgewave.elevenlabs.sampleRate`. If your plan refuses that rate, EDGEwave uses a lower one from then on, by itself. Add to Project converts to what the game needs either way.

@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEwave
 order: 8
 description: "Let an AI assistant such as Claude use EDGEwave for you: search the game's sound events, make a sound into a new event for a quest, voice a quest's lines, and speak a character's line. How to connect Claude Code, how it reads your ElevenLabs key, and every tool."
-reviewed: 2026-11-22
+reviewed: 2026-12-18
 ---
 
 # EDGEwave and <span class="y">assistants</span>
@@ -82,8 +82,8 @@ The server needs no VS Code to run. It reads EDGEwave's settings from VS Code's 
 |---|---|---|
 | `sound_events` | Searches the game's sound events by words, tags or hash. It can keep to music cues, or to events marked for quests. With a project's folder, the project's own sounds come first | No |
 | `sound_custom` | Makes a WAV file into a new event, `edgewave_<name>`, in a project: a sound effect with a position, or music that plays the same everywhere | Yes, into the project |
-| `voice_lines` | Voices a quest's lines through ElevenLabs and saves the takes and their record | Yes, into the project. Spends credits |
-| `voice_status` | Says which lines of a quest are voiced, changed or missing | No |
+| `voice_lines` | Voices a quest's lines through ElevenLabs and saves the takes and their record. With Wwise on the PC it also makes the [`.wem` files the game plays](voice-lines.html#real-dialogue-through-wwise) | Yes, into the project. Spends credits |
+| `voice_status` | Says which lines of a quest are voiced, changed or missing, and how many takes have their `.wem` | No |
 | `voice_voices` | Lists the voices in your ElevenLabs account, with a search | No |
 | `voice_speak_line` | Speaks one line in a character's voice, or a voice you name, with how it is spoken, such as `tired, quiet`. Gives back the WAV and its timings, for lip sync. The character's voice must be in [Character voices](voices.html#character-voices), set in VS Code | Yes, into EDGEwave's own folder. Spends credits for a new line |
 

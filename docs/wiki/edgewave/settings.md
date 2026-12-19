@@ -4,16 +4,16 @@ nav_title: Settings and commands
 section: EDGEwave
 order: 9
 description: "Every EDGEwave setting with its default and when to change it, every command and button by where it is, the editor's buttons, the keys, and the REDcode setting EDGEwave depends on."
-reviewed: 2026-11-22
+reviewed: 2026-12-18
 ---
 
 # Settings and <span class="y">commands</span>
 
-A reference page. Most people never change a setting: all five are about ElevenLabs, and the voice tools work with the defaults.
+A reference page. Most people never change a setting: five are about ElevenLabs and one about Wwise, and the defaults work.
 
 | On this page | |
 |---|---|
-| [Settings](#settings) | The five settings, and one of REDcode's |
+| [Settings](#settings) | The six settings, and one of REDcode's |
 | [Commands](#commands) | [In the command palette](#in-the-command-palette), [the Desk](#the-desk), [the Project view](#the-project-view), [the Library](#the-library), [Game Assets](#game-assets), [other views](#from-other-views) |
 | [Buttons in the editor](#buttons-in-the-editor) | |
 | [Keys](#keys) | |
@@ -29,6 +29,7 @@ Open VS Code's settings (`Ctrl+,`) and search for `edgewave`.
 | `edgewave.elevenlabs.speechModel` | empty | The model **Speak Line** starts with, such as `eleven_v3`. Empty means ElevenLabs' default. Speak Line lists your account's models either way | You always pick the same model by hand |
 | `edgewave.elevenlabs.voiceChangerModel` | `eleven_multilingual_sts_v2` | The model **Re-Voice** starts with | ElevenLabs brings out a newer voice changer you prefer |
 | `edgewave.voiceLines.model` | `eleven_v3` | The model **Voice Lines** speaks a quest's lines with. `eleven_v3` follows delivery tags such as `[softly]`; other models get the tags taken out. An assistant's `voice_lines` uses it too | You want plain delivery, or another language model |
+| `edgewave.wwise.path` | empty | Where Wwise is, to make a quest's voiced lines files the game plays ([Real dialogue, through Wwise](voice-lines.html#real-dialogue-through-wwise)): its `WwiseConsole.exe` or its install folder. Empty finds Wwise 2023.1.14 where Audiokinetic's Launcher installs it. `off` makes no `.wem` files | Wwise is in another folder, or you don't want the files |
 | `edgewave.elevenlabs.baseUrl` | `https://api.elevenlabs.io` | ElevenLabs' server | Only if your ElevenLabs account uses one of its regional servers: `https://api.us.elevenlabs.io`, `https://api.eu.residency.elevenlabs.io`, `https://api.in.residency.elevenlabs.io` or `https://api.sg.residency.elevenlabs.io` |
 
 Your ElevenLabs key is not a setting. It is kept in REDcode's Keys, shared by every EDGE tool, and set with a command, below ([Your key](voices.html#your-key)).
@@ -101,7 +102,7 @@ Up to EDGEwave 0.2.0 this was the Sounds view. See [The Desk](finding.html#the-d
 | Open the Mix That Made It | A project sound's row, or right-click | Opens its mix, when EDGEwave knows it |
 | Copy Name | A named sound's row (copy icon), or right-click | The name a quest, scene or script plays it by |
 | Show the WAV | Right-click a named sound | Its WAV file |
-| Reveal in File Explorer | Right-click an override or a REDnode sound | Its file in File Explorer |
+| Reveal in File Explorer | Right-click a project sound | Its file in File Explorer |
 | Open Folder... | The view, with no folder open | VS Code's Open Folder box |
 
 ### The Library
