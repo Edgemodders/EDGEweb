@@ -4,7 +4,7 @@ nav_title: Your first session
 section: EDGEkit
 order: 2
 description: "Find your way around EDGEkit: the window, where each EDGE tool lives, the first steps each one needs, the Welcome walkthrough, and Claude Code with EDGEchat."
-reviewed: 2026-12-13
+reviewed: 2026-12-18
 ---
 
 # Your first session in <span class="y">EDGEkit</span>
@@ -32,7 +32,7 @@ Each built-in tool has its own icon in the activity bar. Hover over an icon to s
 |---|---|---|
 | **REDcode** | Your project, the game's files (Game Assets), the TweakDB and the game's texts | [REDcode](../redcode/) |
 | **EDGEdeck** | **Mods**: your mod library | [EDGEdeck](../edgedeck/) |
-| **EDGEmat** | The Desk, Game Materials and Find | [EDGEmat](../edgemat/) |
+| **EDGEmat** | The Desk, Project, Game Materials and Find | [EDGEmat](../edgemat/) |
 | **EDGEwave** | Sounds and Game Assets | [EDGEwave](../edgewave/) |
 | **EDGEquest** | Project Quests and Game Quests | [EDGEquest](../edgequest/) |
 | **EDGEhack** | The Desk, the Library and Quickhacks | [EDGEhack](../edgehack/) |

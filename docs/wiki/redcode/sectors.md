@@ -3,7 +3,7 @@ title: The sector view
 section: REDcode
 order: 7.3
 description: "A piece of the game's world in 3D in REDcode: moving round, picking a thing, its copies, links and materials (with EDGEmat's live edits), selecting many things, searching, the sectors that reach into this one as layers, changing what the selection shares at once, sector scripts, the tree beside the view, and the running game: Open Sector Here and Show in Game."
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # The sector <span class="y">view</span>
@@ -59,7 +59,7 @@ Click a thing to pick it. It is outlined, and the Properties view shows its entr
 | **Open in EDGEmat** | Puts the mesh on [EDGEmat](../edgemat/)'s Desk, at the appearance this thing uses |
 | **Add Mesh to Project** | Copies the mesh into your project. It asks first, because a change to the mesh then shows everywhere the game uses it |
 
-**Materials**, in the toolbar, draws the picked thing with its own materials, textures included. With EDGEmat installed, EDGEmat renders them; without it, REDcode does, with EDGEmat's renderer. A note says which. Like the mesh view's colours, it is approximate. The world's **multilayered** materials, on most buildings and the pavement, still come out a flat grey. Parts whose material can't be drawn show plain grey. EDGEmat's next version, after 0.3.4, adds these layered materials, glass, glowing signs, graffiti and stickers.
+**Materials**, in the toolbar, draws the picked thing with its own materials, textures included. With EDGEmat installed, EDGEmat renders them; without it, REDcode does, with EDGEmat's renderer. A note says which. Like the mesh view's colours, it is approximate. Parts whose material can't be drawn show plain grey. With EDGEmat 0.4.0 or later installed, the world's **multilayered** materials (most buildings and the pavement), glass, glowing signs, graffiti and stickers are drawn too; with an older EDGEmat the layered ones come out a flat grey.
 
 On a project's copy of a sector, a thing whose mesh is in the project too is drawn with the project's own materials.
 

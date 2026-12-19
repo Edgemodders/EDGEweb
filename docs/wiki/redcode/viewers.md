@@ -3,7 +3,7 @@ title: Textures, meshes and sounds
 section: REDcode
 order: 7
 description: "See and hear what a mod is made of in REDcode: the texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's 73,000 sound effects, and replacing one. Animations and streaming sectors have their own pages."
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # Textures, meshes and <span class="y">sounds</span>
@@ -63,7 +63,7 @@ Good to know:
 
 - Game meshes are **coloured by material**, not textured.
 - With [EDGEmat](../edgemat/) installed, the view shows the materials as EDGEmat renders them, approximately. See [EDGEmat in 3D](../edgemat/view-in-3d.html).
-- REDcode 0.10.19 can also draw glass and glowing parts, car paint with its mirror finish, graffiti and stickers as their shapes, hair as strands, and layered materials sharp up close, redrawn as you drag a slider in EDGEmat. EDGEmat sends these from its next version, after 0.3.4.
+- REDcode 0.10.19 can also draw glass and glowing parts, car paint with its mirror finish, graffiti and stickers as their shapes, hair as strands, and layered materials sharp up close, redrawn as you drag a slider in EDGEmat. EDGEmat sends these from version 0.4.0.
 - The view comes back on the appearance you were looking at after a window reload.
 - Another tool can open the view on a given look, or switch an open tab to it, such as EDGEmat's **View in 3D** on a look's row.
 - The view shows the **saved** file. Save to see your edits.

@@ -4,7 +4,7 @@ nav_title: Overview
 section: REDcode
 order: 0
 description: "REDcode, the EDGE platform's Cyberpunk 2077 modding workspace in VS Code: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # RED<span class="y">code</span>
@@ -75,7 +75,7 @@ REDcode is the **Create** stage of the [EDGE platform](../index.html). It works 
 | [EDGEdeck](../edgedeck/) | Install goes through EDGEdeck, with its record of every file and its undo. EDGEdeck can also copy files from installed mods into your project |
 | Claude Code and other assistants | `redcode-mcp` lets an assistant browse the archives, read and change game files, query TweakDB, export, import and pack, make and edit animations, read lip sync, and find and change a sector's nodes, with your sector scripts. The easy way to connect it is [EDGEchat](../edgechat/) |
 | [EDGEwave](../edgewave/) | **Open in EDGEwave** hands a sound to the EDGE sound studio. In the Lip Sync editor, EDGEwave speaks a new line in the character's voice |
-| [EDGEmat](../edgemat/) | The 3D view shows a mesh's materials as EDGEmat renders them: colours only, approximate. The sector view's **Materials** draws a picked thing with EDGEmat's rendering. **Open in EDGEmat** puts the mesh on EDGEmat's Desk. The two share the list of clothing names |
+| [EDGEmat](../edgemat/) | The 3D view shows a mesh's materials as EDGEmat renders them, approximately: since EDGEmat 0.4.0 with shine, bumps, glass, glow, car paint, decals, hair, skin and eyes, and layered materials drawn live as you edit them. The sector view's **Materials** draws a picked thing with EDGEmat's rendering. **Open in EDGEmat** puts the mesh on EDGEmat's Desk. The two share the list of clothing names |
 | EDGE tools that use an AI service | They ask REDcode for your keys, from the [Keys view](settings.html#the-keys-view), and REDcode asks you the first time each tool wants one |
 | [EDGEdirector](../edgedirector/) and [EDGEfab](../edgefab/) | They read the record REDcode keeps beside each animation it makes. The Lip Sync editor and animation editing began in EDGEfab and are REDcode's now |
 | [REDnode](../rednode/) | **Pack and Play** swaps your mod into the running game through REDnode. REDnode mods and assistants can ask which project is open, in every VS Code window. Editing and debugging a REDnode mod from REDcode is planned |
@@ -94,7 +94,7 @@ New in 0.10.19:
 | [Animations](animations.html) | [Workspots](animations.html#workspots) and **Make for V**; [V's eyes, where V looks, and a phone in V's hand](animations.html#vs-eyes-and-vs-hands); [loops, freezes and exit clips](animations.html#how-a-clip-ends); the game's own [hand poses](animations.html#grabbing-a-joint); [copying between clips](animations.html#copying-from-one-clip-to-another) |
 | [Lip Sync](lipsync.html) | [A new line into your mod](lipsync.html#into-your-mod-and-into-the-game), and someone in the game saying it |
 | [The sector view](sectors.html) | [The world index](sectors.html#the-world-index), [old copies found after a game update](sectors.html#old-copies-after-a-game-update), and **View in 3D** on a picked thing |
-| [3D views](viewers.html) | [Room or Outdoors](viewers.html#the-light) for reflections. Car paint, decals, hair and live materials with EDGEmat's next version |
+| [3D views](viewers.html) | [Room or Outdoors](viewers.html#the-light) for reflections. Car paint, decals, hair and live materials with EDGEmat 0.4.0 |
 | Everywhere | **Run Game** in the status bar, and a book button that opens this guide at the right page |
 
 [Live editing](../live-editing.html) shows the loop that puts a change in the running game without a restart.
