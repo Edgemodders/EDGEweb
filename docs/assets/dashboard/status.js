@@ -9184,8 +9184,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
-     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask, with a scratch library and game folder and the game closed (EG4)",
-     "waits": "script",
+     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. Needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG4)",
+     "waits": "owner",
      "ref": "EG4"
     },
     {
@@ -9200,8 +9200,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 2",
      "status": "partly run",
      "ranBy": "owner",
-     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
-     "waits": "script",
+     "note": "2026-11-28 on the owner's laptop: the tour showed in the Steps panel and went through to its last step (\"looks good\"); Back and Close not reported. The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
+     "waits": "owner",
      "ref": "EG5"
     },
     {
@@ -9216,8 +9216,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 3",
      "status": "not run",
      "ranBy": "owner",
-     "note": "EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
-     "waits": "script",
+     "note": "The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
+     "waits": "owner",
      "ref": "EG5"
     },
     {
@@ -9225,8 +9225,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 4",
      "status": "not run",
      "ranBy": "owner",
-     "note": "EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
-     "waits": "script",
+     "note": "The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
+     "waits": "owner",
      "ref": "EG5"
     },
     {
@@ -9234,8 +9234,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 5",
      "status": "not run",
      "ranBy": "script",
-     "note": "Built 2026-12-18. The parts checked by script that day in two windows of a scratch EDGEkit, with a real Claude started by the script; a question typed into the chat panel is left. EDGEweb runs it by script on 0.0.7 from 2026-12-18, at the owner's ask (EG5)",
-     "waits": "script",
+     "note": "Built 2026-12-18. The parts checked by script that day in two windows of a scratch EDGEkit, with a real Claude started by the script; a question typed into the chat panel is left. The parts that need no chat: EDGEweb, the night of 2026-12-18. The rest needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG5)",
+     "waits": "owner",
      "ref": "EG5"
     }
    ],
@@ -9268,12 +9268,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EG4",
-     "what": "Run EDGEguide's test 1, a Deploy through EDGEguide that completes (steps 1.1 to 1.3, after setup S1 to S3), with the game closed: it deploys to EDGEdeck's game folder. EDGEguide docs/testing.md. Holds G1. EDGEweb tries it by script first, from the night of 2026-12-18",
+     "what": "Run EDGEguide's test 1, a Deploy through EDGEguide that completes (steps 1.1 to 1.3, after setup S1 to S3), with the game closed: it deploys to EDGEdeck's game folder. EDGEguide docs/testing.md. Holds G1. Or say yes to EDGEweb running it with your signed-in Claude Code",
      "since": "2026-12-05"
     },
     {
      "ref": "EG5",
-     "what": "Run EDGEguide 0.0.7's tests 2 to 5 in one sitting: Back and Close (2.3, 2.4), question titles and Delete (3.1 to 3.5), Press it here (4.1 to 4.5, Cancel at Deploy?), each window its own (5.1 to 5.5). EDGEguide docs/testing.md. Holds G3's built tours. EDGEweb tries them by script first, from the night of 2026-12-18",
+     "what": "Run EDGEguide 0.0.7's tests 2 to 5 in one sitting: Back and Close (2.3, 2.4), question titles and Delete (3.1 to 3.5), Press it here (4.1 to 4.5, Cancel at Deploy?), each window its own (5.1 to 5.5). EDGEguide docs/testing.md. Holds G3's built tours. Or say yes to EDGEweb running them with your signed-in Claude Code",
      "since": "2026-12-05"
     }
    ],
