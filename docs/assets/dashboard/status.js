@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 15,
+   "ownerSeq": 16,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.18",
+   "version": "0.0.19",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9911,7 +9911,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.18, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.19, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
       "status": "built, tests pending"
      },
      {
@@ -9940,19 +9940,27 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "Check's report, the MCP server, and the colour wheel and Rename of 0.0.18 have not passed their hand tests. Change..., Try in Game, Play Only This and Where V looks passed on 2026-12-19 (0.0.17)"
+     "The MCP server, and the light and the Blackwall's colours of 0.0.19, have not passed their hand tests. The rest of the changes, Try in Game, the colour wheel and Rename passed on 2026-12-19"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
     {
-     "name": "The colour wheel, a new name on the Desk, and the check's report (EDGEfx 0.0.18)",
+     "name": "An effect's light takes its colour, and the Blackwall's colours (EDGEfx 0.0.19)",
      "steps": 5,
      "status": "not run",
      "waits": "owner",
+     "ref": "FX16",
+     "note": "The owner's question: can EDGEfx recolour the Blackwall effect? Its red is a plain colour of its materials, and most effects take it from there; EDGEfx now finds and changes it. On disk, 2026-12-19: 25 effects of the attack and the gun, 22 turned blue and read back, 3 have no particles. Nothing seen in the game. Putting them in place of the game's own, in a mod, is not built"
+    },
+    {
+     "name": "The colour wheel, a new name on the Desk, and the check's report (EDGEfx 0.0.18)",
+     "steps": 5,
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX15",
-     "note": "From the owner's run of 2026-12-19. A picked colour turns fire and sparks, whose colour comes from heat, as near to it as their hue goes; green in the game would show the turn is the right way round. By script: npm run smoke, 58 of 58, opens the wheel and the report and renames an effect"
+     "note": "The owner's run, 2026-12-19, on 0.0.18: all worked, green came out green. From the owner's run of 2026-12-19. A picked colour turns fire and sparks, whose colour comes from heat, as near to it as their hue goes; green in the game would show the turn is the right way round. By script: npm run smoke, 58 of 58, opens the wheel and the report and renames an effect"
     },
     {
      "name": "One part alone, in pictures: the fire whole, with one emitter and with none, never swapped and swapped (EDGEfx one part alone 0.1.0)",
@@ -10152,6 +10160,12 @@ window.EDGE_STATUS = {
     {
      "ref": "FX15",
      "what": "EDGEfx 0.0.18: rename an effect on the Desk, make a fire green and then red with the colour wheel, and open the check's report (5 steps, on the Current Tests page)",
+     "since": "2026-12-19",
+     "done": "2026-12-19"
+    },
+    {
+     "ref": "FX16",
+     "what": "EDGEfx 0.0.19: turn a fire's light blue with its flames, then three Blackwall effects (5 steps, on the Current Tests page)",
      "since": "2026-12-19"
     }
    ],
