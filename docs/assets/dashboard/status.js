@@ -8906,11 +8906,11 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Merge checks ask the server's blocklist (POST /api/v1/blocklist/check) before merging",
-     "waits": "other",
-     "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Connected 2026-11-22: runs once the repository has EDGEMODS_SITE and EDGEMODS_CHECKS_SECRET (docs/deploy.md, step 7), which waits for the deploy (R3h; the owner's part is MD4)"
+     "waits": null,
+     "steps": "docs/deploy.md, step 7",
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Passed 2026-12-19 on the live site: since PW1 the release check does what the merge checks did, and its runs 50463666246 and 50463663774 (started by Index rebuild run 50463631217, the owner's) asked https://edgemods.ai's registry and blocklist, scanned with ClamAV (clean) and recorded passing results there (docs/deploy.md, the table at the top)"
     },
     {
      "name": "Downloads on this PC: sign in, download the test mod, counted once a day, Downloaded mods (R3d)",
@@ -8973,11 +8973,12 @@ window.EDGE_STATUS = {
     },
     {
      "name": "First install on the server from docs/deploy.md: setup-edgemods.sh, add-domain.sh, setup-litestream.sh, the index rebuild workflow, the merge checks connected (R3h)",
-     "waits": "other",
-     "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Not run on the server yet. Tried 2026-11-22 in an Amazon Linux 2023 container: install, update, roll-back, nginx -t, the index handover worked; certbot, Litestream and nginx downloads need the server. The server session does it when the owner says. Waits on MD4 (DNS, the production Auth0 tenant, the bucket, the secrets), then the owner's word to the server session; no owner item of its own"
+     "waits": "owner",
+     "ref": "MD4",
+     "steps": "docs/deploy.md, steps 1 to 7",
+     "status": "partly run",
+     "ranBy": "the server session and the owner",
+     "note": "On the server 2026-12-18 and 19: setup-edgemods.sh (steps 1 to 3, Node 24.18.0, updated to d733a2b), the nginx site with HTTPS written by hand instead of add-domain.sh (step 4; open to the owner's IP only; certbot renew --dry-run passes), the production Auth0 tenant (sign-in on). Steps 6 and 7 passed 2026-12-19: Index rebuild run 50463631217 took the index on edgemods.ai, and both test mods' release checks (runs 50463666246, 50463663774) recorded passing results, ClamAV clean. Left: step 5, Litestream backups, which waits for the owner's bucket (MD4). Not tried: a sign-in on the live site, a download through nginx"
     },
     {
      "name": "The release check on GitHub's runner, with ClamAV, for the REDnode test mod (report only, the site not live)",
@@ -9079,7 +9080,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD4",
-     "what": "For the deploy, what is left: the S3 bucket and its policy (step 5), the two shared secrets in GitHub (steps 6 and 7), and lifting the site's limit to your IP so GitHub can reach it. Done: DNS, the nginx site with HTTPS (2026-12-18, by the server session) and the production Auth0 tenant (2026-12-19, sign-in on with login.edgemods.ai). Certificate renewal checked: it passes, the limit is on 443 only",
+     "what": "For the deploy, what is left: the S3 bucket and its policy (step 5), and opening the site to everyone at launch. Done: the two secrets and steps 6 and 7 (2026-12-19, the four signed API addresses open to all, both test mods checked on edgemods.ai), DNS, the nginx site with HTTPS (2026-12-18, by the server session) and the production Auth0 tenant (2026-12-19, sign-in on with login.edgemods.ai). Certificate renewal checked: it passes, the limit is on 443 only",
      "since": "2026-11-22"
     },
     {
@@ -9142,7 +9143,7 @@ window.EDGE_STATUS = {
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
    "currentTests": "https://claude.ai/artifact/MRLbf9P9s4gkgBNZpfCni2#edgemods",
-   "checkedBy": "EDGEmods session, 2026-12-19 (R3h steps 1 to 4 done on the server, the production Auth0 tenant set up; MD4 narrowed), EDGEmods session, 2026-12-18 (R3h steps 1 to 3 ran on the server, local only; deploy fixes at 405a275), EDGEmods session, 2026-12-15 (Current Tests page with anchors; nothing built since 13ac181), EDGEmods session, 2026-12-14 (Current Tests page made: tests 1, 2, 3, 4, 6, 8 and 9), EDGEmods session, 2026-12-13 (nothing built since 13ac181; MD16 added for the Editor's open questions and the old registry App), EDGEmods session, 2026-12-11 (BD3's deck saved with the account built at 13ac181; hand test 8 gains steps 11 and 12, MD14 widened), EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-19 (R3h steps 6 and 7 passed on the live site; MD4 narrowed to the bucket and opening the site), EDGEmods session, 2026-12-19 (R3h steps 1 to 4 done on the server, the production Auth0 tenant set up; MD4 narrowed), EDGEmods session, 2026-12-18 (R3h steps 1 to 3 ran on the server, local only; deploy fixes at 405a275), EDGEmods session, 2026-12-15 (Current Tests page with anchors; nothing built since 13ac181), EDGEmods session, 2026-12-14 (Current Tests page made: tests 1, 2, 3, 4, 6, 8 and 9), EDGEmods session, 2026-12-13 (nothing built since 13ac181; MD16 added for the Editor's open questions and the old registry App), EDGEmods session, 2026-12-11 (BD3's deck saved with the account built at 13ac181; hand test 8 gains steps 11 and 12, MD14 widened), EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",
