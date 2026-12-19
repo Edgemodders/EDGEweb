@@ -9940,7 +9940,7 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "Check, the MCP server, Try in Game, Play Only This, Where V looks and Change... are built in 0.0.15, their hand tests not passed"
+     "Check, the MCP server and Change... are built, their hand tests not passed. Try in Game, Play Only This and Where V looks passed on 2026-12-19 (0.0.17)"
     ],
     "state": "no release planned",
     "gates": []
@@ -9979,12 +9979,12 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-18. By script: unit tests, the smoke tests (40 and 17 checks), and copies of 487 game effects with every change at once: 2,497 emitters changed, none broken, 44 left as they were with their reasons. The owner said its sitting works (2026-12-19), but the game's log has no play of its copy: open until confirmed"
     },
     {
-     "name": "Try in Game, Play Only This and Where V looks (EDGEfx 0.0.15, its app for REDnode 0.2.1)",
+     "name": "Try in Game, Play Only This and Where V looks (EDGEfx 0.0.17, its app for REDnode 0.2.1)",
      "steps": 7,
-     "status": "failed",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX9",
-     "note": "The owner's runs, 2026-12-19. Where V looks played on the ground in place of the wall (0.0.13). A copy played after one part alone showed only that part (0.0.13), and one part alone looked like the whole fire (0.0.14), though both files sent were right. No cause is known yet. 0.0.15 aims along the game's crosshair line and says what it met, and sends one effect at a time; not run"
+     "note": "The owner's run on 0.0.17, 2026-12-19: on the wall where V looks (20 degrees up, 6.5 m, by the log), one part alone, then the whole copy after it. On 0.0.13 the look went to the ground and the copy looked like the part before it; why is not known, and both the aim and the path changed since"
     },
     {
      "name": "Assistants (MCP): EDGEfx's nine tools with Claude Code (EDGEfx 0.0.14)",
@@ -10110,7 +10110,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX9",
-     "what": "In the game, EDGEfx 0.0.15: Where V looks again, then a copy from the Desk, stopped from the status bar, and Change... (bigger, more, hue, longer): on the Current Tests page",
+     "what": "In the game, EDGEfx 0.0.17: Change... on a copy of some sparks (bigger, more, another hue, living longer), 7 steps, on the Current Tests page. The rest of FX9 is done",
      "since": "2026-12-18"
     },
     {
