@@ -9857,7 +9857,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.13",
+   "version": "0.0.14",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9879,7 +9879,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.13, hand tests not run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Solo an emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.14, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
       "status": "built, tests pending"
      },
      {
@@ -9908,7 +9908,7 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "Check, the MCP server, Try in Game, Solo, Where V looks and Change... are built in 0.0.13, their hand tests not run"
+     "Check, the MCP server, Try in Game, Play Only This, Where V looks and Change... are built in 0.0.14; Play Only This and Where V looks work in the game, the rest of their hand tests not run"
     ],
     "state": "no release planned",
     "gates": []
@@ -9923,23 +9923,23 @@ window.EDGE_STATUS = {
      "note": "The two tests before X3, built 2026-12-18: one button runs it and takes the pictures, which EDGEfx's session reads. By script: both archives read back as written and agree with themselves; the app ran with stand-ins, 63 pictures. Nothing seen in the game"
     },
     {
-     "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.13)",
+     "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.14)",
      "steps": 7,
      "status": "not run",
      "waits": "owner",
      "ref": "FX9",
-     "note": "Built 2026-12-18. By script: unit tests, the smoke tests (40 and 17 checks), and copies of 487 game effects with every change at once: 2,497 emitters changed, none broken, 44 left as they were with their reasons. Not seen in the game"
+     "note": "Built 2026-12-18. By script: unit tests, the smoke tests (40 and 17 checks), and copies of 487 game effects with every change at once: 2,497 emitters changed, none broken, 44 left as they were with their reasons. The owner said its sitting works (2026-12-19), but the game's log has no play of its copy: open until confirmed"
     },
     {
-     "name": "Try in Game, Solo in the Game and Where V looks (EDGEfx 0.0.13, its app for REDnode 0.2.0)",
-     "steps": 6,
-     "status": "not run",
+     "name": "Try in Game, Play Only This and Where V looks (EDGEfx 0.0.14, its app for REDnode 0.2.0)",
+     "steps": 7,
+     "status": "partly run",
      "waits": "owner",
      "ref": "FX9",
-     "note": "Built 2026-12-18. By script: Solo and a Desk copy packed into EDGEfx's archive with the real REDbridge, swapped and played against a stand-in game. Not tried in the game"
+     "note": "The owner's run on 0.0.13, 2026-12-19: Where V looks and one emitter alone work. A copy from the Desk, played after one emitter alone, showed only that emitter. The copy and what was sent were whole, and why the game did that is not known; 0.0.14 plays every try under one game path, the kind of swap that passed on 2026-12-15. Not run. Also new: Stop in the status bar and on each row"
     },
     {
-     "name": "Assistants (MCP): EDGEfx's nine tools with Claude Code (EDGEfx 0.0.13)",
+     "name": "Assistants (MCP): EDGEfx's nine tools with Claude Code (EDGEfx 0.0.14)",
      "steps": 6,
      "status": "not run",
      "waits": "owner",
@@ -9947,7 +9947,7 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-18 at the owner's word, for a mod team's agents. By script: every tool over stdio with the real REDbridge and game files, 17 of 17. Not tried with Claude Code itself"
     },
     {
-     "name": "Check the packed copy (EDGEfx 0.0.13)",
+     "name": "Check the packed copy (EDGEfx 0.0.14)",
      "steps": 4,
      "status": "not run",
      "waits": "script",
@@ -10062,7 +10062,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX9",
-     "what": "In the game, EDGEfx 0.0.13: update EDGEfx's app for REDnode (it asks), then try Play on a copy of your own, Solo in the Game, Where V looks, and Change... (bigger, more, hue, longer): 13 steps, on the Current Tests page",
+     "what": "In the game, EDGEfx 0.0.14: play one emitter alone and then the whole copy from the Desk, stop it from the status bar, and Change... (bigger, more, hue, longer): on the Current Tests page. Where V looks is done",
      "since": "2026-12-18"
     },
     {
