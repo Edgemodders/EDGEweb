@@ -8571,7 +8571,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "V's phone clip for the launch (first person, taking out a phone and looking at it), made by the owner in the REDcode session: REDcode #40 (a first-person camera layer) and #41 (a prop track). How EDGEphone plays it is decided once the clip is ready",
+     "what": "V's phone clip for the launch (first person, taking out a phone and looking at it), made by the owner in the REDcode session: REDcode #40 (a first-person camera layer) and #41 (a prop track). Both released in REDcode 0.10.19 on 2026-12-17 and closed, tested in the game by the owner; the clip itself is the owner's to make with them. How EDGEphone plays it is decided once the clip is ready",
      "ref": "https://github.com/Edgemodders/REDcode/issues/40"
     },
     {
@@ -8610,7 +8610,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-16 (nightly: MB6 stands with REDnode 0.101.0; the Current Tests page names it)"
+   "checkedBy": "EDGEmobile session, 2026-12-18 (REDcode #40 and #41 released for the phone clip; EDGEweb's rules in EDGEmobile's CLAUDE.md)"
   },
   {
    "name": "EDGEmods",
