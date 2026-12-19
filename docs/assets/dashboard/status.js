@@ -6653,7 +6653,7 @@ window.EDGE_STATUS = {
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
-    "name": "Phases K0 to K5, and Linux L1 to L3",
+    "name": "Phases K0 to K5, Linux L1 to L3, Remote control R0 and R1",
     "source": "docs/design.md, docs/index.md",
     "phases": [
      {
@@ -6700,6 +6700,16 @@ window.EDGE_STATUS = {
       "id": "L3",
       "title": "Linux: the owner's test on the Linux laptop, before REDbridge's linux-native merges (part 1, EDGEkit alone, ready: EK7)",
       "status": "in progress"
+     },
+     {
+      "id": "R0",
+      "title": "Remote control: the server built and opened in a browser on this PC only (#10)",
+      "status": "in progress"
+     },
+     {
+      "id": "R1",
+      "title": "Remote control: the agent with its tray icon, the tunnel and pairing",
+      "status": "planned"
      }
     ]
    },
@@ -6816,7 +6826,9 @@ window.EDGE_STATUS = {
     {
      "ref": "EK5",
      "what": "Remote control (#10, EDGEmods' ask): the six decisions in EDGEkit's design, \"Remote control (proposed)\": the server inside the installer or downloaded, the tray as a second EDGEkit.exe process, shared or copied pairing (EDGEmobile#3), the webview origin, TOTP with the password, the loader's origin. Design only, nothing built",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-19",
+     "outcome": "As recommended, and the tray as an agent of its own: installed by EDGEkit's installer or alone, off until turned on. R0, the server, under way"
     },
     {
      "ref": "EK6",
@@ -6838,7 +6850,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-19 (EK5 decided, R0 started), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
