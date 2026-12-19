@@ -9857,7 +9857,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.16",
+   "version": "0.0.17",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9923,12 +9923,12 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-19, since two runs by eye said different things. One button, about 40 s; EDGEfx's session reads the pictures. By script: every file read back as asked, and the app ran with stand-ins, 29 pictures"
     },
     {
-     "name": "The page's buttons: lit when pointed at, pressed, working, done, and on while it plays (EDGEfx 0.0.16)",
+     "name": "The page's buttons: lit when pointed at, a quick flash on the click, and on while it plays (EDGEfx 0.0.17)",
      "steps": 4,
      "status": "partly run",
      "waits": "owner",
      "ref": "FX14",
-     "note": "The owner on 0.0.15: 'The buttons look good'. A faster blink and no inner shadow, at their word, in 0.0.16; that look is left. Asked for by the owner on 2026-12-19, as the pattern for the other EDGE tools once they agree it (media/buttons.css). By script: npm run smoke reads the colours when pointed at and held, and sees five quick presses send one request"
+     "note": "The owner on 0.0.15: 'The buttons look good'. At their word since: flat, one flash of 0.1 s on the click, and no working state, since notifications show progress (0.0.17); that look is left. Asked for by the owner on 2026-12-19, as the pattern for the other EDGE tools once they agree it (media/buttons.css). By script: npm run smoke reads the colours when pointed at and held, and sees five quick presses send one request"
     },
     {
      "name": "Picture sheets in the game: which tile each texture animation shows, and a texture and a .particle swapped without a restart (EDGEfx picture sheets 0.1.0)",
