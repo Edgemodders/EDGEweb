@@ -9860,7 +9860,7 @@ window.EDGE_STATUS = {
    "version": "0.0.13",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-18",
+   "lastCommit": "2026-12-19",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -9874,8 +9874,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X1",
-      "title": "Read: the game's 4,382 effects by kind, found by words, each with a page that says what it plays in plain words, its timeline, emitters and picture sheets; and Play in the Game, brought forward from X2. Built 2026-12-15 (EDGEfx 0.0.2), hand test not run",
-      "status": "built, tests pending"
+      "title": "Read: the game's 4,382 effects by kind, found by words, each with a page that says what it plays in plain words, its timeline, emitters and picture sheets; and Play in the Game, brought forward from X2. Built 2026-12-15 (EDGEfx 0.0.2), tested in the game by the owner on 2026-12-19 (0.0.13)",
+      "status": "done"
      },
      {
       "id": "X2",
@@ -9907,7 +9907,6 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "X1 (find, read and play the game's effects) is built in 0.0.2, its hand test not run",
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
      "Check, the MCP server, Try in Game, Solo, Where V looks and Change... are built in 0.0.13, their hand tests not run"
     ],
@@ -9971,12 +9970,12 @@ window.EDGE_STATUS = {
      "note": "Steps 1 to 9 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13. Steps 10 to 12 (Add to Library) ran by script on 2026-12-16 on 0.0.5, as expected. Left for the owner: removing to the Recycle Bin, steps 8 and 13, since it is their own. Step 1's look is a yes from the owner, 2026-12-16. Also all 4,382 game effects cloned and read back with the same values"
     },
     {
-     "name": "X1: find, read and play (EDGEfx 0.0.2, with its REDnode app 0.1.0)",
+     "name": "X1: find, read and play (EDGEfx 0.0.13, with its REDnode app 0.2.0)",
      "steps": 13,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX6",
-     "note": "Steps 1 to 7 ran by script in EDGEweb's nightly run of 2026-12-15 on 0.0.3, as expected, with the real REDcode 0.10.13; the looks of steps 4 and 6 are a yes from the owner, 2026-12-16. Steps 8 to 13, in the game, wait on the owner (build 0.0.5). Steps on the Current Tests page"
+     "note": "Steps 1 to 7 by script on 2026-12-15, their looks a yes from the owner; steps 8 to 13 in the game by the owner on 2026-12-19: all work, with the real REDcode 0.10.19"
     },
     {
      "name": "The skeleton, 0.0.1: installs from its .vsix, and the side bar opens",
@@ -10012,7 +10011,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of X1's hand test (FX6) and of the shared views' (FX7)"
+    "The owner's run of the shared views' last steps (FX7)"
    ],
    "ownerActions": [
     {
@@ -10047,7 +10046,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX6",
      "what": "Run the game half of EDGEfx's X1 hand test (steps 8 to 13): install edgefx-0.0.5.vsix, then play the game's effects in front of V through EDGEfx's REDnode app. Steps 1 to 7 are done",
-     "since": "2026-12-15"
+     "since": "2026-12-15",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX7",
@@ -10087,7 +10087,7 @@ window.EDGE_STATUS = {
     "A picture sheet from words whose frames read as one motion is not tried",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-18",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-19",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
