@@ -10035,10 +10035,10 @@ window.EDGE_STATUS = {
     {
      "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.3.0)",
      "steps": 10,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX12",
-     "note": "Shapes and V's hand passed on 2026-12-17 (0.2.0). Lifting the pen failed on 2026-12-18: the line kept drawing, likely because each ribbon's emitter runs without end and BreakLoop only ends the effect's loop. 0.3.0 adds a switch on each effect that turns its particle count to none, and a ribbon that draws 2 s and stops by itself (the way planned for V's animation); not run"
+     "note": "Shapes and V's hand passed on 2026-12-17 (0.2.0). Lifting the pen failed on 2026-12-18: the line kept drawing, likely because each ribbon's emitter runs without end and BreakLoop only ends the effect's loop. 0.3.0 adds a switch on each effect that turns its particle count to none, and a ribbon that draws 2 s and stops by itself (the way planned for V's animation). Both passed by the owner on 2026-12-19"
     },
     {
      "name": "The Desk, Project and Library views: clone an effect, take it into a project and the Library (EDGEfx 0.0.5)",
@@ -10090,7 +10090,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's looks at lifting the pen (FX12) and at the MCP server with Claude Code (FX10)"
+    "The owner's run of the MCP server with Claude Code (FX10)",
+    "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
     {
@@ -10160,7 +10161,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX12",
      "what": "In the game, EDGEfx signs in the air 0.3.0: add the new test archive, then lift the pen on a neon line from V's hand, and try the 2-second line (5 steps, on the Current Tests page)",
-     "since": "2026-12-18"
+     "since": "2026-12-18",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX13",
