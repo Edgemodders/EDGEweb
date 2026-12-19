@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 14,
+   "ownerSeq": 15,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.17",
+   "version": "0.0.18",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9911,7 +9911,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.15, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.18, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
       "status": "built, tests pending"
      },
      {
@@ -9940,12 +9940,20 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "Check, the MCP server and Change... are built, their hand tests not passed. Try in Game, Play Only This and Where V looks passed on 2026-12-19 (0.0.17)"
+     "Check's report, the MCP server, and the colour wheel and Rename of 0.0.18 have not passed their hand tests. Change..., Try in Game, Play Only This and Where V looks passed on 2026-12-19 (0.0.17)"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
+    {
+     "name": "The colour wheel, a new name on the Desk, and the check's report (EDGEfx 0.0.18)",
+     "steps": 5,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX15",
+     "note": "From the owner's run of 2026-12-19. A picked colour turns fire and sparks, whose colour comes from heat, as near to it as their hue goes; green in the game would show the turn is the right way round. By script: npm run smoke, 58 of 58, opens the wheel and the report and renames an effect"
+    },
     {
      "name": "One part alone, in pictures: the fire whole, with one emitter and with none, never swapped and swapped (EDGEfx one part alone 0.1.0)",
      "steps": 3,
@@ -9971,12 +9979,12 @@ window.EDGE_STATUS = {
      "note": "The two tests before X3, built 2026-12-18: one button runs it and takes the pictures, which EDGEfx's session reads. By script: both archives read back as written and agree with themselves; the app ran with stand-ins, 63 pictures. Nothing seen in the game"
     },
     {
-     "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.14)",
+     "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.17)",
      "steps": 7,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX9",
-     "note": "Built 2026-12-18. By script: unit tests, the smoke tests (40 and 17 checks), and copies of 487 game effects with every change at once: 2,497 emitters changed, none broken, 44 left as they were with their reasons. The owner said its sitting works (2026-12-19), but the game's log has no play of its copy: open until confirmed"
+     "note": "The owner's run, 2026-12-19, on 0.0.17: bigger, more, another hue and a longer life all show in the game. Its step 6, the check's report, came up blank: fixed in 0.0.18, tested with FX15"
     },
     {
      "name": "Try in Game, Play Only This and Where V looks (EDGEfx 0.0.17, its app for REDnode 0.2.1)",
@@ -10111,7 +10119,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX9",
      "what": "In the game, EDGEfx 0.0.17: Change... on a copy of some sparks (bigger, more, another hue, living longer), 7 steps, on the Current Tests page. The rest of FX9 is done",
-     "since": "2026-12-18"
+     "since": "2026-12-18",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX10",
@@ -10139,6 +10148,11 @@ window.EDGE_STATUS = {
      "what": "Say whether the new button pattern on EDGEfx's effect page is right (a quick look at two changes, on the Current Tests page). The other EDGE tools are asked to take it after that",
      "since": "2026-12-19",
      "done": "2026-12-19"
+    },
+    {
+     "ref": "FX15",
+     "what": "EDGEfx 0.0.18: rename an effect on the Desk, make a fire green and then red with the colour wheel, and open the check's report (5 steps, on the Current Tests page)",
+     "since": "2026-12-19"
     }
    ],
    "risks": [
