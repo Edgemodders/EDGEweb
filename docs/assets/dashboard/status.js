@@ -8368,36 +8368,19 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "first release",
+    "version": "first release (EDGEmobile and EDGEphone; Chooms! later, on GitHub only)",
     "needs": [
-     "C3: the owner's test in the game (people, corporations and gangs posting by themselves, built 2026-11-25)",
-     "C4: images (the bundled pictures from the dossiers, generated photos with the player's key)",
-     "C5: DMs with Opus",
      "M5: installing on the phone, checked and finished",
-     "M4: a sample mobile app and a guide for modders",
+     "M4: swiping between apps, the home bar, the rest of the mobile library, a sample mobile app and a guide for modders",
+     "V's phone clip in EDGEphone, with its screen on the phone in V's hand",
      "The modders' guide for mobile apps on EDGEmobile's docs site",
-     "Wiki sections in EDGEweb for EDGEmobile and EDGEphone (quickstarts, coding examples, a tutorial with screenshots) and Chooms!'s pages",
-     "Nexus pages for EDGEmobile and Chooms!",
+     "Wiki sections in EDGEweb for EDGEmobile and EDGEphone (quickstarts, coding examples, a tutorial with screenshots)",
+     "EDGEmobile's Nexus page, the platform only (no paid service on Nexus, the owner's rule of 2026-12-17)",
      "A first run of the release workflow",
      "README status line and badge naming the version"
     ],
     "state": "building",
     "gates": [
-     {
-      "what": "C3: the owner's test in the game (Chooms! posts by themselves)",
-      "refs": [
-       "MB6"
-      ]
-     },
-     {
-      "what": "C4: images (the bundled pictures from the dossiers, generated photos with the player's key)",
-      "refs": [
-       "MB2"
-      ]
-     },
-     {
-      "what": "C5: DMs with Opus"
-     },
      {
       "what": "M5: installing on the phone (the PWA), checked and finished on Android"
      },
@@ -8405,13 +8388,13 @@ window.EDGE_STATUS = {
       "what": "M4: a sample mobile app and a guide for modders, on EDGEmobile's docs site"
      },
      {
-      "what": "V's phone clip: the owner's clip made in REDcode (REDcode #40 and #41), a REDnode call that plays it on V, and EDGEphone drawing its screen on the phone with REDnode's world.surface (REDnode #67, route C, enough for the first release by the owner's word of 2026-12-04)"
+      "what": "V's phone clip: the owner's clip made in REDcode (REDcode #40 and #41, released in 0.10.19 on 2026-12-17), a REDnode call that plays it on V, and EDGEphone drawing its screen on the phone with REDnode's world.surface (REDnode #67, route C, enough for the first release by the owner's word of 2026-12-04)"
      },
      {
-      "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone, and Chooms!'s pages"
+      "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone"
      },
      {
-      "what": "Nexus pages for EDGEmobile and Chooms!",
+      "what": "EDGEmobile's Nexus page, the platform only (Chooms! has none: it needs paid services)",
       "refs": [
        "MB1"
       ],
@@ -8428,18 +8411,11 @@ window.EDGE_STATUS = {
       "after": true
      },
      {
-      "what": "The story read checked on a non-Corpo save (only Corpo saves tested so far)",
-      "refs": [
-       "MB4"
-      ],
-      "after": true
-     },
-     {
-      "what": "The owner's go for the launch",
+      "what": "The owner's go for the release",
       "go": true
      }
     ],
-    "gatesBy": "EDGEmobile session, 2026-12-08"
+    "gatesBy": "EDGEmobile session, 2026-12-18 (the platform first, Chooms! later on GitHub only: the owner's choice, 2026-12-18; Chooms!'s C3 test (MB6), C4 (MB2), C5 and the non-Corpo check (MB4) no longer gate it)"
    },
    "handTests": [
     {
@@ -8449,7 +8425,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; REDnode session: the #61 fight events load on 2.51 but no fight has run yet, so step 12 is their first check; REDbridge from a REDnode app works through the shared bridge, kernel.bridge() itself not yet called, for steps 17 to 19); it holds up C3 and so C4 and the launch. docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02. Deployed again for the test on 2026-12-12 at the owner's ask (main bdb156f: EDGEmobile and EDGEphone 0.1.0, Chooms! 0.2.0, beside REDnode 0.92.0 and REDagent 0.4.7). Stands as written with REDnode 0.101.0 in the game (2026-12-16): nothing in REDnode's changelog since 0.84.0 touches what Chooms! calls"
+     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; REDnode session: the #61 fight events load on 2.51 but no fight has run yet, so step 12 is their first check; REDbridge from a REDnode app works through the shared bridge, kernel.bridge() itself not yet called, for steps 17 to 19); it holds up C3 and so C4 and Chooms!'s release, not EDGEmobile and EDGEphone's (released first, the owner's choice of 2026-12-18). docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02. Deployed again for the test on 2026-12-12 at the owner's ask (main bdb156f: EDGEmobile and EDGEphone 0.1.0, Chooms! 0.2.0, beside REDnode 0.92.0 and REDagent 0.4.7). Stands as written with REDnode 0.101.0 in the game (2026-12-16): nothing in REDnode's changelog since 0.84.0 touches what Chooms! calls"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -8555,7 +8531,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB1",
-     "what": "Create the Nexus pages for EDGEmobile and Chooms!",
+     "what": "Create EDGEmobile's Nexus page, the platform only (Chooms! gets none since 2026-12-18: it needs paid services, which stay off Nexus)",
      "since": "2026-11-16"
     },
     {
