@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.19",
+   "version": "0.0.20",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9911,7 +9911,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.19, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.20, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
       "status": "built, tests pending"
      },
      {
@@ -9940,19 +9940,27 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "The Desk, Project and Library views are built in 0.0.5, their hand test partly run",
-     "The MCP server, and the light and the Blackwall's colours of 0.0.19, have not passed their hand tests. The rest of the changes, Try in Game, the colour wheel and Rename passed on 2026-12-19"
+     "The MCP server, and Replace the Game's Own and Recolour as a Group of 0.0.20, have not passed their hand tests. The changes, the colour wheel, the light and Try in Game passed on 2026-12-19"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
     {
-     "name": "An effect's light takes its colour, and the Blackwall's colours (EDGEfx 0.0.19)",
-     "steps": 5,
+     "name": "In place of the game's own, a group in one colour, and tabs that come back after a reload (EDGEfx 0.0.20)",
+     "steps": 7,
      "status": "not run",
      "waits": "owner",
+     "ref": "FX17",
+     "note": "For a Blackwall in another colour, as a mod. By script: npm run smoke, 66 of 66, puts a copy in place of the game's own, recolours four found effects into a project, and sees the tabs back after a reload. Not seen in the game: whether it plays the replaced ones"
+    },
+    {
+     "name": "An effect's light takes its colour, and the Blackwall's colours (EDGEfx 0.0.19)",
+     "steps": 5,
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX16",
-     "note": "The owner's question: can EDGEfx recolour the Blackwall effect? Its red is a plain colour of its materials, and most effects take it from there; EDGEfx now finds and changes it. On disk, 2026-12-19: 25 effects of the attack and the gun, 22 turned blue and read back, 3 have no particles. Nothing seen in the game. Putting them in place of the game's own, in a mod, is not built"
+     "note": "The owner's run, 2026-12-19, on 0.0.19: all worked. The owner's question: can EDGEfx recolour the Blackwall effect? Its red is a plain colour of its materials, and most effects take it from there; EDGEfx now finds and changes it. On disk, 2026-12-19: 25 effects of the attack and the gun, 22 turned blue and read back, 3 have no particles."
     },
     {
      "name": "The colour wheel, a new name on the Desk, and the check's report (EDGEfx 0.0.18)",
@@ -10166,6 +10174,12 @@ window.EDGE_STATUS = {
     {
      "ref": "FX16",
      "what": "EDGEfx 0.0.19: turn a fire's light blue with its flames, then three Blackwall effects (5 steps, on the Current Tests page)",
+     "since": "2026-12-19",
+     "done": "2026-12-19"
+    },
+    {
+     "ref": "FX17",
+     "what": "EDGEfx 0.0.20: recolour the Blackwall's effects as a group into a project, install it and see it in the game: the gun, then Songbird's attack (7 steps, on the Current Tests page)",
      "since": "2026-12-19"
     }
    ],
