@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 18,
+   "ownerSeq": 19,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.23",
+   "version": "0.0.24",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9916,8 +9916,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X3",
-      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); now another sheet picked, or one made from words through EDGEmat",
-      "status": "planned"
+      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built in 0.0.24, its hand test not run; next, in the plan: another sheet picked, or one made from words through EDGEmat",
+      "status": "in progress"
      },
      {
       "id": "X4",
@@ -9945,6 +9945,14 @@ window.EDGE_STATUS = {
     "gates": []
    },
    "handTests": [
+    {
+     "name": "Another picture: a sheet of the game's, and an image of one's own, on an emitter (EDGEfx 0.0.24)",
+     "steps": 6,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX19",
+     "note": "X3's first step, agreed by the owner on 2026-12-19. By script: 894 of 901 of the game's emitters took another sheet, none broken; npm run smoke picks from the gallery and from disk, saves and plays. Nothing seen in the game"
+    },
     {
      "name": "Where a recoloured group goes, and folders on the Desk (EDGEfx 0.0.21)",
      "steps": 5,
@@ -10198,6 +10206,11 @@ window.EDGE_STATUS = {
      "what": "EDGEfx 0.0.21, in VS Code: recolour a group into a folder on the Desk, then put the folder in a project (5 steps, on the Current Tests page)",
      "since": "2026-12-19",
      "done": "2026-12-19"
+    },
+    {
+     "ref": "FX19",
+     "what": "EDGEfx 0.0.24: give a fire's emitter another picture sheet, then an image of your own, and see both in the game (6 steps, on the Current Tests page)",
+     "since": "2026-12-19"
     }
    ],
    "risks": [
