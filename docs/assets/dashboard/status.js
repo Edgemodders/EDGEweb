@@ -9889,7 +9889,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.21",
+   "version": "0.0.22",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9916,7 +9916,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X3",
-      "title": "Pictures: two tests in the game first (a texture swapped without a restart, the tile order of each animation mode); then another sheet picked, or one made from words through EDGEmat",
+      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); now another sheet picked, or one made from words through EDGEmat",
       "status": "planned"
      },
      {
@@ -9997,10 +9997,10 @@ window.EDGE_STATUS = {
     {
      "name": "Picture sheets in the game: which tile each texture animation shows, and a texture and a .particle swapped without a restart (EDGEfx picture sheets 0.2.0)",
      "steps": 4,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX11",
-     "note": "Run by the owner on 2026-12-19 with 0.1.0: nothing was drawn, the test's own fault: it started its particle in a way the game's effects do not. 0.2.0 starts it two other ways, side by side, with two checks first; not run. The two tests before X3, built 2026-12-18: one button runs it and takes the pictures, which EDGEfx's session reads. By script: both archives read back as written and agree with themselves; the app ran with stand-ins, 63 pictures. Nothing seen in the game"
+     "note": "The owner's run, 2026-12-19, on 0.2.0, 72 pictures, read by EDGEfx's session. A changed sheet and a .particle file are taken anew after a swap. Tiles run from the top left along each row; by speed it is tiles a second; over the life the speed is how many tiles are played. The first run, on 0.1.0, drew nothing, the test's own fault"
     },
     {
      "name": "Change an effect: bigger, more, longer, a new hue, on a copy, played in the game (EDGEfx 0.0.17)",
@@ -10154,7 +10154,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX11",
      "what": "In the game: switch on EDGEfx picture sheets, allow it to swap archives and to use REDnode's tools, press Run the test and keep still about a minute, then tell EDGEfx's session (4 steps, on the Current Tests page)",
-     "since": "2026-12-18"
+     "since": "2026-12-18",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX12",
