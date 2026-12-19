@@ -9925,10 +9925,10 @@ window.EDGE_STATUS = {
     {
      "name": "The page's buttons: lit when pointed at, a quick flash on the click, and on while it plays (EDGEfx 0.0.17)",
      "steps": 4,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX14",
-     "note": "The owner on 0.0.15: 'The buttons look good'. At their word since: flat, one flash of 0.1 s on the click, and no working state, since notifications show progress (0.0.17); that look is left. Asked for by the owner on 2026-12-19, as the pattern for the other EDGE tools once they agree it (media/buttons.css). By script: npm run smoke reads the colours when pointed at and held, and sees five quick presses send one request"
+     "note": "The owner on 0.0.15: 'The buttons look good'. At their word since: flat, one flash of 0.1 s on the click, and no working state, since notifications show progress (0.0.17): 'the click feels right', 2026-12-19. Asked for by the owner on 2026-12-19, as the pattern for the other EDGE tools once they agree it (media/buttons.css). By script: npm run smoke reads the colours when pointed at and held, and sees five quick presses send one request"
     },
     {
      "name": "Picture sheets in the game: which tile each texture animation shows, and a texture and a .particle swapped without a restart (EDGEfx picture sheets 0.1.0)",
@@ -10104,7 +10104,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX14",
      "what": "Say whether the new button pattern on EDGEfx's effect page is right (a quick look at two changes, on the Current Tests page). The other EDGE tools are asked to take it after that",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-19"
     }
    ],
    "risks": [
