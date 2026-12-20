@@ -55,6 +55,7 @@
       <tr><td>Sound and material studios<span class="from">EDGEwave &middot; EDGEmat</span></td><td>Edit the game&rsquo;s sounds and recolor its clothes for your mod, with plain controls or by asking an assistant. Both are released previews. EDGEwave: replaced, silenced and new sounds were heard in the game, and a voiced quest line too, which also needs EDGEquest&rsquo;s next release. EDGEmat: recolors, and new materials made from your words, were seen in the game.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>New props from a model or from words<span class="from">EDGEfab</span></td><td>Turn a 3D model of your own, or a sentence, into a prop the game can use: sized, solid, with levels of detail and materials, in your mod project and ready to place with EDGEbuilder. A released preview. Making things from words uses your own Tripo key. Clothing and Blender files are not there yet.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Quickhacks in plain words<span class="from">EDGEhack</span></td><td>Read every tier of any quickhack from your own game: its cost, upload time, damage and effects. Change them, or make a new quickhack with effects and icons of your own, and try it in the running game. A released preview. Quickhacks for devices and vehicles can be read but not changed yet.</td><td><span class="st on">Working</span></td></tr>
+      <tr><td>Effects in plain words<span class="from">EDGEfx</span></td><td>Find any of the game&rsquo;s effects and read what it plays in plain words. Make a copy and change its size, how many, how long and its colour, or give it new pictures, and play it in the running game with no restart. The first release, 0.1.0. Particle effects in the world come first; effects on the screen are not editable yet.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Direct the game&rsquo;s people<span class="from">EDGEdirector</span></td><td>Lay out what the game&rsquo;s own characters do on a timeline, with animations you made in REDcode and EDGEanim and the game&rsquo;s own, and watch it in 3D with no game running. Then play the scene in the running game and adjust it where you stand. Built, not released yet: the editor passed its tests in VS Code; in the game a scene of two people has played through, and the rest is untested there.</td><td><span class="st wip">In progress</span></td></tr>
       <tr><td>Quests in plain words<span class="from">EDGEquest</span></td><td>Read any of the game&rsquo;s quests as steps and lines, and write your own as a short story with places, choices and music. EDGEquest makes the quest files. A released preview: small quests with choices and branches were played in the game. For now a quest has V alone, with subtitles only, and starts when a save loads. Phone calls, other people in a scene and voiced lines are coming.</td><td><span class="st wip">In progress</span></td></tr>
       <tr><td>HTML overlay apps with a UI kit<span class="from">REDnode</span></td><td>Build in-game windows and HUD widgets with HTML, CSS and JavaScript, styled with a ready-made UI kit. Use any web framework, browser dev tools and npm packages instead of Lua and ImGui.</td><td><span class="st on">Working</span></td></tr>
@@ -483,8 +484,37 @@
   </div>
 </section>
 
+<section id="edgefx">
+  <h2><span class="id">17</span>Make effects with EDGEfx</h2><div class="rule"></div>
+  <div class="kit">
+    <div>
+      <div class="head"><img src="assets/tools/edgefx.png" alt=""><div><div class="name">EDGE<span>fx</span></div><div class="role">The effects editor &middot; beside REDcode</div></div></div>
+      <p>An effects editor in VS Code. In the game&rsquo;s files an effect is a timeline of particle systems and lights, and each emitter keeps its settings twice: once to read and once packed for the game. EDGEfx reads both from your own game, tells you what the effect plays in plain words, and writes both when you change it.</p>
+      <ul>
+        <li>The game&rsquo;s 4,382 effects in the side bar, by kind, found by words, each with a page that says what it plays</li>
+        <li>Create: a new effect from a description, from four plain starts, or from one of the game&rsquo;s</li>
+        <li>Change a copy of your own: size, how many, how long, how fast, and its colour on a wheel; fire, sparks and lightning keep their glow</li>
+        <li>Pictures: give the particles another of the game&rsquo;s picture sheets, an image of your own, or one drawn from your words (with your own OpenAI key)</li>
+        <li>Play Live: play it in front of V or where V looks, through REDnode, with no restart; Play This plays one emitter alone</li>
+        <li>Check the Packed Copy: says whether the game plays what the editor shows, and Fix puts it right</li>
+        <li>A Desk for work in progress with folders, Add to Project, Replace the Game&rsquo;s Own, one colour for a whole group, and the EDGE Library</li>
+        <li>An MCP server, so Claude Code can find, make, change and play effects</li>
+        <li>0.1.0, the first release, tested on game 2.51, on the VS Code Marketplace, Open VSX and Nexus Mods. Needs REDcode, and REDnode to play effects in the game</li>
+      </ul>
+      <div class="links"><a href="wiki/edgefx/">Wiki</a><a href="https://edgemodders.github.io/EDGEfx/">Docs</a><a href="https://github.com/Edgemodders/EDGEfx">GitHub</a></div>
+    </div>
+    <div class="shots">
+      <div class="shot"><img src="assets/shots/edgefx/effect-page.webp" alt="VS Code with EDGEfx&rsquo;s page for the game&rsquo;s lib_fire_medium: Play Live, Stop and Where at the top, the line that it plays on until stopped with 7 emitters and 1 light, a timeline with its light and particles, and its first emitter described in plain words. EDGEfx&rsquo;s side bar on the left with Create, Desk, Project, Library and Effects." loading="lazy"></div>
+      <div class="pair">
+        <div class="shot"><img src="assets/shots/edgefx/colour-wheel.webp" alt="The colour wheel on a copy of the medium fire: the wheel, its old and new colour side by side, Brightness, the colour as a number, and nine colour squares." loading="lazy"></div>
+        <div class="shot"><img src="assets/shots/edgefx/create-filled.webp" alt="The Create view with a description typed, a start picked, a colour, size and length, and the Generate and Create buttons." loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="edgekit">
-  <h2><span class="id">17</span>Get it all with EDGEkit</h2><div class="rule"></div>
+  <h2><span class="id">18</span>Get it all with EDGEkit</h2><div class="rule"></div>
   <div class="kit">
     <div>
       <div class="head"><img src="assets/tools/edgekit.png" alt=""><div><div class="name">EDGE<span>kit</span></div><div class="role">The editor app</div></div></div>
@@ -509,7 +539,7 @@
 </section>
 
 <section id="join" class="join">
-  <h2><span class="id">18</span>Build it with us</h2><div class="rule"></div>
+  <h2><span class="id">19</span>Build it with us</h2><div class="rule"></div>
   <p class="big">Bring your <span>mod ideas.</span></p>
   <p>Veterans and beginners alike: try the toolkits, tell us what's missing, and help shape EDGE.</p>
   <div class="cta">
