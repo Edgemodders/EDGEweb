@@ -10047,7 +10047,8 @@ window.EDGE_STATUS = {
       "refs": [
        "FX26"
       ],
-      "after": true
+      "after": true,
+      "done": "2026-12-20"
      },
      {
       "what": "The repo's social preview",
@@ -10431,7 +10432,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX26",
      "what": "Make EDGEfx's page on Nexus Mods and give EDGEfx's session its number, so the release can go there too. The fields are in EDGEfx's nexus/README.md. Its primary picture is nexus-base.png with the EDGEmodders header added",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-20"
     },
     {
      "ref": "FX27",
