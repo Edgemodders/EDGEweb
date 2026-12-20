@@ -9999,7 +9999,11 @@ window.EDGE_STATUS = {
       "done": "2026-12-19"
      },
      {
-      "what": "EDGEfx's session: the packaged extension with the real REDcode from the store in a clean VS Code, a picture for the store pages, and the version, README and badge set to 0.1.0"
+      "what": "The packaged extension with the real REDcode in a clean VS Code, and a picture for the store pages",
+      "done": "2026-12-19"
+     },
+     {
+      "what": "EDGEfx's session, on the day: the version, the README's status and the badge set to 0.1.0, and the changelog's section"
      },
      {
       "what": "The Nexus page made, so the release can go there too",
