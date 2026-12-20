@@ -9955,11 +9955,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 28,
+   "ownerSeq": 29,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.31",
+   "version": "0.0.32",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-20",
@@ -10013,6 +10013,13 @@ window.EDGE_STATUS = {
     ],
     "state": "gated",
     "gates": [
+     {
+      "what": "Game Tab with REDcode's Run Game in Tab (REDcode #58), tried by the owner. If REDcode's release comes without it, EDGEfx goes out with the button hidden",
+      "refs": [
+       "FX29"
+      ],
+      "after": true
+     },
      {
       "what": "The check's report, written anew after the owner's word, and its Fix button",
       "refs": [
@@ -10078,6 +10085,14 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEfx session (Claude), 2026-12-20"
    },
    "handTests": [
+    {
+     "name": "Game Tab: the game in a tab beside the effect's page (EDGEfx 0.0.32)",
+     "steps": 3,
+     "status": "not run",
+     "waits": "other",
+     "ref": "FX29",
+     "note": "Asked for by the owner on 2026-12-20. Waits on a REDcode build with gameTab (REDcode #58). By script with a stand-in: no button without the tab, and one that opens it beside the page with it, npm run smoke 96 of 96"
+    },
     {
      "name": "The check's report in plain words, and Fix (EDGEfx 0.0.31)",
      "steps": 4,
@@ -10463,6 +10478,11 @@ window.EDGE_STATUS = {
     {
      "ref": "FX28",
      "what": "Before the first release, in VS Code only: read the check's new report, and press Fix on a copy (4 steps, on the Current Tests page)",
+     "since": "2026-12-20"
+    },
+    {
+     "ref": "FX29",
+     "what": "Once a REDcode build has it: press Game Tab on an effect's page, then Play Live, and see it beside the page (3 steps, in EDGEfx's docs/testing.md)",
      "since": "2026-12-20"
     }
    ],
