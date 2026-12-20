@@ -10036,7 +10036,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "The owner's test of Game Tab with REDcode's new build (FX29), or the button hidden; then their go"
+     "The owner's go, after REDcode 0.10.20"
     ],
     "state": "gated",
     "gates": [
@@ -10045,7 +10045,8 @@ window.EDGE_STATUS = {
       "refs": [
        "FX29"
       ],
-      "after": true
+      "after": true,
+      "done": "2026-12-20"
      },
      {
       "what": "The check's report, written anew after the owner's word, and its Fix button",
@@ -10116,10 +10117,10 @@ window.EDGE_STATUS = {
     {
      "name": "Game Tab: the game in a tab beside the effect's page (EDGEfx 0.0.33)",
      "steps": 3,
-     "status": "not run",
-     "waits": "other",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX29",
-     "note": "Asked for by the owner on 2026-12-20. REDcode's main has the tab (d46665d, #58); waits on its own test, RC50, then in the same sitting. By script: the button shows with the real REDcode, and opens a stand-in's tab beside the page, npm run smoke 97 of 97"
+     "note": "All worked, the owner, 2026-12-20, on 0.0.33 with REDcode's main. Asked for by the owner on 2026-12-20. REDcode's main has the tab (d46665d, #58); waits on its own test, RC50, then in the same sitting. By script: the button shows with the real REDcode, and opens a stand-in's tab beside the page, npm run smoke 97 of 97"
     },
     {
      "name": "The check's report in plain words, and Fix (EDGEfx 0.0.31)",
@@ -10512,7 +10513,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX29",
      "what": "Once a REDcode build has it: press Game Tab on an effect's page, then Play Live, and see it beside the page (3 steps, in EDGEfx's docs/testing.md)",
-     "since": "2026-12-20"
+     "since": "2026-12-20",
+     "done": "2026-12-20"
     }
    ],
    "risks": [
