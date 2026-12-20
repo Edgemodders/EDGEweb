@@ -3631,7 +3631,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC50",
-     "what": "Run Run Game in Tab over REDbridge (docs/testing.md, GT-1 to GT-10; REDcode main by F5 with Run REDcode, game 2.51 with REDnode). The game goes into an editor tab, the release key while it loads, Size, the tab dragged to its own window, Undock, and the VS Code window closed with the game in it. Look: does the menu item under the mouse light up, and does each size take at the first pick?",
+     "what": "Run Run Game in Tab over REDbridge (docs/testing.md, GT-1 to GT-10; REDcode main by F5 with Run REDcode and EDGEfx, game 2.51 with REDnode). The game goes into an editor tab, the release key while it loads, Size, the tab dragged to its own window, Undock, and the VS Code window closed with the game in it. Look: does the menu item under the mouse light up, and does each size take at the first pick?",
      "since": "2026-12-20"
     }
    ],
