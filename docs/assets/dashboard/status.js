@@ -8236,9 +8236,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Button states",
-     "steps": 8,
-     "status": "not run",
-     "note": "0.0.60 (2026-12-19): the scene editor's buttons answer as EDGEfx's do, its media/buttons.css taken as it is, at the owner's word for every tool. docs/testing.md, Button states: 7 steps for a script and one Look for the owner. Not seen in a browser yet",
+     "steps": 9,
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "0.0.60 (2026-12-19): the scene editor's buttons answer as EDGEfx's do, its media/buttons.css taken as it is, at the owner's word for every tool. Round 1 by script (EDGEweb, 2026-12-19): steps 1 to 5 and 7 as expected; step 6's flash on Play lasted 2 ms, since starting the preview outlasted it. Fixed in 0.0.61 (the flash counts from the next frame drawn): step 9, not run. Step 8 is the owner's Look, on the Overnight Results page",
      "waits": "script"
     },
     {
