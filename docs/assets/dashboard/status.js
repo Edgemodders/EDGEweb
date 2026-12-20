@@ -8247,8 +8247,9 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "script",
-     "note": "0.0.60 (2026-12-19): the scene editor's buttons answer as EDGEfx's do, its media/buttons.css taken as it is, at the owner's word for every tool. Round 1 by script (EDGEweb, 2026-12-19): steps 1 to 5 and 7 as expected; step 6's flash on Play lasted 2 ms, since starting the preview outlasted it. Fixed in 0.0.61 (the flash counts from the next frame drawn): step 9, not run. Step 8 is the owner's Look, on the Overnight Results page",
-     "waits": "script"
+     "note": "0.0.60 (2026-12-19): the scene editor's buttons answer as EDGEfx's do, its media/buttons.css taken as it is, at the owner's word for every tool. Round 1 by script (EDGEweb, 2026-12-19): steps 1 to 5 and 7 as expected; step 6's flash on Play lasted 2 ms, since starting the preview outlasted it. Fixed in 0.0.61 (the flash counts from the next frame drawn): step 9, as expected in round 2 (2026-12-20). Every scripted step has passed. Step 8 is the owner's Look, on the Overnight Results page",
+     "waits": "owner",
+     "ref": "DR22"
     },
     {
      "name": "Lines, in the game app",
@@ -8452,6 +8453,11 @@ window.EDGE_STATUS = {
      "ref": "DR21",
      "what": "Read the plan for made animations in the game and answer its five questions, M1 to M5, in EDGEdirector's own session (https://edgemodders.github.io/EDGEdirector/made-animations-in-the-game.html): clips made in REDcode and EDGEanim play on a scene's actors in the game, which today they do only in the 3D preview. Each question has a recommendation; nothing is built before your word. M5 asks whether it is in the first preview release",
      "since": "2026-12-18"
+    },
+    {
+     "ref": "DR22",
+     "what": "One Look on the Overnight Results page, yes or no: do the scene editor's buttons answer clearly (yellow when pointed at, a short flash at a click, yellow while on) and fit the rest of the page? EDGEfx's button states, in EDGEdirector 0.0.61",
+     "since": "2026-12-19"
     }
    ],
    "risks": [
