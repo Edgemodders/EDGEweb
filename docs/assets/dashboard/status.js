@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-20",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -143,7 +143,7 @@ window.EDGE_STATUS = {
   }
  },
  "shots": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-20",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
   "taken": 289,
   "missing": 63,
@@ -300,6 +300,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-14"
   },
   {
+   "repo": "EDGEbuilder",
+   "number": 17,
+   "title": "Library rules: Use the game path files a copy by the game file it was made from (from EDGEfx)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
    "repo": "EDGEchat",
    "number": 9,
    "title": "Linux: POSIX launchers for the MCP servers and a Node.js check (for EDGEkit's Linux test, EDGEkit#11)",
@@ -405,7 +415,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "repo": "EDGEkit",
@@ -600,6 +610,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-11",
    "updated": "2026-12-14"
+  },
+  {
+   "repo": "REDbridge",
+   "number": 31,
+   "title": "project.import: a picture at a path of 260 characters or more fails as \"invalid data\"",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-20",
+   "updated": "2026-12-20"
   },
   {
    "repo": "REDcode",
@@ -2308,8 +2328,8 @@ window.EDGE_STATUS = {
    "version": "0.10.19",
    "lastTag": "v0.10.19",
    "lastTagDate": "2026-12-17",
-   "lastCommit": "2026-12-19",
-   "commitsSinceTag": 59,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 64,
    "sessions": [
     "REDcode"
    ],
@@ -4067,8 +4087,8 @@ window.EDGE_STATUS = {
    "version": "0.37.0",
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-18",
-   "commitsSinceTag": 12,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 16,
    "sessions": [
     "EDGEdeck"
    ],
@@ -4512,8 +4532,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-18",
-   "commitsSinceTag": 76,
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 77,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -5228,8 +5248,8 @@ window.EDGE_STATUS = {
    "version": "0.4.0",
    "lastTag": "v0.4.0",
    "lastTagDate": "2026-12-19",
-   "lastCommit": "2026-12-19",
-   "commitsSinceTag": 7,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 9,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -5507,7 +5527,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmat",
    "code": "EM",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "currentTests": "https://claude.ai/artifact/2BK6w824fva8D1Hf4NKwVY#edgemat",
    "group": "Specialist toolkits",
    "role": "Material editor: read, edit, generate and apply game materials, and the Wardrobe Designer app",
@@ -5515,8 +5535,8 @@ window.EDGE_STATUS = {
    "version": "0.4.0",
    "lastTag": "v0.4.0",
    "lastTagDate": "2026-12-19",
-   "lastCommit": "2026-12-19",
-   "commitsSinceTag": 14,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 20,
    "sessions": [
     "EDGEmat"
    ],
@@ -5949,8 +5969,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EM16",
      "what": "Install EDGEmat 0.4.0 from the Marketplace in a normal VS Code (not the development window) and run Connect an assistant: each release's install test",
-     "done": "2026-12-19",
-     "since": "2026-12-18"
+     "since": "2026-12-18",
+     "done": "2026-12-19"
     },
     {
      "ref": "EM15",
@@ -6049,8 +6069,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-19",
-   "commitsSinceTag": 50,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 54,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -6515,8 +6535,8 @@ window.EDGE_STATUS = {
    "version": "0.1.5",
    "lastTag": "v0.1.5",
    "lastTagDate": "2026-12-17",
-   "lastCommit": "2026-12-17",
-   "commitsSinceTag": 1,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 2,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -6715,8 +6735,8 @@ window.EDGE_STATUS = {
    "version": "1.143.3",
    "lastTag": "v1.143.3",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-18",
-   "commitsSinceTag": 16,
+   "lastCommit": "2026-12-19",
+   "commitsSinceTag": 22,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -7175,8 +7195,8 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-18",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 5,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -7283,8 +7303,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-19",
-   "commitsSinceTag": 122,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 128,
    "sessions": [
     "EDGEfab"
    ],
@@ -7913,10 +7933,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.59",
+   "version": "0.0.61",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-19",
+   "lastCommit": "2026-12-20",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -8752,7 +8772,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-18",
+   "lastCommit": "2026-12-20",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -9248,7 +9268,7 @@ window.EDGE_STATUS = {
    "version": "0.0.8",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-19",
+   "lastCommit": "2026-12-20",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -9671,7 +9691,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-18",
+   "lastCommit": "2026-12-20",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "REDnode session (Claude), 2026-12-14 (the second jack-in spike built and in the dev PC's game, ES5), REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
@@ -9941,7 +9961,7 @@ window.EDGE_STATUS = {
    "version": "0.0.30",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-19",
+   "lastCommit": "2026-12-20",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -10702,8 +10722,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-19",
-   "commitsSinceTag": 1690,
+   "lastCommit": "2026-12-20",
+   "commitsSinceTag": 1752,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
