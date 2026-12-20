@@ -4,7 +4,7 @@ nav_title: Into the game
 section: EDGEwave
 order: 5
 description: "Add to Project in EDGEwave: replace one game sound, replace or silence everything an event plays through REDmod, add a new named sound, or give a REDnode package a sound. Which to pick, what to switch on, how to hear it, and how to take it out."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Into the <span class="y">game</span>
@@ -75,7 +75,7 @@ The route you used last on this sound is marked **last time**. If no track holds
 
 **A mix made only from your own files** can still replace a game sound: choose **Pick a game sound to replace...**, find the sound in the game's list as in **Add Sound**, and pick what to do with it. EDGEwave keeps that sound as an unticked track, so it isn't heard in your mix and is in the list next time.
 
-{% include shot.html caption="The Add to Project list" src="/assets/shots/edgewave/into-the-game-add-to-project.png" alt="The Add to Project list: A new sound for this project, Override sound 746693166, Replace the event w_melee_katana_equip, Silence the event, Replace a game event by name, and In a REDnode package." shows="The list titled 'Add to Project: what should the mix replace?': A new sound for this project at the top, a group headed Track 2 with Override sound, Replace the event and Silence the event, then Any game event, a group marked not in the mix, and In a REDnode package at the bottom, one row marked last time." %}
+{% include shot.html caption="The Add to Project list" src="/assets/shots/edgewave/into-the-game-add-to-project.png" alt="The Add to Project list over a mix of a katana's equip sound: A new sound for this project, Override sound 746693166, Replace the event w_melee_katana_equip, Silence the event, Pick a game sound to replace, Replace a game event by name, and In a REDnode package." shows="The list titled 'Add to Project: what should the mix replace?': A new sound for this project at the top, a group headed Track 1 with Override sound, Replace the event and Silence the event, then Pick a game sound to replace (any game sound), Replace a game event by name, and In a REDnode package at the bottom." %}
 
 ## Replace one sound
 
