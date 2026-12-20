@@ -4,7 +4,7 @@ nav_title: Your first session
 section: EDGEkit
 order: 2
 description: "Find your way around EDGEkit: the window, where each EDGE tool lives, the first steps each one needs, the Welcome walkthrough, and Claude Code with EDGEchat."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Your first session in <span class="y">EDGEkit</span>
@@ -38,6 +38,8 @@ Each built-in tool has its own icon in the activity bar. Hover over an icon to s
 | **EDGEhack** | The Desk, the Library and Quickhacks | [EDGEhack](../edgehack/) |
 | **EDGEfab** (the **EF** icon) | The Desk and the Library: your props | [EDGEfab](../edgefab/) |
 | **EDGEmap** | Maps, Markers, Districts and Gangs: your city maps | [EDGEmap](../edgemap/) |
+| **EDGEanim** (a small figure, waving) | Create, Desk, Project, Library and Animations: your animations | [EDGEanim in VS Code](../redcode/edgeanim-vscode.html) |
+| **EDGEfx** | Create, Desk, Project, Library and Effects: your effects | [EDGEfx](../edgefx/) |
 | **REDsave** | **Saves**: your save games | [REDsave's docs](https://edgemodders.github.io/REDsave/) |
 
 Claude Code adds its own icon once it is installed.
@@ -60,6 +62,8 @@ The other tools set themselves up the first time you use them:
 | EDGEhack | Reads the game's quickhacks the first time its view opens, about 15 seconds. See [Install and set up EDGEhack](../edgehack/install.html) |
 | EDGEfab | Works with a 3D model you bring. To make props from your words it needs a Tripo key, which it asks for the first time. See [Install EDGEfab](../edgefab/install.html) |
 | EDGEmap | Click its icon, then **New Map**, or open the Hong Kong starter from the Maps view's menu. See [EDGEmap](../edgemap/) |
+| EDGEanim | Needs REDcode set up. Start a figure standing still from its Create view. See [EDGEanim in VS Code](../redcode/edgeanim-vscode.html) |
+| EDGEfx | Needs REDcode set up. Find one of the game's effects in its Effects view. See [Install and set up EDGEfx](../edgefx/install.html) |
 
 ## The Welcome walkthrough
 
