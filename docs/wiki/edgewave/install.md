@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEwave
 order: 1
 description: "What EDGEwave needs, installing it from the VS Code Marketplace or Open VSX, the first start, hearing your first game sound, and where EDGEwave keeps its files."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Install and set up <span class="y">EDGEwave</span>
@@ -64,7 +64,7 @@ code --install-extension edgemodders.edgewave
 
 ## First start
 
-An EDGEwave icon appears in the activity bar, the strip of icons down the far left edge of VS Code. Click it. EDGEwave's sidebar has four views:
+An EDGEwave icon appears in the activity bar, the strip of icons down the far left edge of VS Code. Click it. EDGEwave's sidebar has four views. Point at a view and press the **book** on its title bar to open its page of this wiki, in a tab beside your work:
 
 | View | What it is |
 |---|---|

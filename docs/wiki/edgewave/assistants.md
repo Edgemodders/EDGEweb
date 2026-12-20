@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEwave
 order: 8
 description: "Let an AI assistant such as Claude use EDGEwave for you: search the game's sound events, make a sound into a new event for a quest, voice a quest's lines, and speak a character's line. How to connect Claude Code, how it reads your ElevenLabs key, and every tool."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # EDGEwave and <span class="y">assistants</span>
@@ -13,7 +13,7 @@ An AI assistant can do some of EDGEwave's work for you. You ask in plain words, 
 
 It works because EDGEwave comes with an **MCP server**: a small program that offers these abilities to an assistant as tools. [MCP](../glossary.html#mcp-server) is the standard way AI assistants use tools. The assistant on this page is [Claude Code](https://claude.com/claude-code), Anthropic's assistant that runs in a terminal or inside VS Code.
 
-The assistant gets six tools, not the whole studio. Editing, mixing and Add to Project's other routes are done with the buttons.
+The assistant gets seven tools, not the whole studio. Editing, mixing and Add to Project's other routes are done with the buttons.
 
 | On this page | |
 |---|---|
@@ -40,14 +40,14 @@ The assistant gets six tools, not the whole studio. Editing, mixing and Add to P
 
 The server comes with the EDGEwave extension. You need Claude Code installed. [EDGEchat](../edgechat/), the EDGE plugin for Claude Code, does not include EDGEwave, so you connect it here.
 
-1. In VS Code, press `Ctrl+Shift+P` and run **EDGEwave: Connect an Assistant (MCP)...**.
+1. In VS Code, press `Ctrl+Shift+P` and run **EDGEwave: Connect an Assistant (MCP)...**. It is also in the Desk view's **...** menu.
 2. Choose **Connect Claude Code**. It doesn't ask about your ElevenLabs key: the server reads it from REDcode's Keys itself. See [The ElevenLabs key](#the-elevenlabs-key).
 3. Start a **new** Claude Code session. A session that was already open doesn't see the new tools.
 
 | What you should see | |
 |---|---|
 | After step 2 | "EDGEwave is connected to Claude Code, reading your ElevenLabs key from REDcode's Keys. Start a new Claude Code session and ask it to find a sound event, or to voice a quest's lines." |
-| After step 3 | Ask "Which EDGEwave tools do you have?": Claude lists `sound_events`, `sound_custom`, `voice_lines`, `voice_status`, `voice_voices` and `voice_speak_line`. Or run `claude mcp list` in a terminal: `edgewave` shows as connected |
+| After step 3 | Ask "Which EDGEwave tools do you have?": Claude lists `sound_events`, `sound_custom`, `voice_lines`, `voice_status`, `voice_voices`, `voice_speak_line` and `voice_take_wem`. Or run `claude mcp list` in a terminal: `edgewave` shows as connected |
 
 This connects EDGEwave for every Claude Code session on your PC, whichever folder you start it in, and replaces an older connection. You don't need to install anything else: if you don't have [Node.js](https://nodejs.org/) 20 or later, the server runs with the copy built into VS Code. If EDGEwave can't find Claude Code's `claude` command, it offers to copy the line for you to run yourself.
 
@@ -86,6 +86,7 @@ The server needs no VS Code to run. It reads EDGEwave's settings from VS Code's 
 | `voice_status` | Says which lines of a quest are voiced, changed or missing, and how many takes have their `.wem` | No |
 | `voice_voices` | Lists the voices in your ElevenLabs account, with a search | No |
 | `voice_speak_line` | Speaks one line in a character's voice, or a voice you name, with how it is spoken, such as `tired, quiet`. Gives back the WAV and its timings, for lip sync. The character's voice must be in [Character voices](voices.html#character-voices), set in VS Code | Yes, into EDGEwave's own folder. Spends credits for a new line |
+| `voice_take_wem` | Makes a line from `voice_speak_line` a `.wem`, the format of the game's dialogue, through [your own Wwise](voice-lines.html#real-dialogue-through-wwise). The game plays it only when a mod's voice-over map names it. Not yet heard in the game | Yes, into the project, replacing a file of that name. Free |
 
 ## Good to know
 

@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEwave
 order: 0
 description: "EDGEwave, the EDGE platform's sound studio for Cyberpunk 2077: find a game sound, edit and mix it inside VS Code, put it into your mod, and make new sounds and voices with ElevenLabs."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # EDGE<span class="y">wave</span>
@@ -116,7 +116,7 @@ EDGEwave ships no game files. It makes no network calls of its own, except to El
 
 ## Status
 
-**A preview, released.** The latest is EDGEwave 0.4.0 (2026-12-18), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgewave), [Open VSX](https://open-vsx.org/extension/edgemodders/edgewave) and [GitHub](https://github.com/Edgemodders/EDGEwave/releases). [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493) still has 0.3.0. The first release, 0.1.0, came out on 2026-10-20. 0.4.0 brings dialogue files for the game through your own Wwise, **Pick a game sound to replace**, new tracks on top, and a menu that says which line a voice tool sends. Windows only.
+**A preview, released.** The latest is EDGEwave 0.5.0 (2026-12-20), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgewave), [Open VSX](https://open-vsx.org/extension/edgemodders/edgewave), [GitHub](https://github.com/Edgemodders/EDGEwave/releases) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493). The first release, 0.1.0, came out on 2026-10-20. 0.5.0 brings a book button that opens these wiki pages from each view and editor tab. 0.4.0 brought dialogue files for the game through your own Wwise, **Pick a game sound to replace**, new tracks on top, and a menu that says which line a voice tool sends. Windows only.
 
 | | |
 |---|---|

@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEwave
 order: 9
 description: "Every EDGEwave setting with its default and when to change it, every command and button by where it is, the editor's buttons, the keys, and the REDcode setting EDGEwave depends on."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Settings and <span class="y">commands</span>
@@ -56,6 +56,7 @@ Press `Ctrl+Shift+P` and type `EDGEwave`.
 | **Filter the Game's Sounds** | Narrows Game Assets by words or a pattern ([Filter](finding.html#filter)) |
 | **Refresh Game Assets** | Reads the game's sounds again, for example after a game update |
 | **Stop Sound** | Stops a sound started with **▶**, or one playing in the game |
+| **Open the Wiki** | Opens EDGEwave's front page of this wiki in a tab |
 | **Set ElevenLabs API Key** | Sets or replaces your key, in REDcode's Keys, for every EDGE tool |
 | **Clear ElevenLabs API Key** | Points you to REDcode's Keys view, where **Remove Key** removes it ([Your key](voices.html#your-key)) |
 | **Character Voices...** | The voice each game character speaks in, for every tool: pick, design, hear or forget one ([Character voices](voices.html#character-voices)) |
@@ -65,6 +66,8 @@ Press `Ctrl+Shift+P` and type `EDGEwave`.
 | **Connect an Assistant (MCP)...** | Connects Claude Code to EDGEwave's MCP server, or copies the command or a JSON entry for another client ([Assistants](assistants.html#connect-claude-code)) |
 | **Set the Library Folder...** | Picks your [EDGE Library](../library.html)'s folder, shared by every EDGE tool |
 | **Refresh from Library...** | Brings newer versions of the project's Library sounds into the project ([The Project view](finding.html#the-project-view)) |
+
+**On every view,** the **book** on the title bar opens the wiki page about that view. VS Code shows a view's buttons while you point at it.
 
 The commands below act on a row or a view. They are buttons or right-click entries there, and are not in the palette.
 
@@ -88,6 +91,7 @@ Up to EDGEwave 0.2.0 this was the Sounds view. See [The Desk](finding.html#the-d
 | Copy to the Desk | Right-click a Recent sound | A copy on the Desk, with its files |
 | Remove from Recent | A Recent row (**×**), or right-click | Takes it off the list. The file stays |
 | Clear Recent | The **Recent** heading, or right-click it | Empties the list |
+| Connect an Assistant (MCP)... | The view's **...** menu | As above |
 
 ### The Project view
 
@@ -145,6 +149,7 @@ Other EDGE tools also reach EDGEwave directly. EDGEquest's sound pickers search 
 
 | Where | Buttons |
 |---|---|
+| The tab bar | The **book**: opens the wiki page about this editor. The Hear tab and Voice Lines have one too |
 | Header | **Generate Sound...**, **Speak Line...**, and on a voice line **Re-Voice...** and **Translate** (planned). The **Voice line** tick box |
 | Mix bar | Previous clip edge, play, stop, next clip edge, loop, **+** (**Add Sound**), **Render WAV**, **Add to Project...** |
 | Lanes | A tick box per lane. Right-click a lane: **Only This Track**, **All Tracks**, **Move Up**, **Move Down** |
@@ -176,4 +181,4 @@ EDGEwave sets no global keyboard shortcuts. To give a command one, use VS Code's
 
 ## Tools for assistants
 
-An AI assistant gets six tools through EDGEwave's MCP server: `sound_events`, `sound_custom`, `voice_lines`, `voice_status`, `voice_voices` and `voice_speak_line`. They are listed on [Assistants](assistants.html#the-tools).
+An AI assistant gets seven tools through EDGEwave's MCP server: `sound_events`, `sound_custom`, `voice_lines`, `voice_status`, `voice_voices`, `voice_speak_line` and `voice_take_wem`. They are listed on [Assistants](assistants.html#the-tools).

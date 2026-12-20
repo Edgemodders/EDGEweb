@@ -4,7 +4,7 @@ nav_title: The EDGE platform
 section: Start here
 order: 0
 description: "An introduction to EDGE, the modding platform for Cyberpunk 2077 where you and an AI assistant build mods together, and the way into the EDGEmodders wiki."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # The EDGE <span class="y">platform</span>
@@ -38,7 +38,7 @@ More toolkits build on those five for particular jobs:
 | Scenes with people | [EDGEdirector](edgedirector/) | A director's tool. Lay out what the game's people do on a timeline, watch it in 3D, and play and adjust it in the running game | 0.0.38, not released yet; first steps run in the game |
 | Maps | [EDGEmap](edgemap/) | A map maker. Make a new city for the game's map screen from 3D models, markers, districts and gangs, and bake it into a mod | 0.2.0, the first release |
 | Quickhacks | [EDGEhack](edgehack/) | A quickhack editor. Read any quickhack in plain words, change it, or make new ones and try them in the running game | 0.1.5, a preview |
-| Sound | [EDGEwave](edgewave/) | A sound studio. Find a game sound, cut, fade and mix it, and put your version into the game | 0.4.0, a preview |
+| Sound | [EDGEwave](edgewave/) | A sound studio. Find a game sound, cut, fade and mix it, and put your version into the game | 0.5.0, a preview |
 | Quests | [EDGEquest](edgequest/) | A quest maker. Read the game's quests in plain words, and write a small quest of your own as a short story | 0.1.1, a preview |
 | Build in the world | [EDGEbuilder](edgebuilder/) | A world builder inside the game. Place the game's own objects and people, arrange them, and bake a scene into a mod | 0.14.0, a public preview |
 

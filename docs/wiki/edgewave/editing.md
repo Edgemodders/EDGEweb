@@ -4,7 +4,7 @@ nav_title: Edit and mix
 section: EDGEwave
 order: 4
 description: "EDGEwave's sound editor, top to bottom: listening and selecting, each edit in plain words, tracks and the mix, effects and the Radio, Holocall, PA speaker and Muffled presets, the keys, and Render WAV."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Edit and <span class="y">mix</span>
@@ -172,7 +172,7 @@ You don't need it to get a sound into the game: **Add to Project** renders by it
 | | |
 |---|---|
 | **Where it goes** | Beside the sound document, with the same name: `<name>.wav`. For a `.wav` you opened from disk it is `<name>.edit.wav`, so your original is kept. The **Render** rows in the Master pane show the file |
-| **Sample rate** | How finely the sound is stored. Leave it on the first choice unless another program asks for a rate: the WAV then gets the highest rate among the ticked tracks. (In 0.4.0 that choice still reads **As the first track**.) |
+| **Sample rate** | How finely the sound is stored. Leave it on **The highest in the mix**, the highest rate among the ticked tracks, unless another program asks for a rate |
 | **What you should see** | A message "Rendered `<file>`.", and the result in the Render rows. Rendering also saves the sound document |
 
 ## Keys
