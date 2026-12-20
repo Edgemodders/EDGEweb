@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 26,
+   "ownerSeq": 27,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.29",
+   "version": "0.0.30",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9944,6 +9944,12 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
+      "what": "Install App: a new user gets EDGEfx's app into the game with a button, with no Developer mode",
+      "refs": [
+       "FX27"
+      ]
+     },
+     {
       "what": "The game plays an effect put in place of its own: pistols' muzzle flashes in green, in any save",
       "refs": [
        "FX23"
@@ -9988,6 +9994,14 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEfx session (Claude), 2026-12-19"
    },
    "handTests": [
+    {
+     "name": "Install App: from no app in the game to an effect playing, as a new user does it (EDGEfx 0.0.30, its app 0.2.2)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX27",
+     "note": "Agreed by the owner on 2026-12-19, for the first release. By script: npm run smoke, 90 of 90, into a REDnode folder of its own; and on the owner's PC with the game running, REDnode saw the installed app at once and kept the development copy running"
+    },
     {
      "name": "The game's own, replaced: pistols' muzzle flashes in green (EDGEfx 0.0.29)",
      "steps": 5,
@@ -10189,7 +10203,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's two tests before the first release (FX23, FX24)",
+    "The owner's three tests before the first release (FX23, FX24, FX27)",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
@@ -10341,6 +10355,11 @@ window.EDGE_STATUS = {
     {
      "ref": "FX26",
      "what": "Make EDGEfx's page on Nexus Mods and give EDGEfx's session its number, so the release can go there too. The fields are in EDGEfx's nexus/README.md. Its primary picture is nexus-base.png with the EDGEmodders header added",
+     "since": "2026-12-19"
+    },
+    {
+     "ref": "FX27",
+     "what": "Before the first release: install EDGEfx's app in the game with its new button, as a new user would, and play an effect (4 steps, on the Current Tests page)",
      "since": "2026-12-19"
     }
    ],
