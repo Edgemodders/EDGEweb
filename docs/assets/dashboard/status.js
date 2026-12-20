@@ -10010,8 +10010,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X4",
-      "title": "New: an effect from nothing; emitters added and removed",
-      "status": "planned"
+      "title": "New: Create makes a new effect with one part, passed in the game on 2026-12-19. After the first release, agreed by the owner on 2026-12-20, in this order: parts added and removed (its test FX25 not run); Detail... on each part, the other textures its material reads (a moving mask, distortion, depth); then EDGEmat materials on the solid pieces an effect throws, after a test in the game",
+      "status": "in progress"
      },
      {
       "id": "X5",
@@ -10028,7 +10028,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "The owner's look at the check's report and its Fix button (FX28), then their go"
+     "The owner's test of Game Tab with REDcode's new build (FX29), or the button hidden; then their go"
     ],
     "state": "gated",
     "gates": [
@@ -10043,7 +10043,8 @@ window.EDGE_STATUS = {
       "what": "The check's report, written anew after the owner's word, and its Fix button",
       "refs": [
        "FX28"
-      ]
+      ],
+      "done": "2026-12-20"
      },
      {
       "what": "Install App: a new user gets EDGEfx's app into the game with a button, with no Developer mode",
@@ -10115,10 +10116,10 @@ window.EDGE_STATUS = {
     {
      "name": "The check's report in plain words, and Fix (EDGEfx 0.0.31)",
      "steps": 4,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX28",
-     "note": "The first release waits on it. From the owner's run of 2026-12-20: a modder would not follow the old words. By script: of the game's 372 emitters that differ, Fix makes 283 agree, leaves 89 with the reason, and gets none wrong; both smoke tests fix one"
+     "note": "All worked, the owner, 2026-12-20. From the owner's run of 2026-12-20: a modder would not follow the old words. By script: of the game's 372 emitters that differ, Fix makes 283 agree, leaves 89 with the reason, and gets none wrong; both smoke tests fix one"
     },
     {
      "name": "Install App: from no app in the game to an effect playing, as a new user does it (EDGEfx 0.0.30, its app 0.2.2)",
@@ -10267,11 +10268,10 @@ window.EDGE_STATUS = {
     {
      "name": "Check the packed copy (EDGEfx 0.0.30)",
      "steps": 4,
-     "status": "partly run",
-     "waits": "owner",
-     "ranBy": "script",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX28",
-     "note": "Steps 1 to 3 pass by script in EDGEweb's nightly run of 2026-12-19, on 0.0.30 with the real REDcode and REDbridge 0.24.0. Step 4, a look at the report, was a no on 0.0.30 (the owner, 2026-12-20): the report is written anew in 0.0.31, and FX28 asks again. Built 2026-12-18, from a modder's question. Over the whole game: 372 of 44,804 emitters disagree, each named"
+     "note": "Steps 1 to 3 pass by script in EDGEweb's nightly run of 2026-12-19, on 0.0.30 with the real REDcode and REDbridge 0.24.0. Step 4, a look at the report, was a no on 0.0.30 (the owner, 2026-12-20): the report is written anew in 0.0.31, and passed as FX28 the same day. Built 2026-12-18, from a modder's question. Over the whole game: 372 of 44,804 emitters disagree, each named"
     },
     {
      "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.3.0)",
@@ -10331,7 +10331,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's last test before the first release (FX28), and their go",
+    "The owner's go for the first release, after REDcode 0.10.20",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
@@ -10497,7 +10497,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX28",
      "what": "Before the first release, in VS Code only: read the check's new report, and press Fix on a copy (4 steps, on the Current Tests page)",
-     "since": "2026-12-20"
+     "since": "2026-12-20",
+     "done": "2026-12-20"
     },
     {
      "ref": "FX29",
