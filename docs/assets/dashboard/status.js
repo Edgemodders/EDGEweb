@@ -9978,7 +9978,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.32",
+   "version": "0.0.33",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-20",
@@ -10105,12 +10105,12 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "Game Tab: the game in a tab beside the effect's page (EDGEfx 0.0.32)",
+     "name": "Game Tab: the game in a tab beside the effect's page (EDGEfx 0.0.33)",
      "steps": 3,
      "status": "not run",
      "waits": "other",
      "ref": "FX29",
-     "note": "Asked for by the owner on 2026-12-20. Waits on a REDcode build with gameTab (REDcode #58). By script with a stand-in: no button without the tab, and one that opens it beside the page with it, npm run smoke 96 of 96"
+     "note": "Asked for by the owner on 2026-12-20. REDcode's main has the tab (d46665d, #58); waits on its own test, RC50, then in the same sitting. By script: the button shows with the real REDcode, and opens a stand-in's tab beside the page, npm run smoke 97 of 97"
     },
     {
      "name": "The check's report in plain words, and Fix (EDGEfx 0.0.31)",
