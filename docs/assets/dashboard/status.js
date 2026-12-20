@@ -9955,11 +9955,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 27,
+   "ownerSeq": 28,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.30",
+   "version": "0.0.31",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-20",
@@ -10009,27 +10009,36 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "The owner's test of an effect in place of the game's own (pistols' muzzle flashes), and three small ones"
+     "The owner's look at the check's report and its Fix button (FX28), then their go"
     ],
     "state": "gated",
     "gates": [
      {
+      "what": "The check's report, written anew after the owner's word, and its Fix button",
+      "refs": [
+       "FX28"
+      ]
+     },
+     {
       "what": "Install App: a new user gets EDGEfx's app into the game with a button, with no Developer mode",
       "refs": [
        "FX27"
-      ]
+      ],
+      "done": "2026-12-20"
      },
      {
       "what": "The game plays an effect put in place of its own: pistols' muzzle flashes in green, in any save",
       "refs": [
        "FX23"
-      ]
+      ],
+      "done": "2026-12-20"
      },
      {
       "what": "Three small looks: faster sparks, fx_picture with Claude Code, and a check's report read through",
       "refs": [
        "FX24"
-      ]
+      ],
+      "done": "2026-12-20"
      },
      {
       "what": "The store texts, the changelog and the Nexus description say what EDGEfx does now",
@@ -10066,32 +10075,40 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "EDGEfx session (Claude), 2026-12-19"
+    "gatesBy": "EDGEfx session (Claude), 2026-12-20"
    },
    "handTests": [
     {
-     "name": "Install App: from no app in the game to an effect playing, as a new user does it (EDGEfx 0.0.30, its app 0.2.2)",
+     "name": "The check's report in plain words, and Fix (EDGEfx 0.0.31)",
      "steps": 4,
      "status": "not run",
      "waits": "owner",
+     "ref": "FX28",
+     "note": "The first release waits on it. From the owner's run of 2026-12-20: a modder would not follow the old words. By script: of the game's 372 emitters that differ, Fix makes 283 agree, leaves 89 with the reason, and gets none wrong; both smoke tests fix one"
+    },
+    {
+     "name": "Install App: from no app in the game to an effect playing, as a new user does it (EDGEfx 0.0.30, its app 0.2.2)",
+     "steps": 4,
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX27",
-     "note": "Agreed by the owner on 2026-12-19, for the first release. By script: npm run smoke, 90 of 90, into a REDnode folder of its own; and on the owner's PC with the game running, REDnode saw the installed app at once and kept the development copy running"
+     "note": "Worked, the owner, 2026-12-20, on 0.0.30. The log shows the installed app start by itself and play. Agreed by the owner on 2026-12-19, for the first release. By script: npm run smoke, 90 of 90, into a REDnode folder of its own; and on the owner's PC with the game running, REDnode saw the installed app at once and kept the development copy running"
     },
     {
      "name": "The game's own, replaced: pistols' muzzle flashes in green (EDGEfx 0.0.29)",
      "steps": 5,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX23",
-     "note": "The first release waits on it. It asks what the Blackwall test (FX17) asks, in any save: whether the game plays an effect put in place of its own. By script, 2026-12-19: 44 of 52 take the colour, the other 8 have none"
+     "note": "Worked, the owner, 2026-12-20, on 0.0.30: the game plays an effect put in place of its own. It asks what the Blackwall test (FX17) asks, in any save: whether the game plays an effect put in place of its own. By script, 2026-12-19: 44 of 52 take the colour, the other 8 have none"
     },
     {
      "name": "Three small ones before the first release: faster sparks, fx_picture with Claude Code, a check's report read through (EDGEfx 0.0.29)",
      "steps": 4,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX24",
-     "note": "The first release waits on it. Found on 2026-12-19, going through what no hand has tried. Nothing in it costs money"
+     "note": "Steps 1 to 3 worked, the owner, 2026-12-20, on 0.0.30. Step 4, the report, was a no: a modder would not follow it. Written anew in 0.0.31 with Fix, its own test FX28. Found on 2026-12-19, going through what no hand has tried. Nothing in it costs money"
     },
     {
      "name": "Adding parts: sparks, smoke that starts later and a light added to an effect, and parts taken away",
@@ -10219,8 +10236,8 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ranBy": "script",
-     "ref": "FX24",
-     "note": "Steps 1 to 3 pass by script in EDGEweb's nightly run of 2026-12-19, on 0.0.30 with the real REDcode and REDbridge 0.24.0. Step 4, a look at the report, is step 4 of FX24. Built 2026-12-18, from a modder's question. Over the whole game: 372 of 44,804 emitters disagree, each named"
+     "ref": "FX28",
+     "note": "Steps 1 to 3 pass by script in EDGEweb's nightly run of 2026-12-19, on 0.0.30 with the real REDcode and REDbridge 0.24.0. Step 4, a look at the report, was a no on 0.0.30 (the owner, 2026-12-20): the report is written anew in 0.0.31, and FX28 asks again. Built 2026-12-18, from a modder's question. Over the whole game: 372 of 44,804 emitters disagree, each named"
     },
     {
      "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.3.0)",
@@ -10280,7 +10297,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's three tests before the first release (FX23, FX24, FX27)",
+    "The owner's last test before the first release (FX28), and their go",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
@@ -10417,12 +10434,14 @@ window.EDGE_STATUS = {
     {
      "ref": "FX23",
      "what": "Before the first release: recolour the pistols' muzzle flashes green with EDGEfx, in place of the game's own, and fire a pistol in the game (5 steps, on the Current Tests page)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-20"
     },
     {
      "ref": "FX24",
      "what": "Before the first release: three small looks at EDGEfx, faster sparks, another picture asked of Claude Code, and a check's report (4 steps, on the Current Tests page)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-20"
     },
     {
      "ref": "FX25",
@@ -10438,7 +10457,13 @@ window.EDGE_STATUS = {
     {
      "ref": "FX27",
      "what": "Before the first release: install EDGEfx's app in the game with its new button, as a new user would, and play an effect (4 steps, on the Current Tests page)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-20"
+    },
+    {
+     "ref": "FX28",
+     "what": "Before the first release, in VS Code only: read the check's new report, and press Fix on a copy (4 steps, on the Current Tests page)",
+     "since": "2026-12-20"
     }
    ],
    "risks": [
