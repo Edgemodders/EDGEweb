@@ -4,7 +4,7 @@ nav_title: EDGEanim
 section: REDcode
 order: 7.5
 description: "EDGEanim, REDcode's animations in the game: a small REDnode app where you pick a character or V, say what they should do, and watch them do it in the running game a minute later. Every clip is kept, ready to play again or to pack into a mod."
-reviewed: 2026-12-17
+reviewed: 2026-12-20
 ---
 
 # EDGE<span class="y">anim</span>
@@ -13,9 +13,11 @@ reviewed: 2026-12-17
 
 Every clip you make is kept. You can play it again later, open it in [REDcode's animation view](animations.html), or pack it into a mod.
 
+Two things share the name. This page is the **in-game app**. [EDGEanim in VS Code](edgeanim-vscode.html) is a small extension that gives animations an icon of their own in VS Code, over REDcode's animation view.
+
 | | EDGEanim | [REDcode's animation view](animations.html) |
 |---|---|---|
-| **Where** | In the game, over REDnode | In VS Code |
+| **Where** | In the game, over REDnode | In VS Code, also from [EDGEanim's own icon](edgeanim-vscode.html) |
 | **For** | Trying a motion on a character in the world, at once | Making clips, editing them on the [timeline](animations.html#the-animation-timeline) and packing them into a mod |
 | **Makes clips** | From words, with Uthana | From words, from a `.glb`, or from the game's own clips |
 | **Needs** | REDnode, Codeware, REDbridge, an Uthana key | REDcode and REDbridge; an Uthana key only for words |

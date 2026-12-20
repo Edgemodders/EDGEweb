@@ -3,8 +3,8 @@ title: Troubleshooting REDcode
 nav_title: Troubleshooting
 section: REDcode
 order: 14
-description: "What to do when REDcode can't find REDbridge or the game, a view is empty, an edit vanishes, a clip won't make or edit, a sector script asks before it runs, lip sync shows no head, a tool gets no key, an import isn't offered, a mod doesn't show in the game, or Pack and Play installs instead of swapping."
-reviewed: 2026-12-17
+description: "What to do when REDcode can't find REDbridge or the game, a view is empty, an edit vanishes, a clip won't make or edit, a sector script asks before it runs, lip sync shows no head, a tool gets no key, an import isn't offered, a mod doesn't show in the game, Pack and Play installs instead of swapping, or the game in a tab misbehaves."
+reviewed: 2026-12-20
 ---
 
 # Troubleshooting <span class="y">REDcode</span>
@@ -18,8 +18,8 @@ Find what you see in the left column of the group where you're stuck. If it isn'
 | [Making animations](#making-animations) | The Make panel, Uthana, the Edit tab, Blender |
 | [Keys](#keys) | The Keys view, a tool that gets no key |
 | [Editing, export and import](#editing-export-and-import) | Edits that vanish, a question before Add to Project, imports that aren't offered, Blender |
-| [Pack, install and the game](#pack-install-and-the-game) | A mod that doesn't show, a game that won't start, Pack and Play |
-| [Other tools](#other-tools) | EDGEdeck, EDGEwave, EDGEmat |
+| [Pack, install and the game](#pack-install-and-the-game) | A mod that doesn't show, a game that won't start, Pack and Play, [the game in a tab](#the-game-in-a-tab) |
+| [Other tools](#other-tools) | EDGEdeck, EDGEwave, EDGEmat, assistants |
 
 ## Start with the log
 
@@ -37,6 +37,7 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | Game Assets is empty, with **Set Game Folder**, **Show REDbridge log** and **Restart REDbridge** buttons | REDbridge isn't running, or has no game. Check the status bar for one of the messages above. Then run **REDcode: Set Game Folder** and pick the folder with `bin`, `archive` and `r6`. Then **REDcode: Restart REDbridge** |
 | "the bridge stopped (exit code ...)" | REDbridge closed unexpectedly. Press **Restart REDbridge**. If it keeps happening, press **Show log** and include the last lines when you ask for help |
 | "REDbridge is being updated in another window" | Another VS Code window is updating REDbridge. Wait: this window restarts its bridge when the update finishes |
+| Install REDbridge says that version "is installed already and in use" | Another VS Code window or an assistant is using it. Close that and try again. The installed REDbridge stays whole: since REDcode 0.10.20 a failed install or download no longer damages it |
 | The REDcode sidebar is empty or REDcode's tools can't see the project, and VS Code says **Restricted Mode** | VS Code doesn't trust the folder yet, and REDcode stays off until it does. Click **Restricted Mode** in the status bar and choose to trust the folder. New Project reminds you of this before it opens a new one |
 
 ## Browsing and viewing
@@ -51,10 +52,10 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | Find Items says it needs a newer REDbridge | Run **REDcode: Update REDbridge** |
 | Find Items finds nothing for a weapon | Normal. Find Items works for clothing and similar items, not for weapons. For a mesh no item shows, it lists the `.app` looks that use it, to open instead |
 | An animation file takes a long time to open | A large `.anims` file takes about a minute the first time, and is quick after that |
-| An animation shows bones only, no body | Normal for rigs other than the game's base man and woman, such as a vehicle's or the player's: only those two have a base body |
+| An animation shows bones only, no body | Normal for rigs other than the game's base man, woman and big man, such as a vehicle's or the player's: only those have a base body |
 | A synced set member says **not placed** | The game's sync tracks don't say where that clip goes beside this one. Hover the row for the reason. **placed, unsure** means another member fits the same track, so the two may be swapped |
 | A sector shows markers but few or no meshes, the first time | Its meshes are still exporting: the line under the view counts them. A busy sector takes a few seconds, **Coarser levels** can take minutes. After that it opens at once. If the count stops, press **Show REDbridge log** |
-| With **Materials** on, a building or the pavement is flat grey | Normal for now. The world's multilayered materials don't render yet; smaller things with plain materials do |
+| With **Materials** on, a building or the pavement is flat grey | Its material is a multilayered one. With EDGEmat 0.4.0 or later installed those are drawn; with an older EDGEmat they come out flat grey. Update [EDGEmat](../edgemat/) |
 | Shift+drag in a sector no longer pans | Shift+drag now selects in a box. Pan with the middle button, or with the left and Ctrl held |
 | **Overlaps** takes about a minute | Normal the first time at a place, without the [world index](sectors.html#the-world-index): REDcode reads every sector that might reach in. Build the index once, and every place answers in a second or two |
 | REDcode says a sector in my project was copied from another version of the game | The game's update changed that sector. Press **Review and Update...**: it keeps your old copy as a backup. See [Old copies after a game update](sectors.html#old-copies-after-a-game-update) |
@@ -81,14 +82,16 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | You see | Do this |
 |---|---|
 | There's no **Make** button in the animation view's bar | Since REDcode 0.10.17 the Make panel is in the side column's **Clip** tab, and editing in its **Edit** tab |
-| The **Edit** tab has nothing to edit | It works on a clip REDcode made as a **New Clip**, opened from its own set in your project. Game clips can't be edited there yet |
+| The **Edit** tab has nothing to edit | It works on a clip made in REDcode or EDGEanim, opened from its own set. For one of the game's animations, press **Edit a Copy**: it makes a copy of your own, on [EDGEanim](edgeanim-vscode.html)'s Desk when you have it, else in your project |
+| Clicking the body of a game animation says it is view-only | Normal: the game's own animations aren't changed. Press **Edit a Copy**, as above. A few can't be copied, such as ones for a body REDcode makes no clips for; the message says so |
 | A clip says it was made with a newer REDcode | Update REDcode. It names the steps this version doesn't know, and leaves the clip as it is |
 | A clip doesn't move | A line under the view says why: it holds one pose, or it only moves the whole rig. Turn on **Root motion** |
 | In the game, V's view is about 15 cm off from **Eyes** | The clip was applied before REDcode 0.10.19. Open it and press **Apply** again |
 | **Try in Game** says the speaking slots were installed in this run | Quit and start the game once. It's needed only the first time |
 | An edit doesn't show | A step changes nothing until **Apply**. Steps not applied yet show in the accent colour |
 | A key I added in Blender is a one-frame flick | The clip has a key on every frame, so your key changes that frame only. Delete the bone's keys around the moment first, or key a few frames |
-| **Make** says why it can't make a clip | It works on a man's or a woman's animations (the ones that play on the base body), with a project open. Open such a file, or a project |
+| **Make** says why it can't make a clip | Clips are made for an average man or woman, a big man and V, with a project open. Open an animation for one of them, or a project |
+| The timeline's tracks are gone, and only the bar shows | **Hide**, at the right end of the timeline's bar, hid them for more room in the 3D view, and REDcode remembers it. Press **Show** in the same place |
 | REDcode asks for an Uthana key | Making a clip with words uses [Uthana](other-tools.html#uthana) on your own account. Make an account on uthana.com, then paste its key. It is kept in the [Keys view](settings.html#the-keys-view) for every tool |
 | The Uthana row in the Keys view reads `uthana` in small letters | REDbridge 0.18.0 doesn't know the service's name. It works the same; REDbridge 0.19.0 names it. Run **REDcode: Update REDbridge** |
 | REDcode says a clip is already being made | One clip is made at a time, from any animation view. Wait for it to end: the notification shows its stage |
@@ -143,6 +146,7 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | The Hot Folder button is gone | REDcode no longer uses Red Hot Tools, which has no build for game 2.5. **Pack and Play** swaps through REDnode instead. See [Red Hot Tools](pack-install.html#red-hot-tools) |
 | Pack and Install asks to back up my own archive after Pack and Play | Fixed in REDcode 0.10.15: an archive swapped in through REDnode counts as the project's own. Update REDcode |
 | After **Run Game**, REDnode's F10 shows only the cursor | Seen when REDcode started the game's exe directly (GOG, Epic, or `redcode.launch` set to `exe`) before REDcode 0.10.14. Update REDcode, or REDnode past 0.58.0 |
+| **Run Game** asks about REDmod's files being older than the game | Seen after a game update, with `redcode.pack.redmod` on: the game could stop on a script error before its window appears. To build them again, move the folder `r6\cache\modded` out of the game, then deploy your REDmod mods. **Start Without REDmod Mods** starts the game without them; **Start Anyway** starts it as it is |
 
 ### My mod doesn't show in the game
 
@@ -153,6 +157,22 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 5. A changed text shows only in the language its file is for. See [the LocKeys view](game-assets.html#the-lockeys-view).
 6. A REDmod needs the game started with `-modded`. **Run Game** adds it when `redcode.pack.redmod` is on.
 7. Check REDcode's log for paths with capital letters or spaces, which Pack reports.
+
+### The game in a tab
+
+For [Run Game in Tab](viewers.html#the-game-in-a-tab).
+
+| You see | Do this |
+|---|---|
+| **Run Game in Tab** isn't in the command palette | It works on Windows only, and shows only there |
+| "Run Game in Tab needs REDbridge, which is not running" | Run **REDcode: Restart REDbridge**, then try again |
+| The tab says the game is in a tab of another VS Code window | One window has the game at a time. Close the Cyberpunk 2077 tab in the other window, then run it again |
+| The **Size** list is greyed out | It needs [REDnode](../rednode/) in the game, and fills a little after the main menu shows. Without REDnode, set Windowed and a size that fits the tab in the game's own Video settings |
+| "Another program holds ..." the release key | Alt+Tab still leaves the game. Pick another key in `redcode.gameView.releaseKey`, such as `pause` |
+| The tab says the game is bigger than the tab, and a part of it shows | Make the tab bigger, or pick a smaller size in the **Size** list |
+| "The game is not answering; it is let go until it does" | The game is busy and doesn't answer Windows for a moment. It goes back into the tab when it answers |
+| The command palette or a menu is hidden behind the game | VS Code's popups go under the game where they overlap it. Press the release key, or move the tab aside |
+| After a crash of REDbridge, or VS Code closed while the game wasn't answering, the game's window has no title bar | A known limit: only the REDbridge that docked the game could put its frame back. If a part of the picture is cut off too, **REDcode: Run Game in Tab** and then **Undock** put that right, but not the title bar. Quit the game and start it again: it has its title bar again |
 
 ## Other tools
 
@@ -165,7 +185,9 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | Open in EDGEmat says it needs EDGEmat | EDGEmat isn't installed. Press **Install EDGEmat**, or see [EDGEmat](../edgemat/) |
 | A package called REDcode is in REDnode's Mod Manager | REDcode put it there. It tells REDnode mods which project is open. See [REDnode](other-tools.html#rednode) |
 | An assistant's `redcode__projects` lists only one window, or the REDcode package in the game goes back to an older version | A window runs a REDcode older than 0.10.15, which puts its own older package back. Update REDcode in every window |
-| An assistant has REDcode's tools twice | `redcode-mcp` is connected both by hand and through EDGEchat. Run `/edge:setup` in Claude Code. See [Assistants and MCP](assistants.html#connect-it-the-easy-way) |
+| An assistant has REDcode's tools twice | `redcode-mcp` is connected both by hand, or from REDcode's **Connect an Assistant**, and through EDGEchat. Run `/edge:setup` in Claude Code. See [Assistants and MCP](assistants.html#connect-it-the-easy-way) |
+| **Connect an Assistant** says Claude Code's `claude` command was not found | Press **Copy the Command** and run it in a terminal where Claude Code works, then start a new Claude Code session. See [Connect it from REDcode](assistants.html#connect-it-from-redcode) |
+| After **Connect Claude Code**, REDcode says it doesn't know your game folder | Run **REDcode: Set Game Folder**, then start a new Claude Code session |
 
 ## Anything else
 

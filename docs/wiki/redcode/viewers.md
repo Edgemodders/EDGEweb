@@ -2,8 +2,8 @@
 title: Textures, meshes and sounds
 section: REDcode
 order: 7
-description: "See and hear what a mod is made of in REDcode: the texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's 73,000 sound effects, and replacing one. Animations and streaming sectors have their own pages."
-reviewed: 2026-12-18
+description: "See and hear what a mod is made of in REDcode: the texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's 73,000 sound effects, and replacing one. And the game itself in an editor tab, with Run Game in Tab. Animations and streaming sectors have their own pages."
+reviewed: 2026-12-20
 ---
 
 # Textures, meshes and <span class="y">sounds</span>
@@ -18,6 +18,7 @@ REDcode shows game files the way they look and sound, not only as data. Each vie
 | [Streaming sectors](#streaming-sectors) | A piece of the game's world in 3D: on its own page, [The sector view](sectors.html) |
 | [Sounds](#sounds) | The audio player, and its link to the [Lip Sync editor](lipsync.html) |
 | [The game's sound effects](#the-games-sound-effects) | Browse and play all 73,000, and [replace one](#replacing-a-sound) |
+| [The game in a tab](#the-game-in-a-tab) | **Run Game in Tab**: the game itself in an editor tab, beside your files |
 
 ## Textures
 
@@ -63,7 +64,7 @@ Good to know:
 
 - Game meshes are **coloured by material**, not textured.
 - With [EDGEmat](../edgemat/) installed, the view shows the materials as EDGEmat renders them, approximately. See [EDGEmat in 3D](../edgemat/view-in-3d.html).
-- REDcode 0.10.19 can also draw glass and glowing parts, car paint with its mirror finish, graffiti and stickers as their shapes, hair as strands, and layered materials sharp up close, redrawn as you drag a slider in EDGEmat. EDGEmat sends these from version 0.4.0.
+- With EDGEmat 0.4.0 or later, the view also draws glass and glowing parts, car paint with its mirror finish, graffiti and stickers as their shapes, hair as strands, and layered materials sharp up close, redrawn as you drag a slider in EDGEmat. An older EDGEmat doesn't send these.
 - The view comes back on the appearance you were looking at after a window reload.
 - Another tool can open the view on a given look, or switch an open tab to it, such as EDGEmat's **View in 3D** on a look's row.
 - The view shows the **saved** file. Save to see your edits.
@@ -105,7 +106,7 @@ It works for clothing and similar items: shoes, jackets, outfit sets, glasses, h
 
 ## Animations
 
-An animation file (`.anims`) opens on a 3D view of a body playing it. It has its own page, [Animations](animations.html): playing a clip on a body with its muscles, synced sets, making clips from words for an NPC or for V, editing them in steps or on the Animation Timeline, Edit in Blender, and keeping them in the EDGE Library.
+An animation file (`.anims`) opens on a 3D view of a body playing it. It has its own page, [Animations](animations.html): playing a clip on a body with its muscles, synced sets, making clips from words for an average man or woman, a big man or V, two people in one animation, editing them in steps or on the Animation Timeline, Edit in Blender, and keeping them in the EDGE Library.
 
 ## Streaming sectors
 
@@ -169,3 +170,43 @@ Good to know:
 **Voice lines** (`.wem`) can be exported to Ogg to listen to or edit elsewhere, but not imported back yet. See [Export and import](export-import.html#what-converts).
 
 [EDGEwave](../edgewave/), the EDGE sound studio, builds on this to edit and mix sounds.
+
+## The game in a tab
+
+**Run Game in Tab** puts Cyberpunk 2077 itself in an editor tab, beside your files: change something, swap it in with [Pack and Play](pack-install.html#pack-and-play-into-the-running-game), and look, without leaving VS Code. It is new in REDcode 0.10.20 and works on Windows only. It needs REDbridge running, as everything in REDcode does.
+
+1. Open the command palette (`Ctrl+Shift+P`) and run **REDcode: Run Game in Tab**.
+2. A tab named **Cyberpunk 2077** opens, black at first. If the game isn't running, REDcode starts it in Windowed mode at a size that fits the tab. If it is running, REDcode takes its window; with REDnode it first sets the game to a size that fits the tab.
+3. When the game's window appears, it goes into the tab by itself, with no title bar.
+4. Click the game to play. Press `Ctrl+Alt+Backspace` to give the mouse and keyboard back to VS Code.
+
+{% include shot.html caption="The game in a tab" shows="VS Code with a project's file open on the left and the Cyberpunk 2077 tab on the right showing the game's main menu, with the line at the tab's bottom: Click the game to play, the Size list, Undock and the release key." %}
+
+The line at the bottom of the tab:
+
+| Part | Does |
+|---|---|
+| The status | Says what is happening: starting the game, waiting for its window, **Playing.** while the game has the mouse, **Click the game to play.** when VS Code has it |
+| **Size** | Changes the game's size while it runs. It needs [REDnode](../rednode/) in the game, and fills a little after the main menu shows. Without REDnode it stays greyed out |
+| **Undock** | Lets the game go: the tab closes and the game runs on as an ordinary window. With REDnode it is back at your own window mode and size within a few seconds; without it, those come back after the game ends. Closing the tab does the same |
+| The key | Reminds you which key gives VS Code the mouse back: `Ctrl+Alt+Backspace`, or the one you set |
+
+The tab behaves like any other:
+
+- Cover it with another tab and the game hides; click the tab and it comes back.
+- Split the editor, or drag the line between two halves, and the game follows, cut clean at the tab's edge.
+- Drag the tab out into a window of its own, or back, and the game is on it again within a few seconds.
+- With a game already running in its main menu, Run Game in Tab docks it and, with REDnode, sets it to a size that fits the tab.
+
+Good to know:
+
+- **Your settings come back.** To start the game windowed at a fitting size, REDcode changes the window mode and resolution in the game's settings file first. It puts your own back after the game ends, so the next normal start looks as it always did.
+- **One VS Code window at a time.** If another window's tab has the game, the new tab says so and starts nothing. Close that tab first.
+- **Closing VS Code** with the game in its tab leaves the game running as an ordinary window.
+- **VS Code's popups**, such as the command palette, menus and hovers, are hidden under the game where they overlap it. Press the release key, then use them, or move the tab aside.
+- The game is started from its own exe, not through Steam.
+- With `redcode.pack.redmod` on, REDcode first checks that REDmod's files in the game are newer than the game, and asks if they aren't. See [Troubleshooting](troubleshooting.html#pack-install-and-the-game).
+- Two settings change it: `redcode.gameView.resolution`, the size it starts the game at, and `redcode.gameView.releaseKey`, the key that gives VS Code the mouse back. See [Settings](settings.html#the-game-in-a-tab).
+- Other extensions can open the tab through REDcode's API, and an assistant's `game_start` tool can ask for it: see [Assistants and MCP](assistants.html#what-it-can-do).
+
+This was tested by hand in the game by REDcode's developer: starting the game in the tab, the release key, the sizes through REDnode, hiding and splitting, moving the tab to another window, Undock, docking a game that already ran, and closing VS Code with the game in its tab.

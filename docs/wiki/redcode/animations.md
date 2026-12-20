@@ -3,46 +3,49 @@ title: "Animations: play, make and edit clips"
 nav_title: Animations
 section: REDcode
 order: 7.4
-description: "REDcode's animation view: play any animation on a body with its muscles, a synced set together, make clips from words or a GLB for an NPC or for V, edit them in steps or on the Animation Timeline (hand poses, loops, exit clips, V's camera, a phone in V's hand), in Blender, open the game's workspots, and keep clips in the EDGE Library."
-reviewed: 2026-12-17
+description: "REDcode's animation view: play any animation on a body with its muscles and head, a synced set together, make clips from words or a GLB for an NPC, a big man or V, edit them in steps or on the Animation Timeline (pose by clicking the body, hand poses, loops, exit clips, V's camera, the Action Camera, a phone in V's hand), put two people in one move and write it for the game, in Blender, open the game's workspots, and keep clips in the EDGE Library."
+reviewed: 2026-12-20
 ---
 
 # Animations: play, make and <span class="y">edit</span>
 
-An animation file (`.anims`) opens in REDcode on a 3D view of a body playing it. From there you can make new clips from your own words, change them on a timeline by grabbing a joint and dragging it, and pack them into a mod.
+An animation file (`.anims`) opens in REDcode on a 3D view of a body playing it. From there you can make new clips from your own words, change them on a timeline by clicking a part of the body and dragging it, put a second person beside the first, and pack it all into a mod.
 
 | On this page | |
 |---|---|
 | [The animation view](#the-animation-view) | Playing a clip on a body, its muscles, root motion |
 | [Synced sets](#synced-sets) | Several characters' clips played together |
-| [Making a clip](#making-a-clip) | From words with Uthana, or from a GLB, for an NPC or for V |
+| [Making a clip](#making-a-clip) | From words with Uthana, or from a GLB, for an NPC, a big man or V |
 | [Editing a made clip](#editing-a-made-clip) | Steps: pin a sliding foot, turn the head, lay another clip on a hand |
-| [The Animation Timeline](#the-animation-timeline) | Tracks and blocks, grabbing a joint, the game's hand poses, game clips by words, copying between clips |
+| [The Animation Timeline](#the-animation-timeline) | Tracks and blocks, posing by clicking the body, the game's hand poses, game clips by words, copying between clips |
 | [How a clip ends](#how-a-clip-ends) | Loop, Repeat, Freeze, and an exit clip that puts things away |
-| [V's eyes and V's hands](#vs-eyes-and-vs-hands) | Seeing a clip through V's eyes, saying where V looks, and putting a phone in V's hand |
+| [V's eyes and V's hands](#vs-eyes-and-vs-hands) | Seeing a clip through V's eyes, saying where V looks, the Action Camera, and putting a phone in V's hand |
+| [Two people: the Pair tab](#two-people-the-pair-tab) | A second person beside the first, hands held together, marks, other builds, and Make for Game |
 | [Workspots](#workspots) | The game's sitting, leaning and smoking spots, played through, and made into clips for V |
 | [Try it: walkthroughs](#try-it-walkthroughs) | Five short ones, from first clip to fist |
 | [Edit in Blender](#edit-in-blender) | Pose the clip in Blender, back in REDcode on save |
 | [Keeping a clip](#keeping-a-clip) | The EDGE Library, packing, the game |
 
-To make clips while you play, in the game itself, see [EDGEanim](edgeanim.html). Its clips land in the same project as REDcode's.
+**Where to start an animation.** [EDGEanim in VS Code](edgeanim-vscode.html) gives animations an icon of their own: a figure standing still to pose, a GLB, a copy of one of the game's, or a description, kept on a Desk while you work. It opens this same view, and **Add to Project** on the Desk puts a clip in your project when it's ready. To make clips while you play, in the game itself, see [EDGEanim in the game](edgeanim.html). Its clips land in the same project as REDcode's.
 
 ## The animation view
 
 An `.anims` file opens on an **Animations** view. It lists the file's animations with their length, and plays the one you pick on its **rig**, the skeleton the animation moves.
 
-The column at the side has three tabs, and a fourth, **Edit**, on a clip you made. Each has the column's whole height:
+The column at the side has three tabs, and two more, **Edit** and **Pair**, on a clip you made. Each has the column's whole height:
 
 | Tab | Holds |
 |---|---|
 | **Clip** | The Make panel, to [make a clip](#making-a-clip) |
 | **Edit** | The Edit panel, to [edit a made clip](#editing-a-made-clip). A clip you have edited opens on it |
+| **Pair** | A second person beside this one, for a handshake, a throw or a counter. See [Two people](#two-people-the-pair-tab) |
 | **Animations** | The file's animations, with their lengths, a **Use** button on each, and a [synced set](#synced-sets) when there is one |
 | **Bones** | Every bone of the rig as a tree, with a filter. A click chooses a bone and lights it in the view. See [Choosing bones](#choosing-bones) |
 
 What's on the view:
 
-- A man's or a woman's animations play on the game's plain grey **base body**, and V's on **V's own body**. The toolbar says which rig and which body: `Rig man_base.rig`, `On Base male body`. Heads are meshes of their own, so the body has none.
+- A man's, a woman's or a big man's animations play on the game's plain grey **base body** for that build, and V's on **V's own body**. The toolbar says which rig and which body: `Rig man_base.rig`, `On Base male body`.
+- Each body has the game's plain **head** for its build, with skin and eyes, so [Eyes](#eyes-and-the-action-camera) shows how much of V's view another person's face fills. In Eyes, V's own head is left out, as in the game.
 - **Muscles** moves the body's muscle and twist helpers as the game does, so shoulders and chest keep their shape with the arms crossed. Turn it off to compare. The first animation on each body takes a few seconds longer while REDcode reads how the muscles move.
 - Other rigs, such as a vehicle's, show **bones** only: lines and dots for the bones and joints.
 - **Body** and **Bones** switch each on and off. **Frame** fits the view to the whole animation.
@@ -52,7 +55,15 @@ What's on the view:
 - When a clip moves no bones, a line under the view says so: it holds one pose, or it only carries the whole rig and shows with **Root motion** on.
 - On a character's [lip sync](lipsync.html) set, **Open in Lip Sync** in the bar opens the Lip Sync editor at the picked clip's line.
 - **Tree** shows the file's data; **Animations** goes back to where you were.
-- A large file takes about a minute to open the first time, and is quick after that.
+- A large file takes about a minute to open the first time, and is quick after that. While the view gets ready, it says what it is waiting on, with a spinner.
+
+### Edit a Copy
+
+The game's own animations are view-only: you can watch them, not move their bones. Click the body of one and a note says so, with an **Edit a Copy** button. The same button is in the view's bar.
+
+**Edit a Copy** makes a copy of the animation shown, with a timeline, and opens it. With [EDGEanim](edgeanim-vscode.html) installed, the copy goes on its Desk; without it, into your open project. The game's file stays as it was.
+
+Copies are for an average man or woman, a big man, or V. On any other rig, such as a vehicle's, the note says why no copy can be made.
 
 **Try it.** In Game Assets, filter for `synced__q001_00c__male_average` and open the `.anims`. Pick `synced__q001_00c_trauma_arrives_soldiers__land_v1__soldier_01`: the body crouches and drops, in place. Turn on **Root motion**: it travels about 14 metres, and the view follows it.
 
@@ -75,7 +86,7 @@ Some animations are one part of a moment several characters play together. The T
 
 You can make a new animation from words, with [Uthana](../glossary.html#uthana), an AI service that turns a sentence into motion. It lands straight on the game's own skeleton, ready to play. Uthana is paid, with your own key: you set it once in the [Keys view](settings.html#the-keys-view).
 
-The **Clip** tab holds the **Make** panel. It works on a man's or a woman's animations, or V's, with a project open; otherwise the panel says why. Under the heading **Make a Clip**, the clip picked in the list shows in yellow.
+The **Clip** tab holds the **Make** panel. It works on a man's, a woman's or a big man's animations, or V's, with a project open; otherwise the panel says why. Under the heading **Make a Clip**, the clip picked in the list shows in yellow.
 
 | In the panel | Does |
 |---|---|
@@ -86,7 +97,7 @@ The **Clip** tab holds the **Make** panel. It works on a man's or a woman's anim
 | **Upper body only** | Holds the legs still, for arm motions such as a wave or a phone call |
 | **As written** | Sends your words as they are. Off, Uthana first rewrites them into a description of the motion |
 | **New Clip**, **Replace Clip** | A new clip in your project, or a clip that takes the place of the one picked in the list |
-| **For** | Who a new clip is for: **Man (average)**, **Woman (average)**, **V (man)** or **V (woman)**. It starts on the open file's own rig, and is greyed for Replace Clip, which stays on the file's rig |
+| **For** | Who a new clip is for: **Man (average)**, **Woman (average)**, **Big man**, **V (man)** or **V (woman)**. It starts on the open file's own rig, and is greyed for Replace Clip, which stays on the file's rig |
 | Name | The new clip's name: small letters, digits and `_`. Left empty, it's made from your words |
 
 **Generate** shows the price on its button, such as **Generate, $0.50**, and makes the clip with Uthana. You're charged only when it finishes. **From a GLB…**, beside it, does the same with a clip already on the game's rig, from Blender say, and costs nothing.
@@ -110,7 +121,7 @@ While a clip is made, the panel's inputs are off and the button shows a spinner,
 
 A made clip is rarely exactly right: a foot slides a few centimetres, the head should turn, a hand should do something else. You change it in **steps**. The clip as made is kept, and the steps are applied to it each time, so any step can be changed or taken out later. Nothing is lost.
 
-Open a made clip from your project (its set under `anims` in the Project view). There are two places to change it, and they share one list of steps: the **Edit** tab, a form with exact numbers, and the [Animation Timeline](#the-animation-timeline) under the view, where you drag. A change in one shows in the other. Game clips can't be edited there; make a copy with **Replace Clip** or lay them on a made clip with [Use](#using-a-game-clip).
+Open a made clip from your project (its set under `anims` in the Project view), or from EDGEanim's Desk. There are two places to change it, and they share one list of steps: the **Edit** tab, a form with exact numbers, and the [Animation Timeline](#the-animation-timeline) under the view, where you drag. A change in one shows in the other. Game clips can't be edited there: press [Edit a Copy](#edit-a-copy), make a copy with **Replace Clip**, or lay them on a made clip with [Use](#using-a-game-clip).
 
 | In the Edit tab | Does |
 |---|---|
@@ -131,7 +142,7 @@ The steps:
 | Step | Does |
 |---|---|
 | **Pin** | Holds a foot or a hand where it is from one time to another; the leg or arm bends to keep it there |
-| **Key a bone** | Turns a bone at a moment (yaw, pitch and roll, in degrees), or moves a hand or foot (in cm), with an easing and a blend time. Pick the bone from the list, or click near its joint in the view with **Bones** on: a yellow dot marks it |
+| **Key a bone** | Turns a bone at a moment (yaw, pitch and roll, in degrees), or moves a hand or foot (in cm), with an easing and a blend time. Pick the bone from the list, or click that part of the body in the view: a yellow dot marks it |
 | **Layer another clip** | Lays another clip's motion on chosen bones only, such as the right arm or a hand, from a time, with a weight and a blend in and out. The other clip can be one you made or one of the game's on the same rig |
 | **Trim** | Cuts the start or the end |
 | **Loop** | Blends the end back into the start |
@@ -152,11 +163,12 @@ On a made clip, the **Timeline** sits under the 3D view (the **Timeline** button
 | **Blend blocks** | Hatched. They carry the pose smoothly from one block into the next |
 | **The ruler** | Seconds and frames, the playhead (click or drag to scrub), red **jump** ticks where the pose would snap (click one to add a blend there), and the **end marker** ▼ (drag it to make the clip shorter or longer) |
 | **Steps lane** | The Edit tab's other steps (pins, keys, layers, trim, loop) as marks. Click one and **Edit It** to open it in the form |
-| **The bar** | **Add…**, **Apply**, Undo and Redo for the timeline, **Fit**, and the selected block's settings |
+| **Action Camera lane** | The [Action Camera](#the-action-camera)'s keys, once there are any, or while the view is on **Action** |
+| **The bar** | **Add…**, **Apply**, Undo and Redo for the timeline, **Fit**, and the selected block's settings. **Hide**, at its right end, hides the tracks for more height in the 3D view; Apply, Undo and Redo stay. **Show** brings them back, and REDcode remembers your choice |
 
 ### Grabbing a joint
 
-Click near a joint in the 3D view to grab it. Its buttons show in the view's top-left corner:
+Move the pointer over the body. The bone a click would take lights up yellow, with its name beside it. Click any part of the body to grab that bone: the upper arm, the shin, the head, a finger. Near a wrist or an ankle, the hand or the foot wins. With **Bones** on, or just beside the body, the nearest joint is taken. Nothing is grabbed in Eyes or on a workspot. A grabbed bone's buttons show in the view's top-left corner:
 
 | Button | Does |
 |---|---|
@@ -177,7 +189,7 @@ In the **Bones** tab you can choose several bones at once, to copy their motion 
 | To | Do |
 |---|---|
 | Choose one bone | Click it |
-| Add a bone, or take one out | Ctrl+click it, in the tree or on its joint in the view |
+| Add a bone, or take one out | Ctrl+click it, in the tree or on the body in the view |
 | Choose a run of bones | Shift+click |
 | Choose a whole part | **Group…**, such as the right hand or the spine |
 | Take in the bones around, or fewer | **Grow**, **Shrink**, or **Children** for everything below a bone |
@@ -266,17 +278,37 @@ In the game, [EDGEanim](edgeanim.html) plays the looping part over and over, and
 
 ## V's eyes and V's hands
 
-On a clip [for V](#making-a-clip), you can see what V sees, decide where V looks, and put something in V's hand.
+On a clip [for V](#making-a-clip), you can see what V sees, decide where V looks, film a move from outside V's eyes, and put something in V's hand.
 
-### Eyes and Shot
+### Eyes and the Action Camera
 
 The picker that reads **Orbit** in the view's bar has three views:
 
 | View | Shows |
 |---|---|
 | **Orbit** | The body from outside, as usual. V's eye camera is drawn where it is and where it looks |
-| **Eyes** | The clip from V's first-person camera, with the head hidden and the body below, as the game shows it. It uses your own Field of View from the game's settings; the box beside it changes it. The part outside the game's 16:9 picture is dimmed |
-| **Shot** | A camera of your own, for watching only. In Orbit, **Key Shot** keeps the view as it is at the time marker, and Shot moves between those keys. It's never written into the clip |
+| **Eyes** | The clip from V's first-person camera, with V's head hidden and the body below, as the game shows it. Another person in a [pair](#two-people-the-pair-tab) shows with their head, so you see how close their face comes. It uses your own Field of View from the game's settings; the box beside it changes it. The part outside the game's 16:9 picture is dimmed |
+| **Action** | The [Action Camera](#the-action-camera): a camera of your own, keyed on the timeline, gliding out of V's eyes and back as the game will show it |
+
+### The Action Camera
+
+For a kick, a throw or any move that drops V's head, the game's first-person view shows little. The Action Camera pulls the view out of V's eyes, films the move from where you put it, and goes back into V's eyes at the end.
+
+1. Leave the view on **Orbit**. Put the time marker where the camera should be somewhere, turn the view to look from there, and press **Key Camera** in the view's bar. An **Action Camera** lane appears under the tracks, with a diamond for the key.
+2. Do the same at each moment the camera should be somewhere else. A key on the same frame takes the place of the one there.
+3. Pick **Action** in the view list and press **Play**. On a clip for V, the view starts in V's eyes, glides out to the first key, moves from key to key (place, aim and field of view), and glides back into V's eyes after the last.
+
+| On the lane | Does |
+|---|---|
+| Click a diamond | Picks that key. The bar shows **Glide in** and **Glide out**, in seconds: how long the view takes to leave V's eyes before the first key (0.2 at first), and to come back after the last (0.25). 0 cuts straight |
+| Drag a diamond | Moves the key in time |
+| Right-click | **Delete Camera Key**, or **Remove the Action Camera** (Undo puts it back) |
+
+**Apply** keeps the camera in the clip's record (`<name>.edgefab.json`), in the game's axes, ready for the game. In a pair, **Make for Game** puts the camera of V's clip into the pair's script, so the game shows it too: see [Make for Game](#make-for-game). On a clip that isn't on V's skeleton there are no eyes to glide from, so the view holds the first key before it and the last after it.
+
+The Action Camera was called **Shot** before REDcode 0.10.20. Clips keyed then keep their camera.
+
+{% include shot.html caption="The Action Camera" shows="A made clip for V in the animation view, the view list set to Action and the view outside V's eyes looking at the move from the side, and under the tracks the Action Camera lane with three diamond keys, one picked, and Glide in and Glide out in the timeline's bar." %}
 
 ### Where V looks
 
@@ -306,6 +338,152 @@ Right-click a track and choose **Equip an Item at the Marker…**. Type the item
 6. In the game, play it on V with [EDGEanim](edgeanim.html), and press **Stop**: V puts the phone away.
 
 Tested in the game by REDcode's developer, with a phone clip like this one.
+
+## Two people: the Pair tab
+
+A handshake, a throw, a counter: two people who move together. Each has a clip of their own, both play on one clock in the view, and **Make for Game** writes them as files a mod plays with one line of script.
+
+The **Pair** tab is on every made clip. A pair needs one of the two to be V for the game, since the game plays such a move from V's side.
+
+### Adding a person
+
+Press **Add a Person**. A list asks who stands with this clip:
+
+| In the list | You get |
+|---|---|
+| **Standing still, to edit**: Man (average), Woman (average), Big man, V (man), V (woman) | A new clip of that person standing still, as long as this one. REDcode asks its name, `<clip>_partner` at first |
+| **A clip of this project** | Another made clip of the project that isn't in a pair yet |
+
+The second person appears in the view, and their tracks show under this clip's on the timeline. The Pair tab lists both people.
+
+- **Who leads.** V, when only one of them is V; otherwise the clip that was open. The other person is placed from the leader. **Swap Lead** turns it round, for a move done to V. Nobody moves in the view.
+- **Two lengths.** The open clip's length is the clock. A shorter partner holds their last pose; the tab says when the partner is longer.
+- **Saved as you go.** The pair is kept in the project as `source\raw\<mod>\pairs\<pair>.pair.json`, beside the two clips. Every change in the tab is kept at once.
+
+### Placing them
+
+Under the heading with the second person's name and **place**, such as **handshake_man's place**, four numbers say where they stand from the leader:
+
+| Box | What it is |
+|---|---|
+| **Ahead** | Metres in front of the leader; below zero, behind |
+| **Side** | Metres to the leader's right; below zero, to their left |
+| **Up** | Metres above the leader's floor |
+| **Facing** | Degrees turned from the way the leader faces: 180 faces them, 0 looks the same way |
+
+Or press **Move** and drag the person over the floor in the view, or **Turn** and drag the ring at their feet. **Undo** and **Redo** in the tab (or Ctrl+Z and Ctrl+Y after a click in the tab) take back the place, a hold, a mark or the end.
+
+### Editing both
+
+Each person is edited in their own clip's tab. Press **Edit** beside the other person's name, double-click them in the view, or click their name on the timeline. Their clip opens seen from the same place, at the same moment. Steps you haven't applied yet in one tab show on that person in the other a moment later.
+
+### Hold Together
+
+Two clips made apart miss each other's hands by a few centimetres. **Hold Together** keeps a hand of either person on a place of the other's body while both move.
+
+1. In **Whose hand holds**, pick the person and the hand, such as `handshake_v: right hand`.
+2. In the list beside it, pick the place on the other person: shoulder (top or front), upper arm, forearm, wrist, side or back of the neck, waist, chest, belly, upper or lower back, palm, or a place on the head. Each is found on that body's own skin. Or pick **Click on the body…** and click anywhere on them.
+3. Put the time marker where the hand should arrive and press **Hold**. It holds for a second from there.
+
+Each hold gets a row:
+
+| In the row | Does |
+|---|---|
+| **From**, **To** | Seconds: when the palm is on its place |
+| **Blend** | Seconds to get there before, and to come away after |
+| **Palm flat** | The palm lies flat on the body. Off, the hand keeps the turn its clip gives it |
+| **Twist** | Turns the hand on the spot, so the fingers point another way |
+| **×** | Lets go: takes the hold out |
+| The name | Click it to go to the hold's start |
+
+Several holds can run at once, from either person, and two arms that hold each other are worked out together. When an arm can't reach, the row says by how many centimetres and when: stand them closer, or shorten the hold. A bar for each hold shows on the timeline under the other person's tracks.
+
+The holds live in the pair, not in a clip, and the view works them out live. **Make for Game** writes them into both clips, so neither clip goes stale when you change the other.
+
+**End as It Began** brings both clips back to their first pose over their last 0.4 s, V's camera too. A paired move in the game has no blend at its end, so without it V's view jumps when the clip stops somewhere else. Make for Game warns when V's clip doesn't end on its first pose.
+
+### Marks
+
+A **mark** is a name and a moment, such as `hit`, `grab` or `release`. Type a name and press **Add Mark** (or Enter) to put one at the time marker; an empty box adds `hit`. Each mark has a row to rename it, change its time (**At**), go there (**Go**) or take it out (**×**). They show as flags on the timeline.
+
+In the game, your mod's script is told each mark as the move reaches it, and `end` when it's over: see [Make for Game](#make-for-game). A change of marks changes the script, so the game has to be started again to see it.
+
+### Other builds: Add a Body
+
+The same move with someone of another build. Under **With**, press **Add a Body** and pick a man, a woman or a big man. REDcode makes a clip for that body from the other person's: the feet stand where they stood, the arms, legs and head point the way they pointed, and the fingers curl the same, with the new body's own bone lengths and height. The place, the holds, End as It Began and the marks come along.
+
+- The list beside **Add a Body** picks which body the view shows.
+- From then on, each body has its own place, holds and marks, for small fixes. V's clip is shared: a change to it is in the move with everyone. A hold marked by a click keeps its distance from the bone, so look at it on the new body.
+- When the first person's clip is applied again, the tab says which body is behind. **Match** fits the new motion to it, and that body's own changes are kept and done again on top. If that clip was changed in Blender, Match asks first, since the Blender work is lost.
+- Apply the first person's clip before **Add a Body**, so the new body moves the same.
+
+### Taking a pair apart
+
+**Take Apart** asks first, then forgets where the two stand from each other: it deletes the pair's `.pair.json`, and its files for the game if it was made for the game. Both clips stay in the project. The same move on its other bodies stays.
+
+### Make for Game
+
+**Make for Game**, at the bottom of the Pair tab, writes the pair into your project as files a mod plays. Nothing of the game is replaced.
+
+- The pair must be in your open project. A pair on EDGEanim's Desk goes in with **Add to Project** first.
+- It takes the clips as applied, and refuses while either has changes not applied: **Apply** or **Revert** them first.
+- It makes every body of the pair at once. The tab then says **Made**, or **Changed since it was made** when a clip or the place changes later.
+- A message says what was made, with any warnings, and offers **Pack and Install** and **Open Script**.
+
+| Written | What it is |
+|---|---|
+| `source\archive\<mod>\pairs\<pair>\` | The two clips and two workspots, V's and the other person's. Each body of the pair gets a folder of its own |
+| `source\archive\<mod>\pairs\<mod>.es` | The mod's own list of pairs, one entry each |
+| `source\archive\<mod>\pairs\camera.ent` | Only when V's clip has an [Action Camera](#the-action-camera) |
+| `source\resources\r6\scripts\<Mod>\<Mod>Pairs.reds` | The script your mod calls. Written again each time, so keep your own code in another file |
+| `<Mod>PairsTry.reds`, beside it | A trial key, below |
+
+Playing it in the game needs [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780). REDnode isn't needed.
+
+**The one line.** In your mod's own redscript, with a mod named MyMod and a pair named `handshake_v`:
+
+```swift
+import MyMod.Pairs.*
+
+let why: String = MyModPairSystem.Get(game).Play(n"handshake_v", target);
+```
+
+`target` is the other person (an `NPCPuppet`) near V. An empty answer means it started; otherwise it says why not, in words, such as "the other person is down". The script checks the person's build and plays the clip made for it: `ManAverage`, `WomanAverage` or `ManBig`. V as a man and V as a woman both play the same clip.
+
+**The marks.** In a file of your own:
+
+```swift
+import MyMod.Pairs.*
+
+@addMethod(PlayerPuppet)
+protected cb func OnMyModPair(evt: ref<MyModPairMark>) -> Bool {
+  if Equals(evt.mark, n"hit") {
+    // evt.pair is the move, evt.target the other person: do the damage, play the sound
+  }
+}
+```
+
+**The camera.** With an Action Camera on V's clip, the view leaves V's eyes and comes back as it does in the **Action** view, and V's body is shown whole while the view is outside. `Play(pair, target, true)` keeps the pair in first person instead. `StopCamera()` ends the camera early and gives V their eyes back (not tried in the game yet). On ground that moves, such as a lift, the camera stays where V was. When only the other person's clip has an Action Camera, Make for Game says so: it's V's clip that counts.
+
+**The trial key.** `<Mod>PairsTry.reds` plays the pair made last: look at someone within 4 m and press `/` (slash). Each mark shows at the top of the screen as it comes. Delete the file before you share the mod; REDcode doesn't make it again once it's gone.
+
+Tested in the game by REDcode's developer: two people holding each other's shoulders, marks, a big man and a moving Action Camera.
+
+{% include shot.html caption="The Pair tab" shows="A made clip for V with a second person facing her in the 3D view, and the Pair tab open: both names with Edit, With and Add a Body, the place's Ahead, Side, Up and Facing, Move, Turn, Undo and Redo, Swap Lead and Take Apart, Hold Together with one hold's row, End as It Began, Marks with two marks, and Make for Game at the bottom." %}
+
+### Try it: a handshake in the game
+
+You need a project open, a made clip for V, and Codeware in the game. Making a clip from words costs Uthana credit; **Make for V** on a game clip, or **New** in [EDGEanim](edgeanim-vscode.html), costs nothing.
+
+1. Open your clip for V. Click the **Pair** tab and press **Add a Person**.
+2. Under **Standing still, to edit**, pick **Man (average)** and press Enter to keep the name. In a few seconds he stands in front of V.
+3. Set **Ahead** to `0.9` and **Facing** to `180`, so he faces V a little less than a metre away.
+4. Press **Edit** beside his name. In his tab, at about 1 s, click his right hand, press **Move** and drag its arrows forward to meet V's. Press **Apply**, and go back to V's tab.
+5. Pose V's right hand forward the same way, and press **Apply**.
+6. In the Pair tab, pick `<V's clip>: right hand` and the place **right palm**. Put the time marker where the hands meet and press **Hold**. Do the same for his right hand on V's right palm.
+7. Tick **End as It Began**. Type `shake` and press **Add Mark** where the hands meet.
+8. Press **Make for Game**, then **Pack and Install** in the message.
+9. Start the game, load a save in first person with no weapon in hand, look at a man of average build within 4 m and press `/`. They shake hands, and the pair's name with `shake` shows at the top of the screen. Afterwards V can walk again.
 
 ## Workspots
 
@@ -378,6 +556,7 @@ About $0.50 of Uthana credit.
 |---|---|
 | Use it in another project, or in EDGEdirector | Right-click the clip's `.anims` or its record in the Project view, **Add to Library**. It becomes one animation item in the [EDGE Library](../library.html). The same clip again offers **Update It**, and **Add to Project** from the Library brings it back as a made clip |
 | Put it in a mod | [Pack the project](pack-install.html). A **Replace Clip** plays wherever the game played the clip it replaced. A new clip needs something to play it, such as a scene in [EDGEdirector](../edgedirector/) or [EDGEanim](edgeanim.html) |
+| Play two people together from your mod's script | [Make for Game](#make-for-game) in the Pair tab, then pack |
 | See it in the game now | With [EDGEanim](edgeanim.html) running, pick the clip under **Custom animations** and press **Play**. It packs and swaps the project in first |
 
-Assistants can do all of this too, through REDcode's MCP server: make a clip, read its steps and edit them. See [Assistants and MCP](assistants.html).
+Assistants can do all of this too, through REDcode's MCP server: make a clip (for the big man too), read its steps and edit them. See [Assistants and MCP](assistants.html).

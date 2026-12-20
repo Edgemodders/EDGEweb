@@ -3,7 +3,7 @@ title: Glossary
 section: Start here
 order: 4
 description: "Plain-language definitions of the Cyberpunk 2077 modding terms and EDGE terms this wiki uses, grouped by subject, each with its own link."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # <span class="y">Glossary</span>
@@ -36,7 +36,7 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="permission-prompt"></a>Permission prompt | The box Claude Code shows before an action that needs your OK. It names the tool and what it is about to do. See [EDGEchat: Safety](edgechat/safety.html) |
 | <a id="plugin"></a>Plugin | An add-on. For Claude Code, a plugin adds connections, knowledge and commands: EDGEchat is one. For the game, a RED4ext plugin is a program RED4ext loads into the game: REDnode is one |
 | <a id="skill"></a>Skill | A piece of knowledge a plugin gives Claude, loaded when a task needs it. EDGEchat's skills teach Claude how the EDGE tools and the game's files work |
-| <a id="uthana"></a>Uthana | An AI service ([uthana.com](https://uthana.com)) that makes body motion from a sentence. REDcode uses it to [make animations](redcode/animations.html#making-a-clip) on the game's own skeleton, and so does [EDGEanim](redcode/edgeanim.html) in the game. It is paid, with your own account and key. Under Uthana's terms a paying customer owns what it makes, and Uthana may train on what you send and get back |
+| <a id="uthana"></a>Uthana | An AI service ([uthana.com](https://uthana.com)) that makes body motion from a sentence. REDcode uses it to [make animations](redcode/animations.html#making-a-clip) on the game's own skeleton, and so do [EDGEanim in VS Code](redcode/edgeanim-vscode.html)'s **Make** and [EDGEanim](redcode/edgeanim.html) in the game. It is paid, with your own account and key. Under Uthana's terms a paying customer owns what it makes, and Uthana may train on what you send and get back |
 
 ## The editor
 
@@ -45,7 +45,7 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="activity-bar"></a>Activity bar | The strip of icons down the left edge of VS Code and EDGEkit. One icon per tool; click one to open that tool's panel |
 | <a id="command-palette"></a>Command palette | A search box for every command in the editor. Press **Ctrl+Shift+P** and type a tool's name |
 | <a id="edgekit"></a>EDGEkit | The EDGEmodders editor: a free app for Windows that looks and works like VS Code, with the EDGE editor tools built in. See [EDGEkit](edgekit/) |
-| <a id="extension"></a>Extension | An add-on for VS Code or EDGEkit. REDcode, EDGEdeck, EDGEmat, EDGEwave, EDGEquest, EDGEhack, EDGEfab and REDsave are extensions |
+| <a id="extension"></a>Extension | An add-on for VS Code or EDGEkit. REDcode, EDGEanim, EDGEdeck, EDGEmat, EDGEwave, EDGEquest, EDGEhack, EDGEfab and REDsave are extensions |
 | <a id="extension-pack"></a>Extension pack | An extension that only installs other extensions. EDGEkit's pack installs the EDGE tools in VS Code in one go |
 | <a id="open-vsx"></a><a id="vs-code-marketplace"></a>VS Code Marketplace, Open VSX | The two stores editors install extensions from. VS Code uses Microsoft's Marketplace; EDGEkit and VSCodium use Open VSX |
 | <a id="vs-code"></a>VS Code | Visual Studio Code, a free editor from Microsoft. Most EDGE tools run inside it or inside EDGEkit |
@@ -89,8 +89,9 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | Term | Meaning |
 |---|---|
 | <a id="deploy"></a>Deploy | EDGEdeck putting your switched-on mods into the game folder. On the same drive as the game it links the files (hardlinks), so they take no extra space; if your library is on another drive it copies them. Either way it records every file in its manifest |
-| <a id="desk"></a>The Desk | One tool's own scratch area for work in progress, kept across restarts until the work goes into a project or the EDGE Library. EDGEmat, EDGEhack, EDGEdirector and EDGEwave have one |
+| <a id="desk"></a>The Desk | One tool's own scratch area for work in progress, kept across restarts until the work goes into a project or the EDGE Library. EDGEmat, EDGEhack, EDGEdirector, EDGEwave and EDGEanim have one |
 | <a id="edge"></a>EDGE | The platform: the EDGE toolkits working together |
+| <a id="edgeanim"></a>EDGEanim | The name for REDcode's animation work, in two parts. [EDGEanim in VS Code](redcode/edgeanim-vscode.html) is a small extension that gives animations an icon of their own (Create, Desk, Project, Library, Animations) over REDcode's animation view; it needs REDcode. [EDGEanim in the game](redcode/edgeanim.html) is a REDnode app that makes and plays clips while you play. Both are in REDcode's section of this wiki |
 | <a id="edgedirector"></a>EDGEdirector | A [director's tool](edgedirector/): scenes of the game's people on a timeline, made in VS Code. Its app in the game, a REDnode window that REDnode's Mod Manager also lists as EDGEdirector and the wiki calls the game app, plays them on real people and lets you adjust them where you stand. Named EDGEdir until 2026-12-02. Not released yet |
 | <a id="edge-library"></a>EDGE Library | One folder of your own where the EDGE tools keep finished work for good, outside any project: scenes, bakes, quickhacks, sounds and game files you set aside. Optional. See [The EDGE Library](library.html) |
 | <a id="hardlink"></a>Hardlink | One file that appears in two folders at once. A deployed mod shows up in the game folder without taking extra space, because it is the very file in your library. It only works within one drive |

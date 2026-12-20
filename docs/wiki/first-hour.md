@@ -4,7 +4,7 @@ nav_title: Your first hour
 section: Start here
 order: 2
 description: "One route from nothing to a first mod in Cyberpunk 2077 with the EDGE tools: what you need, the choice between your desk and the game, and each step with its time, cost and result."
-reviewed: 2026-11-13
+reviewed: 2026-12-20
 ---
 
 # Your first <span class="y">hour</span>
@@ -86,6 +86,7 @@ Pick what you came for. Each of these is a walkthrough that ends with something 
 | Change a game sound | [Tutorial: your first sound mod](edgewave/tutorial.html) | EDGEkit, or VS Code with EDGEwave |
 | Write a small quest | [Your first quest](edgequest/first-quest.html) | EDGEkit, or VS Code with EDGEquest |
 | Rename an item, by hand | [Your first mod with REDcode](redcode/first-mod.html) | EDGEkit, or VS Code with REDcode |
+| Make an animation and put it in your mod | [EDGEanim in VS Code](redcode/edgeanim-vscode.html#try-it-raise-a-hand) | VS Code with EDGEanim, which brings REDcode |
 | Place objects in Night City | [Your first scene](edgebuilder/first-scene.html) | REDnode and EDGEbuilder, in the game |
 | See every change without restarting the game | [Live editing](live-editing.html) | REDnode in the game, and REDcode |
 | Look up which tool does what | [Getting started](getting-started.html) | |

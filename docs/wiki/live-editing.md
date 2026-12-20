@@ -4,7 +4,7 @@ nav_title: Live editing
 section: Start here
 order: 7
 description: "The loop you will use most: change a look in EDGEmat or REDcode, swap it into the running Cyberpunk 2077, and see it in seconds, for clothes V wears and for things in the city, with no game restart."
-reviewed: 2026-12-16
+reviewed: 2026-12-20
 ---
 
 # Live <span class="y">editing</span>
@@ -32,6 +32,7 @@ The third step is the one people miss. The game keeps what it has already loaded
 | [REDcode](redcode/install.html) in VS Code, with your project open | **Pack and Play**, the button that swaps |
 | [EDGEmat](edgemat/) | Changing materials and colours |
 | [EDGEbuilder](edgebuilder/install.html) in the game | The camera loop |
+| Optional: REDcode's [Run Game in Tab](redcode/viewers.html#the-game-in-a-tab) | The game in an editor tab beside your files, so the loop never leaves VS Code. `Ctrl+Alt+Backspace` gives you the mouse back between steps |
 
 Install your mod once the normal way first, with **Pack and Install**. After that, Pack and Play is enough.
 
@@ -93,6 +94,7 @@ So try colours in place, and when you like one, save it **As a new setup**. Then
 | | |
 |---|---|
 | The swap | REDcode's [Pack and Play](redcode/pack-install.html#pack-and-play-into-the-running-game), and [REDswap](rednode/redswap.html) |
+| The game beside your files | REDcode's [Run Game in Tab](redcode/viewers.html#the-game-in-a-tab) |
 | The camera and Edit | EDGEbuilder's [camera and builder mode](edgebuilder/camera.html) |
 | Materials | EDGEmat's [setup editor](edgemat/setup-editor.html), and [your mod in the game](edgemat/in-the-game.html) |
 | Asking an assistant to do it | EDGEchat's [Change it while you play](edgechat/live.html) |

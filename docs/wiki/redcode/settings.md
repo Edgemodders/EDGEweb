@@ -4,14 +4,14 @@ nav_title: Settings and commands
 section: REDcode
 order: 13
 description: "Every REDcode setting with its default and when to change it, the Keys view for the AI service keys the EDGE tools share, every REDcode command with its icon, the keyboard shortcuts, and the editors it adds to Open With."
-reviewed: 2026-12-17
+reviewed: 2026-12-20
 ---
 
 # Settings and <span class="y">commands</span>
 
 | On this page | |
 |---|---|
-| [Settings](#settings) | [Game and REDbridge](#game-and-redbridge), [Projects and packing](#projects-and-packing), [Export and import](#export-and-import) |
+| [Settings](#settings) | [Game and REDbridge](#game-and-redbridge), [Projects and packing](#projects-and-packing), [The game in a tab](#the-game-in-a-tab), [Export and import](#export-and-import) |
 | [The Keys view](#the-keys-view) | The AI service keys every EDGE tool shares, and which tools may read each |
 | [Commands](#commands) | By where they live, with their icons |
 | [Keyboard shortcuts](#keyboard-shortcuts) | The shortcuts in one place |
@@ -46,6 +46,15 @@ Open VS Code's settings (`Ctrl+,`) and search for `redcode`. Most people never c
 | `redcode.launch` | `auto` | How Run Game starts the game: `auto` (through Steam for a Steam install, else the exe), `steam` or `exe` | Steam doesn't start the game the way you want |
 | `redcode.rednode.installPackage` | on | When the game has REDnode, installs and updates REDcode's small REDnode package, `redcode`, in REDnode's apps folder. It tells REDnode mods, such as EDGEbuilder, and assistants which project is open in REDcode | You don't want REDcode to add anything to the game folder |
 | `redcode.loc.language` | `en-us` | The language of the texts in the LocKeys view and the LocKey hover, and of the text file Add to Project Onscreens writes to. **LocKey Language...** sets it | You play or mod in another language |
+
+### The game in a tab
+
+For [Run Game in Tab](viewers.html#the-game-in-a-tab).
+
+| Setting | Default | What it does | Change it when |
+|---|---|---|---|
+| `redcode.gameView.resolution` | `auto` | The size the game is started at in its tab. `auto` takes the larger of 1280x720 and 1920x1080 that fits the tab; or name a size from the game's own Video settings, such as `2560x1440`. The game starts Windowed at that size, and your own window mode and resolution come back after it ends | You want the same size every time, whatever the tab's size |
+| `redcode.gameView.releaseKey` | `ctrl+alt+backspace` | The key that takes the mouse and keyboard back from the game, such as `pause`. Not `escape`: the game uses it | Another program already uses Ctrl+Alt+Backspace. The tab says so when it does |
 
 ### Export and import
 
@@ -91,7 +100,7 @@ The keys are the same ones REDnode's [Keys panel](../rednode/settings.html#share
 
 ## Commands
 
-Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most are also buttons or right-click items in the REDcode sidebar; the Icon column shows the button's picture where there is one. Commands marked *menu only* act on the row you clicked, so they don't appear in the palette. Some palette commands show only when they can work, for example once a project is open or the game is loaded.
+Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most are also buttons or right-click items in the REDcode sidebar, whose views are, from the top: Project, Library, Game Assets, TweakDB, LocKeys, Keys (folded at first) and Properties; the Icon column shows the button's picture where there is one. Commands marked *menu only* act on the row you clicked, so they don't appear in the palette. Some palette commands show only when they can work, for example once a project is open or the game is loaded.
 
 ### Projects
 
@@ -104,8 +113,10 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 | Pack and Play | A flame | Packs, then swaps the archive into the running game through REDnode. Without REDnode running, Pack and Install. It was called Pack and Try before 0.10.5, and the old command id, `redcode.packAndTry`, still works for keybindings |
 | Install | | Puts the packed mod in the game, through EDGEdeck when it's installed. In the Project view's **`...`** menu |
 | Uninstall | | Takes the mod out of the game again. In the **`...`** menu |
-| Run Game | A play triangle | Starts the game |
+| Run Game | A play triangle | Starts the game. Also the **Run Game** item in the status bar |
+| Run Game in Tab | | Starts the game in an editor tab, or docks the one that runs. Windows only, in the command palette. See [The game in a tab](viewers.html#the-game-in-a-tab) |
 | Close Project | | Closes the project's folder; the Project view goes back to New Project. In the **`...`** menu |
+| Connect an Assistant (MCP)... | A plug | Gives Claude Code or another AI assistant REDcode's tools. In the **`...`** menu, in a group of its own at the end. See [Connect it from REDcode](assistants.html#connect-it-from-redcode) |
 | Refresh Project | A circling arrow | Re-reads the project folder |
 | Filter the Project | A funnel | Narrows the Project view to matching files |
 | Clear the Project Filter | Crossed-out lines | Shows the whole project again |
@@ -126,6 +137,19 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 | Copy Path | Two pages | Copies the full path on disk |
 | Reveal in File Explorer | An open folder | Opens the folder in File Explorer |
 | Delete | A bin | Sends the file or folder to the Recycle Bin, after asking |
+
+### Library
+
+The **Library** view sits right under Project, above Game Assets, since REDcode 0.10.20. If you moved REDcode's views yourself, your order stays.
+
+| Command | Icon | Does |
+|---|---|---|
+| Refresh | A circling arrow | Reads the Library again |
+| Set Up the Library... | | Makes a Library, or picks one you have. Shown when there is none |
+| Refresh Project from Library | Two circling arrows | Brings in the project's Library items that have a newer version |
+| Add to Project *(menu only)* | A plus | Copies the item, with the files it needs, into the project. Asks before replacing the project's own files |
+| Open *(menu only)* | A page with an arrow | Opens the item's file |
+| Reveal in File Explorer *(menu only)* | | Shows the item on disk |
 
 ### Game Assets
 
@@ -168,17 +192,6 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 | Copy Text *(menu only)* | | Copies the entry's text |
 | Open in Its File *(menu only)* | | Opens the entry on its row in its localization file. A click on the entry does this |
 
-### Library
-
-| Command | Icon | Does |
-|---|---|---|
-| Refresh | A circling arrow | Reads the Library again |
-| Set Up the Library... | | Makes a Library, or picks one you have. Shown when there is none |
-| Refresh Project from Library | Two circling arrows | Brings in the project's Library items that have a newer version |
-| Add to Project *(menu only)* | A plus | Copies the item, with the files it needs, into the project. Asks before replacing the project's own files |
-| Open *(menu only)* | A page with an arrow | Opens the item's file |
-| Reveal in File Explorer *(menu only)* | | Shows the item on disk |
-
 ### Keys
 
 | Command | Icon | Does |
@@ -199,7 +212,7 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 | Replace a Game Clip | | Puts a clip from Uthana or a `.glb` in place of one of the game's clips, in a copy of its set. Needs a project |
 | Find Workspots... | | Searches the game's workspots by words and opens one on its animations. See [Workspots](animations.html#workspots) |
 
-The **Make** panel, in the animation view's **Clip** tab, does all three with buttons. Editing a made clip is in its **Edit** tab: see [Editing a made clip](animations.html#editing-a-made-clip).
+The **Make** panel, in the animation view's **Clip** tab, does all three with buttons. Editing a made clip is in its **Edit** tab: see [Editing a made clip](animations.html#editing-a-made-clip). On one of the game's animations, **Edit a Copy** in the animation view makes a copy of your own to edit: on [EDGEanim](edgeanim-vscode.html)'s Desk when you have it, else in your project. Two people in one animation are in its **Pair** tab: see [Two people: the Pair tab](animations.html#two-people-the-pair-tab).
 
 ### Lip Sync
 
@@ -258,6 +271,7 @@ REDcode adds no global shortcuts of its own. These work in its views:
 | `Space`, arrow keys, `Home`, `End` | An animation's 3D view, after a click on it | Play or stop; step a frame; jump to the beginning or the end |
 | `Space`, arrow keys, `Home` | The Lip Sync editor | Play or stop; step a frame; back to the start |
 | Arrow keys | The game sound list | Step through the sounds, playing each |
+| `Ctrl+Alt+Backspace` | The game in a tab, while you play | Gives the mouse and keyboard back to VS Code. `redcode.gameView.releaseKey` changes it |
 | `Ctrl+/` | A tweak file | Comment a line in or out |
 | `Ctrl+K` then `Ctrl+T` | Anywhere | VS Code's theme picker, for the REDnode HUD theme |
 

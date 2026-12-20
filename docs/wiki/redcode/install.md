@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: REDcode
 order: 1
 description: "Install REDcode from the VS Code Marketplace or Open VSX, let it find the game and fetch REDbridge, add the REDnode HUD theme, and keep everything updated."
-reviewed: 2026-12-17
+reviewed: 2026-12-20
 ---
 
 # Install and set up <span class="y">REDcode</span>
@@ -32,7 +32,8 @@ There are two things to do: install the extension, and answer two questions the 
 | REDbridge 0.24.0 or later | The helper program that reads the game's files. REDcode downloads the newest for you on first start, and offers the update when it needs a newer one |
 | Optional: [EDGEdeck](../edgedeck/) | So Install puts your mod in the game through EDGEdeck, with its undo. Recommended if you use any other mods |
 | Optional: [Blender](https://www.blender.org/) | Only for **Edit in Blender**. REDcode finds it in Program Files or a Steam library |
-| Optional: Node.js 20 or later | Only for `redcode-mcp`, the server for AI assistants. See [Assistants and MCP](assistants.html) |
+| Optional: Node.js 20 or later | Only for `redcode-mcp` from npm, the server for AI assistants. REDcode's own **Connect an Assistant** needs none. See [Assistants and MCP](assistants.html) |
+| Optional: [EDGEanim for VS Code](edgeanim-vscode.html) | An icon of its own for animations, over REDcode's animation view. It needs REDcode 0.10.20 or later |
 
 REDcode is developed and tested on a game with Phantom Liberty. TweakDB has not been checked on a game without it.
 
@@ -90,6 +91,8 @@ If your PC has no .NET 10 runtime, REDbridge can't start. REDcode says so and of
 | The **Game Assets** view in the REDcode sidebar | The game's files as folders: `base`, `ep1` and so on |
 | The **Project** view | **New Project** and **Open Folder** buttons, until you open a project |
 
+The sidebar's views, from the top: **Project**, **Library** (the [EDGE Library](other-tools.html#the-library-view)), **Game Assets**, **TweakDB**, **LocKeys**, **Keys** (folded until you click it) and **Properties**. The Library sits above Game Assets since REDcode 0.10.20. Drag a view's title to put it elsewhere: an order you chose yourself stays.
+
 If Game Assets stays empty, see [Troubleshooting](troubleshooting.html#setting-up).
 
 {% include shot.html caption="REDcode ready" src="/assets/shots/redcode/install-ready.png" alt="The REDcode side bar with the sample project my_first_mod, Game Assets showing base, dlc, engine and ep1 with their file counts, and the status bar reading my_first_mod, 592,071 files, REDbridge 0.12.1." shows="The REDcode status bar item with a project name, the REDbridge version and the indexed file count, and the Game Assets view showing the top folders of the game's archives." %}
@@ -111,7 +114,7 @@ A theme can't set fonts. To match the EDGE docs, install [JetBrains Mono](https:
 
 **REDcode** updates itself from the Marketplace or Open VSX, like any extension. The [changelog](https://github.com/Edgemodders/REDcode/blob/main/extensions/redcode/CHANGELOG.md) says what changed.
 
-**REDbridge** updates separately. Once per session REDcode asks GitHub whether a newer REDbridge exists and offers **Update REDbridge**. You can also run **REDcode: Update REDbridge** yourself. It stops the bridge, downloads the new one, and starts it again. If a REDcode update needs a newer bridge than you have, the status bar says so and offers the update.
+**REDbridge** updates separately. Once per session REDcode asks GitHub whether a newer REDbridge exists and offers **Update REDbridge**. You can also run **REDcode: Update REDbridge** yourself. It stops the bridge, downloads the new one, and starts it again. If that version is already installed and in use, by another VS Code window or an assistant, it says to close that first, and the installed REDbridge stays whole; so it does when a download fails. If a REDcode update needs a newer bridge than you have, the status bar says so and offers the update.
 
 ## Uninstalling
 

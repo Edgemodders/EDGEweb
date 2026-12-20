@@ -2,8 +2,8 @@
 title: Working with other tools
 section: REDcode
 order: 12
-description: "How REDcode works with EDGEdeck, EDGEmat, EDGEwave, EDGEbuilder, the EDGE Library, REDnode, EDGEdirector and EDGEfab, the EDGE tools that use your AI keys, Uthana, WolvenKit, Blender and the redscript extension, and the API it offers other VS Code extensions."
-reviewed: 2026-12-17
+description: "How REDcode works with EDGEanim, EDGEdeck, EDGEmat, EDGEwave, EDGEbuilder, the EDGE Library, REDnode, EDGEdirector and EDGEfab, the EDGE tools that use your AI keys, Uthana, WolvenKit, Blender and the redscript extension, and the API it offers other VS Code extensions."
+reviewed: 2026-12-20
 ---
 
 # Working with other <span class="y">tools</span>
@@ -12,7 +12,25 @@ REDcode does one job, making mods from game files, and leaves the rest to tools 
 
 | EDGE toolkits | Other tools |
 |---|---|
-| [EDGEdeck](#edgedeck), [EDGEmat](#edgemat), [EDGEwave](#edgewave), [EDGEbuilder](#edgebuilder), [the EDGE Library](#the-edge-library), [REDnode](#rednode), [EDGEhack and EDGEquest](#edgehack-and-edgequest), [EDGEdirector and EDGEfab](#edgedirector-and-edgefab), [your AI keys](#your-ai-keys-for-every-edge-tool) | [WolvenKit](#wolvenkit), [Blender](#blender), [Uthana](#uthana), [redscript](#redscript), [REDcode's API](#for-extension-authors-redcodes-api) |
+| [EDGEanim](#edgeanim), [EDGEdeck](#edgedeck), [EDGEmat](#edgemat), [EDGEwave](#edgewave), [EDGEbuilder](#edgebuilder), [the EDGE Library](#the-edge-library), [REDnode](#rednode), [EDGEhack and EDGEquest](#edgehack-and-edgequest), [EDGEdirector and EDGEfab](#edgedirector-and-edgefab), [your AI keys](#your-ai-keys-for-every-edge-tool) | [WolvenKit](#wolvenkit), [Blender](#blender), [Uthana](#uthana), [redscript](#redscript), [REDcode's API](#for-extension-authors-redcodes-api) |
+
+## EDGEanim
+
+EDGEanim is the name for REDcode's animation work. It has two parts, and both use REDcode:
+
+| Part | What it is | Where |
+|---|---|---|
+| [EDGEanim in VS Code](edgeanim-vscode.html) | A small extension, new on 20 December 2026 (0.1.0), that gives animations an icon of their own: **Create**, **Desk**, **Project**, **Library** and **Animations** views. It opens REDcode's own [animation view](animations.html), so every button there works the same | The VS Code Marketplace and Open VSX, as **EDGEanim for Cyberpunk 2077**. It needs REDcode 0.10.20 or later and installs it with itself |
+| [EDGEanim in the game](edgeanim.html) | A REDnode app: make a clip from words in the game and watch a character or V play it | Its own GitHub release |
+
+How EDGEanim in VS Code sits on REDcode:
+
+- It adds views and a Desk, not an editor of its own. A click on an animation in any of its views opens REDcode's animation view.
+- Its **Desk** is a folder outside any mod, `%LOCALAPPDATA%\EDGEanim\desk`. Since 0.10.20 REDcode's animation editor edits a made clip in any project folder, not only the open project's, which is what lets the Desk work.
+- **Edit a Copy** on one of the game's animations, in REDcode's animation view, puts the copy on EDGEanim's Desk when EDGEanim is installed, and in your project when it isn't.
+- Its **Project** and **Library** views list the same clips REDcode makes, with the same record beside each, so [EDGEdirector and EDGEfab](#edgedirector-and-edgefab) read them too.
+
+You don't need EDGEanim to make animations: everything is in REDcode's animation view. EDGEanim gives them a place of their own, and a figure to start from.
 
 ## EDGEdeck
 
@@ -40,7 +58,7 @@ Today REDcode and EDGEdeck each download their own copy of REDbridge. Sharing on
 - REDcode's [search for clothing by name](game-assets.html#search) uses the same list of item names as EDGEmat, so whichever tool loads it first spares the other the wait.
 - The 3D views' [light](viewers.html#the-light), with reflections and Fixed light, was made for judging EDGEmat's materials: metals and gloss look like metals and gloss.
 - In a [streaming sector](sectors.html#picking-a-thing-and-its-materials), **Materials** draws the thing you pick as EDGEmat renders it, and **Open in EDGEmat** opens its mesh at the appearance that thing uses. Without EDGEmat, REDcode draws the materials itself with EDGEmat's renderer. Once the mesh is on EDGEmat's Desk, the picked thing is drawn with your [Desk edits](sectors.html#picking-a-thing-and-its-materials) as you make them.
-- See-through materials are drawn as glass, and glowing parts glow, lit or not, in the mesh view and the sector view, once EDGEmat sends them.
+- See-through materials are drawn as glass, and glowing parts glow, lit or not, in the mesh view and the sector view. EDGEmat sends them from version 0.4.0, out now.
 - EDGEmat's **View in 3D** on a look's row opens REDcode's 3D view on that look, or switches a mesh's open tab to it.
 
 ## EDGEwave
@@ -69,7 +87,7 @@ The [EDGE Library](../library.html) is one folder of your own where the EDGE too
 
 ### The Library view
 
-The **Library** view in REDcode's sidebar shows the Library: your folders, the items in them by name, and loose model files. It refreshes as soon as Add to Library writes.
+The **Library** view in REDcode's sidebar, right under Project and above Game Assets, shows the Library: your folders, the items in them by name, and loose model files. It refreshes as soon as Add to Library writes. (It sat below LocKeys before REDcode 0.10.20; if you moved REDcode's views yourself, your order stays.)
 
 | Action | Does |
 |---|---|
@@ -137,4 +155,4 @@ REDcode doesn't handle [redscript](../glossary.html#game-and-modding-terms), the
 
 ## For extension authors: REDcode's API
 
-REDcode hands other VS Code extensions an API, so they can use its REDbridge, its project, its editors, its import and its pack without copying its code. EDGEwave, EDGEmat, EDGEquest and EDGEhack use it. Among its calls: select a file in the Project view (`revealInProject`), open a model in a titled 3D tab and close it again (`openModel`, `closeModel`, made for EDGEfab's props), open a mesh on a given look (`openMesh` with `appearance`, made for EDGEmat's View in 3D), open an animation on a character's meshes or with its synced set (`openAnimation`), open a streaming sector with one entry or a list of entries selected (`openSector`), read the shared AI keys, with your permission (`keys`: `get`, `ask`, `status`, `onDidChange`), make an animation with Uthana on your key (`generateAnimation`), and open the Lip Sync editor on a character, at one of their lines (`openLipSync`, new in 0.10.17). See [Extension API](https://edgemodders.github.io/REDcode/api.html) on REDcode's docs site.
+REDcode hands other VS Code extensions an API, so they can use its REDbridge, its project, its editors, its import and its pack without copying its code. EDGEanim, EDGEwave, EDGEmat, EDGEquest and EDGEhack use it. Among its calls: select a file in the Project view (`revealInProject`), open a model in a titled 3D tab and close it again (`openModel`, `closeModel`, made for EDGEfab's props), open a mesh on a given look (`openMesh` with `appearance`, made for EDGEmat's View in 3D), open an animation on a character's meshes or with its synced set (`openAnimation`), open a streaming sector with one entry or a list of entries selected (`openSector`), read the shared AI keys, with your permission (`keys`: `get`, `ask`, `status`, `onDidChange`), make an animation with Uthana on your key (`generateAnimation`), open the Lip Sync editor on a character, at one of their lines (`openLipSync`), open the game in an editor tab as [Run Game in Tab](viewers.html#the-game-in-a-tab) does (`gameTab`, new in 0.10.20), and say whether the animation editor edits a made clip in any project folder (`editsAnyClip`, new in 0.10.20, which EDGEanim's Desk needs). See [Extension API](https://edgemodders.github.io/REDcode/api.html) on REDcode's docs site.

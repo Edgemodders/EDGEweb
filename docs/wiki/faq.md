@@ -3,7 +3,7 @@ title: FAQ
 section: Start here
 order: 3
 description: "Short answers about EDGE: where to start, what it costs, whether it is safe for your game and your saves, which game versions it works with, how to uninstall, and where to ask."
-reviewed: 2026-11-13
+reviewed: 2026-12-20
 ---
 
 # <span class="y">FAQ</span>
@@ -32,7 +32,7 @@ No. There are three ways to mod without code:
 |---|---|
 | Ask an assistant in the game | [REDagent](redagent/) writes the mod, shows you every change before it is made, and fixes what goes wrong |
 | Ask an assistant at your desk | [EDGEchat](edgechat/) lets Claude Code build the mod with you, step by step |
-| Use buttons and lists | [EDGEdeck](edgedeck/) manages mods, [EDGEmat](edgemat/) recolors clothes, [EDGEhack](edgehack/) changes quickhacks, [EDGEwave](edgewave/) edits sounds, [EDGEquest](edgequest/) writes quests, and [EDGEbuilder](edgebuilder/) places objects |
+| Use buttons and lists | [EDGEdeck](edgedeck/) manages mods, [EDGEmat](edgemat/) recolors clothes, [EDGEhack](edgehack/) changes quickhacks, [EDGEwave](edgewave/) edits sounds, [EDGEquest](edgequest/) writes quests, [EDGEanim](redcode/edgeanim-vscode.html) poses and moves people, and [EDGEbuilder](edgebuilder/) places objects |
 
 Knowing a little helps you ask better questions. It isn't needed to start.
 
@@ -66,6 +66,7 @@ Every EDGE tool is free and open source. Some features use a paid service on you
 | [EDGEmat](edgemat/)'s New Material from words | Your own Google Gemini or OpenAI key, a few cents a picture at the time of writing. Recoloring, and a material from a photo, need no key | [New Material](edgemat/new-material.html) |
 | [EDGEhack](edgehack/)'s icons drawn from words | Your own paid OpenAI key. Uploading your own pictures needs none | [The editor: icons](edgehack/editor.html#icons) |
 | [EDGEwave](edgewave/)'s voice tools | Your own ElevenLabs account and key. Editing and replacing sounds needs none | [Voice tools](edgewave/voices.html) |
+| Animations made from words, in [REDcode](redcode/animations.html#making-a-clip) and [EDGEanim](redcode/edgeanim-vscode.html) | Your own [Uthana](glossary.html#uthana) account and key, $0.10 a second for its main model at the time of writing, charged only when a clip finishes. Posing by hand, the game's animations and GLB files need none | [Uthana](redcode/other-tools.html#uthana) |
 | Mods from Nexus Mods | A free Nexus account is enough to download | [Nexus Mods in EDGEdeck](edgedeck/nexus.html) |
 
 A Claude plan and an API key are two different things. A Claude plan can't be used with REDagent: it needs an API key.
@@ -114,7 +115,7 @@ Take your mods out of the game first, then remove the tools. Each tool's page ha
 |---|---|
 | Mods you deployed with EDGEdeck | **Undo deploy**: [Uninstalling EDGEdeck](edgedeck/install.html#uninstalling) |
 | The EDGEkit app, or its extension pack | [The app](edgekit/install.html#uninstalling), [the pack](edgekit/install-pack.html#uninstalling) |
-| REDcode, EDGEdeck | [REDcode](redcode/install.html#uninstalling), [EDGEdeck](edgedeck/install.html#uninstalling) |
+| REDcode, EDGEanim, EDGEdeck | [REDcode](redcode/install.html#uninstalling), [EDGEanim](redcode/edgeanim-vscode.html#good-to-know) (uninstall it in the Extensions view; its Desk folder stays), [EDGEdeck](edgedeck/install.html#uninstalling) |
 | EDGEmat, EDGEwave | [EDGEmat](edgemat/install.html#updating-and-removing), [EDGEwave](edgewave/install.html#updating-and-removing) |
 | EDGEquest, EDGEhack | [EDGEquest](edgequest/install.html#updating-and-uninstalling), [EDGEhack](edgehack/install.html#uninstalling) |
 | REDnode, REDagent, EDGEbuilder | [REDnode](rednode/install.html#removing-rednode), [REDagent](redagent/install.html#removing), [EDGEbuilder](edgebuilder/install.html#uninstalling) |
@@ -134,7 +135,7 @@ Game version 2.5, the current one, on Windows. The game's main menu shows your v
 | EDGEbuilder, EDGEhack, EDGEquest | Yes. They are for 2.5 only | Not supported |
 | EDGEchat | Yes | See [EDGEchat on 2.31](edgechat/troubleshooting.html#game-231) |
 | REDbridge | Yes | See [REDbridge on 2.31](redbridge/install.html#game-231) |
-| REDcode | Yes. Its tests ran on 2.5 with Phantom Liberty | |
+| REDcode, EDGEanim | Yes. REDcode's tests ran on 2.5 with Phantom Liberty | |
 | EDGEdeck | It places files and isn't tied to one game version. Its recorded tests ran on 2.31; a test on 2.5 is not recorded yet | Yes |
 | EDGEmat, EDGEwave | They read your own game's files. See each one's Status | |
 
@@ -156,7 +157,7 @@ EDGE is built to work alongside them, not replace them.
 | RED4ext | REDnode is a RED4ext plugin |
 | Cyber Engine Tweaks | REDnode's overlay was tested in the game side by side with CET |
 | redscript, ArchiveXL, TweakXL, REDmod | EDGEdeck recognises and deploys them. REDcode has TweakXL language support. REDnode writes TweakDB changes through TweakXL |
-| Codeware | EDGEbuilder, REDnode mods that place objects or work with the game's own UI, and the UI Tools pack need it |
+| Codeware | EDGEbuilder, REDnode mods that place objects or work with the game's own UI, the UI Tools pack, and the pairs REDcode's **Make for Game** writes need it |
 | RED Hot Tools | You don't need it. It has no build for game 2.5; REDnode swaps changed archives into the running game with its own [REDswap](rednode/redswap.html) |
 | Vortex | See [above](#can-i-keep-vortex-and-my-nexus-mods) |
 
@@ -166,7 +167,7 @@ EDGE is built to work alongside them, not replace them.
 |---|---|
 | REDagent, and Claude Code with EDGEchat | Yes, to talk to Claude |
 | Downloads: the tools, REDbridge, the frameworks, mods from Nexus Mods, updates | Once each, or when you ask |
-| EDGEmat's materials from words, EDGEhack's drawn icons, EDGEwave's voice tools | Only when you press the button, and only to the service you chose |
+| EDGEmat's materials from words, EDGEhack's drawn icons, EDGEwave's voice tools, animations from words in REDcode and EDGEanim | Only when you press the button, and only to the service you chose |
 | Everything else | No. It runs on your PC |
 
 ## The community

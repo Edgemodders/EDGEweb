@@ -3,12 +3,12 @@ title: Game Assets
 section: REDcode
 order: 4
 description: "Browse the game's archives in REDcode's Game Assets view, filter and search them, open any file read-only, add files to your project, and find the game's texts in the LocKeys view."
-reviewed: 2026-11-22
+reviewed: 2026-12-20
 ---
 
 # Game <span class="y">Assets</span>
 
-The game keeps its files in **archives**: `.archive` files, each a package of thousands of game files. The **Game Assets** view shows what's inside them as one folder tree, as if they were unpacked: `base\characters`, `base\gameplay`, `ep1\...` (Phantom Liberty) and so on. Nothing is unpacked on disk: REDbridge reads the archives as you go.
+The game keeps its files in **archives**: `.archive` files, each a package of thousands of game files. The **Game Assets** view, in REDcode's sidebar under Project and Library, shows what's inside them as one folder tree, as if they were unpacked: `base\characters`, `base\gameplay`, `ep1\...` (Phantom Liberty) and so on. Nothing is unpacked on disk: REDbridge reads the archives as you go.
 
 | On this page | |
 |---|---|
@@ -37,7 +37,9 @@ Folders open when you expand them and show how many files they hold. Click a fil
 | The sound effect index (`sfx_container.opusinfo`) | The [game sound list](viewers.html#the-games-sound-effects) |
 | Any other game file | The [CR2W editor](editing.html) |
 
-Files opened from Game Assets are **read-only**, and a banner says so. The game's own files are never changed. To change a file, add it to your project first: **Add to Project** in the editor's header does it from the file you are looking at.
+Files opened from Game Assets are **read-only**, and a banner says so. The game's own files are never changed. To change a file, add it to your project first: **Add to Project** in the editor's header does it from the file you are looking at. For an animation, **Edit a Copy** in the animation view makes a copy of your own to change, on [EDGEanim](edgeanim-vscode.html)'s Desk when you have it, else in your project.
+
+A file that takes a moment to open says what it is waiting on, with a spinner.
 
 ## Add to Project
 
