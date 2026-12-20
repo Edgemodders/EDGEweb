@@ -9885,11 +9885,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 21,
+   "ownerSeq": 22,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.26",
+   "version": "0.0.27",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9939,12 +9939,20 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The MCP server has not passed its hand test. Whether the game plays replaced effects is not seen yet"
+     "Create, From Words and the two new MCP tools have not passed their hand tests. Whether the game plays replaced effects is not seen yet"
     ],
     "state": "no release planned",
     "gates": []
    },
    "handTests": [
+    {
+     "name": "Assistants (MCP): fx_create and fx_picture with Claude Code (EDGEfx 0.0.27)",
+     "steps": 3,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX22",
+     "note": "Built 2026-12-19 at the owner's word. By script: every tool over stdio with the real REDbridge and game files, 30 of 30, with a stand-in for the image service. One step costs about $0.11 on the owner's own key"
+    },
     {
      "name": "Create a new effect from a description or a template, and From Words for an emitter's picture (EDGEfx 0.0.26)",
      "steps": 7,
@@ -10044,10 +10052,10 @@ window.EDGE_STATUS = {
     {
      "name": "Assistants (MCP): EDGEfx's nine tools with Claude Code (EDGEfx 0.0.14)",
      "steps": 6,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX10",
-     "note": "Built 2026-12-18 at the owner's word, for a mod team's agents. By script: every tool over stdio with the real REDbridge and game files, 17 of 17. Not tried with Claude Code itself"
+     "note": "All worked, the owner, 2026-12-19. Built 2026-12-18 at the owner's word, for a mod team's agents. By script: every tool over stdio with the real REDbridge and game files, 17 of 17."
     },
     {
      "name": "Check the packed copy (EDGEfx 0.0.14)",
@@ -10115,7 +10123,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "The owner's run of Create and From Words (FX21)",
-    "The owner's run of the MCP server with Claude Code (FX10)",
+    "The owner's run of the two new MCP tools with Claude Code (FX22)",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
@@ -10175,7 +10183,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX10",
      "what": "Connect Claude Code to EDGEfx's MCP server (Connect an Assistant) and ask it to find, describe, clone and play an effect: 6 steps, on the Current Tests page",
-     "since": "2026-12-18"
+     "since": "2026-12-18",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX11",
@@ -10239,6 +10248,11 @@ window.EDGE_STATUS = {
     {
      "ref": "FX21",
      "what": "EDGEfx 0.0.26: make an effect from a description, start two without one, and have a fire's picture drawn from words, then see them in the game (7 steps, on the Current Tests page; about $0.22 at OpenAI)",
+     "since": "2026-12-19"
+    },
+    {
+     "ref": "FX22",
+     "what": "EDGEfx 0.0.27: ask Claude Code to create a new effect with a picture drawn from words, and play it (3 steps, on the Current Tests page; about $0.11 at OpenAI)",
      "since": "2026-12-19"
     }
    ],
