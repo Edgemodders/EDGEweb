@@ -4,7 +4,7 @@ nav_title: View in 3D
 section: EDGEmat
 order: 6
 description: "See a garment or a prop on its mesh as the game draws it, approximately: EDGEmat's View in 3D opens REDcode's 3D viewer and gives it each material's colors, shine, bumps, glass, glow, car paint, decals, hair, skin and eyes, and follows your edits as you make them."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # View in <span class="y">3D</span>
@@ -69,7 +69,7 @@ Some looks are not measured against the game yet: how see-through each glass is,
 
 ## Live while you edit
 
-Keep the 3D view open beside the [setup editor](setup-editor.html). While a setup is open, the 3D view shows it as edited, before you save, and follows each change, undo (`Ctrl+Z`) and redo (`Ctrl+Y`). Close the editor without saving and the 3D view goes back to the saved setup.
+Keep the 3D view open beside the [setup editor](setup-editor.html). While a setup is open, the 3D view shows it as edited, before you save, and follows each change, undo (`Ctrl+Z`) and redo (`Ctrl+Y`). Close the editor without saving and the 3D view goes back to the saved setup. When a mesh's looks share one setup and it is open in two tabs, the view follows the tab you edited last (since EDGEmat 0.5.0).
 
 EDGEmat draws a layered material live: REDcode's viewer works out each pixel itself, so fine grain stays sharp up close. A change to a layer's **Tiling**, **Offset**, **Opacity**, color, or its **Roughness**, **Metal** or **Bumps** preset shows the moment you make it. A new surface or microblend takes about a second, while EDGEmat makes its pictures.
 

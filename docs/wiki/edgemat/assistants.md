@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEmat
 order: 13
 description: "Let an AI assistant such as Claude use EDGEmat for you: what to ask, the easy way to connect it with EDGEchat, connecting Claude Code yourself, the key for new materials, and every tool."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # EDGEmat and <span class="y">assistants</span>
@@ -36,6 +36,7 @@ It works because EDGEmat comes with an **MCP server**: a small program that offe
 | "Make the Sturdy-stitched punk jeans dark green on both bodies, and save it into my project `C:\Mods\my_materials`." | The files it saved: a new setup and a mesh for each body. Then pack and install |
 | "Make a dark green snakeskin material and put it on the Light Azure composite-lined slim-fits, both bodies, in my project `C:\Mods\my_materials`." | A new material in your project, on both meshes. Needs an image service key |
 | "What parts does the vending machine in my project have? Put red car paint on its front and glass on its window." | Each part and what it wears, then the parts changed in your project. Pack it to see them |
+| "Give the vending machine's frame a weathered beige steel look: light rust, some dirt." | A whole layered material, planned from your words out of the game's surfaces, on the part or as a new look |
 | "Put the Street tactical-fiber high-tops on EDGEmat's Desk and give their red material blue car paint." | The sneakers on the Desk, changed in the Desk line's own copy. Then "add that Desk line to my project" puts the changed mesh in |
 
 The assistant answers from the same data you see in EDGEmat, and names the files behind it, so you can open them yourself. Some asks match many items ("samurai" fits 19): the assistant then picks one from the list, or asks you.
@@ -59,7 +60,7 @@ All the EDGE servers, side by side: [Connect Claude Code](../connect-claude-code
 
 The server comes with the EDGEmat extension. You need Claude Code installed.
 
-1. In VS Code, open EDGEmat's **Game Materials** view, press **`...`** at its top right and choose **Connect an Assistant (MCP)...**. Or run it from the command palette (`Ctrl+Shift+P`).
+1. In VS Code, press **`...`** at the top right of EDGEmat's **Desk** view and choose **Connect an Assistant (MCP)...**. It is in the **Game Materials** view's menu too, the only place before EDGEmat 0.5.0. Or run it from the command palette (`Ctrl+Shift+P`).
 2. Choose **Connect Claude Code**. With REDcode 0.10.16 or later it asks nothing about keys: the server reads them from REDcode's Keys view itself. With an older REDcode, if you have set an image service key in EDGEmat, it asks "Give the assistant your image service key too?" Say yes to let Claude make materials from words. See [A key for new materials](#a-key-for-new-materials) first.
 3. Start a **new** Claude Code session. A session that was already open doesn't see the new tools.
 
@@ -109,19 +110,20 @@ You never have to name a tool: ask in plain words and the assistant picks. The n
 | `mat_templates` | Searches the surfaces by plain words | [Game Materials](game-materials.html)' filter |
 | `mat_microblends` | Searches the microblends (detail patterns) by plain words | Game Materials' Microblends group |
 | `mat_library` | Says whether Game Materials is built and current, and builds it | Rebuild Game Materials |
-| `mat_edit` | Changes a setup's layers in words ("dark red", "glossy", "leather standard clean") and saves it into a project, as a new setup with its meshes. It picks the surface's closest color and says how close. It can also show the result without saving | [Changing a layer](setup-editor.html#changing-a-layer) and [Save to Project](setup-editor.html#save-to-project) |
+| `mat_edit` | Changes a setup's layers in words ("dark red", "glossy", "leather standard clean") and saves it into a project, as a new setup with its meshes. It picks the surface's closest color and says how close. `newColor` adds the exact color instead, to a copy of the surface. It can also show the result without saving | [Changing a layer](setup-editor.html#changing-a-layer) and [Save to Project](setup-editor.html#save-to-project) |
 | `mat_generate` | Makes a material from words through Gemini or OpenAI with your key, and puts it on a garment's materials. It can make just the picture first, for you to look at | [New Material](new-material.html) |
 | `mat_from_image` | Makes a material from an image file, with no service or key, and puts it on a garment's materials | New Material › From an image file |
-| `mat_apply` | Puts a material that is already in your project on a garment's materials. This is how a material made earlier gets onto a garment. On a part of a prop in your project, it can also put a game surface in a color (`surface`, with `color` and `tile`), a game material (`mi`), or the model's own texture back (`model: true`). Given a Desk line's id (`desk_id`) in place of a project, it changes a game mesh on the Desk, and `game: true` puts the game's material back. Those need the server connected from EDGEmat, below | A garment: no button yet. A prop's part: [Use a Game Surface..., Use a Game Material... and Back to the Model's Texture](desk.html#a-props-parts); a game mesh's part: [Back to the Game's Material](desk.html#a-game-meshs-parts) |
+| `mat_apply` | Puts a material that is already in your project on a garment's materials. This is how a material made earlier gets onto a garment. On a part of a prop in your project, it can also put a game surface in a color (`surface`, with `color` and `tile`, and `newColor` for a color the surface lacks), a game material (`mi`), or the model's own texture back (`model: true`). Given a Desk line's id (`desk_id`) in place of a project, it changes a game mesh on the Desk, and `game: true` puts the game's material back. Those need the server connected from EDGEmat, below | A garment: no button yet. A prop's part: [Use a Game Surface..., Use a Game Material... and Back to the Model's Texture](desk.html#a-props-parts); a game mesh's part: [Back to the Game's Material](desk.html#a-game-meshs-parts) |
 
 ### Newer tools
 
-These tools came with the last few releases. They are in the server you connect from EDGEmat, and in the npm package. EDGEchat 0.2.1 runs edgemat-mcp 0.3.4, so it has them all except the two new in EDGEmat 0.4.0 (`mat_layer_part` and `mat_mesh_decal`) and the Desk's `desk_id`. The copy of the server inside REDnode is an earlier version and doesn't have them yet.
+These tools came with the last few releases. They are in the server you connect from EDGEmat, and in the npm package. EDGEchat 0.2.1 runs edgemat-mcp 0.3.4, so it has them all except those new in EDGEmat 0.4.0 and 0.5.0 (`mat_layer_part`, `mat_mesh_decal` and `mat_compose`), the Desk's `desk_id` and `newColor`. The copy of the server inside REDnode is an earlier version and doesn't have them yet.
 
 | Tool | Does | Needs | Tested |
 |---|---|---|---|
 | `mat_desk` | Lists the [Desk](desk.html), puts a mesh or setup on it, names, takes off and clears lines, and adds lines to a project. `mat_edit` can also save an edit on a Desk line. Its list shows the parts changed on each line | Nothing extra | Yes, with Claude Code |
 | `mat_parts` | Lists a prop's parts in your project and what each wears: the model's own texture, a game surface and its color, layers through a mask, a game material, or one made in the project, with the looks that use each. With `desk_id`, a game mesh on the Desk. Change one with `mat_apply` | Nothing extra | Outside VS Code with a test script. The same code passed in the game through the Desk's buttons, on a project's prop and on a game mesh |
+| `mat_compose` | New in 0.5.0. Makes a whole layered material for a part from a recipe: a base surface and color, then layers of rust, dirt, dust or worn paint, each with how much it covers and the microblend that places it. No mask is needed. On the part itself (`onPart`) or as a new look: [Compose a material](desk.html#compose-a-material). The assistant plans the recipe from your words or a picture | Nothing extra | Outside VS Code with a test script. The same code passed in the game on an air conditioner, with the dirt lighter there than in the 3D view |
 | `mat_layer_part` | New in 0.4.0. Gives a prop's part several game surfaces in layers, each cut by a mask, such as rust and dirt over paint, as a new look of the mesh: [Layers on a prop's part](desk.html#layers-on-a-props-part). `keep` keeps the layers a part has already, under the new ones | A mask set in the project, such as one EDGEfab's weathering (in its next release) makes | Outside the game, and its look in REDcode's 3D view. Its look in the game is tested on EDGEfab's side |
 | `mat_mesh_decal` | New in 0.4.0. Writes a decal material into your project for a decal patch on a mesh: from one of the game's decals (graffiti, signs, stains, letters), or from your own PNG with see-through. Made for EDGEfab's decals | Nothing extra | Outside the game. Its look in the game is tested on EDGEfab's side |
 | `mat_materials` | Finds the game's materials that suit any shape, for a prop's part: glass, glows, tiling metals, woods and more, by words such as "glass" or "glow blue". Decals and materials painted for one mesh are left out. The first search reads them from your game once | Nothing extra | As `mat_parts` |

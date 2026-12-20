@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEmat
 order: 15
 description: "What to do when EDGEmat can't find the game or REDbridge, Find finds nothing, the color map looks scrambled, a save finds no mesh, a change doesn't show in the game, an image service refuses, the 3D view is flat, or Claude doesn't see the tools."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Troubleshooting <span class="y">EDGEmat</span>
@@ -50,7 +50,7 @@ Open it with **Show Log** in Game Materials' **`...`** menu, or **View**, **Outp
 | The first search or the first "worn by" list is slow | Normal, once per game version. The first search reads the game's clothing list (a few seconds). The first list of items that wear a look reads every clothing item (about ten seconds) |
 | The setup editor's color map looks scrambled | The setup is drawn with the wrong mask set, the images that say where each layer goes. A setup doesn't name its masks, so when you open one directly EDGEmat guesses by name. Press **Change** on the "Mask set" line under the map and pick another. Or open the setup through [Find](find.html), which uses the mask set the garment's mesh names |
 | A layer says "shows white" | The layer names a color its surface doesn't offer, and the game draws such a color white. It is in the file itself, often from hand editing. Click the layer, pick one of its surface's colors, and [save](setup-editor.html#save-to-project) |
-| The color I want isn't in the grid | Each surface has a fixed list of colors. Type the color in the filter box: when the surface has none of that name, it shows its closest colors first. Pick one, or change the layer's surface to one with a better color. Many world surfaces, such as asphalt and concrete, have greys only. See [Colors come from a list](index.html#colors-come-from-a-list) |
+| The color I want isn't in the grid | Each surface has a fixed list of colors. Type the color in the filter box: when the surface has none of that name, it shows its closest colors first. Pick one, change the layer's surface to one with a better color, or add your own with [**New Color...**](setup-editor.html#a-color-the-surface-doesnt-have). Many world surfaces, such as asphalt and concrete, have greys only. See [Colors come from a list](index.html#colors-come-from-a-list) |
 | `Ctrl+Z` does nothing in the setup editor | Click an empty part of the page first. While the cursor is in a box, the keys undo typing in that box |
 | A look on the Desk says **no item** | Only NPCs wear that look, so V can't. Edit another look of the mesh, one marked **worn by ...** |
 | **Use a Game Surface...** says "this works on a material of a mesh on the Desk or in a project" | You used it in Find, which shows the game's files and has no copy to change. Put the mesh on the Desk first (Find's **+**, or **Open in EDGEmat** in REDcode's Game Assets or Project view), then right-click one of its materials there. See [A prop's parts](desk.html#a-props-parts) |
@@ -107,6 +107,7 @@ Open it with **Show Log** in Game Materials' **`...`** menu, or **View**, **Outp
 | Dark hair looks lighter and glossier than in the game | Known. REDcode doesn't draw hair's own shading yet ([REDcode #56](https://github.com/Edgemodders/REDcode/issues/56)), so hair also changes with REDcode's **Light** setting. Its color is right |
 | Skin looks a little waxy | Known. The game's soft light through skin is not drawn |
 | A strong glow looks no brighter than a weaker one | Normal: the 3D view has no bloom |
+| My edit doesn't show in 3D, and the setup is open in two tabs | Fixed in EDGEmat 0.5.0, where the 3D view follows the tab you edited last. On an older one, close the other tab |
 | Neon signs glow white, or a parked car glows white in REDcode's sector view | Fixed in EDGEmat 0.4.0. Update EDGEmat |
 | My Desk edit doesn't show in 3D | Open the 3D view from the eye on that Desk line or one of its looks. A view opened from Find shows the game's own mesh. See [Live while you edit](view-in-3d.html#live-while-you-edit) |
 | Colors look lighter or darker than in the game | The preview is approximate, and its light is REDcode's own. Try REDcode's **Light** setting, and Room or Outdoors. Trust the game over the preview: [Colors on screen and in the game](surfaces.html#colors-on-screen-and-in-the-game) |
@@ -119,7 +120,7 @@ Open it with **Show Log** in Game Materials' **`...`** menu, or **View**, **Outp
 | Claude doesn't see EDGEmat's tools | Start a **new** Claude Code session after connecting. Run `claude mcp list` in a terminal: `edgemat` should show as connected. If it isn't listed, run **Connect an Assistant (MCP)...** › **Connect Claude Code** again |
 | Every EDGEmat tool is listed twice | Both EDGEchat and Connect Claude Code added a server. Keep one: [The easy way: EDGEchat](assistants.html#the-easy-way-edgechat) |
 | Claude has no `mat_desk` or `mat_restyle` | Its server is the earlier one that comes with REDnode. The [newer tools](assistants.html#newer-tools) need the server connected from EDGEmat |
-| Claude has no `mat_layer_part` or `mat_mesh_decal`, or `mat_apply` takes no `desk_id` | They came with EDGEmat 0.4.0. EDGEchat 0.2.1 runs an earlier server. Connect the server from EDGEmat 0.4.0 instead: [Assistants](assistants.html#newer-tools) |
+| Claude has no `mat_layer_part`, `mat_mesh_decal` or `mat_compose`, or `mat_apply` takes no `desk_id` or `newColor` | They came with EDGEmat 0.4.0 and 0.5.0. EDGEchat 0.2.1 runs an earlier server. Connect the server from EDGEmat instead: [Assistants](assistants.html#newer-tools) |
 | Claude says it has no key for making materials | Hand the key over: [A key for new materials](assistants.html#a-key-for-new-materials) |
 | Claude says the library isn't built | Ask it: "Build the EDGEmat library." Or open EDGEmat in VS Code once, which builds the same list |
 

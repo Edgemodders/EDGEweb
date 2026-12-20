@@ -45,7 +45,7 @@ Use this for EDGEwave, or for any tool if you don't want the plugin. If you conn
 | REDnode | In the game, press **F10**, open the Settings drawer (the gear at the right of the **Theme** row) and switch **MCP server** on. In a terminal, run `claude mcp add --transport http --scope user rednode http://127.0.0.1:41820/mcp` once. Then sign in, as below |
 | REDcode | In a terminal, run `claude mcp add redcode -- npx -y @edgemodders/redcode-mcp` once. If that fails on Windows, the REDcode page has a longer command to use instead |
 | EDGEdeck | In the editor, press **Ctrl+Shift+P** and run **EDGEdeck: Connect an assistant (MCP)...**. Choose **Copy the Claude Code command** and paste it into a terminal once |
-| EDGEmat | In EDGEmat's **Game Materials** view, press **`...`** and choose **Connect an Assistant (MCP)...**, then **Connect Claude Code** |
+| EDGEmat | In EDGEmat's **Desk** view, press **`...`** and choose **Connect an Assistant (MCP)...**, then **Connect Claude Code** |
 | EDGEfab | Press **Ctrl+Shift+P** and run **EDGEfab: Connect an Assistant (MCP)...**, then choose **Connect Claude Code**. For pictures and models from words, its server reads your keys from REDcode's Keys, so none goes in its settings: [Keys for the server](edgefab/assistants.html#keys-for-the-server) |
 | EDGEquest | In a terminal, run `claude mcp add edgequest -- npx -y @edgemodders/edgequest-mcp` once |
 | EDGEhack | In EDGEhack's **Desk** view, press **`...`** and choose **Connect an Assistant (MCP)...**, then **Connect Claude Code** |

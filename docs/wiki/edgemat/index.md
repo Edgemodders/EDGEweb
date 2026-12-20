@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEmat
 order: 0
 description: "EDGEmat, the EDGE platform's material editor for Cyberpunk 2077: see what a garment is made of, in plain words and in 3D, recolor it, make new materials from your words, or ask an AI assistant to."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # EDGE<span class="y">mat</span>
@@ -41,22 +41,23 @@ Recoloring a garment means editing that file. Until now that took specialist too
 | **Find a garment's materials** from its in-game name, down to the exact files, for each body type | [Find](find.html) |
 | **Read the layers in plain words**: surface, color, shine, metal, bumps and how much of the garment each covers | [The setup editor](setup-editor.html) |
 | **See where each layer goes**, on a color map you can click | [The setup editor](setup-editor.html#the-color-map) |
-| **Recolor a layer**: its surface, color, finish and detail, with undo. Then save it into your mod project. It shows in the game without any helper mod installed | [The setup editor](setup-editor.html#changing-a-layer) |
+| **Recolor a layer**: its surface, color (one it offers, or a new one you name), finish and detail, with undo. Then save it into your mod project. It shows in the game without any helper mod installed | [The setup editor](setup-editor.html#changing-a-layer) |
 | **Keep work in progress on the Desk**, a scratch area: garments with your edits, in several versions, kept across restarts until you add them to a project | [The Desk](desk.html) |
 | **See what your project holds**: its meshes, setups, materials and mask sets, each a click from EDGEmat | [The Project view](desk.html#the-project-view) |
 | **See the garment in 3D**, close to the game's look: each layer's surface, color, shine and bumps, and glass, glow, car paint, decals, hair, skin and eyes, in REDcode's viewer, following your edits as you make them | [View in 3D](view-in-3d.html) |
 | **Find out which in-game item wears the garment you changed**, and get the command that puts it in V's inventory, so you can see your change | [Your mod in the game](in-the-game.html#2-put-the-item-on-v) |
 | **Make a new material** from words, through Google Gemini or OpenAI with your own key, or from a photo, and put it on part of a garment. Its bumps lie over the garment's own folds and wrinkles | [New Material](new-material.html) |
 | **Dress a mesh's parts** in the game's own materials: a surface such as car paint in one of its colors, glass, a glow, or back to the model's or the game's own. For props [EDGEfab](../edgefab/) makes, any mesh in your project, or a game mesh on the Desk. Layers through a mask on a part, such as rust over paint, and decal materials, were made for EDGEfab's weathering and decals, coming in EDGEfab's next release | [The Desk](desk.html#a-props-parts) |
+| **Compose a worn material** from plain choices: a base, then rust, dirt, dust or worn paint over it, each with how much it covers. No mask to paint | [The Desk](desk.html#compose-a-material) |
 | **Browse every surface and detail pattern** in your game, with every color as a named swatch | [Game Materials](game-materials.html), [Surface pages](surfaces.html) |
 | **Open a material file from anywhere**: the game, your project, a file on disk or another mod's archive, also with a right-click | [The setup editor](setup-editor.html#opening-a-setup) |
 | **Work through an AI assistant**: Claude can do each of these for you | [Assistants](assistants.html) |
 
 ## Colors come from a list
 
-A layer's color isn't a free choice. Each surface offers a fixed list of colors, from a handful to over a thousand. So "red" means the closest red that surface has. If none is close enough, you switch the layer to another surface with a better red.
+Each surface in the game offers a fixed list of colors, from a handful to over a thousand. So "red" usually means the closest red that surface has. If none is close enough, you have two ways on: switch the layer to another surface with a better red, or add your own with [**New Color...**](setup-editor.html#a-color-the-surface-doesnt-have).
 
-EDGEmat is built around that. The color picker shows only the colors the layer's surface has, a filter narrows them by words such as `dark red`, and each [surface page](surfaces.html#finding-the-right-color) sorts its colors by how close they are to one you name. Colors that no surface offers are planned for later.
+EDGEmat is built around that. The color picker shows only the colors the layer's surface has, a filter narrows them by words such as `dark red`, and each [surface page](surfaces.html#finding-the-right-color) sorts its colors by how close they are to one you name. A new color goes into a copy of the surface in your project, so the game's own surface stays as it is.
 
 ## Words you'll meet
 
@@ -103,17 +104,19 @@ EDGEmat builds its list of game materials from your own game the first time it r
 
 ## Status
 
-**A preview, released.** The latest is EDGEmat 0.4.0 (2026-12-18), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgemat), [Open VSX](https://open-vsx.org/extension/edgemodders/edgemat), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35422) and [GitHub](https://github.com/Edgemodders/EDGEmat/releases), with its MCP server on npm ([`@edgemodders/edgemat-mcp`](https://www.npmjs.com/package/@edgemodders/edgemat-mcp)) and its core for other tools ([`@edgemodders/edgemat-core`](https://www.npmjs.com/package/@edgemodders/edgemat-core)). Windows only. Its new 3D looks need REDcode 0.10.19 or later.
+**A preview, released.** The latest is EDGEmat 0.5.0 (2026-12-20), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgemat), [Open VSX](https://open-vsx.org/extension/edgemodders/edgemat), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35422) and [GitHub](https://github.com/Edgemodders/EDGEmat/releases), with its MCP server on npm ([`@edgemodders/edgemat-mcp`](https://www.npmjs.com/package/@edgemodders/edgemat-mcp)) and its core for other tools ([`@edgemodders/edgemat-core`](https://www.npmjs.com/package/@edgemodders/edgemat-core)). Windows only. Its 3D looks need REDcode 0.10.19 or later.
+
+**New in 0.5.0:** [New Color](setup-editor.html#a-color-the-surface-doesnt-have), a color a surface lacks. [Compose a Material](desk.html#compose-a-material), a whole worn material from a base and layers, with no mask to paint. View in 3D shows your edits when a setup is open in two tabs, every layer on every part of a mesh, and graffiti with smooth edges. New materials are written however long their folder's path is.
 
 **New in 0.4.0:** View in 3D looks far more like the game (shine, bumps, glass, glow, car paint, decals, hair, skin and eyes), and layered materials are drawn live as you edit them. Game surfaces and game materials on a game mesh's parts on the Desk. The Project view. Layers and decal materials on a prop's parts, for EDGEfab. A wiki button on each view and editor tab.
 
 | | |
 |---|---|
-| **Works, and seen in the game** | Recoloring a garment's layers and saving them into a project, from Find and from the Desk. The command that gives V the item. New materials from words or a photo, on a garment, with their bumps raised over its folds. Game surfaces and game materials on a prop's parts, and on a game mesh's parts on the Desk. Recolors and new materials made by asking Claude |
+| **Works, and seen in the game** | Recoloring a garment's layers and saving them into a project, from Find and from the Desk. The command that gives V the item. New materials from words or a photo, on a garment, with their bumps raised over its folds. Game surfaces and game materials on a prop's parts, and on a game mesh's parts on the Desk. A new color on a surface, and a composed material (its dirt lighter in the game than in the 3D view). Recolors and new materials made by asking Claude |
 | **Works, tested in VS Code** | Game Materials, surface pages, Find, the Project view, the color map and its zoom, opening setups from files and other mods. View in 3D's looks, each passed by eye, several beside the game: shine, bumps, glass, glow, car paint, decals, hair, skin and eyes, marked approximate |
-| **Newer tools for assistants** | `mat_parts`, `mat_materials`, `mat_layer_part`, `mat_mesh_decal`, `mat_restyle`, `mat_reshape` and `mat_from_model`. Some were tested less than the rest: see [Assistants](assistants.html#newer-tools) |
-| **Not there yet** | In the 3D preview: hair's own shading (dark hair looks lighter and glossier than in the game, [REDcode #56](https://github.com/Edgemodders/REDcode/issues/56)), the soft light through skin (skin looks a little waxy), a glow's halo, an eye's wetness, and the game's lighting. Colors no surface offers. Recoloring materials that are not layered. Items added by other mods, in Find |
-| **Coming next** | Built, and in testing for the next release: **New colors** (a color a surface lacks, added to a copy of the surface), **Compose a Material** (a whole layered material from plain choices, with wear placed by microblends) and the first steps toward Linux. More materials for brand-new clothes and objects, for [EDGEfab](../edgefab/), the asset maker. Wardrobe Designer, an in-game app that restyles what V wears, is built and was tested in the game, but is not released yet |
+| **Newer tools for assistants** | `mat_parts`, `mat_materials`, `mat_compose`, `mat_layer_part`, `mat_mesh_decal`, `mat_restyle`, `mat_reshape` and `mat_from_model`. Some were tested less than the rest: see [Assistants](assistants.html#newer-tools) |
+| **Not there yet** | In the 3D preview: hair's own shading (dark hair looks lighter and glossier than in the game, [REDcode #56](https://github.com/Edgemodders/REDcode/issues/56)), the soft light through skin (skin looks a little waxy), a glow's halo, an eye's wetness, and the game's lighting. Recoloring materials that are not layered. Items added by other mods, in Find |
+| **Coming next** | Built, and in testing for the next release: an editor for a mesh's looks (make a new look, change a part in one look only, hide a part). The first steps toward Linux are in the code, but there is no Linux release yet. More materials for brand-new clothes and objects, for [EDGEfab](../edgefab/), the asset maker. Wardrobe Designer, an in-game app that restyles what V wears, is built and was tested in the game, but is not released yet |
 
 Each version's changes are in EDGEmat's [changelog](https://edgemodders.github.io/EDGEmat/changelog.html), and the plan is in its [design](https://edgemodders.github.io/EDGEmat/design.html).
 

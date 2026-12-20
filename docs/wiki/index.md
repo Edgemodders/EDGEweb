@@ -33,7 +33,7 @@ More toolkits build on those five for particular jobs:
 |---|---|---|---|
 | Ask at your desk | [EDGEchat](edgechat/) | The EDGE plugin for Claude Code, Anthropic's AI assistant. One install connects Claude to the running game, the game's files, your mods and their materials, props, quickhacks and quests | 0.2.1 |
 | One install | [EDGEkit](edgekit/) | The EDGEmodders editor: an app for Windows with the EDGE editor tools built in. Or an extension pack that installs them in VS Code | App 1.143.3 and pack 0.8.0, both previews |
-| Materials | [EDGEmat](edgemat/) | A material editor. Recolor clothes layer by layer, or make a new material by describing it | 0.4.0, a preview |
+| Materials | [EDGEmat](edgemat/) | A material editor. Recolor clothes layer by layer, or make a new material by describing it | 0.5.0, a preview |
 | Props | [EDGEfab](edgefab/) | An asset maker. Turn a 3D model, or your own words, into a prop the game can use, and place it with EDGEbuilder | 0.2.1, a preview |
 | Scenes with people | [EDGEdirector](edgedirector/) | A director's tool. Lay out what the game's people do on a timeline, watch it in 3D, and play and adjust it in the running game | 0.0.38, not released yet; first steps run in the game |
 | Maps | [EDGEmap](edgemap/) | A map maker. Make a new city for the game's map screen from 3D models, markers, districts and gangs, and bake it into a mod | 0.2.0, the first release |

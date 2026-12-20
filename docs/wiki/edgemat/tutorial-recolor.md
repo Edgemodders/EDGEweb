@@ -4,7 +4,7 @@ nav_title: "Tutorial: recolor a jacket"
 section: EDGEmat
 order: 2
 description: "Step by step, by hand and with no paid key: find the Rocker's Heart bomber by its name, turn its biggest layer blue, save it into a mod project for both body types, and wear it in the game."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Tutorial: recolor a <span class="y">jacket</span>
@@ -96,7 +96,7 @@ Changed your mind? Click an empty part of the page, then press `Ctrl+Z` to undo 
 
 {% include shot.html caption="Editing a layer" src="/assets/shots/edgemat/setup-editor-edit-layer.png" alt="The setup editor on the Rocker's Heart bomber with layer 0, Silk Clean, selected: blue typed in the colour filter, a blue swatch outlined, the layer blue on the map, the line Edited, not saved yet, and a dot on the tab." shows="The setup editor on the Rocker's Heart bomber with its biggest layer selected: the color swatches filtered by 'blue', a blue swatch outlined, the layer blue on the map, and the unsaved dot on the tab." %}
 
-Only the colors this surface offers are in the grid. That is how the game works: see [Colors come from a list](index.html#colors-come-from-a-list).
+Only the colors this surface offers are in the grid. That is how the game works: see [Colors come from a list](index.html#colors-come-from-a-list). For any other color there is [**New Color...**](setup-editor.html#a-color-the-surface-doesnt-have); this tutorial doesn't need it.
 
 ## 5. Look at it in 3D
 

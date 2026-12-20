@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEmat
 order: 14
 description: "Every EDGEmat setting with its default and when to change it, every EDGEmat command and button, and the keyboard shortcuts."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # Settings and <span class="y">commands</span>
@@ -51,6 +51,7 @@ Open the command palette (`Ctrl+Shift+P`) and type `EDGEmat`. Most commands are 
 | View in 3D, Copy Game Path, New Material Here..., Copy REDnode Command | Rows under a line | As in [Find](#find), below, on the Desk's own copy |
 | Use a Game Surface... | A part of a mesh on the Desk (colors icon), or right-click | A game surface in one of its colors on that part, as a one-layer setup. On a project's mesh it changes the project; on a game mesh, the Desk line's copy ([A prop's parts](desk.html#a-props-parts)) |
 | Use a Game Material... | Right-click a part of a mesh on the Desk | A game material that suits any shape on that part, such as glass or a glow, or any `.mi` by its path |
+| Compose a Material... | Right-click a part of a mesh on the Desk | A worn material from a base surface and layers over it, on that part or as a new look ([Compose a material](desk.html#compose-a-material)) |
 | Back to the Model's Texture | Right-click a part of a prop EDGEfab made | The part wears its model's own texture again |
 | Back to the Game's Material | Right-click a part you changed on a game mesh on the Desk | The part wears the game's own material again ([A game mesh's parts](desk.html#a-game-meshs-parts)) |
 | (a click) | A part with no layers | A short menu of the commands above that fit it, since there is no setup to open |
@@ -76,7 +77,7 @@ Open the command palette (`Ctrl+Shift+P`) and type `EDGEmat`. Most commands are 
 | Rebuild Game Materials | Title bar (refresh), and the palette | Builds the list again from the game |
 | Set Game Folder | Title bar's **`...`** menu, and the palette | Picks the Cyberpunk 2077 install EDGEmat reads, from the ones it found or a folder you browse to |
 | Show Log | Title bar's **`...`** menu, and the palette | EDGEmat's log in the Output panel |
-| Connect an Assistant (MCP)... | Title bar's **`...`** menu, and the palette | Connects Claude Code to EDGEmat's MCP server, copies the command or a JSON entry for another client, or shows the server file (**Reveal in File Explorer**) ([Assistants](assistants.html#connect-claude-code)) |
+| Connect an Assistant (MCP)... | Title bar's **`...`** menu, here and on the Desk, and the palette | Connects Claude Code to EDGEmat's MCP server, copies the command or a JSON entry for another client, or shows the server file (**Reveal in File Explorer**) ([Assistants](assistants.html#connect-claude-code)) |
 | Open | Clicking a surface or microblend | Its [surface page](surfaces.html) |
 | Copy Game Path | A row (copy icon), or right-click | The file's game path to the clipboard |
 
@@ -115,7 +116,7 @@ Up to EDGEmat 0.3.1 the view was called Library, and three of these were **Searc
 | Command | Where | Does |
 |---|---|---|
 | Open the Wiki | The palette | EDGEmat's front page of this wiki, in an editor tab |
-| Open the Desk in the Wiki, and the same for Project, Game Materials and Find | The book button at the right of each view's title bar (shown while the pointer is over the view) | That view's page. Project opens EDGEmat's front page for now |
+| Open the Desk in the Wiki, and the same for Project, Game Materials and Find | The book button at the right of each view's title bar (shown while the pointer is over the view) | That view's page |
 | Open This Page in the Wiki | The book button on the title bar of the setup editor, a surface page and New Material | That page's part of the wiki |
 
 The wiki opens in VS Code's own browser tab, with back, forward and open-in-browser buttons.

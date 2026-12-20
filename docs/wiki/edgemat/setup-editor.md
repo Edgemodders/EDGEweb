@@ -4,7 +4,7 @@ nav_title: The setup editor
 section: EDGEmat
 order: 5
 description: "Open a garment's setup (.mlsetup) from the game, a project, a file or another mod, see each layer in plain words and where it goes, change its surface, color and finish, and save it into your mod project."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # The setup <span class="y">editor</span>
@@ -16,7 +16,7 @@ Each layer has:
 | Part | In plain words |
 |---|---|
 | A **surface** | The kind of stuff: a leather, a denim, a chrome |
-| A **color** | One of the colors that surface offers |
+| A **color** | One of the colors that surface offers, or a [new one](#a-color-the-surface-doesnt-have) you add |
 | **Finishes** | How rough or glossy it is, how metallic, and how strong its bumps are |
 | **Tiling** | How many times the surface's pattern repeats across the garment |
 | A **microblend** | A small detail pattern on top: wear, dirt, scratches or a print. Also called a detail texture |
@@ -92,7 +92,7 @@ Click a layer and it opens. There is one view for reading and changing: every ro
 | Row | Shows | You can change |
 |---|---|---|
 | Surface | Its name and category, with **Open** for its [surface page](surfaces.html) | **Change...**: another surface |
-| Color | The plain name and the swatch | Any color the surface offers, from a grid of swatches with a filter box |
+| Color | The plain name and the swatch | Any color the surface offers, from a grid of swatches with a filter box, or **New Color...** |
 | Roughness, Roughness contrast | How matte or glossy, such as "mostly rough". Where two choices share a label, it shows their range, such as "satin to rough (0.39 to 1)" | A drop-down of the surface's choices |
 | Metal, Metal contrast | Such as "not metal" | A drop-down |
 | Bumps | Such as "faint bumps" | A drop-down |
@@ -122,7 +122,8 @@ Click a layer, then use the controls in its rows. Each change shows at once in t
 
 | To change | Do |
 |---|---|
-| The color | Click a swatch in the **Color** row. Type in the filter box, such as `blue` or `dark red`, to narrow the grid. A layer can only take its surface's colors: see [Colors come from a list](index.html#colors-come-from-a-list). When no color is named so, words that read as a color (`red`, `dark blue`, `#a03030`) show the surface's closest colors first, and other words get a note naming the colors the surface has. Many world surfaces, such as asphalt, concrete and most metals, have greys only. `gray` finds `grey` too |
+| The color | Click a swatch in the **Color** row. Type in the filter box, such as `blue` or `dark red`, to narrow the grid. The grid holds the surface's own colors: see [Colors come from a list](index.html#colors-come-from-a-list). When no color is named so, words that read as a color (`red`, `dark blue`, `#a03030`) show the surface's closest colors first, and other words get a note naming the colors the surface has. Many world surfaces, such as asphalt, concrete and most metals, have greys only. `gray` finds `grey` too |
+| The color, to one the surface lacks | **New Color...**, beside the swatches: [below](#a-color-the-surface-doesnt-have) |
 | The surface | **Change...** in the **Surface** row opens a searchable list of every surface. Type `leather`, `denim` or `chrome`. A new surface resets the layer's color and finish to that surface's defaults, and a line under the header says so |
 | The finish | Pick from the Roughness, Metal and Bumps drop-downs. They hold the surface's own choices, in plain words |
 | The pattern's size | Type a number in **Tiling** and press Enter, or press the arrow keys in the box, as often as you like. A higher number makes the pattern smaller |
@@ -132,6 +133,23 @@ Click a layer, then use the controls in its rows. Each change shows at once in t
 **Undo and redo.** Undo with `Ctrl+Z`, redo with `Ctrl+Y`. If nothing happens, click an empty part of the page first: while the cursor is in a box, the keys undo typing in that box.
 
 {% include shot.html caption="Editing a layer" src="/assets/shots/edgemat/setup-editor-edit-layer.png" alt="The setup editor on the Rocker's Heart bomber with layer 0, Silk Clean, selected: blue typed in the colour filter, a blue swatch outlined, the layer blue on the map, the line Edited, not saved yet, and a dot on the tab." shows="The setup editor on the Rocker's Heart bomber with its biggest layer selected: the color swatches filtered by 'blue', a blue swatch outlined, the layer blue on the map, and the unsaved dot on the tab." %}
+
+### A color the surface doesn't have
+
+Since EDGEmat 0.5.0 a layer can wear a color its surface lacks, such as beige on painted metal.
+
+1. Open the setup from the [Desk](desk.html) or from your project. From Find, put the mesh on the Desk first: the new color needs a place to be saved.
+2. Click the layer. In its Color row, type the color you want in the filter box, such as `beige`. If the surface has none, a note says so.
+3. Press **New Color...** and press Enter. The box takes words (`beige`, `light steel blue`), a color code (`#d8c8a0`) or three numbers from 0 to 255 (`216 200 160`).
+
+| What you should see | |
+|---|---|
+| On the layer | Your color as a swatch, chosen. The surface keeps its name, grain, finish and wear |
+| On the map, and in the 3D view | The layer in the new color |
+
+EDGEmat makes a copy of the surface with your color added, in a folder of its own (`<surface folder>\edgemat\`), and points the layer at the copy. The game's own surface doesn't change, so nothing else in the game does. **Save to Project** and the Desk's **Add to Project** bring the copy along. Your color stays in that copy's list, so other layers on it can use it too.
+
+A very dark surface may not reach a bright color. EDGEmat then takes the brightest it can and tells you: a lighter surface gets there. It was seen in the game: a beige dumpster beside the game's green one, with the same rust and scratches.
 
 ### Try it: one layer, blue
 

@@ -4,7 +4,7 @@ nav_title: Surface pages
 section: EDGEmat
 order: 12
 description: "A surface's page in EDGEmat: every color it offers as a named swatch, the closest color to one you name, its shine, metal and bumps in plain words, and its textures."
-reviewed: 2026-11-13
+reviewed: 2026-12-20
 ---
 
 # Surface <span class="y">pages</span>
@@ -34,7 +34,7 @@ A **surface** is one kind of stuff a layer can be made of, such as a leather, a 
 
 ## Finding the right color
 
-A layer can only use a color its surface offers ([Colors come from a list](index.html#colors-come-from-a-list)). Two boxes above the swatches help you choose:
+A layer takes its color from its surface's list ([Colors come from a list](index.html#colors-come-from-a-list)). If nothing in it is close, [**New Color...**](setup-editor.html#a-color-the-surface-doesnt-have) in the setup editor adds yours. Two boxes above the swatches help you choose:
 
 | Box | Use it to |
 |---|---|

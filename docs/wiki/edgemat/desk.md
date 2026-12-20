@@ -4,7 +4,7 @@ nav_title: The Desk
 section: EDGEmat
 order: 4
 description: "EDGEmat's Desk: a scratch area for the garments you are working on, with your edits and variations, kept across restarts until you add them to a mod project; the parts of a mesh, each given a game surface or a game material; and the Project view, which lists what your project holds for EDGEmat."
-reviewed: 2026-12-18
+reviewed: 2026-12-20
 ---
 
 # The <span class="y">Desk</span>
@@ -23,6 +23,7 @@ Each mesh or setup on the Desk is one **line**. A mesh line unfolds into its **l
 | [Try it: two colors, side by side](#try-it-two-colors-side-by-side) | A ten-minute walkthrough |
 | [Variations](#variations) | Several versions of one garment |
 | [Add to a project](#add-to-a-project) | One line or all of them, and both body types |
+| [Compose a material](#compose-a-material) | A worn material from a base and layers, with no mask to paint |
 | [A prop's parts](#a-props-parts) | A game surface, a game material or the model's texture on each part of a prop, and [on a game mesh](#a-game-meshs-parts) |
 | [Layers on a prop's part](#layers-on-a-props-part) | A new look with rust and dirt over paint, from EDGEfab |
 | [Remove things](#remove-things), [Where it lives](#where-it-lives) | |
@@ -124,7 +125,7 @@ Right-click a line › **Rename...** to give it a name, such as `blue`. The line
 | A message | "EDGEmat: Added ... to &lt;project&gt;: 2 files written", with **Reveal in REDcode** and **Pack and Play** buttons |
 | In REDcode's Project view | Your setup under a new name, ending in your project's name, and the mesh. **Reveal in REDcode** selects the mesh there (REDcode 0.10.10 or later) |
 
-What was written: each edited setup is saved as a **new setup**, and the mesh on that line is copied into the project and changed to use it. So the change shows in the game without any helper mod. A mesh the project already has is kept, and only changed to use the new setup. A mesh whose parts you changed on the Desk ([A game mesh's parts](#a-game-meshs-parts)) goes in changed, with its new material files.
+What was written: each edited setup is saved as a **new setup**, and the mesh on that line is copied into the project and changed to use it. So the change shows in the game without any helper mod. A mesh the project already has is kept, and only changed to use the new setup. A mesh whose parts you changed on the Desk ([A game mesh's parts](#a-game-meshs-parts)) goes in changed, with its new material files. So does a surface you gave a [new color](setup-editor.html#a-color-the-surface-doesnt-have).
 
 Every EDGEmat message starts with **EDGEmat:**, so you can tell it from another tool's: EDGEfab has a Desk and an Add to Project too.
 
@@ -155,8 +156,9 @@ Right-click a part's row for these commands. Hovering the row also shows two ico
 
 | Command | Does |
 |---|---|
-| **Use a Game Surface...** | Pick one of the game's surfaces, such as car paint or concrete, then one of its colors. EDGEmat writes a setup with that one layer for the part. The [setup editor](setup-editor.html) opens it like any other, so you can change its color or tiling later |
+| **Use a Game Surface...** | Pick one of the game's surfaces, such as car paint or concrete, then one of its colors, or **New Color...** for one it lacks. EDGEmat writes a setup with that one layer for the part. The [setup editor](setup-editor.html) opens it like any other, so you can change its color or tiling later |
 | **Use a Game Material...** | Pick one of the game's materials that suit any shape: glass, glows, tiling metals and woods. Type words to search: every word counts, in the name, the path, "glow" for one that glows and "glass" for glass, so `glow blue` finds the blue glows. Or choose **A game path...** and type the path of any other `.mi`, such as one from REDcode's Game Assets |
+| **Compose a Material...** | A whole layered material from plain choices, such as painted metal with rust and dirt over it: [Compose a material](#compose-a-material) |
 | **New Material Here...** | A material of your own, from words or a photo: [New Material](new-material.html) |
 | **Back to the Model's Texture** | Only on a prop EDGEfab made. The part wears its model's texture again |
 
@@ -195,7 +197,7 @@ The same commands work on a mesh straight from the game: a garment, a shoe, a pr
 
 | Command | Does |
 |---|---|
-| **Use a Game Surface...**, **Use a Game Material...** | As on a project's mesh, above, in the Desk line's copy |
+| **Use a Game Surface...**, **Use a Game Material...**, **Compose a Material...** | As on a project's mesh, above, in the Desk line's copy |
 | **Back to the Game's Material** | Only on a part you changed. It wears the game's own material again |
 
 | What you should see | |
@@ -207,6 +209,38 @@ The same commands work on a mesh straight from the game: a garment, a shoe, a pr
 A game surface's files go in a folder of their own beside the mesh, `<mesh folder>\edgemat\<mesh name>`, which the game doesn't have, so they never replace a game file. **Add to Project** (the new-file icon on the line) puts the changed mesh and those files into the project. If the project already has its own copy of that mesh with other materials, EDGEmat asks first: **Replace with the Desk's** or **Keep the Project's**.
 
 **Try it: blue car paint sneakers.** In REDcode's Game Assets, filter `s1_055_pwa_shoe__converse` (`s1_055_pma_...` on the masculine body), right-click the `.mesh` › **Open in EDGEmat**, and open its look **red** (worn by 3 items). Click the colors icon on its material **red**, type `car paint`, choose **car paint metallic 01**, then a blue. Add the line to a project, pack it, and give V `Items.CasualShoes_01_basic_05`, the **Street tactical-fiber high-tops**: they are in car paint in the game.
+
+## Compose a material
+
+Since EDGEmat 0.5.0 you can make a whole worn material for a part from plain choices: painted metal with light rust and patches of dirt, for example. There is no mask to paint. Each layer over the base is placed by a **microblend**, one of the game's detail patterns such as scratches or dirt stains, at the share you ask for.
+
+It works on a part of any mesh on the Desk: a mesh in your project, or one straight from the game.
+
+1. Right-click the part's row › **Compose a Material...**.
+2. Pick the base surface, such as `iron cast painted`, then its color. **New Color...** at the top of the list takes a color the surface lacks, such as `beige`.
+3. Choose **Add a layer over it...** and pick a surface (`rust thick flaky`), its color, how much it covers, and the microblend that places it. Those marked **fits** suit that much cover; type a name to find any other.
+4. Add more layers the same way, then choose how to finish.
+
+| How much it covers | About |
+|---|---|
+| All | The whole part. No microblend needed |
+| Most, Half | 70%, 50% |
+| Patches | 30% |
+| Light wear | 15% |
+| Scratches, Specks | 8%, 4% |
+
+| Finish with | Does |
+|---|---|
+| **Compose it on the part** | The part wears it in every look that uses the part |
+| **Compose it as a new look...** | A new look of the mesh wears it, under the name you type. The other looks stay as they are |
+
+| What you should see | |
+|---|---|
+| A message | What the part, or the new look, now wears, with **Open Setup** |
+| View in 3D, on the part's look or the new one | The base in its color, with the wear over it |
+| The setup editor | One layer for the base and one for each you added, to change like any other. Each layer's share there is what you still see of it, so it can be less than you asked where a layer above hides it |
+
+Seen in the game: an air conditioner in beige paint with rust specks and dirt. The dirt came out lighter there than in the 3D view, so trust the game for how strong the wear is.
 
 ## Layers on a prop's part
 
@@ -226,7 +260,7 @@ Pack the project and switch the prop to the new look in the game. How it looks i
 
 | Button | Does |
 |---|---|
-| The **×** on a line (hover it), or right-click › **Remove** | Removes that line from the Desk. A line with edits asks first ("Remove ... from the Desk?"), because its edits are deleted. If a setup from that line is open with changes not saved yet, it says so too, and closes the setup's tab. (Take Off the Desk before 0.3.4) |
+| The **×** on a line (hover it), or right-click › **Remove** | Removes that line from the Desk. A line with edits, or with parts you gave other materials, asks first ("Remove ... from the Desk?"), because they are deleted. If a setup from that line is open with changes not saved yet, it says so too, and closes the setup's tab. (Take Off the Desk before 0.3.4) |
 | **Clear the Desk...** in the title bar | Removes everything, edits included, after asking |
 
 **Add to Project** with **Add and Clear the Desk** also closes the tabs of setups from the Desk.
@@ -269,4 +303,4 @@ Each row is a file's name, with its folder beside it, such as `edgefab_partmater
 
 ## Ask an assistant instead
 
-An assistant connected to EDGEmat can use the Desk too: "put the slim-fits on EDGEmat's Desk, then list the Desk". The tool is `mat_desk`. For a prop's parts, ask "which parts does my vending machine have, and what does each wear?" or "put red car paint on its front": the tools are `mat_parts`, `mat_materials` and `mat_apply`, which also work on a game mesh on the Desk. Layers on a part are `mat_layer_part`. They need EDGEmat's own server, not the older one that comes with EDGEchat. See [Assistants](assistants.html).
+An assistant connected to EDGEmat can use the Desk too: "put the slim-fits on EDGEmat's Desk, then list the Desk". The tool is `mat_desk`. For a prop's parts, ask "which parts does my vending machine have, and what does each wear?" or "put red car paint on its front": the tools are `mat_parts`, `mat_materials` and `mat_apply`, which also work on a game mesh on the Desk. A worn material from a base and layers is `mat_compose`: "make the crate's frame weathered beige steel". Layers through a mask of your own are `mat_layer_part`. They need EDGEmat's own server, not the older one that comes with EDGEchat. See [Assistants](assistants.html).
