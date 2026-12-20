@@ -9916,7 +9916,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X3",
-      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built and passed in the game on 2026-12-19 (0.0.25); next, step 2, a sheet from words: its trial passed in the game on 2026-12-19, and From Words... and the Create view are built in 0.0.26, the hand test not run",
+      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built and passed in the game on 2026-12-19 (0.0.25); next, step 2, a sheet from words: its trial passed in the game on 2026-12-19, and From Words... and the Create view passed in the game the same day (0.0.29)",
       "status": "in progress"
      },
      {
@@ -9939,7 +9939,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Create, From Words and the two new MCP tools have not passed their hand tests. Whether the game plays replaced effects is not seen yet"
+     "Whether the game plays replaced effects is not seen yet"
     ],
     "state": "no release planned",
     "gates": []
@@ -9948,18 +9948,18 @@ window.EDGE_STATUS = {
     {
      "name": "Assistants (MCP): fx_create and fx_picture with Claude Code (EDGEfx 0.0.27)",
      "steps": 3,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX22",
-     "note": "Built 2026-12-19 at the owner's word. By script: every tool over stdio with the real REDbridge and game files, 30 of 30, with a stand-in for the image service. One step costs about $0.11 on the owner's own key"
+     "note": "fx_create worked, the owner, 2026-12-19, on 0.0.29; fx_picture is tried by script only. Built 2026-12-19 at the owner's word. By script: every tool over stdio with the real REDbridge and game files, 30 of 30, with a stand-in for the image service. One step costs about $0.11 on the owner's own key"
     },
     {
      "name": "Create a new effect from a description or a template, and From Words for an emitter's picture (EDGEfx 0.0.26)",
      "steps": 7,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX21",
-     "note": "Built 2026-12-19 at the owner's word, after EDGEanim's Create. Two of its steps cost about $0.11 each on the owner's own key. By script: npm run smoke, all passed, with a stand-in for the image service; the four plain effects read back the same. Not seen in the game: the loop, many at once and rising"
+     "note": "All worked, the owner, 2026-12-19, on 0.0.29. Built 2026-12-19 at the owner's word, after EDGEanim's Create. Two of its steps cost about $0.11 each on the owner's own key. By script: npm run smoke, all passed, with a stand-in for the image service; the four plain effects read back the same. The loop, many at once and rising were new, and play in the game"
     },
     {
      "name": "A sheet from words, the trial: smoke and a burst of magic made from words, beside the game's own smoke",
@@ -10122,8 +10122,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of Create and From Words (FX21)",
-    "The owner's run of the two new MCP tools with Claude Code (FX22)",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
@@ -10248,18 +10246,19 @@ window.EDGE_STATUS = {
     {
      "ref": "FX21",
      "what": "EDGEfx 0.0.26: make an effect from a description, start two without one, and have a fire's picture drawn from words, then see them in the game (7 steps, on the Current Tests page; about $0.22 at OpenAI)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-19"
     },
     {
      "ref": "FX22",
      "what": "EDGEfx 0.0.27: ask Claude Code to create a new effect with a picture drawn from words, and play it (3 steps, on the Current Tests page; about $0.11 at OpenAI)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-19"
     }
    ],
    "risks": [
     "The game plays an emitter's packed copy: EDGEfx can write the modules' values, checked by bytes; size, hue and how many have been played changed in the game, other changes not",
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
-    "Create makes effects in ways not seen in the game yet: its loop, many at once and rising",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
    "checkedBy": "EDGEfx session (Claude), 2026-12-19",
