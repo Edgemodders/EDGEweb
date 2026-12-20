@@ -4,7 +4,7 @@ nav_title: Actors and animations
 section: EDGEdirector
 order: 4
 description: "Choosing who acts on a track from the game's characters or V, the Animations view with its search and filters, putting an animation on a track, why an animation must fit the actor's rig, and animations made in REDcode."
-reviewed: 2026-12-07
+reviewed: 2026-12-20
 ---
 
 # Actors and <span class="y">animations</span>
@@ -89,4 +89,6 @@ Turning on **Only What Fits the Selected Actor** keeps unfit animations out of s
 
 [REDcode](../redcode/) is the EDGE tool that makes and edits single animations, from a file or from words. A clip it stores in the open project shows in the **Project** view, and goes onto a lane with **+** like the game's; one kept in your EDGE Library (REDcode's **Add to Library** on the clip) shows in the **Library** view, with no project open.
 
-Two limits for now. **A Library clip needs REDcode 0.10.18 or later**: an older REDcode stores it in another shape than EDGEdirector reads, and the clip does not show here; keep the project open to use it, or add it to the Library again with the newer REDcode. A clip in a project was read and put on a track in a test by script on 2026-11-27, and a Library clip was listed with no project open, went onto a track and played in the preview in a test by script on 2026-12-03 with REDcode 0.10.18. And **a made animation does not play in the game from EDGEdirector yet**: EDGEdirector leaves such a clip out of the game and says so, and the clip before it goes on.
+One limit for now. **A Library clip needs REDcode 0.10.18 or later**: an older REDcode stores it in another shape than EDGEdirector reads, and the clip does not show here; keep the project open to use it, or add it to the Library again with the newer REDcode. A clip in a project was read and put on a track in a test by script on 2026-11-27, and a Library clip was listed with no project open, went onto a track and played in the preview in a test by script on 2026-12-03 with REDcode 0.10.18.
+
+**In the game (0.0.62 with the game app 0.12.0; built, untested: not run in VS Code or in the game yet).** A made animation is its own game file, which REDcode writes into the project beside the clip. When you save a scene, EDGEdirector copies the game files of the made clips the scene uses into a `clips` folder beside the scene's file and packs them; the output channel says so. The game app puts that archive into the running game before it plays the scene, so the clip plays on its actor like one of the game's own, also with VS Code closed and for a clip from the Library with no project open. **Play in Game** brings the copies up to date first, so a clip you changed in REDcode a moment ago plays as changed; **EDGEdirector: Write the Scene's Made Clips** in the Command Palette does it by hand. A made clip whose game file cannot be found (its project is closed and it is not in the Library, or REDcode never built its game file) is left out of the game, and the clip's **In the game** lines say so. Made clips for V do not play this way: see V, above.
