@@ -9885,7 +9885,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 22,
+   "ownerSeq": 26,
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
@@ -9937,14 +9937,81 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.1.0",
     "needs": [
-     "Whether the game plays replaced effects is not seen yet"
+     "The owner's test of an effect in place of the game's own (pistols' muzzle flashes), and three small ones"
     ],
-    "state": "no release planned",
-    "gates": []
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The game plays an effect put in place of its own: pistols' muzzle flashes in green, in any save",
+      "refs": [
+       "FX23"
+      ]
+     },
+     {
+      "what": "Three small looks: faster sparks, fx_picture with Claude Code, and a check's report read through",
+      "refs": [
+       "FX24"
+      ]
+     },
+     {
+      "what": "The store texts, the changelog and the Nexus description say what EDGEfx does now",
+      "done": "2026-12-19"
+     },
+     {
+      "what": "EDGEfx's session: the packaged extension with the real REDcode from the store in a clean VS Code, a picture for the store pages, and the version, README and badge set to 0.1.0"
+     },
+     {
+      "what": "The Nexus page made, so the release can go there too",
+      "refs": [
+       "FX26"
+      ],
+      "after": true
+     },
+     {
+      "what": "The repo's social preview",
+      "refs": [
+       "FX4"
+      ],
+      "after": true
+     },
+     {
+      "what": "EDGEfx's wiki section, its card and its platform section on edgemodders.ai",
+      "after": true
+     },
+     {
+      "what": "The owner's go",
+      "go": true
+     }
+    ],
+    "gatesBy": "EDGEfx session (Claude), 2026-12-19"
    },
    "handTests": [
+    {
+     "name": "The game's own, replaced: pistols' muzzle flashes in green (EDGEfx 0.0.29)",
+     "steps": 5,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX23",
+     "note": "The first release waits on it. It asks what the Blackwall test (FX17) asks, in any save: whether the game plays an effect put in place of its own. By script, 2026-12-19: 44 of 52 take the colour, the other 8 have none"
+    },
+    {
+     "name": "Three small ones before the first release: faster sparks, fx_picture with Claude Code, a check's report read through (EDGEfx 0.0.29)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX24",
+     "note": "The first release waits on it. Found on 2026-12-19, going through what no hand has tried. Nothing in it costs money"
+    },
+    {
+     "name": "Adding parts: sparks, smoke that starts later and a light added to an effect, and parts taken away",
+     "steps": 5,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX25",
+     "note": "Agreed by the owner on 2026-12-19: a test before any buttons, not part of the first release. Five effects on the owner's Desk. By script: each reads back as made, and every packed copy agrees"
+    },
     {
      "name": "Assistants (MCP): fx_create and fx_picture with Claude Code (EDGEfx 0.0.27)",
      "steps": 3,
@@ -10122,6 +10189,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
+    "The owner's two tests before the first release (FX23, FX24)",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
@@ -10254,6 +10322,26 @@ window.EDGE_STATUS = {
      "what": "EDGEfx 0.0.27: ask Claude Code to create a new effect with a picture drawn from words, and play it (3 steps, on the Current Tests page; about $0.11 at OpenAI)",
      "since": "2026-12-19",
      "done": "2026-12-19"
+    },
+    {
+     "ref": "FX23",
+     "what": "Before the first release: recolour the pistols' muzzle flashes green with EDGEfx, in place of the game's own, and fire a pistol in the game (5 steps, on the Current Tests page)",
+     "since": "2026-12-19"
+    },
+    {
+     "ref": "FX24",
+     "what": "Before the first release: three small looks at EDGEfx, faster sparks, another picture asked of Claude Code, and a check's report (4 steps, on the Current Tests page)",
+     "since": "2026-12-19"
+    },
+    {
+     "ref": "FX25",
+     "what": "Not for the release: play the five effects in the Desk folder Added parts, to say whether the game plays parts EDGEfx adds (5 steps, on the Current Tests page)",
+     "since": "2026-12-19"
+    },
+    {
+     "ref": "FX26",
+     "what": "Make EDGEfx's page on Nexus Mods and give EDGEfx's session its number, so the release can go there too. The fields are in EDGEfx's nexus/README.md. Its primary picture is nexus-base.png with the EDGEmodders header added",
+     "since": "2026-12-19"
     }
    ],
    "risks": [
