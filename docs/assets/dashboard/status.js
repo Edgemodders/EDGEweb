@@ -6815,7 +6815,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "R1",
-      "title": "Remote control: the agent with its tray icon, the gatekeeper and pairing, built and tested by script on the dev PC with a stand-in for the tunnel (2026-12-19), reviewed for security and fixed. Left: a real tunnel and the connecting page (the owner's OK), EDGEkit's installer, the owner's hand test",
+      "title": "Remote control: the agent with its tray icon, the gatekeeper and pairing, built, reviewed for security and fixed (2026-12-19), and run through two real Cloudflare tunnels for a minute (2026-12-20, the owner's OK; 29 of 29 by script). Left: the connecting page on remote.edgemodders.ai, the owner's hand test from another device, EDGEkit's installer",
       "status": "in progress"
      }
     ]
@@ -6957,7 +6957,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
@@ -9285,7 +9285,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Lets Claude Code show a modder the EDGE tools in the editor: open views, select items, point at buttons",
    "stage": "early build",
-   "version": "0.0.8",
+   "version": "0.0.9",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-20",
@@ -9451,7 +9451,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EG5",
-     "what": "Ask EDGEguide 0.0.8 five questions in the chat panel, with two windows open (4.1, 4.4, 5.1, 5.2, 5.4, 5.5). Everything else in tests 2 to 5 passed by script on 2026-12-18. EDGEguide docs/testing.md. Holds G3's built tours. Or say yes to EDGEweb running them with your signed-in Claude Code",
+     "what": "Ask EDGEguide 0.0.9 five questions in the chat panel, with two windows open (4.1, 4.4, 5.1, 5.2, 5.4, 5.5). Everything else in tests 2 to 5 passed by script on 2026-12-18. EDGEguide docs/testing.md. Holds G3's built tours. Or say yes to EDGEweb running them with your signed-in Claude Code",
      "since": "2026-12-05"
     }
    ],
@@ -9459,7 +9459,7 @@ window.EDGE_STATUS = {
     "Built from the EDGEkit session (no session of its own)",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-20 (0.0.9: Connect an Assistant (MCP)... in the menu, the owner's yes; 24 of 24 by script), EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide"
   },
   {
