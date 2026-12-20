@@ -5590,22 +5590,16 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.5.0",
     "needs": [
-     "Its hand tests: New Color in the setup editor, Compose a Material on the Desk and The dumpster beside the game again (EDGEweb's script; DB3 the owner's look)",
+     "Its last hand test: The dumpster beside the game again (DB3, the owner's look, EM17)",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "New Color in the setup editor (NC4 to NC6 again after a fix, EDGEweb's script)",
-      "refs": []
-     },
-     {
-      "what": "Compose a Material on the Desk (CM4 to CM6 again after a fix, EDGEweb's script)",
-      "refs": []
-     },
-     {
       "what": "The dumpster beside the game again (#29: DB3, the owner's look; DB1 and DB2 passed)",
-      "refs": []
+      "refs": [
+       "EM17"
+      ]
      },
      {
       "what": "The owner's go in EDGEmat's chat",
@@ -5641,9 +5635,8 @@ window.EDGE_STATUS = {
      "name": "Compose a Material on the Desk",
      "ranBy": "EDGEweb session, by script, 2026-12-20",
      "steps": 8,
-     "status": "partly run",
-     "waits": "script",
-     "note": "2026-12-20: CM1 to CM3, CM7 and CM8 as expected; CM4 failed (a picture's path past 259 characters, REDbridge #31). Fixed on main 801c5d3; CM4 to CM6 to run again with VSIX dist/edgemat-main-801c5d3.vsix. Built 2026-12-18 on the branch next (e2b00a3; VSIX dist/edgemat-next-e2b00a3.vsix; after 0.4.0): Compose a Material... on a part on the Desk, plain pickers for a base and layers with coverage words. CM1 to CM6 on the air conditioner, for EDGEweb's script. The compose check passed outside the game; mat_compose is the MCP side. Steps reworded 2026-12-19 and CM7, CM8 added (Compose on the part itself, New Color in Use a Game Surface): run it on main d079454, VSIX dist/edgemat-main-d079454.vsix."
+     "status": "passed",
+     "note": "Passed 2026-12-20: CM1 to CM6 on main 801c5d3 (the rerun after the fix), CM7 and CM8 on 1d1c218. 2026-12-20: CM1 to CM3, CM7 and CM8 as expected; CM4 failed (a picture's path past 259 characters, REDbridge #31). Fixed on main 801c5d3; CM4 to CM6 to run again with VSIX dist/edgemat-main-801c5d3.vsix. Built 2026-12-18 on the branch next (e2b00a3; VSIX dist/edgemat-next-e2b00a3.vsix; after 0.4.0): Compose a Material... on a part on the Desk, plain pickers for a base and layers with coverage words. CM1 to CM6 on the air conditioner, for EDGEweb's script. The compose check passed outside the game; mat_compose is the MCP side. Steps reworded 2026-12-19 and CM7, CM8 added (Compose on the part itself, New Color in Use a Game Surface): run it on main d079454, VSIX dist/edgemat-main-d079454.vsix."
     },
     {
      "name": "New colors in the game",
@@ -5656,16 +5649,16 @@ window.EDGE_STATUS = {
      "name": "New Color in the setup editor",
      "ranBy": "EDGEweb session, by script, 2026-12-20",
      "steps": 7,
-     "status": "partly run",
-     "waits": "script",
-     "note": "2026-12-20: NC1 to NC3 and NC7 as expected; NC4 and NC5's 3D view stayed green (the view followed the other tab on the same setup) and NC6 logged a wrong line. Fixed on main 801c5d3; NC4 to NC6 to run again with VSIX dist/edgemat-main-801c5d3.vsix. Built 2026-12-18 on the branch next (1c535eb; after 0.4.0, not a 0.4.0 gate): New Color... beside a layer's swatches adds a color the surface lacks to a copy of the surface in the Desk entry or project. NC1 to NC7 on the dumpster's painted iron with beige, for EDGEweb's script (Ctrl+F5, Run EDGEmat with REDcode main, on next). The new color check passed outside the game."
+     "status": "passed",
+     "note": "Passed 2026-12-20, all 7 steps on main 801c5d3 (the rerun after the fix). 2026-12-20: NC1 to NC3 and NC7 as expected; NC4 and NC5's 3D view stayed green (the view followed the other tab on the same setup) and NC6 logged a wrong line. Fixed on main 801c5d3; NC4 to NC6 to run again with VSIX dist/edgemat-main-801c5d3.vsix. Built 2026-12-18 on the branch next (1c535eb; after 0.4.0, not a 0.4.0 gate): New Color... beside a layer's swatches adds a color the surface lacks to a copy of the surface in the Desk entry or project. NC1 to NC7 on the dumpster's painted iron with beige, for EDGEweb's script (Ctrl+F5, Run EDGEmat with REDcode main, on next). The new color check passed outside the game."
     },
     {
      "name": "The dumpster beside the game again",
      "ranBy": "EDGEweb session, by script, 2026-12-20",
      "steps": 3,
      "status": "partly run",
-     "waits": "script",
+     "waits": "owner",
+     "ref": "EM17",
      "note": "2026-12-20: DB1 and DB2 as expected; DB3, the owner's look, is left, its pictures taken. #29, built 2026-12-18 on the branch next (ca9e0de, 512bc1c; after 0.4.0): the graffiti's edges smooth (DB2) and all three hinges yellow (DB1; the live shader's masks now repeat past the UV square, where half the dumpster's surface is), for EDGEweb's script; DB3 is a Look for the owner beside their game picture of 2026-12-17 (is the rust the size it is in the game?)."
     },
     {
@@ -5949,6 +5942,11 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "EM17",
+     "what": "One look for 0.5.0, the dumpster's rust (DB3 in docs/testing.md), on EDGEweb's Overnight Results page beside your game picture of 2026-12-17: is the rust about the size it is in the game (small specks and scratches), not larger dark patches? Then your go for 0.5.0 in EDGEmat's chat",
+     "since": "2026-12-20"
+    },
+    {
      "ref": "EM16",
      "what": "Install EDGEmat 0.4.0 from the Marketplace in a normal VS Code (not the development window) and run Connect an assistant: each release's install test",
      "done": "2026-12-19",
@@ -6038,7 +6036,7 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3); the live shader reaches modders only with REDcode's next release (#43)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-20 (EDGEweb's run of the four tests: buttons passed, two faults fixed on main 801c5d3), EDGEmat session, 2026-12-19 (the shared button states, and Connect an Assistant in the Desk's menu, main 1d1c218), EDGEmat session, 2026-12-19 (for EDGEfab's game materials: a new color with a surface, Compose on the part itself, built on main d079454), EDGEmat session, 2026-12-19 (EM16 done: the owner's install of 0.4.0 and Connect an assistant), EDGEmat session, 2026-12-18 (0.4.0 released at the owner's go, run 50414695200; HV4 passed with the hair shading gap noted, REDcode #56; next merged into main; EM16 the install test), EDGEmat session, 2026-12-18 (HV4 beside the game: the gap is REDcode's hair shading, REDcode #56; HV4 waits on it), EDGEmat session, 2026-12-18 (the hair rule settled in the game, fixed on main ea0133b; HV4 ready), EDGEmat session, 2026-12-18 (in the game with the owner: New colors and Composed wear passed, EM15 done; the hair check ran, its rule not settled, a second check next), EDGEmat session, 2026-12-18 (Linux first stage built on next, #27; test EDGEmat on Linux), EDGEmat session, 2026-12-18 (Compose a material built on next: two hand tests; EM15 covers both in-game looks), EDGEmat session, 2026-12-18 (after-0.4.0 work on the branch next: #29 fixes and New colors built; three hand tests and EM15 added; M6 in progress), EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
+   "checkedBy": "EDGEmat session, 2026-12-20 (the rerun on 801c5d3: New Color and Compose a Material passed; DB3 is the owner's, EM17), EDGEmat session, 2026-12-20 (EDGEweb's run of the four tests: buttons passed, two faults fixed on main 801c5d3), EDGEmat session, 2026-12-19 (the shared button states, and Connect an Assistant in the Desk's menu, main 1d1c218), EDGEmat session, 2026-12-19 (for EDGEfab's game materials: a new color with a surface, Compose on the part itself, built on main d079454), EDGEmat session, 2026-12-19 (EM16 done: the owner's install of 0.4.0 and Connect an assistant), EDGEmat session, 2026-12-18 (0.4.0 released at the owner's go, run 50414695200; HV4 passed with the hair shading gap noted, REDcode #56; next merged into main; EM16 the install test), EDGEmat session, 2026-12-18 (HV4 beside the game: the gap is REDcode's hair shading, REDcode #56; HV4 waits on it), EDGEmat session, 2026-12-18 (the hair rule settled in the game, fixed on main ea0133b; HV4 ready), EDGEmat session, 2026-12-18 (in the game with the owner: New colors and Composed wear passed, EM15 done; the hair check ran, its rule not settled, a second check next), EDGEmat session, 2026-12-18 (Linux first stage built on next, #27; test EDGEmat on Linux), EDGEmat session, 2026-12-18 (Compose a material built on next: two hand tests; EM15 covers both in-game looks), EDGEmat session, 2026-12-18 (after-0.4.0 work on the branch next: #29 fixes and New colors built; three hand tests and EM15 added; M6 in progress), EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)"
   },
   {
    "name": "EDGEquest",
