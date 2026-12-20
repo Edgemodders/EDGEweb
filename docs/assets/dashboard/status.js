@@ -2496,66 +2496,14 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.10.20",
+    "version": "0.10.21",
+    "state": "nothing gathered",
     "needs": [
-     "REDcode 0.10.20, redcode-mcp 0.10.0 and EDGEanim for VS Code 0.1.0: released 2026-12-20 on the stores, npm, GitHub and Nexus (35421 and EDGEanim's 41800); the wiki brought to 0.10.20 the same day"
+     "0.10.20, redcode-mcp 0.10.0 and EDGEanim for VS Code 0.1.0 were released on 2026-12-20; nothing gathered for the next one yet",
+     "Later: #53's worked examples with REDbridge 0.25.0, Pack and Play over REDnode's editor channel (#55), Linux (#54)"
     ],
-    "state": "released",
-    "gates": [
-     {
-      "what": "EDGEanim's test: the icon and its five views, and clicking a body to pose it",
-      "refs": [
-       "RC47"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "Heads and marks in a pair, in the game",
-      "refs": [
-       "RC48"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The big man and the camera in a pair, in the game",
-      "refs": [
-       "RC49"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "Run Game in Tab in the game (#58)",
-      "refs": [
-       "RC50"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The faults a review of everything unreleased found on 2026-12-20 (33, one that could hang REDcode): fixed, checked and merged; a short retest of the game tab",
-      "refs": [
-       "RC51"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The Action Camera (AC1) and Two people in the view (PM1), by EDGEweb's script",
-      "done": "2026-12-20"
-     },
-     {
-      "what": "EDGEanim's way to the stores: a choice in the release workflow, its Nexus page 41800 prepared, its wiki page drafted with pictures",
-      "done": "2026-12-20"
-     },
-     {
-      "what": "redcode-mcp's sector_build refuses what REDbridge 0.24.0 drops in silence (#53)",
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The owner's go",
-      "go": true
-     }
-    ],
-    "gatesBy": "REDcode session, 2026-12-20",
-    "released": "2026-12-20"
+    "gates": [],
+    "gatesBy": "REDcode session, 2026-12-20"
    },
    "handTests": [
     {
