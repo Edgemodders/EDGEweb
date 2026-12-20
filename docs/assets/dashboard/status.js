@@ -10010,7 +10010,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X4",
-      "title": "New: Create makes a new effect with one part, passed in the game on 2026-12-19. After the first release, agreed by the owner on 2026-12-20, in this order: parts added and removed (its test FX25 not run); Detail... on each part, the other textures its material reads (a moving mask, distortion, depth); then EDGEmat materials on the solid pieces an effect throws, after a test in the game",
+      "title": "New: Create makes a new effect with one part, passed in the game on 2026-12-19. After the first release, agreed by the owner on 2026-12-20, in this order: parts added and removed (its test in the game passed on 2026-12-20, FX25); Detail... on each part, the other textures its material reads (a moving mask, distortion, depth); then EDGEmat materials on the solid pieces an effect throws, after a test in the game",
       "status": "in progress"
      },
      {
@@ -10148,10 +10148,10 @@ window.EDGE_STATUS = {
     {
      "name": "Adding parts: sparks, smoke that starts later and a light added to an effect, and parts taken away",
      "steps": 5,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "owner",
      "ref": "FX25",
-     "note": "Agreed by the owner on 2026-12-19: a test before any buttons, not part of the first release. Five effects on the owner's Desk. By script: each reads back as made, and every packed copy agrees"
+     "note": "All worked, the owner, 2026-12-20: parts added either way play, one starts later, a light can be added, and parts can be taken away. Agreed by the owner on 2026-12-19: a test before any buttons, not part of the first release. Five effects on the owner's Desk. By script: each reads back as made, and every packed copy agrees"
     },
     {
      "name": "Assistants (MCP): fx_create and fx_picture with Claude Code (EDGEfx 0.0.27)",
@@ -10480,7 +10480,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX25",
      "what": "Not for the release: play the five effects in the Desk folder Added parts, to say whether the game plays parts EDGEfx adds (5 steps, on the Current Tests page)",
-     "since": "2026-12-19"
+     "since": "2026-12-19",
+     "done": "2026-12-20"
     },
     {
      "ref": "FX26",
