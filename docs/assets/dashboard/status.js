@@ -6864,11 +6864,30 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "EDGEkit 1.143.3 released 2026-12-13 (run 49142594685, the owner's go): EDGEmap 0.2.0 built in and every pin raised; pack 0.8.0 with EDGEmap on both registries; Nexus at 1.143.3; the wiki brought to 1.143.3 the same day. Nothing gathered for the next release yet"
+     "EDGEkit 1.143.4 prepared on the branch release-1.143.4 (2026-12-20, the owner's ask): EDGEanim 0.1.0 and EDGEfx 0.1.0 built in, pins raised (REDcode 0.10.20, EDGEdeck 0.37.0, EDGEmat 0.5.0, EDGEwave 0.5.0, REDsave 0.2.0, EDGEhack 0.1.5), pack 0.9.0, reviewed by three readers and fixed. It goes out once both new extensions are on Open VSX and the Marketplace; the owner asked for the release then"
     ],
-    "state": "nothing gathered",
-    "gates": [],
-    "gatesBy": "EDGEkit session, 2026-12-13"
+    "version": "1.143.4",
+    "state": "gated",
+    "gates": [
+     {
+      "what": "REDcode 0.10.20 on both registries (on Open VSX 2026-12-20; the Marketplace still listed 0.10.19)"
+     },
+     {
+      "what": "EDGEanim 0.1.0 (edgemodders.edgeanim, win32-x64) on both registries: REDcode's release run"
+     },
+     {
+      "what": "EDGEfx 0.1.0 (edgemodders.edgefx) on both registries: EDGEfx releases on the owner's go in its own chat"
+     },
+     {
+      "what": "Release day: the CHANGELOG heading and its Nexus summary (no EDGEanim in it), README status line and badge, docs home page, Nexus status box and K4 line; an unticked build, then the ticked run (pack 0.9.0 follows)"
+     },
+     {
+      "what": "The owner's go: given on 2026-12-20 for when both extensions are out",
+      "go": true,
+      "done": "2026-12-20"
+     }
+    ],
+    "gatesBy": "EDGEkit session, 2026-12-20"
    },
    "handTests": [
     {
