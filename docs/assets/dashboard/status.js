@@ -9889,7 +9889,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "early build",
-   "version": "0.0.28",
+   "version": "0.0.29",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
