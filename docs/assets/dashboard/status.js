@@ -10178,11 +10178,13 @@ window.EDGE_STATUS = {
      "note": "All worked, the owner, 2026-12-19. Built 2026-12-18 at the owner's word, for a mod team's agents. By script: every tool over stdio with the real REDbridge and game files, 17 of 17."
     },
     {
-     "name": "Check the packed copy (EDGEfx 0.0.14)",
+     "name": "Check the packed copy (EDGEfx 0.0.30)",
      "steps": 4,
-     "status": "not run",
-     "waits": "script",
-     "note": "Built 2026-12-18, from a modder's question. In VS Code only: steps 1 to 3 can run by script tonight; step 4 is a look. Over the whole game: 372 of 44,804 emitters disagree, each named"
+     "status": "partly run",
+     "waits": "owner",
+     "ranBy": "script",
+     "ref": "FX24",
+     "note": "Steps 1 to 3 pass by script in EDGEweb's nightly run of 2026-12-19, on 0.0.30 with the real REDcode and REDbridge 0.24.0. Step 4, a look at the report, is step 4 of FX24. Built 2026-12-18, from a modder's question. Over the whole game: 372 of 44,804 emitters disagree, each named"
     },
     {
      "name": "Signs in the air: a neon, electric or burning line that stays where the effect has been, drawn as a shape and from V's hand (EDGEfx signs in the air 0.3.0)",
