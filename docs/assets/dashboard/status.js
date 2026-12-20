@@ -9229,7 +9229,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Lets Claude Code show a modder the EDGE tools in the editor: open views, select items, point at buttons",
    "stage": "early build",
-   "version": "0.0.7",
+   "version": "0.0.8",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-19",
@@ -9395,7 +9395,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EG5",
-     "what": "Ask EDGEguide 0.0.7 five questions in the chat panel, with two windows open (4.1, 4.4, 5.1, 5.2, 5.4, 5.5). Everything else in tests 2 to 5 passed by script on 2026-12-18. EDGEguide docs/testing.md. Holds G3's built tours. Or say yes to EDGEweb running them with your signed-in Claude Code",
+     "what": "Ask EDGEguide 0.0.8 five questions in the chat panel, with two windows open (4.1, 4.4, 5.1, 5.2, 5.4, 5.5). Everything else in tests 2 to 5 passed by script on 2026-12-18. EDGEguide docs/testing.md. Holds G3's built tours. Or say yes to EDGEweb running them with your signed-in Claude Code",
      "since": "2026-12-05"
     }
    ],
@@ -9403,7 +9403,7 @@ window.EDGE_STATUS = {
     "Built from the EDGEkit session (no session of its own)",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide"
   },
   {
