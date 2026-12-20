@@ -10006,15 +10006,16 @@ window.EDGE_STATUS = {
    "name": "EDGEfx",
    "code": "FX",
    "ownerSeq": 29,
-   "group": "In development",
+   "group": "Specialist toolkits",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
-   "stage": "early build",
-   "version": "0.0.33",
-   "lastTag": null,
-   "lastTagDate": null,
+   "stage": "released",
+   "version": "0.1.0",
+   "lastTag": "v0.1.0",
+   "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-20",
    "commitsSinceTag": 0,
    "sessions": [],
+   "wiki": "wiki/edgefx/",
    "plan": {
     "name": "Two probes, then change a game effect, then new effects",
     "source": "docs/design.md (draft 4, 2026-12-15: the four open questions settled by the owner, the probe's results in, the phases agreed)",
@@ -10031,13 +10032,13 @@ window.EDGE_STATUS = {
      },
      {
       "id": "X2",
-      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.21, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Still to come: a Properties view",
-      "status": "built, tests pending"
+      "title": "Change, built 2026-12-18 in EDGEfx 0.0.9 to 0.0.21, hand tests partly run: Check the Packed Copy (from a modder's questions), Try in Game for copies of one's own, Play Only This for one emitter, Where V looks, and a first slice of changes in plain terms (size, how many, life, speed, colour, hue; agreed by the owner on 2026-12-18). Its tests passed by 2026-12-20, and it is in 0.1.0. Still to come: a Properties view, and changes over a particle's life",
+      "status": "in progress"
      },
      {
       "id": "X3",
-      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built and passed in the game on 2026-12-19 (0.0.25); next, step 2, a sheet from words: its trial passed in the game on 2026-12-19, and From Words... and the Create view passed in the game the same day (0.0.29)",
-      "status": "in progress"
+      "title": "Pictures: its two tests in the game passed on 2026-12-19 (a texture and a .particle swap without a restart; tiles run along the rows, and the speed over a life is how many are played); step 1, Picture... on each emitter (a sheet of the game's or an image of one's own), is built and passed in the game on 2026-12-19 (0.0.25); next, step 2, a sheet from words: its trial passed in the game on 2026-12-19, and From Words... and the Create view passed in the game the same day (0.0.29). In 0.1.0",
+      "status": "done"
      },
      {
       "id": "X4",
@@ -10057,83 +10058,12 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.1.0",
+    "version": null,
     "needs": [
-     "The owner's go, after REDcode 0.10.20"
+     "Nothing gathered yet since 0.1.0. Next, agreed by the owner on 2026-12-20: adding and removing an effect's parts (built on a branch, its buttons' hand test to come), then Detail... on each part"
     ],
-    "state": "gated",
-    "gates": [
-     {
-      "what": "Game Tab with REDcode's Run Game in Tab (REDcode #58), tried by the owner. If REDcode's release comes without it, EDGEfx goes out with the button hidden",
-      "refs": [
-       "FX29"
-      ],
-      "after": true,
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The check's report, written anew after the owner's word, and its Fix button",
-      "refs": [
-       "FX28"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "Install App: a new user gets EDGEfx's app into the game with a button, with no Developer mode",
-      "refs": [
-       "FX27"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The game plays an effect put in place of its own: pistols' muzzle flashes in green, in any save",
-      "refs": [
-       "FX23"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "Three small looks: faster sparks, fx_picture with Claude Code, and a check's report read through",
-      "refs": [
-       "FX24"
-      ],
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The store texts, the changelog and the Nexus description say what EDGEfx does now",
-      "done": "2026-12-19"
-     },
-     {
-      "what": "The packaged extension with the real REDcode in a clean VS Code, and a picture for the store pages",
-      "done": "2026-12-19"
-     },
-     {
-      "what": "EDGEfx's session, on the day: the version, the README's status and the badge set to 0.1.0, and the changelog's section"
-     },
-     {
-      "what": "The Nexus page made, so the release can go there too",
-      "refs": [
-       "FX26"
-      ],
-      "after": true,
-      "done": "2026-12-20"
-     },
-     {
-      "what": "The repo's social preview",
-      "refs": [
-       "FX4"
-      ],
-      "after": true
-     },
-     {
-      "what": "EDGEfx's wiki section, its card and its platform section on edgemodders.ai",
-      "after": true
-     },
-     {
-      "what": "The owner's go",
-      "go": true
-     }
-    ],
+    "state": "nothing gathered",
+    "gates": [],
     "gatesBy": "EDGEfx session (Claude), 2026-12-20"
    },
    "handTests": [
@@ -10363,7 +10293,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's go for the first release, after REDcode 0.10.20",
     "The owner's first animation of V drawing, for the signs in the air"
    ],
    "ownerActions": [
@@ -10545,7 +10474,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-19",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-20",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
