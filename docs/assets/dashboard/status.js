@@ -9503,7 +9503,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-15",
    "commitsSinceTag": 2,
    "sessions": [],
-   "checkedBy": "REDnode maps session, 2026-12-14: the Current Tests page added (no test open for EDGEmap or Hong Kong); the wiki section written in full (ten pages) for 0.2.0; MP9 and MP11 left for the owner",
+   "checkedBy": "REDnode maps session, 2026-12-20: at the owner's yes, the frameworks' 2.51 releases and REDnode 0.97.0 named in EDGEmap's and Hong Kong's READMEs and Nexus descriptions (both pushed to pages 41085 and 41086); neither has run on those final builds; a Fit framing fix is on EDGEmap's main, not released; no test open; MP9 and MP11 left for the owner",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
