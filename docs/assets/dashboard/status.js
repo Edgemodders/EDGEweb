@@ -8747,8 +8747,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "M5",
-      "title": "Install on the phone (PWA)",
-      "status": "planned"
+      "title": "Install on the phone (PWA): adaptive icon, Scan the code on the icon, iPhone hint (built 2026-12-21)",
+      "status": "built, tests pending"
      },
      {
       "id": "C1",
@@ -8802,7 +8802,7 @@ window.EDGE_STATUS = {
     "state": "building",
     "gates": [
      {
-      "what": "M5: installing on the phone (the PWA), checked and finished on Android"
+      "what": "M5: installing on the phone (the PWA), checked and finished on Android (built 2026-12-21; the M5 test on Android left)"
      },
      {
       "what": "M4: a sample mobile app and a guide for modders, on EDGEmobile's docs site"
@@ -8838,6 +8838,14 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmobile session, 2026-12-18 (the platform first, Chooms! later on GitHub only: the owner's choice, 2026-12-18; Chooms!'s C3 test (MB6), C4 (MB2), C5 and the non-Corpo check (MB4) no longer gate it)"
    },
    "handTests": [
+    {
+     "name": "M5 test (installing the app on the phone)",
+     "waits": "other",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "On the owner's Android phone, with the game running and EDGEmobile's tunnel started; about 10 minutes; 2 look steps. Waits on the game folder's repair (emptied 2026-12-20) and REDnode and EDGEmobile deployed again; nothing of EDGEmobile changed in the game for M5 (the loader is on the web, live at mobile.edgemodders.ai from 711f6b5). Built 2026-12-21; tests/loader.mjs, 18 checks in headless Chrome, passed (203 offline in all). docs/design.md, M5 test. Goes on the Current Tests page, with an owner item, once the game can run"
+    },
     {
      "name": "C3 test (Chooms! posts by themselves)",
      "waits": "owner",
@@ -8967,7 +8975,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-18 (REDcode #40 and #41 released for the phone clip; EDGEweb's rules in EDGEmobile's CLAUDE.md)"
+   "checkedBy": "EDGEmobile session, 2026-12-21 (M5 built; its test waits on the game folder's repair)"
   },
   {
    "name": "EDGEmods",
