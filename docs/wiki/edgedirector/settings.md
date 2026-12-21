@@ -56,7 +56,7 @@ From the command palette (`Ctrl+Shift+P`, type `EDGEdirector`), or from the view
 | **Add to Track** | On an animation or a sequence: puts it on the selected actor track at the playhead |
 | **Read the Game**, **Read the Game Again** | Reads characters and animations from your game; again after a game update |
 | **Search...**, **Clear the Search** | In the Animations view (the magnifier): keywords; the hits are listed in the view until cleared. In the command palette: **EDGEdirector Animations: Search...** |
-| **Filter...**, **Clear the Filter** | In every view (the funnel): part of a name or a path, every word required, with `*` and `?`; it narrows whatever the view is showing and stays on until cleared. In the command palette each is named for its view, such as **EDGEdirector Desk: Filter...**. New in the Desk, Project, Library and Sets views in 0.0.63, not run in VS Code yet |
+| **Filter...**, **Clear the Filter** | In every view (the funnel): part of a name or a path, every word required, with `*` and `?`; it narrows whatever the view is showing and stays on until cleared. In the command palette each is named for its view, such as **EDGEdirector Desk: Filter...**. New in the Desk, Project, Library and Sets views in 0.0.63; passed a test by script on 2026-12-21 |
 | **Only What Fits the Selected Actor** | Hides animations for other rigs |
 | **Only the Selected Actor's Own Files** | Shows only the animation files that character carries |
 | **Copy Animation Name**, **Copy Path** | On an animation or a file |

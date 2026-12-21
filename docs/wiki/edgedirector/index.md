@@ -11,7 +11,7 @@ reviewed: 2026-12-20
 
 EDGEdirector is a director's tool for Cyberpunk 2077. You make a **scene**: a timeline that says what each person does, and when. You pick the game's own characters as **actors** and give them **animations** as clips. The point is to make them move in new ways, for the scene you have in mind: the clips can be animations you made yourself, in [REDcode's animation view](../redcode/animations.html) or with [EDGEanim](../redcode/edgeanim.html), and any of the game's own animations beside them. You join the clips so they move as one, and watch it all in a 3D view. Then you play the scene in the running game, on real people, where it belongs.
 
-An animation you made plays in the 3D view, and from 0.0.63 with the game app 0.12.1 it is built to play in the game too: the scene keeps a packed copy of its made clips beside its file, and the game app puts it into the running game before it plays. **That is untested**: it has not run in VS Code or in the game yet. See [Actors and animations](actors.html#animations-made-in-edgefab).
+An animation you made plays in the 3D view, and from 0.0.63 with the game app 0.12.1 it is built to play in the game too: the scene keeps a packed copy of its made clips beside its file, and the game app puts it into the running game before it plays. **That is untested in the game**: its editor half passed a test by script on 2026-12-21 against a stand-in for the game, and it has not run in the game. See [Actors and animations](actors.html#animations-made-in-edgefab).
 
 It has two halves that work on the same scene:
 
@@ -90,7 +90,7 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.65 with the game app 0.12.1, not released (2026-12-21).** The game was updated to 2.51 on 2026-12-08, and EDGEdirector's tests in the game have not been run on it yet; REDnode has a release for 2.51 since 2026-12-14 (0.97.0). The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.66 with the game app 0.12.1, not released (2026-12-21).** The game was updated to 2.51 on 2026-12-08, and EDGEdirector's tests in the game have not been run on it yet; REDnode has a release for 2.51 since 2026-12-14 (0.97.0). The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
