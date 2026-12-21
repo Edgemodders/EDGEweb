@@ -4,7 +4,7 @@ nav_title: The EDGE platform
 section: Start here
 order: 0
 description: "An introduction to EDGE, the modding platform for Cyberpunk 2077 where you and an AI assistant build mods together, and the way into the EDGEmodders wiki."
-reviewed: 2026-12-20
+reviewed: 2026-12-21
 ---
 
 # The EDGE <span class="y">platform</span>
@@ -44,7 +44,7 @@ More toolkits build on those five for particular jobs:
 
 EDGE is made for **game version 2.5** on Windows. A **preview** is released and usable, but young. Each toolkit's Overview has a **Status** section: what was tested in the game, what was not, and what comes next. [Getting started](getting-started.html#how-each-tool-installs-today) says where each tool installs from, and the [FAQ](faq.html#which-game-versions-and-stores-does-it-work-with) covers a game kept on 2.31.
 
-REDsave, a save game manager (0.2.0, a preview), is built into EDGEkit too. It finds saves, keeps sets of them outside the game, clears old ones out of the game's list, and has tools for AI assistants that ask before each move. It has no section here yet: see [REDsave's docs](https://edgemodders.github.io/REDsave/).
+REDsave, a save game manager (0.3.0, a preview), is built into EDGEkit too. It finds saves, with Filter and Search in its side bar view as in the other EDGE tools, keeps sets of them outside the game, clears old ones out of the game's list, and has tools for AI assistants that ask before each move (Connect an Assistant sets up Claude Code for you). It has no section here yet: see [REDsave's docs](https://edgemodders.github.io/REDsave/).
 
 ## Platform benefits
 
