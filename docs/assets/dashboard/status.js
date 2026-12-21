@@ -2516,7 +2516,7 @@ window.EDGE_STATUS = {
       "refs": []
      },
      {
-      "what": "CA-6 run in VS Code 1.101 or later",
+      "what": "CA-6 run in VS Code 1.101 or later with AI features on (not EDGEkit)",
       "refs": []
      },
      {
@@ -3263,11 +3263,11 @@ window.EDGE_STATUS = {
      "note": "Passed 2026-12-20 by the owner, B-1 to B-7, after one fix: the Action Camera filmed from under the city (places of the world and the field of view, measured in the running game and put right). B-1 to B-3, and B-4 as far as Make for Game, as expected by EDGEweb's script on 2026-12-20; left: B-1's Look, and B-5 to B-7 in the game. Built 2026-12-18 (24237e6, 9b1a759): clips for the big man, one pair on several bodies that a script picks by build, and V's Action Camera in the pair's script. Checks pass: check:pair-body, check:pair-game, the scripts compile, the view in Chrome. docs/testing.md, The big man and the camera in a pair (PM4)"
     },
     {
-     "waits": "script",
+     "waits": "other",
      "name": "Connect an Assistant, and how buttons answer, CA-1 to CA-5 in VS Code",
      "steps": 6,
      "status": "partly run",
-     "note": "CA-6 added 2026-12-21 (28dfba6, EDGEfx's Connect pattern): agents in VS Code 1.101 or later see REDcode's MCP server with no click, the menu's grey line says so, the last entry is Reveal the server file; needs a run in a VS Code 1.101 or later. Passed 2026-12-20: CA-1 to CA-3 and CA-5 by EDGEweb's script, CA-5's Look by the owner (\"Yes\"). CA-4 not run: it changes the owner's own Claude Code settings. CA-1 to CA-3 and CA-5 as expected by EDGEweb's script on 2026-12-20; left: CA-5's Look, and CA-4 (Connect Claude Code), only if the owner wants it. Built 2026-12-19 (6126ac4), the owner's two asks for every EDGE tool: the MCP server ships in the extension and is connected from the Project view's ... menu, and EDGEfx's button states are on every page. Checks pass: unit (108), the placed server answers with 72 tools, the states in Chrome. CA-1 to CA-3 and CA-5's hover and flash by script; CA-4 changes the owner's Claude Code settings, so never by script. docs/testing.md, Connect an Assistant, and how buttons answer"
+     "note": "CA-6 needs VS Code 1.101 or later with its AI features on, not EDGEkit (its chat is off on purpose): waits other. Its grey line corrected 2026-12-21 (87b912b, EDGEfx 1cd8735). CA-6 added 2026-12-21 (28dfba6, EDGEfx's Connect pattern): agents in VS Code 1.101 or later see REDcode's MCP server with no click, the menu's grey line says so, the last entry is Reveal the server file; needs a run in a VS Code 1.101 or later. Passed 2026-12-20: CA-1 to CA-3 and CA-5 by EDGEweb's script, CA-5's Look by the owner (\"Yes\"). CA-4 not run: it changes the owner's own Claude Code settings. CA-1 to CA-3 and CA-5 as expected by EDGEweb's script on 2026-12-20; left: CA-5's Look, and CA-4 (Connect Claude Code), only if the owner wants it. Built 2026-12-19 (6126ac4), the owner's two asks for every EDGE tool: the MCP server ships in the extension and is connected from the Project view's ... menu, and EDGEfx's button states are on every page. Checks pass: unit (108), the placed server answers with 72 tools, the states in Chrome. CA-1 to CA-3 and CA-5's hover and flash by script; CA-4 changes the owner's Claude Code settings, so never by script. docs/testing.md, Connect an Assistant, and how buttons answer"
     }
    ],
    "ownerSpotTests": [],
