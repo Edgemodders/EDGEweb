@@ -7394,7 +7394,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDsave",
    "code": "RS",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "Specialist toolkits",
    "role": "Save game manager: finds saves, keeps loadouts of saves outside the game, swaps them in and titles them",
    "stage": "released",
@@ -7441,23 +7441,23 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.3.0",
     "needs": [
-     "Nothing gathered yet since 0.2.0"
+     "The owner's go (RS6)"
     ],
-    "state": "nothing gathered",
+    "state": "ready",
     "gates": [],
-    "gatesBy": "REDnode session (Claude), 2026-12-15"
+    "gatesBy": "REDnode session (Claude), 2026-12-21"
    },
    "handTests": [
     {
      "name": "The clear icons, and a tab after a reload (REDsave 0.3.0)",
      "steps": 2,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "RS5",
-     "note": "The two changes asked at RS4, mended 2026-12-21 (7c5fb11, dce6126): Clear the Search and Clear the Filter both REDcode's Game Assets clear icon (clear-all); the Saves page and a loadout's tab restored after Developer: Reload Window, with their search. Install the rebuilt redsave-0.3.0.vsix, then reload the window (same version number, so VS Code does not ask); reading only. REDsave docs/testing.md, 'The clear icons, and a tab after a reload (0.3.0)'"
+     "note": "Passed by the owner on 2026-12-21, both steps, REDsave 0.3.0 with dce6126: both clear buttons show REDcode's Game Assets clear icon (clear-all), and the Saves page and a loadout's tab come back after a window reload. REDsave docs/testing.md, 'The clear icons, and a tab after a reload (0.3.0)'"
     },
     {
      "name": "Search and Filter in the Saves view, the EDGEfx buttons and Connect an Assistant (REDsave 0.3.0)",
@@ -7519,13 +7519,20 @@ window.EDGE_STATUS = {
     {
      "ref": "RS5",
      "what": "Run REDsave's recheck RS5: install the rebuilt redsave-0.3.0.vsix, look at the two clear icons and reload the window with the Saves page open (2 steps, reading only)",
+     "since": "2026-12-21",
+     "done": "2026-12-21",
+     "outcome": "Passed, both steps"
+    },
+    {
+     "ref": "RS6",
+     "what": "Say whether to release REDsave 0.3.0 (Search and Filter in the Saves view, the EDGEfx buttons, Connect an Assistant, tabs kept across a reload): every hand test of it has passed",
      "since": "2026-12-21"
     }
    ],
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-21 (RS4 passed with two changes asked; both mended in 7c5fb11, the clear icons as REDcode's and the Saves page's tab kept across a window reload; recheck RS5 not run). REDnode session (Claude), 2026-12-21 (REDsave 0.3.0 mended through the night after EDGEweb's script runs: the filter reads all a found save's row shows, a line above the rows names both states, a search shows its hits only, both kept across a restart, the Connect list as EDGEfx's, the cyan focus ring, and folders kept open across a filter or search (EDGEfx's finding; the Saves view had it too); last commit 2dc5ffe). REDnode session (Claude), 2026-12-20 (REDsave 0.3.0 built, f97777f: Filter and Search in the Saves view by the EDGE rule for side bar views, with a7ddee7's buttons; hand test RS4 not run). REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
+   "checkedBy": "REDnode session (Claude), 2026-12-21 (RS5 passed: every hand test of 0.3.0 has passed; 0.3.0 ready, waiting for the owner's go, RS6). REDnode session (Claude), 2026-12-21 (RS4 passed with two changes asked; both mended in 7c5fb11, the clear icons as REDcode's and the Saves page's tab kept across a window reload; recheck RS5 not run). REDnode session (Claude), 2026-12-21 (REDsave 0.3.0 mended through the night after EDGEweb's script runs: the filter reads all a found save's row shows, a line above the rows names both states, a search shows its hits only, both kept across a restart, the Connect list as EDGEfx's, the cyan focus ring, and folders kept open across a filter or search (EDGEfx's finding; the Saves view had it too); last commit 2dc5ffe). REDnode session (Claude), 2026-12-20 (REDsave 0.3.0 built, f97777f: Filter and Search in the Saves view by the EDGE rule for side bar views, with a7ddee7's buttons; hand test RS4 not run). REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redsave"
   },
   {
