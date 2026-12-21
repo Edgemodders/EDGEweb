@@ -682,7 +682,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-19",
-   "updated": "2026-12-19"
+   "updated": "2026-12-21"
   },
   {
    "repo": "REDcode",
@@ -2337,7 +2337,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 24,
+   "commitsSinceTag": 31,
    "sessions": [
     "REDcode"
    ],
@@ -5617,7 +5617,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 10,
+   "commitsSinceTag": 14,
    "sessions": [
     "EDGEmat"
    ],
@@ -7315,7 +7315,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-15",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 12,
+   "commitsSinceTag": 13,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -7437,7 +7437,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 138,
+   "commitsSinceTag": 139,
    "sessions": [
     "EDGEfab"
    ],
@@ -8069,12 +8069,12 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdirector",
    "code": "DR",
-   "ownerSeq": 24,
+   "ownerSeq": 25,
    "currentTests": "https://claude.ai/artifact/S4zrVCFkjpH7AsjpWSuZJY#edgedirector",
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.65",
+   "version": "0.0.66",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-21",
@@ -8945,7 +8945,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -10954,7 +10954,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 1834,
+   "commitsSinceTag": 1843,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
