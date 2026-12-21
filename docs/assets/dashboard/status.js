@@ -7236,7 +7236,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDsave",
    "code": "RS",
-   "ownerSeq": 3,
+   "ownerSeq": 4,
    "group": "Specialist toolkits",
    "role": "Save game manager: finds saves, keeps loadouts of saves outside the game, swaps them in and titles them",
    "stage": "released",
@@ -7293,6 +7293,15 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Search and Filter in the Saves view, and the EDGEfx buttons (REDsave 0.3.0)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "RS4",
+     "note": "Built 2026-12-20 (f97777f), not released: the EDGE rule for side bar views (the owner, through EDGEweb). Install redsave-0.3.0.vsix; reading only. REDsave docs/testing.md, 'Search and Filter in the Saves view (0.3.0)'"
+    },
+    {
      "name": "S5 Assistants and old saves",
      "steps": 14,
      "status": "passed",
@@ -7332,12 +7341,17 @@ window.EDGE_STATUS = {
      "since": "2026-12-05",
      "done": "2026-12-15",
      "outcome": "Passed, all 14 steps"
+    },
+    {
+     "ref": "RS4",
+     "what": "Run REDsave's hand test RS4: install redsave-0.3.0.vsix and check Search, Filter and the buttons (8 steps, reading only)",
+     "since": "2026-12-20"
     }
    ],
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
+   "checkedBy": "REDnode session (Claude), 2026-12-20 (REDsave 0.3.0 built, f97777f: Filter and Search in the Saves view by the EDGE rule for side bar views, with a7ddee7's buttons; hand test RS4 not run). REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redsave"
   },
   {
