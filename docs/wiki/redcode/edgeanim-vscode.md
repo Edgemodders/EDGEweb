@@ -4,7 +4,7 @@ nav_title: EDGEanim in VS Code
 section: REDcode
 order: 7.3
 description: "EDGEanim for VS Code gives animations an icon of their own: start a figure standing still, import a GLB, copy one of the game's animations, or describe a movement; keep it on the Desk while you work, then put it in your mod. Works over REDcode's animation editor."
-reviewed: 2026-12-20
+reviewed: 2026-12-21
 ---
 
 # EDGE<span class="y">anim</span> in VS Code
@@ -38,7 +38,11 @@ Then click the EDGEanim icon in the activity bar: a small figure, waving.
 | **Desk** | What you're working on, outside any mod, kept when you close VS Code. Its title has **Import a GLB** |
 | **Project** | Every animation in the mod you have open, the last changed first. Two that go together name each other |
 | **Library** | The animations in your [EDGE Library](../library.html), ready to use again in any mod |
-| **Animations** | The game's own animation files, 14,016 of them, by folder. The funnel filters them |
+| **Animations** | The game's own animation files, 14,016 of them, by folder |
+
+Every view but Create has a funnel, **Filter...**, on its title (since 0.1.1). It narrows the list to the animations with every word you type in their name, folder or who they're for, in any order, and stays on until **Clear the Filter**. The line above the list says `Filter: "..."` while it's on, and an empty list says the filter emptied it. Folders you had open are open again when you clear it. From anywhere, the Command Palette has **EDGEanim: Filter the Desk...**, **Filter the Project...**, **Filter the Library...** and **Filter Animations...**.
+
+Animations from someone else's [Library](../library.html) item are safe to bring in: since 0.1.1, an animation's name comes from its file name, and nothing it carries can place or remove files outside the Desk or your project.
 
 A dot beside an animation means it has changes you haven't applied yet.
 
