@@ -9987,11 +9987,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 29,
+   "ownerSeq": 30,
    "group": "Specialist toolkits",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "released",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-20",
@@ -10040,15 +10040,48 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.1.1",
     "needs": [
-     "Nothing gathered yet since 0.1.0. Next, agreed by the owner on 2026-12-20: adding and removing an effect's parts (built on a branch, its buttons' hand test to come), then Detail... on each part"
+     "The owner's run of FX30: Parts on a copy's page (7 steps) and Play Live's ring (4 steps)"
     ],
-    "state": "nothing gathered",
-    "gates": [],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "Parts on a copy's page: Add Part..., Add Light..., Starts at, Remove, and fx_parts, in the game",
+      "refs": [
+       "FX30"
+      ]
+     },
+     {
+      "what": "Play Live shows that it plays in the REDnode HUD theme, with a ring set off by a gap",
+      "refs": [
+       "FX30"
+      ]
+     },
+     {
+      "what": "The owner's go",
+      "go": true
+     }
+    ],
     "gatesBy": "EDGEfx session (Claude), 2026-12-20"
    },
    "handTests": [
+    {
+     "name": "Parts, on the page (EDGEfx 0.1.1)",
+     "steps": 7,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX30",
+     "note": "Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
+    },
+    {
+     "name": "Play Live, lit in any theme (EDGEfx 0.1.1)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX30",
+     "note": "Seen in the docs' pictures on 2026-12-20: in the REDnode HUD theme a lit Play Live looked unlit. Now a ring past a gap (media/buttons.css), seen in the smoke test's picture. docs/testing.md, Play Live, lit in any theme"
+    },
     {
      "name": "Game Tab: the game in a tab beside the effect's page (EDGEfx 0.0.33)",
      "steps": 3,
@@ -10449,6 +10482,11 @@ window.EDGE_STATUS = {
      "what": "Once a REDcode build has it: press Game Tab on an effect's page, then Play Live, and see it beside the page (3 steps, in EDGEfx's docs/testing.md)",
      "since": "2026-12-20",
      "done": "2026-12-20"
+    },
+    {
+     "ref": "FX30",
+     "what": "In the F5 window with EDGEfx 0.1.1: Parts on your purple burst (7 steps, one draws a picture for about $0.11), then Play Live's ring in the REDnode HUD theme (4 steps); on the Current Tests page",
+     "since": "2026-12-20"
     }
    ],
    "risks": [
