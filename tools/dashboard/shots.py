@@ -28,7 +28,7 @@ NAMES = {"redagent": "REDagent", "rednode": "REDnode", "redcode": "REDcode", "re
          "edgedeck": "EDGEdeck", "edgebuilder": "EDGEbuilder", "edgewave": "EDGEwave", "edgemat": "EDGEmat",
          "edgefab": "EDGEfab", "edgequest": "EDGEquest", "edgehack": "EDGEhack", "edgedirector": "EDGEdirector",
          "edgekit": "EDGEkit", "edgechat": "EDGEchat", "edgemods": "EDGEmods", "redsave": "REDsave",
-         "edgemap": "EDGEmap"}
+         "edgemap": "EDGEmap", "edgefx": "EDGEfx", "edgespace": "EDGEspace", "edgeguide": "EDGEguide"}
 
 # Words that say the picture is of the running game (or of a window that only exists over it).
 GAME = re.compile(

@@ -151,8 +151,8 @@ window.EDGE_STATUS = {
   "editor": 29,
   "byTool": [
    {
-    "tool": "Wiki",
-    "game": 33,
+    "tool": "EDGEfx",
+    "game": 32,
     "editor": 2
    },
    {
@@ -214,6 +214,11 @@ window.EDGE_STATUS = {
     "tool": "EDGEfab",
     "game": 0,
     "editor": 1
+   },
+   {
+    "tool": "Wiki",
+    "game": 1,
+    "editor": 0
    }
   ]
  },
