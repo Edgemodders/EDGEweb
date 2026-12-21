@@ -862,9 +862,11 @@ window.EDGE_PHASES["EDGEmods"] = {
    "summary": "Browse in VS Code: the EDGEmods side panel (the Mods view) and a mod's tab. Since 2026-12-21 the Mods view has Search and Filter as every EDGE tool's side bar does.",
    "built": "R4b built 2026-11-22; its hand test passed that day. Search and Filter built 2026-12-21 at a29f752, for the owner's rule of 2026-12-20. Search... (the magnifier) asks EDGEmods with loose words and decides what the view lists; a type or tag picked on a mod's page is part of it. Filter... (the funnel) narrows what the view shows, in place, by every word in a mod's name or id. Both show in the view's header and in two lit boxes, each with its own Clear; an empty list says which emptied it; both are kept across restarts. Find a mod became Search...; Open a mod... keeps its picker.",
    "left": [
-    "Hand test 10, for a script: the title bar, the header line and Reload need VS Code"
+    "Hand test 10's steps 2 and 5 to 7: the header line, which VS Code does not draw for a view alone in its container; the owner says what the rule asks then (MD17)"
    ],
-   "refs": [],
+   "refs": [
+    "MD17"
+   ],
    "links": [
     {
      "label": "Hand tests",
@@ -875,8 +877,9 @@ window.EDGE_PHASES["EDGEmods"] = {
    "tests": [
     {
      "name": "Search and Filter in the Mods view: Filter narrows in place, Search asks EDGEmods, both in the header with their Clears, kept across a reload (R4b, the EDGE tools' rule)",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
+     "ref": "MD17",
      "where": "on this PC, in a scratch VS Code profile",
      "time": "about 10 minutes",
      "cost": "nothing",
@@ -901,7 +904,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       { "n": "10", "do": "Clear both; open the Command Palette and type `EDGEmods`", "expect": "EDGEmods: Search... and EDGEmods: Open a mod..., no Find a mod; Clear the Search and Clear the Filter only while each is on; Open a mod... opens a picker" }
      ],
      "report": "The step that went otherwise, with a picture in the HUD theme.",
-     "result": "Not run in VS Code. The panel alone passed 25 checks in headless Chrome on 2026-12-21 (the EDGEmods session), after two agent review passes. Automated: 56 extension tests at a29f752.",
+     "result": "Partly run: by EDGEweb's script in EDGEkit on 2026-12-21 (the VSIX of a29f752), steps 1, 3, 4 and 8 to 10 as expected; steps 2 and 5 to 7 as expected but the header line, which VS Code does not draw for a view alone in its container (MD17, the owner's call). Two small points it saw fixed at cc75d7b (the Clear buttons first in the title bar; an empty focused box cyan). Automated: 56 extension tests; the panel alone, 26 checks in headless Chrome.",
      "source": "EDGEmods docs/testing.md, test 10"
     }
    ]
