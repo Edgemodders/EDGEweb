@@ -113,7 +113,7 @@ The preview and the game are two different players. Today the game differs in th
 | **In**: a clip starts inside its animation | The clip starts from the animation's beginning |
 | **Speed** | The clip plays at normal speed |
 | A clip trimmed short, or looped | Works: the game app moves the actor on, or starts the clip again, on time |
-| A made animation (from REDcode or EDGEanim) | Plays, from the game app 0.12.0 (built, untested), when the scene was saved with the clip's project open or the clip in the Library. Left out when its game file is not with the scene; the clip before it goes on |
+| A made animation (from REDcode or EDGEanim) | Plays, from the game app 0.12.1 (built, untested), when the scene was saved with the clip's project open or the clip in the Library. Left out when its game file is not with the scene; the clip before it goes on |
 | V acts | V's track is left out |
 | A walk moves along | Nobody moves from their mark: an animation's own movement is not applied |
 | Muted tracks | Left out |

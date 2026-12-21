@@ -4,7 +4,7 @@ nav_title: Settings, commands and keys
 section: EDGEdirector
 order: 13
 description: "Every setting, view, command and key of EDGEdirector in VS Code, the buttons of the game app's window, and where EDGEdirector keeps its files on your PC."
-reviewed: 2026-12-08
+reviewed: 2026-12-20
 ---
 
 # Settings, commands and <span class="y">keys</span>
@@ -55,8 +55,8 @@ From the command palette (`Ctrl+Shift+P`, type `EDGEdirector`), or from the view
 | **Refresh the Desk** | Looks at the Desk again |
 | **Add to Track** | On an animation or a sequence: puts it on the selected actor track at the playhead |
 | **Read the Game**, **Read the Game Again** | Reads characters and animations from your game; again after a game update |
-| **Search Animations...**, **Clear the Search** | In the Animations view: keywords, a flat list |
-| **Filter Animations**, **Clear the Animations Filter** | In the Animations view: part of a path or a name, with `*` and `?`; the tree keeps what matches |
+| **Search...**, **Clear the Search** | In the Animations view (the magnifier): keywords; the hits are listed in the view until cleared. In the command palette: **EDGEdirector Animations: Search...** |
+| **Filter...**, **Clear the Filter** | In every view (the funnel): part of a name or a path, every word required, with `*` and `?`; it narrows whatever the view is showing and stays on until cleared. In the command palette each is named for its view, such as **EDGEdirector Desk: Filter...**. New in the Desk, Project, Library and Sets views in 0.0.63, not run in VS Code yet |
 | **Only What Fits the Selected Actor** | Hides animations for other rigs |
 | **Only the Selected Actor's Own Files** | Shows only the animation files that character carries |
 | **Copy Animation Name**, **Copy Path** | On an animation or a file |
