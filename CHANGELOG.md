@@ -17,6 +17,7 @@ How to keep it:
 
 **New**
 
+- Wiki: two of REDnode's tutorials now show their result in the game: the Where am I window of the first overlay app, and the finished heat gauge of the UI Tools tutorial: https://edgemodders.ai/wiki/rednode/ui-tools-tutorial.html
 - Wiki: EDGEwave follows 0.5.0 (2026-12-20): the book button that opens the wiki from each view and editor tab, Connect an Assistant in the Desk's menu, and `voice_take_wem` for assistants: https://edgemodders.ai/wiki/edgewave/settings.html
 - Wiki: EDGEwave follows 0.4.0 (2026-12-18): a quest's voiced lines made into the game's dialogue files through your own Wwise, Pick a game sound to replace, new tracks on top, the Line menu, and the question before any of the game's audio is sent to ElevenLabs: https://edgemodders.ai/wiki/edgewave/voice-lines.html#real-dialogue-through-wwise
 - Wiki: The EDGE Library lists effects, the kind EDGEfx (planned) will keep there: an effect made from one of the game's, taken into any project later: https://edgemodders.ai/wiki/library.html
