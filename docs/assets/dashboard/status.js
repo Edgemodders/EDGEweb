@@ -7378,13 +7378,13 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "Search and Filter in the Saves view, and the EDGEfx buttons (REDsave 0.3.0)",
-     "steps": 8,
+     "name": "Search and Filter in the Saves view, the EDGEfx buttons and Connect an Assistant (REDsave 0.3.0)",
+     "steps": 9,
      "status": "not run",
      "ranBy": "owner",
      "waits": "owner",
      "ref": "RS4",
-     "note": "Built 2026-12-20 (f97777f), not released: the EDGE rule for side bar views (the owner, through EDGEweb). Install redsave-0.3.0.vsix; reading only. REDsave docs/testing.md, 'Search and Filter in the Saves view (0.3.0)'"
+     "note": "Built 2026-12-20 (f97777f), mended 2026-12-21 up to 2dc5ffe, not released. EDGEweb's script runs on scratch saves: first 22 as expected and 4 not, then 41 and 1, then 19 and 2 (a found save's row cut at 300 px, now handled by a shorter date and the tooltip). Folders: VS Code forgot an open folder once a filter or search hid it (EDGEfx's finding); the view now keeps it, and steps 1 and 6 check it. Install redsave-0.3.0.vsix; reading only. REDsave docs/testing.md, 'Search and Filter in the Saves view (0.3.0)'"
     },
     {
      "name": "S5 Assistants and old saves",
@@ -7436,7 +7436,7 @@ window.EDGE_STATUS = {
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-20 (REDsave 0.3.0 built, f97777f: Filter and Search in the Saves view by the EDGE rule for side bar views, with a7ddee7's buttons; hand test RS4 not run). REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
+   "checkedBy": "REDnode session (Claude), 2026-12-21 (REDsave 0.3.0 mended through the night after EDGEweb's script runs: the filter reads all a found save's row shows, a line above the rows names both states, a search shows its hits only, both kept across a restart, the Connect list as EDGEfx's, the cyan focus ring, and folders kept open across a filter or search (EDGEfx's finding; the Saves view had it too); last commit 2dc5ffe). REDnode session (Claude), 2026-12-20 (REDsave 0.3.0 built, f97777f: Filter and Search in the Saves view by the EDGE rule for side bar views, with a7ddee7's buttons; hand test RS4 not run). REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redsave"
   },
   {
