@@ -91,7 +91,7 @@ You need REDnode [installed](install.html) and a save to load. This app is a win
 | Click **Where am I?** | A line under the button with three numbers: V's position |
 | Drag the window by its title bar | It moves, and REDnode remembers the place |
 
-{% include shot.html caption="Where am I" shows="The game in interactive mode with the Where am I window near the top left: its title bar, the Where am I? button and a line with V's X, Y and Z position." %}
+{% include shot.html caption="Where am I" src="/assets/shots/rednode/overlay-apps-where-am-i.jpg" alt="The game in interactive mode at a night market, with the small Where am I window near the top left: its title bar, a red Where am I? button, and under it the line X -1396.9 Y 1325.5 Z 119.1. The yellow overlay cursor is over the game." shows="The game in interactive mode with the Where am I window near the top left: its title bar, the Where am I? button and a line with V's X, Y and Z position." %}
 
 | If | Do this |
 |---|---|

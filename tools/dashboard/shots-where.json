@@ -8,5 +8,6 @@
  "wiki/rednode/mod-editor.md|API Docs": "game",
  "wiki/rednode/save-manager.md|Save here": "game",
  "wiki/edgemap/editor.md|The editor on a loaded city": "editor",
- "wiki/rednode/ui-tools-export.md|An exported zip": "game"
+ "wiki/rednode/ui-tools-export.md|An exported zip": "game",
+ "wiki/redcode/animations.md|The Action Camera": "editor"
 }

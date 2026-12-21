@@ -13,7 +13,7 @@ In this tutorial you make a small gauge on the game's HUD, drawn by the game its
 
 It takes about 20 minutes. The template, Run, Save while it runs, Export and installing the export all passed in game in the UI Workbench's tests; the edits here are small changes to the template.
 
-{% include shot.html caption="The finished gauge" shows="The game's HUD with the Cyberware heat panel at the left: its title, a level bar in the warning colour, the percentage, the mood line Running hot, a raw level line, and the controls window with its slider at the right of the screen." %}
+{% include shot.html caption="The finished gauge" src="/assets/shots/rednode/ui-tools-tutorial-the-finished-gauge.jpg" alt="The game's HUD at a night market. At the left, the CYBERWARE HEAT panel: a level bar in orange at 50%, the line Running hot, Raw level: 50, and a line saying 0 changes from the slider. At the right, under the tracked quest, the Heat Gauge controls window with its Level slider at 50% and a Reset button." shows="The game's HUD with the Cyberware heat panel at the left: its title, a level bar in the warning colour, the percentage, the mood line Running hot, a raw level line, and the controls window with its slider at the right of the screen." %}
 
 ## What you need
 

@@ -145,19 +145,29 @@ window.EDGE_STATUS = {
  "shots": {
   "asOf": "2026-12-20",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 289,
-  "missing": 63,
-  "game": 39,
-  "editor": 24,
+  "taken": 377,
+  "missing": 99,
+  "game": 70,
+  "editor": 29,
   "byTool": [
+   {
+    "tool": "Wiki",
+    "game": 33,
+    "editor": 2
+   },
    {
     "tool": "EDGEchat",
     "game": 4,
     "editor": 8
    },
    {
+    "tool": "REDcode",
+    "game": 5,
+    "editor": 5
+   },
+   {
     "tool": "REDnode",
-    "game": 12,
+    "game": 10,
     "editor": 0
    },
    {
@@ -169,11 +179,6 @@ window.EDGE_STATUS = {
     "tool": "EDGEdirector",
     "game": 6,
     "editor": 0
-   },
-   {
-    "tool": "REDcode",
-    "game": 4,
-    "editor": 2
    },
    {
     "tool": "REDagent",
@@ -209,11 +214,6 @@ window.EDGE_STATUS = {
     "tool": "EDGEfab",
     "game": 0,
     "editor": 1
-   },
-   {
-    "tool": "Wiki",
-    "game": 1,
-    "editor": 0
    }
   ]
  },
