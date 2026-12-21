@@ -17,6 +17,12 @@ inbox) and prints one line for each that it suspects.
                                                      so a tool's session can check its own docs, store and Nexus pictures
 
 It ends with exit code 1 when a picture is suspect or waits for a look, else 0.
+It needs Pillow. Run it without python's -I, which hides a Pillow installed in the user's own site folder.
+
+The rule is for the editor only. The game, a window drawn over the game (REDnode's window debugger
+included) and another program such as Blender keep their own colours: a picture of one that the
+script names goes into shots-theme-ok.json, once looked at, under its path in this repository or,
+for a tool's own picture, under "<repository>/<path>".
 
 The numbers are shares of the picture's pixels, measured on a copy at most 480 px wide:
     hud     near-black with a blue tint, the HUD theme's backgrounds (#08090d, #0c0e14, #10131b, #151925)
