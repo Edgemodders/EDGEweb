@@ -9656,9 +9656,9 @@ window.EDGE_STATUS = {
     {
      "name": "Filter, Search, the buttons and Connect an Assistant (0.2.1, on main)",
      "steps": 14,
-     "status": "not run",
+     "status": "failed",
      "ranBy": "script",
-     "note": "docs/testing.md. Editor only, no game, no Look step, on the Hong Kong starter's map. Built 2026-12-20 at the owner's ask through EDGEweb (ebde8fa, 487cffd): Filter (funnel) on Maps, Project, Markers, Districts and Gangs, Search (magnifier) on Markers only, both states in the header with their own Clear and an empty view naming which emptied it; EDGEfx's buttons.css (f48c8db) on the editor's toolbar and Properties; Connect an Assistant (MCP)... in the Maps view's ... menu (EDGEhack's list, until EDGEfx's agent-agnostic list is described). Step 1 also checks the Fit fix of 2026-12-14. Unit tests 60 passing",
+     "note": "docs/testing.md. Editor only, no game, no Look step, on the Hong Kong starter's map. Built 2026-12-20 at the owner's ask through EDGEweb (ebde8fa, 487cffd): Filter (funnel) on Maps, Project, Markers, Districts and Gangs, Search (magnifier) on Markers only, both states in the header with their own Clear and an empty view naming which emptied it; EDGEfx's buttons.css (f48c8db) on the editor's toolbar and Properties; Connect an Assistant (MCP)... in the Maps view's ... menu (EDGEfx's list, the owner's pattern). Step 1 also checks the Fit fix of 2026-12-14. Script run on the night of 2026-12-20 at ff7ff68: steps 1 to 4, 12 and 13 as expected, 14 not run (no chat in that EDGEkit), 5 to 11 failed: the Filter and Search boxes never opened (box.show() missing). Fixed at a68c2da, with the whole state also on a line above the rows; steps 5 to 11 to run again by script. Unit tests 60 passing",
      "waits": "script"
     },
     {
