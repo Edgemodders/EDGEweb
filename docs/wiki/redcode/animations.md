@@ -308,7 +308,7 @@ For a kick, a throw or any move that drops V's head, the game's first-person vie
 
 The Action Camera was called **Shot** before REDcode 0.10.20. Clips keyed then keep their camera.
 
-{% include shot.html caption="The Action Camera" shows="A made clip for V in the animation view, the view list set to Action and the view outside V's eyes looking at the move from the side, and under the tracks the Action Camera lane with three diamond keys, one picked, and Glide in and Glide out in the timeline's bar." %}
+{% include shot.html caption="The Action Camera" src="/assets/shots/redcode/animations-the-action-camera.png" alt="A made clip for V in the animation view with the view list on Action: V and a woman in profile, a hand of each on the other's shoulder, seen from V's right side. Under the tracks, the Action Camera lane with three diamond keys, the third one picked, and Glide in 0.2 and Glide out 0.25 in the timeline's bar." %}
 
 ### Where V looks
 
@@ -469,7 +469,7 @@ protected cb func OnMyModPair(evt: ref<MyModPairMark>) -> Bool {
 
 Tested in the game by REDcode's developer: two people holding each other's shoulders, marks, a big man and a moving Action Camera.
 
-{% include shot.html caption="The Pair tab" shows="A made clip for V with a second person facing her in the 3D view, and the Pair tab open: both names with Edit, With and Add a Body, the place's Ahead, Side, Up and Facing, Move, Turn, Undo and Redo, Swap Lead and Take Apart, Hold Together with one hold's row, End as It Began, Marks with two marks, and Make for Game at the bottom." %}
+{% include shot.html caption="The Pair tab" src="/assets/shots/redcode/animations-the-pair-tab.png" alt="A made clip for V with an average woman facing V in the 3D view, a hand of each on the other's shoulder, and the Pair tab open: the two clips' names with Edit on the second, With and Add a Body, the second person's place (Ahead 0.5 m, Side 0, Up 0, Facing 180), Move, Turn, Undo and Redo, Swap Lead and Take Apart, and Hold Together with one hold's row." %}
 
 ### Try it: a handshake in the game
 
