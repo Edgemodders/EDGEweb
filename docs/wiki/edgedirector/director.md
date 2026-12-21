@@ -15,7 +15,7 @@ The **game app** is EDGEdirector's app in the game, a REDnode app that REDnode's
 
 **Only the first steps have run in the game so far.** On 2026-11-20 the game app started in the game, listed the Desk, and played a scene of two people through, on time and on the right sides. Everything else on this page is built and was run, by script, against a stand-in for the game: where it says what you will see in the game, read it as what is meant to happen. The pictures of the window here were taken outside the game.
 
-{% include shot.html src="/assets/shots/edgedirector/director-in-game.png" caption="The game app over the game" shows="The game with the game app's window at the right, a scene open and playing: two people in front of V acting their clips, the playhead running on the window's strip." %}
+{% include shot.html src="/assets/shots/edgedirector/director-in-game.jpg" caption="The game app over the game" alt="The game at a night market with the game app's window at the left: the scene Pins Picture playing at 4.6 of 8.8 seconds, the playhead on the strip, Judy Álvarez and Panam Palmer listed in the cast at 8.2 m. In front of V, Judy stands with a hand at her ear and Panam pushes up from the ground." shows="The game with the game app's window at the right, a scene open and playing: two people in front of V acting their clips, the playhead running on the window's strip." %}
 
 | On this page | |
 |---|---|
