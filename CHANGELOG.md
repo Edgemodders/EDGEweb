@@ -17,6 +17,8 @@ How to keep it:
 
 **New**
 
+- Wiki: The EDGE Library says that Use the game path files a copy of one of the game's files under the folders of the file it was copied from: https://edgemodders.ai/wiki/library.html
+
 - Wiki: EDGEdirector's game app page and the platform page show a scene playing in the game, the app's window beside two actors mid-clip: https://edgemodders.ai/wiki/edgedirector/director.html
 - Wiki: two of REDnode's tutorials now show their result in the game: the Where am I window of the first overlay app, and the finished heat gauge of the UI Tools tutorial: https://edgemodders.ai/wiki/rednode/ui-tools-tutorial.html
 - Wiki: EDGEwave follows 0.5.0 (2026-12-20): the book button that opens the wiki from each view and editor tab, Connect an Assistant in the Desk's menu, and `voice_take_wem` for assistants: https://edgemodders.ai/wiki/edgewave/settings.html
