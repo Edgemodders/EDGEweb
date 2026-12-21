@@ -59,7 +59,7 @@ A search, and **Only What Fits the Selected Actor**, in the Animations view stil
 
 | In the view's title bar | Does |
 |---|---|
-| **Search...** (the magnifier) | Decides what is in the view: lists animations whose name or file has every word you type, in any order, as one flat list. The hits stay in the view until **Clear the Search**, which goes back to the folders |
+| **Search...** (the magnifier) | Decides what is in the view: lists animations whose name or file has every word you type, in any order, as one flat list. The words are taken loosely: `sitting` also finds what is named `sit` (0.0.65, not run in VS Code yet). The hits stay in the view until **Clear the Search**, which goes back to the folders |
 | **Filter...** (the funnel) | Narrows whatever the view is showing, the folders or a search's hits, while you type: part of a path or a name, every word required, with `*` and `?` as wildcards. `walk*` keeps files and animations whose name starts with walk, `*_loop` animations that end so, `ep1\*.anims` the files of one folder tree. In the folders, the tree stays, with only what matches in it. It stays on until **Clear the Filter** |
 
 Search and Filter work the same way in every EDGE tool. With both on, the view's own line says both (the search and how much it found, the filter and how much of that it keeps), and each has its own Clear button: clearing the search keeps the filter, and clearing the filter keeps the search's hits. A list that comes up empty says whether the search found nothing or the filter kept nothing. The filter has passed a test by script since 0.0.42; that it narrows a search's hits, and the line with both, are new in 0.0.63 (2026-12-20) and **have not run in VS Code yet**.
