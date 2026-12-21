@@ -7457,7 +7457,7 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "waits": "owner",
      "ref": "RS5",
-     "note": "The two changes asked at RS4, mended 2026-12-21 (7c5fb11): Clear the Search an X and Clear the Filter clear-all, as REDcode's Game Assets view; the Saves page and a loadout's tab restored after Developer: Reload Window, with their search. Install the rebuilt redsave-0.3.0.vsix; reading only. REDsave docs/testing.md, 'The clear icons, and a tab after a reload (0.3.0)'"
+     "note": "The two changes asked at RS4, mended 2026-12-21 (7c5fb11, dce6126): Clear the Search and Clear the Filter both REDcode's Game Assets clear icon (clear-all); the Saves page and a loadout's tab restored after Developer: Reload Window, with their search. Install the rebuilt redsave-0.3.0.vsix, then reload the window (same version number, so VS Code does not ask); reading only. REDsave docs/testing.md, 'The clear icons, and a tab after a reload (0.3.0)'"
     },
     {
      "name": "Search and Filter in the Saves view, the EDGEfx buttons and Connect an Assistant (REDsave 0.3.0)",
@@ -7466,7 +7466,7 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "waits": "nothing",
      "ref": "RS4",
-     "note": "Passed by the owner on 2026-12-21, all 9 steps, REDsave 0.3.0 (not released), with two changes asked: the clear icons as REDcode's (an X to clear a search, clear-all to clear a filter) and the Saves page's tab kept across a window reload. Both mended the same day (7c5fb11); RS5 checks them. REDsave docs/testing.md, 'Search and Filter in the Saves view (0.3.0)'"
+     "note": "Passed by the owner on 2026-12-21, all 9 steps, REDsave 0.3.0 (not released), with two changes asked: REDcode's Game Assets clear icon (clear-all) on both clear buttons and the Saves page's tab kept across a window reload. Both mended the same day (7c5fb11); RS5 checks them. REDsave docs/testing.md, 'Search and Filter in the Saves view (0.3.0)'"
     },
     {
      "name": "S5 Assistants and old saves",
