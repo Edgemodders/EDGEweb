@@ -1,0 +1,8 @@
+{
+ "docs/assets/shots/redcode/viewers-texture.png": "HUD theme; the grey is the checkerboard behind the texture (looked at 2026-12-20)",
+ "docs/assets/shots/edgefab/models-3d-view.png": "HUD theme; the blue is the page's own ticked checkboxes, which a browser draws blue (looked at 2026-12-20)",
+ "docs/assets/shots/rednode/debugging-the-window-debugger-in-the-game.png": "the game, with REDnode's window debugger: Chromium's DevTools draws its own grey, and it is not the editor (looked at 2026-12-20)",
+ "REDnode/nexus/images/09-tools.webp": "the game, with REDnode's window debugger: Chromium's DevTools draws its own grey, and it is not the editor (looked at 2026-12-20)",
+ "REDcode/nexus/images/blender-1.webp": "Blender's own window, not the editor (looked at 2026-12-20)",
+ "EDGEmobile/chooms/dossiers/petrochem/portrait.webp": "a drawing: a logo in black on yellow (looked at 2026-12-20)"
+}
