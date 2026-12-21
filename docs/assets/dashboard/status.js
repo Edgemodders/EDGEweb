@@ -312,7 +312,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-15",
-   "updated": "2026-12-15"
+   "updated": "2026-12-21"
   },
   {
    "repo": "EDGEchat",
@@ -2337,7 +2337,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 5,
+   "commitsSinceTag": 24,
    "sessions": [
     "REDcode"
    ],
@@ -4110,7 +4110,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 22,
+   "commitsSinceTag": 27,
    "sessions": [
     "EDGEdeck"
    ],
@@ -5305,7 +5305,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 6,
+   "commitsSinceTag": 8,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -5598,7 +5598,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 5,
+   "commitsSinceTag": 10,
    "sessions": [
     "EDGEmat"
    ],
@@ -6165,7 +6165,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 57,
+   "commitsSinceTag": 60,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -7306,7 +7306,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-15",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 9,
+   "commitsSinceTag": 12,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -7428,7 +7428,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 136,
+   "commitsSinceTag": 138,
    "sessions": [
     "EDGEfab"
    ],
@@ -8060,12 +8060,12 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdirector",
    "code": "DR",
-   "ownerSeq": 23,
+   "ownerSeq": 24,
    "currentTests": "https://claude.ai/artifact/S4zrVCFkjpH7AsjpWSuZJY#edgedirector",
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.64",
+   "version": "0.0.65",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-21",
@@ -9632,7 +9632,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 6,
+   "commitsSinceTag": 9,
    "sessions": [],
    "checkedBy": "EDGEmap session, 2026-12-20: at the owner's ask through EDGEweb, EDGEmap 0.2.1 on main (ebde8fa, 487cffd): Filter on all five side bar views and Search on Markers, EDGEfx's button states (buttons.css f48c8db, as it is) on the editor and Properties, Connect an Assistant (MCP)... in the Maps view's ... menu; one 14-step editor test, not run, for EDGEweb's script; earlier the same day the REDnode maps session named the frameworks' 2.51 releases in the READMEs and Nexus descriptions; MP9 and MP11 left for the owner",
    "plan": {
@@ -10160,7 +10160,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 12,
+   "commitsSinceTag": 14,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -10939,7 +10939,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-21",
-   "commitsSinceTag": 1816,
+   "commitsSinceTag": 1834,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
