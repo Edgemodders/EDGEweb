@@ -3213,10 +3213,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Two people in the view (PM1), PM-1 to PM-8 in VS Code",
-     "waits": "nothing",
+     "waits": "script",
      "steps": 8,
-     "status": "failed",
-     "note": "PM-2's Look not met (the owner, 2026-12-20, on EDGEweb's picture): the right hands are 6 to 8 inches apart in height around 2.5 s. Ahead and Side move only over the floor; the two made clips meet at different heights. To look into in REDcode (the clips, or Hold Together). PM-1 and PM-3 to PM-8 as expected by EDGEweb's script. PM-1 to PM-8 as expected by EDGEweb's script on 2026-12-20; only PM-2's Look is left, the owner's. Built 2026-12-18 (28dd3cf): a second person beside a made clip, on one clock, placed and kept in the project (the Pair tab). Checks pass: anim-core check:pair (21), both type checks, build, unit 106, and the view in Chrome over the real REDbridge. Scriptable on a copy of C:\\Users\\VYRAL\\Documents\\PairProbe, no game, nothing spent. docs/testing.md, Two people in the view (PM1)"
+     "status": "partly run",
+     "note": "PM-2 rewritten 2026-12-20 (d8d0ec6) after a measurement: the 10 cm height gap is in the two clips (the view draws them exactly), and no Ahead or Side can close it; the step now uses Ahead 1.00, Side 0.20 and expects about 10 cm in height, the meeting being Hold Together's (PM3, passed). Next: EDGEweb's picture at 2.5 s with the new values, for the owner's Look. Before: the owner's Look on 0.93/0.28 was not met (hands 6 to 8 inches apart). PM-1 and PM-3 to PM-8 as expected by EDGEweb's script."
     },
     {
      "name": "A list of pairs of our own (P6)",
