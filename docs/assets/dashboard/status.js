@@ -9552,7 +9552,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-15",
    "commitsSinceTag": 2,
    "sessions": [],
-   "checkedBy": "REDnode maps session, 2026-12-20: at the owner's yes, the frameworks' 2.51 releases and REDnode 0.97.0 named in EDGEmap's and Hong Kong's READMEs and Nexus descriptions (both pushed to pages 41085 and 41086); neither has run on those final builds; a Fit framing fix is on EDGEmap's main, not released; no test open; MP9 and MP11 left for the owner",
+   "checkedBy": "EDGEmap session, 2026-12-20: at the owner's ask through EDGEweb, EDGEmap 0.2.1 on main (ebde8fa, 487cffd): Filter on all five side bar views and Search on Markers, EDGEfx's button states (buttons.css f48c8db, as it is) on the editor and Properties, Connect an Assistant (MCP)... in the Maps view's ... menu; one 14-step editor test, not run, for EDGEweb's script; earlier the same day the REDnode maps session named the frameworks' 2.51 releases in the READMEs and Nexus descriptions; MP9 and MP11 left for the owner",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -9595,15 +9595,34 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
+    "version": "0.2.1",
     "needs": [
-     "EDGEmap 0.2.0 released 2026-12-13 (run 49142038358, the owner's go): Marketplace, Open VSX, GitHub, npm and Nexus page 41085, which stays unpublished until the frameworks support game 2.51 (MP11). Nothing is gathered for a next release"
+     "EDGEmap 0.2.0 released 2026-12-13 (run 49142038358, the owner's go): Marketplace, Open VSX, GitHub, npm and Nexus page 41085, which stays unpublished until the owner publishes it (MP11)",
+     "Gathered on main for 0.2.1: the Fit framing fix (2026-12-14), Filter and Search in the side bar, the EDGE button states, Connect an Assistant (MCP)... (2026-12-20). Its 14-step editor test is not run. At the release, the Nexus summary must name no paid service or assistant (the changelog's line names Claude Code)"
     ],
-    "state": "nothing gathered",
-    "gates": [],
-    "gatesBy": "REDnode maps session, 2026-12-13"
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The 14-step editor test of Filter, Search, the buttons and Connect an Assistant, with the Fit fix (docs/testing.md), by EDGEweb's script",
+      "refs": []
+     },
+     {
+      "what": "The owner's ask for the release",
+      "refs": [],
+      "go": true
+     }
+    ],
+    "gatesBy": "EDGEmap session, 2026-12-20"
    },
    "handTests": [
+    {
+     "name": "Filter, Search, the buttons and Connect an Assistant (0.2.1, on main)",
+     "steps": 14,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Editor only, no game, no Look step, on the Hong Kong starter's map. Built 2026-12-20 at the owner's ask through EDGEweb (ebde8fa, 487cffd): Filter (funnel) on Maps, Project, Markers, Districts and Gangs, Search (magnifier) on Markers only, both states in the header with their own Clear and an empty view naming which emptied it; EDGEfx's buttons.css (f48c8db) on the editor's toolbar and Properties; Connect an Assistant (MCP)... in the Maps view's ... menu (EDGEhack's list, until EDGEfx's agent-agnostic list is described). Step 1 also checks the Fit fix of 2026-12-14. Unit tests 60 passing",
+     "waits": "script"
+    },
     {
      "name": "EDGEmap from a local build, with the real starter (0.2.0, the last test before the first release)",
      "steps": 6,
