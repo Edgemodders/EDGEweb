@@ -3824,22 +3824,22 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": null,
-    "needs": [
-     "On main since 0.24.0: sector.build's particle, effect, decal and occluder objects and a light's hide distance (b508286), collision objects with a fitted box for meshes (99ef23f), in-place edits of the game's own nodes (1603254) copies of game objects (e329054), and #31, pictures at paths of 260 characters or more (805cfeb), checked by the probe; REDcode's smoke test on #31 waits until the game folder is restored",
-     "Before the release, the owner's ask: REDbridge's wiki pages, README and method docs brought up to these, with snippets and a short tutorial for new readers (the wiki changes with the release)"
-    ],
-    "state": "gated",
-    "gates": [
-     {
-      "what": "The probe and REDcode's smoke test on the release build, as before every REDbridge release (both passed on e329054's build on 2026-12-14; on 805cfeb's the probe and mask-check passed, the smoke test waits for the restored game folder)"
-     },
-     {
-      "what": "The owner's go for the release run",
-      "go": true
-     }
-    ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-14"
+     "version": "0.25.0",
+     "needs": [
+      "Steps 1 to 4 of the NCWE review (scene kinds, collision, copies, in-place changes and removals) and #31, prepared on main (609e705); EDGEbuilder's R1 waits on its single-copy and collision-actor removals (asked 2026-12-22)",
+      "Right after the release: the wiki's REDbridge pages, with the new page Building into the world (drafted)"
+     ],
+     "state": "ready",
+     "gates": [
+      {
+       "what": "The probe and REDcode's smoke test on the release build, against the restored game (both passed on main d95c54a on 2026-12-22)"
+      },
+      {
+       "what": "The owner's go for the release run",
+       "go": true
+      }
+     ],
+     "gatesBy": "REDbridge session (GPL borders), 2026-12-22"
    },
    "handTests": [
     {
@@ -4128,7 +4128,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-21 (#31 fixed on main; folder guard in the test scripts after this session's mask-check emptied the game folder)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (0.25.0 prepared; EDGEbuilder's R0 confirms removals in the game)"
   },
   {
    "name": "EDGEdeck",
