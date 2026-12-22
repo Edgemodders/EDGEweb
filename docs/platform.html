@@ -56,6 +56,7 @@
       <tr><td>New props from a model or from words<span class="from">EDGEfab</span></td><td>Turn a 3D model of your own, or a sentence, into a prop the game can use: sized, solid, with levels of detail and materials, in your mod project and ready to place with EDGEbuilder. A released preview. Making things from words uses your own Tripo key. Clothing and Blender files are not there yet.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Quickhacks in plain words<span class="from">EDGEhack</span></td><td>Read every tier of any quickhack from your own game: its cost, upload time, damage and effects. Change them, or make a new quickhack with effects and icons of your own, and try it in the running game. A released preview. Quickhacks for devices and vehicles can be read but not changed yet.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Effects in plain words<span class="from">EDGEfx</span></td><td>Find any of the game&rsquo;s effects and read what it plays in plain words. Make a copy and change its size, how many, how long and its colour, or give it new pictures, and play it in the running game with no restart. The first release, 0.1.0. Particle effects in the world come first; effects on the screen are not editable yet.</td><td><span class="st on">Working</span></td></tr>
+      <tr><td>Animations by clicking the body<span class="from">EDGEanim</span></td><td>Start from a figure standing still or a copy of one of the game&rsquo;s animations, and pose it by clicking a part of the body and dragging, on a timeline. Put two people in one move, holding each other, and write it as files your mod plays with one call. A released preview: clips for V and for two people were played in the game. Making clips from words uses your own Uthana key.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Direct the game&rsquo;s people<span class="from">EDGEdirector</span></td><td>Lay out what the game&rsquo;s own characters do on a timeline, with animations you made in REDcode and EDGEanim and the game&rsquo;s own, and watch it in 3D with no game running. Then play the scene in the running game and adjust it where you stand. Built, not released yet: the editor passed its tests in VS Code; in the game a scene of two people has played through, and the rest is untested there.</td><td><span class="st wip">In progress</span></td></tr>
       <tr><td>Quests in plain words<span class="from">EDGEquest</span></td><td>Read any of the game&rsquo;s quests as steps and lines, and write your own as a short story with places, choices and music. EDGEquest makes the quest files. A released preview: small quests with choices and branches were played in the game. For now a quest has V alone, with subtitles only, and starts when a save loads. Phone calls, other people in a scene and voiced lines are coming.</td><td><span class="st wip">In progress</span></td></tr>
       <tr><td>HTML overlay apps with a UI kit<span class="from">REDnode</span></td><td>Build in-game windows and HUD widgets with HTML, CSS and JavaScript, styled with a ready-made UI kit. Use any web framework, browser dev tools and npm packages instead of Lua and ImGui.</td><td><span class="st on">Working</span></td></tr>
@@ -145,7 +146,6 @@
         <li>Open any game file as readable JSON, edit it, save it back</li>
         <li>Texture and 3D mesh viewers, animations on a body with synced sets, streaming sectors in 3D, a sound player and a TweakDB browser</li>
         <li>In a streaming sector: a picked thing's own materials, camera buttons and right-button fly, selecting many things at once by box, volume or search, the sectors that reach into it as layers, changing what the selection shares in one step, and small scripts that find, select or fix nodes</li>
-        <li>Make animations from words with Uthana, on your own key, or from a GLB made in Blender, as a new clip or in place of a game clip; then edit them: pin a sliding foot, turn a bone, layer another clip, trim, loop, or reshape in Blender, with Undo and Redo</li>
         <li>A Lip Sync editor: a character&rsquo;s lines played on their own head, with the mouth&rsquo;s curves under the voice, and new lines spoken through EDGEwave, added to your mod and said by someone in the game</li>
         <li>The Keys view: one place for the AI service keys every EDGE tool shares, and which tools may read each</li>
         <li>TweakXL language support: start a tweak from any TweakDB record</li>
@@ -154,9 +154,7 @@
         <li>New File: textures from images, atlases, materials and more, from nothing; replace a game sound with a WAV in one step</li>
         <li>A Library view: reuse what you keep in the EDGE Library, EDGEfab's props included</li>
         <li>Your agent sees the same project you do, through <code>redcode-mcp</code></li>
-        <li>Animations on a timeline with the game&rsquo;s own hand poses, clips for V with V&rsquo;s camera and items in V&rsquo;s hand, the game&rsquo;s workspots, and EDGEanim, a REDnode app that makes and plays clips in the running game</li>
-        <li>Two people in one animation: place them, hold a hand on the other&rsquo;s body while both move, film it with the Action Camera, and write it for the game as files your mod plays with one call, for the big man too</li>
-        <li>EDGEanim for VS Code: an icon of its own for animations, with a figure to start from, a Desk, your project&rsquo;s animations, the Library&rsquo;s and the game&rsquo;s, over REDcode&rsquo;s animation view</li>
+        <li>Its animation view is the editor of <a href="#edgeanim">EDGEanim</a>: make and edit clips on a timeline, for V too, and put two people in one animation</li>
         <li>Run Game in Tab: the game in an editor tab beside your files, with a key that gives the mouse back to VS Code</li>
         <li>An index of the whole city, made once on your PC, so the sectors that meet in a place are found in a second or two</li>
         <li>0.10.20, a preview, on the VS Code Marketplace and Open VSX, and built into EDGEkit, with <code>redcode-mcp</code> 0.10.0 for assistants, which Connect an Assistant hands to Claude Code with nothing else to install. Needs REDbridge 0.24.0, which it fetches for you</li>
@@ -453,8 +451,37 @@
   </div>
 </section>
 
+<section id="edgeanim">
+  <h2><span class="id">16</span>Animate people with EDGEanim</h2><div class="rule"></div>
+  <div class="kit">
+    <div>
+      <div class="head"><img src="assets/tools/edgeanim.png" alt=""><div><div class="name">EDGE<span>anim</span></div><div class="role">The animation tools &middot; in VS Code and in the game</div></div></div>
+      <p>Animation tools in three parts that work on the same clips: EDGEanim for VS Code, an icon of its own where you start, keep and find animations; REDcode&rsquo;s animation view, the editor it opens; and a small app in the game. Pose by clicking the body, put two people in one move, and write it for your mod.</p>
+      <ul>
+        <li>Start from a figure standing still, a GLB from Blender, a copy of one of the game&rsquo;s 14,016 animation files, or a sentence (with your own Uthana key)</li>
+        <li>A Desk for work in progress, your project&rsquo;s animations, the EDGE Library&rsquo;s and the game&rsquo;s, each with Filter</li>
+        <li>Any animation on a body in 3D, with muscles, heads and root motion; synced sets and the game&rsquo;s workspots played through</li>
+        <li>A timeline with tracks and blocks: click any part of the body to pose it, the game&rsquo;s own hand poses, its clips found by words, copy and paste between clips</li>
+        <li>Steps that are never lost: pin a sliding foot, key a bone, layer a clip on a hand, trim, loop, freeze, an exit clip, and Edit in Blender both ways</li>
+        <li>Clips for V: V&rsquo;s eyes, where V looks, a phone in V&rsquo;s hand, and the Action Camera that films a move from outside</li>
+        <li>Two people in one animation: place them, hold a hand on the other&rsquo;s body while both move, marks, the big man, and Make for Game, which writes files and a script your mod plays with one call</li>
+        <li>The app in the game, on REDnode: pick a character or V, say what they should do, and watch them do it a minute later</li>
+        <li>EDGEanim for VS Code 0.1.1, a preview, on the VS Code Marketplace, Open VSX and Nexus Mods, and built into EDGEkit, over REDcode 0.10.20. The app in the game 0.2.0, on GitHub, needs REDnode 0.98.1 and Codeware</li>
+      </ul>
+      <div class="links"><a href="wiki/edgeanim/">Wiki</a><a href="https://edgemodders.github.io/REDcode/">Docs</a><a href="https://github.com/Edgemodders/REDcode">GitHub</a></div>
+    </div>
+    <div class="shots">
+      <div class="shot"><img src="assets/shots/redcode/edgeanim-two-people.webp" alt="Two figures in a fight, one kicking, with the Pair tab open: who leads, where the other stands by metres and degrees, and both on one timeline with the Action Camera&rsquo;s keys." loading="lazy"></div>
+      <div class="pair">
+        <div class="shot"><img src="assets/shots/redcode/edgeanim-views.webp" alt="EDGEanim&rsquo;s sidebar: Create with the body, length, name and New, and Describe it under it; the Desk with new_animation, not applied; Project with two animations that go together; and Animations filtered to guitar." loading="lazy"></div>
+        <div class="shot"><img src="assets/shots/redcode/edgeanim-pose.webp" alt="The animation editor on new_animation: a man with his left hand raised, the hand&rsquo;s arrows in the 3D view, and a block named LeftHand on the timeline&rsquo;s first track with a blend after it." loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="edgedirector">
-  <h2><span class="id">16</span>Direct scenes with EDGEdirector</h2><div class="rule"></div>
+  <h2><span class="id">17</span>Direct scenes with EDGEdirector</h2><div class="rule"></div>
   <div class="kit">
     <div>
       <div class="head"><div><div class="name">EDGE<span>director</span></div><div class="role">The director&rsquo;s tool &middot; in VS Code and in the game</div></div></div>
@@ -485,7 +512,7 @@
 </section>
 
 <section id="edgefx">
-  <h2><span class="id">17</span>Make effects with EDGEfx</h2><div class="rule"></div>
+  <h2><span class="id">18</span>Make effects with EDGEfx</h2><div class="rule"></div>
   <div class="kit">
     <div>
       <div class="head"><img src="assets/tools/edgefx.png" alt=""><div><div class="name">EDGE<span>fx</span></div><div class="role">The effects editor &middot; beside REDcode</div></div></div>
@@ -514,7 +541,7 @@
 </section>
 
 <section id="edgekit">
-  <h2><span class="id">18</span>Get it all with EDGEkit</h2><div class="rule"></div>
+  <h2><span class="id">19</span>Get it all with EDGEkit</h2><div class="rule"></div>
   <div class="kit">
     <div>
       <div class="head"><img src="assets/tools/edgekit.png" alt=""><div><div class="name">EDGE<span>kit</span></div><div class="role">The editor app</div></div></div>
@@ -539,7 +566,7 @@
 </section>
 
 <section id="join" class="join">
-  <h2><span class="id">19</span>Build it with us</h2><div class="rule"></div>
+  <h2><span class="id">20</span>Build it with us</h2><div class="rule"></div>
   <p class="big">Bring your <span>mod ideas.</span></p>
   <p>Veterans and beginners alike: try the toolkits, tell us what's missing, and help shape EDGE.</p>
   <div class="cta">

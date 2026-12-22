@@ -69,7 +69,7 @@ EDGEanim does it in the editor you mod in:
 
 | Part | Latest | Where |
 |---|---|---|
-| EDGEanim for VS Code | **0.1.1** (2026-12-21). 0.1.0 came out on 2026-12-20. Needs REDcode 0.10.20 or later | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgeanim), [Open VSX](https://open-vsx.org/extension/edgemodders/edgeanim), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41800), [GitHub](https://github.com/Edgemodders/REDcode/releases/tag/edgeanim-vscode-v0.1.1), and built into [EDGEkit](../edgekit/) 1.143.4 |
+| EDGEanim for VS Code | **0.1.1** (2026-12-21), a preview. 0.1.0 came out on 2026-12-20. Needs REDcode 0.10.20 or later | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgeanim), [Open VSX](https://open-vsx.org/extension/edgemodders/edgeanim), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41800), [GitHub](https://github.com/Edgemodders/REDcode/releases/tag/edgeanim-vscode-v0.1.1), and built into [EDGEkit](../edgekit/) 1.143.4 |
 | The animation editor | In **REDcode 0.10.20** (2026-12-20), a preview. Needs REDbridge 0.24.0 or later | With [REDcode](../redcode/#status) |
 | EDGEanim in the game | **0.2.0** (2026-12-17), for game 2.5. Needs REDnode 0.98.1 or later, Codeware and REDbridge | [GitHub](https://github.com/Edgemodders/REDcode/releases/tag/edgeanim-v0.2.0) only |
 
