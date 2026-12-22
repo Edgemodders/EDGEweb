@@ -96,6 +96,7 @@ How to keep it:
 
 **Fixed**
 
+- Platform page: the pictures keep to their column, so the page no longer scrolls sideways.
 - Wiki: REDcode's TweakDB page named a record the game does not have; its examples now use Items.Preset_Dian_Yinglong: https://edgemodders.ai/wiki/redcode/tweakdb.html
 - The old address https://edgemodders.ai/wiki/edgewave/try-it.html leads to Install and set up EDGEwave again.
 - Landing and platform pages: seven toolkits offer an MCP server, not four; the toolkits build on each other, where the pages said each works alone; EDGEhack is not on the VS Code Marketplace; swapping sound archives into the running game is untested on game 2.5: https://edgemodders.ai/platform.html
