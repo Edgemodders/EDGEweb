@@ -7242,6 +7242,14 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "EK7",
      "note": "The .deb of run 49664811444 (linux branch, 66390a8; artifact kept to 2027-01-14). GitHub's Ubuntu 22.04 runner installed, started and uninstalled it by script. 7.1 passed on the laptop on 2026-12-15 (installed, 1.143.3); it found that the edgekit command stops when NODE_OPTIONS is set, fixed on the linux branch (659513a). 7.2 to 7.9 left. Steps 7.1 to 7.9 in EDGEkit's design, \"The owner's test, part 1\""
+    },
+    {
+     "name": "The tools' top header: a book in an EDGE tool's own side bar header opens its wiki front page (product.json's extensionEnabledApiProposals and the patch for its own view containers; design, \"The tools' top header\")",
+     "steps": "8.1 to 8.7",
+     "status": "not run",
+     "waits": "owner",
+     "ref": "EK8",
+     "note": "By script on the browser build of 6b5845e, 2026-12-22: a test extension 6 of 6 (its book in its own header; refused when unlisted or naming another header), and the real VSIXs of EDGEmat, EDGEfx and EDGEdirector 4 of 4 (each book in its own header, no console error). The app build of 6b5845e passed check-build. Not yet seen on the desktop app by a person"
     }
    ],
    "ownerSpotTests": [],
@@ -7303,6 +7311,11 @@ window.EDGE_STATUS = {
      "ref": "EK7",
      "what": "Install EDGEkit's .deb on the Linux laptop and run steps 7.1 to 7.9 (EDGEkit alone; REDcode and EDGEdeck have no Linux build yet). Only the .deb of run 49664811444: earlier ones add Microsoft's apt repository",
      "since": "2026-12-15"
+    },
+    {
+     "ref": "EK8",
+     "what": "Run EDGEkit's test 8 on this PC: install the 1.143.4 test build (run 50973881643, E:\\Modding\\EDGEkit-build\\k5\\installer-50973881643) and the VSIXs of EDGEmat, EDGEfx and EDGEdirector, then check each tool's book in its side bar's top header (steps 8.1 to 8.7 on the Current Tests page)",
+     "since": "2026-12-22"
     }
    ],
    "risks": [
@@ -7312,7 +7325,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
