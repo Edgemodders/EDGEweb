@@ -29,7 +29,7 @@ Most game files are in a binary format called **CR2W**: data only the game and m
 
 Clicking a game file in the Project view or Game Assets opens the CR2W editor. That covers about forty file types, including entities (`.ent`, `.app`), meshes, atlases (`.inkatlas`), materials (`.mi`, `.mt`, `.mlsetup`, `.mlmask`), animations, rigs, interface widgets, scenes, quests, journals and the world's streaming sectors. [The file types you'll meet](finding.html#the-file-types-youll-meet) says what the common ones are.
 
-- A `.mesh` opens on its [3D view](viewers.html#meshes-in-3d) first, an `.anims` file on its [Animations view](animations.html#the-animation-view), and a `.streamingsector` on its [3D view of the sector](sectors.html). **Tree** switches to the editor, and the 3D view is as you left it when you come back.
+- A `.mesh` opens on its [3D view](viewers.html#meshes-in-3d) first, an `.anims` file on its [Animations view](../edgeanim/watching.html#the-animation-view), and a `.streamingsector` on its [3D view of the sector](sectors.html). **Tree** switches to the editor, and the 3D view is as you left it when you come back.
 - A texture (`.xbm`) opens in the texture viewer. **Open in CR2W Editor** in the Project view's right-click menu shows it in the editor instead, with the image above the grid and the texture's settings (format, compression, flags) in the grid.
 - `.json` and `.csv` files that are CR2W inside, such as the game's localization files, offer the editor under **Open With...**.
 

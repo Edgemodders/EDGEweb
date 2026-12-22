@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: REDcode
 order: 13
 description: "Every REDcode setting with its default and when to change it, the Keys view for the AI service keys the EDGE tools share, every REDcode command with its icon, the keyboard shortcuts, and the editors it adds to Open With."
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 ---
 
 # Settings and <span class="y">commands</span>
@@ -69,7 +69,7 @@ For [Run Game in Tab](viewers.html#the-game-in-a-tab).
 
 ## The Keys view
 
-Some EDGE tools use an AI service on your own account: Uthana for [making animations](animations.html#making-a-clip), and OpenAI, Anthropic, Gemini, ElevenLabs or Tripo in other tools. Each needs your **[API key](../glossary.html#api-key)** for it. The EDGE tools share one store of keys, in VS Code and in the game, so you type each key once. REDcode keeps that store for every EDGE tool in VS Code: the others ask REDcode for a key, and REDcode asks you.
+Some EDGE tools use an AI service on your own account: Uthana for [making animations](../edgeanim/making.html#making-a-clip), and OpenAI, Anthropic, Gemini, ElevenLabs or Tripo in other tools. Each needs your **[API key](../glossary.html#api-key)** for it. The EDGE tools share one store of keys, in VS Code and in the game, so you type each key once. REDcode keeps that store for every EDGE tool in VS Code: the others ask REDcode for a key, and REDcode asks you.
 
 The **Keys** view is in REDcode's sidebar, below LocKeys. It starts folded: click its title to open it. It needs REDbridge 0.18.0 or later, and says so on an older one.
 
@@ -129,7 +129,7 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 | Export to Raw | An arrow out of a box | Converts a game file to PNG, glTF, Ogg and so on under Raw |
 | Import from Raw | An arrow into a screen | Converts it back into the game's format under Archive. Also takes sound effect WAVs named after their hash |
 | Edit in Blender | A pencil | On a `.mesh` under Archive or a `.glb`/`.gltf` under Raw: opens it in Blender and imports each save |
-| Add a Clip from GLB | | On a `.glb` with an animation on the game's rig: makes an animation clip from it on the game's rig, in a set of its own. See [Making a clip](animations.html#making-a-clip) |
+| Add a Clip from GLB | | On a `.glb` with an animation on the game's rig: makes an animation clip from it on the game's rig, in a set of its own. See [Making a clip](../edgeanim/making.html#making-a-clip) |
 | Add to Library... | Books | On a file under Archive: saves it with the files it needs as an item in the EDGE Library |
 | Open as JSON | | Opens the game file as WolvenKit JSON |
 | Open in CR2W Editor | | On a texture: opens it in the CR2W editor |
@@ -207,12 +207,12 @@ The **Library** view sits right under Project, above Game Assets, since REDcode 
 
 | Command | Icon | Does |
 |---|---|---|
-| Generate an Animation from Words | A sparkle | Asks the rig, the words and the length, makes the clip with Uthana and opens it. Paid, with your own key. Needs a project. See [Making a clip](animations.html#making-a-clip) |
+| Generate an Animation from Words | A sparkle | Asks the rig, the words and the length, makes the clip with Uthana and opens it. Paid, with your own key. Needs a project. See [Making a clip](../edgeanim/making.html#making-a-clip) |
 | Add a Clip from GLB | | Makes a clip from a `.glb` on the game's rig, in a set of its own. Needs a project. Also on a `.glb` in the Project view |
 | Replace a Game Clip | | Puts a clip from Uthana or a `.glb` in place of one of the game's clips, in a copy of its set. Needs a project |
-| Find Workspots... | | Searches the game's workspots by words and opens one on its animations. See [Workspots](animations.html#workspots) |
+| Find Workspots... | | Searches the game's workspots by words and opens one on its animations. See [Workspots](../edgeanim/watching.html#workspots) |
 
-The **Make** panel, in the animation view's **Clip** tab, does all three with buttons. Editing a made clip is in its **Edit** tab: see [Editing a made clip](animations.html#editing-a-made-clip). On one of the game's animations, **Edit a Copy** in the animation view makes a copy of your own to edit: on [EDGEanim](edgeanim-vscode.html)'s Desk when you have it, else in your project. Two people in one animation are in its **Pair** tab: see [Two people: the Pair tab](animations.html#two-people-the-pair-tab).
+The **Make** panel, in the animation view's **Clip** tab, does all three with buttons. Editing a made clip is in its **Edit** tab: see [Editing a made clip](../edgeanim/editing.html#editing-a-made-clip). On one of the game's animations, **Edit a Copy** in the animation view makes a copy of your own to edit: on [EDGEanim](../edgeanim/in-vscode.html)'s Desk when you have it, else in your project. Two people in one animation are in its **Pair** tab: see [Two people: the Pair tab](../edgeanim/pairs.html). EDGEanim's own commands are in [its Settings and commands](../edgeanim/settings.html).
 
 ### Lip Sync
 

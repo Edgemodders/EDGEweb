@@ -14,6 +14,7 @@ Find what you see, and do what the row says. For REDcode itself, REDbridge, proj
 | On this page | |
 |---|---|
 | [EDGEanim's views](#edgeanims-views) | Empty views, filters, an older REDcode |
+| [Watching animations](#watching-animations) | Slow to open, bones only, a synced set member not placed |
 | [Making and editing clips](#making-and-editing-clips) | The Make panel, the Edit tab, the timeline, Uthana |
 | [In the game](#in-the-game) | The app, and clips played from your mod |
 
@@ -30,6 +31,14 @@ Find what you see, and do what the row says. For REDcode itself, REDbridge, proj
 | **Watch** on a Library item says it has nothing to play | Its folder in the Library has no animation file. **Show the Folder** opens it |
 | **Open an Animation...** says there are no animations yet | Nothing is on the Desk or in your project. Start one in **Create** |
 | I want to delete what is left on the Desk after uninstalling | The Desk is a folder of its own, `%LOCALAPPDATA%\EDGEanim\desk`. Delete it in File Explorer |
+
+## Watching animations
+
+| You see | Do this |
+|---|---|
+| An animation file takes a long time to open | A large `.anims` file takes about a minute the first time, and is quick after that |
+| An animation shows bones only, no body | Normal for rigs other than the game's base man, woman and big man, such as a vehicle's or the player's: only those have a base body |
+| A synced set member says **not placed** | The game's sync tracks don't say where that clip goes beside this one. Hover the row for the reason. **placed, unsure** means another member fits the same track, so the two may be swapped |
 
 ## Making and editing clips
 

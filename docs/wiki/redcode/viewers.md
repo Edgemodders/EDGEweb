@@ -3,7 +3,7 @@ title: Textures, meshes and sounds
 section: REDcode
 order: 7
 description: "See and hear what a mod is made of in REDcode: the texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's 73,000 sound effects, and replacing one. And the game itself in an editor tab, with Run Game in Tab. Animations and streaming sectors have their own pages."
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 ---
 
 # Textures, meshes and <span class="y">sounds</span>
@@ -14,7 +14,7 @@ REDcode shows game files the way they look and sound, not only as data. Each vie
 |---|---|
 | [Textures](#textures) | The texture viewer |
 | [Meshes in 3D](#meshes-in-3d) | The 3D view, [its light](#the-light), and [which items use a mesh](#which-items-use-a-mesh) |
-| [Animations](#animations) | On their own page, [Animations](animations.html): play, make and edit clips, with the Animation Timeline |
+| [Animations](#animations) | In a section of their own, [EDGEanim](../edgeanim/): play, make and edit clips, with the Animation Timeline |
 | [Streaming sectors](#streaming-sectors) | A piece of the game's world in 3D: on its own page, [The sector view](sectors.html) |
 | [Sounds](#sounds) | The audio player, and its link to the [Lip Sync editor](lipsync.html) |
 | [The game's sound effects](#the-games-sound-effects) | Browse and play all 73,000, and [replace one](#replacing-a-sound) |
@@ -106,7 +106,7 @@ It works for clothing and similar items: shoes, jackets, outfit sets, glasses, h
 
 ## Animations
 
-An animation file (`.anims`) opens on a 3D view of a body playing it. It has its own page, [Animations](animations.html): playing a clip on a body with its muscles, synced sets, making clips from words for an average man or woman, a big man or V, two people in one animation, editing them in steps or on the Animation Timeline, Edit in Blender, and keeping them in the EDGE Library.
+An animation file (`.anims`) opens on a 3D view of a body playing it. Animations have a section of their own in this wiki, [EDGEanim](../edgeanim/), starting with [the animation view](../edgeanim/watching.html): playing a clip on a body with its muscles, synced sets, making clips from words for an average man or woman, a big man or V, two people in one animation, editing them in steps or on the Animation Timeline, Edit in Blender, and keeping them in the EDGE Library.
 
 ## Streaming sectors
 

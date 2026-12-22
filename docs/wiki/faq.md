@@ -32,7 +32,7 @@ No. There are three ways to mod without code:
 |---|---|
 | Ask an assistant in the game | [REDagent](redagent/) writes the mod, shows you every change before it is made, and fixes what goes wrong |
 | Ask an assistant at your desk | [EDGEchat](edgechat/) lets Claude Code build the mod with you, step by step |
-| Use buttons and lists | [EDGEdeck](edgedeck/) manages mods, [EDGEmat](edgemat/) recolors clothes, [EDGEhack](edgehack/) changes quickhacks, [EDGEwave](edgewave/) edits sounds, [EDGEquest](edgequest/) writes quests, [EDGEanim](redcode/edgeanim-vscode.html) poses and moves people, and [EDGEbuilder](edgebuilder/) places objects |
+| Use buttons and lists | [EDGEdeck](edgedeck/) manages mods, [EDGEmat](edgemat/) recolors clothes, [EDGEhack](edgehack/) changes quickhacks, [EDGEwave](edgewave/) edits sounds, [EDGEquest](edgequest/) writes quests, [EDGEanim](edgeanim/in-vscode.html) poses and moves people, and [EDGEbuilder](edgebuilder/) places objects |
 
 Knowing a little helps you ask better questions. It isn't needed to start.
 
@@ -66,7 +66,7 @@ Every EDGE tool is free and open source. Some features use a paid service on you
 | [EDGEmat](edgemat/)'s New Material from words | Your own Google Gemini or OpenAI key, a few cents a picture at the time of writing. Recoloring, and a material from a photo, need no key | [New Material](edgemat/new-material.html) |
 | [EDGEhack](edgehack/)'s icons drawn from words | Your own paid OpenAI key. Uploading your own pictures needs none | [The editor: icons](edgehack/editor.html#icons) |
 | [EDGEwave](edgewave/)'s voice tools | Your own ElevenLabs account and key. Editing and replacing sounds needs none | [Voice tools](edgewave/voices.html) |
-| Animations made from words, in [REDcode](redcode/animations.html#making-a-clip) and [EDGEanim](redcode/edgeanim-vscode.html) | Your own [Uthana](glossary.html#uthana) account and key, $0.10 a second for its main model at the time of writing, charged only when a clip finishes. Posing by hand, the game's animations and GLB files need none | [Uthana](redcode/other-tools.html#uthana) |
+| Animations made from words, in [REDcode](edgeanim/making.html#making-a-clip) and [EDGEanim](edgeanim/in-vscode.html) | Your own [Uthana](glossary.html#uthana) account and key, $0.10 a second for its main model at the time of writing, charged only when a clip finishes. Posing by hand, the game's animations and GLB files need none | [Uthana](redcode/other-tools.html#uthana) |
 | Mods from Nexus Mods | A free Nexus account is enough to download | [Nexus Mods in EDGEdeck](edgedeck/nexus.html) |
 
 A Claude plan and an API key are two different things. A Claude plan can't be used with REDagent: it needs an API key.
@@ -115,7 +115,7 @@ Take your mods out of the game first, then remove the tools. Each tool's page ha
 |---|---|
 | Mods you deployed with EDGEdeck | **Undo deploy**: [Uninstalling EDGEdeck](edgedeck/install.html#uninstalling) |
 | The EDGEkit app, or its extension pack | [The app](edgekit/install.html#uninstalling), [the pack](edgekit/install-pack.html#uninstalling) |
-| REDcode, EDGEanim, EDGEdeck | [REDcode](redcode/install.html#uninstalling), [EDGEanim](redcode/edgeanim-vscode.html#good-to-know) (uninstall it in the Extensions view; its Desk folder stays), [EDGEdeck](edgedeck/install.html#uninstalling) |
+| REDcode, EDGEanim, EDGEdeck | [REDcode](redcode/install.html#uninstalling), [EDGEanim](edgeanim/install.html#uninstalling) (uninstall it in the Extensions view; its Desk folder stays), [EDGEdeck](edgedeck/install.html#uninstalling) |
 | EDGEmat, EDGEwave | [EDGEmat](edgemat/install.html#updating-and-removing), [EDGEwave](edgewave/install.html#updating-and-removing) |
 | EDGEquest, EDGEhack | [EDGEquest](edgequest/install.html#updating-and-uninstalling), [EDGEhack](edgehack/install.html#uninstalling) |
 | REDnode, REDagent, EDGEbuilder | [REDnode](rednode/install.html#removing-rednode), [REDagent](redagent/install.html#removing), [EDGEbuilder](edgebuilder/install.html#uninstalling) |

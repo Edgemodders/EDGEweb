@@ -4,7 +4,7 @@ nav_title: The EDGE platform
 section: Start here
 order: 0
 description: "An introduction to EDGE, the modding platform for Cyberpunk 2077 where you and an AI assistant build mods together, and the way into the EDGEmodders wiki."
-reviewed: 2026-12-21
+reviewed: 2026-12-22
 ---
 
 # The EDGE <span class="y">platform</span>
@@ -22,7 +22,7 @@ EDGE is a family of toolkits. Five of them cover the whole life of a mod, and th
 | Stage | Toolkit | What it does | Latest release |
 |---|---|---|---|
 | Ask | [REDagent](redagent/) | An AI assistant inside the game, powered by Claude. It writes, runs, checks and fixes mods with you while you play | 0.4.1 |
-| Create | [REDcode](redcode/) | An editor for the game's files, built on VS Code. Browse the game's files, change them and pack your mod. [EDGEanim](redcode/edgeanim-vscode.html), its animation editor with an icon of its own, comes beside it | 0.10.20, a preview; EDGEanim 0.1.0 |
+| Create | [REDcode](redcode/) | An editor for the game's files, built on VS Code. Browse the game's files, change them and pack your mod. Its animation view is [EDGEanim](edgeanim/)'s editor | 0.10.20, a preview |
 | Build | [REDbridge](redbridge/) | The helper that reads and writes the game's files for the other tools, with WolvenKit's own code. The tools download it for you | 0.25.0 |
 | Deploy | [EDGEdeck](edgedeck/) | A mod manager. Add mods, turn them on or off, deploy them to the game, and undo | 0.37.0 |
 | Run | [REDnode](rednode/) | The part that runs in the game. Mods load and reload while you play, and draw their windows over the game | 0.81.0 |
@@ -33,6 +33,7 @@ More toolkits build on those five for particular jobs:
 |---|---|---|---|
 | Ask at your desk | [EDGEchat](edgechat/) | The EDGE plugin for Claude Code, Anthropic's AI assistant. One install connects Claude to the running game, the game's files, your mods and their materials, props, quickhacks and quests | 0.2.1 |
 | One install | [EDGEkit](edgekit/) | The EDGEmodders editor: an app for Windows with the EDGE editor tools built in. Or an extension pack that installs them in VS Code | App 1.143.4 and pack 0.9.0, both previews |
+| Animations | [EDGEanim](edgeanim/) | Animation tools. Pose a figure by clicking its body, on a timeline, put two people in one move, and write it for your mod; with an app that plays clips in the game | 0.1.1 for VS Code; the app in the game 0.2.0 |
 | Materials | [EDGEmat](edgemat/) | A material editor. Recolor clothes layer by layer, or make a new material by describing it | 0.5.0, a preview |
 | Props | [EDGEfab](edgefab/) | An asset maker. Turn a 3D model, or your own words, into a prop the game can use, and place it with EDGEbuilder | 0.2.1, a preview |
 | Scenes with people | [EDGEdirector](edgedirector/) | A director's tool. Lay out what the game's people do on a timeline, watch it in 3D, and play and adjust it in the running game | 0.0.38, not released yet; first steps run in the game |

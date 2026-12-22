@@ -36,7 +36,7 @@ Both give you the same tools. The app adds Claude Code, the AI assistant, at its
 | EDGEhack | Change the game's quickhacks and make new ones | [EDGEhack](../edgehack/) |
 | EDGEfab | Turn a 3D model, or your own words, into a prop the game can use | [EDGEfab](../edgefab/) |
 | EDGEmap | Make a new city for the game's map screen, with markers, districts and gangs, baked into a mod | [EDGEmap](../edgemap/) |
-| EDGEanim | Make and edit animations on a body in 3D with a timeline, over REDcode's animation editor | [EDGEanim in VS Code](../redcode/edgeanim-vscode.html) |
+| EDGEanim | Make and edit animations on a body in 3D with a timeline, over REDcode's animation editor | [EDGEanim in VS Code](../edgeanim/in-vscode.html) |
 | EDGEfx | Change the game's effects, its sparks, fire and smoke, in plain terms, and play them in the running game | [EDGEfx](../edgefx/) |
 | REDsave | Search your save games, keep sets of them, name them, and clear old ones out of the game's list | [REDsave's docs](https://edgemodders.github.io/REDsave/) |
 | Redscript IDE, by jac3km4 | Help with redscript, the game's scripting language, for those who write it | |

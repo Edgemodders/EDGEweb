@@ -31,13 +31,13 @@ Folders open when you expand them and show how many files they hold. Click a fil
 |---|---|
 | A texture (`.xbm`) | The [texture viewer](viewers.html#textures) |
 | A mesh (`.mesh`) | The CR2W editor's [3D view](viewers.html#meshes-in-3d) |
-| Animations (`.anims`) | The [Animations view](animations.html#the-animation-view) |
+| Animations (`.anims`) | The [Animations view](../edgeanim/watching.html#the-animation-view) |
 | A streaming sector (`.streamingsector`) | The CR2W editor's [3D view of the sector](sectors.html) |
 | A sound (`.wem`) | The [audio player](viewers.html#sounds) |
 | The sound effect index (`sfx_container.opusinfo`) | The [game sound list](viewers.html#the-games-sound-effects) |
 | Any other game file | The [CR2W editor](editing.html) |
 
-Files opened from Game Assets are **read-only**, and a banner says so. The game's own files are never changed. To change a file, add it to your project first: **Add to Project** in the editor's header does it from the file you are looking at. For an animation, **Edit a Copy** in the animation view makes a copy of your own to change, on [EDGEanim](edgeanim-vscode.html)'s Desk when you have it, else in your project.
+Files opened from Game Assets are **read-only**, and a banner says so. The game's own files are never changed. To change a file, add it to your project first: **Add to Project** in the editor's header does it from the file you are looking at. For an animation, **Edit a Copy** in the animation view makes a copy of your own to change, on [EDGEanim](../edgeanim/in-vscode.html)'s Desk when you have it, else in your project.
 
 A file that takes a moment to open says what it is waiting on, with a spinner.
 

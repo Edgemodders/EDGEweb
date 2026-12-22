@@ -33,7 +33,7 @@ The EDGEkit extension pack is one extension that installs the published EDGE ext
 | [EDGEhack](../edgehack/) | The quickhack editor | Yes (from pack 0.7.1) | Yes |
 | [EDGEfab](../edgefab/) | The asset maker: props from a 3D model or your words | Yes | Yes |
 | [EDGEmap](../edgemap/) | The map maker: new cities for the game's map screen, baked into a mod | Yes (from pack 0.8.0) | Yes (from pack 0.8.0) |
-| [EDGEanim](../redcode/edgeanim-vscode.html) | Animations on a body in 3D with a timeline, over REDcode. Windows x64 | Yes (from pack 0.9.0) | Yes (from pack 0.9.0) |
+| [EDGEanim](../edgeanim/in-vscode.html) | Animations on a body in 3D with a timeline, over REDcode. Windows x64 | Yes (from pack 0.9.0) | Yes (from pack 0.9.0) |
 | [EDGEfx](../edgefx/) | The effects editor: the game's sparks, fire and smoke, changed and played in the game | Yes (from pack 0.9.0) | Yes (from pack 0.9.0) |
 | [REDsave](https://edgemodders.github.io/REDsave/) | The save game manager | Yes | Yes |
 | REDnode HUD | A dark theme in the EDGE house style | Yes | Yes |
@@ -77,7 +77,7 @@ The pack installs the extensions; each still has its own first steps.
 | EDGEhack | Needs REDcode set up. See [Install and set up EDGEhack](../edgehack/install.html) |
 | EDGEfab | Needs Windows x64. A Tripo key only to make props from words. See [Install EDGEfab](../edgefab/install.html) |
 | EDGEmap | Click its icon, then **New Map**. Add to Project needs REDbridge, which REDcode fetches. See [EDGEmap](../edgemap/) |
-| EDGEanim | Needs REDcode 0.10.20 or later, set up. See [EDGEanim in VS Code](../redcode/edgeanim-vscode.html) |
+| EDGEanim | Needs REDcode 0.10.20 or later, set up. See [EDGEanim in VS Code](../edgeanim/in-vscode.html) |
 | EDGEfx | Needs REDcode set up; its Game Tab needs REDcode 0.10.20. See [Install and set up EDGEfx](../edgefx/install.html) |
 | REDnode HUD | Optional: pick it with **Preferences: Color Theme** |
 

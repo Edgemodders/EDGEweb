@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: REDcode
 order: 14
 description: "What to do when REDcode can't find REDbridge or the game, a view is empty, an edit vanishes, a clip won't make or edit, a sector script asks before it runs, lip sync shows no head, a tool gets no key, an import isn't offered, a mod doesn't show in the game, Pack and Play installs instead of swapping, or the game in a tab misbehaves."
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 ---
 
 # Troubleshooting <span class="y">REDcode</span>
@@ -15,7 +15,7 @@ Find what you see in the left column of the group where you're stuck. If it isn'
 |---|---|
 | [Setting up](#setting-up) | Installing, REDbridge, .NET, an empty Game Assets view |
 | [Browsing and viewing](#browsing-and-viewing) | TweakDB, the 3D views, Find Items, animations, sectors, sector scripts, sounds, lip sync |
-| [Making animations](#making-animations) | The Make panel, Uthana, the Edit tab, Blender |
+| [Making animations](#making-animations) | In [EDGEanim's troubleshooting](../edgeanim/troubleshooting.html) now |
 | [Keys](#keys) | The Keys view, a tool that gets no key |
 | [Editing, export and import](#editing-export-and-import) | Edits that vanish, a question before Add to Project, imports that aren't offered, Blender |
 | [Pack, install and the game](#pack-install-and-the-game) | A mod that doesn't show, a game that won't start, Pack and Play, [the game in a tab](#the-game-in-a-tab) |
@@ -79,25 +79,11 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 
 ## Making animations
 
+Animations have a section of their own in this wiki: see [EDGEanim's troubleshooting](../edgeanim/troubleshooting.html) for the Make panel, Uthana, the Edit tab, the timeline, two people and Blender.
+
 | You see | Do this |
 |---|---|
-| There's no **Make** button in the animation view's bar | Since REDcode 0.10.17 the Make panel is in the side column's **Clip** tab, and editing in its **Edit** tab |
-| The **Edit** tab has nothing to edit | It works on a clip made in REDcode or EDGEanim, opened from its own set. For one of the game's animations, press **Edit a Copy**: it makes a copy of your own, on [EDGEanim](edgeanim-vscode.html)'s Desk when you have it, else in your project |
-| Clicking the body of a game animation says it is view-only | Normal: the game's own animations aren't changed. Press **Edit a Copy**, as above. A few can't be copied, such as ones for a body REDcode makes no clips for; the message says so |
-| A clip says it was made with a newer REDcode | Update REDcode. It names the steps this version doesn't know, and leaves the clip as it is |
-| A clip doesn't move | A line under the view says why: it holds one pose, or it only moves the whole rig. Turn on **Root motion** |
-| In the game, V's view is about 15 cm off from **Eyes** | The clip was applied before REDcode 0.10.19. Open it and press **Apply** again |
 | **Try in Game** says the speaking slots were installed in this run | Quit and start the game once. It's needed only the first time |
-| An edit doesn't show | A step changes nothing until **Apply**. Steps not applied yet show in the accent colour |
-| A key I added in Blender is a one-frame flick | The clip has a key on every frame, so your key changes that frame only. Delete the bone's keys around the moment first, or key a few frames |
-| **Make** says why it can't make a clip | Clips are made for an average man or woman, a big man and V, with a project open. Open an animation for one of them, or a project |
-| The timeline's tracks are gone, and only the bar shows | **Hide**, at the right end of the timeline's bar, hid them for more room in the 3D view, and REDcode remembers it. Press **Show** in the same place |
-| REDcode asks for an Uthana key | Making a clip with words uses [Uthana](other-tools.html#uthana) on your own account. Make an account on uthana.com, then paste its key. It is kept in the [Keys view](settings.html#the-keys-view) for every tool |
-| The Uthana row in the Keys view reads `uthana` in small letters | REDbridge 0.18.0 doesn't know the service's name. It works the same; REDbridge 0.19.0 names it. Run **REDcode: Update REDbridge** |
-| REDcode says a clip is already being made | One clip is made at a time, from any animation view. Wait for it to end: the notification shows its stage |
-| REDcode asks **Make It Again** or **Keep Both** | You typed the name of a clip you made before. **Make It Again** replaces it and keeps its id; **Keep Both** makes a new one beside it. Escape makes nothing, and nothing is paid |
-| In the game, a brief T pose before a made clip plays | Seen the first time a clip plays on a character. It looks like the game's side, not the clip's (unverified) |
-| The legs move in a clip that should only use the arms | Make it again with **Upper body only** on: it holds the legs still |
 
 ## Keys
 

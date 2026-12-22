@@ -3,7 +3,7 @@ title: Working with other tools
 section: REDcode
 order: 12
 description: "How REDcode works with EDGEanim, EDGEdeck, EDGEmat, EDGEwave, EDGEbuilder, the EDGE Library, REDnode, EDGEdirector and EDGEfab, the EDGE tools that use your AI keys, Uthana, WolvenKit, Blender and the redscript extension, and the API it offers other VS Code extensions."
-reviewed: 2026-12-20
+reviewed: 2026-12-22
 ---
 
 # Working with other <span class="y">tools</span>
@@ -16,12 +16,12 @@ REDcode does one job, making mods from game files, and leaves the rest to tools 
 
 ## EDGEanim
 
-EDGEanim is the name for REDcode's animation work. It has two parts, and both use REDcode:
+EDGEanim is the name for REDcode's animation work, and has [a section of its own](../edgeanim/) in this wiki. Its editor is REDcode's animation view, and its other two parts use REDcode:
 
 | Part | What it is | Where |
 |---|---|---|
-| [EDGEanim in VS Code](edgeanim-vscode.html) | A small extension, new on 20 December 2026 (0.1.0), that gives animations an icon of their own: **Create**, **Desk**, **Project**, **Library** and **Animations** views. It opens REDcode's own [animation view](animations.html), so every button there works the same | The VS Code Marketplace and Open VSX, as **EDGEanim for Cyberpunk 2077**. It needs REDcode 0.10.20 or later and installs it with itself |
-| [EDGEanim in the game](edgeanim.html) | A REDnode app: make a clip from words in the game and watch a character or V play it | Its own GitHub release |
+| [EDGEanim in VS Code](../edgeanim/in-vscode.html) | A small extension, new on 20 December 2026 (0.1.0; 0.1.1 on 21 December), that gives animations an icon of their own: **Create**, **Desk**, **Project**, **Library** and **Animations** views. It opens REDcode's own [animation view](../edgeanim/watching.html), so every button there works the same | The VS Code Marketplace and Open VSX, as **EDGEanim for Cyberpunk 2077**. It needs REDcode 0.10.20 or later and installs it with itself |
+| [EDGEanim in the game](../edgeanim/game.html) | A REDnode app: make a clip from words in the game and watch a character or V play it | Its own GitHub release |
 
 How EDGEanim in VS Code sits on REDcode:
 
@@ -117,7 +117,7 @@ The bigger loop is still **planned, not built**: write a REDnode mod in REDcode,
 
 ## EDGEdirector and EDGEfab
 
-Each animation REDcode [makes](animations.html#making-a-clip) gets a set of its own and a record beside it, `<name>.edgefab.json` under Raw, saying what it was made from. That is the layout [EDGEfab](../edgefab/) uses for made animations, so [EDGEdirector](../edgedirector/) and EDGEfab read REDcode's clips as their own: see [Animations made in EDGEfab](../edgedirector/actors.html#animations-made-in-edgefab). If EDGEfab has edited a clip, REDcode says so before you make it again. The steps you add in REDcode's [Edit tab](animations.html#editing-a-made-clip) are kept in the same record.
+Each animation REDcode [makes](../edgeanim/making.html#making-a-clip) gets a set of its own and a record beside it, `<name>.edgefab.json` under Raw, saying what it was made from. That is the layout [EDGEfab](../edgefab/) uses for made animations, so [EDGEdirector](../edgedirector/) and EDGEfab read REDcode's clips as their own: see [Animations made in EDGEfab](../edgedirector/actors.html#animations-made-in-edgefab). If EDGEfab has edited a clip, REDcode says so before you make it again. The steps you add in REDcode's [Edit tab](../edgeanim/editing.html#editing-a-made-clip) are kept in the same record.
 
 EDGEfab now covers props and clothing. Animation editing and the [Lip Sync editor](lipsync.html), which began in EDGEfab, are REDcode's.
 
@@ -141,13 +141,13 @@ REDcode isn't a replacement for [WolvenKit](https://github.com/WolvenKit/WolvenK
 
 **Edit in Blender** opens a project model in [Blender](https://www.blender.org/) and imports it back each time you save there. See [Edit in Blender](export-import.html#edit-in-blender).
 
-An animation made in Blender on the game's rig becomes a clip with **From a GLB…** in the animation view's Make panel, or **Add a Clip from GLB** on the `.glb`. See [Making a clip](animations.html#making-a-clip).
+An animation made in Blender on the game's rig becomes a clip with **From a GLB…** in the animation view's Make panel, or **Add a Clip from GLB** on the `.glb`. See [Making a clip](../edgeanim/making.html#making-a-clip).
 
-A clip you made opens in Blender too, on the base body, with **Edit in Blender** in the animation view's Edit tab. Each save there becomes the clip's new start. See [Edit in Blender](animations.html#edit-in-blender) for animations.
+A clip you made opens in Blender too, on the base body, with **Edit in Blender** in the animation view's Edit tab. Each save there becomes the clip's new start. See [Edit in Blender](../edgeanim/editing.html#edit-in-blender) for animations.
 
 ## Uthana
 
-[Uthana](https://uthana.com) is an AI service that makes body motion from a sentence. REDcode's **Generate** sends your words there and fits the motion it sends back onto the game's own skeleton. It is paid, at $0.10 a second for its main model, with your own Uthana account and key, which you set in the [Keys view](settings.html#the-keys-view). You are charged only when a clip finishes. See [Making a clip](animations.html#making-a-clip).
+[Uthana](https://uthana.com) is an AI service that makes body motion from a sentence. REDcode's **Generate** sends your words there and fits the motion it sends back onto the game's own skeleton. It is paid, at $0.10 a second for its main model, with your own Uthana account and key, which you set in the [Keys view](settings.html#the-keys-view). You are charged only when a clip finishes. See [Making a clip](../edgeanim/making.html#making-a-clip).
 
 ## redscript
 

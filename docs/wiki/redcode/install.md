@@ -33,7 +33,7 @@ There are two things to do: install the extension, and answer two questions the 
 | Optional: [EDGEdeck](../edgedeck/) | So Install puts your mod in the game through EDGEdeck, with its undo. Recommended if you use any other mods |
 | Optional: [Blender](https://www.blender.org/) | Only for **Edit in Blender**. REDcode finds it in Program Files or a Steam library |
 | Optional: Node.js 20 or later | Only for `redcode-mcp` from npm, the server for AI assistants. REDcode's own **Connect an Assistant** needs none. See [Assistants and MCP](assistants.html) |
-| Optional: [EDGEanim for VS Code](edgeanim-vscode.html) | An icon of its own for animations, over REDcode's animation view. It needs REDcode 0.10.20 or later |
+| Optional: [EDGEanim for VS Code](../edgeanim/in-vscode.html) | An icon of its own for animations, over REDcode's animation view. It needs REDcode 0.10.20 or later |
 
 REDcode is developed and tested on a game with Phantom Liberty. TweakDB has not been checked on a game without it.
 
