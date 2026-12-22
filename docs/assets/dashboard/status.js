@@ -10105,7 +10105,7 @@ window.EDGE_STATUS = {
     "version": "0.2.1",
     "needs": [
      "EDGEmap 0.2.0 released 2026-12-13 (run 49142038358, the owner's go): Marketplace, Open VSX, GitHub, npm and Nexus page 41085, which stays unpublished until the owner publishes it (MP11)",
-     "Gathered on main for 0.2.1: the Fit framing fix (2026-12-14), Filter and Search in the side bar, the EDGE button states, Connect an Assistant (MCP)... (2026-12-20), the rows' open state after a filter (2026-12-21), the wiki book in the side bar's header (2026-12-22). Its 16-step editor test is partly run; the wiki book's 4-step test waits on EDGEkit's next release. At the release, the Nexus summary must name no paid service or assistant (the changelog's line names Claude Code)"
+     "Gathered on main for 0.2.1: the Fit framing fix (2026-12-14), Filter and Search in the side bar, the EDGE button states, Connect an Assistant (MCP)... (2026-12-20), the rows' open state after a filter (2026-12-21), the wiki book in the side bar's header (2026-12-22). Its 16-step editor test is partly run; the wiki book's 5-step test waits on EDGEkit's next release. At the release, the Nexus summary must name no paid service or assistant (the changelog's line names Claude Code)"
     ],
     "state": "gated",
     "gates": [
@@ -10114,7 +10114,7 @@ window.EDGE_STATUS = {
       "refs": []
      },
      {
-      "what": "The wiki book's 4-step test (docs/testing.md), in an EDGEkit build with 6b5845e or later",
+      "what": "The wiki book's 5-step test (docs/testing.md), in an EDGEkit build with 6b5845e or later",
       "refs": []
      },
      {
@@ -10128,10 +10128,10 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "The wiki book in the side bar's header (0.2.1, on main)",
-     "steps": 4,
+     "steps": 5,
      "status": "not run",
      "ranBy": "script",
-     "note": "docs/testing.md. Built 2026-12-22 at df714ef, the owner's idea and yes (2026-12-21/22) passed on by EDGEweb from EDGEkit's session: a book in the top header of EDGEmap's side bar (viewContainer/title, a proposed menu EDGEkit allows from 6b5845e, no enabledApiProposals) opens https://edgemodders.ai/wiki/edgemap/index.html. Waits on EDGEkit's next release, or a build from its session; EDGEweb's nightly run is paused. Step 4 notes what plain VS Code shows for the entry (it logs an error)",
+     "note": "docs/testing.md. Built 2026-12-22 at df714ef, the owner's idea and yes (2026-12-21/22) passed on by EDGEweb from EDGEkit's session: a book in the top header of EDGEmap's side bar (viewContainer/title, a proposed menu EDGEkit allows from 6b5845e, no enabledApiProposals) opens https://edgemodders.ai/wiki/edgemap/index.html. Since cffa1f8 both books (it and the Maps view's Open the Docs, step 3a) open their pages in a tab of the editor's browser, else the system browser (the owner's word to EDGEkit, 2026-12-22). Waits on EDGEkit's next release, or a build from its session; EDGEweb's nightly run is paused. Step 4 notes what plain VS Code shows for the entry (it logs an error)",
      "waits": "other"
     },
     {
