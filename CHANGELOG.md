@@ -17,6 +17,8 @@ How to keep it:
 
 **New**
 
+- Wiki: EDGEanim has a section of its own, like the other tools: Overview, Install and set up, Try it, EDGEanim in VS Code, the animation view, making, editing, the Animation Timeline, V's eyes and hands, two people, the app in the game, Settings and commands, and Troubleshooting. REDcode's old animation pages send you to the right place in it, and the landing and platform pages have an EDGEanim card and section: https://edgemodders.ai/wiki/edgeanim/
+
 - Wiki: The EDGE Library says that Use the game path files a copy of one of the game's files under the folders of the file it was copied from: https://edgemodders.ai/wiki/library.html
 
 - Wiki: REDcode's animations page shows the Action Camera (the view from the side, with its lane of three keys) and the Pair tab with a second person in the view: https://edgemodders.ai/wiki/redcode/animations.html
