@@ -9186,7 +9186,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB2",
-     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 88 of 91 in (2026-12-22: 23 places taken by the EDGEweb session in the owner's game, Hanako's bar at Embers by the owner; stand-in places allowed by the owner, each described as its picture shows): every person's portrait and body, and Johnny's portrait; everyone complete but 3 places left (Kerry's recording studio, Padre's chapel, El Capitan's car lot; none found yet), each with where to take it in its dossier's checklist (a quest map pin, or none known); the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places",
+     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 89 of 91 in (2026-12-22: 24 places taken by the EDGEweb session in the owner's game, Hanako's bar at Embers by the owner; stand-in places allowed by the owner, each described as its picture shows): every person's portrait and body, and Johnny's portrait; everyone complete but 2 places left (Padre's chapel, El Capitan's car lot; none found yet; Kerry's recording studio became his villa from the garden), each with where to take it in its dossier's checklist (a quest map pin, or none known); the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places",
      "since": "2026-11-21"
     }
    ],
@@ -9197,7 +9197,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-22 (24 dossier places committed today, the last in 1ef32bc; MB2 88 of 91)"
+   "checkedBy": "EDGEmobile session, 2026-12-22 (25 dossier places committed today, the last in ab140f1; MB2 89 of 91)"
   },
   {
    "name": "EDGEmods",
