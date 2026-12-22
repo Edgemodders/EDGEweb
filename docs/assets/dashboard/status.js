@@ -9186,7 +9186,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB2",
-     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 75 of 91 in (2026-12-22, 11 places taken by the EDGEweb session in the owner's game): every person's portrait and body, and Johnny's portrait; Judy, Panam, Jackie, Rogue, River, Misty and Wakako complete; 16 places left (Kerry 3; Dakota, Dino, El Capitan and Hanako 2 each; Viktor, Regina, Padre, Mr. Hands and Kurt 1 each); the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places",
+     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 82 of 91 in (2026-12-22, 18 places taken by the EDGEweb session in the owner's game): every person's portrait and body, and Johnny's portrait; Judy, Panam, Jackie, Rogue, River, Misty, Wakako, Dakota and Mr. Hands complete; 9 places left (Kerry 2; Viktor, Regina, Padre, Dino, El Capitan, Hanako and Kurt 1 each), each with where to take it in its dossier's checklist (a quest map pin, or none known); the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places",
      "since": "2026-11-21"
     }
    ],
@@ -9197,7 +9197,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-22 (11 dossier places committed, 7d01575; MB2 75 of 91)"
+   "checkedBy": "EDGEmobile session, 2026-12-22 (18 dossier places committed, 7d01575 and 1d6ccb6; MB2 82 of 91)"
   },
   {
    "name": "EDGEmods",
