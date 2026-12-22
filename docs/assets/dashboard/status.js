@@ -9870,7 +9870,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-21",
    "commitsSinceTag": 10,
    "sessions": [],
-   "checkedBy": "EDGEmap session, 2026-12-20: at the owner's ask through EDGEweb, EDGEmap 0.2.1 on main (ebde8fa, 487cffd): Filter on all five side bar views and Search on Markers, EDGEfx's button states (buttons.css f48c8db, as it is) on the editor and Properties, Connect an Assistant (MCP)... in the Maps view's ... menu; one 14-step editor test, not run, for EDGEweb's script; earlier the same day the REDnode maps session named the frameworks' 2.51 releases in the READMEs and Nexus descriptions; MP9 and MP11 left for the owner",
+   "checkedBy": "EDGEmap session, 2026-12-22: the wiki book in the side bar's top header (df714ef, the owner's idea through EDGEweb; its 4-step test waits on EDGEkit's next release). Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -9916,12 +9916,16 @@ window.EDGE_STATUS = {
     "version": "0.2.1",
     "needs": [
      "EDGEmap 0.2.0 released 2026-12-13 (run 49142038358, the owner's go): Marketplace, Open VSX, GitHub, npm and Nexus page 41085, which stays unpublished until the owner publishes it (MP11)",
-     "Gathered on main for 0.2.1: the Fit framing fix (2026-12-14), Filter and Search in the side bar, the EDGE button states, Connect an Assistant (MCP)... (2026-12-20). Its 14-step editor test is not run. At the release, the Nexus summary must name no paid service or assistant (the changelog's line names Claude Code)"
+     "Gathered on main for 0.2.1: the Fit framing fix (2026-12-14), Filter and Search in the side bar, the EDGE button states, Connect an Assistant (MCP)... (2026-12-20), the rows' open state after a filter (2026-12-21), the wiki book in the side bar's header (2026-12-22). Its 16-step editor test is partly run; the wiki book's 4-step test waits on EDGEkit's next release. At the release, the Nexus summary must name no paid service or assistant (the changelog's line names Claude Code)"
     ],
     "state": "gated",
     "gates": [
      {
       "what": "The 16-step editor test of Filter, Search, the buttons and Connect an Assistant, with the Fit fix (docs/testing.md): steps 1 to 13 as expected by EDGEweb's script on 2026-12-20; steps 15 and 16 (rows keep their open state after a filter) for the script; step 14 left, in VS Code 1.101+ with AI features on",
+      "refs": []
+     },
+     {
+      "what": "The wiki book's 4-step test (docs/testing.md), in an EDGEkit build with 6b5845e or later",
       "refs": []
      },
      {
@@ -9933,6 +9937,14 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmap session, 2026-12-20"
    },
    "handTests": [
+    {
+     "name": "The wiki book in the side bar's header (0.2.1, on main)",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Built 2026-12-22 at df714ef, the owner's idea and yes (2026-12-21/22) passed on by EDGEweb from EDGEkit's session: a book in the top header of EDGEmap's side bar (viewContainer/title, a proposed menu EDGEkit allows from 6b5845e, no enabledApiProposals) opens https://edgemodders.ai/wiki/edgemap/index.html. Waits on EDGEkit's next release, or a build from its session; EDGEweb's nightly run is paused. Step 4 notes what plain VS Code shows for the entry (it logs an error)",
+     "waits": "other"
+    },
     {
      "name": "Filter, Search, the buttons and Connect an Assistant (0.2.1, on main)",
      "steps": 16,
