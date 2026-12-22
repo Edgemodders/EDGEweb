@@ -3683,7 +3683,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
-   "version": "0.24.0",
+   "version": "0.25.0",
    "lastTag": "v0.24.0",
    "lastTagDate": "2026-12-14",
    "lastCommit": "2026-12-21",
@@ -3803,43 +3803,32 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SK",
-      "title": "sector.build: particle, effect, decal and occluder objects, and a light's hide distance (9 times its radius), with the defaults game 2.51's own sectors hold. Built on main 2026-12-14 (b508286), checked by the probe, not released, not yet tried in the game (whether 2.51 draws a plain decal node is unverified: the game keeps its own decals only cooked). For EDGEbuilder's B5-1 to B5-3 and EDGEfx",
+      "title": "sector.build: particle, effect, decal and occluder objects, and a light's hide distance (9 times its radius), with the defaults game 2.51's own sectors hold. Built on main 2026-12-14 (b508286), checked by the probe, released in 0.25.0 (2026-12-22) (whether 2.51 draws a plain decal node is unverified: the game keeps its own decals only cooked). For EDGEbuilder's B5-1 to B5-3 and EDGEfx",
       "status": "built, tests pending"
      },
      {
       "id": "SC",
-      "title": "sector.build: collision objects (boxes, spheres, capsules, each with its size, place, turn and physics material, under one of the game's collision presets) and a collision box fitted to a mesh or entity, written as the game's plain collision node with the values 2.51's own collision holds. Built on main 2026-12-14 (99ef23f), checked by the probe, not released, not yet tried in the game: whether 2.51 loads a plain collision node from a mod's sector is unverified (the game keeps its own only cooked). For EDGEbuilder's B5-4 and EDGEmap's ground.",
+      "title": "sector.build: collision objects (boxes, spheres, capsules, each with its size, place, turn and physics material, under one of the game's collision presets) and a collision box fitted to a mesh or entity, written as the game's plain collision node with the values 2.51's own collision holds. Built on main 2026-12-14 (99ef23f), checked by the probe, released in 0.25.0 (2026-12-22): whether 2.51 loads a plain collision node from a mod's sector is unverified (the game keeps its own only cooked). For EDGEbuilder's B5-4 and EDGEmap's ground.",
       "status": "built, tests pending"
      },
      {
       "id": "SE",
-      "title": "sector.build: the game's own world edited in place through ArchiveXL (changes: a node moved, turned, scaled, given another resource, appearance or spawner record, single instanced copies and collision actors moved, a moved entity's proxy meshes with it; removals of single copies or actors), each checked against its 2.51 sector; sector.nodes lists collision actors. Built on main 2026-12-14 (1603254), checked by the probe, not released, not yet tried in the game. For EDGEbuilder's edits of the game's world.",
+      "title": "sector.build: the game's own world edited in place through ArchiveXL (changes: a node moved, turned, scaled, given another resource, appearance or spawner record, single instanced copies and collision actors moved, a moved entity's proxy meshes with it; removals of single copies or actors), each checked against its 2.51 sector; sector.nodes lists collision actors. Built on main 2026-12-14 (1603254), checked by the probe, released in 0.25.0 (2026-12-22). For EDGEbuilder's edits of the game's world.",
       "status": "built, tests pending"
      },
      {
       "id": "SP",
-      "title": "sector.build: copies of the game's own things (a copy object names a game entry; entities, lights, sound emitters, particles, effects, decals, occluders and meshes, cooked parts made plain), streaming at the original's distance. Built on main 2026-12-14 (e329054), checked by the probe (a copied light equal to the game's), not released, not yet tried in the game. MCP tools for sector.build asked of REDcode (REDcode #53). Next proposed: doors with their behaviour, after an in-game probe",
+      "title": "sector.build: copies of the game's own things (a copy object names a game entry; entities, lights, sound emitters, particles, effects, decals, occluders and meshes, cooked parts made plain), streaming at the original's distance. Built on main 2026-12-14 (e329054), checked by the probe (a copied light equal to the game's), released in 0.25.0 (2026-12-22). MCP tools for sector.build asked of REDcode (REDcode #53). Next proposed: doors with their behaviour, after an in-game probe",
       "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-     "version": "0.25.0",
-     "needs": [
-      "Steps 1 to 4 of the NCWE review (scene kinds, collision, copies, in-place changes and removals) and #31, prepared on main (609e705); EDGEbuilder's R1 waits on its single-copy and collision-actor removals (asked 2026-12-22)",
-      "Right after the release: the wiki's REDbridge pages, with the new page Building into the world (drafted)"
-     ],
-     "state": "ready",
-     "gates": [
-      {
-       "what": "The probe and REDcode's smoke test on the release build, against the restored game (both passed on main d95c54a on 2026-12-22)"
-      },
-      {
-       "what": "The owner's go for the release run",
-       "go": true
-      }
-     ],
-     "gatesBy": "REDbridge session (GPL borders), 2026-12-22"
+     "version": null,
+     "needs": [],
+     "state": "nothing gathered",
+     "gates": [],
+     "gatesBy": "REDbridge session (GPL borders), 2026-12-22 (0.25.0 released, run 51171642192)"
    },
    "handTests": [
     {
@@ -4128,7 +4117,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (0.25.0 prepared; EDGEbuilder's R0 confirms removals in the game)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (0.25.0 released; wiki brought to it, with the new page Building into the world)"
   },
   {
    "name": "EDGEdeck",

@@ -2,7 +2,7 @@
 title: Troubleshooting REDbridge
 nav_title: Troubleshooting
 section: REDbridge
-order: 2
+order: 3
 description: "What to do when a tool says REDbridge is missing, too old or not starting, when Get REDbridge fails, the .NET runtime is missing, or game files fail to open, and where each tool shows REDbridge and its log."
 reviewed: 2026-11-13
 ---
