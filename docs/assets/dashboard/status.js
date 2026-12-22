@@ -7246,10 +7246,10 @@ window.EDGE_STATUS = {
     {
      "name": "The tools' top header: a book in an EDGE tool's own side bar header opens its wiki front page (product.json's extensionEnabledApiProposals and the patch for its own view containers; design, \"The tools' top header\")",
      "steps": "8.1 to 8.7",
-     "status": "not run",
+     "status": "partly run",
      "waits": "owner",
      "ref": "EK8",
-     "note": "By script on the browser build of 6b5845e, 2026-12-22: a test extension 6 of 6 (its book in its own header; refused when unlisted or naming another header), and the real VSIXs of EDGEmat, EDGEfx and EDGEdirector 4 of 4 (each book in its own header, no console error). The app build of 6b5845e passed check-build. Not yet seen on the desktop app by a person"
+     "note": "By script on the browser build of 6b5845e, 2026-12-22: a test extension 6 of 6 (its book in its own header; refused when unlisted or naming another header), and the real VSIXs of EDGEmat, EDGEfx and EDGEdirector 4 of 4 (each book in its own header, no console error). The app build of 6b5845e passed check-build. The owner, 2026-12-22, on the desktop app: 8.1 to 8.3 passed, the book in EDGEfx's top header (after a reload: a VSIX installed into a running window loads only then). EDGEmat waits for a test copy with a version above the built-in 0.5.0 (the editor keeps a built-in copy over a user copy of the same version). Left: 8.4 to 8.7"
     }
    ],
    "ownerSpotTests": [],
@@ -7325,7 +7325,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
