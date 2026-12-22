@@ -4928,11 +4928,11 @@ window.EDGE_STATUS = {
     {
      "name": "Find again after a game update (Unreleased, in game; R1, EB13)",
      "steps": 5,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "waits": "owner",
      "ref": "EB15",
-     "note": "Built 2026-12-15 (9ba43e5) at the owner's yes to EB13: each removal is checked against the node at its number (REDnode's registry live, REDbridge's sector.nodes for a bake), by global id or by class, file and place, found again and renumbered, or marked not found and left out. Checked outside the game with REDbridge 0.24.0 on 2.51: the Library's removed_doors scene (made on 2.5) has V's door found at 238, where 288 is now trash packaging. Deployed as 0.14.1 test 37 on 2026-12-15 with the game closed; step 4's copy is the Library's Removed Doors moved. docs/testing.md, \"Find again after a game update\""
+     "note": "2026-12-22 on test 39: step 1 failed, V's door not removed. Not find-again: an older fault made a scene opened after a baked one (Box Scene) take that bake as its own and hide nothing. Fixed in 8dcc032, not deployed; the way round meanwhile is to open a scene with no bake first (Removed Doors moved), then Removed Doors. The scene file still says 288, so the step can run again. Built 2026-12-15 (9ba43e5) at the owner's yes to EB13: each removal is checked against the node at its number (REDnode's registry live, REDbridge's sector.nodes for a bake), by global id or by class, file and place, found again and renumbered, or marked not found and left out. Checked outside the game with REDbridge 0.24.0 on 2.51: the Library's removed_doors scene (made on 2.5) has V's door found at 238, where 288 is now trash packaging. Deployed as 0.14.1 test 37 on 2026-12-15 with the game closed; step 4's copy is the Library's Removed Doors moved. docs/testing.md, \"Find again after a game update\""
     },
     {
      "name": "B3e-1 Paths in the editor (Unreleased, in game; B3e)",
