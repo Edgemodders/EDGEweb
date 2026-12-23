@@ -892,13 +892,13 @@ window.EDGE_PHASES["EDGEmods"] = {
      ],
      "before": "The scratch profile with the VSIX installed; open the EDGEmods icon in the activity bar.",
      "steps": [
-      { "n": "1", "do": "Open the EDGEmods icon in the activity bar", "expect": "Both test mods, \"2 mods\"; Search..., Filter..., Refresh and Account in the title bar, no Clear buttons; no Search or Filter line in the header (say if VS Code shows no description while EDGEmods has one view)" },
+      { "n": "1", "do": "Open the EDGEmods icon in the activity bar", "expect": "Both test mods, \"2 mods\"; Search..., Filter..., Refresh and Account in the title bar, no Clear button (one at most later, at the far left, with the clear-all icon: Clear the Filter while a Filter is on, otherwise Clear the Search); no Search or Filter line in the header (say if VS Code shows no description while EDGEmods has one view)" },
       { "n": "2", "do": "**Filter...** (funnel), type `hud`, Enter", "expect": "The list narrows as you type to EDGEmods Test HUD; \"Filter: 1 of the 2 shown\"; header `Filter: \"hud\"`; the funnel filled, Clear the Filter shown, the panel's Filter box lit with its ×" },
       { "n": "3", "do": "**Filter...** again, change it to `clock`, Enter", "expect": "No mods, and \"The Filter \"clock\" hides every mod shown. Clear the Filter to see them.\" with Clear the Filter" },
       { "n": "4", "do": "**Clear the Filter** in the title bar", "expect": "Both mods back; the header line and the Clear button gone" },
       { "n": "5", "do": "**Search...** (magnifier), type `test`, Enter", "expect": "Both test mods as hits, Best match chosen; header `Search: \"test\"`; Clear the Search shown; the Search box lit" },
-      { "n": "6", "do": "**Filter...**, type `hud`, Enter", "expect": "The hits narrowed to EDGEmods Test HUD; header `Search: \"test\" · Filter: \"hud\"`" },
-      { "n": "7", "do": "**Clear the Search**", "expect": "The Filter stays: header `Filter: \"hud\"` only; the Updated list narrowed to EDGEmods Test HUD" },
+      { "n": "6", "do": "**Filter...**, type `hud`, Enter", "expect": "The hits narrowed to EDGEmods Test HUD; header `Search: \"test\" · Filter: \"hud\"`; the title bar's one Clear is now Clear the Filter" },
+      { "n": "7", "do": "**EDGEmods: Clear the Search** from the Command Palette (or the × in the panel's Search box)", "expect": "The Filter stays: header `Filter: \"hud\"` only; the Updated list narrowed to EDGEmods Test HUD; the title bar still shows Clear the Filter. Then Clear the Filter, then Search... `test` again: the title bar's Clear is Clear the Search once more" },
       { "n": "8", "do": "**Search...**, type `zzzzqq`, Enter", "expect": "No mods, and \"No mods match the Search \"zzzzqq\". Clear the Search to see the whole list.\" with Clear the Search" },
       { "n": "9", "do": "**Developer: Reload Window**", "expect": "The Search and the Filter both still on" },
       { "n": "10", "do": "Clear both; open the Command Palette and type `EDGEmods`", "expect": "EDGEmods: Search... and EDGEmods: Open a mod..., no Find a mod; Clear the Search and Clear the Filter only while each is on; Open a mod... opens a picker" }
