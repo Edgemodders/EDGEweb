@@ -3850,17 +3850,31 @@ window.EDGE_STATUS = {
       "id": "SP",
       "title": "sector.build: copies of the game's own things (a copy object names a game entry; entities, lights, sound emitters, particles, effects, decals, occluders and meshes, cooked parts made plain), streaming at the original's distance. Built on main 2026-12-14 (e329054), checked by the probe (a copied light equal to the game's), released in 0.25.0 (2026-12-22). MCP tools for sector.build asked of REDcode (REDcode #53). Next proposed: doors with their behaviour, after an in-game probe",
       "status": "built, tests pending"
+     },
+     {
+      "id": "WB",
+      "title": "Wwise sound banks for EDGEwave's A4 (REDbridge #33): sound.banks, sound.graph (events resolved across banks down to their sounds' media, with the switch or state group a switch container follows and the children per value, and a blend container's game parameter and curves) and sound.bankObjects. REDbridge's own reader, written from the game's banks. Built on main 2026-12-22 (7c73bc2), checked by the probe and against the game's own sfx_container.opusinfo (17,625 events reach exactly its sounds); not released. Not read yet: a music switch's decision tree",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-    "version": null,
-    "needs": [],
-    "state": "nothing gathered",
+    "version": "0.26.0",
+    "needs": [
+     "The owner's go for a release run"
+    ],
+    "state": "ready",
     "gates": [],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-22 (0.25.0 released, run 51171642192)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-22 (#33's sound bank methods on main, 7c73bc2; no in-game part, the probe and the cross-check against the game's opus index pass)"
    },
    "handTests": [
+    {
+     "name": "Probe and cross-checks on the sound bank reader (sound.banks, sound.graph, sound.bankObjects)",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-22, game 2.51, 7c73bc2: all 204 banks and 204,910 objects read with no layout failure; 17,625 events reach exactly the sounds sfx_container.opusinfo groups under them; every bus a sound names is a bus; the whole probe passes (43.9 s)"
+    },
     {
      "name": "sector.build in the game: new objects, collision, copies and edits of the game's own things (hall outside V's apartment, test mod REDbridge Scene Test)",
      "steps": 13,
@@ -4080,6 +4094,11 @@ window.EDGE_STATUS = {
      "who": "REDcode",
      "what": "Its Game view on window.* run with the real game and the owner, which also tries #26's DPI and reclip fixes; #26 closes then",
      "ref": "REDbridge #26"
+    },
+    {
+     "who": "EDGEwave",
+     "what": "Use sound.graph in A4 step 3 once a REDbridge release carries it, raising its minimum; #33 closes then",
+     "ref": "REDbridge #33"
     }
    ],
    "ownerActions": [
@@ -4147,7 +4166,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (0.25.0 released; wiki brought to it, with the new page Building into the world)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (#33's sound bank reader built on main, 7c73bc2, not released)"
   },
   {
    "name": "EDGEdeck",
