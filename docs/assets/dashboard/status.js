@@ -11627,9 +11627,9 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfactory",
    "code": "FT",
-   "ownerSeq": 3,
+   "ownerSeq": 4,
    "group": "In development",
-   "role": "An AI automation and pipeline builder: pipelines of steps that turn a concept into a game-ready asset, as a VS Code extension. How it relates to EDGEfab, which already chains tools for one asset, is the design's first question.",
+   "role": "An AI automation and pipeline builder: a canvas like graph paper where a creator, or an assistant over MCP, wires blocks (text to image, image to views, image to 3D, EDGEfab and EDGEmat steps) into a process from concept to concept art to a game object shown in EDGEfab's Shadow Box. It calls the other EDGE tools rather than replacing them.",
    "stage": "in development",
    "version": "0.0.1",
    "lastTag": null,
@@ -11637,10 +11637,10 @@ window.EDGE_STATUS = {
    "lastCommit": null,
    "commitsSinceTag": null,
    "sessions": [],
-   "checkedBy": "REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "checkedBy": "REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
-    "name": "The design first, then the phases",
-    "source": "docs/design.md, docs/index.md",
+    "name": "The canvas, then running it, then each step of the owner's example",
+    "source": "docs/design.md (draft 1), docs/index.md",
     "phases": [
      {
       "id": "S0",
@@ -11649,7 +11649,37 @@ window.EDGE_STATUS = {
      },
      {
       "id": "D1",
-      "title": "The design's draft 1: the owner's answers to draft 0's seven questions",
+      "title": "The design's draft 1, from the owner's description",
+      "status": "done"
+     },
+     {
+      "id": "F1",
+      "title": "Canvas: paper, palette, blocks, wires, settings panel, save and open",
+      "status": "planned"
+     },
+     {
+      "id": "F2",
+      "title": "Running: order, parallel branches, takes, stale, kept results; Text to image",
+      "status": "planned"
+     },
+     {
+      "id": "F3",
+      "title": "Images to a model: Edit, Upscale, Image to views, Image to 3D, licences",
+      "status": "planned"
+     },
+     {
+      "id": "F4",
+      "title": "Into the game: EDGEfab and EDGEmat blocks, Add to project, Shadow Box",
+      "status": "planned"
+     },
+     {
+      "id": "F5",
+      "title": "Agents: the MCP server and Connect an Assistant",
+      "status": "planned"
+     },
+     {
+      "id": "F6",
+      "title": "Blocks from the other tools' MCP schemas",
       "status": "planned"
      }
     ]
@@ -11666,7 +11696,7 @@ window.EDGE_STATUS = {
    "handTests": [],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's answers to the design's questions (FT3)"
+    "The owner's word on design draft 1 and its phases (FT4)"
    ],
    "ownerActions": [
     {
@@ -11682,11 +11712,19 @@ window.EDGE_STATUS = {
     {
      "ref": "FT3",
      "what": "Answer the seven questions in EDGEfactory's docs/design.md, draft 0, starting with how EDGEfactory relates to EDGEfab",
+     "since": "2026-12-23",
+     "done": "2026-12-23",
+     "outcome": "Answered: EDGEfactory calls the other tools (the second choice), as a canvas of blocks; written up as the design's draft 1"
+    },
+    {
+     "ref": "FT4",
+     "what": "Read EDGEfactory's design draft 1 (docs/design.md) and agree its phases, F1 Canvas first, or say what to change",
      "since": "2026-12-23"
     }
    ],
    "risks": [
-    "Overlap with EDGEfab, which already orchestrates tools for one asset, until the design settles where each tool's part ends"
+    "Paid AI services: each run that calls them needs a spend check, and their terms (a free plan's models may not be the creator's to release) must travel with the asset",
+    "Providers' APIs change; each remote block needs its own adapter"
    ]
   }
  ]
