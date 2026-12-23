@@ -11627,17 +11627,17 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfactory",
    "code": "FT",
-   "ownerSeq": 5,
+   "ownerSeq": 6,
    "group": "In development",
    "role": "An AI automation and pipeline builder: a canvas like graph paper where a creator, or an assistant over MCP, wires blocks (text to image, image to views, image to 3D, EDGEfab and EDGEmat steps) into a process from concept to concept art to a game object shown in EDGEfab's Shadow Box. It calls the other EDGE tools rather than replacing them.",
    "stage": "in development",
-   "version": "0.0.1",
+   "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": null,
    "commitsSinceTag": null,
    "sessions": [],
-   "checkedBy": "REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "checkedBy": "EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
     "name": "The canvas, then running it, then each step of the owner's example",
     "source": "docs/design.md (draft 1, agreed), docs/build-plan.md, docs/index.md",
@@ -11655,7 +11655,7 @@ window.EDGE_STATUS = {
      {
       "id": "F1",
       "title": "Canvas: paper, palette, blocks, wires, settings panel, save and open",
-      "status": "planned"
+      "status": "built, tests pending"
      },
      {
       "id": "F2",
@@ -11693,10 +11693,20 @@ window.EDGE_STATUS = {
     "gates": [],
     "gatesBy": "REDnode session (Claude), 2026-12-23"
    },
-   "handTests": [],
+   "handTests": [
+    {
+     "name": "F1 the canvas: the example laid out, wired, set up, saved and opened again (EDGEfactory 0.1.0)",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "owner",
+     "ref": "FT6",
+     "note": "Built 2026-12-23. In VS Code (F5), no game. By script (npm run smoke, a VS Code of its own with the REDnode HUD theme): steps 1 to 8 nearly whole, passed; one scripted run lost a dropped block, not seen again in the five after it, cause not known. Step 9 is a Look. docs/testing.md, F1 Canvas"
+    }
+   ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "A session of its own to build F1 (FT5)"
+    "The owner's F1 hand test (FT6); F2 Running starts after it passes"
    ],
    "ownerActions": [
     {
@@ -11726,13 +11736,21 @@ window.EDGE_STATUS = {
     {
      "ref": "FT5",
      "what": "Start a Claude session in ../EDGEfactory for it to build F1: its CLAUDE.md's Start here and docs/build-plan.md hold everything it needs",
+     "since": "2026-12-23",
+     "done": "2026-12-23",
+     "outcome": "Started: the session built F1 the same day"
+    },
+    {
+     "ref": "FT6",
+     "what": "Run EDGEfactory's F1 hand test, the canvas (EDGEfactory 0.1.0): 9 steps in VS Code, the last a Look; on the Current Tests page and in docs/testing.md",
      "since": "2026-12-23"
     }
    ],
    "risks": [
     "Paid AI services: each run that calls them needs a spend check, and their terms (a free plan's models may not be the creator's to release) must travel with the asset",
     "Providers' APIs change; each remote block needs its own adapter"
-   ]
+   ],
+   "currentTests": "https://claude.ai/artifact/Vrjz44hwKdtsrQC4EuqWLJ#edgefactory"
   }
  ]
 };
