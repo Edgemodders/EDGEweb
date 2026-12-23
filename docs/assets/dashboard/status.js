@@ -9354,11 +9354,12 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "M5 test (installing the app on the phone)",
-     "waits": "other",
+     "waits": "owner",
+     "ref": "MB7",
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "On the owner's Android phone, with the game running and EDGEmobile's tunnel started; about 10 minutes; 2 look steps. Waits on the game folder's repair (emptied 2026-12-20) and REDnode and EDGEmobile deployed again; nothing of EDGEmobile changed in the game for M5 (the loader is on the web, live at mobile.edgemodders.ai from 711f6b5). Built 2026-12-21; tests/loader.mjs, 18 checks in headless Chrome, passed (203 offline in all). docs/design.md, M5 test. Goes on the Current Tests page, with an owner item, once the game can run"
+     "note": "(MB7) On the owner's Android phone, with the game running and EDGEmobile's tunnel started; about 10 minutes; 2 look steps; all 9 left. Ready since 2026-12-23: EDGEmobile and EDGEphone 0.1.0 deployed again from main 34b3715 after the game folder's repair (the loader is on the web, live at mobile.edgemodders.ai from 711f6b5). Built 2026-12-21; tests/loader.mjs, 18 checks in headless Chrome, passed (203 offline in all). docs/design.md, M5 test; on the Current Tests page (#m5-test)"
     },
     {
      "name": "C3 test (Chooms! posts by themselves)",
@@ -9367,7 +9368,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; REDnode session: the #61 fight events load on 2.51 but no fight has run yet, so step 12 is their first check; REDbridge from a REDnode app works through the shared bridge, kernel.bridge() itself not yet called, for steps 17 to 19); it holds up C3 and so C4 and Chooms!'s release, not EDGEmobile and EDGEphone's (released first, the owner's choice of 2026-12-18). docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02. Deployed again for the test on 2026-12-12 at the owner's ask (main bdb156f: EDGEmobile and EDGEphone 0.1.0, Chooms! 0.2.0, beside REDnode 0.92.0 and REDagent 0.4.7). Stands as written with REDnode 0.101.0 in the game (2026-12-16): nothing in REDnode's changelog since 0.84.0 touches what Chooms! calls"
+     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; REDnode session: the #61 fight events load on 2.51 but no fight has run yet, so step 12 is their first check; REDbridge from a REDnode app works through the shared bridge, kernel.bridge() itself not yet called, for steps 17 to 19); it holds up C3 and so C4 and Chooms!'s release, not EDGEmobile and EDGEphone's (released first, the owner's choice of 2026-12-18). docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02. Deployed again for the test on 2026-12-12 at the owner's ask (main bdb156f: EDGEmobile and EDGEphone 0.1.0, Chooms! 0.2.0, beside REDnode 0.92.0 and REDagent 0.4.7). Stands as written with REDnode 0.102.1 in the game: nothing in REDnode's changelog since 0.84.0 touches what Chooms! calls. Deployed again on 2026-12-23 at the owner's word (main 34b3715, with the dossier pictures of 2026-12-22) after the game folder's repair; REDagent in REDnode's own folder, REDbridge not installed (step 17 gets it)"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -9472,13 +9473,18 @@ window.EDGE_STATUS = {
      "since": "2026-11-25"
     },
     {
+     "ref": "MB7",
+     "what": "Run the M5 test on your Android phone: installing EDGEmobile's app (docs/design.md, M5 test; 9 steps, 2 of them looks; about 10 minutes, with the game running and the tunnel started). On the Current Tests page",
+     "since": "2026-12-23"
+    },
+    {
      "ref": "MB1",
      "what": "Create EDGEmobile's Nexus page, the platform only (Chooms! gets none since 2026-12-18: it needs paid services, which stay off Nexus)",
      "since": "2026-11-16"
     },
     {
      "ref": "MB2",
-     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 89 of 91 in (2026-12-22: 24 places taken by the EDGEweb session in the owner's game, Hanako's bar at Embers by the owner; stand-in places allowed by the owner, each described as its picture shows): every person's portrait and body, and Johnny's portrait; everyone complete but 2 places left (Padre's chapel, El Capitan's car lot; none found yet; Kerry's recording studio became his villa from the garden), each with where to take it in its dossier's checklist (a quest map pin, or none known); the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places",
+     "what": "Drop photo mode pictures into Chooms!'s dossiers (chooms/dossiers/) when you have them (for C4). 89 of 91 in (2026-12-22: 24 places taken by the EDGEweb session in the owner's game, Hanako's bar at Embers by the owner; stand-in places allowed by the owner, each described as its picture shows): every person's portrait and body, and Johnny's portrait; everyone complete but 2 places left (Padre's chapel, El Capitan's car lot; none found yet; Kerry's recording studio became his villa's lounge), each with where to take it in its dossier's checklist (a quest map pin, or none known); the gangs and 4 corporations use the game's own logos (read on the player's PC), Biotechnica and Petrochem drawn marks; still to take: the other people's places",
      "since": "2026-11-21"
     }
    ],
@@ -9489,7 +9495,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-22 (25 dossier places committed today, the last in ab140f1; MB2 89 of 91)"
+   "checkedBy": "EDGEmobile session, 2026-12-23 (deployed again after the game folder's repair; M5 test (MB7) and C3 test (MB6) ready on the Current Tests page)"
   },
   {
    "name": "EDGEmods",
