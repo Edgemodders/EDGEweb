@@ -10899,7 +10899,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "passed",
      "ranBy": "script",
-     "note": "On screen, 2026-12-21, EDGEweb's nightly run on 1de97b4 in EDGEkit: 44 as expected. Not as expected: with a search and a filter on, Effects' title buttons cut its header while pointed at (the owner's question for every tool). Its smaller points fixed in fa46636 and efccda6 (a Desk folder a filter hid comes back as it was); npm run smoke 111 of 111 on efccda6. docs/testing.md, Search and Filter"
+     "note": "On screen, 2026-12-21, EDGEweb's nightly run on 1de97b4 in EDGEkit: 44 as expected. Not as expected: with a search and a filter on, Effects' title buttons cut its header while pointed at (the owner's question for every tool). Its smaller points fixed in fa46636 and efccda6 (a Desk folder a filter hid comes back as it was); npm run smoke 111 of 111 on efccda6. Since e04b7f0 (the owner's yes, 2026-12-23): one Clear button, the clear-all icon, Clear the Filter first, then Clear the Search; not yet seen on screen. docs/testing.md, Search and Filter"
     },
     {
      "name": "Parts, on the page (EDGEfx 0.1.1)",
@@ -11329,7 +11329,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-22",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-23",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
