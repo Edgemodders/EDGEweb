@@ -7051,8 +7051,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "H7",
-      "title": "Visuals from EDGEfx (agreed by the owner 2026-12-21): an EDGEfx effect plays when a quickhack lands, through REDnode's On land; the spike first, once the game folder is restored",
-      "status": "planned"
+      "title": "Visuals from EDGEfx (agreed by the owner 2026-12-21): an EDGEfx effect plays when a quickhack lands, through REDnode's On land. The spike H7.1 passed in the game on 2026-12-23; next H7.2 (REDnode's playEffect), then H7.3 (EDGEhack's Visuals)",
+      "status": "in progress"
      }
     ]
    },
@@ -7100,11 +7100,11 @@ window.EDGE_STATUS = {
     {
      "name": "H7.1 Visuals spike, in the game (a REDnode app, no EDGEhack build)",
      "steps": 12,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "EH6",
-     "note": "Written 2026-12-21 (EDGEhack 8d758b3; the app in Projects/EDGEhack_H7_spike): an EDGEfx effect played when Overheat lands, at the spot, attached to a slot or moved with the person; once, for the burn or a set time; on a death, a machine, a spread and a save load. Checked outside the game against a stand-in REDnode. The game folder is restored (2026-12-22); on the owner's Current Tests page as EH6. EDGEhack docs/testing.md, \"H7.1 Visuals spike\""
+     "note": "Passed in the game on 2026-12-23, all 12 steps (app 0.1.1, REDnode 0.102.2; EDGEhack ad908b9): at the spot or attached to the Chest slot (follows the person), moved by the app, ends with the burn or a set time, a death seen at once, a drone, a spread (an effect per person reached), a save load (nothing left). 0.1.1 fixed an early end on one missed lookup of the person. Decided after it: At death is a choice per visual (Ends after, 1 s by default, or Plays on). Written 2026-12-21 (EDGEhack 8d758b3; the app in Projects/EDGEhack_H7_spike): an EDGEfx effect played when Overheat lands, at the spot, attached to a slot or moved with the person; once, for the burn or a set time; on a death, a machine, a spread and a save load. Checked outside the game against a stand-in REDnode. The game folder is restored (2026-12-22); on the owner's Current Tests page as EH6. EDGEhack docs/testing.md, \"H7.1 Visuals spike\""
     },
     {
      "name": "Button states (EDGEhack 0.1.6), as EDGEfx's buttons.css",
@@ -7233,7 +7233,7 @@ window.EDGE_STATUS = {
      "ref": "EH6",
      "what": "Run EDGEhack's H7.1 Visuals spike in the game (Current Tests EH6; EDGEhack docs/testing.md, \"H7.1 Visuals spike\", 12 steps, REDnode's Test timer): an effect made in EDGEfx played when Overheat lands. The game folder is restored (2026-12-22); first install EDGEfx's app again and switch REDnode's Quickhack test sample off. The app runs from REDnode's Development folders, so nothing is copied into the game",
      "since": "2026-12-21",
-     "done": null
+     "done": "2026-12-23"
     },
     {
      "ref": "EH7",
@@ -7252,7 +7252,7 @@ window.EDGE_STATUS = {
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "EDGEhack session (Claude), 2026-12-22 (the header book's steps 3 and 4 passed by the owner, b3b50ae). EDGEhack session (Claude), 2026-12-22 (every wiki book in the integrated browser first, 7a4157e). EDGEhack session (Claude), 2026-12-22 (EH6, EH7 and EH8 on the owner's Current Tests page: the H7.1 spike, Search and Filter and Button states by hand). EDGEhack session (Claude), 2026-12-22 (the book in the side bar's header, 3b63ee6, for EDGEkit). EDGEhack session (Claude), 2026-12-21 (H7.1 Visuals spike written, 8d758b3, EH6 for the owner's run once the game folder is restored). EDGEhack session (Claude), 2026-12-21 (H7 Visuals from EDGEfx agreed by the owner, 1d2f590). EDGEhack session (Claude), 2026-12-21 (Button states: EDGEfx's file again and the three findings fixed, 71e2ca1, to run again). EDGEhack session (Claude), 2026-12-21 (Search and Filter built in 0.1.6, 4c1af2e, its test offered to EDGEweb's script; H7 Visuals from EDGEfx proposed, 5a9583a; next release gated). REDnode session (Claude), 2026-12-17 (0.1.5 released at the owner's word, run 50059559057; Generate left off the Nexus page). REDnode session (Claude), 2026-12-14 (EDGEhack #6's test passed by EDGEweb's script). REDnode session (Claude), 2026-12-14 (#6 built in 0.1.5, its hand test offered to EDGEweb's script). REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)",
+   "checkedBy": "EDGEhack session (Claude), 2026-12-23 (H7.1 Visuals spike passed in the game, all 12 steps, ad908b9; EH6 done; H7 in progress). EDGEhack session (Claude), 2026-12-22 (the header book's steps 3 and 4 passed by the owner, b3b50ae). EDGEhack session (Claude), 2026-12-22 (every wiki book in the integrated browser first, 7a4157e). EDGEhack session (Claude), 2026-12-22 (EH6, EH7 and EH8 on the owner's Current Tests page: the H7.1 spike, Search and Filter and Button states by hand). EDGEhack session (Claude), 2026-12-22 (the book in the side bar's header, 3b63ee6, for EDGEkit). EDGEhack session (Claude), 2026-12-21 (H7.1 Visuals spike written, 8d758b3, EH6 for the owner's run once the game folder is restored). EDGEhack session (Claude), 2026-12-21 (H7 Visuals from EDGEfx agreed by the owner, 1d2f590). EDGEhack session (Claude), 2026-12-21 (Button states: EDGEfx's file again and the three findings fixed, 71e2ca1, to run again). EDGEhack session (Claude), 2026-12-21 (Search and Filter built in 0.1.6, 4c1af2e, its test offered to EDGEweb's script; H7 Visuals from EDGEfx proposed, 5a9583a; next release gated). REDnode session (Claude), 2026-12-17 (0.1.5 released at the owner's word, run 50059559057; Generate left off the Nexus page). REDnode session (Claude), 2026-12-14 (EDGEhack #6's test passed by EDGEweb's script). REDnode session (Claude), 2026-12-14 (#6 built in 0.1.5, its hand test offered to EDGEweb's script). REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#edgehack"
   },
   {
