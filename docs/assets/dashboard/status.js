@@ -2539,6 +2539,10 @@ window.EDGE_STATUS = {
       ]
      },
      {
+      "what": "The wiki's books (BK-1 to BK-4) run in VS Code",
+      "refs": []
+     },
+     {
       "what": "CA-6 run in VS Code 1.101 or later with AI features on (not EDGEkit)",
       "refs": []
      },
@@ -2560,11 +2564,11 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-22 for EDGEfab's Match Materials, the owner's priority (REDcode main 1a7af75): setModelMaterials, setModelSection, updateModelRow and onModelEvent on a GLB a tool opened. Read by a second agent, its findings fixed. Typecheck, build and 153 unit checks pass; the page tried in Chrome with a stand-in host. Not run in VS Code. A .mesh is refused for now. docs/testing.md, A tool's section and live materials in the 3D view (#62)"
     },
     {
-     "name": "The book in REDcode's side bar header, HB-1 to HB-3 in EDGEkit",
-     "waits": "other",
-     "steps": 3,
+     "name": "The wiki's books: side bar header and integrated browser, BK-1 to BK-5",
+     "waits": "script",
+     "steps": 5,
      "status": "not run",
-     "note": "Built 2026-12-22 (REDcode main 7a1132e), the owner's idea: opens REDcode's wiki front page. Needs an EDGEkit with the top header menu (its main 6b5845e or later). To change first: every wiki book opens in the editor's integrated browser (the owner's word, 2026-12-22)."
+     "note": "Built 2026-12-22, the owner's asks: every wiki book of REDcode and EDGEanim opens in the integrated browser, EDGEanim's in its own wiki section, and a book in both side bar headers in EDGEkit. Checks pass; not run in VS Code. BK-5 needs an EDGEkit from its main 6b5845e or later. docs/testing.md, The wiki's books"
     },
     {
      "name": "Actions on a clicked part (#57), PA-1 to PA-9",
