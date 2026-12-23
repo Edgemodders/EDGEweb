@@ -11627,7 +11627,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfactory",
    "code": "FT",
-   "ownerSeq": 4,
+   "ownerSeq": 5,
    "group": "In development",
    "role": "An AI automation and pipeline builder: a canvas like graph paper where a creator, or an assistant over MCP, wires blocks (text to image, image to views, image to 3D, EDGEfab and EDGEmat steps) into a process from concept to concept art to a game object shown in EDGEfab's Shadow Box. It calls the other EDGE tools rather than replacing them.",
    "stage": "in development",
@@ -11637,10 +11637,10 @@ window.EDGE_STATUS = {
    "lastCommit": null,
    "commitsSinceTag": null,
    "sessions": [],
-   "checkedBy": "REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "checkedBy": "REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
     "name": "The canvas, then running it, then each step of the owner's example",
-    "source": "docs/design.md (draft 1), docs/index.md",
+    "source": "docs/design.md (draft 1, agreed), docs/build-plan.md, docs/index.md",
     "phases": [
      {
       "id": "S0",
@@ -11696,7 +11696,7 @@ window.EDGE_STATUS = {
    "handTests": [],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's word on design draft 1 and its phases (FT4)"
+    "A session of its own to build F1 (FT5)"
    ],
    "ownerActions": [
     {
@@ -11719,6 +11719,13 @@ window.EDGE_STATUS = {
     {
      "ref": "FT4",
      "what": "Read EDGEfactory's design draft 1 (docs/design.md) and agree its phases, F1 Canvas first, or say what to change",
+     "since": "2026-12-23",
+     "done": "2026-12-23",
+     "outcome": "Agreed: draft 1 and its phases, F1 Canvas first; EDGEfactory to a session of its own"
+    },
+    {
+     "ref": "FT5",
+     "what": "Start a Claude session in ../EDGEfactory for it to build F1: its CLAUDE.md's Start here and docs/build-plan.md hold everything it needs",
      "since": "2026-12-23"
     }
    ],
