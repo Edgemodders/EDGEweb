@@ -6331,7 +6331,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 21,
+   "ownerSeq": 22,
    "currentTests": "https://claude.ai/artifact/9n5GF3pSfiatQ25ubPdfbP#edgequest",
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
@@ -6797,17 +6797,20 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ17",
      "what": "Say go (or not) in EDGEquest's session for two small requests: #10, MCP tool annotations so Codex asks only before changes (EDGEchat), and #11, a wiki book button on each view and editor tab, as REDcode has (REDcode). Both could ship in 0.2.0",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-22"
     },
     {
      "ref": "EQ18",
      "what": "Say go (or not) in EDGEquest's session for #13: a small test quest in a test project for EDGEbuilder's quest places probe B4c-0 (a marker and trigger areas on EDGEbuilder's NodeRefs, each beat started by its own fact). No EDGEquest code changes; EDGEbuilder's in-game probe waits on it",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-22"
     },
     {
      "ref": "EQ19",
      "what": "Say whether EDGEquest's CLAUDE.md drops the ?v= bump from its Dashboard section (EDGEweb removed it 2026-12-08); a session edits CLAUDE.md only on the owner's word",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-22"
     },
     {
      "ref": "EQ20",
@@ -6819,12 +6822,17 @@ window.EDGE_STATUS = {
      "ref": "EQ21",
      "what": "Run in-game tests 11 and 12 (both quests installed 2026-12-18 at your yes; steps on the Current Tests page): Judy calls (reject her, answer her, start a fight during the call); Mr. Hands calls in a scene copied from the game",
      "since": "2026-12-17"
+    },
+    {
+     "ref": "EQ22",
+     "what": "Agree (or change) EDGEquest's plan for animations in scenes (#6, docs/design.md, Animations in scenes): the read side first, which animations a game scene plays and by whom, for EDGEdirector's index; three questions, each with a recommendation",
+     "since": "2026-12-22"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-22 (the book in the side bar's header built, 9aa256f; its test waits on EDGEkit's next build), EDGEquest session, 2026-12-21 (folders keep their state after a filter, 9625b22; the placeholder as the pattern settled it, 120b1fe), EDGEquest session, 2026-12-21 (the Connect pattern test partly run; step 6 waits on an editor with MCP chat), EDGEquest session, 2026-12-21 (Search and Filter passed by script, da3cad4; the Connect pattern built, 8f21733; the cyan focus ring, b3f3b88), EDGEquest session, 2026-12-21 (the owner's n1219-q5 recorded: both ride in 0.2.0; Search and Filter built, 5825fa8, a test for a script), EDGEquest session, 2026-12-20 (the button test passed by script), EDGEquest session, 2026-12-20 (the button test partly run by script; step 5 fixed, 9474f0e), EDGEquest session, 2026-12-19 (Connect an Assistant and the button states built, 93eed8b; a test for a script), EDGEquest session, 2026-12-18 (tests 11 and 12 installed through EDGEdeck at the owner's yes; Current Tests page republished), EDGEquest session, 2026-12-17 (Copy Scene's editor test passed by script), EDGEquest session, 2026-12-17 (Copy Scene built, 27efd27: 0.2.0 is all built; EQ21 for tests 11 and 12), EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-22 (the owner's yes to all: #10 and #11 built for 0.2.0, the #13 test quest made, CLAUDE.md changed, #6's plan drafted, EQ22), EDGEquest session, 2026-12-22 (the book in the side bar's header built, 9aa256f; its test waits on EDGEkit's next build), EDGEquest session, 2026-12-21 (folders keep their state after a filter, 9625b22; the placeholder as the pattern settled it, 120b1fe), EDGEquest session, 2026-12-21 (the Connect pattern test partly run; step 6 waits on an editor with MCP chat), EDGEquest session, 2026-12-21 (Search and Filter passed by script, da3cad4; the Connect pattern built, 8f21733; the cyan focus ring, b3f3b88), EDGEquest session, 2026-12-21 (the owner's n1219-q5 recorded: both ride in 0.2.0; Search and Filter built, 5825fa8, a test for a script), EDGEquest session, 2026-12-20 (the button test passed by script), EDGEquest session, 2026-12-20 (the button test partly run by script; step 5 fixed, 9474f0e), EDGEquest session, 2026-12-19 (Connect an Assistant and the button states built, 93eed8b; a test for a script), EDGEquest session, 2026-12-18 (tests 11 and 12 installed through EDGEdeck at the owner's yes; Current Tests page republished), EDGEquest session, 2026-12-17 (Copy Scene's editor test passed by script), EDGEquest session, 2026-12-17 (Copy Scene built, 27efd27: 0.2.0 is all built; EQ21 for tests 11 and 12), EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
