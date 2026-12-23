@@ -10321,7 +10321,7 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
-      "what": "The 16-step editor test of Filter, Search, the buttons and Connect an Assistant, with the Fit fix (docs/testing.md): steps 1 to 13 as expected by EDGEweb's script on 2026-12-20; steps 14 to 16 are the owner's (MP12)",
+      "what": "The 17-step editor test of Filter, Search, the buttons and Connect an Assistant, with the Fit fix (docs/testing.md): steps 1 to 13 as expected by EDGEweb's script on 2026-12-20; steps 7, 8 (again, for the one Clear button) and 14 to 17 are the owner's (MP12)",
       "refs": [
        "MP12"
       ]
@@ -10349,11 +10349,11 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Filter, Search, the buttons and Connect an Assistant (0.2.1, on main)",
-     "steps": 16,
+     "steps": 17,
      "status": "partly run",
      "ranBy": "script",
      "ref": "MP12",
-     "note": "docs/testing.md. Steps 1 to 13 as expected by EDGEweb's script on the night of 2026-12-20 (5 to 11 rerun at a68c2da: 19 of 19, with the extra tries). Steps 14 to 16 are the owner's since 2026-12-22 (MP12, on the Current Tests page), as EDGEweb's nightly run is paused. Steps 15 and 16 added 2026-12-21 at f1a52c0: EDGEfx's finding (efccda6) held here too, a row a filter hid came back in its default open state; each view now keeps what was opened and folded by hand. Step 14 left: it needs VS Code 1.101+ with AI features on, not EDGEkit. The look EDGEweb put to the owner (both states plain in the Markers view?) is on its results page. Editor only, no game, no Look step, on the Hong Kong starter's map. Built 2026-12-20 at the owner's ask through EDGEweb (ebde8fa, 487cffd): Filter (funnel) on Maps, Project, Markers, Districts and Gangs, Search (magnifier) on Markers only, both states in the header with their own Clear and an empty view naming which emptied it; EDGEfx's buttons.css (f48c8db) on the editor's toolbar and Properties; Connect an Assistant (MCP)... in the Maps view's ... menu (EDGEfx's list, the owner's pattern). Step 1 also checks the Fit fix of 2026-12-14. Script run on the night of 2026-12-20 at ff7ff68: steps 1 to 4, 12 and 13 as expected, 14 not run (no chat in that EDGEkit; step 14 needs VS Code 1.101+ with AI features on, so it waits other, not on a script in EDGEkit; its line corrected at b6b6067 as EDGEfx 1cd8735), 5 to 11 failed: the Filter and Search boxes never opened (box.show() missing). Fixed at a68c2da, with the whole state also on a line above the rows; steps 5 to 11 to run again by script. Unit tests 61 passing",
+     "note": "docs/testing.md. Steps 1 to 13 as expected by EDGEweb's script on the night of 2026-12-20 (5 to 11 rerun at a68c2da: 19 of 19, with the extra tries). Steps 14 to 16 are the owner's since 2026-12-22 (MP12, on the Current Tests page), as EDGEweb's nightly run is paused. One Clear button since 2026-12-23 (8243b81, the owner's yes for every tool): Clear the Search wears clear-all and shares Clear the Filter's slot, shown only when no filter is on; steps 7 and 8 reworded and to run again, with the new step 17 (both Clears in the palette), all in MP12. Steps 15 and 16 added 2026-12-21 at f1a52c0: EDGEfx's finding (efccda6) held here too, a row a filter hid came back in its default open state; each view now keeps what was opened and folded by hand. Step 14 left: it needs VS Code 1.101+ with AI features on, not EDGEkit. The look EDGEweb put to the owner (both states plain in the Markers view?) is on its results page. Editor only, no game, no Look step, on the Hong Kong starter's map. Built 2026-12-20 at the owner's ask through EDGEweb (ebde8fa, 487cffd): Filter (funnel) on Maps, Project, Markers, Districts and Gangs, Search (magnifier) on Markers only, both states in the header with their own Clear and an empty view naming which emptied it; EDGEfx's buttons.css (f48c8db) on the editor's toolbar and Properties; Connect an Assistant (MCP)... in the Maps view's ... menu (EDGEfx's list, the owner's pattern). Step 1 also checks the Fit fix of 2026-12-14. Script run on the night of 2026-12-20 at ff7ff68: steps 1 to 4, 12 and 13 as expected, 14 not run (no chat in that EDGEkit; step 14 needs VS Code 1.101+ with AI features on, so it waits other, not on a script in EDGEkit; its line corrected at b6b6067 as EDGEfx 1cd8735), 5 to 11 failed: the Filter and Search boxes never opened (box.show() missing). Fixed at a68c2da, with the whole state also on a line above the rows; steps 5 to 11 to run again by script. Unit tests 61 passing",
      "waits": "owner"
     },
     {
@@ -10524,7 +10524,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP12",
-     "what": "Run the rest of EDGEmap 0.2.1's editor tests in VS Code, F5 on main, no game, about 10 minutes (Current Tests page, #MP12): Filter, Search, the buttons and Connect an Assistant, steps 14 to 16 (the editor's MCP server list, needs VS Code 1.101+ with AI features on; rows keep their open state after a filter), and the wiki book test's steps 3a and 4 (Open the Docs in an editor tab; no book in plain VS Code). EDGEweb's script ran the rest; its nightly run is paused",
+     "what": "Run the rest of EDGEmap 0.2.1's editor tests in VS Code, F5 on main, no game, about 10 minutes (Current Tests page, #MP12): Filter, Search, the buttons and Connect an Assistant, steps 7, 8 and 14 to 17 (the one Clear button; the editor's MCP server list, needs VS Code 1.101+ with AI features on; rows keep their open state after a filter; both Clears in the palette), and the wiki book test's steps 3a and 4 (Open the Docs in an editor tab; no book in plain VS Code). EDGEweb's script ran the rest; its nightly run is paused",
      "since": "2026-12-22"
     }
    ],
