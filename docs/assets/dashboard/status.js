@@ -3855,19 +3855,34 @@ window.EDGE_STATUS = {
       "id": "WB",
       "title": "Wwise sound banks for EDGEwave's A4 (REDbridge #33): sound.banks, sound.graph (events resolved across banks down to their sounds' media, with the switch or state group a switch container follows and the children per value, and a blend container's game parameter and curves) and sound.bankObjects. REDbridge's own reader, written from the game's banks. Built on main 2026-12-22 (7c73bc2), checked by the probe and against the game's own sfx_container.opusinfo (17,625 events reach exactly its sounds); not released. Not read yet: a music switch's decision tree",
       "status": "built, tests pending"
+     },
+     {
+      "id": "RC",
+      "title": "sector.build: road and cable objects (step 7 of the NCWE review, for EDGEmap): one of the game's bendable meshes laid along a curve through world points, in whole lengths of the mesh with one frame per bone, written as game 2.51's own cooked road and cable nodes (one node per kind holding every piece); a road gets collision boxes along its curve. Built on main 2026-12-22 (bf64a0a): one of the game's own road and cable pieces laid again comes out with the game's frames, and the probe bakes and reads back a road and a cable; not yet tried in the game (its test to come with RB5's second run)",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
     "version": "0.26.0",
     "needs": [
+     "An in-game test of roads and cables (to prepare with RB5's second run, at a scouted place)",
      "The owner's go for a release run"
     ],
-    "state": "ready",
-    "gates": [],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-22 (#33's sound bank methods on main, 7c73bc2; no in-game part, the probe and the cross-check against the game's opus index pass)"
+    "state": "gated",
+    "gates": [
+     "Roads and cables (bf64a0a) not yet tried in the game"
+    ],
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-22 (#33's sound bank reader needs no game and is ready; roads and cables need their in-game test first)"
    },
    "handTests": [
+    {
+     "name": "Road and cable kinds against the game's own (one road piece and one cable piece laid again through their frame points) and the probe's road and cable bake",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-22, game 2.51, bf64a0a: frames within 0.2 cm and 1 degree of the game's; refusals of a mesh not rigged for bending; a longer road in 8 pieces in one node; the whole probe passes (64 s)"
+    },
     {
      "name": "Probe and cross-checks on the sound bank reader (sound.banks, sound.graph, sound.bankObjects)",
      "steps": null,
@@ -4166,7 +4181,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (#33's sound bank reader built on main, 7c73bc2, not released)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (roads and cables built on main, bf64a0a, after #33's sound banks, 7c73bc2; neither released)"
   },
   {
    "name": "EDGEdeck",
