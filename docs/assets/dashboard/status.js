@@ -7067,20 +7067,29 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.6",
     "needs": [
-     "Buttons answer as EDGEfx's (395dc00)",
-     "Search and Filter in every view (0.1.6, 4c1af2e)"
+     "Buttons answer as EDGEfx's (395dc00, 71e2ca1)",
+     "Search and Filter in every view, one clear button (0.1.6, 4c1af2e, 9bab916)",
+     "A book in the side bar's header for EDGEkit; every book in the integrated browser (3b63ee6, 7a4157e)",
+     "The Project view's game-format texts file opens in REDcode's editor (9bab916)"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "Search and Filter's test (EDGEhack docs/testing.md, \"Search and Filter\"), by EDGEweb's script, and its step 14 Look",
-      "refs": [],
+      "what": "Search and Filter's test (EDGEhack docs/testing.md, \"Search and Filter\"): passed by the owner, 14 steps and the recheck",
+      "refs": ["EH7"],
       "go": false,
       "after": false,
-      "done": null
+      "done": "2026-12-23"
      },
      {
-      "what": "Button states (EDGEhack docs/testing.md): the three findings of EDGEweb's run of 2026-12-20 fixed in 71e2ca1, to run again by script; then the owner's answer to \"Do EDGEhack's buttons answer as EDGEfx's do?\"",
+      "what": "Button states (EDGEhack docs/testing.md): passed by the owner, all 5 steps",
+      "refs": ["EH8"],
+      "go": false,
+      "after": false,
+      "done": "2026-12-23"
+     },
+     {
+      "what": "The book in the side bar's header (EDGEhack docs/testing.md), steps 1 and 2 in EDGEkit's next release (steps 3 and 4 passed on 2026-12-22)",
       "refs": [],
       "go": false,
       "after": false,
@@ -7094,7 +7103,7 @@ window.EDGE_STATUS = {
       "done": null
      }
     ],
-    "gatesBy": "EDGEhack session (Claude), 2026-12-21"
+    "gatesBy": "EDGEhack session (Claude), 2026-12-23"
    },
    "handTests": [
     {
@@ -7117,11 +7126,11 @@ window.EDGE_STATUS = {
     {
      "name": "Button states (EDGEhack 0.1.6), as EDGEfx's buttons.css",
      "steps": 5,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "EH8",
-     "note": "On the owner's Current Tests page since 2026-12-22, by hand, as EDGEweb's nightly runs are paused. EDGEweb's run of 2026-12-20 on 395dc00: 33 as expected, 5 not, 2 not run (paid or sent to the game). Fixed in 71e2ca1: Add a line's flash goes on to the button drawn in its place, the Numbers table's tier names answer when pointed at and pressed, Add to Project, Pack and Play and Try Live carry main; EDGEfx's file taken again at f48c8db (cyan keyboard focus ring). Steps 1 to 5 to run again. EDGEhack docs/testing.md, \"Button states\""
+     "note": "Passed on 2026-12-23, all 5 steps by the owner on 9bab916 (\"EH8 all pass\"): EDGEhack's buttons answer as EDGEfx's do. On the owner's Current Tests page since 2026-12-22, by hand, as EDGEweb's nightly runs are paused. EDGEweb's run of 2026-12-20 on 395dc00: 33 as expected, 5 not, 2 not run (paid or sent to the game). Fixed in 71e2ca1: Add a line's flash goes on to the button drawn in its place, the Numbers table's tier names answer when pointed at and pressed, Add to Project, Pack and Play and Try Live carry main; EDGEfx's file taken again at f48c8db (cyan keyboard focus ring). Steps 1 to 5 to run again. EDGEhack docs/testing.md, \"Button states\""
     },
     {
      "name": "Search and Filter (EDGEhack 0.1.6), the EDGE views' rule",
@@ -7253,14 +7262,14 @@ window.EDGE_STATUS = {
      "ref": "EH8",
      "what": "Run EDGEhack's Button states test by hand in the F5 window (Current Tests EH8; EDGEhack docs/testing.md, \"Button states\", 5 steps, the last a Look: do EDGEhack's buttons answer as EDGEfx's do?)",
      "since": "2026-12-22",
-     "done": null
+     "done": "2026-12-23"
     }
    ],
    "risks": [
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "EDGEhack session (Claude), 2026-12-23 (Search and Filter passed, the recheck too, a7090a5; EH7 done). EDGEhack session (Claude), 2026-12-23 (Search and Filter: all 14 steps passed, one clear button and the texts file changed after, 9bab916, a recheck on Current Tests). EDGEhack session (Claude), 2026-12-23 (H7.1 Visuals spike passed in the game, all 12 steps, ad908b9; EH6 done; H7 in progress). EDGEhack session (Claude), 2026-12-22 (the header book's steps 3 and 4 passed by the owner, b3b50ae). EDGEhack session (Claude), 2026-12-22 (every wiki book in the integrated browser first, 7a4157e). EDGEhack session (Claude), 2026-12-22 (EH6, EH7 and EH8 on the owner's Current Tests page: the H7.1 spike, Search and Filter and Button states by hand). EDGEhack session (Claude), 2026-12-22 (the book in the side bar's header, 3b63ee6, for EDGEkit). EDGEhack session (Claude), 2026-12-21 (H7.1 Visuals spike written, 8d758b3, EH6 for the owner's run once the game folder is restored). EDGEhack session (Claude), 2026-12-21 (H7 Visuals from EDGEfx agreed by the owner, 1d2f590). EDGEhack session (Claude), 2026-12-21 (Button states: EDGEfx's file again and the three findings fixed, 71e2ca1, to run again). EDGEhack session (Claude), 2026-12-21 (Search and Filter built in 0.1.6, 4c1af2e, its test offered to EDGEweb's script; H7 Visuals from EDGEfx proposed, 5a9583a; next release gated). REDnode session (Claude), 2026-12-17 (0.1.5 released at the owner's word, run 50059559057; Generate left off the Nexus page). REDnode session (Claude), 2026-12-14 (EDGEhack #6's test passed by EDGEweb's script). REDnode session (Claude), 2026-12-14 (#6 built in 0.1.5, its hand test offered to EDGEweb's script). REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)",
+   "checkedBy": "EDGEhack session (Claude), 2026-12-23 (Button states passed, 55cb35b; EH8 done; 0.1.6's release gates: only the header book's EDGEkit steps and the owner's go left). EDGEhack session (Claude), 2026-12-23 (Search and Filter passed, the recheck too, a7090a5; EH7 done). EDGEhack session (Claude), 2026-12-23 (Search and Filter: all 14 steps passed, one clear button and the texts file changed after, 9bab916, a recheck on Current Tests). EDGEhack session (Claude), 2026-12-23 (H7.1 Visuals spike passed in the game, all 12 steps, ad908b9; EH6 done; H7 in progress). EDGEhack session (Claude), 2026-12-22 (the header book's steps 3 and 4 passed by the owner, b3b50ae). EDGEhack session (Claude), 2026-12-22 (every wiki book in the integrated browser first, 7a4157e). EDGEhack session (Claude), 2026-12-22 (EH6, EH7 and EH8 on the owner's Current Tests page: the H7.1 spike, Search and Filter and Button states by hand). EDGEhack session (Claude), 2026-12-22 (the book in the side bar's header, 3b63ee6, for EDGEkit). EDGEhack session (Claude), 2026-12-21 (H7.1 Visuals spike written, 8d758b3, EH6 for the owner's run once the game folder is restored). EDGEhack session (Claude), 2026-12-21 (H7 Visuals from EDGEfx agreed by the owner, 1d2f590). EDGEhack session (Claude), 2026-12-21 (Button states: EDGEfx's file again and the three findings fixed, 71e2ca1, to run again). EDGEhack session (Claude), 2026-12-21 (Search and Filter built in 0.1.6, 4c1af2e, its test offered to EDGEweb's script; H7 Visuals from EDGEfx proposed, 5a9583a; next release gated). REDnode session (Claude), 2026-12-17 (0.1.5 released at the owner's word, run 50059559057; Generate left off the Nexus page). REDnode session (Claude), 2026-12-14 (EDGEhack #6's test passed by EDGEweb's script). REDnode session (Claude), 2026-12-14 (#6 built in 0.1.5, its hand test offered to EDGEweb's script). REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#edgehack"
   },
   {
