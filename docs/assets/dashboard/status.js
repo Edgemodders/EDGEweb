@@ -5918,12 +5918,16 @@ window.EDGE_STATUS = {
      },
      {
       "what": "Match a Picture by the owner (MO1 to MO7)",
-      "refs": ["EM19"],
+      "refs": [
+       "EM19"
+      ],
       "done": "2026-12-23"
      },
      {
       "what": "View in Shadow Box (VB1 to VB5)",
-      "refs": ["EM20"],
+      "refs": [
+       "EM20"
+      ],
       "done": "2026-12-23"
      },
      {
@@ -11618,6 +11622,71 @@ window.EDGE_STATUS = {
    "risks": [
     "No wiki section yet for EDGEfab, EDGEdirector, EDGEmobile or EDGEmods",
     "EDGEweb #6 (a home for the rules the tools share) is open since 2026-11-04"
+   ]
+  },
+  {
+   "name": "EDGEfactory",
+   "code": "FT",
+   "ownerSeq": 3,
+   "group": "In development",
+   "role": "An AI automation and pipeline builder: pipelines of steps that turn a concept into a game-ready asset, as a VS Code extension. How it relates to EDGEfab, which already chains tools for one asset, is the design's first question.",
+   "stage": "in development",
+   "version": "0.0.1",
+   "lastTag": null,
+   "lastTagDate": null,
+   "lastCommit": null,
+   "commitsSinceTag": null,
+   "sessions": [],
+   "checkedBy": "REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "plan": {
+    "name": "The design first, then the phases",
+    "source": "docs/design.md, docs/index.md",
+    "phases": [
+     {
+      "id": "S0",
+      "title": "Repo and scaffold",
+      "status": "done"
+     },
+     {
+      "id": "D1",
+      "title": "The design's draft 1: the owner's answers to draft 0's seven questions",
+      "status": "planned"
+     }
+    ]
+   },
+   "nextRelease": {
+    "version": null,
+    "needs": [
+     "Nothing to install yet, and no release plan"
+    ],
+    "state": "no release planned",
+    "gates": [],
+    "gatesBy": "REDnode session (Claude), 2026-12-23"
+   },
+   "handTests": [],
+   "ownerSpotTests": [],
+   "waitingOn": [
+    "The owner's answers to the design's questions (FT3)"
+   ],
+   "ownerActions": [
+    {
+     "ref": "FT1",
+     "what": "Upload the GitHub social preview (docs/assets/brand/social.png, Settings > General)",
+     "since": "2026-12-23"
+    },
+    {
+     "ref": "FT2",
+     "what": "Run Verify publish tokens in EDGEfactory's Actions, to see whether the organisation secrets VSCE_PAT and OVSX_PAT reach the repo (and NEXUS_KEY, needed at the first Nexus release)",
+     "since": "2026-12-23"
+    },
+    {
+     "ref": "FT3",
+     "what": "Answer the seven questions in EDGEfactory's docs/design.md, draft 0, starting with how EDGEfactory relates to EDGEfab",
+     "since": "2026-12-23"
+    }
+   ],
+   "risks": [
+    "Overlap with EDGEfab, which already orchestrates tools for one asset, until the design settles where each tool's part ends"
    ]
   }
  ]
