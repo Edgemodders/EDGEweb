@@ -6027,7 +6027,7 @@ window.EDGE_STATUS = {
      "steps": 3,
      "status": "passed",
      "ranBy": "The owner, with the EDGEmat session, 2026-12-23",
-     "note": "Yes to all three looks. Two came out in other colors than the test said, since the project was made with the old swatches; the game matches the fixed ones. Before: "The branch looks, after 0.5.0, so not a 0.5.0 gate: does the game draw an added look, a look's own layers recolored, and a hidden part? Project EDGEmat_LooksCheck, built and packed; it waits for a sitting in the owner's game with the EDGEmat session (LG1 to LG3), which can share the one that measures composed dirt."
+     "note": "Yes to all three looks. Two came out in other colors than the test said, since the project was made with the old swatches; the game matches the fixed ones. Before: The branch looks, after 0.5.0, so not a 0.5.0 gate: does the game draw an added look, a look's own layers recolored, and a hidden part? Project EDGEmat_LooksCheck, built and packed; it waits for a sitting in the owner's game with the EDGEmat session (LG1 to LG3), which can share the one that measures composed dirt."
     },
     {
      "name": "EDGEmat on Linux",
