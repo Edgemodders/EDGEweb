@@ -11941,7 +11941,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-24 (DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2026-12-24 (the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
     "source": "docs/design.md (draft 0.2, 2026-12-24; DB1 started with the owner's go, the later slices are proposed)",
@@ -11991,7 +11991,6 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "The owner's go for DB2, the sign-in gate",
-    "The MIT licence on the team member's original project, before its code can be reused",
     "EDGEmods, for DB2: the endpoint that issues EDGEdb's pass and the one that answers the server's sign-in check"
    ],
    "ownerActions": [
