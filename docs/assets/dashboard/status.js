@@ -11818,6 +11818,91 @@ window.EDGE_STATUS = {
     "Providers' APIs change; each remote block needs its own adapter"
    ],
    "currentTests": "https://claude.ai/artifact/Vrjz44hwKdtsrQC4EuqWLJ#edgefactory"
+  },
+  {
+   "name": "EDGEdb",
+   "code": "DB",
+   "ownerSeq": 2,
+   "group": "In development",
+   "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
+   "stage": "planned",
+   "version": null,
+   "lastTag": null,
+   "lastTagDate": null,
+   "lastCommit": "2026-12-24",
+   "commitsSinceTag": null,
+   "sessions": [
+    "EDGEmods"
+   ],
+   "checkedBy": "EDGEweb session (Claude), 2026-12-24, from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "plan": {
+    "name": "The API first, then the sign-in, the server and the extension",
+    "source": "docs/design.md (draft 0.1, 2026-12-24; its slices are proposed, not agreed)",
+    "phases": [
+     {
+      "id": "S0",
+      "title": "Repo, docs site and brand",
+      "status": "done"
+     },
+     {
+      "id": "DB1",
+      "title": "The API rebuilt and hardened, on a PC with sample data",
+      "status": "planned"
+     },
+     {
+      "id": "DB2",
+      "title": "The sign-in gate through EDGEmods",
+      "status": "planned"
+     },
+     {
+      "id": "DB3",
+      "title": "On the server: the service, its read-only login, nginx",
+      "status": "planned"
+     },
+     {
+      "id": "DB4",
+      "title": "The extension, with Search and Filter",
+      "status": "planned"
+     },
+     {
+      "id": "DB5",
+      "title": "The graph and heatmap in VS Code, and the MCP tools",
+      "status": "planned"
+     }
+    ]
+   },
+   "nextRelease": {
+    "version": null,
+    "needs": [
+     "Nothing is built yet, and no release plan"
+    ],
+    "state": "no release planned",
+    "gates": [],
+    "gatesBy": "EDGEweb session (Claude), 2026-12-24"
+   },
+   "handTests": [],
+   "ownerSpotTests": [],
+   "waitingOn": [
+    "The owner's go for DB1",
+    "The MIT licence on the team member's original project, before its code can be reused",
+    "EDGEmods, for DB2: the endpoint that issues EDGEdb's pass and the one that answers the server's sign-in check"
+   ],
+   "ownerActions": [
+    {
+     "ref": "DB1",
+     "what": "Say go for EDGEdb's first slice, the API rebuilt and hardened on a PC with sample data (docs/design.md, Slices), or say what to change",
+     "since": "2026-12-24"
+    },
+    {
+     "ref": "DB2",
+     "what": "Decide what the public may see in EDGEdb before CD PROJEKT RED answers: everything, or only names and links between files, with decoded content for admins (docs/design.md, Open)",
+     "since": "2026-12-24"
+    }
+   ],
+   "risks": [
+    "Publishing data read from the game's files waits on CD PROJEKT RED's answer",
+    "The server has 4 GB of memory for now, and the database is about 30 GB"
+   ]
   }
  ]
 };

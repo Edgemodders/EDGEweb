@@ -39,7 +39,8 @@ def run(args, cwd=None):
 CODES = {"REDagent": "RA", "REDnode": "RN", "REDcode": "RC", "REDbridge": "RB", "EDGEdeck": "ED", "EDGEbuilder": "EB",
          "EDGEwave": "EW", "EDGEmat": "EM", "EDGEquest": "EQ", "EDGEhack": "EH", "EDGEkit": "EK", "EDGEchat": "EC",
          "REDsave": "RS", "EDGEfab": "EF", "EDGEdirector": "DR", "EDGEmobile": "MB", "EDGEmods": "MD", "EDGEguide": "EG",
-         "VATS": "VA", "EDGErepo": "ER", "EDGEweb": "WB", "EDGEspace": "ES", "EDGEmap": "MP", "EDGEworld": "WD", "EDGEfx": "FX"}
+         "VATS": "VA", "EDGErepo": "ER", "EDGEweb": "WB", "EDGEspace": "ES", "EDGEmap": "MP", "EDGEworld": "WD", "EDGEfx": "FX",
+         "EDGEfactory": "FT", "EDGEdb": "DB"}
 PASSED = ("passed", "done")
 
 
