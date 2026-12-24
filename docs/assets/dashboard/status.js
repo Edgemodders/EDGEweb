@@ -10857,7 +10857,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfx",
    "code": "FX",
-   "ownerSeq": 30,
+   "ownerSeq": 31,
    "group": "Specialist toolkits",
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "released",
@@ -10936,6 +10936,14 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEfx session (Claude), 2026-12-20"
    },
    "handTests": [
+    {
+     "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.0)",
+     "steps": 6,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX31",
+     "note": "Built 2026-12-24 for the owner's mod: their clip draw_test (Finger Draw Test project, V's woman skeleton) in a workspot on V, and a line on the fingertip (RightHandIndex3) drawing from 2.0 to 3.33 s, the owner's timing, in four looks; attached to fx_right_hand shifted to the fingertip from V's live bones, or moved to it by the app. Probe: tools/build-finger.mjs, apps/edgefx-finger. docs/testing.md, Signs in the air, The owner's clip, on the fingertip"
+    },
     {
      "name": "The wiki's book in the side bar's header (EDGEfx 0.1.1)",
      "steps": 4,
@@ -11371,6 +11379,11 @@ window.EDGE_STATUS = {
      "ref": "FX30",
      "what": "In the F5 window with EDGEfx 0.1.1: Parts on your purple burst (7 steps, one draws a picture for about $0.11), then Play Live's ring in the REDnode HUD theme (4 steps); on the Current Tests page",
      "since": "2026-12-20"
+    },
+    {
+     "ref": "FX31",
+     "what": "In the game: switch on EDGEfx finger drawing, add its test archive, and watch V draw the triangle from your clip draw_test with a line on her fingertip, in four looks (6 steps, on the Current Tests page)",
+     "since": "2026-12-24"
     }
    ],
    "risks": [
@@ -11378,7 +11391,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-23",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-24",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
