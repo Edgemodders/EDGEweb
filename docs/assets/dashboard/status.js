@@ -11834,7 +11834,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEweb session (Claude), 2026-12-24, from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2026-12-24 (checked against the repo at d5eb91c and docs/design.md: right as written), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
     "source": "docs/design.md (draft 0.1, 2026-12-24; its slices are proposed, not agreed)",
@@ -11901,7 +11901,7 @@ window.EDGE_STATUS = {
    ],
    "risks": [
     "Publishing data read from the game's files waits on CD PROJEKT RED's answer",
-    "The server has 4 GB of memory for now, and the database is about 30 GB"
+    "The server has 4 GB of memory for now, and the database is about 30 GB (the owner is moving it to a larger machine, 2026-12-24)"
    ]
   }
  ]
