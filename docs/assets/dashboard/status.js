@@ -11680,17 +11680,17 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfactory",
    "code": "FT",
-   "ownerSeq": 12,
+   "ownerSeq": 13,
    "group": "In development",
    "role": "An AI automation and pipeline builder: a canvas like graph paper where a creator, or an assistant over MCP, wires blocks (text to image, image to views, image to 3D, EDGEfab and EDGEmat steps) into a process from concept to concept art to a game object shown in EDGEfab's Shadow Box. It calls the other EDGE tools rather than replacing them.",
    "stage": "in development",
-   "version": "0.8.1",
+   "version": "0.9.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": null,
    "commitsSinceTag": null,
    "sessions": [],
-   "checkedBy": "EDGEfactory session (Claude), 2026-12-24 (FT9 run by the owner: 9 of 10 steps passed; the working lines stood still, put right in 0.8.1; a click in a file block chooses its file). EDGEfactory session (Claude), 2026-12-24 (pipelines as blocks, part one, 0.8.0: the block, its drawer and pipeline groups, the owner's request, its plan agreed in chat; its hand test is on the Current Tests page, FT12; running them is next). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups done: FT8 passed, all 9 steps). EDGEfactory session (Claude), 2026-12-24 (0.7.0: a block's page beside the canvas's drawer, the owner's request; FT10 has two more steps). EDGEfactory session (Claude), 2026-12-24 (0.6.1: the Blocks view's book last, the owner's word). EDGEfactory session (Claude), 2026-12-24 (F2 Running done: the owner's hand test FT7 passed, all 11 steps). EDGEfactory session (Claude), 2026-12-24 (a Properties view, a book on each view and tab, a pipeline that fits when opened again, 0.6.0, the owner's requests; its hand test is on the Current Tests page, FT11). EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "checkedBy": "EDGEfactory session (Claude), 2026-12-24 (pipeline blocks run, 0.9.0, hand test FT13; FT10 and FT11 passed). EDGEfactory session (Claude), 2026-12-24 (FT9 run by the owner: 9 of 10 steps passed; the working lines stood still, put right in 0.8.1; a click in a file block chooses its file). EDGEfactory session (Claude), 2026-12-24 (pipelines as blocks, part one, 0.8.0: the block, its drawer and pipeline groups, the owner's request, its plan agreed in chat; its hand test is on the Current Tests page, FT12; running them is next). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups done: FT8 passed, all 9 steps). EDGEfactory session (Claude), 2026-12-24 (0.7.0: a block's page beside the canvas's drawer, the owner's request; FT10 has two more steps). EDGEfactory session (Claude), 2026-12-24 (0.6.1: the Blocks view's book last, the owner's word). EDGEfactory session (Claude), 2026-12-24 (F2 Running done: the owner's hand test FT7 passed, all 11 steps). EDGEfactory session (Claude), 2026-12-24 (a Properties view, a book on each view and tab, a pipeline that fits when opened again, 0.6.0, the owner's requests; its hand test is on the Current Tests page, FT11). EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
     "name": "The canvas, then running it, then each step of the owner's example",
     "source": "docs/design.md (draft 1, agreed), docs/build-plan.md, docs/index.md",
@@ -11728,17 +11728,17 @@ window.EDGE_STATUS = {
      {
       "id": "B3",
       "title": "The canvas's blocks in a drawer behind a toolbar at its left edge, groups that fold",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "B4",
       "title": "A Properties view, a docs book on each view and tab, a pipeline that fits when opened again",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "B5",
-      "title": "Pipelines as blocks: one pipeline as a block in another, with its loose ends as ports; a Pipelines drawer; groups of pipelines. Part one built, running them next",
-      "status": "in progress"
+      "title": "Pipelines as blocks: one pipeline as a block in another, with its loose ends as ports; it runs as part of the outer one; a Pipelines drawer; groups of pipelines",
+      "status": "built, tests pending"
      },
      {
       "id": "F3",
@@ -11805,18 +11805,16 @@ window.EDGE_STATUS = {
     {
      "name": "The drawer of blocks: slide it, fold groups, Expand All and Collapse All, drag a block out, kept as left and a block's page beside it (EDGEfactory 0.7.0)",
      "steps": 9,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
      "ref": "FT10",
-     "note": "By script 2026-12-24: steps 1, 2, 3, 5, 6, 7 and 8 passed. docs/testing.md, The drawer of blocks"
+     "note": "Passed by the owner 2026-12-24, all 9 steps. docs/testing.md"
     },
     {
      "name": "Properties view, books and the fit view: a block chosen shows its properties, each book opens its page, a pipeline opened again fits, a red title bar on an error (EDGEfactory 0.6.0)",
      "steps": 6,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
      "ref": "FT11",
-     "note": "By script 2026-12-24: steps 1 to 5 passed in part. The books open the docs site until the wiki has EDGEfactory's pages. docs/testing.md, Properties view, books and the fit view"
+     "note": "Passed by the owner 2026-12-24, all 6 steps. docs/testing.md"
     },
     {
      "name": "Pipelines as blocks: the Pipelines drawer, a pipeline dropped as one block with its loose ends as ports, a change giving new ports, a double-click opening it, groups of pipelines (EDGEfactory 0.8.0)",
@@ -11825,11 +11823,19 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "FT12",
      "note": "By script 2026-12-24: steps 1 to 5 and 7 passed. docs/testing.md, Pipelines as blocks"
+    },
+    {
+     "name": "Running a pipeline block: its cost question, a Pick in it chosen on the block, its results, a change inside, an error inside (EDGEfactory 0.9.0)",
+     "steps": 8,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FT13",
+     "note": "By script 2026-12-24, with a stand-in for the image service: steps 2, 3, 5 and 6 passed in part. docs/testing.md, Running a pipeline block"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's runs of FT9 to FT12"
+    "The owner's runs of FT9 (3 steps left), FT12 and FT13"
    ],
    "ownerActions": [
     {
@@ -11892,16 +11898,25 @@ window.EDGE_STATUS = {
     {
      "ref": "FT10",
      "what": "Run EDGEfactory's drawer of blocks hand test (EDGEfactory 0.7.0): 9 steps in VS Code, the last a Look, whether to keep the drawer; on the Current Tests page and in docs/testing.md",
-     "since": "2026-12-24"
+     "since": "2026-12-24",
+     "done": "2026-12-24",
+     "outcome": "Passed, all 9 steps; the drawer stays"
     },
     {
      "ref": "FT11",
      "what": "Run EDGEfactory's Properties view, books and the fit view hand test (EDGEfactory 0.6.0): 6 steps in VS Code; on the Current Tests page and in docs/testing.md",
-     "since": "2026-12-24"
+     "since": "2026-12-24",
+     "done": "2026-12-24",
+     "outcome": "Passed, all 6 steps"
     },
     {
      "ref": "FT12",
      "what": "Run EDGEfactory's Pipelines as blocks hand test (EDGEfactory 0.8.0): 8 steps in VS Code, the last a Look; on the Current Tests page and in docs/testing.md",
+     "since": "2026-12-24"
+    },
+    {
+     "ref": "FT13",
+     "what": "Run EDGEfactory's Running a pipeline block hand test (EDGEfactory 0.9.0), after FT12: 8 steps in VS Code, the last a Look, about $0.20 of OpenAI credit; on the Current Tests page and in docs/testing.md",
      "since": "2026-12-24"
     }
    ],
