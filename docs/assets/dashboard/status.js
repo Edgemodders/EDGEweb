@@ -11896,10 +11896,10 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdb",
    "code": "GD",
-   "ownerSeq": 2,
+   "ownerSeq": 3,
    "group": "In development",
    "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
-   "stage": "planned",
+   "stage": "in development",
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
@@ -11908,10 +11908,10 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-24 (checked against the repo at d5eb91c and docs/design.md: right as written), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2026-12-24 (DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
-    "source": "docs/design.md (draft 0.1, 2026-12-24; its slices are proposed, not agreed)",
+    "source": "docs/design.md (draft 0.2, 2026-12-24; DB1 started with the owner's go, the later slices are proposed)",
     "phases": [
      {
       "id": "S0",
@@ -11921,7 +11921,7 @@ window.EDGE_STATUS = {
      {
       "id": "DB1",
       "title": "The API rebuilt and hardened, on a PC with sample data",
-      "status": "planned"
+      "status": "done"
      },
      {
       "id": "DB2",
@@ -11948,7 +11948,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Nothing is built yet, and no release plan"
+     "The API is built (DB1); the sign-in, the server and the extension are not, and there is no release plan. The site with the database stays private while it is built and tested (the owner, 2026-12-24)"
     ],
     "state": "no release planned",
     "gates": [],
@@ -11957,7 +11957,7 @@ window.EDGE_STATUS = {
    "handTests": [],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's go for DB1",
+    "The owner's go for DB2, the sign-in gate",
     "The MIT licence on the team member's original project, before its code can be reused",
     "EDGEmods, for DB2: the endpoint that issues EDGEdb's pass and the one that answers the server's sign-in check"
    ],
@@ -11965,11 +11965,18 @@ window.EDGE_STATUS = {
     {
      "ref": "GD1",
      "what": "Say go for EDGEdb's first slice, the API rebuilt and hardened on a PC with sample data (docs/design.md, Slices), or say what to change",
-     "since": "2026-12-24"
+     "since": "2026-12-24",
+     "done": "2026-12-24"
     },
     {
      "ref": "GD2",
-     "what": "Decide what the public may see in EDGEdb before CD PROJEKT RED answers: everything, or only names and links between files, with decoded content for admins (docs/design.md, Open)",
+     "what": "Decide what the public may see in EDGEdb before CD PROJEKT RED answers: everything, or only names and links between files, with decoded content for admins (docs/design.md, Open). Put off by the owner, 2026-12-24: the site with the database stays private while it is built and tested, and the specifics go to CD PROJEKT RED when it is time",
+     "since": "2026-12-24",
+     "done": "2026-12-24"
+    },
+    {
+     "ref": "GD3",
+     "what": "Say go for DB2, the sign-in gate: nginx asks EDGEmods who is signed in, and the EDGEmods extension lends EDGEdb a narrow pass with VS Code's consent prompt (docs/design.md, Slices), or say what to change",
      "since": "2026-12-24"
     }
    ],
