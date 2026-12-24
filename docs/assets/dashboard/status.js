@@ -11672,17 +11672,17 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfactory",
    "code": "FT",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "In development",
    "role": "An AI automation and pipeline builder: a canvas like graph paper where a creator, or an assistant over MCP, wires blocks (text to image, image to views, image to 3D, EDGEfab and EDGEmat steps) into a process from concept to concept art to a game object shown in EDGEfab's Shadow Box. It calls the other EDGE tools rather than replacing them.",
    "stage": "in development",
-   "version": "0.1.2",
+   "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": null,
    "commitsSinceTag": null,
    "sessions": [],
-   "checkedBy": "EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "checkedBy": "EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
     "name": "The canvas, then running it, then each step of the owner's example",
     "source": "docs/design.md (draft 1, agreed), docs/build-plan.md, docs/index.md",
@@ -11705,7 +11705,7 @@ window.EDGE_STATUS = {
      {
       "id": "F2",
       "title": "Running: order, parallel branches, takes, stale, kept results; Text to image",
-      "status": "planned"
+      "status": "built, tests pending"
      },
      {
       "id": "F3",
@@ -11746,11 +11746,19 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "ref": "FT6",
      "note": "Passed by the owner 2026-12-23, all 9 steps. Two observations while testing, both built (0.1.1 Expand All and Collapse All on the Blocks view, 0.1.2 pipelines outside the open folder listed). docs/testing.md, F1 Canvas"
+    },
+    {
+     "name": "F2 running: two real pictures, a pick, Upscale, results kept, and the blocks' EDGE look (EDGEfactory 0.2.0)",
+     "steps": 11,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FT7",
+     "note": "About $0.20 of the owner's OpenAI credit. By script with a stand-in for the service, 2026-12-23: passed; no real call made yet. docs/testing.md, F2 Running"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's word on F2 Running's plan, asked in EDGEfactory's chat"
+    "The owner's run of F2's hand test (FT7)"
    ],
    "ownerActions": [
     {
@@ -11790,6 +11798,11 @@ window.EDGE_STATUS = {
      "since": "2026-12-23",
      "done": "2026-12-23",
      "outcome": "Passed, all 9 steps"
+    },
+    {
+     "ref": "FT7",
+     "what": "Run EDGEfactory's F2 hand test, running a pipeline (EDGEfactory 0.2.0): 11 steps in VS Code, the last a Look, about $0.20 of OpenAI credit; on the Current Tests page and in docs/testing.md",
+     "since": "2026-12-23"
     }
    ],
    "risks": [
