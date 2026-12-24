@@ -11690,7 +11690,7 @@ window.EDGE_STATUS = {
    "lastCommit": null,
    "commitsSinceTag": null,
    "sessions": [],
-   "checkedBy": "EDGEfactory session (Claude), 2026-12-24 (a Properties view, a book on each view and tab, a pipeline that fits when opened again, 0.6.0, the owner's requests; its hand test is on the Current Tests page, FT11). EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "checkedBy": "EDGEfactory session (Claude), 2026-12-24 (F2 Running done: the owner's hand test FT7 passed, all 11 steps). EDGEfactory session (Claude), 2026-12-24 (a Properties view, a book on each view and tab, a pipeline that fits when opened again, 0.6.0, the owner's requests; its hand test is on the Current Tests page, FT11). EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
     "name": "The canvas, then running it, then each step of the owner's example",
     "source": "docs/design.md (draft 1, agreed), docs/build-plan.md, docs/index.md",
@@ -11713,7 +11713,7 @@ window.EDGE_STATUS = {
      {
       "id": "F2",
       "title": "Running: order, parallel branches, takes, stale, kept results; Text to image",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "B1",
@@ -11778,10 +11778,9 @@ window.EDGE_STATUS = {
     {
      "name": "F2 running: two real pictures, a pick, Upscale, results kept, and the blocks' EDGE look (EDGEfactory 0.2.0)",
      "steps": 11,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
      "ref": "FT7",
-     "note": "About $0.20 of the owner's OpenAI credit. By script with a stand-in for the service, 2026-12-23: passed; no real call made yet. docs/testing.md, F2 Running"
+     "note": "Passed by the owner 2026-12-24, all 11 steps, with the first real calls to OpenAI. docs/testing.md, F2 Running"
     },
     {
      "name": "Blocks and groups: a group filled by dragging, groups on and off, properties, and a block made and changed by an assistant (EDGEfactory 0.3.0)",
@@ -11818,7 +11817,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of F2's hand test (FT7), then of FT8 to FT11"
+    "The owner's runs of FT8 to FT11"
    ],
    "ownerActions": [
     {
@@ -11862,7 +11861,9 @@ window.EDGE_STATUS = {
     {
      "ref": "FT7",
      "what": "Run EDGEfactory's F2 hand test, running a pipeline (EDGEfactory 0.2.0): 11 steps in VS Code, the last a Look, about $0.20 of OpenAI credit; on the Current Tests page and in docs/testing.md",
-     "since": "2026-12-23"
+     "since": "2026-12-23",
+     "done": "2026-12-24",
+     "outcome": "Passed, all 11 steps"
     },
     {
      "ref": "FT8",
