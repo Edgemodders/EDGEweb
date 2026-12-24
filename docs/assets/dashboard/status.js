@@ -3876,6 +3876,26 @@ window.EDGE_STATUS = {
       "id": "RC",
       "title": "sector.build: road and cable objects (step 7 of the NCWE review, for EDGEmap): one of the game's bendable meshes laid along a curve through world points, in whole lengths of the mesh with one frame per bone, written as game 2.51's own cooked road and cable nodes (one node per kind holding every piece); a road gets collision boxes along its curve. Built on main 2026-12-22 (bf64a0a): one of the game's own road and cable pieces laid again comes out with the game's frames, and the probe bakes and reads back a road and a cable; not yet tried in the game (its test to come with RB5's second run)",
       "status": "built, tests pending"
+     },
+     {
+      "id": "TL",
+      "title": "Traffic lanes along a scene's roads, so the game's cars and pedestrians use them (step 8 of the NCWE review, for EDGEmap and EDGEbuilder). The game's traffic files are replaced whole, so how a mod adds lanes without overwriting another mod's comes first. Added at the owner's word 2026-12-24",
+      "status": "planned"
+     },
+     {
+      "id": "EL",
+      "title": "Elevators: a cabin riding between floors, call panels, landing doors and an unseen shaft, built as the game builds its own (step 9, for EDGEbuilder's interiors). Needs an in-game probe first, like doors. Added at the owner's word 2026-12-24",
+      "status": "planned"
+     },
+     {
+      "id": "JN",
+      "title": "Junctions where a scene's roads meet: one surface in the game's street materials with curbs and sidewalks, and collision, the roads stopping at its edge (step 10, for EDGEmap). Needs new meshes made by the bake. Added at the owner's word 2026-12-24",
+      "status": "planned"
+     },
+     {
+      "id": "TS",
+      "title": "Terrain shaping: the game's ground raised or cut under roads and builds, with its collision, distant view and plants following (step 11, for EDGEbuilder and EDGEmap). The largest of the four. Added at the owner's word 2026-12-24",
+      "status": "planned"
      }
     ]
    },
@@ -4197,7 +4217,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-22 (roads and cables built on main, bf64a0a, after #33's sound banks, 7c73bc2; neither released)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-24 (steps 8 to 11 of the NCWE review planned: traffic, elevators, junctions, terrain)"
   },
   {
    "name": "EDGEdeck",
