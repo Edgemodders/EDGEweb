@@ -11680,17 +11680,17 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfactory",
    "code": "FT",
-   "ownerSeq": 10,
+   "ownerSeq": 11,
    "group": "In development",
    "role": "An AI automation and pipeline builder: a canvas like graph paper where a creator, or an assistant over MCP, wires blocks (text to image, image to views, image to 3D, EDGEfab and EDGEmat steps) into a process from concept to concept art to a game object shown in EDGEfab's Shadow Box. It calls the other EDGE tools rather than replacing them.",
    "stage": "in development",
-   "version": "0.5.1",
+   "version": "0.6.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": null,
    "commitsSinceTag": null,
    "sessions": [],
-   "checkedBy": "EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
+   "checkedBy": "EDGEfactory session (Claude), 2026-12-24 (a Properties view, a book on each view and tab, a pipeline that fits when opened again, 0.6.0, the owner's requests; its hand test is on the Current Tests page, FT11). EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
     "name": "The canvas, then running it, then each step of the owner's example",
     "source": "docs/design.md (draft 1, agreed), docs/build-plan.md, docs/index.md",
@@ -11728,6 +11728,11 @@ window.EDGE_STATUS = {
      {
       "id": "B3",
       "title": "The canvas's blocks in a drawer behind a toolbar at its left edge, groups that fold",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "B4",
+      "title": "A Properties view, a docs book on each view and tab, a pipeline that fits when opened again",
       "status": "built, tests pending"
      },
      {
@@ -11801,11 +11806,19 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "FT10",
      "note": "By script 2026-12-24: steps 1, 2, 3, 5 and 6 passed. docs/testing.md, The drawer of blocks"
+    },
+    {
+     "name": "Properties view, books and the fit view: a block chosen shows its properties, each book opens its page, a pipeline opened again fits, a red title bar on an error (EDGEfactory 0.6.0)",
+     "steps": 6,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FT11",
+     "note": "By script 2026-12-24: steps 1 to 5 passed in part. The books open the docs site until the wiki has EDGEfactory's pages. docs/testing.md, Properties view, books and the fit view"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's run of F2's hand test (FT7), then of FT8, FT9 and the drawer (FT10)"
+    "The owner's run of F2's hand test (FT7), then of FT8 to FT11"
    ],
    "ownerActions": [
     {
@@ -11864,6 +11877,11 @@ window.EDGE_STATUS = {
     {
      "ref": "FT10",
      "what": "Run EDGEfactory's drawer of blocks hand test (EDGEfactory 0.5.0): 7 steps in VS Code, the last a Look, whether to keep the drawer; on the Current Tests page and in docs/testing.md",
+     "since": "2026-12-24"
+    },
+    {
+     "ref": "FT11",
+     "what": "Run EDGEfactory's Properties view, books and the fit view hand test (EDGEfactory 0.6.0): 6 steps in VS Code; on the Current Tests page and in docs/testing.md",
      "since": "2026-12-24"
     }
    ],
