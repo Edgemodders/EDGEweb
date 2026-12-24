@@ -10566,7 +10566,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#edgespace",
+   "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "ownerSeq": 9,
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
