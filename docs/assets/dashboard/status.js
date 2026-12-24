@@ -11821,7 +11821,7 @@ window.EDGE_STATUS = {
   },
   {
    "name": "EDGEdb",
-   "code": "DB",
+   "code": "GD",
    "ownerSeq": 2,
    "group": "In development",
    "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
@@ -11889,12 +11889,12 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
-     "ref": "DB1",
+     "ref": "GD1",
      "what": "Say go for EDGEdb's first slice, the API rebuilt and hardened on a PC with sample data (docs/design.md, Slices), or say what to change",
      "since": "2026-12-24"
     },
     {
-     "ref": "DB2",
+     "ref": "GD2",
      "what": "Decide what the public may see in EDGEdb before CD PROJEKT RED answers: everything, or only names and links between files, with decoded content for admins (docs/design.md, Open)",
      "since": "2026-12-24"
     }
