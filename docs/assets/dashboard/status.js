@@ -649,7 +649,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-25"
   },
   {
    "repo": "REDcode",
@@ -679,7 +679,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-20",
-   "updated": "2026-12-20"
+   "updated": "2026-12-25"
   },
   {
    "repo": "REDcode",
@@ -699,7 +699,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-21",
-   "updated": "2026-12-21"
+   "updated": "2026-12-25"
   },
   {
    "repo": "REDcode",
@@ -2406,7 +2406,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 71,
+   "commitsSinceTag": 75,
    "sessions": [
     "REDcode"
    ],
@@ -4395,7 +4395,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 31,
+   "commitsSinceTag": 32,
    "sessions": [
     "EDGEdeck"
    ],
@@ -5700,7 +5700,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 17,
+   "commitsSinceTag": 19,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -6707,7 +6707,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 74,
+   "commitsSinceTag": 75,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -8973,12 +8973,12 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdirector",
    "code": "DR",
-   "ownerSeq": 25,
+   "ownerSeq": 26,
    "currentTests": "https://claude.ai/artifact/S4zrVCFkjpH7AsjpWSuZJY#edgedirector",
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.73",
+   "version": "0.0.74",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-25",
@@ -10587,7 +10587,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 18,
+   "commitsSinceTag": 20,
    "sessions": [],
    "checkedBy": "EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
@@ -11947,7 +11947,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 2048,
+   "commitsSinceTag": 2060,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
