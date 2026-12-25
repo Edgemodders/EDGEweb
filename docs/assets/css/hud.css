@@ -153,6 +153,7 @@ footer.wrap { align-items: center; }
 .wiki-nav li a { display: block; padding: 4px 0 4px 10px; color: var(--dim); text-decoration: none; border-left: 2px solid transparent; }
 .wiki-nav li a:hover { color: var(--fg); }
 .wiki-nav li a[aria-current="page"] { color: var(--fg); border-left-color: var(--yellow); }
+.wiki-fold { display: none; }
 .wiki-body > h1:first-of-type {
   font-family: var(--display); font-weight: 700; text-transform: uppercase;
   font-size: clamp(30px, 5vw, 48px); line-height: 1.05; letter-spacing: .02em; margin: 6px 0 18px; text-wrap: balance;
@@ -167,6 +168,15 @@ footer.wrap { align-items: center; }
   .wiki-nav ul { display: flex; flex-wrap: wrap; gap: 0 14px; }
   .wiki-nav li a { padding: 3px 0; border-left: 0; }
   .wiki-nav li a[aria-current="page"] { color: var(--yellow); }
+  /* the list of pages folds behind a button, so the page's own text comes first; without scripts it stays open */
+  .js .wiki-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+  .js .wiki-nav .wiki-home { margin-bottom: 0; }
+  .js .wiki-fold { display: inline-block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--yellow); background: none; border: 1px solid var(--yellow); padding: 6px 12px; cursor: pointer; }
+  .js .wiki-fold::after { content: " +"; }
+  .js .wiki-fold[aria-expanded="true"]::after { content: " -"; }
+  .js .wiki-fold:hover { background: var(--yellow); color: var(--bg); }
+  .js #wiki-pages { display: none; flex-basis: 100%; }
+  .js .wiki-nav.open #wiki-pages { display: block; }
 }
 
 /* screenshots and their placeholders (_includes/shot.html) */

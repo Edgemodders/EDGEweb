@@ -4,7 +4,10 @@ layout: default
 {%- assign wiki = site.pages | where_exp: "p", "p.url contains '/wiki/'" -%}
 <div class="wiki">
   <nav class="wiki-nav" aria-label="Wiki pages">
+    <script>document.documentElement.classList.add("js")</script>
     <a class="wiki-home" href="{{ '/wiki/' | relative_url }}">// EDGEmodders wiki</a>
+    <button class="wiki-fold" type="button" aria-expanded="false" aria-controls="wiki-pages">All wiki pages</button>
+    <div id="wiki-pages">
     {%- for section in site.wiki_sections %}
     {%- assign items = wiki | where: "section", section | sort: "order", "last" %}
     {%- if items.size > 0 %}
@@ -16,7 +19,17 @@ layout: default
     </ul>
     {%- endif %}
     {%- endfor %}
+    </div>
   </nav>
+  <script>
+    // On a narrow page (a phone, or a tab in the editor) the list of pages is folded, so the page's own text comes first.
+    (function () {
+      var nav = document.querySelector(".wiki-nav"), button = nav.querySelector(".wiki-fold");
+      button.addEventListener("click", function () {
+        button.setAttribute("aria-expanded", String(nav.classList.toggle("open")));
+      });
+    })();
+  </script>
   <article class="wiki-body">
     <div class="crumbs"><a href="{{ '/wiki/' | relative_url }}">Wiki</a>{% if page.url != "/wiki/" %} / {{ page.section }}{% endif %}</div>
 {{ content }}
