@@ -4043,16 +4043,32 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.26.0",
     "needs": [
-     "An in-game test of roads and cables (to prepare with RB5's second run, at a scouted place)",
+     "RB5's second run, with roads and cables",
      "The owner's go for a release run"
     ],
     "state": "gated",
     "gates": [
-     "Roads and cables (bf64a0a) not yet tried in the game"
+     {
+      "what": "Roads and cables (bf64a0a) tried in the game, in RB5's second run",
+      "refs": [
+       "RB5"
+      ]
+     },
+     {
+      "what": "The owner's go for the release run",
+      "go": true
+     }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-22 (#33's sound bank reader needs no game and is ready; roads and cables need their in-game test first)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-24 (#33's sound banks and #32's fix need no game; roads and cables need RB5's second run first)"
    },
    "handTests": [
+    {
+     "name": "Requests sent at once (tools/concurrency-check.py, #32)",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-24, 71b66ad: bursts of 120 cr2w.describeType calls failed in 3 of 15 runs on 0.25.0 and in none of 13 after the fix; mixed bursts pass; the probe passes (72.6 s) and #28's deep animgraph still converts"
+    },
     {
      "name": "Road and cable kinds against the game's own (one road piece and one cable piece laid again through their frame points) and the probe's road and cable bake",
      "steps": null,
@@ -4268,8 +4284,9 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "Its Game view (G1, G2) to use window.* and start REDbridge with --windows",
-     "ref": "REDbridge #22"
+     "what": "Its Game view (G1, G2) to use window.* and start REDbridge with --windows (REDcode's RC50 and RC51 passed with the real game on 2026-12-20; closed)",
+     "ref": "REDbridge #22",
+     "done": "2026-12-24"
     },
     {
      "who": "REDcode",
@@ -4284,19 +4301,25 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "Its Game view on window.* run with the real game and the owner, which also tries #26's DPI and reclip fixes; #26 closes then",
-     "ref": "REDbridge #26"
+     "what": "Its Game view on window.* run with the real game and the owner, which also tries #26's DPI and reclip fixes; #26 closes then (REDcode's RC50 and RC51 passed with the real game on 2026-12-20; closed)",
+     "ref": "REDbridge #26",
+     "done": "2026-12-24"
     },
     {
      "who": "EDGEwave",
      "what": "Use sound.graph in A4 step 3 once a REDbridge release carries it, raising its minimum; #33 closes then",
      "ref": "REDbridge #33"
+    },
+    {
+     "who": "EDGEmat or EDGEfab",
+     "what": "Import a mask with three or more layer sizes through 0.24.0 or later; #29 closes then",
+     "ref": "REDbridge #29"
     }
    ],
    "ownerActions": [
     {
      "ref": "RB5",
-     "what": "Send two screenshots of the hall outside V's apartment door (from the door looking out, and of the elevator), so the in-game test's second version can place its edits; then run it",
+     "what": "With the game running, start a REDnode test session so REDbridge's session can look over the hall outside V's apartment door; then run the test mod's second version: the light, the game's own things moved, scaled and restyled, and a road and a cable",
      "since": "2026-12-14"
     },
     {
@@ -4358,7 +4381,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-24 (steps 8 to 11 of the NCWE review planned: traffic, elevators, junctions, terrain)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-24 (#32 fixed and closed, 71b66ad; #22 and #26 closed after REDcode's RC50 and RC51; the release gate written as objects)"
   },
   {
    "name": "EDGEdeck",
