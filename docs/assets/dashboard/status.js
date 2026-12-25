@@ -2356,7 +2356,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDcode",
    "code": "RC",
-   "ownerSeq": 54,
+   "ownerSeq": 55,
    "currentTests": "https://claude.ai/artifact/KCh3uSLHdNmSKefZGGQDcs#redcode",
    "group": "Core toolkits",
    "role": "The IDE: a VS Code extension for the game's files, on WolvenKit's engine through REDbridge",
@@ -2555,6 +2555,12 @@ window.EDGE_STATUS = {
       ]
      },
      {
+      "what": "EDGEanim's positions, Hold Here and Auto Key (NP-1 to NP-8) run in VS Code",
+      "refs": [
+       "RC55"
+      ]
+     },
+     {
       "what": "EDGEanim's words, Ctrl+S and Pack and Play (EA-1 to EA-5) run in VS Code",
       "refs": [
        "RC54"
@@ -2577,6 +2583,14 @@ window.EDGE_STATUS = {
     "gatesBy": "REDcode session, 2026-12-22"
    },
    "handTests": [
+    {
+     "name": "EDGEanim: positions in numbers, Hold Here and Auto Key, NP-1 to NP-8",
+     "ref": "RC55",
+     "waits": "owner",
+     "steps": 8,
+     "status": "not run",
+     "note": "Built 2026-12-24 at the owner's word, for pairs and fights: a bone's position copied and pasted (also from the other person of a pair and into their tab), a hand or foot held on its spot while the body moves, camera keys by themselves, camera clips that ease in and out, H hides the tracks. Also fixed: one arm jumped when the other's clip blended out. Checks pass, the page tried in Chrome. Not run in VS Code. docs/testing.md, Positions in numbers, Hold Here and Auto Key"
+    },
     {
      "name": "EDGEanim: the words animation and clip, Ctrl+S applies, Pack and Play asks, EA-1 to EA-5",
      "ref": "RC54",
@@ -3732,6 +3746,11 @@ window.EDGE_STATUS = {
     {
      "ref": "RC54",
      "what": "Run EDGEanim's Ctrl+S, Pack and Play button and new words (docs/testing.md, EA-1 to EA-5). VS Code only: F5 with Run REDcode and EDGEanim. EA-1 and EA-2 have a Look.",
+     "since": "2026-12-24"
+    },
+    {
+     "ref": "RC55",
+     "what": "Run EDGEanim's positions in numbers, Hold Here and Auto Key (docs/testing.md, NP-1 to NP-8). VS Code only: F5 with Run REDcode and EDGEanim, the project PairGame. NP-3, NP-5, NP-6 and NP-7 have a Look.",
      "since": "2026-12-24"
     }
    ],
