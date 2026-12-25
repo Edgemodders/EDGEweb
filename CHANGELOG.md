@@ -12,6 +12,7 @@ How to keep it:
 
 **New**
 
+- EDGEmap has a card on the landing page and a section on the platform page: https://edgemodders.ai/platform.html#edgemap
 - Wiki: EDGEdeck's Nexus and frameworks pages have their pictures: a mod that needs others and its question, an update waiting, Update all, files from one Nexus page, and the Frameworks group after a game update. The Mods view's picture is new too: https://edgemodders.ai/wiki/edgedeck/nexus.html
 - Wiki: EDGEdirector's scene editor pictures are taken again on its newest build: people stand at rest until a clip plays, a set's path is drawn, and the Desk, Library and Sets views show beside the scene: https://edgemodders.ai/wiki/edgedirector/editor.html
 - Wiki: EDGEwave and EDGEquest have their first screenshots: the sound editor, the Radio preset, Add to Project, the Storyboard, a beat page, the sound picker and game quest pages: https://edgemodders.ai/wiki/edgequest/first-quest.html
