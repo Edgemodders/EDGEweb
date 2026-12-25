@@ -9061,7 +9061,7 @@ window.EDGE_STATUS = {
    "checkedBy": "Character Designer session (Claude), 2026-12-25",
    "plan": {
     "name": "The Character Designer as its own tool",
-    "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own; its stages CDa to CDd were built and tested on EDGEfab's branch)",
+    "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks, bodies and accessories on the doll come here, as proposals)",
     "phases": [
      {
       "id": "CDa",
@@ -9087,6 +9087,21 @@ window.EDGE_STATUS = {
       "id": "NP0",
       "title": "Its own repo: scaffolding, the code moved, the views Desk, Project, Library, Game Assets",
       "status": "built, tests pending"
+     },
+     {
+      "id": "NA",
+      "title": "NPC looks (from EDGEfab's FN): other body types, the game's NPC heads",
+      "status": "planned"
+     },
+     {
+      "id": "NB",
+      "title": "Bodies (from EDGEfab's FB): new body shapes on the game's skeleton",
+      "status": "planned"
+     },
+     {
+      "id": "NC",
+      "title": "Accessories and gadgets on the doll (EDGEfab's FWc, its placing half)",
+      "status": "planned"
      }
     ]
    },
@@ -9119,7 +9134,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "EDGEweb's script for part B on EDGEnpc's build",
-    "The owner: where the rest of the character work goes (accessories and gadgets on the doll, NPC looks, bodies), asked by EDGEfab's session 2026-12-25"
+    "The owner's word for the next stage (NA, NB or NC), after part B and NP1 pass"
    ],
    "ownerActions": [],
    "risks": [
