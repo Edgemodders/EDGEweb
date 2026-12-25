@@ -9023,7 +9023,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "Character Designer"
    ],
-   "checkedBy": "Character Designer session (Claude), 2026-12-25: the repo built from EDGEfab's scaffolding, the code moved from EDGEfab's branch character, part A 150 of 150 on its own build",
+   "checkedBy": "Character Designer session (Claude), 2026-12-25",
    "plan": {
     "name": "The Character Designer as its own tool",
     "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own; its stages CDa to CDd were built and tested on EDGEfab's branch)",
@@ -9060,7 +9060,7 @@ window.EDGE_STATUS = {
     "needs": [
      "Part B of CDa to CDd on EDGEnpc's own build (EDGEweb's script), the views tried in VS Code, the owner's word"
     ],
-    "state": "not ready",
+    "state": "building",
     "gates": []
    },
    "handTests": [
