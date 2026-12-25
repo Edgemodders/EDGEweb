@@ -4,7 +4,7 @@ nav_title: The Mods view and page
 section: EDGEdeck
 order: 9
 description: "Find your way around EDGEdeck: a short tour of the Mods view and the wide EDGEdeck page, then a reference for every status, button, column, filter and section control."
-reviewed: 2026-12-13
+reviewed: 2026-12-24
 ---
 
 # The Mods view and the <span class="y">EDGEdeck page</span>
@@ -34,7 +34,7 @@ The first half of this page is a tour. The second half is reference: look things
 
 ## The Mods view
 
-{% include shot.html caption="The Mods view" src="/assets/shots/edgedeck/mods-view-sidebar.png" alt="The Mods view with Frameworks (game 2.31, two updates) above Mods, a checkbox and status on every row, and three mods expanded to their folders and files, one file's tooltip showing where it deploys and a TweakXL file open beside it." shows="The sidebar list with the Frameworks group (and its game version line) above the Mods group, checkboxes, the status text after each name, and one mod expanded to show its folders and files." %}
+{% include shot.html caption="The Mods view" src="/assets/shots/edgedeck/mods-view-sidebar.png" alt="The Mods view with Frameworks (game 2.51, two updates) above Mods, a checkbox and a status on every row. One mod is expanded to its folders and files, one says needs 2 mods with a red icon, and three files from one Nexus page sit under one row." shows="The sidebar list with the Frameworks group (and its game version line) above the Mods group, checkboxes, the status text after each name, and one mod expanded to show its folders and files." %}
 
 The line at the top counts your mods and names the active [loadout](loadouts.html), for example `Library: 38 mods · Loadout: Default`. Under it, the list has these groups:
 

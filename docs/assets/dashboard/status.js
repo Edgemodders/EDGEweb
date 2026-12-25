@@ -143,12 +143,12 @@ window.EDGE_STATUS = {
   }
  },
  "shots": {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-24",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 381,
-  "missing": 95,
+  "taken": 390,
+  "missing": 90,
   "game": 68,
-  "editor": 27,
+  "editor": 22,
   "byTool": [
    {
     "tool": "EDGEfx",
@@ -167,13 +167,8 @@ window.EDGE_STATUS = {
    },
    {
     "tool": "REDcode",
-    "game": 5,
+    "game": 3,
     "editor": 3
-   },
-   {
-    "tool": "EDGEdeck",
-    "game": 0,
-    "editor": 7
    },
    {
     "tool": "REDagent",
@@ -193,6 +188,16 @@ window.EDGE_STATUS = {
    {
     "tool": "EDGEmat",
     "game": 1,
+    "editor": 2
+   },
+   {
+    "tool": "EDGEanim",
+    "game": 2,
+    "editor": 0
+   },
+   {
+    "tool": "EDGEdeck",
+    "game": 0,
     "editor": 2
    },
    {

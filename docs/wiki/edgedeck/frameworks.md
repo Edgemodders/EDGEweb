@@ -4,7 +4,7 @@ nav_title: Frameworks and patches
 section: EDGEdeck
 order: 3
 description: "What frameworks such as RED4ext, CET, redscript, ArchiveXL and TweakXL are, how EDGEdeck gets and updates them, and what to do after a Cyberpunk 2077 update."
-reviewed: 2026-11-13
+reviewed: 2026-12-24
 ---
 
 # Frameworks and <span class="y">game patches</span>
@@ -74,7 +74,7 @@ That reads: six frameworks in your library, six switched on, and the game is ver
 
 When the game's version is no longer the one at your last deploy, the Frameworks header says so with a warning icon, for example `game updated to 2.5`.
 
-{% include shot.html caption="Game updated" shows="The Frameworks group header saying game updated to 2.5 with a warning icon, and two frameworks marked update available." %}
+{% include shot.html caption="Game updated" src="/assets/shots/edgedeck/frameworks-game-updated.png" alt="The Frameworks group in the Mods view with a warning icon and the words 6, 6 on, game updated to 2.51, 2 updates. ArchiveXL and TweakXL have green icons and say an update is available." shows="The Frameworks group header saying game updated to 2.5 with a warning icon, and two frameworks marked update available." %}
 
 What to do:
 

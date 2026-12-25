@@ -4,7 +4,7 @@ nav_title: Nexus Mods
 section: EDGEdeck
 order: 7
 description: "Sign EDGEdeck in to Nexus Mods with a personal API key, send Mod manager download to EDGEdeck, watch and cancel downloads, check for updates, update everything at once, and keep several files from one page."
-reviewed: 2026-12-11
+reviewed: 2026-12-24
 ---
 
 # Nexus <span class="y">Mods</span>
@@ -97,7 +97,7 @@ After a mod comes in from Nexus (a **Mod manager download**, or an update), EDGE
 
 A mod that's on and lacks a requirement says `needs 2 mods` in red, first in its status, and its icon in the Mods view turns red. On the EDGEdeck page the words are a link to the same question, and the **Needs mods** chip lists every such mod. The mod's detail panel has a **Needs** list with a tick for each one you have. Since 0.36.0 that list also shows the **Version** in your library that meets each requirement (Nexus doesn't say which version a mod needs), a requirement's name opens that mod's own page in EDGEdeck, and **From** links to its Nexus page. Requirements outside Nexus are listed for you to get by hand, and Phantom Liberty is checked against your game folder.
 
-{% include shot.html caption="A mod that needs others" shows="A mod row saying needs 2 mods in red, and the question with Get them, Choose... and Not now." %}
+{% include shot.html caption="A mod that needs others" src="/assets/shots/edgedeck/nexus-a-mod-that-needs-others.png" alt="Equipment-EX in the Mods view and on the EDGEdeck page, saying needs 2 mods in red, and the question at the bottom right: Equipment-EX needs 2 mods you do not have, ArchiveXL and Codeware, with the buttons Get them, Choose... and Not now." shows="A mod row saying needs 2 mods in red, and the question with Get them, Choose... and Not now." %}
 
 Good to know:
 
@@ -114,7 +114,7 @@ Once a day, when you're signed in, EDGEdeck asks Nexus whether any of your mods 
 2. Confirm. The new version downloads and takes the old one's place. It's switched on if the old one was.
 3. Deploy.
 
-{% include shot.html caption="An update waiting" shows="A mod row with update 1.2 available, and the EDGEdeck page's version dropdown offering Get 1.2 from Nexus." %}
+{% include shot.html caption="An update waiting" src="/assets/shots/edgedeck/nexus-an-update-waiting.png" alt="Three rows of the EDGEdeck page. The last, Kabuki Lamps, says deployed and update 1.2 available in yellow, its version 1.1 is a dropdown, and its Actions have a yellow Update button." shows="A mod row with update 1.2 available, and the EDGEdeck page's version dropdown offering Get 1.2 from Nexus." %}
 
 Good to know:
 
@@ -142,7 +142,7 @@ Good to know:
 - **Mods with a [FOMOD installer](adding-mods.html#mods-with-an-installer-fomod)** update with the choices you made before. Update all never opens an installer: an update whose installer changed waits as `options to review`.
 - **At the end**, one summary offers **Deploy**. The older versions stay in the library, switched off.
 
-{% include shot.html caption="Update all" shows="The EDGEdeck page's toolbar with Update all and its count, and the one question listing the mods it will update." %}
+{% include shot.html caption="Update all" src="/assets/shots/edgedeck/nexus-update-all.png" alt="The EDGEdeck page with Update all 3 in its toolbar, and the question over it: Update 3 mods? It lists ArchiveXL 1.28.7 to 1.28.8, TweakXL 1.12.1 to 1.12.2 and Kabuki Lamps 1.1 to 1.2, with the buttons Update all and Cancel." shows="The EDGEdeck page's toolbar with Update all and its count, and the one question listing the mods it will update." %}
 
 ## Several files from one page
 
@@ -161,7 +161,7 @@ Once two or more files from one page are in your library, they sit under one row
 
 Each file's own row works like any mod's. Moving a file changes its place among the page's other files; it doesn't leave the page's row.
 
-{% include shot.html caption="Files from one Nexus page" shows="A row named after a Nexus page on the EDGEdeck page, its box showing a dash, and three file rows under it, two of them on." %}
+{% include shot.html caption="Files from one Nexus page" src="/assets/shots/edgedeck/nexus-files-from-one-nexus-page.png" alt="A row named Rooftop Garden, 3 files from one Nexus page, 2 on, with a dash in its box. Under it are its files: Rooftop Garden and Warm lights, deployed, and Rain version, off." shows="A row named after a Nexus page on the EDGEdeck page, its box showing a dash, and three file rows under it, two of them on." %}
 
 ## Switching versions
 

@@ -12,6 +12,8 @@ How to keep it:
 
 **New**
 
+- Wiki: EDGEdeck's Nexus and frameworks pages have their pictures: a mod that needs others and its question, an update waiting, Update all, files from one Nexus page, and the Frameworks group after a game update. The Mods view's picture is new too: https://edgemodders.ai/wiki/edgedeck/nexus.html
+- Wiki: EDGEdirector's scene editor pictures are taken again on its newest build: people stand at rest until a clip plays, a set's path is drawn, and the Desk, Library and Sets views show beside the scene: https://edgemodders.ai/wiki/edgedirector/editor.html
 - Wiki: EDGEwave and EDGEquest have their first screenshots: the sound editor, the Radio preset, Add to Project, the Storyboard, a beat page, the sound picker and game quest pages: https://edgemodders.ai/wiki/edgequest/first-quest.html
 - Wiki: EDGEmat has screenshots of Find, the setup editor, editing a layer, Save to Project, Game Materials, surface and microblend pages, the Desk and the 3D view: https://edgemodders.ai/wiki/edgemat/setup-editor.html
 - Wiki: REDcode has screenshots on twelve of its pages: the Project view, Game Assets, LocKeys, TweakDB, the CR2W editor, the table view, the texture, 3D, audio and sound viewers, Find Items and the settings: https://edgemodders.ai/wiki/redcode/viewers.html
