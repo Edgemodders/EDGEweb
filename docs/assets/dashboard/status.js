@@ -2583,10 +2583,6 @@ window.EDGE_STATUS = {
     ],
     "gates": [
      {
-      "what": "Search and Filter in the side bar (SF-1 to SF-23) run in VS Code",
-      "refs": []
-     },
-     {
       "what": "The two Looks: a part's menu (PA-2) and the handshake (PM-2)",
       "refs": [
        "RC58"
@@ -2629,10 +2625,6 @@ window.EDGE_STATUS = {
       "refs": [
        "RC54"
       ]
-     },
-     {
-      "what": "The wiki's books (BK-1 to BK-4) run in VS Code",
-      "refs": []
      },
      {
       "what": "CA-6 run in VS Code 1.101 or later with AI features on (not EDGEkit)",
@@ -2696,10 +2688,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "The wiki's books: side bar header and integrated browser, BK-1 to BK-5",
-     "waits": "script",
+     "waits": "nothing",
      "steps": 5,
-     "status": "not run",
-     "note": "Built 2026-12-22, the owner's asks: every wiki book of REDcode and EDGEanim opens in the integrated browser, EDGEanim's in its own wiki section, and a book in both side bar headers in EDGEkit. Checks pass; not run in VS Code. BK-5 needs an EDGEkit from its main 6b5845e or later. docs/testing.md, The wiki's books"
+     "status": "passed",
+     "note": "Passed: BK-1 to BK-5 by EDGEweb's script on 2026-12-24 (fd9f324, EDGEkit 1.143.4); the plain copy in VS Code shows no error and no book in the header, as meant (the owner saw the error gone the same day). docs/testing.md, The wiki's books"
     },
     {
      "name": "Actions on a clicked part (#57), PA-1 to PA-9",
@@ -2718,10 +2710,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Search and Filter in the side bar (SF-1 to SF-23)",
-     "waits": "script",
+     "waits": "nothing",
      "steps": 23,
-     "status": "partly run",
-     "note": "Changed 2026-12-23: one Clear button at a time with one icon (the owner's word), so SF-2, SF-4 and SF-5 run again by script. SF-3's Look passed (the owner, 2026-12-21, \"Yes\"). Left, by script: SF-11, SF-20, SF-1's item hits and SF-17 to SF-23. The game folder was repaired by the owner on 2026-12-21 (TweakDB back): SF-11, SF-20 and SF-1's item hits can run by script now. SF-17 to SF-23 added 2026-12-21 (6bf8c49, bd90c86, 6c0f674; main fe1dbe5), from EDGEfx's finding that VS Code forgets an open folder once a filter hid it: Game Assets, TweakDB and the Library now keep which folders the modder opened and give them back after Clear (a shared openRows.ts), EDGEanim's four views too; the Project view already did. Unit checks 141 and EDGEanim's pass; not run in VS Code. SF-17 to SF-19 and SF-21 to SF-23 by script; SF-20 (TweakDB) after the game folder's repair. Run by EDGEweb's script on 2026-12-21 (87b912b): SF-1 to SF-5 and SF-7 to SF-16 as expected, SF-6 in part (no Filter the Library... in the palette before a Library existed), SF-11 not run (no r6). Fixed the same night (584ae07): Filter the Library... always in the palette, the empty row names the filter first (it was cut at the side bar's width), New Project in the \"...\" menu while a project is open (the title bar overflowed with a filter on), no magnifier on TweakDB's record picker, one icon for empty rows. Rechecked on 584ae07 by EDGEweb's script the same night: SF-3, SF-6, SF-9's empty row, the Project view's ten buttons, TweakDB's icon and the Library's empty row as expected. Open: SF-3's Look (the owner, RC52, the picture retaken in the new wording), SF-11 after the game folder's repair. Left for the owner's answer to EDGEweb's question: the order and icons of the four buttons. Built 2026-12-21 at the owner's word through EDGEweb (the Search and Filter rule, every side bar view): REDcode main a290172 (Game Assets' Search hits in the view, Filter over them; Project, TweakDB, LocKeys, Library; one header, one input box, one palette shape) and EDGEanim's Desk, Project, Library and Animations. Typecheck, build and unit checks pass in both (REDcode 130, now 131); counts read from the game's archives (osprey mesh 38, filter decal 10, LocKeys silverhand 100). Not run in VS Code. SF-11 (TweakDB) waits for the game folder's repair: r6 is missing since 2026-12-20 23:49. docs/testing.md, Search and Filter in the side bar",
+     "status": "passed",
+     "note": "Passed: SF-1 to SF-23 by EDGEweb's script on 2026-12-24 (fd9f324, EDGEkit 1.143.4), TweakDB and item hits included; SF-3's Look by the owner on 2026-12-21. docs/testing.md, Search and Filter in the side bar",
      "ref": "RC52"
     },
     {
