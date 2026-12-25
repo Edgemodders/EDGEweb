@@ -8457,35 +8457,38 @@ window.EDGE_STATUS = {
     },
     {
      "name": "CDd Into the game as an NPC, in VS Code (branch character: Add to Project as an NPC, its five files, the record, again with no new files, Add to Library and again)",
-     "steps": 6,
-     "status": "not run",
+     "steps": 7,
+     "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the worktree .claude/worktrees/character with the launch configuration 'Run EDGEfab (Character Designer, scratch Desk)' and a scratch REDcode project; no game, no key",
      "waits": "script",
-     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 72 checks offline, 131 with --bridge: an NPC written into a scratch project and read back, its look of 32 components with the face rig, V's head, hair, body, arms and her clothes, no arm cyberware, the .ent, the record, the name, again, a man). Part B, 6 steps in testing.md 'CDd: Into the game as an NPC', after CDc's on the same character. Part C, the NPC spawned in the game, waits for the game folder's repair and is not listed until then. Since 2026-12-21 (80901b9) with the face bake: part A 74 checks offline, 141 with --bridge; the baked face rendered in Blender beside V's base face. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge."
+     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 72 checks offline, 131 with --bridge: an NPC written into a scratch project and read back, its look of 32 components with the face rig, V's head, hair, body, arms and her clothes, no arm cyberware, the .ent, the record, the name, again, a man). Part B, 6 steps in testing.md 'CDd: Into the game as an NPC', after CDc's on the same character. Part C, the NPC spawned in the game, waits for the game folder's repair and is not listed until then. Since 2026-12-21 (80901b9) with the face bake: part A 74 checks offline, 141 with --bridge; the baked face rendered in Blender beside V's base face. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge. Part B by EDGEweb's script 2026-12-24 on 2806d46 (EDGEkit scratch profile, REDcode 0.10.20, REDbridge 0.25.0, game closed): all 6 steps as expected; steps 2 and 4 now count 35 files (the face bake). Found: the NPC only as 'Meshes (14)' in the Project view, the Library's version 2 losing version 1's line. Its findings fixed in 786d888 (character-check 146 with --bridge). Step 7 (the Project view's Characters group) added for the next run."
     },
     {
      "name": "CDc The Wardrobe, in VS Code (branch character: the nine slots, a slot's grid with the game's icons, search, an item put on, the jacket check clip on the doll, Show More, Male's icons, Off, kept over a reload)",
      "steps": 8,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the worktree .claude/worktrees/character with the launch configuration 'Run EDGEfab (Character Designer, scratch Desk)'; no game, no key",
-     "waits": "script",
-     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 65 checks offline with a small wardrobe made in the script, 111 with --bridge: the game's 1,903 clothes in nine slots, icons for 1,901, an icon cut as a real picture, each body's meshes, the MCP tools). Part B, 8 steps in testing.md 'CDc: The Wardrobe'; step 2 ends in a Look (the game's own inventory pictures). Run it after CDa's and CDb's, on the same character. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge."
+     "waits": "owner",
+     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 65 checks offline with a small wardrobe made in the script, 111 with --bridge: the game's 1,903 clothes in nine slots, icons for 1,901, an icon cut as a real picture, each body's meshes, the MCP tools). Part B, 8 steps in testing.md 'CDc: The Wardrobe'; step 2 ends in a Look (the game's own inventory pictures). Run it after CDa's and CDb's, on the same character. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge. Part B by EDGEweb's script 2026-12-24 on 2806d46 (EDGEkit scratch profile, REDcode 0.10.20, REDbridge 0.25.0, game closed): all 8 steps as expected; step 2's Look (the game's own inventory pictures) is the owner's, EF19. Found: a test record among the clothes, 'Wears Legs off'. Its findings fixed in 786d888 (character-check 146 with --bridge).",
+     "ref": "EF19"
     },
     {
      "name": "CDb Body and Face, in VS Code (branch character: the game's character creator in the Character tab, a hairstyle and its hair colors, a named skin tone, Preset Street, Random, Male and back keeping each body's choices, Start Over, kept over a reload)",
      "steps": 10,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the worktree .claude/worktrees/character with the launch configuration 'Run EDGEfab (Character Designer, scratch Desk)'; no game, no key",
-     "waits": "script",
-     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 52 checks offline with a small creator made in the script for the switchers, 85 with --bridge on the game's own creators, presets and the MCP tools). Part B, 10 steps in testing.md 'CDb: Body and Face'; step 1 ends in a Look (the controls named as the game's creator names them). Run it with CDa's part B, on the same character. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge."
+     "waits": "owner",
+     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 52 checks offline with a small creator made in the script for the switchers, 85 with --bridge on the game's own creators, presets and the MCP tools). Part B, 10 steps in testing.md 'CDb: Body and Face'; step 1 ends in a Look (the controls named as the game's creator names them). Run it with CDa's part B, on the same character. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge. Part B by EDGEweb's script 2026-12-24 on 2806d46 (EDGEkit scratch profile, REDcode 0.10.20, REDbridge 0.25.0, game closed): all 10 steps as expected; step 1's Look (the controls named as the game names them) is the owner's, EF19. Found: the changed count against the dots, a color named twice. Its findings fixed in 786d888 (character-check 146 with --bridge).",
+     "ref": "EF19"
     },
     {
      "name": "CDa The doll, in VS Code (the Character Designer's first stage, branch character: New Character on the Desk, the Character tab, Female/Male, Show Doll in REDcode's view beside it, See in Game with no game, the tab after a reload, Delete)",
      "steps": 8,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the worktree .claude/worktrees/character with the launch configuration 'Run EDGEfab (Character Designer, scratch Desk)' only; no game, no key",
-     "waits": "script",
-     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs --bridge, 44 checks: the item, the MCP tools through the server, and the game's side read through REDbridge: the doll's meshes, each .anims on the base rig holding UI_full_shot, the paperdoll graph's default Idle state playing it). Part B, 8 steps in testing.md 'CDa: The doll'; steps 2 and 3 end in Looks (the doll breathing in the idle). A scripted run on 2026-12-21 could not start: the installed VS Code was updating. Never run this branch on the real EDGEfab data folder: every start copies its MCP server there. Part C (3 steps in the game, the Shadow Box) waits for the game folder's repair, not listed until then. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge."
+     "waits": "owner",
+     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs --bridge, 44 checks: the item, the MCP tools through the server, and the game's side read through REDbridge: the doll's meshes, each .anims on the base rig holding UI_full_shot, the paperdoll graph's default Idle state playing it). Part B, 8 steps in testing.md 'CDa: The doll'; steps 2 and 3 end in Looks (the doll breathing in the idle). A scripted run on 2026-12-21 could not start: the installed VS Code was updating. Never run this branch on the real EDGEfab data folder: every start copies its MCP server there. Part C (3 steps in the game, the Shadow Box) waits for the game folder's repair, not listed until then. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge. Part B by EDGEweb's script 2026-12-24 on 2806d46 (EDGEkit scratch profile, REDcode 0.10.20, REDbridge 0.25.0, game closed): all 8 steps as expected; steps 2 and 3's Looks (the doll breathing in the inventory idle) are the owner's, EF19. Found: after a reload the tab forgot its doll and REDcode reopened it on the file's first clip. Its findings fixed in 786d888 (character-check 146 with --bridge).",
+     "ref": "EF19"
     },
     {
      "name": "Search and Filter in the side bar views (the owner's rule of 2026-12-20): Filter on the Desk, Project, Library and Game Assets; Search on the Desk, Library and Game Assets; both marks in the header, one Clear button, empty lists saying which emptied them",
@@ -8970,6 +8973,11 @@ window.EDGE_STATUS = {
      "ref": "EF18",
      "what": "Simple motion in the game (testing.md, \"MOa: Simple motion\", 7 steps, on the Current Tests page): with EDGEdeck's edgefab-simple-motion-test in the game (deployed), look at a windmill, a turning cube, floating gems, a sliding block and a swinging sign, Claude spawning them",
      "since": "2026-12-23"
+    },
+    {
+     "ref": "EF19",
+     "what": "Four yes-or-no answers on EDGEweb's results page, from the Character Designer's scripted run of 2026-12-24 (branch character, 2806d46): CDa steps 2 and 3 (does the grey woman, then the man, stand and breathe in the inventory's idle?), CDb step 1 (are the Body and Face controls named as the game's own character creator names them?), CDc step 2 (are the Wardrobe's pictures the game's own inventory pictures?)",
+     "since": "2026-12-24"
     }
    ],
    "risks": [
