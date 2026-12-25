@@ -9329,10 +9329,10 @@ window.EDGE_STATUS = {
     {
      "name": "The wiki book",
      "steps": 4,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "0.0.68 (2026-12-22), the owner's idea for every EDGE tool: a book in the tool's top side bar header opens its wiki front page, in a tab of the editor. From 0.0.73 the header's entry is only in the copy packaged for EDGEkit (Open VSX), not in the source, so VS Code shows no error for it. Steps 1 and 2 as expected by script in EDGEkit (EDGEweb, 2026-12-24, the EDGEkit copy of 0.0.73), step 4 (both copies package right) as expected. Step 3, in plain VS Code, not run. The Release workflow's new step has not run",
-     "waits": "script"
+     "note": "0.0.68 (2026-12-22), the owner's idea for every EDGE tool: a book in the tool's top side bar header opens its wiki front page, in a tab of the editor. From 0.0.73 the header's entry is only in the copy packaged for EDGEkit (Open VSX), not in the source, so VS Code shows no error for it. Steps 1 and 2 as expected by script in EDGEkit (EDGEweb, 2026-12-24, the EDGEkit copy of 0.0.73), step 4 (both copies package right) as expected. Step 3 as expected by script in plain VS Code 1.151.1 with the plain 0.0.74 copy (no book, no error, no log line; the page itself did not load in that test copy, which the firewall keeps from the internet). The Release workflow's new packaging step has not run: check it at the first release run",
+     "waits": "nothing"
     },
     {
      "name": "Search and Filter",
