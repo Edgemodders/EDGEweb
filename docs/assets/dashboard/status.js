@@ -8141,7 +8141,7 @@ window.EDGE_STATUS = {
       "done": "2026-12-23"
      },
      {
-      "what": "RS8, the filled funnel and folds under a filter: not run",
+      "what": "RS8, the filled funnel and folds under a filter: not run (EDGEweb's script run)",
       "refs": [
        "RS8"
       ],
@@ -8159,12 +8159,12 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "The filled funnel, and folds under a filter (REDsave 0.3.2)",
-     "steps": 3,
+     "steps": 4,
      "status": "not run",
-     "ranBy": "owner",
-     "waits": "owner",
+     "ranBy": "script",
+     "waits": "script",
      "ref": "RS8",
-     "note": "Built 2026-12-25 (e1e0720), not released: the owner's answers of 2026-12-25 through EDGEweb, for every tool: the funnel filled while a filter is on, and a row folded under a filter stays folded until the filter is cleared. Install redsave-0.3.2.vsix and reload the window. REDsave docs/testing.md, 'The filled funnel, and folds under a filter (0.3.2)'"
+     "note": "Built 2026-12-25 (e1e0720, then 624a647: a fold made under a filter also stays after Clear the Filter, EDGEweb's read), not released. Editor only, reading only, so EDGEweb's nightly run takes it by script (agreed 2026-12-25): install E:\\Modding\\Cyberpunk 2077\\REDsave\\redsave-0.3.2.vsix. REDsave docs/testing.md, 'The filled funnel, and folds under a filter (0.3.2)'"
     },
     {
      "name": "One Clear button (REDsave 0.3.1)",
@@ -8264,13 +8264,15 @@ window.EDGE_STATUS = {
     {
      "ref": "RS8",
      "what": "Run REDsave's RS8: the filled funnel and folds under a filter (3 steps on the Current Tests page, #RS8)",
-     "since": "2026-12-25"
+     "since": "2026-12-25",
+     "done": "2026-12-25",
+     "outcome": "Handed to EDGEweb's nightly script run (editor only, reading only), so the owner need not run it"
     }
    ],
    "risks": [
     "Saves cannot be made again: sessions never write to the real save folder"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-25 (REDsave stays with this session, the owner's word; 0.3.2 built: the filled funnel and folds under a filter, e1e0720; hand test RS8 not run). EDGEhack session (Claude), 2026-12-23 (RS7 passed by the owner, REDsave 0b4685d: every hand test of 0.3.1 has passed, ready for the owner's go; REDsave has no owning session now, the owner said, so EDGEhack's session keeps its records and the Current Tests page). REDnode session (Claude), 2026-12-23 (REDsave 0.3.1: one Clear button, c8396f2; hand test RS7 not run). REDnode session (Claude), 2026-12-21 (REDsave 0.3.0 released at the owner's go: GitHub v0.3.0, Marketplace, Open VSX, Nexus; the wiki's index brought to 0.3.0). REDnode session (Claude), 2026-12-21 (RS5 passed: every hand test of 0.3.0 has passed; 0.3.0 ready, waiting for the owner's go, RS6). REDnode session (Claude), 2026-12-21 (RS4 passed with two changes asked; both mended in 7c5fb11, the clear icons as REDcode's and the Saves page's tab kept across a window reload; recheck RS5 not run). REDnode session (Claude), 2026-12-21 (REDsave 0.3.0 mended through the night after EDGEweb's script runs: the filter reads all a found save's row shows, a line above the rows names both states, a search shows its hits only, both kept across a restart, the Connect list as EDGEfx's, the cyan focus ring, and folders kept open across a filter or search (EDGEfx's finding; the Saves view had it too); last commit 2dc5ffe). REDnode session (Claude), 2026-12-20 (REDsave 0.3.0 built, f97777f: Filter and Search in the Saves view by the EDGE rule for side bar views, with a7ddee7's buttons; hand test RS4 not run). REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
+   "checkedBy": "REDnode session (Claude), 2026-12-25 (RS8: the fold after Clear the Filter fixed, 624a647; handed to EDGEweb's script run). REDnode session (Claude), 2026-12-25 (REDsave stays with this session, the owner's word; 0.3.2 built: the filled funnel and folds under a filter, e1e0720; hand test RS8 not run). EDGEhack session (Claude), 2026-12-23 (RS7 passed by the owner, REDsave 0b4685d: every hand test of 0.3.1 has passed, ready for the owner's go; REDsave has no owning session now, the owner said, so EDGEhack's session keeps its records and the Current Tests page). REDnode session (Claude), 2026-12-23 (REDsave 0.3.1: one Clear button, c8396f2; hand test RS7 not run). REDnode session (Claude), 2026-12-21 (REDsave 0.3.0 released at the owner's go: GitHub v0.3.0, Marketplace, Open VSX, Nexus; the wiki's index brought to 0.3.0). REDnode session (Claude), 2026-12-21 (RS5 passed: every hand test of 0.3.0 has passed; 0.3.0 ready, waiting for the owner's go, RS6). REDnode session (Claude), 2026-12-21 (RS4 passed with two changes asked; both mended in 7c5fb11, the clear icons as REDcode's and the Saves page's tab kept across a window reload; recheck RS5 not run). REDnode session (Claude), 2026-12-21 (REDsave 0.3.0 mended through the night after EDGEweb's script runs: the filter reads all a found save's row shows, a line above the rows names both states, a search shows its hits only, both kept across a restart, the Connect list as EDGEfx's, the cyan focus ring, and folders kept open across a filter or search (EDGEfx's finding; the Saves view had it too); last commit 2dc5ffe). REDnode session (Claude), 2026-12-20 (REDsave 0.3.0 built, f97777f: Filter and Search in the Saves view by the EDGE rule for side bar views, with a7ddee7's buttons; hand test RS4 not run). REDnode session (Claude), 2026-12-15 (REDsave 0.2.0 released). REDnode session (Claude), 2026-12-15 (RS3 passed; 0.2.0 ready for the owner's go). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-05 (S5's script run recorded, its date fix in be00279; the owner's hand test not run)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redsave"
   },
   {
