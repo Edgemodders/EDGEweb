@@ -8516,6 +8516,13 @@ window.EDGE_STATUS = {
      "note": "Part C in testing.md 'GM1 and GM4: Game materials on a Desk prop'. Needs the Shadow Box installed (EF14) and part B's prop"
     },
     {
+     "name": "EDGEfab on Linux",
+     "steps": 6,
+     "status": "not run",
+     "waits": "other",
+     "note": "#14, first stage, built 2026-12-24 (537d1a6): game paths written into real folders, REDbridge found as REDbridge, a linux-x64 package in the release workflow's artifact only. Part A by Claude passed the same day in Ubuntu under WSL with REDbridge's first Linux build, but for pictures, which that build can't make. Part B (L1 to L6) waits on REDbridge's Linux build (its linux-native branch), REDcode's and EDGEmat's Linux packages and a build-only run, then the owner's Linux laptop (for EDGEkit #11)."
+    },
+    {
      "name": "MOa Simple motion: six simple shapes that spin, bob, slide and swing by themselves in the game, with no skeleton or clip",
      "steps": 7,
      "status": "not run",
@@ -8982,10 +8989,9 @@ window.EDGE_STATUS = {
    ],
    "risks": [
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
-    "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key",
-    "A part's game material lives in the project only: the Desk and Library copies keep the model's textures"
+    "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab Character Designer session, 2026-12-24"
+   "checkedBy": "EDGEfab session, 2026-12-24"
   },
   {
    "name": "EDGEdirector",
