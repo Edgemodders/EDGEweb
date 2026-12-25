@@ -5026,7 +5026,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "R0-R1",
-      "title": "Remove anything (the owner's ask via EDGEweb, 2026-12-13): Remove from world for any picked mesh, a thin slice of B4b as doors were. Agreed 2026-12-13 (docs/world-objects.md draft 5, all six recommendations, EB9). R0's half outside the game done the same day (scripts/remove-probe.mjs): instanced entries place several copies; ArchiveXL can delete single copies and single cooked collision actors; far stand-ins are merged, so they cannot go per object. R0's in-game half (testing.md, 9 steps): its targets written 2026-12-15 from 2.51's sector (a crate, three trash cans, four soda cans, an ad stand and its collision actor) and scripts/remove-probe-bake.mjs for step 7 through REDbridge main's removals of some copies or actors (4a33d5c); **R0 done in game on 2026-12-22, all nine steps (daf96aa)**: live, a cooked mesh and an instanced destructible hide (the latter whole), an instanced mesh cannot be hidden or clicked (REDnode has no render proxy and no copy places for it); baked, one copy and a collision actor are removed; one object is often several entries (a destruction node with PlayerBlocker collision); what R1 takes from it is to agree (EB21). R1 started 2026-12-15 at the owner's word: find-again built first (9ba43e5, passed in game, EB15); then the panel's lines (built 2026-12-17, a967306, test EB17: how many copies a removal takes, far views; the Bake tab says both again); next one copy and collision actors in a removal; refused kinds and live hiding of one copy after R0",
+      "title": "Remove anything (the owner's ask via EDGEweb, 2026-12-13): Remove from world for any picked mesh, a thin slice of B4b as doors were. Agreed 2026-12-13 (docs/world-objects.md draft 5, all six recommendations, EB9). R0's half outside the game done the same day (scripts/remove-probe.mjs): instanced entries place several copies; ArchiveXL can delete single copies and single cooked collision actors; far stand-ins are merged, so they cannot go per object. R0's in-game half (testing.md, 9 steps): its targets written 2026-12-15 from 2.51's sector (a crate, three trash cans, four soda cans, an ad stand and its collision actor) and scripts/remove-probe-bake.mjs for step 7 through REDbridge main's removals of some copies or actors (4a33d5c); **R0 done in game on 2026-12-22, all nine steps (daf96aa)**: live, a cooked mesh and an instanced destructible hide (the latter whole), an instanced mesh cannot be hidden or clicked (REDnode has no render proxy and no copy places for it); baked, one copy and a collision actor are removed; one object is often several entries (a destruction node with PlayerBlocker collision); what R1 takes from it is to agree (EB21). R1 started 2026-12-15 at the owner's word: find-again built first (9ba43e5, passed in game, EB15); then the panel's lines (built 2026-12-17, a967306, test EB17: how many copies a removal takes, far views; the Bake tab says both again); next one copy and collision actors in a removal; refused kinds and live hiding of one copy after R0. What R1 takes from R0 agreed 2026-12-22 (four points, EB21); REDbridge 0.25.0 released 2026-12-22 with single copies and actors in sector.build (R1 requires it for those). Point 4, destruction nodes in the picker, built 2026-12-24 (909441d), for test 42",
       "status": "in progress"
      },
      {
@@ -5222,6 +5222,14 @@ window.EDGE_STATUS = {
      "waits": "nothing",
      "ref": "EB22",
      "note": "Passed 2026-12-22 on test 41, all 7 steps (step 4 at the trash cans of entry 3229, picked by the session). Asked for by the owner in EB17's run and built 2026-12-22 (31ead10): Add Pin / Remove Pin puts one REDnode pin at the picked thing (not saved), for objects the game cannot outline, such as instanced meshes on 2.51; Look At turns the editor camera where it stands to face the thing. Build and smoke test pass. Deployed as 0.14.1 test 41 on 2026-12-22 with the game closed (855842d), with the world preview fix (6263d79) and the quieter wait for removals (b34360b); R0's bake taken out of the game. docs/testing.md, \"Selected Node's Add Pin and Look At\""
+    },
+    {
+     "name": "R1 Destruction nodes in the picker (Unreleased, in game; R1)",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "owner",
+     "waits": "other",
+     "note": "R1 point 4, built 2026-12-24 in the nightly run (909441d): a mesh pick also takes baked and physical destruction nodes (R0's concrete frame around the trash cans, the ad stand's player blocker). Smoke test. Waits for the next deploy (game closed, at the owner's ask). docs/testing.md, \"R1 Destruction nodes in the picker\""
     },
     {
      "name": "Decals (Unreleased, in game)",
