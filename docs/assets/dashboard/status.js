@@ -8142,9 +8142,7 @@ window.EDGE_STATUS = {
      },
      {
       "what": "RS8, the filled funnel and folds under a filter: not run (EDGEweb's script run)",
-      "refs": [
-       "RS8"
-      ],
+      "refs": [],
       "done": null
      },
      {
