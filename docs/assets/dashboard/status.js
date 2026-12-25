@@ -12119,10 +12119,10 @@ window.EDGE_STATUS = {
     {
      "name": "Opening a pipeline: a line, and a message after a second, while the first canvas of a window opens (EDGEfactory 0.11.1)",
      "steps": 2,
-     "status": "not run",
+     "status": "partly run",
      "waits": "owner",
      "ref": "FT14",
-     "note": "By script 2026-12-24: the line moved. docs/testing.md, Opening a pipeline"
+     "note": "Step 1 passed by script 2026-12-24, in EDGEweb's nightly run (0.12.0, EDGEkit): blocks in 0.19 to 0.35 s, 30,000 files too. Step 2 is the owner's Look. docs/testing.md, Opening a pipeline"
     },
     {
      "name": "Google Gemini: Text to image through it, its own settings, two references in order, OpenAI's results still good (EDGEfactory 0.12.0)",
@@ -12135,7 +12135,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's runs of FT14 and FT15"
+    "The owner's yes to the plans for F3 and for EDGEfx's blocks, asked in EDGEfactory's chat",
+    "The owner's Look for FT14 and run of FT15"
    ],
    "ownerActions": [
     {
@@ -12227,7 +12228,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FT14",
-     "what": "Run EDGEfactory's Opening a pipeline hand test (EDGEfactory 0.11.1): 2 steps in a new window, the last a Look; on the Current Tests page and in docs/testing.md",
+     "what": "Look at EDGEfactory's opening of a pipeline in a new window (step 2 of its hand test; step 1 passed by script); on the Current Tests page and in docs/testing.md",
      "since": "2026-12-24"
     },
     {
