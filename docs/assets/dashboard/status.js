@@ -9488,7 +9488,7 @@ window.EDGE_STATUS = {
      "steps": 27,
      "status": "partly run",
      "ranBy": "script",
-     "note": "0.0.75 (2026-12-25), from the owner's answer to the Look at step 19 (DR24: the funnel should be filled in while a filter is on, the norm for every tool) and the owner's rule that a row folded by hand under a filter stays folded: steps 26 and 27, for a script, not run. Still open for the owner: the Look on the folded names (DR25). Every scripted step up to 25 has passed: steps 24 (each view keeps which headings and folders are open through a filter or a search) and 25 (one Clear button with one icon, the owner's yes of 2026-12-23) as expected by script on 2026-12-24 (EDGEweb, 0.0.73). 0.0.63 (2026-12-20), the owner's rule for every EDGE tool: Filter... and Clear the Filter in all five views, and in Animations the filter narrows a search's hits, the view's line says both states, and an emptied list says which of the two emptied it. Round 1 by script (EDGEweb, 2026-12-21, on 0.0.64, with EDGEdirector's own cache of the game since the game folder had lost its r6): steps 1 to 18 as expected. From its notes, 0.0.65: the search takes loose words (sitting finds sit), a folded view says a filter is on, the emptied row's wording, the Library's other headings open under a filter: steps 20, 22 and 23 as expected in round 2; step 21 (a folded view says a filter is on) as expected in round 3 on 0.0.66, where the words are in the view's own name, Desk (filter on). Open: the owner's two Looks on the Overnight Results page, step 19 (DR24) and the folded names (DR25)",
+     "note": "0.0.75 and 0.0.76 (2026-12-25; in 0.0.76 a fold made under a filter also holds after Clear), from the owner's answer to the Look at step 19 (DR24: the funnel should be filled in while a filter is on, the norm for every tool) and the owner's rule that a row folded by hand under a filter stays folded: steps 26 and 27, for a script, not run. Still open for the owner: the Look on the folded names (DR25). Every scripted step up to 25 has passed: steps 24 (each view keeps which headings and folders are open through a filter or a search) and 25 (one Clear button with one icon, the owner's yes of 2026-12-23) as expected by script on 2026-12-24 (EDGEweb, 0.0.73). 0.0.63 (2026-12-20), the owner's rule for every EDGE tool: Filter... and Clear the Filter in all five views, and in Animations the filter narrows a search's hits, the view's line says both states, and an emptied list says which of the two emptied it. Round 1 by script (EDGEweb, 2026-12-21, on 0.0.64, with EDGEdirector's own cache of the game since the game folder had lost its r6): steps 1 to 18 as expected. From its notes, 0.0.65: the search takes loose words (sitting finds sit), a folded view says a filter is on, the emptied row's wording, the Library's other headings open under a filter: steps 20, 22 and 23 as expected in round 2; step 21 (a folded view says a filter is on) as expected in round 3 on 0.0.66, where the words are in the view's own name, Desk (filter on). Open: the owner's two Looks on the Overnight Results page, step 19 (DR24) and the folded names (DR25)",
      "waits": "script"
     },
     {
@@ -9713,9 +9713,21 @@ window.EDGE_STATUS = {
      "since": "2026-12-13"
     },
     {
+     "ref": "DR24",
+     "what": "One Look on the Overnight Results page, yes or no: with a search and a filter both on in EDGEdirector's Animations view, is it clear from the view's line and its buttons what each is doing, and how to clear each?",
+     "since": "2026-12-21",
+     "done": "2026-12-25"
+    },
+    {
      "ref": "DR25",
      "what": "One Look on the Overnight Results page (n1220-look-drfold), yes or no: is the view's own name the right place to say that a filter or a search is on, as in Desk (Filter On), so that a folded view says it too? To know: on an open view the name is cut short while the view's buttons show; the line under the header still says it in full",
      "since": "2026-12-21"
+    },
+    {
+     "ref": "DR26",
+     "what": "One Look on the Overnight Results page, yes or no: in EDGEdirector's preview, is a path of the set easy to see and tell from the pins' posts and the props, and does its place against the people look right?",
+     "since": "2026-12-24",
+     "done": "2026-12-25"
     },
     {
      "ref": "DR23",
