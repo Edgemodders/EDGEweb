@@ -5208,11 +5208,11 @@ window.EDGE_STATUS = {
     {
      "name": "Remember camera position (Unreleased, in game)",
      "steps": 5,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner, then script",
-     "waits": "script",
+     "waits": "nothing",
      "ref": "EB17",
-     "note": "Steps 1 to 5 passed in game on 2026-12-22 on test 41 (the owner); H1 and H2 (the switch in Settings, kept after a restart) are EDGEweb's, by script, with the game closed. Asked by the owner and built 2026-12-17 (a967306): a Settings switch, off by default; Edit on again puts EDGEbuilder's camera back where Edit off left it, kept across game restarts. Deployed as 0.14.1 test 38 on 2026-12-19 with the game closed. docs/testing.md, \"Remember camera position\""
+     "note": "Passed: steps 1 to 5 in game on 2026-12-22 on test 41 (the owner); H1 and H2 by EDGEweb's script on 2026-12-24 (7fa89c9). Known limit found by the script: a switch changed seconds before a hard stop can be lost, since localStorage was not yet written. Asked by the owner and built 2026-12-17 (a967306): a Settings switch, off by default; Edit on again puts EDGEbuilder's camera back where Edit off left it, kept across game restarts. Deployed as 0.14.1 test 38 on 2026-12-19 with the game closed. docs/testing.md, \"Remember camera position\""
     },
     {
      "name": "Selected Node's Add Pin and Look At (Unreleased, in game)",
