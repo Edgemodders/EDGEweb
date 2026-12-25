@@ -2555,7 +2555,7 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "EDGEanim's two or four views at once (MV-1 to MV-8) run in VS Code",
+      "what": "EDGEanim's views at once and the side panel's drawer (MV-3 to MV-10) run in VS Code",
       "refs": [
        "RC56"
       ]
@@ -2590,12 +2590,12 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "EDGEanim: two or four views at once, MV-1 to MV-8",
+     "name": "EDGEanim: two or four views at once, and the side panel as a drawer, MV-1 to MV-10",
      "ref": "RC56",
      "waits": "owner",
-     "steps": 8,
-     "status": "not run",
-     "note": "Built 2026-12-24 at the owner's word (d4a8a8d), for large screens: 2 Views or 4 Views in the animation view, each extra one Orbit, Eyes, Action or a flat Front, Side or Top, all at the same moment; Swap makes one the main view. The first of three rounds; next a Cameras tab, then a Timeline Only button. Checks pass, the page tried in Chrome. Not run in VS Code. docs/testing.md, Two or four views at once"
+     "steps": 10,
+     "status": "partly run",
+     "note": "MV-1 and MV-2 passed (the owner, 2026-12-24); MV-3 to MV-10 to run. Built 2026-12-24 at the owner's word (d4a8a8d), for large screens: 2 Views or 4 Views in the animation view, each extra one Orbit, Eyes, Action or a flat Front, Side or Top, all at the same moment; Swap makes one the main view. The owner, the same day: enough for now, no Cameras tab; the timeline in its own tab maybe later. The panel beside a 3D view hides like a drawer (MV-9, MV-10), in the mesh and sector views too. Checks pass, the pages tried in Chrome. docs/testing.md, Two or four views at once"
     },
     {
      "name": "EDGEanim: positions in numbers, Hold Here and Auto Key, NP-1 to NP-8",
@@ -3769,7 +3769,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC56",
-     "what": "Run EDGEanim's two or four views at once (docs/testing.md, MV-1 to MV-8). VS Code only: F5 with Run REDcode and EDGEanim, the project PairGame. MV-2 and MV-3 have a Look.",
+     "what": "Run EDGEanim's two or four views at once and the side panel's drawer (docs/testing.md, MV-3 to MV-10). VS Code only: F5 with Run REDcode and EDGEanim, the project PairGame. MV-3 and MV-9 have a Look.",
      "since": "2026-12-24"
     }
    ],
