@@ -3,7 +3,7 @@ title: Getting started
 section: Start here
 order: 1
 description: "The three ways into EDGE, which tool to use for what, what you need before you start, and how each tool installs today."
-reviewed: 2026-11-25
+reviewed: 2026-12-24
 ---
 
 # Getting <span class="y">started</span>
@@ -38,8 +38,12 @@ REDagent and EDGEchat are both AI assistants. The difference is where they are a
 | Get the editor tools in one install | [EDGEkit](edgekit/) | The app: [Install the app](edgekit/install.html). Already use VS Code: [Install the extension pack](edgekit/install-pack.html) |
 | Recolor clothes, or make a new material from my words | [EDGEmat](edgemat/) | [Install EDGEmat](edgemat/install.html), then [Tutorial: recolor a jacket](edgemat/tutorial-recolor.html) |
 | Change one of the game's quickhacks, or make a new one | [EDGEhack](edgehack/) | [Install and set up EDGEhack](edgehack/install.html), then [Change a game quickhack](edgehack/edit-quickhack.html) |
+| Turn a 3D model, or my own words, into a prop for the game | [EDGEfab](edgefab/) | [Install and set up EDGEfab](edgefab/install.html), then [Your first prop](edgefab/first-prop.html) |
+| Change one of the game's effects: a fire, sparks, smoke | [EDGEfx](edgefx/) | [Install and set up EDGEfx](edgefx/install.html), then [Your first effect](edgefx/first-effect.html) |
+| Change or make an animation | [EDGEanim](edgeanim/) | [Install and set up EDGEanim](edgeanim/install.html), then [Try it](edgeanim/try-it.html) |
 | Change how something in the game sounds | [EDGEwave](edgewave/) | [Install and set up EDGEwave](edgewave/install.html), then [Tutorial: your first sound mod](edgewave/tutorial.html) |
 | Read the game's quests, or write a small quest of my own | [EDGEquest](edgequest/) | [Install and set up EDGEquest](edgequest/install.html), then [Your first quest](edgequest/first-quest.html) |
+| Make a map of my own for the game's map screen | [EDGEmap](edgemap/) | [Install and set up EDGEmap](edgemap/install.html), then [Your first map](edgemap/first-map.html) |
 | Make the game's people act out a scene | [EDGEdirector](edgedirector/) | Not released yet: read [what it is](edgedirector/), then [build it from its source](edgedirector/install.html) and make [your first scene](edgedirector/first-scene.html) |
 | Place objects in the game world and build a scene | [EDGEbuilder](edgebuilder/) | [Install and set up EDGEbuilder](edgebuilder/install.html), then [Your first scene](edgebuilder/first-scene.html) |
 | Look inside the game's files and change them by hand: a name, a texture, a stat | [REDcode](redcode/) | [Install and set up REDcode](redcode/install.html), then [Your first mod](redcode/first-mod.html) |
@@ -55,7 +59,7 @@ Nobody needs every row. The second column says who needs each.
 | You need | For | Notes |
 |---|---|---|
 | Cyberpunk 2077 on a Windows PC, game version 2.5 | Everything | The main menu shows the version. Still on 2.31? See the [FAQ](faq.html#which-game-versions-and-stores-does-it-work-with) |
-| The [EDGEkit app](edgekit/install.html), or [VS Code](https://code.visualstudio.com/) | REDcode, EDGEdeck, EDGEmat, EDGEwave, EDGEquest and EDGEhack, which run inside an editor | Both are free. REDnode, REDagent and EDGEbuilder run in the game and need neither |
+| The [EDGEkit app](edgekit/install.html), or [VS Code](https://code.visualstudio.com/) | REDcode, EDGEdeck and the other editor tools: EDGEmat, EDGEwave, EDGEfab, EDGEquest, EDGEhack, EDGEanim, EDGEfx, EDGEmap and REDsave | Both are free. REDnode, REDagent and EDGEbuilder run in the game and need neither |
 | RED4ext and redscript | [REDnode](rednode/install.html), and so REDagent and EDGEbuilder | Two free frameworks most modded games already have. EDGEdeck's [Get the frameworks](edgedeck/frameworks.html#getting-the-frameworks) installs them |
 | [REDnode](rednode/install.html) in the game | REDagent, EDGEbuilder and any REDnode mod. Also for trying a change in the running game from REDcode or EDGEhack | Free |
 | [REDbridge](redbridge/) | Every tool that reads the game's files | You don't install it yourself. The tools download it at a button press |
@@ -69,10 +73,10 @@ A few optional features use an AI service with your own key. The [FAQ](faq.html#
 
 | Tool | Where you get it | How it goes in |
 |---|---|---|
-| The EDGEkit app | An installer from [GitHub](https://github.com/Edgemodders/EDGEkit/releases/latest) | Run the installer. REDcode, EDGEdeck, EDGEmat, EDGEwave, EDGEquest and EDGEhack are built in |
-| REDcode, EDGEdeck, EDGEmat, EDGEwave, EDGEquest | The VS Code Marketplace and Open VSX, the two stores editors install extensions from | From the editor's Extensions view, or all at once with the [EDGEkit extension pack](edgekit/install-pack.html). Not needed in the EDGEkit app |
-| EDGEhack | Open VSX, Nexus Mods and GitHub. Not on the VS Code Marketplace yet | In VS Code, from the downloaded file: [Install EDGEhack](edgehack/install.html#install-edgehack). Not needed in the EDGEkit app |
-| REDnode, REDagent, EDGEbuilder | A zip from Nexus Mods or GitHub | Into the game folder, with EDGEdeck or Vortex, or by hand |
+| The EDGEkit app | An installer from [GitHub](https://github.com/Edgemodders/EDGEkit/releases/latest) | Run the installer. The editor tools in the next row are built in |
+| REDcode, EDGEdeck, EDGEmat, EDGEwave, EDGEfab, EDGEquest, EDGEhack, EDGEanim, EDGEfx, EDGEmap, REDsave | The VS Code Marketplace and Open VSX, the two stores editors install extensions from | From the editor's Extensions view, or all at once with the [EDGEkit extension pack](edgekit/install-pack.html). Not needed in the EDGEkit app |
+| REDnode, EDGEbuilder | A zip from Nexus Mods or GitHub | Into the game folder, with EDGEdeck or Vortex, or by hand |
+| REDagent | A zip from [GitHub](https://github.com/Edgemodders/REDagent/releases) | Into the game folder, with EDGEdeck or Vortex, or by hand |
 | REDbridge | GitHub | EDGEdeck, REDcode and REDnode download it for you |
 | EDGEdirector | Not released yet: its source on [GitHub](https://github.com/Edgemodders/EDGEdirector) | Built from source for now: [Install and set up EDGEdirector](edgedirector/install.html) |
 | EDGEchat | From inside Claude Code | One button in EDGEkit, or Claude Code's plugin dialog |

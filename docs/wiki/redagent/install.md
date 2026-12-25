@@ -34,7 +34,7 @@ Treat the key like a password: anyone who has it can spend your credit.
 REDagent runs inside REDnode, so REDnode goes in first.
 
 1. Install [REDnode](../rednode/install.html) 0.50.2 or later, and [check it worked](../rednode/install.html#check-it-worked).
-2. Download REDagent from [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35670) or [GitHub](https://github.com/Edgemodders/REDagent/releases). The file is `REDagent-<version>.zip`.
+2. Download REDagent from [GitHub](https://github.com/Edgemodders/REDagent/releases). The file is `REDagent-<version>.zip`.
 3. With the game closed, install it one of these ways:
 
 | With | Do this |

@@ -4,7 +4,7 @@ nav_title: Overview
 section: REDagent
 order: 0
 description: "REDagent, the modding agent inside Cyberpunk 2077, powered by Claude. What it does, what it can make, what it needs, and where to start."
-reviewed: 2026-11-25
+reviewed: 2026-12-24
 ---
 
 # RED<span class="y">agent</span>
@@ -62,7 +62,7 @@ One exception to know about: tools that other EDGE software gives it can change 
 
 ## Status
 
-**Released.** The latest is REDagent 0.4.6 (2026-11-25), for game 2.5, on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35670) and [GitHub](https://github.com/Edgemodders/REDagent/releases). Everything on these pages passed its test in the game, except pictures on an HDR screen.
+**Released.** The latest is REDagent 0.4.6 (2026-11-25), for game 2.5, on [GitHub](https://github.com/Edgemodders/REDagent/releases). Everything on these pages passed its test in the game, except pictures on an HDR screen.
 
 | | |
 |---|---|

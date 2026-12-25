@@ -96,6 +96,7 @@ How to keep it:
 
 **Fixed**
 
+- Wiki: REDagent and EDGEchat are downloaded from GitHub; the links to their Nexus Mods pages, which are not open now, are gone. Getting started names every tool you can install today, with EDGEfab, EDGEanim, EDGEfx, EDGEmap and REDsave added: https://edgemodders.ai/wiki/getting-started.html
 - Platform page: the pictures keep to their column, so the page no longer scrolls sideways.
 - Wiki: REDcode's TweakDB page named a record the game does not have; its examples now use Items.Preset_Dian_Yinglong: https://edgemodders.ai/wiki/redcode/tweakdb.html
 - The old address https://edgemodders.ai/wiki/edgewave/try-it.html leads to Install and set up EDGEwave again.

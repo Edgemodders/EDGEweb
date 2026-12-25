@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEchat
 order: 0
 description: "EDGEchat, the EDGE plugin for Claude Code: a modding assistant at your desk that reaches the running game, the game's files and your mods. What it is, what it's for, and where to start."
-reviewed: 2026-11-25
+reviewed: 2026-12-24
 ---
 
 # EDGE<span class="y">chat</span>
@@ -106,7 +106,7 @@ You can also connect each tool to Claude Code by hand, without the plugin: see [
 
 ## Status
 
-EDGEchat **0.2.1** is the current release (25 November 2026). You install it from inside Claude Code, which downloads it from EDGEchat's GitHub repository. Claude Code calls such a source a marketplace; it is not the VS Code Marketplace. EDGEchat is a plugin for Claude Code, not a game mod, so a mod manager doesn't install it. Its [Nexus Mods page](https://www.nexusmods.com/cyberpunk2077/mods/35680) has news and a zip of the plugin.
+EDGEchat **0.2.1** is the current release (25 November 2026). You install it from inside Claude Code, which downloads it from EDGEchat's GitHub repository. Claude Code calls such a source a marketplace; it is not the VS Code Marketplace. EDGEchat is a plugin for Claude Code, not a game mod, so a mod manager doesn't install it. The [release page on GitHub](https://github.com/Edgemodders/EDGEchat/releases/latest) has a zip of the plugin.
 
 | Works with | |
 |---|---|
