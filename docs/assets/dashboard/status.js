@@ -9099,6 +9099,14 @@ window.EDGE_STATUS = {
      "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)' and a scratch REDcode project; no game",
      "waits": "script",
      "note": "docs/testing.md, CDa to CDd part B (8, 10, 8 and 7 steps). They passed on EDGEfab's branch 2026-12-24 (CDd's step 7 not run); the commands and views are EDGEnpc's own now. Part C (the game) passed on the branch 2026-12-25 and doesn't run again for the move."
+    },
+    {
+     "name": "NP1 The four views, Search and Filter (Desk, Project, Library, Game Assets; Filter's funnel filled while on, a folded row stays folded, Search on the game's clothes)",
+     "steps": 10,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)' and a scratch REDcode project; no game",
+     "waits": "script",
+     "note": "docs/testing.md, NP1. Built 2026-12-25 (dd66384): EDGEfab's viewQuery.ts with the owner's two rules of the same day."
     }
    ],
    "ownerSpotTests": [],
