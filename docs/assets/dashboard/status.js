@@ -8462,20 +8462,18 @@ window.EDGE_STATUS = {
     {
      "name": "CDa The doll, in the game (See in Game from the Character tab: the base body with its head and eyes in the Shadow Box, Male switches it, Esc closes it)",
      "steps": 3,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "the owner, in the game, with Claude driving REDnode",
-     "waits": "owner",
-     "ref": "EF16",
-     "note": "Part C in testing.md 'CDa: The doll', after CDd's, from the branch's F5 window (Run EDGEfab (Character Designer, scratch Desk)), 2806d46 or later; the Shadow Box 0.1.10, REDnode 0.102.1 or later."
+     "waits": "nothing",
+     "note": "Part C in testing.md 'CDa: The doll', run 3, 2026-12-25 (the owner): all 3 steps pass."
     },
     {
      "name": "CDd Into the game as an NPC, in the game (the designed Night market fixer spawned beside V: her look, her baked face up close and moving with no eyes clipping, her name, the Shadow Box)",
      "steps": 6,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "the owner, in the game, with Claude driving REDnode",
-     "waits": "owner",
-     "ref": "EF16",
-     "note": "Part C in testing.md 'CDd: Into the game as an NPC'. The test project Projects\\EDGEfab_Character, EDGEdeck's edgefab-cdd-character-npc-test, deployed (the owner's yes 2026-12-24). Record Character.edgefab_character_night_market_fixer. The Shadow Box 0.1.10 in the game, REDnode 0.102.1 or later; V anywhere."
+     "waits": "nothing",
+     "note": "Part C in testing.md 'CDd: Into the game as an NPC', runs 5 and 6, 2026-12-25 (the owner, Claude driving REDnode): all 6 steps pass. Steps 3 (no blinking) and 4 (the base NPC's name) failed first; fixed in the sitting: the record's fullDisplayName, and a visual controller on the NPC's look (found live: without one the face never animated), with the citizens' face graph and the eyes' donor facial setup (824a52d). The test mod is out of the game."
     },
     {
      "name": "CDd Into the game as an NPC, in VS Code (branch character: Add to Project as an NPC, its five files, the record, again with no new files, Add to Library and again)",
@@ -8989,11 +8987,6 @@ window.EDGE_STATUS = {
      "since": "2026-12-18"
     },
     {
-     "ref": "EF16",
-     "what": "Your designed character in the game (the Current Tests page, EF16): the test mod edgefab-cdd-character-npc-test is deployed (the owner's yes 2026-12-24); start the game, load a save and tell the session: CDd's 6 steps with Claude driving REDnode (Night market fixer spawned beside V, her face up close and moving, her name, the Shadow Box, cleaned up) and CDa's 3 (the doll in the Shadow Box from the branch's F5 window)",
-     "since": "2026-12-21"
-    },
-    {
      "ref": "EF17",
      "what": "Match Materials in VS Code (testing.md, \"GM6: Match Materials\", part B, 13 steps, on the Current Tests page): one press in the 3D view on the vending machine, watch the parts change, before and after, undo, lock, replace all, stop; step 10 side by side in the Shadow Box; steps 11 to 13 Edit a part in EDGEmat",
      "since": "2026-12-22"
@@ -9013,7 +9006,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-24"
+   "checkedBy": "EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEdirector",
