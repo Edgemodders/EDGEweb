@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-24",
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
@@ -305,6 +305,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-14"
   },
   {
+   "repo": "EDGEbuilder",
+   "number": 18,
+   "title": "Library rules draft 8: a 'character' kind (EDGEfab's Character Designer)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
    "repo": "EDGEchat",
    "number": 9,
    "title": "Linux: POSIX launchers for the MCP servers and a Node.js check (for EDGEkit's Linux test, EDGEkit#11)",
@@ -410,7 +420,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-20"
+   "updated": "2026-12-24"
   },
   {
    "repo": "EDGEkit",
@@ -461,6 +471,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-18"
   },
   {
+   "repo": "EDGEmat",
+   "number": 30,
+   "title": "The setup editor told whose material it shows, for a tool that opens one (EDGEfab's Edit on a prop's part)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
    "repo": "EDGEquest",
    "number": 6,
    "title": "Animation index: EDGEfab owns it, EDGEquest's picker uses it; the scenes' side from EDGEquest (from EDGEfab)",
@@ -486,7 +506,7 @@ window.EDGE_STATUS = {
    "title": "edgequest-mcp: MCP tool annotations, so Codex asks only before changes",
    "labels": [],
    "created": "2026-12-09",
-   "updated": "2026-12-09"
+   "updated": "2026-12-23"
   },
   {
    "repo": "EDGEquest",
@@ -496,7 +516,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-11",
-   "updated": "2026-12-11"
+   "updated": "2026-12-23"
   },
   {
    "repo": "EDGEquest",
@@ -516,7 +536,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-13",
-   "updated": "2026-12-13"
+   "updated": "2026-12-23"
   },
   {
    "repo": "EDGEweb",
@@ -578,13 +598,23 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDbridge",
-   "number": 31,
-   "title": "project.import: a picture at a path of 260 characters or more fails as \"invalid data\"",
+   "number": 32,
+   "title": "Concurrent requests corrupt a shared collection: \"Operations that change non-concurrent collections must have exclusive access\" on window load",
    "labels": [
     "request"
    ],
-   "created": "2026-12-20",
-   "updated": "2026-12-20"
+   "created": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "repo": "REDbridge",
+   "number": 33,
+   "title": "Read Wwise sound banks: events to sounds, with switches and parameters (for EDGEwave A4 step 3)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-23",
+   "updated": "2026-12-23"
   },
   {
    "repo": "REDcode",
@@ -642,7 +672,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-14",
-   "updated": "2026-12-20"
+   "updated": "2026-12-22"
   },
   {
    "repo": "REDcode",
@@ -695,6 +725,56 @@ window.EDGE_STATUS = {
    "updated": "2026-12-20"
   },
   {
+   "repo": "REDcode",
+   "number": 60,
+   "title": "3D view: a character stage another extension drives part by part (skinned parts swapped while a clip plays, shape keys, camera presets), for EDGEfab's Character Designer",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "repo": "REDcode",
+   "number": 61,
+   "title": "openFile opens a mesh already open in another pane in the active pane, closing the first",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "repo": "REDcode",
+   "number": 62,
+   "title": "3D view: a tool's own section and live materials on a model it opened (progress rows, buttons, parts changed in place), for EDGEfab's Match Materials",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-22",
+   "updated": "2026-12-23"
+  },
+  {
+   "repo": "REDcode",
+   "number": 63,
+   "title": "3D view: the tool's section and Submeshes as tabs in the side panel (from EDGEfab)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "repo": "REDcode",
+   "number": 64,
+   "title": "3D view: one selection shared by the tool's rows, Submeshes and the model; Select All and De-select All (EDGEfab)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
    "repo": "REDnode",
    "number": 46,
    "title": "A written .workspot for an actor's clips, timed jumps, and setting the weather (a spike for EDGEdir's D0)",
@@ -702,7 +782,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-16",
-   "updated": "2026-12-16"
+   "updated": "2026-12-21"
   },
   {
    "repo": "REDnode",
@@ -716,16 +796,6 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDnode",
-   "number": 57,
-   "title": "For tests run by an assistant: load a save, a consent for a test session, input to the game (from REDcode)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-23",
-   "updated": "2026-12-15"
-  },
-  {
-   "repo": "REDnode",
    "number": 67,
    "title": "Draw a window's page onto a mesh in the world: the phone prop's screen, for EDGEphone's phone clip",
    "labels": [
@@ -733,16 +803,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-02",
    "updated": "2026-12-05"
-  },
-  {
-   "repo": "REDnode",
-   "number": 68,
-   "title": "Hold a spawned person still in a workspot clip, and let them go on in place (EDGEdirector's Pause and Resume)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-08",
-   "updated": "2026-12-16"
   },
   {
    "repo": "REDnode",
@@ -776,13 +836,23 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDnode",
-   "number": 73,
-   "title": "A package takes the mouse when it opens: ui.takeMouse (from EDGEfab's Shadow Box)",
+   "number": 74,
+   "title": "Request from EDGEbuilder: hide, outline and pick an instanced mesh (worldInstancedMeshNode) live, whole or one copy",
    "labels": [
     "request"
    ],
-   "created": "2026-12-17",
-   "updated": "2026-12-17"
+   "created": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "repo": "REDnode",
+   "number": 76,
+   "title": "playEffect: an effect played on a person or at a place, held and ended by REDnode, for EDGEhack's Visuals and EDGEfx",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-24",
+   "updated": "2026-12-24"
   }
  ],
  "tools": [
@@ -987,8 +1057,8 @@ window.EDGE_STATUS = {
    "version": "0.98.1",
    "lastTag": "v0.98.1",
    "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 22,
+   "lastCommit": "2026-12-24",
+   "commitsSinceTag": 43,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2364,8 +2434,8 @@ window.EDGE_STATUS = {
    "version": "0.10.20",
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 36,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 70,
    "sessions": [
     "REDcode"
    ],
@@ -3787,10 +3857,10 @@ window.EDGE_STATUS = {
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
    "version": "0.25.0",
-   "lastTag": "v0.24.0",
-   "lastTagDate": "2026-12-14",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 11,
+   "lastTag": "v0.25.0",
+   "lastTagDate": "2026-12-22",
+   "lastCommit": "2026-12-24",
+   "commitsSinceTag": 5,
    "sessions": [
     "REDbridge (GPL borders)"
    ],
@@ -4287,8 +4357,8 @@ window.EDGE_STATUS = {
    "version": "0.37.0",
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 28,
+   "lastCommit": "2026-12-22",
+   "commitsSinceTag": 29,
    "sessions": [
     "EDGEdeck"
    ],
@@ -4767,7 +4837,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEbuilder",
    "code": "EB",
-   "ownerSeq": 21,
+   "ownerSeq": 22,
    "currentTests": "https://claude.ai/artifact/8eynFUj1dYAzmpiLPjwz7u#edgebuilder",
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
@@ -4775,8 +4845,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 79,
+   "lastCommit": "2026-12-23",
+   "commitsSinceTag": 106,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -5507,57 +5577,57 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EB14",
-     "done": "2026-12-22",
      "what": "Run two short EDGEbuilder tests in game on 0.14.1 test 40 (deployed 2026-12-22; it holds every earlier test build's fixes): \"Outlines after an unpick\" (5 steps: pick and unpick rocks with Pick under the cursor on, F10, Edit off and on; no outline left behind) and \"A bake's sector record\" (steps 1 and 2: pick a box_scene crate, at x -1942, y -2768, z 80; its sector shown, no 'sector record was not read' line in the log; step 3 is the session's, through REDnode's MCP tools). docs/testing.md",
-     "since": "2026-12-14"
+     "since": "2026-12-14",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB15",
-     "done": "2026-12-22",
      "what": "Run \"Find again after a game update\" on 0.14.1 test 39 (deployed 2026-12-22; find-again came in test 37) (5 steps, in game, a save near V's apartment: open the Library's Removed Doors scene, V's door and the painted-on sliding door gone and nothing else; Restore and Undo; a copy with a moved place marked not found; a bake). docs/testing.md",
-     "since": "2026-12-15"
+     "since": "2026-12-15",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB16",
-     "done": "2026-12-22",
      "what": "Run R0 Remove anything steps 1 to 6 in game on test 39 as deployed (the Watson street, x -1450, y 1208, z 19; the session can teleport V): with Meshes on, remove a cargo crate, the middle of three trash cans and one of four soda cans, walk where the crate stood, look from 300 m, restore. Steps 7 to 9 (a bake the session writes, deployed with the game closed) follow. docs/testing.md, \"R0 Remove anything: the probe in game\"",
-     "since": "2026-12-15"
+     "since": "2026-12-15",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB17",
-     "done": "2026-12-22",
      "what": "Run a short test in game on 0.14.1 test 40 (deployed 2026-12-22; built in test 38; \"What Remove says\" passed 2026-12-22): \"Remember camera position\" (5 steps: Settings switch on, fly away, Edit off and on, the camera comes back; off, it starts at V). docs/testing.md",
-     "since": "2026-12-17"
+     "since": "2026-12-17",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB18",
-     "done": "2026-12-22",
      "what": "On 0.14.1 test 41 (deployed 2026-12-22; Paths came in test 39), run \"B3e-2 Fly along and paths for other tools\" (5 steps; step 4 is the session's). \"B3e-1 Paths in the editor\" passed on 2026-12-22. docs/testing.md",
-     "since": "2026-12-22"
+     "since": "2026-12-22",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB19",
-     "done": "2026-12-22",
      "what": "On 0.14.1 test 40 (deployed 2026-12-22, with the Library drawer's filter and the scene-switch fix found in EB15), run \"The Library drawer's filter\" (6 steps: the box at the drawer's bottom, filter to doors, a word nothing has, the clear button, pick a filtered scene, back into the window). docs/testing.md",
-     "since": "2026-12-22"
+     "since": "2026-12-22",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB20",
-     "done": "2026-12-22",
      "what": "R0 steps 8 and 9 (the bake, deployed with test 40 on 2026-12-22: the crate and its lid, one trash can, one soda can, the ad stand's collision actor): load the save on the Watson street: is the crate gone, one trash can and one soda can gone, does V stop where the crate stood, can V walk through the ad stand? Then quit, and the session reads ArchiveXL's and the game's logs. docs/testing.md, \"R0 Remove anything: the probe in game\"",
-     "since": "2026-12-22"
+     "since": "2026-12-22",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB21",
-     "done": "2026-12-22",
      "what": "Agree or change what R1 takes from R0's results, in EDGEbuilder's chat (docs/world-objects.md, \"R0 results in the game\", five points): a removal gathers the entries at the picked one's place (lid, kept-apart collision, a destruction node that blocks the player) and lists them before Remove; instanced meshes picked from their copies' places through REDbridge, one copy removed in a bake only; collision and player blockers taken along in a bake; the picker takes destruction nodes; and whether to ask REDnode for hiding instanced meshes live",
-     "since": "2026-12-22"
+     "since": "2026-12-22",
+     "done": "2026-12-22"
     },
     {
      "ref": "EB22",
-     "done": "2026-12-22",
      "what": "Run \"Selected Node's Add Pin and Look At\" in game on 0.14.1 test 41 (deployed 2026-12-22): 7 steps, pin a picked mesh, Remove Pin, pin the pair of trash cans on R0's Watson street (the session picks them; it can teleport V), Look At, a load takes the pins away. docs/testing.md",
-     "since": "2026-12-22"
+     "since": "2026-12-22",
+     "done": "2026-12-22"
     }
    ],
    "risks": [
@@ -5579,8 +5649,8 @@ window.EDGE_STATUS = {
    "version": "0.5.0",
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 11,
+   "lastCommit": "2026-12-23",
+   "commitsSinceTag": 16,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -5896,8 +5966,8 @@ window.EDGE_STATUS = {
    "version": "0.5.0",
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 15,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 47,
    "sessions": [
     "EDGEmat"
    ],
@@ -6556,8 +6626,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 61,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 73,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -6844,7 +6914,7 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-12-22 (9aa256f), the owner's idea through EDGEkit and EDGEweb. Since 2026-12-24 (29ddf82) the entry is only in the copy packaged for EDGEkit and Open VSX (tools/package-extension.mjs), so test it with that copy in an EDGEkit build from its main 6b5845e or later; steps in EDGEquest's docs/testing.md. The release workflow's new step is checked at its first run",
+     "note": "Built 2026-12-22 (9aa256f), the owner's idea through EDGEkit and EDGEweb: needs an EDGEkit build from its main 6b5845e or later, which the installed one is not; steps in EDGEquest's docs/testing.md",
      "waits": "other"
     },
     {
@@ -7057,20 +7127,20 @@ window.EDGE_STATUS = {
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-24 (the header book only in EDGEkit's copy, 29ddf82; Pass, Fail and Notes on the Current Tests page), EDGEquest session, 2026-12-23 (one Clear button, 05ea75d; the Current Tests page in the house style), EDGEquest session, 2026-12-22 (the owner's yes to all: #10 and #11 built for 0.2.0, the #13 test quest made, CLAUDE.md changed, #6's plan drafted, EQ22), EDGEquest session, 2026-12-22 (the book in the side bar's header built, 9aa256f; its test waits on EDGEkit's next build), EDGEquest session, 2026-12-21 (folders keep their state after a filter, 9625b22; the placeholder as the pattern settled it, 120b1fe), EDGEquest session, 2026-12-21 (the Connect pattern test partly run; step 6 waits on an editor with MCP chat), EDGEquest session, 2026-12-21 (Search and Filter passed by script, da3cad4; the Connect pattern built, 8f21733; the cyan focus ring, b3f3b88), EDGEquest session, 2026-12-21 (the owner's n1219-q5 recorded: both ride in 0.2.0; Search and Filter built, 5825fa8, a test for a script), EDGEquest session, 2026-12-20 (the button test passed by script), EDGEquest session, 2026-12-20 (the button test partly run by script; step 5 fixed, 9474f0e), EDGEquest session, 2026-12-19 (Connect an Assistant and the button states built, 93eed8b; a test for a script), EDGEquest session, 2026-12-18 (tests 11 and 12 installed through EDGEdeck at the owner's yes; Current Tests page republished), EDGEquest session, 2026-12-17 (Copy Scene's editor test passed by script), EDGEquest session, 2026-12-17 (Copy Scene built, 27efd27: 0.2.0 is all built; EQ21 for tests 11 and 12), EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-23 (one Clear button, 05ea75d; the Current Tests page in the house style), EDGEquest session, 2026-12-22 (the owner's yes to all: #10 and #11 built for 0.2.0, the #13 test quest made, CLAUDE.md changed, #6's plan drafted, EQ22), EDGEquest session, 2026-12-22 (the book in the side bar's header built, 9aa256f; its test waits on EDGEkit's next build), EDGEquest session, 2026-12-21 (folders keep their state after a filter, 9625b22; the placeholder as the pattern settled it, 120b1fe), EDGEquest session, 2026-12-21 (the Connect pattern test partly run; step 6 waits on an editor with MCP chat), EDGEquest session, 2026-12-21 (Search and Filter passed by script, da3cad4; the Connect pattern built, 8f21733; the cyan focus ring, b3f3b88), EDGEquest session, 2026-12-21 (the owner's n1219-q5 recorded: both ride in 0.2.0; Search and Filter built, 5825fa8, a test for a script), EDGEquest session, 2026-12-20 (the button test passed by script), EDGEquest session, 2026-12-20 (the button test partly run by script; step 5 fixed, 9474f0e), EDGEquest session, 2026-12-19 (Connect an Assistant and the button states built, 93eed8b; a test for a script), EDGEquest session, 2026-12-18 (tests 11 and 12 installed through EDGEdeck at the owner's yes; Current Tests page republished), EDGEquest session, 2026-12-17 (Copy Scene's editor test passed by script), EDGEquest session, 2026-12-17 (Copy Scene built, 27efd27: 0.2.0 is all built; EQ21 for tests 11 and 12), EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
    "code": "EH",
-   "ownerSeq": 5,
+   "ownerSeq": 10,
    "group": "Specialist toolkits",
    "role": "Quickhack editor: edits and creates quickhacks as TweakXL and ArchiveXL files",
    "stage": "released",
-   "version": "0.1.5",
+   "version": "0.1.7",
    "lastTag": "v0.1.5",
    "lastTagDate": "2026-12-17",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 3,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 28,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -7413,15 +7483,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEkit",
    "code": "EK",
-   "ownerSeq": 7,
+   "ownerSeq": 8,
    "group": "Specialist toolkits",
    "role": "The Edgemodders editor: a branded Code - OSS build with the EDGE extensions built in, and an extension pack",
    "stage": "released",
    "version": "1.143.4",
    "lastTag": "v1.143.4",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 4,
+   "lastCommit": "2026-12-22",
+   "commitsSinceTag": 6,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -7648,8 +7718,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 35,
+   "lastCommit": "2026-12-24",
+   "commitsSinceTag": 36,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -7891,10 +7961,10 @@ window.EDGE_STATUS = {
    "role": "Save game manager: finds saves, keeps loadouts of saves outside the game, swaps them in and titles them",
    "stage": "released",
    "version": "0.3.1",
-   "lastTag": "v0.2.0",
-   "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 14,
+   "lastTag": "v0.3.0",
+   "lastTagDate": "2026-12-21",
+   "lastCommit": "2026-12-23",
+   "commitsSinceTag": 3,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -8061,7 +8131,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 15,
+   "ownerSeq": 18,
    "currentTests": "https://claude.ai/artifact/Eh6L3xUiZmSctv3PLjYqq2#edgefab",
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
@@ -8069,8 +8139,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 140,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 182,
    "sessions": [
     "EDGEfab"
    ],
@@ -8823,10 +8893,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.67",
+   "version": "0.0.73",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-21",
+   "lastCommit": "2026-12-24",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -9439,14 +9509,14 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmobile",
    "code": "MB",
-   "ownerSeq": 6,
+   "ownerSeq": 7,
    "group": "In development",
    "role": "A phone OS for the game as REDnode apps, in game and on the player's real phone; includes the Chooms! social app",
    "stage": "in development",
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-19",
+   "lastCommit": "2026-12-23",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -9728,7 +9798,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-21",
+   "lastCommit": "2026-12-24",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -10422,8 +10492,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 10,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 17,
    "sessions": [],
    "checkedBy": "EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
@@ -10499,7 +10569,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "not run",
      "ranBy": "script",
-     "note": "docs/testing.md. Built 2026-12-22 at df714ef, the owner's idea and yes (2026-12-21/22) passed on by EDGEweb from EDGEkit's session: a book in the top header of EDGEmap's side bar (viewContainer/title, a proposed menu EDGEkit allows from 6b5845e, no enabledApiProposals) opens https://edgemodders.ai/wiki/edgemap/index.html. Since cffa1f8 both books (it and the Maps view's Open the Docs, step 3a) open their pages in a tab of the editor's browser, else the system browser (the owner's word to EDGEkit, 2026-12-22). Since bb63726 (2026-12-24, the owner's yes to REDcode's fix ca5ec7a) the entry is not in package.json: tools/package-extension.mjs writes it into the copy npm run package makes (edgemap-<version>.vsix, which EDGEkit's local builds take) and the release workflow sends to Open VSX; the Marketplace, GitHub and Nexus get the plain copy. So F5 shows no header book: steps 1 to 3 run on the packaged copy, and step 4 checks plain VS Code shows no error. The workflow's new step has not run yet. Steps 1 to 3 wait on EDGEkit's next release, or a build from its session; steps 3a and 4 are in MP12",
+     "note": "docs/testing.md. Built 2026-12-22 at df714ef, the owner's idea and yes (2026-12-21/22) passed on by EDGEweb from EDGEkit's session: a book in the top header of EDGEmap's side bar (viewContainer/title, a proposed menu EDGEkit allows from 6b5845e, no enabledApiProposals) opens https://edgemodders.ai/wiki/edgemap/index.html. Since cffa1f8 both books (it and the Maps view's Open the Docs, step 3a) open their pages in a tab of the editor's browser, else the system browser (the owner's word to EDGEkit, 2026-12-22). Waits on EDGEkit's next release, or a build from its session; EDGEweb's nightly run is paused. Step 4 notes what plain VS Code shows for the entry (it logs an error)",
      "waits": "other"
     },
     {
@@ -10693,15 +10763,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "ownerSeq": 9,
+   "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
    "stage": "in development",
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-21",
+   "lastCommit": "2026-12-24",
    "commitsSinceTag": 0,
    "sessions": [
     "Tool build and maintenance ownership"
@@ -10973,8 +11043,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 17,
+   "lastCommit": "2026-12-24",
+   "commitsSinceTag": 24,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -11779,8 +11849,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-21",
-   "commitsSinceTag": 1855,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 2032,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
@@ -11829,8 +11899,8 @@ window.EDGE_STATUS = {
    "version": "0.12.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": null,
-   "commitsSinceTag": null,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "EDGEfactory session (Claude), 2026-12-24 (Text to image through Google Gemini built, 0.12.0, FT15). EDGEfactory session (Claude), 2026-12-24 (FT9, FT12 and FT13 passed; 0.11.1 shows that a pipeline is opening, FT14). EDGEfactory session (Claude), 2026-12-24 (0.11.0: a pipeline opened from its block shows that block's results, found by the owner). EDGEfactory session (Claude), 2026-12-24 (0.10.2: the flicker on switching tabs, found by the owner, is gone). EDGEfactory session (Claude), 2026-12-24 (0.10.1: Make Pipeline can replace the blocks with the new one, the owner's yes). EDGEfactory session (Claude), 2026-12-24 (0.10.0: cut, copy and paste of blocks, Make Pipeline and the Desk, the owner's requests; four more steps in FT13). EDGEfactory session (Claude), 2026-12-24 (pipeline blocks run, 0.9.0, hand test FT13; FT10 and FT11 passed). EDGEfactory session (Claude), 2026-12-24 (FT9 run by the owner: 9 of 10 steps passed; the working lines stood still, put right in 0.8.1; a click in a file block chooses its file). EDGEfactory session (Claude), 2026-12-24 (pipelines as blocks, part one, 0.8.0: the block, its drawer and pipeline groups, the owner's request, its plan agreed in chat; its hand test is on the Current Tests page, FT12; running them is next). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups done: FT8 passed, all 9 steps). EDGEfactory session (Claude), 2026-12-24 (0.7.0: a block's page beside the canvas's drawer, the owner's request; FT10 has two more steps). EDGEfactory session (Claude), 2026-12-24 (0.6.1: the Blocks view's book last, the owner's word). EDGEfactory session (Claude), 2026-12-24 (F2 Running done: the owner's hand test FT7 passed, all 11 steps). EDGEfactory session (Claude), 2026-12-24 (a Properties view, a book on each view and tab, a pipeline that fits when opened again, 0.6.0, the owner's requests; its hand test is on the Current Tests page, FT11). EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
    "plan": {
@@ -12113,7 +12183,7 @@ window.EDGE_STATUS = {
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-24",
-   "commitsSinceTag": null,
+   "commitsSinceTag": 0,
    "sessions": [
     "EDGEmods"
    ],
