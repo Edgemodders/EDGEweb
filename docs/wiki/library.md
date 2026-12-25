@@ -4,7 +4,7 @@ nav_title: The Library
 section: Start here
 order: 6
 description: "The EDGE Library: one folder of your own where the EDGE tools keep scenes, bakes, quickhacks, sounds and game files for good, outside any project, which tools use it today, and the rules every tool follows there."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # The EDGE <span class="y">Library</span>
@@ -58,6 +58,7 @@ The first tool that needs the Library asks where to put it and offers **`Documen
 | **Quickhack** | [EDGEhack](edgehack/desk-library.html) | `overclock_plus.quickhack.asset`: a quickhack you made or changed, with its icons. It has no game files of its own: they are written into a project when you add it to one | Yes |
 | **Weathering recipe** | [EDGEfab](edgefab/library.html) | `rusty_harbour_metal.weathering.asset`: a weathered look you liked (rusty edges, grime in the corners, dust on top), to put on any part of any prop later. It has no game files of its own: EDGEfab makes them for each part when you use the recipe | Not yet: planned in EDGEfab |
 | **Effect** | [EDGEfx](edgefx/desk-project-library.html), the effects editor | `blue_sparks.effect.asset`: an effect you made from one of the game's, such as a blue version of its sparks, with its game file, to take into any project later. In a project it goes under your mod's own `fx` folder, so two mods never ship the same file | Yes, since EDGEfx 0.1.0 |
+| **Character** | [EDGEfab](edgefab/library.html)'s Character Designer | `street_medic.character.asset`: a person you designed (face, hair, makeup and clothes), to add to any project later as a character the game can spawn. It has no game files of its own: EDGEfab writes them when you add it to a project | Not yet: planned in EDGEfab |
 | **Asset** | [REDcode](redcode/other-tools.html#the-edge-library) and [EDGEwave](edgewave/finding.html#the-library-view) today. EDGEfab and EDGEmat are planned | `comfy_rocker.mesh.asset`, `door_knock.sound.asset` (a sound: its mix and its WAV), and later `rusty_oil_drum.prop.asset`: a folder laid out like a small project, with its game files and what they were made from. It keeps a stable id, so a project finds it even after you rename or move it | Game files from REDcode, sounds from EDGEwave |
 | **Plain file** | You | `model.glb`, `knock.wav`: kept as they are, to use later | Yes |
 
@@ -77,7 +78,7 @@ For a first try, EDGEbuilder's [Named scenes and the Library](edgebuilder/scenes
 | Rule | What it means for you |
 |---|---|
 | **The folders are yours** | Make any folders you like, such as `Production\Meshes` and `Development\Meshes`, or `Alleys\Kabuki`. No tool makes `scenes` or `meshes` folders on its own. A tool offers the folder you used last |
-| **Use the game path, if you want it** | A game path is where a file sits inside the game's own files, such as `base\environment\decoration`. When you add something from the game's files, the tool offers to put it in Library folders that match that path, so the Library looks like the game's files in Explorer. A copy you made from one of the game's files goes in the folders of the file it was copied from, even when the tool keeps it under a working name of its own (an EDGEfx effect copied from the game's fire goes under the game's fire folder). It's your choice, and the tool remembers it. It isn't offered for things with no game path: scenes, bakes, quickhacks, weathering recipes, and models and sounds of your own |
+| **Use the game path, if you want it** | A game path is where a file sits inside the game's own files, such as `base\environment\decoration`. When you add something from the game's files, the tool offers to put it in Library folders that match that path, so the Library looks like the game's files in Explorer. A copy you made from one of the game's files goes in the folders of the file it was copied from, even when the tool keeps it under a working name of its own (an EDGEfx effect copied from the game's fire goes under the game's fire folder). It's your choice, and the tool remembers it. It isn't offered for things with no game path: scenes, bakes, quickhacks, weathering recipes, characters, and models and sounds of your own |
 | **The file name says what a thing is** | A scene ends in `.scene.json`, a bake in `.bake`, an asset in `.<kind>.asset`, so it doesn't matter which folder they're in. A search for `mesh` finds every mesh asset |
 | **Plain files are welcome** | A GLB, FBX, `.blend`, images or a WAV you keep to use later can sit in any folder as they are |
 | **A project remembers what it took** | When a tool copies something from the Library into a project, it notes it in the project (`source\library.json`), so the project can later show what changed in the Library and take the new version |
