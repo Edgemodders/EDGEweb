@@ -9009,6 +9009,81 @@ window.EDGE_STATUS = {
    "checkedBy": "EDGEfab Character Designer session, 2026-12-25"
   },
   {
+   "name": "EDGEnpc",
+   "code": "NP",
+   "ownerSeq": 0,
+   "group": "In development",
+   "role": "A character designer in VS Code: design a person with the game's own character creator and wardrobe on a doll in the inventory idle, then add them to a mod as an NPC of their own, the face baked in. An MCP server gives assistants the same (npc_* tools). EDGEfab's Character Designer until 2026-12-25",
+   "stage": "in development",
+   "version": null,
+   "lastTag": null,
+   "lastTagDate": null,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 0,
+   "sessions": [
+    "Character Designer"
+   ],
+   "checkedBy": "Character Designer session (Claude), 2026-12-25: the repo built from EDGEfab's scaffolding, the code moved from EDGEfab's branch character, part A 150 of 150 on its own build",
+   "plan": {
+    "name": "The Character Designer as its own tool",
+    "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own; its stages CDa to CDd were built and tested on EDGEfab's branch)",
+    "phases": [
+     {
+      "id": "CDa",
+      "title": "The doll (built on EDGEfab's branch)",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "CDb",
+      "title": "Body and Face",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "CDc",
+      "title": "The Wardrobe",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "CDd",
+      "title": "Into the game as an NPC, the face baked",
+      "status": "built, tests pending"
+     },
+     {
+      "id": "NP0",
+      "title": "Its own repo: scaffolding, the code moved, the views Desk, Project, Library, Game Assets",
+      "status": "built, tests pending"
+     }
+    ]
+   },
+   "nextRelease": {
+    "version": "0.1.0",
+    "needs": [
+     "Part B of CDa to CDd on EDGEnpc's own build (EDGEweb's script), the views tried in VS Code, the owner's word"
+    ],
+    "state": "not ready",
+    "gates": []
+   },
+   "handTests": [
+    {
+     "name": "CDa to CDd part B again, on EDGEnpc's build (the Character tab, Body and Face, the Wardrobe, Add to Project as an NPC and Add to Library, now EDGEnpc's commands; and the four views)",
+     "steps": 33,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)' and a scratch REDcode project; no game",
+     "waits": "script",
+     "note": "docs/testing.md, CDa to CDd part B (8, 10, 8 and 7 steps). They passed on EDGEfab's branch 2026-12-24 (CDd's step 7 not run); the commands and views are EDGEnpc's own now. Part C (the game) passed on the branch 2026-12-25 and doesn't run again for the move."
+    }
+   ],
+   "ownerSpotTests": [],
+   "waitingOn": [
+    "EDGEweb's script for part B on EDGEnpc's build",
+    "The owner: where the rest of the character work goes (accessories and gadgets on the doll, NPC looks, bodies), asked by EDGEfab's session 2026-12-25"
+   ],
+   "ownerActions": [],
+   "risks": [
+    "REDcode #60 (the character stage) is filed under EDGEfab's name: the doll stays in REDcode's animation view until REDcode builds it"
+   ]
+  },
+  {
    "name": "EDGEdirector",
    "code": "DR",
    "ownerSeq": 26,
