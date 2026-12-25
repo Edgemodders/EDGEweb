@@ -8589,11 +8589,11 @@ window.EDGE_STATUS = {
     {
      "name": "GM6 Match Materials (one press: each part of a made prop matched to the game's own materials, one after another, with progress, cancel and undo; Replace All and Lock), watched in REDcode's 3D view; step 10 in the Shadow Box, steps 11 to 13 Edit (GM7)",
      "steps": 13,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "the owner, in VS Code",
      "waits": "owner",
      "ref": "EF17",
-     "note": "The owner's demo, asked and started 2026-12-22 (plan.md, GM6). Part A offline by Claude passed the same day (match-check.mjs, 17 checks; a copy of the owner's vending machine: the first part at 21 s, all at 37 s, where a first look took 648 s). Built with EDGEmat's core from its checkout until edgemat-core 0.6 is on npm. GM6b, the parts changing in REDcode's 3D view with a section, a bar and buttons, built the same day (3474348) on REDcode main 1a7af75 (#62, not released): its offline check passed (11), and Claude drove it in a VS Code test window, as expected. Replace All and Lock per part, the owner's ask, built 2026-12-23 (42b6ff6): offline checks passed (26 and 13), driven in the test window as expected. GM7, Edit: a matched part's material opened in EDGEmat, the owner's ask, built 2026-12-24 (ec84eeb): offline check passed (28), driven in the test window as expected"
+     "note": "2026-12-25, the owner's run under way on the vending machine: the matched top came out warmer and bumpier than the original. Causes measured, asked as EDGEmat #31; a trial on a scratch copy comes out right. To match again once #31 is built. The owner's demo, asked and started 2026-12-22 (plan.md, GM6). Part A offline by Claude passed the same day (match-check.mjs, 17 checks; a copy of the owner's vending machine: the first part at 21 s, all at 37 s, where a first look took 648 s). Built with EDGEmat's core from its checkout until edgemat-core 0.6 is on npm. GM6b, the parts changing in REDcode's 3D view with a section, a bar and buttons, built the same day (3474348) on REDcode main 1a7af75 (#62, not released): its offline check passed (11), and Claude drove it in a VS Code test window, as expected. Replace All and Lock per part, the owner's ask, built 2026-12-23 (42b6ff6): offline checks passed (26 and 13), driven in the test window as expected. GM7, Edit: a matched part's material opened in EDGEmat, the owner's ask, built 2026-12-24 (ec84eeb): offline check passed (28), driven in the test window as expected"
     },
     {
      "name": "Wiki buttons (EDGEfab #13): the book button on the Desk, Project and Library views and the Pictures tab, EDGEfab: Open the Wiki",
@@ -9041,7 +9041,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-25 (the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
+   "checkedBy": "EDGEfab session, 2026-12-25 (GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEnpc",
