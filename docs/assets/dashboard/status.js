@@ -2609,7 +2609,7 @@ window.EDGE_STATUS = {
       "refs": []
      },
      {
-      "what": "EDGEanim's views at once and the side panel's drawer: MV-6 again by script, and the Looks of MV-3 and MV-9",
+      "what": "EDGEanim's views at once and the side panel's drawer: the Looks of MV-3 and MV-9",
       "refs": [
        "RC56"
       ]
@@ -2660,7 +2660,7 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "steps": 10,
      "status": "partly run",
-     "note": "MV-1 and MV-2 passed (the owner, 2026-12-24); MV-4, MV-5, MV-7, MV-8 and MV-10 as expected by EDGEweb's script the same day (fd9f324). MV-6 failed there (Swap to Eyes showed Key View and Auto Key only when the time moved), fixed in 144734e and right by script in REDcode's own test copy; EDGEweb reruns it. Left for the owner: the Looks of MV-3 and MV-9. Built 2026-12-24 at the owner's word (d4a8a8d, 4c823db). docs/testing.md, Two or four views at once"
+     "note": "MV-1 and MV-2 passed (the owner, 2026-12-24); MV-4, MV-5, MV-7, MV-8 and MV-10 as expected by EDGEweb's script the same day (fd9f324). MV-6 failed there (Swap to Eyes showed Key View and Auto Key only when the time moved), fixed in 144734e and as expected on EDGEweb's rerun the same day. Left for the owner: the Looks of MV-3 and MV-9. Built 2026-12-24 at the owner's word (d4a8a8d, 4c823db). docs/testing.md, Two or four views at once"
     },
     {
      "name": "EDGEanim: positions in numbers, Hold Here and Auto Key, NP-1 to NP-8",
