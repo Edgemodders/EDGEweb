@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEanim
 order: 12
 description: "What you see in EDGEanim, and what to do: empty views, filters, the Edit tab, Make and Uthana keys, clips that don't move, V's view in the game, and the app in the game."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # <span class="y">Troubleshooting</span>
@@ -37,7 +37,7 @@ Find what you see, and do what the row says. For REDcode itself, REDbridge, proj
 | You see | Do this |
 |---|---|
 | An animation file takes a long time to open | A large `.anims` file takes about a minute the first time, and is quick after that |
-| An animation shows bones only, no body | Normal for rigs other than the game's base man, woman and big man, such as a vehicle's or the player's: only those have a base body |
+| An animation shows bones only, no body | Normal for rigs other than the game's base man, woman and big man, and V: only those have a body. A vehicle's rig shows bones only |
 | A synced set member says **not placed** | The game's sync tracks don't say where that clip goes beside this one. Hover the row for the reason. **placed, unsure** means another member fits the same track, so the two may be swapped |
 
 ## Making and editing clips
@@ -55,7 +55,6 @@ Find what you see, and do what the row says. For REDcode itself, REDbridge, proj
 | **Make** says why it can't make a clip | Clips are made for an average man or woman, a big man and V, with a project open. Open an animation for one of them, or a project |
 | The timeline's tracks are gone, and only the bar shows | **Hide**, at the right end of the timeline's bar, hid them for more room in the 3D view, and REDcode remembers it. Press **Show** in the same place |
 | REDcode asks for an Uthana key | Making a clip with words uses [Uthana](../redcode/other-tools.html#uthana) on your own account. Make an account on uthana.com, then paste its key. It is kept in the [Keys view](../redcode/settings.html#the-keys-view) for every tool |
-| The Uthana row in the Keys view reads `uthana` in small letters | REDbridge 0.18.0 doesn't know the service's name. It works the same; REDbridge 0.19.0 names it. Run **REDcode: Update REDbridge** |
 | REDcode says a clip is already being made | One clip is made at a time, from any animation view. Wait for it to end: the notification shows its stage |
 | REDcode asks **Make It Again** or **Keep Both** | You typed the name of a clip you made before. **Make It Again** replaces it and keeps its id; **Keep Both** makes a new one beside it. Escape makes nothing, and nothing is paid |
 | In the game, a brief T pose before a made clip plays | Seen the first time a clip plays on a character. It looks like the game's side, not the clip's (unverified) |

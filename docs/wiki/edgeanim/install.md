@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEanim
 order: 1
 description: "What EDGEanim needs, installing EDGEanim for VS Code (or getting it with EDGEkit), installing its app in the game, keys, updating and uninstalling."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # Install and set up <span class="y">EDGEanim</span>
@@ -57,7 +57,7 @@ EDGEanim has no settings of its own: it uses REDcode's.
 | REDbridge | REDcode offers **Install REDbridge** the first time | Everything EDGEanim reads or writes |
 | A project | **New Project** in the Project view when no project is open, or **Open Folder** on a WolvenKit or REDcode project | **Add to Project**, and putting a clip in your mod |
 | The EDGE Library | **Set Up the Library...** in the Library view | The **Library** view, and **Add to Library** |
-| An Uthana key | REDcode's [Keys view](../redcode/settings.html#the-keys-view), or the first **Make** or **Generate** asks | Making a clip from words only |
+| An Uthana key | REDcode's [Keys view](../redcode/settings.html#the-keys-view), or **Add Key** in EDGEanim's Create view | Making a clip from words only |
 
 See [REDcode's Install and set up](../redcode/install.html) for REDcode's own steps.
 
@@ -91,5 +91,5 @@ Then see [EDGEanim in the game](game.html) for its window and a first try.
 
 | Piece | How | What stays |
 |---|---|---|
-| EDGEanim in VS Code | Uninstall it in the Extensions view | The Desk, `%LOCALAPPDATA%\EDGEanim\desk`, stays. Delete that folder to remove what was on it. Your project's animations stay in your project |
+| EDGEanim in VS Code | Uninstall it in the Extensions view | The Desk, `%LOCALAPPDATA%\EDGEanim\desk`, stays. Delete that folder to remove what was on it. The cache beside it, `%LOCALAPPDATA%\EDGEanim\cache`, stays too and can be deleted. Your project's animations stay in your project |
 | EDGEanim in the game | Remove it in your mod manager, or delete the `edgeanim` folder | Your clips stay in their project |

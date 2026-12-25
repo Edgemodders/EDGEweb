@@ -4,7 +4,7 @@ nav_title: Making clips
 section: EDGEanim
 order: 5
 description: "Make a new animation clip in REDcode's animation view: from words with Uthana, from a GLB, or from one of the game's clips, for an average man or woman, a big man or V; then keep it in the EDGE Library, pack it into a mod or play it in the game."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # Making and keeping <span class="y">clips</span>
@@ -26,7 +26,7 @@ The **Clip** tab holds the **Make** panel. It works on a man's, a woman's or a b
 |---|---|
 | The words | What the animation shows, such as "a man stands relaxed, then crosses his arms and taps his right foot" |
 | Model | Uthana's model and its price: 3.0 and 3.0 Lite at $0.10 a second, 3.0 Mini at $0.075 |
-| Length | 4 to 10 seconds; 5 at first |
+| Length | 4 to 10 seconds with the model 3.0, 5 to 10 with 3.0 Lite and 3.0 Mini; 5 at first |
 | **In place** | No travel across the floor. On at first, because the game plays such clips where the character stands. The hips and feet still move as Uthana made them, so a dance or a shift of weight doesn't slide the feet |
 | **Upper body only** | Holds the legs still, for arm motions such as a wave or a phone call |
 | **As written** | Sends your words as they are. Off, Uthana first rewrites them into a description of the motion |

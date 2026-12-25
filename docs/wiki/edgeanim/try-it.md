@@ -4,7 +4,7 @@ nav_title: "Try it: walkthroughs"
 section: EDGEanim
 order: 2
 description: "Short EDGEanim walkthroughs: raise a hand on a figure standing still, change a copy of one of the game's animations, put two people together, make a clip from words, stop a foot sliding, make a fist, and lay a game clip on a hand."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # Try it: <span class="y">walkthroughs</span>
@@ -60,7 +60,7 @@ The block can be moved, stretched and blended: see [the Animation Timeline](time
 1. Open your animation, and click the **Pair** tab beside the 3D view.
 2. Press **Add a Person** and pick someone. They stand in front of your figure.
 3. Press **Move** and drag them over the floor, or type **Ahead** and **Side** in metres. **Turn** faces them another way.
-4. Click their part of the timeline to pose them. Both play on one clock.
+4. Click their name on the timeline to open their clip in its own tab, and pose them there. Both play on one clock.
 
 To play it in the game, put both in your project and press **Make for Game** in the Pair tab. It writes the files and a script your mod calls. That needs [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780) in the game.
 

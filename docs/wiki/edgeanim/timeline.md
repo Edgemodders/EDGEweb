@@ -4,7 +4,7 @@ nav_title: The Animation Timeline
 section: EDGEanim
 order: 7
 description: "The Animation Timeline under a made clip: blocks on tracks like a video editor, posing by clicking any part of the body, the game's own hand poses, choosing bones, game clips found by words, and copying from one clip to another."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # The Animation <span class="y">Timeline</span>
@@ -67,7 +67,7 @@ Chosen bones are lit yellow in the tree and in the view.
 | Go from block to block | **\|◂** and **▸\|**, or **[** and **]** |
 | Play one block round and round | **Play Block**, or **B** |
 | See what a block is | Hover it: its clip, its file, its track and times |
-| Cut a track at the playhead | Right-click it, **Trim Left** or **Trim Right**; **All Tracks** does the whole clip |
+| Cut a track at the playhead | Right-click it, **Trim Left** or **Trim Right**; **Trim Left, All Tracks** and **Trim Right, All Tracks** do the whole clip |
 | Keep a copy of a track aside | Right-click it, **Duplicate Track**. The copy is turned off |
 | Undo | **Ctrl+Z** and **Ctrl+Y**, or ↶ and ↷ in the bar |
 | Add a track | Right-click a lane, **New Track Above** or **New Track Below** |

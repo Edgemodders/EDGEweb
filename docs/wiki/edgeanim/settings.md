@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEanim
 order: 11
 description: "Every command of EDGEanim for VS Code (version 0.1.1): in the Command Palette, on its views' title bars and on their rows; where its settings and keys live; and the animation commands REDcode adds."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # Settings and <span class="y">commands</span>
@@ -54,9 +54,9 @@ These act on the view or row they're on, so they aren't in the Command Palette. 
 | Command | Icon | Where | Does |
 |---|---|---|---|
 | Refresh | A circling arrow | Desk, Project and Library title bars | Reads the Desk, the project and the Library again |
-| Filter... | A funnel | Each view's title bar but Create's | Narrows the list to the animations with every word you type, in their name, folder or who they're for |
-| Clear the Filter | | The same, while a filter is on | Shows the whole list again |
-| Refresh Project from Library | Two circling arrows | Library title bar, with a project open | Brings in the project's Library items that have a newer version, through REDcode's command of the same name |
+| Filter... | A funnel | Each view's title bar but Create's; the Library's once it has animations in it | Narrows the list to the animations with every word you type, in their name, folder or who they're for |
+| Clear the Filter | Lines with a small cross | The same, while a filter is on | Shows the whole list again |
+| Refresh Project from Library | Two circling arrows | Library title bar, with a project open and animations in the Library | Brings in the project's Library items that have a newer version, through REDcode's command of the same name |
 | Open the Library in the Wiki | A book | Library title bar | Opens [The EDGE Library](../library.html) page in your browser |
 | Edit | A pencil | Desk and Project rows, right-click | Opens the animation in the animation editor |
 | Add to Project | A new file | Desk rows; Library rows | Copies the animation into your open project. The Desk keeps its copy |

@@ -4,7 +4,7 @@ nav_title: EDGEanim in the game
 section: EDGEanim
 order: 10
 description: "EDGEanim's app in the game: a small REDnode app where you pick a character or V, say what they should do, and watch them do it in the running game a minute later. Every clip is kept, ready to play again or to pack into a mod."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # EDGE<span class="y">anim</span> in the game
@@ -43,7 +43,7 @@ Get it from REDcode's [releases page on GitHub](https://github.com/Edgemodders/R
 
 | Part | What it does |
 |---|---|
-| **The project line** | "Clips go into …": the project open in REDcode, or the app's own project in `Documents\REDnode\EDGEanim` when REDcode is closed. The refresh icon in the title bar looks again, for example after you open REDcode |
+| **The project line** | "Clips go into …": the project open in REDcode, with REDcode closed the last REDcode project the app used, or the app's own project in `Documents\REDnode\EDGEanim` if there is none. The refresh icon in the title bar looks again, for example after you open REDcode |
 | **Character** | Who to animate: the **Trauma Team medic (man)**, a **Corpo plaza man (man)** or **Corpo plaza woman (woman)**, **V (man's body)**, **V (woman's body)**, or **Another record…**, where you type a character record (`Character.…`) and pick its body, man or woman |
 | **Spawn** | Puts the character 3 m in front of V, on the ground, facing V. For V it says V is already here |
 | **Remove** | Takes the spawned character away |
@@ -95,12 +95,12 @@ The game won't play an NPC's clip on V, so clips for V are made on V's own skele
 
 ## Your clips in REDcode
 
-Each clip goes into the project's `source\archive\<mod>\anims\<name>\` folder, as `<name>.anims` with a `<name>.edgefab.json` beside it holding your words.
+Each clip goes into the project's `source\archive\<mod>\anims\<name>\` folder, as `<name>.anims`. The matching folder under `source\raw` holds a record, `<name>.edgefab.json`, with your words.
 
 | With | The clips go into |
 |---|---|
 | REDcode open on a project | That project. If several REDcode windows have projects, the last one you used. Press the refresh icon after switching |
-| REDcode closed | The app's own project, `Documents\REDnode\EDGEanim`. Open it in REDcode later like any project |
+| REDcode closed | The last REDcode project the app used. If there is none, the app's own project, `Documents\REDnode\EDGEanim`: open it in REDcode later like any project |
 
 In REDcode, open the clip's `.anims` file to see it on a body in 3D, change it on the [timeline](timeline.html), or [pack the project](../redcode/pack-install.html) into a mod. Clips you change in REDcode play changed in the game too, the next time you press **Play**.
 

@@ -4,7 +4,7 @@ nav_title: EDGEanim in VS Code
 section: EDGEanim
 order: 3
 description: "EDGEanim for VS Code gives animations an icon of their own: start a figure standing still, import a GLB, copy one of the game's animations, or describe a movement; keep it on the Desk while you work, then put it in your mod. Its five views, their buttons and Filter."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # EDGE<span class="y">anim</span> in VS Code
@@ -65,7 +65,7 @@ Each view's title bar has its own buttons:
 | Create | A book: **Open Animations in the Wiki** |
 | Desk | **Import a GLB...**, **Refresh**, **Filter...**, **Clear the Filter** while one is on, and the book |
 | Project | **Refresh**, **Filter...** with a project open, **Clear the Filter** while one is on |
-| Library | **Refresh Project from Library** with a project open, **Refresh**, **Filter...**, **Clear the Filter** while one is on, and a book: **Open the Library in the Wiki** |
+| Library | **Refresh**, and once the Library has animations in it **Filter...** (**Clear the Filter** while one is on) and, with a project open, **Refresh Project from Library**, and a book: **Open the Library in the Wiki** |
 | Animations | **Filter...** once REDcode knows where the game is, **Clear the Filter** while one is on |
 
 Every command is listed in [Settings and commands](settings.html).

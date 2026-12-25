@@ -4,7 +4,7 @@ nav_title: Editing a clip
 section: EDGEanim
 order: 6
 description: "Change a made clip in steps that are never lost: pin a sliding foot, key a bone, lay another clip on a hand, trim and loop; end it with a loop, a freeze or an exit clip; or pose it in Blender and see it back in REDcode on save."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # Editing a <span class="y">clip</span>
@@ -53,7 +53,7 @@ The steps:
 
 ## How a clip ends
 
-Select a block on the timeline, and its settings in the bar say what happens at its end:
+Select an animation block on the timeline, and its settings in the bar say what happens at its end:
 
 | Setting | Does |
 |---|---|

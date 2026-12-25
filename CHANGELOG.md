@@ -5,18 +5,18 @@ What changed on https://edgemodders.ai and its wiki, for players and modders. Ev
 How to keep it:
 
 - With each change a reader would notice, add a line under **Unreleased**, in its group: **New**, **Changed**, **Fixed** or **Other**. One change per line, in the commit that makes the change. Leave out typo fixes and changes only the build sees.
-- Wiki: EDGEwave and EDGEquest have their first screenshots: the sound editor, the Radio preset, Add to Project, the Storyboard, a beat page, the sound picker and game quest pages: https://edgemodders.ai/wiki/edgequest/first-quest.html
-- Wiki: EDGEmat has screenshots of Find, the setup editor, editing a layer, Save to Project, Game Materials, surface and microblend pages, the Desk and the 3D view: https://edgemodders.ai/wiki/edgemat/setup-editor.html
-- Wiki: REDcode has screenshots on twelve of its pages: the Project view, Game Assets, LocKeys, TweakDB, the CR2W editor, the table view, the texture, 3D, audio and sound viewers, Find Items and the settings: https://edgemodders.ai/wiki/redcode/viewers.html
-- Wiki: EDGEdeck screenshots for the empty Mods view, the Set up group, a deploy waiting, pending changes, the frameworks list, the Nexus key box, sections, the EDGEdeck page and its settings: https://edgemodders.ai/wiki/edgedeck/mods-view.html#the-edgedeck-page
 - For a release, rename **Unreleased** to `## <version> (<date>)`, start a new empty **Unreleased** above it, then tag `v<version>` and make the GitHub release from that section.
 - Links are full URLs, since the same text may go to GitHub, Discord and Nexus.
 
-- Wiki: EDGEdir's pages follow 0.0.30 and its tests of 2026-11-21: EDGE Director's own Play plays a scene as it was last saved while VS Code has unsaved changes; Stop keeps the scene's pins drawn; adjusting, pins and weather passed by script against a stand-in: https://edgemodders.ai/wiki/edgedir/#status
 ## Unreleased
 
 **New**
 
+- Wiki: EDGEwave and EDGEquest have their first screenshots: the sound editor, the Radio preset, Add to Project, the Storyboard, a beat page, the sound picker and game quest pages: https://edgemodders.ai/wiki/edgequest/first-quest.html
+- Wiki: EDGEmat has screenshots of Find, the setup editor, editing a layer, Save to Project, Game Materials, surface and microblend pages, the Desk and the 3D view: https://edgemodders.ai/wiki/edgemat/setup-editor.html
+- Wiki: REDcode has screenshots on twelve of its pages: the Project view, Game Assets, LocKeys, TweakDB, the CR2W editor, the table view, the texture, 3D, audio and sound viewers, Find Items and the settings: https://edgemodders.ai/wiki/redcode/viewers.html
+- Wiki: EDGEdeck screenshots for the empty Mods view, the Set up group, a deploy waiting, pending changes, the frameworks list, the Nexus key box, sections, the EDGEdeck page and its settings: https://edgemodders.ai/wiki/edgedeck/mods-view.html#the-edgedeck-page
+- Wiki: EDGEdir's pages follow 0.0.30 and its tests of 2026-11-21: EDGE Director's own Play plays a scene as it was last saved while VS Code has unsaved changes; Stop keeps the scene's pins drawn; adjusting, pins and weather passed by script against a stand-in: https://edgemodders.ai/wiki/edgedir/#status
 - Wiki: EDGEanim has a section of its own, like the other tools: Overview, Install and set up, Try it, EDGEanim in VS Code, the animation view, making, editing, the Animation Timeline, V's eyes and hands, two people, the app in the game, Settings and commands, and Troubleshooting. REDcode's old animation pages send you to the right place in it, and the landing and platform pages have an EDGEanim card and section: https://edgemodders.ai/wiki/edgeanim/
 
 - Wiki: The EDGE Library says that Use the game path files a copy of one of the game's files under the folders of the file it was copied from: https://edgemodders.ai/wiki/library.html
@@ -96,6 +96,7 @@ How to keep it:
 
 **Fixed**
 
+- Wiki: EDGEanim's pages were checked against its releases: where the app in the game puts clips when REDcode is closed, V's body in the animation view, posing the second person of a pair, clip lengths by model, and a changelog link that led nowhere: https://edgemodders.ai/wiki/edgeanim/
 - Wiki: REDagent and EDGEchat are downloaded from GitHub; the links to their Nexus Mods pages, which are not open now, are gone. Getting started names every tool you can install today, with EDGEfab, EDGEanim, EDGEfx, EDGEmap and REDsave added: https://edgemodders.ai/wiki/getting-started.html
 - Platform page: the pictures keep to their column, so the page no longer scrolls sideways.
 - Wiki: REDcode's TweakDB page named a record the game does not have; its examples now use Items.Preset_Dian_Yinglong: https://edgemodders.ai/wiki/redcode/tweakdb.html

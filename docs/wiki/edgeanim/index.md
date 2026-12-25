@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEanim
 order: 0
 description: "EDGEanim, the EDGE platform's animation tools for Cyberpunk 2077: an icon of its own in VS Code, REDcode's animation editor with its timeline and two people in one move, and an app in the game. What it is, what it's for, how it fits EDGE, and where to start."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # EDGE<span class="y">anim</span>
@@ -69,7 +69,7 @@ EDGEanim does it in the editor you mod in:
 
 | Part | Latest | Where |
 |---|---|---|
-| EDGEanim for VS Code | **0.1.1** (2026-12-21), a preview. 0.1.0 came out on 2026-12-20. Needs REDcode 0.10.20 or later | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgeanim), [Open VSX](https://open-vsx.org/extension/edgemodders/edgeanim), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41800), [GitHub](https://github.com/Edgemodders/REDcode/releases/tag/edgeanim-vscode-v0.1.1), and built into [EDGEkit](../edgekit/) 1.143.4 |
+| EDGEanim for VS Code | **0.1.1** (2026-12-21), a preview. 0.1.0 came out on 2026-12-20. Needs REDcode 0.10.20 or later | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgeanim), [Open VSX](https://open-vsx.org/extension/edgemodders/edgeanim), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/41800), [GitHub](https://github.com/Edgemodders/REDcode/releases/tag/edgeanim-vscode-v0.1.1), and built into [EDGEkit](../edgekit/) from 1.143.4, which comes with 0.1.0: newer versions come from Open VSX |
 | The animation editor | In **REDcode 0.10.20** (2026-12-20), a preview. Needs REDbridge 0.24.0 or later | With [REDcode](../redcode/#status) |
 | EDGEanim in the game | **0.2.0** (2026-12-17), for game 2.5. Needs REDnode 0.98.1 or later, Codeware and REDbridge | [GitHub](https://github.com/Edgemodders/REDcode/releases/tag/edgeanim-v0.2.0) only |
 
@@ -123,6 +123,6 @@ Reference:
 
 ## Reference
 
-- [Changelog of EDGEanim for VS Code](https://github.com/Edgemodders/REDcode/blob/main/extensions/edgeanim/CHANGELOG.md) and [of EDGEanim in the game](https://github.com/Edgemodders/REDcode/blob/main/packs/edgeanim/CHANGELOG.md)
+- [Changelog of EDGEanim for VS Code](https://github.com/Edgemodders/REDcode/blob/main/extensions/edgeanim/CHANGELOG.md) and [of EDGEanim in the game](https://github.com/Edgemodders/REDcode/blob/main/packs/edgeanim/changelog.md)
 - [REDcode docs](https://edgemodders.github.io/REDcode/), the developer reference, with the [record of tests](https://edgemodders.github.io/REDcode/testing.html)
 - [Source and issues](https://github.com/Edgemodders/REDcode): EDGEanim lives in REDcode's repository

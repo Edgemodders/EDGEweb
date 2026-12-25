@@ -4,7 +4,7 @@ nav_title: V's eyes and hands
 section: EDGEanim
 order: 8
 description: "On a clip for V: see it through V's eyes, say where V looks with a camera track, film a move from outside with the Action Camera, and put a phone or another item in V's hand."
-reviewed: 2026-12-22
+reviewed: 2026-12-24
 ---
 
 # V's eyes and V's <span class="y">hands</span>
@@ -64,7 +64,7 @@ Right-click a track and choose **Equip an Item at the Marker…**. Type the item
 1. Put the playhead where the hand is up. Grab the hand in the view, pick **Phone grip** under **Pose**, and drag **Amount** to the right.
 2. Right-click a track, **Equip an Item at the Marker…**, and type `phone`.
 3. Switch the view to **Eyes**. Right-click a track, **New Camera Track**, aim down at the phone and press **Key View**.
-4. Select the last block and turn on **Freeze**, so V keeps holding it.
+4. Select the last animation block and turn on **Freeze**, so V keeps holding it.
 5. Press **Apply**, then **Exit Clip** in the **Edit** tab.
 6. In the game, play it on V with [EDGEanim](game.html), and press **Stop**: V puts the phone away.
 
