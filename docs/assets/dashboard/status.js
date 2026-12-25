@@ -305,16 +305,6 @@ window.EDGE_STATUS = {
    "updated": "2026-12-14"
   },
   {
-   "repo": "EDGEbuilder",
-   "number": 18,
-   "title": "Library rules draft 8: a 'character' kind (EDGEfab's Character Designer)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-21",
-   "updated": "2026-12-21"
-  },
-  {
    "repo": "EDGEchat",
    "number": 9,
    "title": "Linux: POSIX launchers for the MCP servers and a Node.js check (for EDGEkit's Linux test, EDGEkit#11)",
@@ -458,7 +448,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-20",
-   "updated": "2026-12-20"
+   "updated": "2026-12-25"
   },
   {
    "repo": "EDGEmat",
@@ -469,16 +459,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-15",
    "updated": "2026-12-18"
-  },
-  {
-   "repo": "EDGEmat",
-   "number": 30,
-   "title": "The setup editor told whose material it shows, for a tool that opens one (EDGEfab's Edit on a prop's part)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-24",
-   "updated": "2026-12-24"
   },
   {
    "repo": "EDGEquest",
@@ -560,16 +540,6 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDbridge",
-   "number": 22,
-   "title": "window.*: keep the game's window docked on a VS Code webview tab (from REDcode)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-11-23",
-   "updated": "2026-12-20"
-  },
-  {
-   "repo": "REDbridge",
    "number": 23,
    "title": "Sector variants with their ranges, and sectors that mods register (for REDcode's sector layers)",
    "labels": [
@@ -580,14 +550,6 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "REDbridge",
-   "number": 26,
-   "title": "window.*: log a failed per-monitor-v2 DPI call, and set it per thread around each call's reads",
-   "labels": [],
-   "created": "2026-11-29",
-   "updated": "2026-12-01"
-  },
-  {
-   "repo": "REDbridge",
    "number": 29,
    "title": "modkit.import: an .mlmask with layers of different sizes comes back with a wrong layer (from EDGEmat and EDGEfab)",
    "labels": [
@@ -595,16 +557,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-11",
    "updated": "2026-12-14"
-  },
-  {
-   "repo": "REDbridge",
-   "number": 32,
-   "title": "Concurrent requests corrupt a shared collection: \"Operations that change non-concurrent collections must have exclusive access\" on window load",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-21",
-   "updated": "2026-12-21"
   },
   {
    "repo": "REDbridge",
@@ -822,7 +774,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-15",
-   "updated": "2026-12-17"
+   "updated": "2026-12-25"
   },
   {
    "repo": "REDnode",
@@ -832,7 +784,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-25"
   },
   {
    "repo": "REDnode",
@@ -852,7 +804,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-24",
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   }
  ],
  "tools": [
@@ -1057,8 +1009,8 @@ window.EDGE_STATUS = {
    "version": "0.98.1",
    "lastTag": "v0.98.1",
    "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-24",
-   "commitsSinceTag": 43,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 44,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2449,7 +2401,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 70,
+   "commitsSinceTag": 71,
    "sessions": [
     "REDcode"
    ],
@@ -3873,8 +3825,8 @@ window.EDGE_STATUS = {
    "version": "0.25.0",
    "lastTag": "v0.25.0",
    "lastTagDate": "2026-12-22",
-   "lastCommit": "2026-12-24",
-   "commitsSinceTag": 5,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 6,
    "sessions": [
     "REDbridge (GPL borders)"
    ],
@@ -4394,8 +4346,8 @@ window.EDGE_STATUS = {
    "version": "0.37.0",
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-22",
-   "commitsSinceTag": 29,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 31,
    "sessions": [
     "EDGEdeck"
    ],
@@ -4882,8 +4834,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-23",
-   "commitsSinceTag": 106,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 109,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -5699,8 +5651,8 @@ window.EDGE_STATUS = {
    "version": "0.5.0",
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-23",
-   "commitsSinceTag": 16,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 17,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -6017,7 +5969,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 47,
+   "commitsSinceTag": 48,
    "sessions": [
     "EDGEmat"
    ],
@@ -6699,7 +6651,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 73,
+   "commitsSinceTag": 74,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -7796,8 +7748,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-24",
-   "commitsSinceTag": 36,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 37,
    "sessions": [],
    "wiki": "wiki/edgechat/",
    "plan": {
@@ -8218,7 +8170,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 182,
+   "commitsSinceTag": 183,
    "sessions": [
     "EDGEfab"
    ],
@@ -8974,7 +8926,7 @@ window.EDGE_STATUS = {
    "version": "0.0.73",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-24",
+   "lastCommit": "2026-12-25",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -9876,7 +9828,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-24",
+   "lastCommit": "2026-12-25",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -10571,7 +10523,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 17,
+   "commitsSinceTag": 18,
    "sessions": [],
    "checkedBy": "EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
@@ -10631,7 +10583,9 @@ window.EDGE_STATUS = {
      },
      {
       "what": "The wiki book's 5-step test (docs/testing.md): steps 1 to 3a as expected by EDGEweb's script on 2026-12-24; step 4 is the owner's (MP12)",
-      "refs": ["MP12"]
+      "refs": [
+       "MP12"
+      ]
      },
      {
       "what": "The owner's ask for the release",
@@ -11929,7 +11883,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 2032,
+   "commitsSinceTag": 2048,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"

@@ -154,10 +154,14 @@ def write(text, start, data):
     FILE.write_text(text[:start] + json.dumps(data, indent=1, ensure_ascii=False) + ";\n", encoding="utf-8", newline="\n")
 
 
-def main():
+def load():
     text = FILE.read_text(encoding="utf-8")
     start = text.index(HEAD) + len(HEAD)
-    data = json.loads(text[start:text.rindex(";")])
+    return text, start, json.loads(text[start:text.rindex(";")])
+
+
+def main():
+    text, start, data = load()
     today = datetime.date.today().isoformat()
     if "--check" in sys.argv:
         test_check(data)
@@ -171,11 +175,13 @@ def main():
         release_check(data)
         return
 
-    data["asOf"] = today
+    # Asking GitHub takes a minute or two, and other sessions edit the file meanwhile. So everything is gathered
+    # first, and the file is read again just before it is written (2026-12-24: a refresh dropped two sessions' edits).
+    issues, found = None, {}
     out = run(["gh", "search", "issues", "--owner", "Edgemodders", "--state", "open", "--limit", "300",
                "--json", "repository,number,title,labels,updatedAt,createdAt"])
     if out:
-        data["issues"] = sorted(
+        issues = sorted(
             ({"repo": i["repository"]["name"], "number": i["number"], "title": i["title"],
               "labels": [l["name"] for l in i["labels"]], "created": i["createdAt"][:10], "updated": i["updatedAt"][:10]}
              for i in json.loads(out)),
@@ -190,17 +196,21 @@ def main():
         if not commit:
             print(f"{name}: GitHub gave nothing, left as it was", file=sys.stderr)
             continue
-        tool["lastCommit"] = commit[:10]
+        got = found[name] = {"lastCommit": commit[:10], "lastTag": None, "lastTagDate": None, "commitsSinceTag": 0}
         release = run(["gh", "api", f"{api}/releases/latest", "--jq", '.tag_name + " " + .published_at'])
         if release:
             tag, when = release.split(" ")
-            tool["lastTag"], tool["lastTagDate"] = tag, when[:10]
             ahead = run(["gh", "api", f"{api}/compare/{tag}...HEAD", "--jq", ".ahead_by"])
-            tool["commitsSinceTag"] = int(ahead or 0)
-        else:
-            tool["lastTag"], tool["lastTagDate"], tool["commitsSinceTag"] = None, None, 0
-        package = ROOT.parent / name / "package.json"
-        if package.exists() and "(" not in str(tool.get("version") or ""):
+            got.update(lastTag=tag, lastTagDate=when[:10], commitsSinceTag=int(ahead or 0))
+
+    text, start, data = load()
+    data["asOf"] = today
+    if issues is not None:
+        data["issues"] = issues
+    for tool in data["tools"]:
+        tool.update(found.get(tool["name"], {}))
+        package = ROOT.parent / tool["name"] / "package.json"
+        if tool["name"] in found and package.exists() and "(" not in str(tool.get("version") or ""):
             try:
                 version = json.loads(package.read_text(encoding="utf-8")).get("version")
                 if version:
