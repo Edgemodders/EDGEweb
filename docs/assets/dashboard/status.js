@@ -659,7 +659,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-25"
   },
   {
    "repo": "REDcode",
@@ -730,6 +730,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-24",
    "updated": "2026-12-24"
+  },
+  {
+   "repo": "REDcode",
+   "number": 65,
+   "title": "3D view: a click passes over a part that draws nothing there (from EDGEmat)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-25",
+   "updated": "2026-12-25"
   },
   {
    "repo": "REDnode",
@@ -2406,7 +2416,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 75,
+   "commitsSinceTag": 76,
    "sessions": [
     "REDcode"
    ],
@@ -6025,7 +6035,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 48,
+   "commitsSinceTag": 49,
    "sessions": [
     "EDGEmat"
    ],
@@ -7584,8 +7594,8 @@ window.EDGE_STATUS = {
    "version": "1.143.4",
    "lastTag": "v1.143.4",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-22",
-   "commitsSinceTag": 6,
+   "lastCommit": "2026-12-25",
+   "commitsSinceTag": 8,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -8225,7 +8235,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEfab",
    "code": "EF",
-   "ownerSeq": 18,
+   "ownerSeq": 19,
    "currentTests": "https://claude.ai/artifact/Eh6L3xUiZmSctv3PLjYqq2#edgefab",
    "group": "Specialist toolkits",
    "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
@@ -8234,7 +8244,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 183,
+   "commitsSinceTag": 184,
    "sessions": [
     "EDGEfab"
    ],
@@ -11970,7 +11980,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-25",
-   "commitsSinceTag": 2060,
+   "commitsSinceTag": 2066,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
