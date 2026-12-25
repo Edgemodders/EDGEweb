@@ -40,7 +40,7 @@ CODES = {"REDagent": "RA", "REDnode": "RN", "REDcode": "RC", "REDbridge": "RB", 
          "EDGEwave": "EW", "EDGEmat": "EM", "EDGEquest": "EQ", "EDGEhack": "EH", "EDGEkit": "EK", "EDGEchat": "EC",
          "REDsave": "RS", "EDGEfab": "EF", "EDGEdirector": "DR", "EDGEmobile": "MB", "EDGEmods": "MD", "EDGEguide": "EG",
          "VATS": "VA", "EDGErepo": "ER", "EDGEweb": "WB", "EDGEspace": "ES", "EDGEmap": "MP", "EDGEworld": "WD", "EDGEfx": "FX",
-         "EDGEfactory": "FT", "EDGEdb": "GD"}
+         "EDGEfactory": "FT", "EDGEdb": "GD", "EDGEnpc": "NP"}
 PASSED = ("passed", "done")
 
 
