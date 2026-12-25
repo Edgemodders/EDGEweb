@@ -8544,7 +8544,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key",
      "waits": "script",
-     "note": "Part A offline by Claude passed 2026-12-21 (an adversarial review in three rounds, 14 findings all fixed; scripts/viewquery-check.mjs 17 of 17). Built in 698baff. Part B run 1 by EDGEweb's script on 43e5124, 2026-12-21: Project and Game Assets as the rule asks; Desk and Library partly, five findings (the Desk's Search read only the newest picture's words; 11 header buttons didn't fit the default width; the mark cut short while pointed at; the History card's grey hover border; its flash lost in the redraw), all fixed in ffbeca0 with review round 6; run 2 on ffbeca0, 2026-12-21: all 18 as expected; part B passes. Since then, in e31764c: rows keep their open state across a filter or search (EDGEfx's finding, efccda6; OpenRows, the helper's check 27 of 27), for EDGEweb's next run to see (testing.md, part B's note). Since 1b97b2e, 2026-12-23: one Clear button for both, the filter first (the owner's word to EDGEweb); the helper's check 33 of 33, its 5 steps as expected on the Desk by Claude's script (run 3); the Library and Game Assets on screen are for EDGEweb's next run. Part B in testing.md 'Search and Filter in the side bar views'"
+     "note": "Part A offline by Claude passed 2026-12-21 (an adversarial review in three rounds, 14 findings all fixed; scripts/viewquery-check.mjs 17 of 17). Built in 698baff. Part B run 1 by EDGEweb's script on 43e5124, 2026-12-21: Project and Game Assets as the rule asks; Desk and Library partly, five findings (the Desk's Search read only the newest picture's words; 11 header buttons didn't fit the default width; the mark cut short while pointed at; the History card's grey hover border; its flash lost in the redraw), all fixed in ffbeca0 with review round 6; run 2 on ffbeca0, 2026-12-21: all 18 as expected; part B passes. Since then, in e31764c: rows keep their open state across a filter or search (EDGEfx's finding, efccda6; OpenRows, the helper's check 27 of 27), for EDGEweb's next run to see (testing.md, part B's note). Since 1b97b2e, 2026-12-23: one Clear button for both, the filter first (the owner's word to EDGEweb); the helper's check 33 of 33, its 5 steps as expected on the Desk by Claude's script (run 3); the Library and Game Assets on screen are for EDGEweb's next run. Since 985c11d, 2026-12-25 (the owner's two answers through EDGEweb): the funnel is filled while a filter is on, and a row folded under a filter or search stays folded; the helper's check 46 of 46, 6 steps for EDGEweb's next run, not yet seen on screen. Part B in testing.md 'Search and Filter in the side bar views'"
     },
     {
      "name": "GM1 and GM4 Game materials on a Desk prop, in VS Code (Use a Game Material... on a part: a game surface in the color closest to its paint, one of the game's materials, back to its own texture; the Desk line; its 3D view)",
@@ -9034,7 +9034,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab Character Designer session, 2026-12-25"
+   "checkedBy": "EDGEfab session, 2026-12-25 (the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEnpc",
