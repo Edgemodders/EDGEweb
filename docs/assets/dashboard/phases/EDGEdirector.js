@@ -1024,13 +1024,10 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "Play in Game in VS Code reaches the game app through REDnode's own call for tools, in place of a folder of files. The first time, REDnode asks in the game whether the tool EDGEdirector may call the mod EDGEdirector. When a scene cannot play, VS Code says why at once.",
    "built": "Plan agreed by the owner on 2026-12-07 (four questions, all as recommended) and built the same day as EDGEdirector 0.0.40 with the game app 0.8.0, on main. Not installed on the owner's PC, which has 0.0.38 with 0.7.3: those two still play together through the folder.",
    "left": [
-    "A round by script in VS Code with the stand-in (14 steps)",
-    "In the game, by the owner: Test E's E12 and E14 with the new builds, where REDnode's Editor request window shows once",
-    "The owner's word to install both new builds at once (DR16)"
+    "In the game, by the owner: Test E's E12 and E14, where REDnode's Editor request window shows once (DR1). The round by script with the stand-in passed on 2026-12-08"
    ],
    "waitsOn": [
-    "A Claude session for the round by script",
-    "The owner: the install, then Test E"
+    "The owner: Test E in the game"
    ],
    "notes": "The game app 0.8.0 needs REDnode 0.70.0 or later. A mixed pair does not play: EDGEdirector 0.0.40 needs the game app 0.8.0, and the game app 0.8.0 does not hear an older EDGEdirector. Unverified until the game: that REDnode answers as its notes say, and how long its window waits. Other mods may call play, stop and state on the game app too; its window names the caller.",
    "links": [
@@ -1048,9 +1045,9 @@ window.EDGE_PHASES["EDGEdirector"] = {
     }
    ],
    "refs": [
-    "DR16"
+    "DR1"
    ],
-   "updated": "2026-12-07",
+   "updated": "2026-12-26",
    "tests": [
     {
      "name": "Play in Game through REDnode",
@@ -1149,13 +1146,9 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "One Library view and one Project view list what EDGEdirector can use from the EDGE Library and from the open REDcode project: made animations, and EDGEbuilder scenes a scene can play on. The Sets view lists only the sets in use. The Animations view lists the game's animations.",
    "built": "Agreed with the owner on 2026-12-07, from the owner's points in Test B, and built the same day as EDGEdirector 0.0.41, on main. Not installed on the owner's PC, which has 0.0.38.",
    "left": [
-    "A round by script in VS Code (13 steps)",
-    "The owner's look at it after the new build is installed (DR16)"
+    "Nothing: the round by script passed 13 of 13 on 2026-12-08, and the owner used the views in Test B"
    ],
-   "waitsOn": [
-    "A Claude session for the round by script",
-    "The owner: the install"
-   ],
+   "waitsOn": [],
    "notes": "The names settled with it: a scene is the directed half; a set is an EDGEbuilder scene once a scene plays on it; before that it is an EDGEbuilder scene. Nothing is renamed on disk or in EDGEbuilder. The Project view is tried here first; whether the other EDGE tools get one is the owner's to decide. EDGEdirector's own scenes and sequences in these views come with D7.",
    "links": [
     {
@@ -1175,10 +1168,8 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/actors.html"
     }
    ],
-   "refs": [
-    "DR16"
-   ],
-   "updated": "2026-12-07",
+   "refs": [],
+   "updated": "2026-12-26",
    "tests": [
     {
      "name": "The Library and Project views",
