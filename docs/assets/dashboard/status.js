@@ -11142,7 +11142,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "Tool build and maintenance ownership"
    ],
-   "checkedBy": "EDGEspace session (Claude), 2026-12-26 (the bake plan agreed and its first two steps built; the rest of the entry read against the repo on 2026-12-25)",
+   "checkedBy": "EDGEspace session (Claude), 2026-12-26 (the bake plan agreed and its first three steps built; the rest of the entry read against the repo on 2026-12-25)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -11169,7 +11169,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points) and B1.2 (the floor, sky, sun and darkness) are built and read back from real game files; next the piece of world and Bake Level, then the app pack",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness) and B1.3 (the piece of world, and the Bake Level button) are built and checked on real game files, none of it in the game yet; next B1.4, the app pack that takes V into a level",
       "status": "in progress"
      }
     ]
@@ -11177,7 +11177,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The bake: nothing made in the editor reaches the game yet, and no release plan"
+     "The bake: a level can be made into game files, but none has been in the game and there is no way into one yet, and no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -11261,11 +11261,20 @@ window.EDGE_STATUS = {
      "note": "First run by script on 2026-12-15 (EDGEweb's session, scratch folders): 19 of 22 steps as expected; steps 15, 17 and 22 were stopped at their question, since they move files to the real Recycle Bin. docs/testing.md. In VS Code, no game needed, after E1: a level from the Desk into a scratch WolvenKit project and into the EDGE Library, and back",
      "waits": "owner",
      "ref": "ES4"
+    },
+    {
+     "name": "E3: Bake Level (0.1.0)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "In VS Code with REDcode and the game's files on the PC, the game not running: a level baked into a scratch WolvenKit project, baked again, and taken out. Run by script on 2026-12-26 in a scratch VS Code (all passed); the questions and messages have not been looked at. docs/testing.md",
+     "waits": "owner",
+     "ref": "ES4"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's hand tests of the editor, E1 and E2 (ES4)",
+    "The owner's hand tests of the editor, E1, E2 and E3 (ES4)",
     "The owner's runs in the game: the sunlight and the lights (ES9), what is left of the second jack-in spike (ES5) and of the trip (ES7)"
    ],
    "ownerActions": [
@@ -11287,7 +11296,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES4",
-     "what": "Run EDGEspace's two editor tests in one sitting, in VS Code, no game needed: E1, the level editor (36 steps) and E2, the Desk, the Project view and the Library (22 steps). EDGEspace docs/testing.md",
+     "what": "Run EDGEspace's three editor tests in one sitting, in VS Code: E1, the level editor (36 steps), E2, the Desk, the Project view and the Library (22 steps), and E3, Bake Level (8 steps; needs REDcode and the game on the PC, not running). EDGEspace docs/testing.md",
      "since": "2026-12-13"
     },
     {
