@@ -75,6 +75,8 @@ table.d td.m { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
 table.d td.m a.ref { margin-left: 0; }
 table.d td.m { width: 1%; }
 table.d tr.done td { color: var(--dim); text-decoration: line-through; }
+.relgo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 14px 0 4px; }
+.relgo span { font-size: 15px; color: var(--dim); }
 .by { font-family: var(--mono); font-size: 12px; color: var(--dim); margin-top: 10px; }
 .by.first { color: var(--yellow); }
 .keyrow { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 6px; color: var(--dim); }
@@ -100,7 +102,7 @@ table.d tr.done td { color: var(--dim); text-decoration: line-through; }
 </header>
 
 <section style="margin-top:30px">
-  <p class="sub">A gate is one thing the next release waits on. <b>Met</b> gates stay listed. <b>Your go</b> is a gate only the owner can meet: a decision, an account, the word to release. A tool is <b>ready</b> when nothing but your go is left. <b>After</b> marks a test that may also run after the release. An ID opens its row on the dashboard.</p>
+  <p class="sub">A gate is one thing the next release waits on. <b>Met</b> gates stay listed. <b>Your go</b> is a gate only the owner can meet: a decision, an account, the word to release. A tool is <b>ready</b> when nothing but your go is left: its yellow <b>Release</b> button saves your go, and the EDGEweb session passes it to the tool at its next run. <b>After</b> marks a test that may also run after the release. An ID opens its row on the dashboard.</p>
   <div class="keyrow">
     <span class="gm met">Met</span><span class="gm open">Open</span><span class="gm go">Your go</span><span class="gm after">After</span>
   </div>
@@ -196,6 +198,11 @@ table.d tr.done td { color: var(--dim); text-decoration: line-through; }
         var m = g.done ? ["met", "Met " + g.done] : g.go ? ["go", "Your go"] : g.after ? ["after", "After"] : ["open", "Open"];
         return '<li class="' + (g.done ? "met" : "") + '"><span class="gm ' + m[0] + '">' + esc(m[1]) + '</span><span class="gt">' + esc(g.what) + (g.refs || []).map(refLink).join("") + "</span></li>"; }).join("") + "</ul>"
         : '<p class="line" style="color:var(--dim)">' + (r.state === "building" ? "No gate is named yet: the work for the next release is still being gathered." : r.state ? "No gates: nothing waits on a release." : "Its entry does not say where its next release stands.") + "</p>";
+      // A ready tool's Release button opens the owner's private Release decisions page at this tool and version, where
+      // one press saves the go (this page is static and cannot). The EDGEweb session passes it on at its next run.
+      var rd = S.releaseDecisions, waits = !r.gates.length || r.open.some(function (g) { return g.go; });
+      var slug = (t.name + (nr.version ? "-" + nr.version : "")).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-+$/, "");
+      var go = r.state === "ready" && waits && rd && rd.url ? '<div class="relgo"><a class="btn go" href="' + esc(rd.url) + "#" + esc(slug) + '" target="_blank" rel="noopener">Release</a><span>Opens your private decisions page, where one press saves it.</span></div>' : "";
       var parts = [];
       if (r.need.length) parts.push(more("IDs to finish for this release", r.need.length, idTable(r.need)));
       var otherBits = [];
@@ -207,7 +214,7 @@ table.d tr.done td { color: var(--dim); text-decoration: line-through; }
       var needs = (nr.needs || []).filter(function (n) { return typeof n === "string" || !n.done; });
       if (needs.length) parts.push(more("Notes from the tool's entry", needs.length, "<ul>" + needs.map(function (n) { return "<li>" + esc(typeof n === "string" ? n : n.what) + "</li>"; }).join("") + "</ul>"));
       var by = nr.gatesBy ? '<div class="by">Confirmed by ' + esc(nr.gatesBy) + "</div>" : '<div class="by first">A first pass by EDGEweb&rsquo;s session from the tool&rsquo;s entry: not yet confirmed by its own session</div>';
-      return '<article class="rcard s-' + esc(r.state.replace(/ /g, "-")) + '" id="r-' + esc(t.name.toLowerCase()) + '"><div class="rhead"><h3><a href="dashboard.html#t-' + esc(t.name.toLowerCase()) + '">' + esc(t.name) + '</a></h3><span class="ver">' + (nr.version ? "next: " + esc(nr.version) : "next: not numbered") + '</span><span class="rel">' + rel + (t.version ? " &middot; main is " + esc(t.version) : "") + (fig ? " &middot; " + fig : "") + "</span></div>" + gates + parts.join("") + by + "</article>";
+      return '<article class="rcard s-' + esc(r.state.replace(/ /g, "-")) + '" id="r-' + esc(t.name.toLowerCase()) + '"><div class="rhead"><h3><a href="dashboard.html#t-' + esc(t.name.toLowerCase()) + '">' + esc(t.name) + '</a></h3><span class="ver">' + (nr.version ? "next: " + esc(nr.version) : "next: not numbered") + '</span><span class="rel">' + rel + (t.version ? " &middot; main is " + esc(t.version) : "") + (fig ? " &middot; " + fig : "") + "</span></div>" + gates + go + parts.join("") + by + "</article>";
     }
     function drawGroups() {
       var groups = STATES.concat([{ key: "", title: "Not said", kind: "plan" }]);

@@ -12,6 +12,7 @@ How to keep it:
 
 **New**
 
+- Dashboard: on the Release readiness page, a tool that is ready has a yellow Release button, which opens the owner's private page to save the go: https://edgemodders.ai/release.html
 - EDGEmap has a card on the landing page and a section on the platform page: https://edgemodders.ai/platform.html#edgemap
 - Wiki: EDGEdeck's Nexus and frameworks pages have their pictures: a mod that needs others and its question, an update waiting, Update all, files from one Nexus page, and the Frameworks group after a game update. The Mods view's picture is new too: https://edgemodders.ai/wiki/edgedeck/nexus.html
 - Wiki: EDGEdirector's scene editor pictures are taken again on its newest build: people stand at rest until a clip plays, a set's path is drawn, and the Desk, Library and Sets views show beside the scene: https://edgemodders.ai/wiki/edgedirector/editor.html

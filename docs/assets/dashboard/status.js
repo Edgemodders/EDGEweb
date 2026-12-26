@@ -1,6 +1,9 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
  "asOf": "2026-12-24",
+ "releaseDecisions": {
+  "url": "https://claude.ai/artifact/4XtjAT3w2U53cTpkDJwMCW"
+ },
  "ownerSummary": {
   "url": "https://claude.ai/artifact/2DWnvpnWxwxYkSgvLWDa2w",
   "refs": [
