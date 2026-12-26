@@ -9962,6 +9962,15 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "The phone in V's hand test (V takes the phone out, EDGEphone's screen on it)",
+     "waits": "owner",
+     "ref": "MB8",
+     "steps": 9,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "(MB8) In the game, a woman V; about 10 minutes; 1 look step; step 4 finds the screen's place on the phone with sliders if it comes out turned or flipped. Needs EDGEmobile-0.2.0-draft.zip (rebuilt 2026-12-26 with EDGEphone.archive) deployed through EDGEdeck and the game restarted. Built 2026-12-26 (f88631b, 3e0c5e8 to dda1698); 17 new checks in the boot mode passed (243 offline). View only until REDnode #78, taken out from EDGEmobile's window until #77. docs/design.md, \"The phone in V's hand: test\". REDnode #67 closes once it passes"
+    },
+    {
      "name": "M4 test (switching apps, pages, the sample app Night City Now)",
      "waits": "owner",
      "ref": "MB8",
@@ -10069,8 +10078,19 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "V's phone clip for the launch (first person, taking out a phone and looking at it), made by the owner in the REDcode session: REDcode #40 (a first-person camera layer) and #41 (a prop track). Both released in REDcode 0.10.19 on 2026-12-17 and closed, tested in the game by the owner; the clip itself is the owner's to make with them. How EDGEphone plays it is decided once the clip is ready",
-     "ref": "https://github.com/Edgemodders/REDcode/issues/40"
+     "what": "V's phone clip for the launch (first person, taking out a phone and looking at it), made by the owner in the REDcode session: REDcode #40 (a first-person camera layer) and #41 (a prop track). Both released in REDcode 0.10.19 on 2026-12-17 and closed, tested in the game by the owner; the clip itself is the owner's to make with them. The owner made phone_ws_v and phone_ws_v_out on 2026-12-26; EDGEphone plays them since the same day (EDGEphone.archive, the phone in V's hand)",
+     "ref": "https://github.com/Edgemodders/REDcode/issues/40",
+     "done": "2026-12-26"
+    },
+    {
+     "who": "REDnode",
+     "what": "REDnode #77: a key a package can listen for with the overlay closed (ui.hotkey), so the player takes the phone out in V's hand with a key; until then, from EDGEmobile's window. Filed 2026-12-26",
+     "ref": "https://github.com/Edgemodders/REDnode/issues/77"
+    },
+    {
+     "who": "REDnode",
+     "what": "REDnode #78: clicks on a surface (world.surface({ input: true })), so the phone's screen in V's hand can be used, not only looked at. Filed 2026-12-26",
+     "ref": "https://github.com/Edgemodders/REDnode/issues/78"
     },
     {
      "who": "REDnode",
@@ -10092,7 +10112,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB8",
-     "what": "Add EDGEmobile's three test zips to EDGEdeck's library and deploy them (E:\\Modding\\Cyberpunk 2077\\EDGEmobile\\release\\: EDGEmobile-0.2.0-draft.zip, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), or tell the EDGEmobile session to; then run the M4 test in the game and on your Android phone (docs/design.md, M4 test; 11 steps, 3 of them looks; about 15 minutes)",
+     "what": "Add EDGEmobile's three test zips to EDGEdeck's library and deploy them (E:\\Modding\\Cyberpunk 2077\\EDGEmobile\\release\\: EDGEmobile-0.2.0-draft.zip, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), or tell the EDGEmobile session to; then run the M4 test in the game and on your Android phone (docs/design.md, M4 test; 11 steps, 3 of them looks; about 15 minutes), and the phone in V's hand test in the game (docs/design.md, \"The phone in V's hand: test\"; 9 steps, 1 look; about 10 minutes; the EDGEmobile zip rebuilt 2026-12-26 carries EDGEphone.archive, so restart the game after deploying)",
      "since": "2026-12-26"
     },
     {
@@ -10118,7 +10138,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-26 (M4 built, EDGEmobile 0.2.0; test zips for EDGEdeck's library built, MB8; deploy.ps1 retired and scripts guarded per the folder rule)"
+   "checkedBy": "EDGEmobile session, 2026-12-26 (M4 built; the phone in V's hand built on the owner's clips, REDnode #77 and #78 filed; test zips for EDGEdeck's library, MB8)"
   },
   {
    "name": "EDGEmods",
