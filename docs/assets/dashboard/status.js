@@ -11499,16 +11499,17 @@ window.EDGE_STATUS = {
     {
      "name": "The wiki's book in the side bar's header (EDGEfx 0.1.1)",
      "steps": 4,
-     "status": "not run",
-     "waits": "other",
-     "note": "Built 2026-12-22 (671d097), the owner's idea for every EDGE tool, passed on by EDGEweb from EDGEkit's session: edgefx.openWiki in viewContainer/title opens https://edgemodders.ai/wiki/edgefx/. Shows only in EDGEkit from its next release (its main, 6b5845e); waits on that build. docs/testing.md, The wiki's book in the side bar's header"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Passed: steps 1 to 4 by EDGEweb's nightly script on 2026-12-24 in EDGEkit, on the packaged copy with the entry put in by packaging. Since 4e96a58 the entry is never in the source (VS Code showed it as an error at every F5): tools/package-extension.mjs writes it into the copy for EDGEkit and Open VSX. docs/testing.md, The wiki's book in the side bar's header"
     },
     {
      "name": "Search and Filter (EDGEfx 0.1.1)",
      "steps": 6,
-     "status": "passed",
+     "status": "partly run",
+     "waits": "script",
      "ranBy": "script",
-     "note": "On screen, 2026-12-21, EDGEweb's nightly run on 1de97b4 in EDGEkit: 44 as expected. Not as expected: with a search and a filter on, Effects' title buttons cut its header while pointed at (the owner's question for every tool). Its smaller points fixed in fa46636 and efccda6 (a Desk folder a filter hid comes back as it was); npm run smoke 111 of 111 on efccda6. Since e04b7f0 (the owner's yes, 2026-12-23): one Clear button, the clear-all icon, Clear the Filter first, then Clear the Search; not yet seen on screen. docs/testing.md, Search and Filter"
+     "note": "Built since, in 05e7cbd (2026-12-26), for EDGEweb's next run: the owner's rules of 2026-12-25 and 26 (a filled funnel, folds kept under a filter, the full state on a line above the rows) and the empty search's line beginning with Clear the Search; npm run smoke checks them, all passed. EDGEweb's runs of 2026-12-24: all as expected after the Desk folder fix (5 of 5). Before: on screen, 2026-12-21, EDGEweb's nightly run on 1de97b4 in EDGEkit: 44 as expected. Not as expected: with a search and a filter on, Effects' title buttons cut its header while pointed at (the owner's question for every tool). Its smaller points fixed in fa46636 and efccda6 (a Desk folder a filter hid comes back as it was); npm run smoke 111 of 111 on efccda6. Since e04b7f0 (the owner's yes, 2026-12-23): one Clear button, the clear-all icon, Clear the Filter first, then Clear the Search; not yet seen on screen. docs/testing.md, Search and Filter"
     },
     {
      "name": "Parts, on the page (EDGEfx 0.1.1)",
@@ -11943,7 +11944,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-24",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-26",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
