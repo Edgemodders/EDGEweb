@@ -7939,7 +7939,7 @@ window.EDGE_STATUS = {
     "version": "0.2.6",
     "needs": [
      "Built: edgemap-mcp 0.2.0 added 2026-12-13 (EDGEmap's first release; its server test passed: every option empty, map_icon sends the icon as a picture; Claude Code connects it from the checkout), edgedeck-mcp 0.36.0, its wrapper probe passed 2026-12-11 on game 2.51 (plugin 0.2.6; 0.2.2 to 0.2.5 were never released); the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
-     "redcode-mcp waits on REDcode#44's release (fixed on REDcode's main, not on npm yet)",
+     "redcode-mcp 0.10.0 (REDcode#44 released, probed 2026-12-24), edgedeck-mcp 0.37.0, edgemat-mcp 0.5.0 and edgehack-mcp 0.1.5: pins raised in the version after 0.2.6",
      "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist"
     ],
     "state": "gated",
@@ -7957,10 +7957,9 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls)",
-      "refs": [
-       "EC7"
-      ]
+      "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls): passed 2026-12-26, 15 cases, all pass with the plugin, mean +0.71, $11.42 (was EC7)",
+      "refs": [],
+      "done": "2026-12-26"
      },
      {
       "what": "The owner asks for the release",
@@ -8116,18 +8115,13 @@ window.EDGE_STATUS = {
      "ref": "EC6",
      "what": "Run EDGEchat's \"edgemap in a session\" test (docs/testing.md, 4 steps, no game): update the plugin to 0.2.6 from main and reload VS Code, run /edge:setup, ask for a new EDGEmap map with one district and an icon for it, and say whether the icon shows in the chat",
      "since": "2026-12-13"
-    },
-    {
-     "ref": "EC7",
-     "what": "Say yes or no to running EDGEchat's evals again before 0.2.6: about $11 of API calls on your account (claude plugin eval, the whole suite, judge Sonnet; EDGEchat docs/testing.md, \"Evals: the whole suite\"). Holds up the 0.2.6 release",
-     "since": "2026-12-13"
     }
    ],
    "risks": [
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-14 (Current Tests page with anchors: #edgechat, and #EC4, #EC5, #EC6 per test; EC4's scratch config made again)",
+   "checkedBy": "EDGEchat session, 2026-12-26 (EC7 done: the eval suite at 0.2.6, 15 cases, all pass with the plugin, mean +0.71, $11.42, on the owner's yes; 0.2.6 waits on EC6 and EC4)",
    "currentTests": "https://claude.ai/artifact/XP4KnYzjUpkG9jKYFHXJhZ#edgechat"
   },
   {
