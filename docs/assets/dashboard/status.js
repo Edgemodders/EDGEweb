@@ -4564,11 +4564,9 @@ window.EDGE_STATUS = {
     {
      "name": "36 Changed files: Keep all / Put all back",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Since 0.33.0. Run by script on 2026-11-25 (EDGEweb), all three ways as expected (docs/testing.md); left: the owner's own run (ED10). Holds up no release or phase",
-     "waits": "owner",
-     "ref": "ED10"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Since 0.33.0. Run by script on 2026-11-25 (EDGEweb), all three ways as expected (docs/testing.md); left: the owner's own run (ED10). Holds up no release or phase Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "38 Nexus links after the forwarder fix",
@@ -4598,65 +4596,51 @@ window.EDGE_STATUS = {
     {
      "name": "40 Project re-sync keeps the game folder as it was",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Since 0.34.1. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
-     "waits": "owner",
-     "ref": "ED10"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Since 0.34.1. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "41 Unpacking after a background update (7za gone)",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Since 0.34.2. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
-     "waits": "owner",
-     "ref": "ED10"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Since 0.34.2. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "42 FOMOD messages for a mod without a version",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Since 0.34.3. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
-     "waits": "owner",
-     "ref": "ED10"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Since 0.34.3. Run by script on 2026-11-26 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "43 Files under r6 are placed (r6/storages, the players' HUD Painter report)",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Since 0.34.4. Run by script on 2026-11-27 with the released vsix on a scratch profile (EDGEweb), as expected; the real HUD Painter not run; left: the owner's own run, with the real HUD Painter (ED10). Holds up no release or phase",
-     "waits": "owner",
-     "ref": "ED10"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Since 0.34.4. Run by script on 2026-11-27 with the released vsix on a scratch profile (EDGEweb), as expected; the real HUD Painter not run; left: the owner's own run, with the real HUD Painter (ED10). Holds up no release or phase Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "44 Game label 'version unknown' and the archive log",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Since 0.34.4. Run by script on 2026-11-27 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase",
-     "waits": "owner",
-     "ref": "ED10"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Since 0.34.4. Run by script on 2026-11-27 on a scratch profile (EDGEweb), as expected; left: the owner's own run (ED10). Holds up no release or phase Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "45 Requirements of a framework, no sign-in",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Released in 0.35.0 (2026-12-10). Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; nothing left for a script; left: the owner's own run (ED9, one sitting on a scratch library with 46, 47, 49, 51 and 52)",
-     "waits": "owner",
-     "ref": "ED9"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Released in 0.35.0 (2026-12-10). Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; nothing left for a script; left: the owner's own run (ED9, one sitting on a scratch library with 46, 47, 49, 51 and 52) Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "46 'needs 1 mod', the Needs filter and the details",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Released in 0.35.0 (2026-12-10). Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; its three side findings (a filter left empty, the loadout count, a UTC date) fixed in c28ac68 and rerun by script on 2026-12-03 at c28ac68, as expected; the red (2026-12-04) run by script at 6032811, as expected (icons red, names stay the theme's colour by design); the page's needs link moved above the status in f16e92a; nothing left for a script; left: the owner's own run (ED9)",
-     "waits": "owner",
-     "ref": "ED9"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Released in 0.35.0 (2026-12-10). Run by script on 2026-12-02 at 33f6931 on a scratch profile (EDGEweb), as expected; its three side findings (a filter left empty, the loadout count, a UTC date) fixed in c28ac68 and rerun by script on 2026-12-03 at c28ac68, as expected; the red (2026-12-04) run by script at 6032811, as expected (icons red, names stay the theme's colour by design); the page's needs link moved above the status in f16e92a; nothing left for a script; left: the owner's own run (ED9) Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "47 Requirements from Nexus, Premium",
@@ -4678,11 +4662,9 @@ window.EDGE_STATUS = {
     {
      "name": "49 Requirements from the command line and assistants",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "Released in 0.35.0 (2026-12-10). Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; step 4 (the stop at a mod that is on, and \"in the library, off\") run by script at 6032811, as expected; nothing left for a script; left: the owner's own run (ED9)",
-     "waits": "owner",
-     "ref": "ED9"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Released in 0.35.0 (2026-12-10). Run by script on 2026-12-02 at 33f6931 with a scratch library, CLI and MCP (EDGEweb), as expected; step 4 (the stop at a mod that is on, and \"in the library, off\") run by script at 6032811, as expected; nothing left for a script; left: the owner's own run (ED9) Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "50 REDmod mods prepared after a deploy",
@@ -4696,20 +4678,16 @@ window.EDGE_STATUS = {
     {
      "name": "51 A project folder added as a folder",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "For 0.35.0 (#18), at 6032811; smoke covers the command line. Run by script on 2026-12-04 at 6032811 (EDGEweb), editor and command line, as expected; nothing left for a script; left: the owner's own run (ED9)",
-     "waits": "owner",
-     "ref": "ED9"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "For 0.35.0 (#18), at 6032811; smoke covers the command line. Run by script on 2026-12-04 at 6032811 (EDGEweb), editor and command line, as expected; nothing left for a script; left: the owner's own run (ED9) Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "52 Reveal in File Explorer wording",
      "steps": null,
-     "status": "not run",
-     "ranBy": null,
-     "note": "For 0.35.0 (#17), at 6032811. Run by script on 2026-12-04 at 6032811 (EDGEweb), as expected; (Game Folder) on deployed mods run by script on 2026-12-05 (EDGEweb, code as at a3a5af3), as expected (the tree's one level of folder nodes is by design; the step had assumed a deeper one); nothing left for a script; left: the owner's own run (ED9)",
-     "waits": "owner",
-     "ref": "ED9"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "For 0.35.0 (#17), at 6032811. Run by script on 2026-12-04 at 6032811 (EDGEweb), as expected; (Game Folder) on deployed mods run by script on 2026-12-05 (EDGEweb, code as at a3a5af3), as expected (the tree's one level of folder nodes is by design; the step had assumed a deeper one); nothing left for a script; left: the owner's own run (ED9) Passed 2026-12-26 on its script runs as expected: the owner's word in EDGEdeck's chat, \"Count them passed\" (the test has no Look)."
     },
     {
      "name": "53 Sort by a column heading; the resize line",
@@ -4868,12 +4846,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ED9",
-     "what": "Run the 0.35.0 hand tests 45, 46, 47, 49, 51 and 52 in one sitting on a scratch library (docs/testing.md; test 45 says how, and not to deploy while it is in use). 47 needs your Premium sign-in and has never run; 45, 46, 49, 51 and 52 ran by script as expected, so only your own run is left. During 47, where EDGEdeck handles download links, also check test 38's rest (the nxm entry's command, no console window on a Mod manager download). Holds up M6 part 3 (Requirements) being done",
+     "what": "Run hand test 47 on a scratch library (docs/testing.md): it needs your Premium sign-in and has never run. 45, 46, 49, 51 and 52 passed on their script runs on your word in EDGEdeck's chat, 2026-12-26. During 47, where EDGEdeck handles download links, also check test 38's rest (the nxm entry's command, no console window on a Mod manager download). Holds up M6 part 3 (Requirements) being done",
      "since": "2026-12-05"
     },
     {
      "ref": "ED10",
-     "what": "Run the released hand tests 36, 37 and 40 to 44 (0.33.0 to 0.34.4, docs/testing.md), one sitting: 36 and 40 to 44 ran by script as expected (43 with a made-up zip: the real HUD Painter is left); 37 (an edgemods:// link from the browser, then stop and handle links) has never run. They hold up no release or phase; your run is what marks them passed",
+     "what": "Run the released hand test 37 (0.33.0, docs/testing.md): an edgemods:// link from the browser, then stop and handle links; it has never run and holds up no release or phase. 36 and 40 to 44 passed on their script runs on your word in EDGEdeck's chat, 2026-12-26 (43 with a made-up zip: the real HUD Painter never run)",
      "since": "2026-12-05"
     },
     {
@@ -4916,7 +4894,7 @@ window.EDGE_STATUS = {
     "FOMOD updates with saved choices (tests 34 and 35) are left to the field: no FOMOD mod could be made to update on demand",
     "Found 2026-12-21 while looking into the game folder deletion of 2026-12-20 (not caused by EDGEdeck: its code deletes only files in its own deploy record, and the probe's libraries show no deploy or undo): a deploy or undo from a second library against a game folder another library deployed takes that library's deployed files out of the game (never base game files, never the first library's own copies; a deploy from the first library puts them back). A guard (refuse or ask when the game's record names another library) is to be proposed to the owner; nothing built"
    ],
-   "checkedBy": "EDGEdeck session, 2026-12-26 (test 63 passed on the owner's Look; the page's box a Filter, ee4c41a, test 67; the owner's yes to 0.37.1 asked about in chat with gates open), EDGEdeck session, 2026-12-25 (ED16 done on the owner's word, the deployed files checked read-only: none missing), EDGEdeck session, 2026-12-25 (test 65 passed on the owner's Look; folded stays folded, 9691784, test 66; the Linux plan, #21, starts after 0.37.1 on the owner's answer; the VSIX kept to its 12 files, ccf21f4), EDGEdeck session, 2026-12-24 (test 65 run by script as expected, a Look added; the header and book renamed, 5d67c35), EDGEdeck session, 2026-12-21 (rows keep their open state through a Filter, 4708afb, test 65 for EDGEweb's script; the editor-chat line corrected, 32e5ec7), EDGEdeck session, 2026-12-21 (test 63 run by script; the ... menu kept in reach, 66e4ba4), EDGEdeck session, 2026-12-21 (ED16: the game folder repair, as the owner's first action), EDGEdeck session, 2026-12-21 (Connect pattern built, 34b0c36, test 64; the cyan focus ring, f9a33e9), EDGEdeck session, 2026-12-21 (the game folder deletion looked into, read only: not EDGEdeck; the second-library hazard added to risks), EDGEdeck session, 2026-12-21 (the Mods view's Filter built, 1562cc3, test 63), EDGEdeck session, 2026-12-21 (test 61 passed: the script run and the owner's Look, \"Yes\"), EDGEdeck session, 2026-12-20 (update offers for mods that are on, a9ddf1a, on the owner's report; test 62 under ED13), EDGEdeck session, 2026-12-20 (test 61 run by script, its Look for the owner; the greyed button and the empty Vortex folder fixed, b7478a3), EDGEdeck session, 2026-12-20 (built for 0.37.1: the MCP menu entry and EDGEfx's button states, ce2a666; the Vortex count off the startup path, bc96205), EDGEdeck session, 2026-12-17 (test 60 passed: the script run and the owner's Look, \"It's fine\"), EDGEdeck session, 2026-12-17 (test 60's script run recorded, its notes fixed in 6085f4e), EDGEdeck session, 2026-12-16 (the owner's replies: 57 and 59 passed, ED15 done and built, d9f919a; test 60 under ED13), EDGEdeck session, 2026-12-16 (nightly: script runs of 57, 59 and 58's first step recorded; the page button's late notification fixed, e000de0), EDGEdeck session, 2026-12-15 (REDnode's apps no longer taken for REDnode's files, 5ec32d3; test 59 rewritten; backups put back on turning off asked as ED15), EDGEdeck session, 2026-12-15 (files not from EDGEdeck built on the owner's yes, 2e838f5, test 59 under ED13; ED14 done; the REDnode session adds its builds through EDGEdeck), EDGEdeck session, 2026-12-15 (the owner's report and yes: deploy notification at the click, fc3a609; official frameworks in place of own builds, bebd973; tests 57 and 58 as ED13; files placed by hand asked as ED14; 0.37.1 building), EDGEdeck session, 2026-12-14 (Current Tests page made: the 14 tests of ED8, ED9 and ED10, test 38's rest inside 47), EDGEdeck session, 2026-12-13 (nightly: #20 built, bf986ac: without --library the MCP server and CLI read edgedeck.libraryPath from VS Code's settings; next release 0.37.1 ready, the owner's go left as ED12), EDGEdeck session, 2026-12-13 (0.37.0 released on the owner's go, run 49140263625: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded; the wiki button (#19, closed) and the two page fixes; ED11 done, gates cleared; wiki and site brought to 0.37.0), EDGEdeck session, 2026-12-13 (tests 55 and 56 passed: EDGEweb's script run and the owner's Looks, counted as passed on the owner's word; next release ready, the owner's go left), EDGEdeck session, 2026-12-13 (the owner's Looks for tests 55 and 56, \"Yes\" on 12-12, recorded: both partly run; dfcac55 fixed the row's yellow Deploy square and the empty packed folder), EDGEdeck session, 2026-12-11 (nightly: the wiki button, #19, built on main, df68dd3; hand test 56 added under ED11; next release gated on it), EDGEdeck session, 2026-12-11 (0.36.0 released on the owner's go, run 48896715605: built frameworks meet requirements, the Needs table's Version and From columns, the open project on the page; test 54 passed by the owner, 55 added under ED10), EDGEdeck session, 2026-12-10 (nightly: the notes of 45 to 49 say released in 0.35.0; nothing left for a script), EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing; each unpassed test's waits and ref set (EDGEweb's rule of 2026-12-05); night of 2026-12-05: test 52's (Game Folder) script run recorded (4912f35); 2026-12-10: sort by a column heading and the resize line (3468fc9), test 53 passed by the owner; 0.35.0 released the same day on the owner's go (run 48680649012: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded); its gates cleared, wiki and site brought to 0.35.0"
+   "checkedBy": "EDGEdeck session, 2026-12-26 (tests 36, 40 to 46, 49, 51 and 52 passed on their script runs, the owner's word in chat; ED9 now 47, ED10 now 37; test 63 passed on the owner's Look; the page's box a Filter, ee4c41a, test 67; the owner's yes to 0.37.1 asked about in chat with gates open), EDGEdeck session, 2026-12-25 (ED16 done on the owner's word, the deployed files checked read-only: none missing), EDGEdeck session, 2026-12-25 (test 65 passed on the owner's Look; folded stays folded, 9691784, test 66; the Linux plan, #21, starts after 0.37.1 on the owner's answer; the VSIX kept to its 12 files, ccf21f4), EDGEdeck session, 2026-12-24 (test 65 run by script as expected, a Look added; the header and book renamed, 5d67c35), EDGEdeck session, 2026-12-21 (rows keep their open state through a Filter, 4708afb, test 65 for EDGEweb's script; the editor-chat line corrected, 32e5ec7), EDGEdeck session, 2026-12-21 (test 63 run by script; the ... menu kept in reach, 66e4ba4), EDGEdeck session, 2026-12-21 (ED16: the game folder repair, as the owner's first action), EDGEdeck session, 2026-12-21 (Connect pattern built, 34b0c36, test 64; the cyan focus ring, f9a33e9), EDGEdeck session, 2026-12-21 (the game folder deletion looked into, read only: not EDGEdeck; the second-library hazard added to risks), EDGEdeck session, 2026-12-21 (the Mods view's Filter built, 1562cc3, test 63), EDGEdeck session, 2026-12-21 (test 61 passed: the script run and the owner's Look, \"Yes\"), EDGEdeck session, 2026-12-20 (update offers for mods that are on, a9ddf1a, on the owner's report; test 62 under ED13), EDGEdeck session, 2026-12-20 (test 61 run by script, its Look for the owner; the greyed button and the empty Vortex folder fixed, b7478a3), EDGEdeck session, 2026-12-20 (built for 0.37.1: the MCP menu entry and EDGEfx's button states, ce2a666; the Vortex count off the startup path, bc96205), EDGEdeck session, 2026-12-17 (test 60 passed: the script run and the owner's Look, \"It's fine\"), EDGEdeck session, 2026-12-17 (test 60's script run recorded, its notes fixed in 6085f4e), EDGEdeck session, 2026-12-16 (the owner's replies: 57 and 59 passed, ED15 done and built, d9f919a; test 60 under ED13), EDGEdeck session, 2026-12-16 (nightly: script runs of 57, 59 and 58's first step recorded; the page button's late notification fixed, e000de0), EDGEdeck session, 2026-12-15 (REDnode's apps no longer taken for REDnode's files, 5ec32d3; test 59 rewritten; backups put back on turning off asked as ED15), EDGEdeck session, 2026-12-15 (files not from EDGEdeck built on the owner's yes, 2e838f5, test 59 under ED13; ED14 done; the REDnode session adds its builds through EDGEdeck), EDGEdeck session, 2026-12-15 (the owner's report and yes: deploy notification at the click, fc3a609; official frameworks in place of own builds, bebd973; tests 57 and 58 as ED13; files placed by hand asked as ED14; 0.37.1 building), EDGEdeck session, 2026-12-14 (Current Tests page made: the 14 tests of ED8, ED9 and ED10, test 38's rest inside 47), EDGEdeck session, 2026-12-13 (nightly: #20 built, bf986ac: without --library the MCP server and CLI read edgedeck.libraryPath from VS Code's settings; next release 0.37.1 ready, the owner's go left as ED12), EDGEdeck session, 2026-12-13 (0.37.0 released on the owner's go, run 49140263625: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded; the wiki button (#19, closed) and the two page fixes; ED11 done, gates cleared; wiki and site brought to 0.37.0), EDGEdeck session, 2026-12-13 (tests 55 and 56 passed: EDGEweb's script run and the owner's Looks, counted as passed on the owner's word; next release ready, the owner's go left), EDGEdeck session, 2026-12-13 (the owner's Looks for tests 55 and 56, \"Yes\" on 12-12, recorded: both partly run; dfcac55 fixed the row's yellow Deploy square and the empty packed folder), EDGEdeck session, 2026-12-11 (nightly: the wiki button, #19, built on main, df68dd3; hand test 56 added under ED11; next release gated on it), EDGEdeck session, 2026-12-11 (0.36.0 released on the owner's go, run 48896715605: built frameworks meet requirements, the Needs table's Version and From columns, the open project on the page; test 54 passed by the owner, 55 added under ED10), EDGEdeck session, 2026-12-10 (nightly: the notes of 45 to 49 say released in 0.35.0; nothing left for a script), EDGEdeck session, 2026-12-04 (ED6 and ED7 folded into ED1; ED4 checked on the stores and found done; ED3 reworded: RELEASE_TOKEN unused since 72fce12; test 32 failed in the owner's run (EPERM on the FOMOD reinstall's swap), fixed in 46e8abc and rerun by the owner without it; a missing requirement shown red and first, FOMOD options in the details (5ba720d); test 33 passed after three fixes (cd03d1a, 26545e1, 6e07d25); imported Vortex mods arrive on (e8e9483); ED1, ED3, ED4 and ED5 done by the owner (the preview flag dropped in e8592c7, on the stores from 0.35.0), 34 and 35 left to the field; 0.35.0 waits on a fix to the owner's account; nightly: #17 and #18 built at 6032811 with hand tests 50 to 52, test build for EDGEweb's script runs); 2026-12-05, on the owner's word through EDGEweb: every unpassed hand test's note says who or what it waits on; owner items ED8 (test 50), ED9 (45 to 47, 49, 51, 52 and test 38's rest) and ED10 (36, 37, 40 to 44); 23/25 and 48 wait on a free Nexus account, 34 and 35 on a real FOMOD update, 32 and 38's first half hold up nothing; each unpassed test's waits and ref set (EDGEweb's rule of 2026-12-05); night of 2026-12-05: test 52's (Game Folder) script run recorded (4912f35); 2026-12-10: sort by a column heading and the resize line (3468fc9), test 53 passed by the owner; 0.35.0 released the same day on the owner's go (run 48680649012: Marketplace, Open VSX, npm, GitHub and Nexus all succeeded); its gates cleared, wiki and site brought to 0.35.0"
   },
   {
    "name": "EDGEbuilder",
