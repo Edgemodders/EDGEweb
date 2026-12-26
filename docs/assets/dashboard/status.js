@@ -8319,7 +8319,7 @@ window.EDGE_STATUS = {
    "ownerSeq": 19,
    "currentTests": "https://claude.ai/artifact/Eh6L3xUiZmSctv3PLjYqq2#edgefab",
    "group": "Specialist toolkits",
-   "role": "Asset maker for props and clothing: turns a GLB or a text prompt into game-ready props (clothing next, proposed), added to a REDcode project or the EDGE Library",
+   "role": "Asset maker for things (persons are EDGEnpc's): turns a GLB or a text prompt into game-ready props, with looks for props and vehicles; buildings and clothing later. Added to a REDcode project or the EDGE Library",
    "stage": "released",
    "version": "0.2.1",
    "lastTag": "v0.2.1",
@@ -8359,14 +8359,9 @@ window.EDGE_STATUS = {
       "status": "built, tests pending"
      },
      {
-      "id": "CD",
-      "title": "The Character Designer: design an NPC's look and clothes on a doll, then make it an NPC (asked by the owner 2026-12-21; design docs/character-designer.md; in FW's place: FW's doll and slots (FWa, FWb) became CDa to CDc, FN's output for a designed character CDd; FWc and FWd stay, after CDd; CDd in 1.0). Built by the Character Designer session on the branch character, merged into main as each stage passes. CDa The doll built 2026-12-21: New Character on the Desk, the Character tab (Female/Male, Show Doll: the game's base body in REDcode's animation view playing UI_full_shot, the inventory's idle; See in Game: the Shadow Box), fab_character_new/_list/_set/_box; part A passed, part B for a script. CDb Body and Face, first part, built the same day: the game's own character creator in the tab (38 controls for a woman, 40 for a man, in the game's words; presets, Random, Start Over), kept per gender in the game's preset form, fab_character_creator and fab_character_set's choose; the doll showing the choices waits on decision 4. CDc the Wardrobe, first part, built the same day: the game's clothes in nine base slots (1,903 items), each with the game's own inventory icon, search, worn by the character (one outfit for both bodies), a slot's check clip on the doll; fab_character_wardrobe and fab_character_set's wear; Equipment-EX's slots wait for an installed copy to read (the game folder's hold). CDd into the game as an NPC, first part, built the same day: Add to Project as an NPC writes an .app merged from the game's own looks the design names plus its clothes, an .ent from the game's plain citizen, its name and a TweakXL Character record; Add to Library as <name>.character.asset (asked of EDGEbuilder as #18); fab_character_add; spawning it waits for the hold. The owner's decisions 4 and 5, yes 2026-12-21: 4 A asked of REDcode as #60 (a character stage), REDcode's animation view the stopgap; 5 built: the face baked from V's per-face morph targets and rigs, so the NPC has the face designed",
+      "id": "MO",
+      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, is built and deployed, EF18; then Add Motion on the Desk)",
       "status": "in progress"
-     },
-     {
-      "id": "FW",
-      "title": "Wearables, what is left of it after CD took its place (2026-12-21): FWc accessories and gadgets with no bones placed on the doll, then FWd into the game for V; after CDd. FW's doll and slots (FWa, FWb) became the Character Designer's CDa to CDc (added by the owner 2026-12-07; F4a and F4b clothing work in the doll)",
-      "status": "planned"
      },
      {
       "id": "FS",
@@ -8384,18 +8379,13 @@ window.EDGE_STATUS = {
       "status": "planned"
      },
      {
+      "id": "FW",
+      "title": "Wearables: accessories and gadgets with no bones made from a model or from words, then into the game as items V equips (after F4b since 2026-12-25; the doll they are placed on is EDGEnpc's)",
+      "status": "planned"
+     },
+     {
       "id": "F2",
       "title": "Workspace and prompts",
-      "status": "planned"
-     },
-     {
-      "id": "FN",
-      "title": "NPC looks: an NPC assembled, its parts swapped, a new look that spawns (in 1.0)",
-      "status": "planned"
-     },
-     {
-      "id": "FB",
-      "title": "Bodies: a body for V or an NPC, with its own refitter for clothing (after 1.0)",
       "status": "planned"
      },
      {
@@ -8434,7 +8424,7 @@ window.EDGE_STATUS = {
     "version": "0.2.2",
     "needs": [
      "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words; then FM so far: Weather a Part and Remove Weathering (FMa, fab_weather), a look carried into a project and the Library through EDGEmat's layerPart, Put a Decal On (FMb, fab_decal), weathering recipes (FMc), the Project view, Open a Game Prop and Open in EDGEfab on a .mesh, weathered on its own layers and added to a project as a copy (FMd, fab_open), MCP tool annotations for Codex (EDGEfab #12); then FVa1 Open a Game Car and Switch Look (fab_vehicle), and FVa2's first step, Change Look and Delete a Look on a car (fab_vehicle_look). Every hand test since 0.2.1 must pass before a release (the gates)",
-     "Next work: FVa (vehicle appearances, started 2026-12-11: FVa2 Change a look, FVa3 Add a look to a project, FVa4 in the game), then FW wearables, FS buildings, clothing (F4a, F4b), F2, NPC looks (FN) and bodies (FB) (the order agreed with the owner 2026-11-26, 29, 2026-12-07 and 10; 1.0 is props, clothing, NPC looks and vehicle appearances); FM's game steps and FMe when the game's frameworks support 2.51; a rename that closes a prop's tabs in every window; a part's game material carried back to the Desk and the Library"
+     "Next work: Match Materials and what is painted on a part (GM6, GM8) through the owner's tests, then MO simple motion, FS buildings, clothing (F4a, F4b), FW wearables, F2 (the order agreed with the owner 2026-12-25, when the Character Designer, NPC looks and bodies went to EDGEnpc; 1.0 is props, clothing and vehicle looks: F1, F3, FM, FVa, F4a, F4b, F2)"
     ],
     "state": "gated",
     "gates": [
@@ -8969,16 +8959,6 @@ window.EDGE_STATUS = {
      "ref": "EDGEfab #13"
     },
     {
-     "who": "EDGEbuilder",
-     "what": "Not blocking the build: the Library's shared rules gain the kind `character` (draft 8), for the Character Designer's characters in the Library; they wait for it before release",
-     "ref": "EDGEbuilder #18"
-    },
-    {
-     "who": "REDcode",
-     "what": "Not blocking: a character stage in its 3D view (parts swapped while a clip plays, shape keys, camera presets), so the Character Designer's doll shows the design; REDcode's animation view is the stopgap",
-     "ref": "REDcode #60"
-    },
-    {
      "who": "REDcode",
      "what": "EDGEfab's section in the 3D view and materials changed in place, so Match Materials can be watched there (the owner is asking for it, 2026-12-22)",
      "ref": "REDcode #62"
@@ -9089,7 +9069,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-25 (GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
+   "checkedBy": "EDGEfab session, 2026-12-25 (the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEnpc",
