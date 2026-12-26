@@ -9947,11 +9947,12 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "M4 test (switching apps, pages, the sample app Night City Now)",
-     "waits": "other",
+     "waits": "owner",
+     "ref": "MB8",
      "steps": 11,
      "status": "not run",
      "ranBy": "owner",
-     "note": "In the game and on the owner's Android phone; about 15 minutes; 3 look steps. Waits on EDGEmobile 0.2.0, EDGEphone and the sample Night City Now getting into the game: the owner's choice of how (EDGEdeck's library, his answer of 2026-12-26), since tools/deploy.ps1 writes into the game folder, which his rule of the same day keeps from scripts. Built 2026-12-26 (0ac0899 to b67d692); 22 new checks in the apps mode passed (226 offline in all). docs/design.md, M4 test. Goes on the Current Tests page, with an owner item, once it can run"
+     "note": "(MB8) In the game and on the owner's Android phone; about 15 minutes; 3 look steps. First the owner adds the three test zips (release/EDGEmobile-0.2.0-draft.zip, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip, built 2026-12-26) to EDGEdeck's library and deploys them (his answer of 2026-12-26); tools/deploy.ps1 is retired (90e95b0), per his rule of the same day. Built 2026-12-26 (0ac0899 to b67d692); 22 new checks in the apps mode passed (226 offline in all). docs/design.md, M4 test. Goes on the Current Tests page once the zips are deployed"
     },
     {
      "name": "M5 test (installing the app on the phone)",
@@ -10074,6 +10075,11 @@ window.EDGE_STATUS = {
      "since": "2026-11-25"
     },
     {
+     "ref": "MB8",
+     "what": "Add EDGEmobile's three test zips to EDGEdeck's library and deploy them (E:\\Modding\\Cyberpunk 2077\\EDGEmobile\\release\\: EDGEmobile-0.2.0-draft.zip, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), or tell the EDGEmobile session to; then run the M4 test in the game and on your Android phone (docs/design.md, M4 test; 11 steps, 3 of them looks; about 15 minutes)",
+     "since": "2026-12-26"
+    },
+    {
      "ref": "MB7",
      "what": "Run the M5 test on your Android phone: installing EDGEmobile's app (docs/design.md, M5 test; 9 steps, 2 of them looks; about 10 minutes, with the game running and the tunnel started). On the Current Tests page",
      "since": "2026-12-23"
@@ -10096,7 +10102,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-26 (M4 built, EDGEmobile 0.2.0; its test waits on the owner's choice of how it gets into the game; scripts guarded per the folder rule, ffee375)"
+   "checkedBy": "EDGEmobile session, 2026-12-26 (M4 built, EDGEmobile 0.2.0; test zips for EDGEdeck's library built, MB8; deploy.ps1 retired and scripts guarded per the folder rule)"
   },
   {
    "name": "EDGEmods",
