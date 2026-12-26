@@ -9849,8 +9849,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "M4",
-      "title": "Mobile apps for modders (parts built in C1; sample app and guide not started)",
-      "status": "in progress"
+      "title": "Mobile apps for modders: the home bar, apps kept open, pages, the rest of the library, the sample app Night City Now and the guide (built 2026-12-26, EDGEmobile 0.2.0)",
+      "status": "built, tests pending"
      },
      {
       "id": "M5",
@@ -9912,7 +9912,7 @@ window.EDGE_STATUS = {
       "what": "M5: installing on the phone (the PWA), checked and finished on Android (built 2026-12-21; the M5 test on Android left)"
      },
      {
-      "what": "M4: a sample mobile app and a guide for modders, on EDGEmobile's docs site"
+      "what": "M4: a sample mobile app and a guide for modders, on EDGEmobile's docs site (built 2026-12-26; the M4 test in the game and on Android left)"
      },
      {
       "what": "V's phone clip: the owner's clip made in REDcode (REDcode #40 and #41, released in 0.10.19 on 2026-12-17), a REDnode call that plays it on V, and EDGEphone drawing its screen on the phone with REDnode's world.surface (REDnode #67, route C, enough for the first release by the owner's word of 2026-12-04)"
@@ -9945,6 +9945,14 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmobile session, 2026-12-18 (the platform first, Chooms! later on GitHub only: the owner's choice, 2026-12-18; Chooms!'s C3 test (MB6), C4 (MB2), C5 and the non-Corpo check (MB4) no longer gate it)"
    },
    "handTests": [
+    {
+     "name": "M4 test (switching apps, pages, the sample app Night City Now)",
+     "waits": "other",
+     "steps": 11,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "In the game and on the owner's Android phone; about 15 minutes; 3 look steps. Waits on EDGEmobile 0.2.0, EDGEphone and the sample Night City Now getting into the game: the owner's choice of how (EDGEdeck's library, his answer of 2026-12-26), since tools/deploy.ps1 writes into the game folder, which his rule of the same day keeps from scripts. Built 2026-12-26 (0ac0899 to b67d692); 22 new checks in the apps mode passed (226 offline in all). docs/design.md, M4 test. Goes on the Current Tests page, with an owner item, once it can run"
+    },
     {
      "name": "M5 test (installing the app on the phone)",
      "waits": "owner",
@@ -10088,7 +10096,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-23 (deployed again after the game folder's repair; M5 test (MB7) and C3 test (MB6) ready on the Current Tests page)"
+   "checkedBy": "EDGEmobile session, 2026-12-26 (M4 built, EDGEmobile 0.2.0; its test waits on the owner's choice of how it gets into the game; scripts guarded per the folder rule, ffee375)"
   },
   {
    "name": "EDGEmods",
