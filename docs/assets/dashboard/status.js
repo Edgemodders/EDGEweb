@@ -9030,7 +9030,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEnpc",
    "code": "NP",
-   "ownerSeq": 1,
+   "ownerSeq": 2,
    "group": "In development",
    "role": "A character designer in VS Code: design a person with the game's own character creator and wardrobe on a doll in the inventory idle, then add them to a mod as an NPC of their own, the face baked in. An MCP server gives assistants the same (npc_* tools). EDGEfab's Character Designer until 2026-12-25",
    "stage": "in development",
@@ -9176,6 +9176,15 @@ window.EDGE_STATUS = {
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the worktree .claude/worktrees/character with the launch configuration 'Run EDGEfab (Character Designer, scratch Desk)' only; no game, no key",
      "waits": "nothing",
      "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs --bridge, 44 checks: the item, the MCP tools through the server, and the game's side read through REDbridge: the doll's meshes, each .anims on the base rig holding UI_full_shot, the paperdoll graph's default Idle state playing it). Part B, 8 steps in testing.md 'CDa: The doll'; steps 2 and 3 end in Looks (the doll breathing in the idle). A scripted run on 2026-12-21 could not start: the installed VS Code was updating. Never run this branch on the real EDGEfab data folder: every start copies its MCP server there. Part C (3 steps in the game, the Shadow Box) waits for the game folder's repair, not listed until then. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge. Part B by EDGEweb's script 2026-12-24 on 2806d46 (EDGEkit scratch profile, REDcode 0.10.20, REDbridge 0.25.0, game closed): all 8 steps as expected; steps 2 and 3's Looks (the doll breathing in the inventory idle) are the owner's, EF19. Found: after a reload the tab forgot its doll and REDcode reopened it on the file's first clip. Its findings fixed in 786d888 (character-check 146 with --bridge). Moved from EDGEfab's dashboard entry 2026-12-25, with the Character Designer. The owner's Looks passed 2026-12-26 (NP1, on EDGEnpc's Current Tests page): part B passes."
+    },
+    {
+     "name": "Connect an Assistant (EDGEfx's pattern: a Connect row per assistant found with its state, plugin-aware, connected twice said)",
+     "steps": 3,
+     "status": "partly run",
+     "ranBy": "Part A offline by Claude (4 unit tests, a scratch home); part B the owner, in VS Code through F5",
+     "waits": "owner",
+     "ref": "NP2",
+     "note": "docs/testing.md, Connect an Assistant. Built 2026-12-26 at 5868509 from EDGEfx main 6c70e5e. Part B writes the owner's real Claude Code settings."
     }
    ],
    "ownerSpotTests": [],
@@ -9189,6 +9198,11 @@ window.EDGE_STATUS = {
      "what": "Four yes-or-no answers, from the Character Designer's scripted run of 2026-12-24 (EDGEfab's branch character, 2806d46): CDa steps 2 and 3 (does the grey woman, then the man, stand and breathe in the inventory's idle?), CDb step 1 (are the Body and Face controls named as the game's own character creator names them?), CDc step 2 (are the Wardrobe's pictures the game's own inventory pictures?). Asked again in the EDGEnpc session's chat 2026-12-25 (the answers didn't save on EDGEweb's results page). Was EDGEfab's EF19. On EDGEnpc's Current Tests page since 2026-12-26 (#NP1), with Pass, Fail and Notes",
      "since": "2026-12-24",
      "done": "2026-12-26"
+    },
+    {
+     "ref": "NP2",
+     "what": "Connect EDGEnpc to Claude Code (the Current Tests page, NP2, 3 steps in VS Code through F5): Connect an Assistant lists each assistant found with its state, Connect Claude Code connects it, a new Claude Code session lists your characters through npc_list. It writes your real Claude Code settings, so it's yours",
+     "since": "2026-12-26"
     }
    ],
    "risks": [
