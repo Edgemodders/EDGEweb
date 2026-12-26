@@ -9146,11 +9146,11 @@ window.EDGE_STATUS = {
     },
     {
      "name": "NP1 The four views, Search and Filter (Desk, Project, Library, Game Assets; Filter's funnel filled while on, a folded row stays folded, Search on the game's clothes)",
-     "steps": 10,
+     "steps": 11,
      "status": "not run",
      "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)' and a scratch REDcode project; no game",
      "waits": "script",
-     "note": "docs/testing.md, NP1. Built 2026-12-25 (dd66384): EDGEfab's viewQuery.ts with the owner's two rules of the same day."
+     "note": "docs/testing.md, NP1. Built 2026-12-25 (dd66384), the folded-row rule for every tool at 0ffd77d (step 11: a fold made while filtering stays when the words change or on Clear; a new filter opens what it finds inside)."
     }
    ],
    "ownerSpotTests": [],
