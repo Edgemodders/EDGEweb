@@ -10883,16 +10883,16 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": "owner",
      "ref": "MP13",
-     "note": "HongKong docs/testing.md, The built mod in the game, run again: the owner's yes of 2026-12-26 to running the mod on the released frameworks before publishing (\"put its steps on the Current Tests page\"). The released 0.0.1 zip on game 2.51 with RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0 and REDnode 0.97.0 or later; until now it ran only on the owner's earlier 2.51 builds. On the Current Tests page under Hong Kong (#MP13). Needs the game folder repaired after it was emptied on 2026-12-20, and a deploy through EDGEdeck, both the owner's",
+     "note": "HongKong docs/testing.md, The built mod in the game, run again: the owner's yes of 2026-12-26 to running the mod on the released frameworks before publishing (\"put its steps on the Current Tests page\"). The released 0.0.1 zip on game 2.51 with RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0 and REDnode 0.97.0 or later; until now it ran only on the owner's earlier 2.51 builds. On the Current Tests page under Hong Kong (#MP13). Needs the mod and the official frameworks deployed through EDGEdeck, best after the owner's switch to the official frameworks (EDGEdeck's test 58, ED13). The game folder is whole again since 2026-12-25 (ED16, EDGEdeck d9c1f08)",
      "waits": "owner"
     },
     {
      "name": "Add to Project leaves a folder it did not make alone (0.2.1, on main)",
-     "steps": 2,
+     "steps": 4,
      "status": "not run",
      "ranBy": "script",
-     "note": "docs/testing.md. Built 2026-12-26 at a2f5493 for the owner's rule of that day (a script never clears a folder it did not make): the bake clears a map's two folders only when they hold nothing but files named after the map (src/bake/folders.ts; test/folders.test.ts, 68 unit tests); the starter removes only an empty folder; the Nexus zip stages in a temp folder of its own. Needs REDbridge and a whole game folder, so it waits on the folder's repair",
-     "waits": "other"
+     "note": "docs/testing.md. Built 2026-12-26 at a2f5493 for the owner's rule of that day (a script never clears a folder it did not make): the bake clears a map's two folders only when they hold nothing but files named after the map (src/bake/folders.ts; test/folders.test.ts, 68 unit tests); the starter removes only an empty folder; the Nexus zip stages in a temp folder of its own. Runs by script with the command-line bake (dist-test/bake-cli.cjs, the same bake as Add to Project): the game folder only read through REDbridge, a scratch project as the target, 4 steps in docs/testing.md",
+     "waits": "script"
     },
     {
      "name": "The wiki book in the side bar's header (0.2.1, on main)",
@@ -11084,7 +11084,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP13",
-     "what": "Run the Hong Kong mod's 14-step game test on the frameworks' releases (RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0, REDnode 0.97.0 or later) with the released 0.0.1 zip, before publishing the Nexus pages (MP11); the owner's yes of 2026-12-26 (Current Tests page, #MP13; HongKong docs/testing.md). First the game folder repaired after it was emptied on 2026-12-20, then the mod and frameworks deployed through EDGEdeck",
+     "what": "Run the Hong Kong mod's 14-step game test on the frameworks' releases (RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0, REDnode 0.97.0 or later) with the released 0.0.1 zip, before publishing the Nexus pages (MP11); the owner's yes of 2026-12-26 (Current Tests page, #MP13; HongKong docs/testing.md). Before it: the mod and the official frameworks deployed through EDGEdeck, best after the switch from the owner's own framework builds (EDGEdeck's test 58, ED13)",
      "since": "2026-12-26"
     }
    ],
