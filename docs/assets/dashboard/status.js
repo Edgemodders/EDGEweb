@@ -11102,7 +11102,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "Tool build and maintenance ownership"
    ],
-   "checkedBy": "EDGEspace session (Claude), 2026-12-26 (the bake plan agreed and its first step built; the rest of the entry read against the repo on 2026-12-25)",
+   "checkedBy": "EDGEspace session (Claude), 2026-12-26 (the bake plan agreed and its first two steps built; the rest of the entry read against the repo on 2026-12-25)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -11129,7 +11129,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1, the points as the game's files, is built and reads back point for point; next the floor, sky and sun, then the piece of world and Bake Level, then the app pack",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points) and B1.2 (the floor, sky, sun and darkness) are built and read back from real game files; next the piece of world and Bake Level, then the app pack",
       "status": "in progress"
      }
     ]
