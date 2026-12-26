@@ -8595,6 +8595,15 @@ window.EDGE_STATUS = {
      "note": "The owner's ask, 2026-12-23 (plan.md, Simple motion): the easy half of F7a moved forward; also for EDGEspace's levels. Built the same day (7a54d43): offline check passed (motion-check.mjs, 9 checks). EDGEdeck's edgefab-simple-motion-test, deployed 2026-12-23"
     },
     {
+     "name": "GM8 What's painted on a part (Match Materials tells rust, grime and drawings from the surface under them: wear put back as the game's layers, drawings as a decal; Painted On to correct it), in VS Code; step 5 in the Shadow Box",
+     "steps": 5,
+     "status": "not run",
+     "ranBy": "the owner, in VS Code and the game",
+     "waits": "owner",
+     "ref": "EF20",
+     "note": "The owner's ask, 2026-12-25 (plan.md, GM8). Built the same day (8516738) on EDGEmat #32 (its main 3136f52). Part A offline by Claude passed (painted-check.mjs, 20 checks), and looked at on scratch copies of two real Tripo models: the vending machine with rust and lettering painted in, and a building with signs"
+    },
+    {
      "name": "GM6 Match Materials (one press: each part of a made prop matched to the game's own materials, one after another, with progress, cancel and undo; Replace All and Lock), watched in REDcode's 3D view; step 10 in the Shadow Box, steps 11 to 13 Edit (GM7)",
      "steps": 13,
      "status": "partly run",
@@ -9035,6 +9044,11 @@ window.EDGE_STATUS = {
      "since": "2026-12-22"
     },
     {
+     "ref": "EF20",
+     "what": "What's painted on a part, in VS Code (testing.md, \"GM8: What's painted on a part\", part B, 5 steps, on the Current Tests page): match the Kowloon building's walls, see the rust and grime come back as the game's own and the signs stay, call one thing something else; step 5 in the Shadow Box",
+     "since": "2026-12-25"
+    },
+    {
      "ref": "EF18",
      "what": "Simple motion in the game (testing.md, \"MOa: Simple motion\", 7 steps, on the Current Tests page): with EDGEdeck's edgefab-simple-motion-test in the game (deployed), look at a windmill, a turning cube, floating gems, a sliding block and a swinging sign, Claude spawning them",
      "since": "2026-12-23"
@@ -9049,7 +9063,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-25 (GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
+   "checkedBy": "EDGEfab session, 2026-12-25 (GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEnpc",
