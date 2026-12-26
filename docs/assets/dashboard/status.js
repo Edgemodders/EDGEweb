@@ -11121,12 +11121,12 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-25",
+   "lastCommit": "2026-12-26",
    "commitsSinceTag": 0,
    "sessions": [
     "Tool build and maintenance ownership"
    ],
-   "checkedBy": "EDGEspace session (Claude), 2026-12-25 (the whole entry read against the repo: the editor has run inside VS Code by script, the trip spike mostly ran on 2026-12-14, the bake plan drafted, the game's own sunlight built in the spike)",
+   "checkedBy": "EDGEspace session (Claude), 2026-12-26 (the bake plan agreed and its first step built; the rest of the entry read against the repo on 2026-12-25)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -11153,8 +11153,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a drafted plan in docs/design.md, waiting for the owner's word",
-      "status": "planned"
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1, the points as the game's files, is built and reads back point for point; next the floor, sky and sun, then the piece of world and Bake Level, then the app pack",
+      "status": "in progress"
      }
     ]
    },
@@ -11249,7 +11249,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's word on the bake plan (docs/design.md, \"The bake: the first piece\")",
     "The owner's hand tests of the editor, E1 and E2 (ES4)",
     "The owner's runs in the game: the sunlight and the lights (ES9), what is left of the second jack-in spike (ES5) and of the trip (ES7)"
    ],
@@ -11305,7 +11304,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES10",
      "what": "Decide on the bake plan: EDGEspace docs/design.md, \"The bake: the first piece\" (three questions, each with a recommendation; the first is whether each level gets a spot of its own in the world)",
-     "since": "2026-12-25"
+     "since": "2026-12-25",
+     "done": "2026-12-26"
     }
    ],
    "risks": [
@@ -11316,7 +11316,11 @@ window.EDGE_STATUS = {
     },
     "The point cloud has no collision: walkable ground is unseen box colliders, so sloped or curved floors are approximations",
     "The glitch post effects (pixel sorting, datamoshing), V's cyberspace body and the reveal animations are not researched",
-    "Two baked levels at one spot in the world would both load: each level needs a spot of its own (in the bake plan, for the owner)"
+    {
+     "what": "Two baked levels at one spot in the world would both load: each level needs a spot of its own (in the bake plan, for the owner)",
+     "done": "2026-12-26"
+    },
+    "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ]
   },
   {
