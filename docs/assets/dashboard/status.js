@@ -9066,6 +9066,21 @@ window.EDGE_STATUS = {
       "status": "built, tests pending"
      },
      {
+      "id": "N0",
+      "title": "Live check: the game's character customization calls (the mirror's) and the camera, read with REDnode",
+      "status": "planned"
+     },
+     {
+      "id": "ND",
+      "title": "The design in the game: live on V (V's look put back) and the built NPC in the Shadow Box; the camera to the feature",
+      "status": "planned"
+     },
+     {
+      "id": "NE",
+      "title": "The EDGEnpc app in the game (REDnode app pack): the go-between, and a designer on V's puppet and inventory",
+      "status": "planned"
+     },
+     {
       "id": "NA",
       "title": "NPC looks (from EDGEfab's FN): other body types, the game's NPC heads",
       "status": "planned"
@@ -9159,7 +9174,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "EDGEweb's script for part B on EDGEnpc's build",
-    "The owner's word for the next stage (NA, NB or NC), after part B and NP1 pass"
+    "The owner's game running with REDnode, for N0 (the live check), when back at the PC"
    ],
    "ownerActions": [
     {
