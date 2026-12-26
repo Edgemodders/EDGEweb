@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmods"] = {
- "checkedBy": "EDGEmods session, 2026-12-09",
+ "checkedBy": "EDGEmods session, 2026-12-26",
  "phases": {
   "R1": {
    "summary": "The `edgemods.json` format: the small file in every mod's repository that says what the mod is, its files and what it needs. A validator explains any problem in plain words.",
@@ -1075,6 +1075,62 @@ window.EDGE_PHASES["EDGEmods"] = {
      ],
      "report": "What the assistant said at each step, and whether VS Code asked.",
      "source": "EDGEmods docs/testing.md, test 4"
+    }
+   ]
+  },
+  "VP": {
+   "summary": "Publishing from VS Code: a modder publishes the mod in their open folder from VS Code, through the same steps as the website's Add a mod. A folder not on GitHub yet goes there with VS Code's own Publish to GitHub; then a Publish tab takes the details, card, files, requirements and page, and nothing is published until the modder presses Publish and says yes.",
+   "built": "Asked by the owner on 2026-12-26, who also chose VS Code's own Publish to GitHub for a folder not on GitHub yet; built that day on main in slices VP1 (the server's JSON steps), VP2 (the command and the Publish tab) and VP3 (`mods_publish` for assistants). Tested against stand-ins for GitHub and Auth0, and by script: the extension's client against the server's real code, and the Publish tab in headless Chrome.",
+   "left": [
+    "The owner makes the EDGEmods GitHub App (MD13), as for Add a mod on the website",
+    "Then hand test 11 in VS Code with a small test mod folder (MD13)",
+    "Later: REDcode's Publish button calls this command (a request to REDcode once the owner agrees its shape)"
+   ],
+   "refs": [
+    "MD13"
+   ],
+   "links": [
+    {
+     "label": "The design",
+     "url": "https://edgemodders.github.io/EDGEmods/design.html#publishing-from-vs-code-decided-the-owner-2026-12-26"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEmods/testing.html#11-publish-a-mod-from-vs-code"
+    }
+   ],
+   "updated": "2026-12-26",
+   "tests": [
+    {
+     "name": "Publish a mod from VS Code: a folder not on GitHub goes there with VS Code's Publish to GitHub, then the Publish tab and Publish (VP1 to VP3)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "on this PC, in VS Code",
+     "ref": "MD13",
+     "time": "about 20 minutes, after the App's setup",
+     "cost": "nothing",
+     "what": "A mod's folder in VS Code becomes a mod on EDGEmods through the website's Add a mod steps.",
+     "needs": [
+      "The EDGEmods GitHub App made and its lines in `.env`, as for test 7 (MD13)",
+      "The site on this PC and the extension's build from main, with `\"edgemods.site\": \"http://localhost:8800\"`, signed in to EDGEmods in VS Code with the same account as on the website",
+      "A small test mod's folder that is not on GitHub yet, with a `.zip` laid out like the game folder, and a 2:1 picture. Publish to GitHub makes a new public repository under your account"
+     ],
+     "before": "Open the test mod's folder in VS Code.",
+     "steps": [
+      { "n": "1", "do": "**EDGEmods: Publish this folder as a mod** (Command Palette, or the folder's right-click menu)", "expect": "If the folder has `source/raw`, an offer to leave it out (say **Leave it out**); then \"… is not on GitHub yet\" with **Publish to GitHub**" },
+      { "n": "2", "do": "**Publish to GitHub**: VS Code's own steps. Pick a **public** repository and the files", "expect": "The repository on GitHub. A GitHub sign-in it asks for is VS Code's, not EDGEmods'" },
+      { "n": "3", "do": "Run the command again if it did not go on by itself", "expect": "\"Connect your GitHub account to EDGEmods first\" if needed (**Open Add a mod**, connect, **I have connected it**); then \"Give the EDGEmods App access to …\" (**Open GitHub**, add the repository, **I have given it access**)" },
+      { "n": "4", "do": "Look at the **Publish** tab", "expect": "The name, id and summary filled in, the zip under **In this folder**, and **6 · Publish** asking for a card, files and the page" },
+      { "n": "5", "do": "Section 1: check the fields, **Save**. Section 2: **Pick a picture…**, the 2:1 picture", "expect": "\"Card picture: 1280 × 640\" (another size: the site says why)" },
+      { "n": "6", "do": "Section 3: **Add** on the folder's zip", "expect": "Listed as Required, Main file; a draft release with it on GitHub" },
+      { "n": "7", "do": "Section 5: **Write the page**, write a few lines, **Add a picture…** in the tab, then save the page (Ctrl+S)", "expect": "A markdown file beside the tab, a picture line added; the tab says the word count and **6 · Publish** says Ready" },
+      { "n": "8", "do": "**Publish**, then **Publish** in VS Code's question", "expect": "\"Published … on EDGEmods\"; the site's page marked **New: checking files** with your text and picture; on GitHub a commit \"Publish … on EDGEmods\" and the release `v<version>`" },
+      { "n": "9", "do": "**Get the new commit**", "expect": "The folder has `edgemods.json`, `edgemods/page.md` and the pictures under `images/`, with no conflict" },
+      { "n": "10", "do": "**EDGEmods: Publish this folder as a mod** again", "expect": "\"… is on EDGEmods already, as <id>\", with **Open its page**" },
+      { "n": "11", "do": "In Claude Code with the EDGEmods MCP server, ask it to publish another folder open in VS Code; then press Escape in VS Code", "expect": "`mods_publish` says it was sent, VS Code starts step 1 for that folder, and nothing is published" }
+     ],
+     "report": "The step that went otherwise, the EDGEmods output channel's last lines, and a screenshot in the HUD theme.",
+     "source": "EDGEmods docs/testing.md, test 11"
     }
    ]
   }
