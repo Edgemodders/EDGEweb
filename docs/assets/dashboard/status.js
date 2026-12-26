@@ -8592,6 +8592,14 @@ window.EDGE_STATUS = {
      "note": "2026-12-25: the owner passed steps 1 to 9; 10 (in the game) and 11 to 13 (Edit) are left. A row lost its small picture after an edit saved in EDGEmat (the owner's finding), fixed the same evening. Earlier that day, on the vending machine: the matched top came out warmer and bumpier than the original. Causes measured, asked as EDGEmat #31; a trial on a scratch copy comes out right. Built by EDGEmat the same day (c54493d) and right on a scratch copy: the owner matched again and the top looked great to them (step 3). Step 10, in the game, still to run. The owner's demo, asked and started 2026-12-22 (plan.md, GM6). Part A offline by Claude passed the same day (match-check.mjs, 17 checks; a copy of the owner's vending machine: the first part at 21 s, all at 37 s, where a first look took 648 s). Built with EDGEmat's core from its checkout until edgemat-core 0.6 is on npm. GM6b, the parts changing in REDcode's 3D view with a section, a bar and buttons, built the same day (3474348) on REDcode main 1a7af75 (#62, not released): its offline check passed (11), and Claude drove it in a VS Code test window, as expected. Replace All and Lock per part, the owner's ask, built 2026-12-23 (42b6ff6): offline checks passed (26 and 13), driven in the test window as expected. GM7, Edit: a matched part's material opened in EDGEmat, the owner's ask, built 2026-12-24 (ec84eeb): offline check passed (28), driven in the test window as expected"
     },
     {
+     "name": "Connect an Assistant (MCP)...: a row for each assistant found (Claude Code, Codex) with its state, EDGEfx's pattern",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code on a scratch home folder; no game, no key",
+     "waits": "script",
+     "note": "Built 2026-12-26. Part A offline by Claude passed (connect-check.mjs, 4 tests), the list seen in a test window. Part B, 4 steps (testing.md, \"Connect an Assistant\"), for EDGEweb's script"
+    },
+    {
      "name": "Wiki buttons (EDGEfab #13): the book button on the Desk, Project and Library views and the Pictures tab, EDGEfab: Open the Wiki",
      "steps": 4,
      "status": "partly run",
@@ -9025,7 +9033,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-26 (EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
+   "checkedBy": "EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEnpc",
