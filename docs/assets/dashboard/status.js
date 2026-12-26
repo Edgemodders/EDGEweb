@@ -8562,13 +8562,13 @@ window.EDGE_STATUS = {
      "note": "The owner's ask, 2026-12-23 (plan.md, Simple motion): the easy half of F7a moved forward; also for EDGEspace's levels. Built the same day (7a54d43): offline check passed (motion-check.mjs, 9 checks). EDGEdeck's edgefab-simple-motion-test, deployed 2026-12-23"
     },
     {
-     "name": "GM8 What's painted on a part (Match Materials tells rust, grime and drawings from the surface under them: wear put back as the game's layers, drawings as a decal; Painted On to correct it), in VS Code; step 5 in the Shadow Box",
-     "steps": 5,
-     "status": "not run",
+     "name": "GM8 What's painted on a part (Match Materials tells rust, grime and drawings from the surface under them: wear put back as the game's layers, drawings as a decal; Painted On to correct it; a drawing swapped for one of the game's own decals), in VS Code; steps 5 and 8 in the Shadow Box",
+     "steps": 8,
+     "status": "partly run",
      "ranBy": "the owner, in VS Code and the game",
      "waits": "owner",
      "ref": "EF20",
-     "note": "The owner's ask, 2026-12-25 (plan.md, GM8). Built the same day (8516738) on EDGEmat #32 (its main 3136f52). Part A offline by Claude passed (painted-check.mjs, 20 checks), and looked at on scratch copies of two real Tripo models: the vending machine with rust and lettering painted in, and a building with signs"
+     "note": "2026-12-25, the owner's run under way: step 1 passes; step 2 noted (the concrete looks flat and blurry in the 3D view): the preview's picture is too coarse for a wall, asked as EDGEmat #34. Swapping a drawing for a game decal (steps 6 to 8) built the same evening: offline check passed (swap-decal-check.mjs, 24 checks), driven by Claude in a test window as expected. The owner's ask, 2026-12-25 (plan.md, GM8). Built the same day (8516738) on EDGEmat #32 (its main 3136f52). Part A offline by Claude passed (painted-check.mjs, 20 checks), and looked at on scratch copies of two real Tripo models: the vending machine with rust and lettering painted in, and a building with signs"
     },
     {
      "name": "GM6 Match Materials (one press: each part of a made prop matched to the game's own materials, one after another, with progress, cancel and undo; Replace All and Lock), watched in REDcode's 3D view; step 10 in the Shadow Box, steps 11 to 13 Edit (GM7)",
@@ -8577,7 +8577,7 @@ window.EDGE_STATUS = {
      "ranBy": "the owner, in VS Code",
      "waits": "owner",
      "ref": "EF17",
-     "note": "2026-12-25, the owner's run under way on the vending machine: the matched top came out warmer and bumpier than the original. Causes measured, asked as EDGEmat #31; a trial on a scratch copy comes out right. Built by EDGEmat the same day (c54493d) and right on a scratch copy: the owner matched again and the top looked great to them (step 3). Step 10, in the game, still to run. The owner's demo, asked and started 2026-12-22 (plan.md, GM6). Part A offline by Claude passed the same day (match-check.mjs, 17 checks; a copy of the owner's vending machine: the first part at 21 s, all at 37 s, where a first look took 648 s). Built with EDGEmat's core from its checkout until edgemat-core 0.6 is on npm. GM6b, the parts changing in REDcode's 3D view with a section, a bar and buttons, built the same day (3474348) on REDcode main 1a7af75 (#62, not released): its offline check passed (11), and Claude drove it in a VS Code test window, as expected. Replace All and Lock per part, the owner's ask, built 2026-12-23 (42b6ff6): offline checks passed (26 and 13), driven in the test window as expected. GM7, Edit: a matched part's material opened in EDGEmat, the owner's ask, built 2026-12-24 (ec84eeb): offline check passed (28), driven in the test window as expected"
+     "note": "2026-12-25: the owner passed steps 1 to 9; 10 (in the game) and 11 to 13 (Edit) are left. A row lost its small picture after an edit saved in EDGEmat (the owner's finding), fixed the same evening. Earlier that day, on the vending machine: the matched top came out warmer and bumpier than the original. Causes measured, asked as EDGEmat #31; a trial on a scratch copy comes out right. Built by EDGEmat the same day (c54493d) and right on a scratch copy: the owner matched again and the top looked great to them (step 3). Step 10, in the game, still to run. The owner's demo, asked and started 2026-12-22 (plan.md, GM6). Part A offline by Claude passed the same day (match-check.mjs, 17 checks; a copy of the owner's vending machine: the first part at 21 s, all at 37 s, where a first look took 648 s). Built with EDGEmat's core from its checkout until edgemat-core 0.6 is on npm. GM6b, the parts changing in REDcode's 3D view with a section, a bar and buttons, built the same day (3474348) on REDcode main 1a7af75 (#62, not released): its offline check passed (11), and Claude drove it in a VS Code test window, as expected. Replace All and Lock per part, the owner's ask, built 2026-12-23 (42b6ff6): offline checks passed (26 and 13), driven in the test window as expected. GM7, Edit: a matched part's material opened in EDGEmat, the owner's ask, built 2026-12-24 (ec84eeb): offline check passed (28), driven in the test window as expected"
     },
     {
      "name": "Wiki buttons (EDGEfab #13): the book button on the Desk, Project and Library views and the Pictures tab, EDGEfab: Open the Wiki",
@@ -8997,12 +8997,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF17",
-     "what": "Match Materials in VS Code (testing.md, \"GM6: Match Materials\", part B, 13 steps, on the Current Tests page): one press in the 3D view on the vending machine, watch the parts change, before and after, undo, lock, replace all, stop; step 10 side by side in the Shadow Box; steps 11 to 13 Edit a part in EDGEmat",
+     "what": "Match Materials in VS Code (testing.md, \"GM6: Match Materials\", part B, 13 steps, on the Current Tests page): one press in the 3D view on the vending machine, watch the parts change, before and after, undo, lock, replace all, stop; step 10 side by side in the Shadow Box; steps 11 to 13 Edit a part in EDGEmat. Steps 1 to 9 passed 2026-12-25",
      "since": "2026-12-22"
     },
     {
      "ref": "EF20",
-     "what": "What's painted on a part, in VS Code (testing.md, \"GM8: What's painted on a part\", part B, 5 steps, on the Current Tests page): match the Kowloon building's walls, see the rust and grime come back as the game's own and the signs stay, call one thing something else; step 5 in the Shadow Box",
+     "what": "What's painted on a part, in VS Code (testing.md, \"GM8: What's painted on a part\", part B, 8 steps, on the Current Tests page; step 1 passed): match the Kowloon building's walls, see the rust and grime come back as the game's own and the signs stay, call one thing something else, put one of the game's decals in a drawing's place; steps 5 and 8 in the Shadow Box",
      "since": "2026-12-25"
     },
     {
@@ -9021,7 +9021,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-25 (the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
+   "checkedBy": "EDGEfab session, 2026-12-25 (a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEnpc",
