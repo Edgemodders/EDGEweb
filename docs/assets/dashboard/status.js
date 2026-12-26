@@ -10797,7 +10797,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmap",
    "code": "MP",
-   "ownerSeq": 12,
+   "ownerSeq": 13,
    "group": "In development",
    "role": "Map making, one product in two halves: a VS Code extension that lays out a city map and bakes it into a mod, and an in-game app for REDnode with the same name, on a map framework other tools can build on",
    "stage": "released",
@@ -10877,6 +10877,23 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmap session, 2026-12-20"
    },
    "handTests": [
+    {
+     "name": "The Hong Kong mod on the frameworks' releases (HongKong 0.0.1)",
+     "steps": 14,
+     "status": "not run",
+     "ranBy": "owner",
+     "ref": "MP13",
+     "note": "HongKong docs/testing.md, The built mod in the game, run again: the owner's yes of 2026-12-26 to running the mod on the released frameworks before publishing (\"put its steps on the Current Tests page\"). The released 0.0.1 zip on game 2.51 with RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0 and REDnode 0.97.0 or later; until now it ran only on the owner's earlier 2.51 builds. On the Current Tests page under Hong Kong (#MP13). Needs the game folder repaired after it was emptied on 2026-12-20, and a deploy through EDGEdeck, both the owner's",
+     "waits": "owner"
+    },
+    {
+     "name": "Add to Project leaves a folder it did not make alone (0.2.1, on main)",
+     "steps": 2,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Built 2026-12-26 at a2f5493 for the owner's rule of that day (a script never clears a folder it did not make): the bake clears a map's two folders only when they hold nothing but files named after the map (src/bake/folders.ts; test/folders.test.ts, 68 unit tests); the starter removes only an empty folder; the Nexus zip stages in a temp folder of its own. Needs REDbridge and a whole game folder, so it waits on the folder's repair",
+     "waits": "other"
+    },
     {
      "name": "The wiki book in the side bar's header (0.2.1, on main)",
      "steps": 5,
@@ -11057,13 +11074,18 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP11",
-     "what": "Publish the two Nexus pages when the frameworks support game 2.51: EDGEmap (41085) and Hong Kong (41086). Both have their first files and page text since 2026-12-13",
+     "what": "Publish the two Nexus pages, EDGEmap (41085) and Hong Kong (41086), after MP13: the owner runs the Hong Kong mod on the frameworks' releases first (the owner, 2026-12-26). Both pages have their first files and page text since 2026-12-13",
      "since": "2026-12-13"
     },
     {
      "ref": "MP12",
      "what": "Run the rest of EDGEmap 0.2.1's editor tests in plain VS Code, F5 on main, no game, about 5 minutes (Current Tests page, #MP12): Filter, Search, the buttons and Connect an Assistant, step 14 (the editor's MCP server list, needs VS Code 1.101+ with AI features on), steps 16 and 19 (a fold made while filtered stays through changed words and the Clear, until a new filter finds something inside it) and step 18 (the funnel filled while a filter is on). EDGEweb's script ran the rest (2026-12-20 to 25), the wiki book test included",
      "since": "2026-12-22"
+    },
+    {
+     "ref": "MP13",
+     "what": "Run the Hong Kong mod's 14-step game test on the frameworks' releases (RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0, REDnode 0.97.0 or later) with the released 0.0.1 zip, before publishing the Nexus pages (MP11); the owner's yes of 2026-12-26 (Current Tests page, #MP13; HongKong docs/testing.md). First the game folder repaired after it was emptied on 2026-12-20, then the mod and frameworks deployed through EDGEdeck",
+     "since": "2026-12-26"
     }
    ],
    "risks": [
