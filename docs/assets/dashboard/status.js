@@ -8359,8 +8359,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "FVa",
-      "title": "Vehicle appearances: a game car opened whole, its looks changed (paint, stripes, stickers, FM's weathering and decals) and a new look added under its own name, spawned in the game (asked by the owner 2026-12-10, in 1.0; started 2026-12-11 while FM waits on the game, in four stages FVa1 to FVa4; built: FVa1 Open a Car, a game car on the Desk by its name in the game, every look, one drawn whole in 3D with its paint, Switch Look, fab_vehicle, passed; FVa2 Change a look, first step 2026-12-13: a look of the modder's own beside the game's, its paint by words through EDGEmat's core, like another look, a part's appearance, stickers and parts on or off, fab_vehicle_look; FVa2's weathering 2026-12-14: Weather the Paint, each kind in place of one of the paint's own dust layers (a car's layered material is full), baked from the car's shape over every panel on its mask set; and decals: Put a Decal On a car's part (the game's 99 mesh decals, the car's own left and right); FVa3 Add a look to a project, 2026-12-14: the look's own .app, its paint and weathered mask set, a patch per mesh whose paint changed and an .ent patch through ArchiveXL's resource patching, its decals as meshes bound to their parts, a Vehicle record by $base through TweakXL, the game's files untouched, part A passed, part B by script as expected; FVa2 Change a look passed 2026-12-15; FVa4 in the game started 2026-12-15: the test project EDGEfab_CarLook with the Type-66 Night Rider, works in the game (the patches, the record, driving, the phone's list), its rust, dust and a part off fixed in the same sitting, and the mod's own script that gives V the car; FVa4 passed 2026-12-15; the three Looks of EF11 left)",
-      "status": "built, tests pending"
+      "title": "Vehicle appearances: a game car opened whole, its looks changed (paint, stripes, stickers, FM's weathering and decals) and a new look added under its own name, spawned in the game (asked by the owner 2026-12-10, in 1.0; started 2026-12-11 while FM waits on the game, in four stages FVa1 to FVa4; built: FVa1 Open a Car, a game car on the Desk by its name in the game, every look, one drawn whole in 3D with its paint, Switch Look, fab_vehicle, passed; FVa2 Change a look, first step 2026-12-13: a look of the modder's own beside the game's, its paint by words through EDGEmat's core, like another look, a part's appearance, stickers and parts on or off, fab_vehicle_look; FVa2's weathering 2026-12-14: Weather the Paint, each kind in place of one of the paint's own dust layers (a car's layered material is full), baked from the car's shape over every panel on its mask set; and decals: Put a Decal On a car's part (the game's 99 mesh decals, the car's own left and right); FVa3 Add a look to a project, 2026-12-14: the look's own .app, its paint and weathered mask set, a patch per mesh whose paint changed and an .ent patch through ArchiveXL's resource patching, its decals as meshes bound to their parts, a Vehicle record by $base through TweakXL, the game's files untouched, part A passed, part B by script as expected; FVa2 Change a look passed 2026-12-15; FVa4 in the game started 2026-12-15: the test project EDGEfab_CarLook with the Type-66 Night Rider, works in the game (the patches, the record, driving, the phone's list), its rust, dust and a part off fixed in the same sitting, and the mod's own script that gives V the car; FVa4 passed 2026-12-15; the owner's three Looks yes 2026-12-26)",
+      "status": "done"
      },
      {
       "id": "MO",
@@ -8502,13 +8502,13 @@ window.EDGE_STATUS = {
       "done": "2026-12-15"
      },
      {
-      "what": "FVa2 Weathering on a car: part B by script, 7 VS Code steps (Weather the Paint on a look of the Type-66 Jen Rowley: Rusty edges and Dust on top, too many kinds refused, the starter Harbour rust cut to the room, the game's look clean, Take the Weathering Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look is the owner's (EF11)"
+      "what": "FVa2 Weathering on a car: part B by script, 7 VS Code steps (Weather the Paint on a look of the Type-66 Jen Rowley: Rusty edges and Dust on top, too many kinds refused, the starter Harbour rust cut to the room, the game's look clean, Take the Weathering Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26"
      },
      {
-      "what": "FVa2 Decals on a car: part B by script, 7 VS Code steps (Put a Decal On a look of the Type-66 Jen Rowley: the body's opening naming the door, the Militech logo on the driver's door, a label on the hood from the top, Take a Decal Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look is the owner's (EF11)"
+      "what": "FVa2 Decals on a car: part B by script, 7 VS Code steps (Put a Decal On a look of the Type-66 Jen Rowley: the body's opening naming the door, the Militech logo on the driver's door, a label on the hood from the top, Take a Decal Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26"
      },
      {
-      "what": "FVa3 A car look into a project: part B by script, 6 VS Code steps (Add to Project... on a look of the Type-66 with paint, weathering and a decal, into a scratch REDcode project; Reveal in REDcode; Pack; Add to Project Again and Take Out of the Project). Run 1 on b2f7a54, 2026-12-14: all 6 as expected; step 3's Look is the owner's (EF11)"
+      "what": "FVa3 A car look into a project: part B by script, 6 VS Code steps (Add to Project... on a look of the Type-66 with paint, weathering and a decal, into a scratch REDcode project; Reveal in REDcode; Pack; Add to Project Again and Take Out of the Project). Run 1 on b2f7a54, 2026-12-14: all 6 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26"
      },
      {
       "what": "Wiki buttons (EDGEfab #13): part B, 4 VS Code steps by script, all as expected on 689132d",
@@ -8660,29 +8660,26 @@ window.EDGE_STATUS = {
     {
      "name": "FVa3 A car look into a project (Add to Project... in Change Look...: the look's own .app, ArchiveXL patches for the game's meshes and .ent, a TweakXL Vehicle record; Take Out of the Project...)",
      "steps": 6,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key; the Look of step 3 by the owner; the game is FVa4",
-     "waits": "owner",
-     "ref": "EF11",
-     "note": "Part A offline by Claude passed 2026-12-14 (carproject-check.mjs, 31 checks: the look's own .app with its parts as the look shows them and the decal bound to its door, compiledData rebuilt; the paint's .mlsetup; the weathered .mlmask with every layer at 1024², the dust as baked; 11 patch meshes on new materials; the decal's mesh in its door's space; the .ent patch, .xl, YAML and texts; a second look joins, again replaces, out leaves nothing; fab_vehicle_look project and unproject through the MCP server). Part B run 1 by EDGEweb's script on b2f7a54, 2026-12-14: all 6 as expected (Showroom into carshow, 11 patch meshes; REDcode's Pack put carshow.edgefab.archive.xl beside the archive and the YAML in r6\\tweaks; Take Out left 41 files gone). Passes when the owner answers step 3's Look (EF11)"
+     "waits": "nothing",
+     "note": "Part A offline by Claude passed 2026-12-14 (carproject-check.mjs, 31 checks: the look's own .app with its parts as the look shows them and the decal bound to its door, compiledData rebuilt; the paint's .mlsetup; the weathered .mlmask with every layer at 1024², the dust as baked; 11 patch meshes on new materials; the decal's mesh in its door's space; the .ent patch, .xl, YAML and texts; a second look joins, again replaces, out leaves nothing; fab_vehicle_look project and unproject through the MCP server). Part B run 1 by EDGEweb's script on b2f7a54, 2026-12-14: all 6 as expected (Showroom into carshow, 11 patch meshes; REDcode's Pack put carshow.edgefab.archive.xl beside the archive and the YAML in r6\\tweaks; Take Out left 41 files gone). Step 3's Look: \"Yes\" (the owner, 2026-12-26); passed"
     },
     {
      "name": "FVa2 Decals on a car (Put a Decal On... in Change Look...: the game's decals on a car's parts, the car's own left and right; Take a Decal Off...)",
      "steps": 7,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key; the Look of step 3 by the owner",
-     "waits": "owner",
-     "ref": "EF11",
-     "note": "Part A offline by Claude passed 2026-12-14 (cardecal-check.mjs, 23 checks: the car's own left and right, the top for the hood, the body's opening naming the door there, a tire named in front, drawn in the look only, a part off hides its decal, a look from it, off by id and all, Start Over, fab_vehicle_look decal and undecal through the MCP server; Blender renders looked at). Part B run 1 by EDGEweb's script on b2f7a54, 2026-12-14: all 7 as expected (the body's opening naming the door; the logo upright on the driver's door; the hood from the top with the recess note). Passes when the owner answers step 3's Look (EF11)"
+     "waits": "nothing",
+     "note": "Part A offline by Claude passed 2026-12-14 (cardecal-check.mjs, 23 checks: the car's own left and right, the top for the hood, the body's opening naming the door there, a tire named in front, drawn in the look only, a part off hides its decal, a look from it, off by id and all, Start Over, fab_vehicle_look decal and undecal through the MCP server; Blender renders looked at). Part B run 1 by EDGEweb's script on b2f7a54, 2026-12-14: all 7 as expected (the body's opening naming the door; the logo upright on the driver's door; the hood from the top with the recess note). Step 3's Look: \"Yes\" (the owner, 2026-12-26); passed"
     },
     {
      "name": "FVa2 Weathering on a car (Weather the Paint... in Change Look...: rust, grime and dust in place of the paint's own dust layers, Take the Weathering Off)",
      "steps": 7,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code; no game, no key; the Look of step 3 by the owner",
-     "waits": "owner",
-     "ref": "EF11",
-     "note": "Part A offline by Claude passed 2026-12-14 (carweather-check.mjs, 32 checks: the body paint's room, two dust layers; Rusty edges and Dust on top baked over every panel on its mask set at 1024², the body's and the doors' setups changed, drawn weathered with the Jen Rowley clean; a recipe cut to the room; Paint after weathering keeps to the main color; a look from it, off, Paint Back, Start Over; fab_vehicle_look through the MCP server; Blender renders looked at). Part B run 1 by EDGEweb's script on b2f7a54, 2026-12-14: all 7 as expected (weathered in 33 s, the four setups on the mask set changed; too many kinds refused; Harbour rust cut to the room; Take the Weathering Off). Passes when the owner answers step 3's Look (EF11)"
+     "waits": "nothing",
+     "note": "Part A offline by Claude passed 2026-12-14 (carweather-check.mjs, 32 checks: the body paint's room, two dust layers; Rusty edges and Dust on top baked over every panel on its mask set at 1024², the body's and the doors' setups changed, drawn weathered with the Jen Rowley clean; a recipe cut to the room; Paint after weathering keeps to the main color; a look from it, off, Paint Back, Start Over; fab_vehicle_look through the MCP server; Blender renders looked at). Part B run 1 by EDGEweb's script on b2f7a54, 2026-12-14: all 7 as expected (weathered in 33 s, the four setups on the mask set changed; too many kinds refused; Harbour rust cut to the room; Take the Weathering Off). Step 3's Look: \"Yes\" (the owner, 2026-12-26); passed"
     },
     {
      "name": "FMd A game prop in EDGEfab (Open a Game Prop on the Desk, Open in EDGEfab on a .mesh, Weather a Part on its own game layers, Add to Project as a copy)",
@@ -8969,11 +8966,6 @@ window.EDGE_STATUS = {
      "since": "2026-12-09"
     },
     {
-     "ref": "EF11",
-     "what": "Three yes-or-no answers on EDGEweb's Overnight Results page, from the car tests of 2026-12-14, each typed under its pictures and saved: FVa2 Weathering step 3 (is the red paint rusty along the panels' edges and dusty on the hood, roof and trunk lid, on the doors as on the body?), FVa2 Decals step 3 (is the Militech logo on the outside of the driver's door, upright?), FVa3 step 3 (are the .xl and r6\\tweaks\\<project>\\edgefab_cars.yaml under the project's resources?). Each test passes when its answer is yes",
-     "since": "2026-12-15"
-    },
-    {
      "ref": "EF12",
      "what": "Say go for FVa4 (a car look in the game: the Type-66 with a look of yours spawned through REDnode, to see whether ArchiveXL's patches and the TweakXL record work on a car, refreshed after a change; where V gets it). The 2.51 frameworks are out. EDGEfab's recommendation: yes, now; it is the first real check of FVa3's way of writing a look, and EF5, EF8 and EF10 can run in the same sitting. Before touching the game EDGEfab checks with EDGEdeck that ArchiveXL and TweakXL are on their 2.51 versions",
      "since": "2026-12-15",
@@ -9023,7 +9015,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
+   "checkedBy": "EDGEfab session, 2026-12-26 (EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25"
   },
   {
    "name": "EDGEnpc",
