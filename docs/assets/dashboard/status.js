@@ -905,6 +905,11 @@ window.EDGE_STATUS = {
       "id": "limit",
       "title": "A mod's daily limit $2.00 by default (was $0.25); mods never set by the player move up once (asked for by the owner through EDGEmobile on 2026-11-25, for Chooms!); REDagent 0.4.6",
       "status": "done"
+     },
+     {
+      "id": "C7",
+      "title": "OpenCode as a second engine beside Claude (asked for by the owner on 2026-12-26, for players who want a free option): the spike ran outside the game the same day, free models answer and call MCP tools through `opencode run`, with OpenCode's own PC tools set to ask so each is refused (REDagent docs/design.md, \"C7 OpenCode: the spike\"); the in-game part and the build wait for the owner's go",
+      "status": "in progress"
      }
     ]
    },
@@ -1013,7 +1018,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-21"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
+   "checkedBy": "REDnode session (Claude), 2026-12-26 (C7 OpenCode spike, REDagent d5d1dd3). REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redagent"
   },
   {
