@@ -11078,7 +11078,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 9,
+   "ownerSeq": 10,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -11086,12 +11086,12 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-24",
+   "lastCommit": "2026-12-25",
    "commitsSinceTag": 0,
    "sessions": [
     "Tool build and maintenance ownership"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-23 (ES9: three steps passed, our sun's light in 0.10.9), REDnode session (Claude), 2026-12-21 (ES9: the look from the app, the coloured horizon band, the cyberspace vehicle spike), REDnode session (Claude), 2026-12-14 (the second jack-in spike built and in the dev PC's game, ES5), REDnode session (Claude), 2026-12-13 (the spike run in the game: our point cloud, polished metal and a sun show; the Blackwall does not; V sits with the game's poses)",
+   "checkedBy": "EDGEspace session (Claude), 2026-12-25 (the whole entry read against the repo: the editor has run inside VS Code by script, the trip spike mostly ran on 2026-12-14, the bake plan drafted, the game's own sunlight built in the spike)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -11118,7 +11118,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. Waits on the spike",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a drafted plan in docs/design.md, waiting for the owner's word",
       "status": "planned"
      }
     ]
@@ -11126,11 +11126,11 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "Still research: nothing to install yet, and no release plan"
+     "The bake: nothing made in the editor reaches the game yet, and no release plan"
     ],
     "state": "no release planned",
     "gates": [],
-    "gatesBy": "REDnode session (Claude), 2026-12-13"
+    "gatesBy": "EDGEspace session (Claude), 2026-12-25"
    },
    "handTests": [
     {
@@ -11161,9 +11161,9 @@ window.EDGE_STATUS = {
     {
      "name": "The trip spike (Jack-in spike 0.4.1)",
      "steps": 8,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. The app parses; nothing of it was run. In the dev PC's game since 2026-12-14",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
      "waits": "owner",
      "ref": "ES7"
     },
@@ -11176,11 +11176,20 @@ window.EDGE_STATUS = {
      "ref": "ES8"
     },
     {
-     "name": "The look: our sun's light and the soft light (Jack-in spike 0.10.15)",
-     "steps": 6,
+     "name": "The look: our sun's light and the soft light (Jack-in spike 0.10.16)",
+     "steps": 7,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC. Run by the owner on 2026-12-21 (game 2.51), with Claude looking through game_image, app 0.7.3 to 0.10.5 swapped into the running game: the owner can now set the look from the app and gets the looks wanted (grid spacing, colour, glow and reach; sky sunset, dusk or midnight at EV 0 to 12; stars as geometry; our own sun's size, colour, brightness, height, distance and direction; the game's own sun and sky with a held time of day; settings kept between starts). Found: a mesh 12 km across stores its corners in 18 cm steps, so the grid is 1 km tiles; the glowing material takes colour only from its colour setting, so the horizon band is 48 coloured strips, which the owner says looks great; far lines shimmer under the anti-aliasing (wider and coarser far lines help; DLSS off being checked); the see-through material for the haze and rings is not see-through (removed). The cyberspace vehicle (the Archer Hella and Jackie's Arch as a point cloud and/or glowing wireframe, drivable): the wireframe rides on the vehicle and the bike looks good, but the vehicle's own surfaces could not yet be switched off (the spawn's id does not reach the vehicle) and it sinks into our floor (likely the ground's collision); the owner parked vehicles for later. Left: the no-appearance try for light vehicles, the point cloud's render layer, the grid with DLSS off. The owner's full run on 2026-12-23 (0.10.5): every step worked but these: the sky dome is a white band at every kind (the glow material takes colour only from its colour setting; a sky colour is next, waiting for REDcode's connection); a sun at 4500 m hid behind the band's ring (0.10.6 keeps it in front); no haze (removed); the game's own sun and sky lights V's weapon better than our darkness (next: a soft ambient light in our darkness, in the colour of our sun, as an option beside the game's sun and sky). Then, on 2026-12-23, the sun at 4500 m showed, the bike spawned with an appearance that does not exist had no hard surfaces (only the glowing lines; the owner: it looks amazing), and with frame generation off the far grid did not flicker. The soft light did nothing: read live, a light component given to world.spawn starts switched off (strength 0). 0.10.9 switches it on and adds our sun's light at the owner's ask: a spot light in the sun's colour, 80 m from V toward our sun, aimed at V and following V. Seen with 0.10.9: no light; read live, both were on but in lumens with inverse-square falloff, so 0.10.10 sets them in EV with linear falloff; still none on the gun with 0.10.10: they lit no character or player light channel, which 0.10.11 adds; 0.10.12 adds Test props (a freezer and a bathtub in front of V) for the lights to fall on; neither light lit them, though the camera of our darkness is fixed and very sensitive, so most likely a spawned light does not draw (unverified); 0.10.13 adds Light test, a white light beside V anywhere; it lit in Night City and at our darkness (2 m from V, reaching 12 m), so distance and reach are what differ; 0.10.15 makes them choices to find the limit. Next idea, not built: the game's directional sun from our environment file, in our sun's colour, with no disc and a black sky. Left: six steps.",
+     "note": "The README of Projects\\CyberspaceSpike on the dev PC. Run by the owner on 2026-12-21 (game 2.51), with Claude looking through game_image, app 0.7.3 to 0.10.5 swapped into the running game: the owner can now set the look from the app and gets the looks wanted (grid spacing, colour, glow and reach; sky sunset, dusk or midnight at EV 0 to 12; stars as geometry; our own sun's size, colour, brightness, height, distance and direction; the game's own sun and sky with a held time of day; settings kept between starts). Found: a mesh 12 km across stores its corners in 18 cm steps, so the grid is 1 km tiles; the glowing material takes colour only from its colour setting, so the horizon band is 48 coloured strips, which the owner says looks great; far lines shimmer under the anti-aliasing (wider and coarser far lines help; DLSS off being checked); the see-through material for the haze and rings is not see-through (removed). The cyberspace vehicle (the Archer Hella and Jackie's Arch as a point cloud and/or glowing wireframe, drivable): the wireframe rides on the vehicle and the bike looks good, but the vehicle's own surfaces could not yet be switched off (the spawn's id does not reach the vehicle) and it sinks into our floor (likely the ground's collision); the owner parked vehicles for later. Left: the no-appearance try for light vehicles, the point cloud's render layer, the grid with DLSS off. The owner's full run on 2026-12-23 (0.10.5): every step worked but these: the sky dome is a white band at every kind (the glow material takes colour only from its colour setting; a sky colour is next, waiting for REDcode's connection); a sun at 4500 m hid behind the band's ring (0.10.6 keeps it in front); no haze (removed); the game's own sun and sky lights V's weapon better than our darkness (next: a soft ambient light in our darkness, in the colour of our sun, as an option beside the game's sun and sky). Then, on 2026-12-23, the sun at 4500 m showed, the bike spawned with an appearance that does not exist had no hard surfaces (only the glowing lines; the owner: it looks amazing), and with frame generation off the far grid did not flicker. The soft light did nothing: read live, a light component given to world.spawn starts switched off (strength 0). 0.10.9 switches it on and adds our sun's light at the owner's ask: a spot light in the sun's colour, 80 m from V toward our sun, aimed at V and following V. Seen with 0.10.9: no light; read live, both were on but in lumens with inverse-square falloff, so 0.10.10 sets them in EV with linear falloff; still none on the gun with 0.10.10: they lit no character or player light channel, which 0.10.11 adds; 0.10.12 adds Test props (a freezer and a bathtub in front of V) for the lights to fall on; neither light lit them, though the camera of our darkness is fixed and very sensitive, so most likely a spawned light does not draw (unverified); 0.10.13 adds Light test, a white light beside V anywhere; it lit in Night City and at our darkness (2 m from V, reaching 12 m), so distance and reach are what differ; 0.10.15 makes them choices to find the limit. The game's directional sun is a test of its own since 2026-12-25 (the next one). Left: the seven steps on the Current Tests page, to find how far and how strong a light of our own may be.",
+     "waits": "owner",
+     "ref": "ES9"
+    },
+    {
+     "name": "The game's own sunlight in our darkness (Jack-in spike 0.10.16)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "EDGEspace spike/NOTES.md, \"The game's sunlight in our darkness\". In the game: at two new sites the game's directional light is left on in orange, with no disc and a black sky, at nine strengths chosen by the clock (the right one is not known), the second site with the sun's turn set to 90 degrees. Asks: does it light V's gun and props, at which strength, from which side, and through our sky dome. The archive was read back after packing; nothing of it was run. In the dev PC's game since 2026-12-25 (copied while it was closed)",
      "waits": "owner",
      "ref": "ES9"
     },
@@ -11189,7 +11198,7 @@ window.EDGE_STATUS = {
      "steps": 36,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Since then, built on main and checked by script by EDGEweb (docs/testing.md has each run): the half-set sun (the owner's look: yes), EDGEfx's button states with a cyan keyboard focus ring (the owner's look: yes), and a Filter in the Desk, Project, Library, Level and Models views (three runs on 2026-12-20, its faults mended, all 17 checks of the last as expected; three looks open for the owner). Not yet seen on screen: the views keeping what was opened or folded by hand over a filter (75bbf41). First run by script on 2026-12-15 (EDGEweb's session, a trial EDGEkit on scratch folders, the editor's first run inside VS Code): all 36 steps ran and nothing failed outright; one fault found and fixed on main (a label stayed behind after Frame), small notes in docs/testing.md. Its five looks (3, 6, 13, 22, 30) have pictures and wait for the owner. docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); nothing was run inside VS Code Added 2026-12-22 (EDGEkit's ask through EDGEweb, the owner's yes): a book in the top side bar header (viewContainer/title) opening the docs front page, shown by EDGEkit only from its next release; not seen on screen; three steps in docs/testing.md, \"The book in the top header\".",
+     "note": "Since then, built on main and checked by script by EDGEweb (docs/testing.md has each run): the half-set sun (the owner's look: yes), EDGEfx's button states with a cyan keyboard focus ring (the owner's look: yes), and a Filter in the Desk, Project, Library, Level and Models views (three runs on 2026-12-20, its faults mended, all 17 checks of the last as expected; three looks open for the owner). Not yet seen on screen: the views keeping what was opened or folded by hand over a filter (75bbf41). First run by script on 2026-12-15 (EDGEweb's session, a trial EDGEkit on scratch folders, the editor's first run inside VS Code): all 36 steps ran and nothing failed outright; one fault found and fixed on main (a label stayed behind after Frame), small notes in docs/testing.md. Its five looks (3, 6, 13, 22, 30) have pictures and wait for the owner. docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); it has run inside VS Code and EDGEkit by script since. Added 2026-12-22 (EDGEkit's ask through EDGEweb, the owner's yes): a book in the top side bar header (viewContainer/title) opening the docs front page, shown by EDGEkit only from its next release; seen by script by EDGEweb on 2026-12-24; since then only EDGEkit's own copy of the package has it, because VS Code reports an error for it. On 2026-12-24 and 2026-12-25 also: the wheel zooms over a label, a refused change is named in plain words, a match in a folded row shows, a filled funnel while a filter is on, and a row folded while filtering stays folded (the last two and the shortened notice not yet seen on screen).",
      "waits": "owner",
      "ref": "ES4"
     },
@@ -11205,8 +11214,9 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
+    "The owner's word on the bake plan (docs/design.md, \"The bake: the first piece\")",
     "The owner's hand tests of the editor, E1 and E2 (ES4)",
-    "The owner's run of the second jack-in spike (ES5)"
+    "The owner's runs in the game: the sunlight and the lights (ES9), what is left of the second jack-in spike (ES5) and of the trip (ES7)"
    ],
    "ownerActions": [
     {
@@ -11232,7 +11242,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES5",
-     "what": "Run the second jack-in spike in the game: Jack-in spike 0.2.0, 8 steps in the README of Projects\\CyberspaceSpike (\"The second spike\"). Look: can the bathtub be moved until V sits in it, seen from the outside view?",
+     "what": "Finish the second jack-in spike in the game: Jack-in spike 0.10.16, the chairs and the solid tub (steps 7 and 8 on the Current Tests page, ES5); the freezer's fit is done. Look: can a chair be made to fit V as well as the tub does?",
      "since": "2026-12-14"
     },
     {
@@ -11243,7 +11253,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES7",
-     "what": "Run the trip spike in the game: Jack-in spike 0.4.1, 8 steps in the README of Projects\\CyberspaceSpike (\"The trip spike\"). Look: is there ice in the tub, does the curtain fall, and does V stand in the room and come back?",
+     "what": "Finish the trip spike in the game: Jack-in spike 0.10.16, the ice sound and the game's own transition (steps 2 and 3 on the Current Tests page, ES7); the trip itself ran on 2026-12-14. Look: does the warp hide the tub turning into the room?",
      "since": "2026-12-14"
     },
     {
@@ -11254,15 +11264,24 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES9",
-     "what": "Run the sky and floor look in the game: Jack-in spike 0.6.0, 6 steps on the Current Tests page (ES9). Look: is it a dark sky with a glow at the horizon, and does the floor meeting it read as a horizon?",
+     "what": "Run the light tests in the game: Jack-in spike 0.10.16, on the Current Tests page: the game's own sunlight in our darkness (8 steps, ES9-SUN), then the lights of our own (7 steps, ES9). Look: does orange light fall on the props or V's gun, and from which strength?",
      "since": "2026-12-14"
+    },
+    {
+     "ref": "ES10",
+     "what": "Decide on the bake plan: EDGEspace docs/design.md, \"The bake: the first piece\" (three questions, each with a recommendation; the first is whether each level gets a spot of its own in the world)",
+     "since": "2026-12-25"
     }
    ],
    "risks": [
     "The game's Blackwall entity does not show outside its scene (cause not found): the boundary needs a wall of our own",
-    "The editor has never run inside VS Code: built and checked by unit tests and a headless page only",
+    {
+     "what": "The editor has never run inside VS Code: built and checked by unit tests and a headless page only",
+     "done": "2026-12-15"
+    },
     "The point cloud has no collision: walkable ground is unseen box colliders, so sloped or curved floors are approximations",
-    "The glitch post effects (pixel sorting, datamoshing), V's cyberspace body and the reveal animations are not researched"
+    "The glitch post effects (pixel sorting, datamoshing), V's cyberspace body and the reveal animations are not researched",
+    "Two baked levels at one spot in the world would both load: each level needs a spot of its own (in the bake plan, for the owner)"
    ]
   },
   {
