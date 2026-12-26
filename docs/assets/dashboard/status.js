@@ -9038,7 +9038,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "Character Designer"
    ],
-   "checkedBy": "Character Designer session (Claude), 2026-12-25",
+   "checkedBy": "Character Designer session (Claude), 2026-12-26",
    "plan": {
     "name": "The Character Designer as its own tool",
     "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks, bodies and accessories on the doll come here, as proposals)",
@@ -9170,13 +9170,14 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "NP1",
-     "what": "Four yes-or-no answers, from the Character Designer's scripted run of 2026-12-24 (EDGEfab's branch character, 2806d46): CDa steps 2 and 3 (does the grey woman, then the man, stand and breathe in the inventory's idle?), CDb step 1 (are the Body and Face controls named as the game's own character creator names them?), CDc step 2 (are the Wardrobe's pictures the game's own inventory pictures?). Asked again in the EDGEnpc session's chat 2026-12-25 (the answers didn't save on EDGEweb's results page). Was EDGEfab's EF19",
+     "what": "Four yes-or-no answers, from the Character Designer's scripted run of 2026-12-24 (EDGEfab's branch character, 2806d46): CDa steps 2 and 3 (does the grey woman, then the man, stand and breathe in the inventory's idle?), CDb step 1 (are the Body and Face controls named as the game's own character creator names them?), CDc step 2 (are the Wardrobe's pictures the game's own inventory pictures?). Asked again in the EDGEnpc session's chat 2026-12-25 (the answers didn't save on EDGEweb's results page). Was EDGEfab's EF19. On EDGEnpc's Current Tests page since 2026-12-26 (#NP1), with Pass, Fail and Notes",
      "since": "2026-12-24"
     }
    ],
    "risks": [
     "REDcode #60 (the character stage) is filed under EDGEfab's name: the doll stays in REDcode's animation view until REDcode builds it"
-   ]
+   ],
+   "currentTests": "https://claude.ai/artifact/1PWsMbPy5gmsvbqJMBZ1qC#edgenpc"
   },
   {
    "name": "EDGEdirector",
