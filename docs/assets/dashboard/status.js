@@ -11810,6 +11810,14 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Sound from an effect: the game's own sounds and the modder's own, the probe (before Add Sound)",
+     "steps": 7,
+     "status": "not run",
+     "waits": "owner",
+     "ref": "FX33",
+     "note": "Built 2026-12-27 for the owner's ask: an effect that plays an EDGEwave sound or a sound file of the modder's own, from where it plays. Four effects in the Desk folder Sound probe (tools/build-sound.mjs in the probe's folder): game effects with sound parts added (effectTrackItemSound in events), one with the modder's own chirp made into a REDmod custom sound by EDGEwave's sound_custom. Not known: whether the sound plays from the effect's place, whether a looping one stops with it, whether a custom sound plays from an effect. docs/testing.md, Sound in an effect, the probe"
+    },
+    {
      "name": "Connect an Assistant: a Connect row for each assistant found, seven of them (EDGEfx 0.1.1)",
      "steps": 8,
      "status": "partly run",
@@ -12267,6 +12275,11 @@ window.EDGE_STATUS = {
      "ref": "FX31",
      "what": "In the game: switch on EDGEfx finger drawing, add its test archive, and watch V draw the triangle from your clip draw_test with a line on her fingertip, in four looks (6 steps, on the Current Tests page)",
      "since": "2026-12-24"
+    },
+    {
+     "ref": "FX33",
+     "what": "In the game: play the four effects in the Desk folder Sound probe and listen where their sounds come from (4 steps); then Pack and Install the probe's small sound project, restart the game with Run Game, and hear your own chirp from an effect (3 steps; on the Current Tests page)",
+     "since": "2026-12-27"
     },
     {
      "ref": "FX32",
