@@ -11687,6 +11687,15 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Connect an Assistant: a Connect row for each assistant found, seven of them (EDGEfx 0.1.1)",
+     "steps": 8,
+     "status": "partly run",
+     "waits": "owner",
+     "ref": "FX32",
+     "ranBy": "script",
+     "note": "Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
+    },
+    {
      "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.0)",
      "steps": 6,
      "status": "not run",
@@ -12135,6 +12144,11 @@ window.EDGE_STATUS = {
      "ref": "FX31",
      "what": "In the game: switch on EDGEfx finger drawing, add its test archive, and watch V draw the triangle from your clip draw_test with a line on her fingertip, in four looks (6 steps, on the Current Tests page)",
      "since": "2026-12-24"
+    },
+    {
+     "ref": "FX32",
+     "what": "In the F5 window: Connect an Assistant, then Connect Codex, Claude Code, Claude Desktop and OpenCode (and Gemini, Cursor or Windsurf if you use them), and ask each to find blue sparks (8 steps; they write your real settings, each after a backup; on the Current Tests page)",
+     "since": "2026-12-27"
     }
    ],
    "risks": [
@@ -12142,7 +12156,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-26",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-27",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
