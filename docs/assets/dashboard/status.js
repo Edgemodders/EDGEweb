@@ -10957,18 +10957,18 @@ window.EDGE_STATUS = {
      },
      {
       "id": "E1",
-      "title": "Editor: a map on an empty plane the size of the game's map, GLB models in the game map's look, markers with a filter, the side bar's views and Properties",
-      "status": "built, tests pending"
+      "title": "Editor: a map on an empty plane the size of the game's map, GLB models in the game map's look, markers with a filter, the side bar's views and Properties. Hand test passed 2026-12-12, released in 0.2.0",
+      "status": "done"
      },
      {
       "id": "E2",
-      "title": "Districts and gangs: outlines drawn from above, names, colours, icons, the gangs of each district",
-      "status": "built, tests pending"
+      "title": "Districts and gangs: outlines drawn from above, names, colours, icons, the gangs of each district. Hand test passed 2026-12-12, released in 0.2.0",
+      "status": "done"
      },
      {
       "id": "E3",
-      "title": "Add to Project: the map baked into a WolvenKit project through REDbridge (meshes with the game's map materials, the map screen, markers, districts and gangs, the menu entry)",
-      "status": "built, tests pending"
+      "title": "Add to Project: the map baked into a WolvenKit project through REDbridge (meshes with the game's map materials, the map screen, markers, districts and gangs, the menu entry). Hand tests passed 2026-12-12 and 13, released in 0.2.0",
+      "status": "done"
      },
      {
       "id": "E4",
@@ -10977,13 +10977,33 @@ window.EDGE_STATUS = {
      },
      {
       "id": "E5",
-      "title": "First release",
-      "status": "planned"
+      "title": "First release: EDGEmap 0.2.0, released 2026-12-13 (Marketplace, Open VSX, GitHub, npm, Nexus file on page 41085)",
+      "status": "done"
      },
      {
       "id": "X1",
-      "title": "Assistant tools: an MCP server that finds, reads, makes and changes map files, sets district and gang icons (SVG the assistant writes, or a picture file), and runs Add to Project. On main; run as an MCP client by script with a real bake; not on npm or in the EDGE plugin yet, and no assistant has used it on a real map",
+      "title": "Assistant tools: an MCP server that finds, reads, makes and changes map files, sets district and gang icons (SVG the assistant writes, or a picture file), and runs Add to Project. On npm since 0.2.0 and carried by the EDGE plugin; run as an MCP client by script with a real bake; no assistant has used it on a real map yet",
       "status": "built, tests pending"
+     },
+     {
+      "id": "T1",
+      "title": "Terrain editor (planned with the owner on 2026-12-26): New Terrain... and its own editor tab over a terrain file (<name>.edgeterrain.json and a 16-bit heights PNG), imported from a heightmap or SRTM data first, shaped with brushes (raise, lower, smooth, flatten), a water level; each terrain holds its own grid spacing (a new one at 4 m) over its chosen area. Needs nothing outside EDGEmap",
+      "status": "planned"
+     },
+     {
+      "id": "T2",
+      "title": "A map's bottom layer: a location map names a terrain file, drawn under its models, roads and buildings and baked into the map screen as the terrain mesh, in place of a terrain GLB",
+      "status": "planned"
+     },
+     {
+      "id": "R",
+      "title": "Roads on the terrain: roads drawn as lines with a road template from the game's own, baked through REDbridge's road kind in sector.build (built 2026-12-22, not yet tried in the game). To plan with the owner; the owner: terrain and roads together, else roads first",
+      "status": "planned"
+     },
+     {
+      "id": "T3",
+      "title": "Walkable ground: the terrain baked into the place V walks, V and cars standing on it, in place of the stepped ground the Hong Kong mod spawns. Waits on REDbridge #34 (terrain, step 11 of its NCWE review), one ground kind with EDGEworld's W4",
+      "status": "planned"
      }
     ]
    },
@@ -11157,7 +11177,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "RED4ext, redscript, Codeware and REDnode for game 2.51: until they are out the owner keeps the two Nexus pages unpublished (MP11)"
+    "REDbridge #34 (terrain, step 11 of its NCWE review) for T3, walkable ground; filed 2026-12-26 at the owner's word, one ground kind with EDGEworld's W4",
+    "The owner's run of the Hong Kong mod on the frameworks' releases (MP13) before publishing the two Nexus pages (MP11)"
    ],
    "ownerActions": [
     {
