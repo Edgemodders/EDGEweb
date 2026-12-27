@@ -7836,11 +7836,11 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "EDGEkit 1.143.4 released 2026-12-20 (run 50694884965, the owner's go): EDGEanim 0.1.0 and EDGEfx 0.1.0 built in, every pin raised (REDcode 0.10.20); pack 0.9.0 with both (run 50696584654: Open VSX lists it, the Marketplace published it); Nexus at 1.143.4, the Primary file; the wiki brought to 1.143.4 the same day. Nothing gathered for the next release yet"
+     "EDGEkit 1.143.4 released 2026-12-20 (run 50694884965, the owner's go): EDGEanim 0.1.0 and EDGEfx 0.1.0 built in, every pin raised (REDcode 0.10.20); pack 0.9.0 with both (run 50696584654: Open VSX lists it, the Marketplace published it); Nexus at 1.143.4, the Primary file; the wiki brought to 1.143.4 the same day", "Gathered for the next release: the EDGE tools' top header (EK8, partly run by the owner) and edgekit.pointAt, the ring and note EDGEguide 0.0.12 draws beside a view's button (built 2026-12-27, tested by script 12 of 12 in build-only run 52062966828, not seen by a person). Raise the pins first (EDGEdeck 0.37.1 or later, the tools' releases with their header books)"
     ],
-    "state": "nothing gathered",
+    "state": "gathering",
     "gates": [],
-    "gatesBy": "EDGEkit session, 2026-12-20"
+    "gatesBy": "EDGEkit session, 2026-12-27"
    },
    "handTests": [
     {
@@ -7983,7 +7983,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit"
   },
   {
@@ -10854,7 +10854,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Lets Claude Code show a modder the EDGE tools in the editor: open views, select items, point at buttons",
    "stage": "early build",
-   "version": "0.0.11",
+   "version": "0.0.12",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-21",
@@ -10881,7 +10881,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "G3",
-      "title": "Hints (started 2026-11-28 at the owner's ask: ui_tour and the Steps panel (0.0.2), past tours with Replay, question titles and Delete (0.0.3 to 0.0.5), every toolbar and ... menu item with a copy of the step's button to press, asking OK before a change (0.0.6); in EDGEkit, opening the ... menu and the note beside the button are left)",
+      "title": "Hints (started 2026-11-28 at the owner's ask: ui_tour and the Steps panel (0.0.2), past tours with Replay, question titles and Delete (0.0.3 to 0.0.5), every toolbar and ... menu item with a copy of the step's button to press, asking OK before a change (0.0.6); 0.0.12 (2026-12-27): in EDGEkit, a ring round the button with the note beside it, through EDGEkit's edgekit.pointAt, tested by script 12 of 12; opening the ... menu with the item marked is left)",
       "status": "in progress"
      },
      {
@@ -10895,7 +10895,7 @@ window.EDGE_STATUS = {
     "version": null,
     "needs": [
      "A Deploy that completes (G1's last step); the tours' Back and Close, question titles (0.0.4), Delete (0.0.5), Press it here (0.0.6) and each window its own (0.0.7)",
-     "In EDGEkit: the ... menu opened with the item marked, and the note beside the button (edgekit.pointAt); the Steps panel kept for VS Code",
+     "In EDGEkit: the ... menu opened with the item marked (the note beside the button is built: 0.0.12 with EDGEkit's edgekit.pointAt, which reaches modders with EDGEkit's next release); the Steps panel kept for VS Code",
      "G2 built and tested; it needs the edgeguide key and a reveal command in REDcode, EDGEdeck, EDGEmat and EDGEwave (through their sessions)"
     ],
     "state": "building",
@@ -11028,7 +11028,7 @@ window.EDGE_STATUS = {
     "Built from the EDGEkit session (no session of its own)",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-27 (0.0.11: starting contracts for every tool built into EDGEkit, checked by script against EDGEkit 1.143.4's copies; the owner asked through EDGEchat to continue the roadmap), EDGEkit session (EDGEguide), 2026-12-21 (0.0.10: the cyan focus ring, 25 of 25 by script), EDGEkit session (EDGEguide), 2026-12-21 (the owner's reply n1218-q2 recorded: EG4 and EG5 are the owner's own runs), EDGEkit session (EDGEguide), 2026-12-20 (0.0.9: Connect an Assistant (MCP)... in the menu, the owner's yes; 24 of 24 by script), EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-27 (0.0.12: the ring round the button in EDGEkit, 12 of 12 by script in EDGEkit's build-only run 52062966828), EDGEkit session (EDGEguide), 2026-12-27 (0.0.11: starting contracts for every tool built into EDGEkit, checked by script against EDGEkit 1.143.4's copies; the owner asked through EDGEchat to continue the roadmap), EDGEkit session (EDGEguide), 2026-12-21 (0.0.10: the cyan focus ring, 25 of 25 by script), EDGEkit session (EDGEguide), 2026-12-21 (the owner's reply n1218-q2 recorded: EG4 and EG5 are the owner's own runs), EDGEkit session (EDGEguide), 2026-12-20 (0.0.9: Connect an Assistant (MCP)... in the menu, the owner's yes; 24 of 24 by script), EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide"
   },
   {
