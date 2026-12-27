@@ -11082,11 +11082,11 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Connect an Assistant, a row for each assistant found (0.2.1, on main)",
-     "steps": 4,
+     "steps": 6,
      "status": "not run",
      "ranBy": "owner",
      "ref": "MP12",
-     "note": "docs/testing.md. Built 2026-12-26 at cf08888, the owner's yes of that day for every tool: EDGEfx's list (8b0103a) copied, src/connect.ts with the server's name changed. A Connect row for each assistant found (Claude Code, Codex) with its state, a copy row for each, then the JSON entry and the server file; the EDGE plugin carrying edgemap is said and nothing added; connected twice offers the remove lines to copy, one a line. EDGEfx's unit tests copied (72 in all, a scratch home and stand-in commands). Steps 2 and 3 write the owner's real assistant settings, so they are the owner's; on the Current Tests page in MP12",
+     "note": "docs/testing.md. Built 2026-12-26 at cf08888 and, the final round, 2026-12-27 at 1277bee (EDGEfx e7bebd5 copied, the owner's yes of each day for every tool): a Connect row for each assistant found, Claude Code and Codex through their own commands, Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a timestamped backup; a copy row for each, then the JSON entry and the server file; the EDGE plugin carrying edgemap is said and nothing added; connected twice offers the remove lines to copy, one a line. An F5 window leaves the assistants' server file alone; claude and codex found off the PATH; the name once. EDGEfx's unit tests copied (85 in all, a scratch home and stand-in commands). Steps 2, 3 and 5 write the owner's real assistant settings, so they are the owner's; on the Current Tests page in MP12",
      "waits": "owner"
     },
     {
@@ -11283,7 +11283,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP12",
-     "what": "Run the rest of EDGEmap 0.2.1's editor tests in plain VS Code, F5 on main, no game, about 5 minutes (Current Tests page, #MP12): Filter, Search, the buttons and Connect an Assistant, step 14 (the editor's MCP server list, needs VS Code 1.101+ with AI features on), steps 16 and 19 (a fold made while filtered stays through changed words and the Clear, until a new filter finds something inside it) and step 18 (the funnel filled while a filter is on). EDGEweb's script ran the rest (2026-12-20 to 25), the wiki book test included. Also the 4-step Connect an Assistant test, a row for each assistant found (cf08888): its steps 2 and 3 write the owner's real assistant settings",
+     "what": "Run the rest of EDGEmap 0.2.1's editor tests in plain VS Code, F5 on main, no game, about 5 minutes (Current Tests page, #MP12): Filter, Search, the buttons and Connect an Assistant, step 14 (the editor's MCP server list, needs VS Code 1.101+ with AI features on), steps 16 and 19 (a fold made while filtered stays through changed words and the Clear, until a new filter finds something inside it) and step 18 (the funnel filled while a filter is on). EDGEweb's script ran the rest (2026-12-20 to 25), the wiki book test included. Also the 6-step Connect an Assistant test, a row for each assistant found (1277bee, with Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode): its steps 2, 3 and 5 write the owner's real assistant settings",
      "since": "2026-12-22"
     },
     {
