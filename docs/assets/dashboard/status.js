@@ -1347,8 +1347,11 @@ window.EDGE_STATUS = {
       "refs": []
      },
      {
-      "what": "Effects (#76) and #72: built 2026-12-24, not run",
-      "refs": []
+      "what": "Effects (#76) and #72: passed by the owner on 2026-12-27 (second run, RN51c)",
+      "refs": [
+       "RN51"
+      ],
+      "done": "2026-12-27"
      },
      {
       "what": "#77, #78, #76 and #72: passed by the owner on 2026-12-27",
