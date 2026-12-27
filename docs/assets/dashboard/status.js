@@ -4057,8 +4057,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "TL",
-      "title": "Traffic lanes along a scene's roads, so the game's cars and pedestrians use them (step 8 of the NCWE review, for EDGEmap and EDGEbuilder). The game's traffic files are replaced whole, so how a mod adds lanes without overwriting another mod's comes first. Added at the owner's word 2026-12-24",
-      "status": "planned"
+      "title": "Traffic lanes (step 8 of the NCWE review, for EDGEmap and EDGEbuilder): traffic.lanes reads the game's lanes, traffic.build writes its four traffic files into a project with new lanes linked to game lanes by identity and linked back. Built on main 2026-12-26 (76312c7) at the owner's yes; with no new lanes the files come out byte for byte the game's; not yet tried in the game. Mods share traffic through a merge at deploy in EDGEdeck (its request waits for lanes seen working in the game)",
+      "status": "built, tests pending"
      },
      {
       "id": "EL",
@@ -4072,21 +4072,21 @@ window.EDGE_STATUS = {
      },
      {
       "id": "TS",
-      "title": "Terrain shaping: the game's ground raised or cut under roads and builds, with its collision, distant view and plants following (step 11, for EDGEbuilder and EDGEmap). The largest of the four. Added at the owner's word 2026-12-24",
-      "status": "planned"
+      "title": "Terrain (step 11, REDbridge #34, for EDGEmap's T3 and EDGEworld's W4; started 2026-12-26 at the owner's word): 2.51 keeps terrain as plain nodes (surface mesh per 64 m cell, PhysX height-field collision at 0.5 m, far stand-ins), so they look writable. Order: height-field collision first, then the surface meshes, then the far stand-in, later roads and plants",
+      "status": "in progress"
      }
     ]
    },
    "nextRelease": {
     "version": "0.26.0",
     "needs": [
-     "RB5's second run, with roads and cables",
+     "RB5's second run, with roads, cables and a traffic lane",
      "The owner's go for a release run"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "Roads and cables (bf64a0a) tried in the game, in RB5's second run",
+      "what": "Roads, cables and traffic lanes (bf64a0a, 76312c7) tried in the game, in RB5's second run",
       "refs": [
        "RB5"
       ]
@@ -4096,9 +4096,16 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-24 (#33's sound banks and #32's fix need no game; roads and cables need RB5's second run first)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-26 (sound banks and #32's fix need no game; roads, cables and traffic lanes need RB5's second run)"
    },
    "handTests": [
+    {
+     "name": "Traffic lanes read and written (traffic.lanes, traffic.build)",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-26, 76312c7, game 2.51: 33,953 lanes read from ep1_1_nightcity.archive; with no new lanes the four files come out byte for byte the game's; a lane carried on from a game lane is linked both ways; refusals; the whole probe passes (97.5 s)"
+    },
     {
      "name": "Requests sent at once (tools/concurrency-check.py, #32)",
      "steps": null,
@@ -4356,7 +4363,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "RB5",
-     "what": "With the game running, start a REDnode test session so REDbridge's session can look over the hall outside V's apartment door; then run the test mod's second version: the light, the game's own things moved, scaled and restyled, and a road and a cable",
+     "what": "With the game running, start a REDnode test session so REDbridge's session can look over the hall outside V's apartment door; then run the test mod's second version: the light, the game's own things moved, scaled and restyled, a road, a cable and a traffic lane",
      "since": "2026-12-14"
     },
     {
@@ -4418,7 +4425,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-24 (#32 fixed and closed, 71b66ad; #22 and #26 closed after REDcode's RC50 and RC51; the release gate written as objects)"
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-26 (traffic lanes built, 76312c7; #34 terrain started, facts posted on the issue)"
   },
   {
    "name": "EDGEdeck",
