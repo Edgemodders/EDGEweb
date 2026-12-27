@@ -10385,7 +10385,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 17,
+   "ownerSeq": 18,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -10793,6 +10793,15 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Built 2026-12-26 at c41184c (the owner's go and choice that day). Tested against stand-ins for GitHub and Auth0: packages/server 212 (publish-api 8), extension 73; by script the extension's client against the server's real code (card, a 300 KB zip and a page picture as multipart, Publish's commit and release, a second start refused) and the Publish tab in headless Chrome (12 checks). Needs the EDGEmods GitHub App first (MD13), as test 7 does"
+    },
+    {
+     "name": "Connect an Assistant: each assistant this PC has, Claude Code and Codex through their commands, the five apps by an entry in their own settings file (R4d)",
+     "waits": "owner",
+     "ref": "MD18",
+     "steps": "docs/testing.md, test 12",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Built 2026-12-27 at 89c41f2 on EDGEfx's e7bebd5 pattern (the owner's yes for every tool, 2026-12-26 and 2026-12-27; Claude Code and Codex at 611b2d3). Tested on a scratch home with stand-in commands: extension 82 (connect 10). The steps that write the real settings files are the owner's"
     }
    ],
    "ownerSpotTests": [],
@@ -10898,6 +10907,11 @@ window.EDGE_STATUS = {
      "what": "Say what the Search and Filter rule asks of a view alone in its container, where VS Code draws no header line (EDGEmods' Mods view, REDsave's too; EDGEweb asks it on the results page): the panel's own lit boxes, each with its Clear (EDGEmods has them), or a line above the rows. Hand test 10 waits on it for its steps 2 and 5 to 7 (docs/testing.md, test 10). The owner, 2026-12-25: \"The panel's own lit boxes, each with its Clear, are enough there.\"",
      "since": "2026-12-21",
      "done": "2026-12-25"
+    },
+    {
+     "ref": "MD18",
+     "what": "Run hand test 12, Connect an Assistant, with the assistants you use (docs/testing.md, test 12). It writes your real settings files, and only for the rows you pick: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf or OpenCode by an entry in their own settings file, after a copy of the file is kept beside it",
+     "since": "2026-12-27"
     }
    ],
    "risks": [
@@ -10905,7 +10919,7 @@ window.EDGE_STATUS = {
     "Auth0 marks a GitHub sign-in's email unverified, so admin sign-in works through Google or email for now"
    ],
    "currentTests": "https://claude.ai/artifact/MRLbf9P9s4gkgBNZpfCni2#edgemods",
-   "checkedBy": "EDGEmods session, 2026-12-26 (publishing from VS Code VP1 to VP3 built at c41184c, hand test 11 waits on MD13; the line above the rows at 51275e2), EDGEmods session, 2026-12-25 (test 10 passed, MD17 done on the owner's rule at 886e4ec; the game folder repaired, holds lifted), EDGEmods session, 2026-12-24 (test 10 rerun by EDGEweb on bc4c3ad as expected but MD17; its stylesheet finding fixed at ca64862; EDGEdb sign-in built at bc4c3ad), EDGEmods session, 2026-12-24 (backups done since 2026-12-19, MD4 narrowed; EDGEdb scaffolded in its own repo), EDGEmods session, 2026-12-23 (the one Clear right of the funnel at f186ac1), EDGEmods session, 2026-12-23 (one Clear button, clear-all, at 67c1b61; test 10 steps 1, 6 and 7 follow it), EDGEmods session, 2026-12-21 (test 10 run by EDGEweb: partly, the header line waits on MD17; two small fixes at cc75d7b), EDGEmods session, 2026-12-21 (Search and Filter in the Mods view at a29f752, hand test 10 for a script), EDGEmods session, 2026-12-19 (MD16 narrowed: the authenticator code decided required in EDGEkit's chat), EDGEmods session, 2026-12-19 (sign-in works on the live site with all three methods), EDGEmods session, 2026-12-19 (R3h steps 6 and 7 passed on the live site; MD4 narrowed to the bucket and opening the site), EDGEmods session, 2026-12-19 (R3h steps 1 to 4 done on the server, the production Auth0 tenant set up; MD4 narrowed), EDGEmods session, 2026-12-18 (R3h steps 1 to 3 ran on the server, local only; deploy fixes at 405a275), EDGEmods session, 2026-12-15 (Current Tests page with anchors; nothing built since 13ac181), EDGEmods session, 2026-12-14 (Current Tests page made: tests 1, 2, 3, 4, 6, 8 and 9), EDGEmods session, 2026-12-13 (nothing built since 13ac181; MD16 added for the Editor's open questions and the old registry App), EDGEmods session, 2026-12-11 (BD3's deck saved with the account built at 13ac181; hand test 8 gains steps 11 and 12, MD14 widened), EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
+   "checkedBy": "EDGEmods session, 2026-12-27 (Connect an Assistant with the five apps at 89c41f2, hand test 12 and MD18), EDGEmods session, 2026-12-26 (publishing from VS Code VP1 to VP3 built at c41184c, hand test 11 waits on MD13; the line above the rows at 51275e2), EDGEmods session, 2026-12-25 (test 10 passed, MD17 done on the owner's rule at 886e4ec; the game folder repaired, holds lifted), EDGEmods session, 2026-12-24 (test 10 rerun by EDGEweb on bc4c3ad as expected but MD17; its stylesheet finding fixed at ca64862; EDGEdb sign-in built at bc4c3ad), EDGEmods session, 2026-12-24 (backups done since 2026-12-19, MD4 narrowed; EDGEdb scaffolded in its own repo), EDGEmods session, 2026-12-23 (the one Clear right of the funnel at f186ac1), EDGEmods session, 2026-12-23 (one Clear button, clear-all, at 67c1b61; test 10 steps 1, 6 and 7 follow it), EDGEmods session, 2026-12-21 (test 10 run by EDGEweb: partly, the header line waits on MD17; two small fixes at cc75d7b), EDGEmods session, 2026-12-21 (Search and Filter in the Mods view at a29f752, hand test 10 for a script), EDGEmods session, 2026-12-19 (MD16 narrowed: the authenticator code decided required in EDGEkit's chat), EDGEmods session, 2026-12-19 (sign-in works on the live site with all three methods), EDGEmods session, 2026-12-19 (R3h steps 6 and 7 passed on the live site; MD4 narrowed to the bucket and opening the site), EDGEmods session, 2026-12-19 (R3h steps 1 to 4 done on the server, the production Auth0 tenant set up; MD4 narrowed), EDGEmods session, 2026-12-18 (R3h steps 1 to 3 ran on the server, local only; deploy fixes at 405a275), EDGEmods session, 2026-12-15 (Current Tests page with anchors; nothing built since 13ac181), EDGEmods session, 2026-12-14 (Current Tests page made: tests 1, 2, 3, 4, 6, 8 and 9), EDGEmods session, 2026-12-13 (nothing built since 13ac181; MD16 added for the Editor's open questions and the old registry App), EDGEmods session, 2026-12-11 (BD3's deck saved with the account built at 13ac181; hand test 8 gains steps 11 and 12, MD14 widened), EDGEmods session, 2026-12-09 (Remote control written up and filed: EDGEkit#10, EDGEmobile#3), EDGEmods session, 2026-12-09 (the owner's Browser Deck look recorded, MD14 narrowed to steps 1, 2, 6 and 7; BD3's flag built at 93703e1), EDGEmods session, 2026-12-09 (Editor ED1 built, a prototype at /editor; hand test 9 and MD15; the Reviews sub-bar reads Reviews), EDGEmods session, 2026-12-08 (Browser Deck BD1 and BD2 built, hand test 8 and MD14), EDGEmods session, 2026-12-08 (release gates confirmed for release.html), EDGEmods session, 2026-12-07"
   },
   {
    "name": "EDGEguide",

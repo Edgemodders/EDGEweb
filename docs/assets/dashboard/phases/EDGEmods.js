@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmods"] = {
- "checkedBy": "EDGEmods session, 2026-12-26",
+ "checkedBy": "EDGEmods session, 2026-12-27",
  "phases": {
   "R1": {
    "summary": "The `edgemods.json` format: the small file in every mod's repository that says what the mod is, its files and what it needs. A validator explains any problem in plain words.",
@@ -348,8 +348,8 @@ window.EDGE_PHASES["EDGEmods"] = {
      "steps": [
       {
        "n": "1",
-       "do": "In VS Code, **EDGEmods: Connect an assistant (MCP)** › **Copy the Claude Code command**. Paste it in a terminal and run it, once",
-       "expect": "`claude mcp list` lists `edgemods` as connected"
+       "do": "In VS Code, **EDGEmods: Connect an Assistant (MCP)...** › **Connect Claude Code** (or **Copy the Claude Code command** and run it in a terminal)",
+       "expect": "\"EDGEmods is connected to Claude Code\", and `claude mcp list` lists `edgemods` as connected"
       },
       {
        "n": "2",
@@ -379,6 +379,29 @@ window.EDGE_PHASES["EDGEmods"] = {
      ],
      "report": "What the assistant said at each step, and whether VS Code asked.",
      "source": "EDGEmods docs/testing.md, test 4"
+    },
+    {
+     "name": "Connect an Assistant: each assistant this PC has, Claude Code and Codex through their commands, the five apps by an entry in their own settings file (R4d)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in VS Code, and the assistants you use",
+     "ref": "MD18",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "Connect an Assistant (MCP)... lists the assistants with how each reaches EDGEmods now, connects Claude Code and Codex through their own commands, and Claude Desktop, Gemini CLI, Cursor, Windsurf or OpenCode by an entry in their own settings file after keeping a copy of it. It writes your real settings, only for the rows you pick.",
+     "needs": [
+      "The extension's build from main in VS Code",
+      "One or more of the assistants installed"
+     ],
+     "steps": [
+      { "n": "1", "do": "**EDGEmods: Connect an Assistant (MCP)...** from the Command Palette", "expect": "A **Connect …** row for each assistant you have with its state, a **Copy the … command** or **Copy the … entry** row for each, then **Copy a JSON entry** and **Reveal the server file** last" },
+      { "n": "2", "do": "**Connect Claude Code** (if you have it)", "expect": "\"EDGEmods is connected to Claude Code\", once, and a note to connect again after an EDGEmods update; `claude mcp list` lists `edgemods`" },
+      { "n": "3", "do": "**Connect** one app you use, such as **Connect Claude Desktop**", "expect": "\"EDGEmods is connected to Claude Desktop: its entry is in …\", naming the copy kept beside the file; the entry has `--site` and `--editor` among its arguments, every other entry as it was" },
+      { "n": "4", "do": "Start that app again as the message says, and ask it to find a mod on EDGEmods", "expect": "Its EDGEmods tools answer (`mods_search`)" },
+      { "n": "5", "do": "Open the list again", "expect": "The rows you connected say \"connected\"" }
+     ],
+     "report": "The step that went otherwise, and the EDGEmods output channel's lines starting MCP:.",
+     "source": "EDGEmods docs/testing.md, test 12"
     },
     {
      "name": "An assistant (an agent in VS Code, or Claude Code) finds the test mod, its details and its install plan through the EDGEmods MCP server (R4d, first part)",
@@ -1044,8 +1067,8 @@ window.EDGE_PHASES["EDGEmods"] = {
      "steps": [
       {
        "n": "1",
-       "do": "In VS Code, **EDGEmods: Connect an assistant (MCP)** › **Copy the Claude Code command**. Paste it in a terminal and run it, once",
-       "expect": "`claude mcp list` lists `edgemods` as connected"
+       "do": "In VS Code, **EDGEmods: Connect an Assistant (MCP)...** › **Connect Claude Code** (or **Copy the Claude Code command** and run it in a terminal)",
+       "expect": "\"EDGEmods is connected to Claude Code\", and `claude mcp list` lists `edgemods` as connected"
       },
       {
        "n": "2",
