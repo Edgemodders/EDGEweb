@@ -143,7 +143,7 @@ If EDGEfx cannot use a key, the From Words box says why, with a button in place 
 | You told REDcode that EDGEfx may not use your OpenAI key. Its Keys view can change that. | **Show Keys** | Opens REDcode's Keys view |
 | Pictures from words need a newer REDcode. | **Show REDcode** | Opens REDcode in the Extensions view, to update it |
 
-{% include shot.html caption="From Words... before an OpenAI key is set" shows="The Picture page with From Words... open and no OpenAI key set: the notice that pictures from words are drawn by OpenAI, a paid service, with Add Key... in place of Generate" %}
+{% include shot.html src="/assets/shots/edgefx/pictures-from-words-before-an-openai-key-is-set.png" caption="From Words... before an OpenAI key is set" alt="EDGEfx's Picture page for the picture of fire, with From Words... open and a licking flame typed in. Below, a notice says that pictures from words are drawn by OpenAI, a paid service, and that you need a key of your own, with an Add Key... button where Generate would be." %}
 
 ### What is drawn
 

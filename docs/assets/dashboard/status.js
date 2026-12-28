@@ -146,17 +146,17 @@ window.EDGE_STATUS = {
   }
  },
  "shots": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 390,
-  "missing": 90,
+  "taken": 394,
+  "missing": 89,
   "game": 68,
-  "editor": 22,
+  "editor": 21,
   "byTool": [
    {
     "tool": "EDGEfx",
     "game": 32,
-    "editor": 2
+    "editor": 1
    },
    {
     "tool": "EDGEchat",
