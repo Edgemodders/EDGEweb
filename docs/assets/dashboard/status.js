@@ -13643,7 +13643,6 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "The server session starts the install (docs/install-database.md, Parts A to C) once the owner says go in its own session (GD5); its read-only checks passed on 2026-12-28",
-    "The database admin's EDGEmods sign-in, for EDGEdb's own allow list (GD6)",
     "Signing in from VS Code is tried with the EDGEdb extension (DB4); from a browser, once EDGEdb is on the server (DB3)"
    ],
    "ownerActions": [
@@ -13679,7 +13678,8 @@ window.EDGE_STATUS = {
     {
      "ref": "GD6",
      "what": "Send the EDGEmods session, in chat, the sign-in the database admin uses on edgemods.ai, so they can be added to EDGEdb's own allow list (EDGEMODS_EDGEDB_USERS) without being an EDGEmods admin",
-     "since": "2026-12-28"
+     "since": "2026-12-28",
+     "done": "2026-12-28"
     }
    ],
    "risks": [
