@@ -44,12 +44,13 @@ const handoff = (() => {
     const body = (t, sitting) => ({ tool, ref: t.ref ?? "", title: t.title, build: t.build ?? "", before: t.before ?? "", sitting,
       steps: t.steps.map((s) => ({ step: String(s.step), do: s.do, see: s.see ?? "" })), state: "new", asked: new Date().toISOString() });
 
-    // Wakes EDGEweb's session if it is open. The request is saved already, so a no here loses nothing.
+    // Wakes the session that keeps this page, which tells EDGEweb's. EDGEweb's own is woken only by a page the owner named to it.
+    // The request is saved already, so a no here loses nothing.
     const wake = async (at, title, keys) => {
       try {
         if (!comments || (await comments.canSendToClaude()) !== "available") return false;
         await comments.sendToClaude({ anchor: await comments.anchorFor(at), text:
-          `For EDGEweb's session only. The session that keeps this page: leave this one alone.\nThe owner handed over "${title}" of ${tool}. The request is in this page's database: ${keys.map((k) => `handoffs/${k}`).join(", ")}.` });
+          `A request for EDGEweb's session. The session that keeps this page: send EDGEweb's session these lines, and do nothing else with them.\nThe owner handed over "${title}" of ${tool}. The request is in this page's database: ${keys.map((k) => `handoffs/${k}`).join(", ")}.` });
         return true;
       } catch { return false; }
     };
@@ -61,7 +62,7 @@ const handoff = (() => {
       const awake = ok.length ? await wake(at, title, ok) : false;
       keys.forEach((k) => working.delete(k));
       note.textContent = ok.length < keys.length ? `${keys.length - ok.length} of ${keys.length} could not be saved. Press again.`
-        : awake ? "EDGEweb was told now." : "Saved. EDGEweb reads it at its next nightly run, or when you tell it.";
+        : awake ? "Sent. EDGEweb answers here." : "Saved. EDGEweb reads it at its next nightly run, or when you tell it.";
       paint();
     };
 
