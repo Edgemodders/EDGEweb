@@ -5,7 +5,7 @@
 // 1. Declare first (add to what the page declares now, keep the rest):
 //      "comments": {}
 //      db rule: { "path": "handoffs", "read": "admin", "write": "owner" }
-// 2. After the page has drawn its tests, call it once:
+// 2. After the page has drawn its tests, call it once (on a page for several tools: once for each tool):
 //      handoff({
 //        tool: "EDGEdirector",
 //        tests: [{ key: "DR14-J-r1", ref: "DR14", title: "J The camera spike", build: "Camera spike 0.1.0",
@@ -32,7 +32,8 @@ const handoff = (() => {
 .ho-ans b{margin-right:6px}.ho-who[data-who=owner]{color:var(--yel,#8a6a00)}.ho-who[data-who=script],.ho-who[data-who=game]{color:var(--cyan,#007f99)}.ho-bad{color:var(--red,#b3261e)}@media(pointer:coarse){.ho button{padding-block:10px}}`;
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = String(text); return e; };
   const when = (at) => { const d = new Date(at); return isNaN(d) ? "" : d.toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }); };
-  const same = (a, b) => a.build === b.build && JSON.stringify((a.steps ?? []).map((s) => [s.step, s.do, s.see])) === JSON.stringify(b.steps.map((s) => [s.step, s.do, s.see]));
+  // A step taken off the page since is no change: only a new build, or a step that is new or reworded, is.
+  const same = (a, b) => a.build === (b.build ?? "") && b.steps.every((s) => (a.steps ?? []).some((x) => x.step === String(s.step) && x.do === s.do && x.see === (s.see ?? "")));
 
   return async ({ tool, tests, sittings = [] }) => {
     const [db, user, comments] = await Promise.all(["db", "user", "comments"].map((n) => Promise.resolve(window.claude?.use(n)).catch(() => null)));
