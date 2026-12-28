@@ -5351,7 +5351,7 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "waits": "nothing",
      "ref": "EB19",
-     "note": "Passed 2026-12-22 on test 41, all 6 steps. The owner then asked for the box at the top, above the tree: moved (016c315), with one Look (R1) at the next deploy. Asked for by the owner in EB15's run and built 2026-12-22 (021182f): a filter box at the bottom of the Library drawer, the tree by name with the folders around what matches. Deployed as 0.14.1 test 40 on 2026-12-22, with the scene-switch fix found in EB15 (8dcc032) and the instanced entries' fly-to (c305781). docs/testing.md, \"The Library drawer's filter\""
+     "note": "Passed 2026-12-22 on test 41, all 6 steps. The owner then asked for the box at the top, above the tree: moved (016c315); its check R1 passed by EDGEweb's script on 2026-12-28 (e943b35). Asked for by the owner in EB15's run and built 2026-12-22 (021182f): a filter box at the bottom of the Library drawer, the tree by name with the folders around what matches. Deployed as 0.14.1 test 40 on 2026-12-22, with the scene-switch fix found in EB15 (8dcc032) and the instanced entries' fly-to (c305781). docs/testing.md, \"The Library drawer's filter\""
     },
     {
      "name": "B3e-1 Paths in the editor (Unreleased, in game; B3e)",
@@ -5837,7 +5837,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EB23",
-     "what": "On 0.14.1 test 42 (deployed 2026-12-26), on R0's Watson street (the session can teleport V): run \"Decals\" (8 steps), \"R1 Destruction nodes in the picker\" (5 steps), EB5's step 4 and one Look at the Library filter box now at the top. The Current Tests page has Pass, Fail and Notes on every step; tell the session when done. docs/testing.md",
+     "what": "On 0.14.1 test 42 (deployed 2026-12-26), on R0's Watson street (the session can teleport V): run \"Decals\" (8 steps), \"R1 Destruction nodes in the picker\" (5 steps), and EB5's step 4 (the Library filter box at the top passed by EDGEweb's script on 2026-12-28). The Current Tests page has Pass, Fail and Notes on every step; tell the session when done. docs/testing.md",
      "since": "2026-12-26"
     },
     {
