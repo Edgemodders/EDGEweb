@@ -4252,21 +4252,26 @@ window.EDGE_STATUS = {
      },
      {
       "id": "TS",
-      "title": "Terrain (step 11, REDbridge #34, for EDGEmap's T3 and EDGEworld's W4; started 2026-12-26 at the owner's word): 2.51 keeps terrain as plain nodes (surface mesh per 64 m cell, PhysX height-field collision at 0.5 m, far stand-ins), so they look writable. Order: height-field collision first, then the surface meshes, then the far stand-in, later roads and plants",
+      "title": "Terrain (step 11, REDbridge #34, for EDGEmap's T3 and EDGEworld's W4; the owner put it next on 2026-12-28). Step 1, collision, built on main 2026-12-28 (bd85af9): a terrain object (a greyscale height PNG with origin, spacing and range) becomes the game's own terrain collision cells; a game cell baked again comes back within 1 mm; not yet tried in the game. Next: the surface meshes, then the far stand-in, later roads and plants",
       "status": "in progress"
+     },
+     {
+      "id": "WC",
+      "status": "planned",
+      "title": "window.capture (REDbridge #35, for EDGEfactory's Game block): live JPEG pictures of the game's window as notifications, behind --windows; accepted 2026-12-28 with its shape, queued after terrain's first step"
      }
     ]
    },
    "nextRelease": {
     "version": "0.26.0",
     "needs": [
-     "RB5's second run, with roads, cables and a traffic lane",
+     "RB5's second run, with roads, cables, a traffic lane and a terrain",
      "The owner's go for a release run"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "Roads, cables and traffic lanes (bf64a0a, 76312c7) tried in the game, in RB5's second run",
+      "what": "Roads, cables, traffic lanes and terrain collision (bf64a0a, 76312c7, bd85af9) tried in the game, in RB5's second run",
       "refs": [
        "RB5"
       ]
@@ -4276,9 +4281,16 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-26 (sound banks and #32's fix need no game; roads, cables and traffic lanes need RB5's second run)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-28 (sound banks and #32's fix need no game; roads, cables, traffic lanes and terrain collision need RB5's second run)"
    },
    "handTests": [
+    {
+     "name": "Terrain collision from a height PNG (sector.build terrain, #34 step 1)",
+     "steps": null,
+     "status": "passed",
+     "ranBy": "script",
+     "note": "2026-12-28, bd85af9, game 2.51: one of the game's own cells baked again from a PNG comes back with the game's header and every sample within 0.6 mm, its node where the game's stands; a test ground gets a cell per 128 m square, holes outside it, heights within 1 cm; refusals; the whole probe passes (99 s)"
+    },
     {
      "name": "Traffic lanes read and written (traffic.lanes, traffic.build)",
      "steps": null,
@@ -4543,7 +4555,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "RB5",
-     "what": "With the game running, start a REDnode test session so REDbridge's session can look over the hall outside V's apartment door; then run the test mod's second version: the light, the game's own things moved, scaled and restyled, a road, a cable and a traffic lane",
+     "what": "With the game running, start a REDnode test session so REDbridge's session can look over the hall outside V's apartment door; then run the test mod's second version: the light, the game's own things moved, scaled and restyled, a road, a cable, a traffic lane and a patch of terrain",
      "since": "2026-12-14"
     },
     {
@@ -4605,7 +4617,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-26 (traffic lanes built, 76312c7; #34 terrain started, facts posted on the issue)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-28 (#34 step 1 built, bd85af9; #35 accepted and queued; the folder rule written into CLAUDE.md at the owner's word)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
