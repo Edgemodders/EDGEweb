@@ -30,11 +30,25 @@ const handoff = (() => {
 .ho button:hover{text-decoration:underline}.ho button:focus-visible{outline:2px solid currentColor;outline-offset:2px}.ho button:disabled{opacity:.5;cursor:default}.ho [hidden]{display:none}
 .ho-say{color:var(--dim,#667)}.ho-ans{border:1px solid var(--line,#8885);border-left:3px solid var(--cyan,#007f99);border-radius:4px;padding:10px 12px;margin-top:4px}
 .ho-ans p{margin:0 0 6px}.ho-ans ul{list-style:none;margin:0;padding:0}.ho-ans li{padding:5px 0;border-top:1px solid var(--line,#8885);overflow-wrap:anywhere}
-.ho-ans b{margin-right:6px}.ho-who[data-who=owner]{color:var(--yel,#8a6a00)}.ho-who[data-who=script],.ho-who[data-who=game]{color:var(--cyan,#007f99)}.ho-bad{color:var(--red,#b3261e)}@media(pointer:coarse){.ho button{padding-block:10px}}`;
+.ho-ans b{margin-right:6px}.ho-who[data-who=owner]{color:var(--yel,#8a6a00)}.ho-who[data-who=script],.ho-who[data-who=game]{color:var(--cyan,#007f99)}.ho-bad{color:var(--red,#b3261e)}.ho-row{margin:6px 0 0;font-size:14px;font-weight:600;color:var(--cyan,#007f99)}.ho-row[data-r=bad]{color:var(--red,#b3261e)}.ho-row[data-r=owner]{color:var(--yel,#8a6a00)}@media(pointer:coarse){.ho button{padding-block:10px}}`;
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = String(text); return e; };
   const when = (at) => { const d = new Date(at); return isNaN(d) ? "" : d.toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }); };
   // A step taken off the page since is no change: only a new build, or a step that is new or reworded, is.
   const same = (a, b) => a.build === (b.build ?? "") && b.steps.every((s) => (a.steps ?? []).some((x) => x.step === String(s.step) && x.do === s.do && x.see === (s.see ?? "")));
+
+  // EDGEweb's word in the step's own row, beside Pass and Fail: those two stay the tester's answer and are never pressed for them.
+  // The row is found by its feedback key, <key>-<step>, on the element with data-k.
+  const ROW = { script: "EDGEweb runs this", game: "EDGEweb runs this with the game open", owner: "Needs you" };
+  const mark = (t, d) => {
+    for (const b of document.querySelectorAll("[data-k]")) {
+      const s = t.steps.find((x) => clean(b.dataset.k) === `${t.key}-${clean(x.step)}`); if (!s) continue;
+      const v = d?.answer?.steps?.[s.step]; let m = b.parentElement.querySelector(":scope > .ho-row");
+      if (!v) { m?.remove(); continue; }
+      if (!m) { m = el("p", "ho-row"); b.after(m); }
+      m.dataset.r = v.result === "not as expected" ? "bad" : v.result === "as expected" ? "good" : v.who ?? "";
+      m.textContent = v.result === "not as expected" ? "EDGEweb ran this: failed" : v.result === "as expected" ? "EDGEweb ran this: as expected" : v.result ? "EDGEweb: not run" : ROW[v.who] ?? "";
+    }
+  };
 
   const clean = (k) => String(k).replace(/[^\w.~:@+-]/g, "-");
 
@@ -89,7 +103,7 @@ const handoff = (() => {
         go.textContent = done ? "Ask EDGEweb again" : "Hand to EDGEweb";
         go.disabled = back.disabled = !known.size || working.has(t.key);
         say.textContent = waiting(t.key) ? `Handed to EDGEweb ${when(d.asked)}. No answer yet.` : "";
-        ans.hidden = !done; ans.replaceChildren();
+        ans.hidden = !done; ans.replaceChildren(); mark(t, done && same(d, t) ? d : null);
         if (!done) return;
         if (!working.has(t.key)) note.textContent = "";
         const head = el("p"); head.append(el("b", "", `EDGEweb, ${when(a.ranAt || a.at)}:`), String(a.summary ?? "")); ans.append(head);
