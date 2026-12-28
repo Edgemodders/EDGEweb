@@ -4066,6 +4066,16 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 8,
     "steps": 21,
+    "refs": [
+     "RC53",
+     "RC54",
+     "RC55",
+     "RC56",
+     "RC57",
+     "RC58",
+     "RC59",
+     "RC60"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -4599,6 +4609,7 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
+    "refs": [],
     "counted": "2026-12-28"
    }
   },
@@ -5099,6 +5110,12 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 6,
     "steps": 32,
+    "refs": [
+     "ED8",
+     "ED9",
+     "ED13",
+     "ED17"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -5936,6 +5953,10 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 4,
     "steps": 15,
+    "refs": [
+     "EB23",
+     "EB24"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -6299,6 +6320,10 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 2,
     "steps": 6,
+    "refs": [
+     "EW15",
+     "EW16"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -7020,6 +7045,9 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 1,
     "steps": 6,
+    "refs": [
+     "EM21"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -7558,6 +7586,11 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 4,
     "steps": 22,
+    "refs": [
+     "EQ11",
+     "EQ12",
+     "EQ21"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -7979,6 +8012,12 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 4,
     "steps": 26,
+    "refs": [
+     "EH9",
+     "EH10",
+     "EH11",
+     "EH12"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -8230,6 +8269,10 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 2,
     "steps": 16,
+    "refs": [
+     "EK7",
+     "EK8"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -8474,6 +8517,11 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 3,
     "steps": 21,
+    "refs": [
+     "EC4",
+     "EC5",
+     "EC6"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -9451,6 +9499,14 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 6,
     "steps": 26,
+    "refs": [
+     "EF14",
+     "EF15",
+     "EF17",
+     "EF18",
+     "EF20",
+     "EF21"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -9639,6 +9695,9 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 1,
     "steps": 3,
+    "refs": [
+     "NP2"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -10288,6 +10347,15 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 7,
     "steps": 59,
+    "refs": [
+     "DR1",
+     "DR10",
+     "DR11",
+     "DR13",
+     "DR14",
+     "DR20",
+     "DR23"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -10609,6 +10677,10 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 2,
     "steps": 28,
+    "refs": [
+     "MB6",
+     "MB7"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -11153,6 +11225,14 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 8,
     "steps": 54,
+    "refs": [
+     "MD7",
+     "MD9",
+     "MD12",
+     "MD14",
+     "MD15",
+     "MD18"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -11342,6 +11422,10 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 2,
     "steps": 8,
+    "refs": [
+     "EG4",
+     "EG5"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -11678,6 +11762,10 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 3,
     "steps": 20,
+    "refs": [
+     "MP12",
+     "MP13"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -11919,6 +12007,12 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 7,
     "steps": 98,
+    "refs": [
+     "ES4",
+     "ES5",
+     "ES7",
+     "ES9"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -12574,6 +12668,12 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 6,
     "steps": 31,
+    "refs": [
+     "FX30",
+     "FX31",
+     "FX32",
+     "FX33"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -13456,6 +13556,11 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 3,
     "steps": 22,
+    "refs": [
+     "FT24",
+     "FT26",
+     "FT30"
+    ],
     "counted": "2026-12-28"
    }
   },

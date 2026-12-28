@@ -16,7 +16,7 @@ date never falls behind the nightly run. `--refs` leaves it alone.
 It also checks the hand tests and only reports: one that is not passed must say what it waits on
 (`waits`: owner, script, other or nothing), and one that waits on the owner must name an open owner
 action by `ref`. It also reports a Current Tests page without its count (`currentTestCount`: tests,
-steps, counted), which the chart at the top of the dashboard draws.
+steps, refs, counted), which the chart at the top of the dashboard draws.
 `python tools/dashboard/refresh.py --check` does only these checks and writes nothing.
 
 Run from the EDGEweb folder:  python tools/dashboard/refresh.py
@@ -110,7 +110,8 @@ def test_check(data):
 
 def count_check(data):
     """Prints each tool with a Current Tests page whose count (currentTestCount, the dashboard's top
-    chart) is missing or is not whole numbers with the day of the count. It changes nothing."""
+    chart) is missing or is not whole numbers with the day of the count, and each whose `refs` do not
+    name open owner items: the chart takes a test's age from its item's `since`. It changes nothing."""
     found = 0
     for tool in data["tools"]:
         if not str(tool.get("currentTests") or "").startswith("https://claude.ai/"):
@@ -120,8 +121,18 @@ def count_check(data):
         if not all(type(count.get(k)) is int and count[k] >= 0 for k in ("tests", "steps")) or not count.get("counted"):
             found += 1
             print(f'{tool["name"]}: its Current Tests page has no count: "currentTestCount": '
-                  '{ "tests": 0, "steps": 0, "counted": "the date" }', file=sys.stderr)
-    print(f"{found} Current Tests pages without a count" if found else "every Current Tests page has its count")
+                  '{ "tests": 0, "steps": 0, "refs": [], "counted": "the date" }', file=sys.stderr)
+            continue
+        items = (tool.get("ownerActions") or []) + (tool.get("ownerSpotTests") or [])
+        open_refs = {i.get("ref") for i in items if isinstance(i, dict) and i.get("since") and not i.get("done")
+                     and str(i.get("status", "")).lower() not in PASSED}
+        refs = count.get("refs") or []
+        wrong = [str(r) for r in refs if r not in open_refs]
+        if wrong or (count["tests"] and not refs):
+            found += 1
+            print(f'{tool["name"]}: its Current Tests count ' + (f'names {", ".join(wrong)}, not an open owner item'
+                  if wrong else 'has no "refs"'), file=sys.stderr)
+    print(f"{found} Current Tests counts to correct" if found else "every Current Tests page has its count and refs")
     return found
 
 

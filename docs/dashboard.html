@@ -75,11 +75,16 @@ a.kpi:hover { border-color: var(--cyan); }
 .ctcol { flex: 1 1 0; min-width: 0; text-decoration: none; color: var(--dim); font-family: var(--mono); font-size: 12px; }
 .ctcol .plot { height: 150px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; border-bottom: 1px solid var(--dim); }
 .ctcol .v { color: var(--fg); line-height: 1; margin-bottom: 5px; } .ctcol.zero .v { color: var(--dim); }
-.ctcol .b { width: 62%; max-width: 24px; background: var(--cyan); border-radius: 4px 4px 0 0; }
+.ctcol .b { width: 62%; max-width: 24px; background: var(--age, #5b6377); border-radius: 4px 4px 0 0; }
+/* how long the oldest test has waited, newest to oldest */
+.ag0 { --age: #19f3ff; } .ag1 { --age: #4aa8e0; } .ag2 { --age: #f5b942; } .ag3 { --age: #f0693a; } .ag4 { --age: #c21f36; }
+.ctbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 8px; font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.ctbar .grp { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; } .ctbar .grp.sort { gap: 6px; }
+.ctbar .key::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; background: var(--age, #5b6377); }
 .ctcol .x { height: 92px; position: relative; }
 .ctcol .x span { position: absolute; top: 8px; left: 50%; white-space: nowrap; font-size: 11px; transform-origin: 0 50%; transform: rotate(50deg); }
 .ctcol:hover .plot, .ctcol:focus-visible .plot { background: var(--panel-2); }
-.ctcol:hover .b, .ctcol:focus-visible .b { background: var(--yellow); }
+.ctcol:hover .b, .ctcol:focus-visible .b { outline: 2px solid var(--fg); outline-offset: 1px; }
 .ctcol:hover .x, .ctcol:focus-visible .x { color: var(--fg); }
 .ctcol:focus-visible { outline: 2px solid var(--yellow); outline-offset: -2px; }
 
@@ -198,6 +203,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   <div class="asof" id="asof"></div>
   <figure class="ctbox" id="ctBox" hidden>
     <figcaption><span class="ctt">Open Current Tests by tool</span><span class="cts" id="ctSum"></span></figcaption>
+    <div class="ctbar"><span class="grp sort" role="group" aria-label="Sort the bars"><span>Sort</span><button class="chip" type="button" data-ctsort="tests">Most tests</button><button class="chip" type="button" data-ctsort="age">Longest wait</button></span><span class="grp" id="ctKey"></span></div>
     <div class="ctscroll"><div class="ctchart" id="ctChart"></div></div>
   </figure>
   <div class="kpis" id="kpis"></div>
@@ -317,7 +323,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
       <pre class="how">python tools/dashboard/refresh.py</pre>
       <p>What waits on the owner: each entry of <code>ownerActions</code> is <code>{ "ref", "what", "since" }</code>, and an open entry of <code>ownerSpotTests</code> has <code>ref</code> and <code>since</code> too. The owner names an item by its ref (RA1). Never change a ref or use one twice. For a new item write <code>what</code> and <code>since</code> and leave <code>ref</code> out: <code>python tools/dashboard/refresh.py --refs</code> gives it the next number. When the owner finishes an item, leave it in place and add <code>"done": "the date"</code>: its row is then struck through. Its number is not used again. An entry of <code>waitingOn</code> that is met stays too, with <code>"done"</code> and the date, and so does a line of <code>risks</code> that no longer holds: it becomes <code>{ "what", "done" }</code>.</p>
       <p>Hand tests: one that is not passed says what it waits on, in <code>waits</code>: <code>owner</code> (the owner must run it, or part of it), <code>script</code> (a Claude session can run it by script), <code>other</code> (something else comes first; the note says what) or <code>nothing</code> (it holds up no release, phase or wiki claim; the note says why it is kept). A test with <code>"waits": "owner"</code> also has <code>ref</code>, the ref of the open entry of <code>ownerActions</code> that covers it; several tests run in one sitting may share one. <code>python tools/dashboard/refresh.py --check</code> lists the tests that miss either.</p>
-      <p>Current Tests: the chart at the top draws <code>currentTestCount</code> in the tool's entry, <code>{ "tests", "steps", "counted" }</code>: how many tests the tool's Current Tests page asks for now, how many steps they have in all, and the day they were counted. The session that keeps the page writes it whenever it republishes the page. A page with none has 0 and 0. On a page shared by several tools each tool counts its own part. <code>python tools/dashboard/refresh.py --check</code> lists a tool whose page has no count.</p>
+      <p>Current Tests: the chart at the top draws <code>currentTestCount</code> in the tool's entry, <code>{ "tests", "steps", "refs", "counted" }</code>: how many tests the tool's Current Tests page asks for now, how many steps they have in all, the refs of the owner items they belong to, and the day they were counted. A bar's color is the age of the oldest of those items, from its <code>since</code>. The session that keeps the page writes it whenever it republishes the page. A page with none has 0 and 0. On a page shared by several tools each tool counts its own part. <code>python tools/dashboard/refresh.py --check</code> lists a tool whose page has no count, or whose refs are not open owner items.</p>
       <p>Phase pages: each block in Build plans opens <code>phase.html?tool=&lt;Tool&gt;&amp;phase=&lt;id&gt;</code>. Its details, and the tests written out step by step, are one file per tool, <code>docs/assets/dashboard/phases/&lt;Tool&gt;.js</code>, kept by the tool's own session. The fields are in <code>tools/dashboard/phases.md</code>, and <code>python tools/dashboard/phases.py</code> checks the files and lists the phases with tests pending that have no test written.</p>
       <p>Release readiness: <code>release.html</code> draws each tool's <code>nextRelease</code>. Beside <code>version</code> and <code>needs</code> it has <code>state</code>, one of <code>ready</code> (built and tested; only the owner's go is left), <code>gated</code> (built; a test or another tool's work is open), <code>building</code>, <code>nothing gathered</code> or <code>no release planned</code>, and <code>gates</code>, a list of <code>{ "what", "refs", "go", "after", "done" }</code>: <code>refs</code> are the IDs of the owner items that meet the gate, <code>go</code> marks a gate only the owner's word meets, <code>after</code> one that may also be met after the release, and <code>done</code> is the day it was met (a met gate stays). The tool's own session keeps them and signs <code>gatesBy</code>; without it the card says it is a first pass. <code>python tools/dashboard/refresh.py --check</code> lists a state its gates do not bear out, and a ref that is unknown.</p>
       <p>Missing screenshots: <code>python tools/dashboard/shots.py</code> counts the placeholders left on the wiki and the platform page and writes <code>shots</code>; with <code>--html &lt;file&gt;</code> it also writes the image dossier&rsquo;s page, which is then published to the artifact at <code>shots.dossier</code>.</p>
@@ -450,23 +456,46 @@ function draw() {
   var plural = function (n, one, many) { return n + " " + (n === 1 ? one : many); };
   // The chart at the top: how many tests each tool's Current Tests page asks for now, and their steps (currentTestCount in the tool's entry,
   // written by the session that keeps the page). A tool without a page has a dash, and its column goes to its card.
+  // The color is how long the oldest of them has waited: `refs` names the tests' owner items, and an item's `since` is the day it was first listed.
   (function () {
     var num = function (n) { return typeof n === "number" && n >= 0 ? n : null; };
+    var AGES = [[3, "3 days or less"], [7, "4 to 7 days"], [14, "8 to 14 days"], [28, "15 to 28 days"], [Infinity, "over 4 weeks"]];
+    // Whole days between two dates of the calendar, so a test listed today has waited 0 days whatever the hour.
+    var now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    var waited = function (since) { var d = /^\d{4}-\d\d-\d\d$/.test(since || "") ? Date.parse(since) : NaN; return isNaN(d) ? null : Math.max(0, Math.round((today - d) / 864e5)); };
     var cols = tools.map(function (t, i) {
-      var c = t.currentTestCount || {}, u = ctUrl(t.name);
-      return { name: t.name, i: i, url: u, tests: u ? num(c.tests) : null, steps: u ? num(c.steps) : null, counted: c.counted };
-    }).sort(function (a, b) { return (b.tests == null ? -1 : b.tests) - (a.tests == null ? -1 : a.tests) || (b.url ? 1 : 0) - (a.url ? 1 : 0) || a.i - b.i; });
+      var c = t.currentTestCount || {}, u = ctUrl(t.name), old = null;
+      if (u && c.tests) (c.refs || []).forEach(function (r) {
+        var it = owner.concat(spots).filter(function (x) { return x.ref === r && x.tool === t.name; })[0], w = it ? waited(it.since) : null;
+        if (w != null && (!old || w > old.days)) old = { ref: r, since: it.since, days: w };
+      });
+      return { old: old, name: t.name, i: i, url: u, tests: u ? num(c.tests) : null, steps: u ? num(c.steps) : null, counted: c.counted };
+    });
+    var byTests = function (a, b) { return (b.tests == null ? -1 : b.tests) - (a.tests == null ? -1 : a.tests) || (b.url ? 1 : 0) - (a.url ? 1 : 0) || a.i - b.i; };
+    var wait = function (c) { return c.old ? c.old.days : c.tests ? -1 : -2; };
+    var byAge = function (a, b) { return wait(b) - wait(a) || byTests(a, b); };
+    var sort = "tests"; try { if (localStorage.getItem("edge-dash-ct-sort") === "age") sort = "age"; } catch (e) {}
     var top = Math.max.apply(null, cols.map(function (c) { return c.tests || 0; }).concat([1]));
     var total = function (key) { return cols.reduce(function (n, c) { return n + (c[key] || 0); }, 0); };
     $("ctSum").innerHTML = "<b>" + total("tests") + "</b> tests &middot; <b>" + total("steps") + "</b> steps &middot; a bar opens the tool's Current Tests page";
-    $("ctChart").innerHTML = cols.map(function (c) {
+    $("ctKey").innerHTML = "<span>Oldest test has waited</span>" + AGES.map(function (a, i) { return '<span class="key ag' + i + '">' + a[1] + "</span>"; }).join("") +
+      (cols.some(function (c) { return c.tests && !c.old; }) ? '<span class="key">not known</span>' : "");
+    var chips = [].slice.call(document.querySelectorAll("[data-ctsort]"));
+    var drawCt = function () {
+    chips.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.ctsort === sort)); });
+    $("ctChart").innerHTML = cols.slice().sort(sort === "age" ? byAge : byTests).map(function (c) {
+      var age = c.old ? "Oldest: " + c.old.ref + ", waiting " + (c.old.days ? plural(c.old.days, "day", "days") : "since today") : c.tests ? "Age not known" : "";
+      var ag = c.old ? " ag" + AGES.map(function (a) { return c.old.days <= a[0]; }).indexOf(true) : "";
       var open = c.tests == null ? (c.url ? "not counted yet" : "no Current Tests page") : plural(c.tests, "open test", "open tests");
       var steps = c.steps == null ? "" : plural(c.steps, "test step", "test steps") + " in all";
       var go = c.url ? "Click to open its Current Tests page" : "Click to go to its card";
-      var tipHtml = "<b>" + esc(c.name) + "</b><br>" + open + (steps ? "<br>" + steps : "") + (c.counted && c.tests != null ? "<br><small>Counted " + esc(c.counted) + "</small>" : "") + "<br><small>" + go + "</small>";
-      return '<a class="ctcol' + (c.tests ? "" : " zero") + '" href="' + (c.url ? esc(c.url) + '" target="_blank" rel="noopener' : "#" + anchor(c.name)) + '" data-tip="' + esc(tipHtml) + '" aria-label="' + esc(c.name + ": " + open + (steps ? ", " + steps : "") + ". " + go) + '">' +
+      var tipHtml = "<b>" + esc(c.name) + "</b><br>" + open + (steps ? "<br>" + steps : "") + (age ? "<br>" + esc(age) + (c.old && c.old.days ? " <small>(since " + esc(c.old.since) + ")</small>" : "") : "") + (c.counted && c.tests != null ? "<br><small>Counted " + esc(c.counted) + "</small>" : "") + "<br><small>" + go + "</small>";
+      return '<a class="ctcol' + ag + (c.tests ? "" : " zero") + '" href="' + (c.url ? esc(c.url) + '" target="_blank" rel="noopener' : "#" + anchor(c.name)) + '" data-tip="' + esc(tipHtml) + '" aria-label="' + esc(c.name + ": " + open + (steps ? ", " + steps : "") + (age ? ". " + age : "") + ". " + go) + '">' +
         '<span class="plot"><span class="v">' + (c.tests == null ? "&ndash;" : c.tests) + "</span>" + (c.tests ? '<span class="b" style="height:' + Math.max(3, Math.round(c.tests / top * 122)) + 'px"></span>' : "") + '</span><span class="x" style="display:block"><span>' + esc(c.name) + "</span></span></a>";
     }).join("");
+    };
+    chips.forEach(function (b) { b.addEventListener("click", function () { sort = b.dataset.ctsort; try { localStorage.setItem("edge-dash-ct-sort", sort); } catch (e) {} drawCt(); }); });
+    drawCt();
     $("ctBox").hidden = false;
   })();
   // Section 01 and the Backburner section are the same table over two halves of the list: each has its own tool list and sort.
