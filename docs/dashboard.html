@@ -65,6 +65,24 @@ a.kpi:hover { border-color: var(--cyan); }
 .barrow .v { color: var(--fg); text-align: right; }
 .barrow a { color: var(--dim); text-decoration: none; } .barrow a:hover { color: var(--cyan); }
 
+/* the chart at the top: one column per tool, as high as its count of open Current Tests */
+.ctbox { margin: 26px 0 0; border: 1px solid var(--line); background: var(--panel); padding: 12px 14px 10px; }
+.ctbox figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 18px; flex-wrap: wrap; }
+.ctbox .ctt { font-family: var(--display); font-weight: 600; letter-spacing: .05em; text-transform: uppercase; font-size: 17px; }
+.ctbox .cts { font-family: var(--mono); font-size: 12px; color: var(--dim); } .ctbox .cts b { color: var(--fg); font-weight: 500; }
+.ctscroll { overflow-x: auto; }
+.ctchart { display: flex; min-width: 860px; padding: 8px 20px 0 0; }
+.ctcol { flex: 1 1 0; min-width: 0; text-decoration: none; color: var(--dim); font-family: var(--mono); font-size: 12px; }
+.ctcol .plot { height: 150px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; border-bottom: 1px solid var(--dim); }
+.ctcol .v { color: var(--fg); line-height: 1; margin-bottom: 5px; } .ctcol.zero .v { color: var(--dim); }
+.ctcol .b { width: 62%; max-width: 24px; background: var(--cyan); border-radius: 4px 4px 0 0; }
+.ctcol .x { height: 92px; position: relative; }
+.ctcol .x span { position: absolute; top: 8px; left: 50%; white-space: nowrap; font-size: 11px; transform-origin: 0 50%; transform: rotate(50deg); }
+.ctcol:hover .plot, .ctcol:focus-visible .plot { background: var(--panel-2); }
+.ctcol:hover .b, .ctcol:focus-visible .b { background: var(--yellow); }
+.ctcol:hover .x, .ctcol:focus-visible .x { color: var(--fg); }
+.ctcol:focus-visible { outline: 2px solid var(--yellow); outline-offset: -2px; }
+
 /* tables */
 .tw { overflow-x: auto; border: 1px solid var(--line); background: var(--panel); }
 table.d { border-collapse: collapse; width: 100%; font-size: 16px; }
@@ -178,6 +196,10 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
   <h1>EDGE <span>dashboard.</span></h1>
   <p class="lede">Every EDGE tool on one page: where its build plan stands, what it last released, what other tools have asked of it, which tests are waiting, and who is waiting on whom.</p>
   <div class="asof" id="asof"></div>
+  <figure class="ctbox" id="ctBox" hidden>
+    <figcaption><span class="ctt">Open Current Tests by tool</span><span class="cts" id="ctSum"></span></figcaption>
+    <div class="ctscroll"><div class="ctchart" id="ctChart"></div></div>
+  </figure>
   <div class="kpis" id="kpis"></div>
 </header>
 
@@ -295,6 +317,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
       <pre class="how">python tools/dashboard/refresh.py</pre>
       <p>What waits on the owner: each entry of <code>ownerActions</code> is <code>{ "ref", "what", "since" }</code>, and an open entry of <code>ownerSpotTests</code> has <code>ref</code> and <code>since</code> too. The owner names an item by its ref (RA1). Never change a ref or use one twice. For a new item write <code>what</code> and <code>since</code> and leave <code>ref</code> out: <code>python tools/dashboard/refresh.py --refs</code> gives it the next number. When the owner finishes an item, leave it in place and add <code>"done": "the date"</code>: its row is then struck through. Its number is not used again. An entry of <code>waitingOn</code> that is met stays too, with <code>"done"</code> and the date, and so does a line of <code>risks</code> that no longer holds: it becomes <code>{ "what", "done" }</code>.</p>
       <p>Hand tests: one that is not passed says what it waits on, in <code>waits</code>: <code>owner</code> (the owner must run it, or part of it), <code>script</code> (a Claude session can run it by script), <code>other</code> (something else comes first; the note says what) or <code>nothing</code> (it holds up no release, phase or wiki claim; the note says why it is kept). A test with <code>"waits": "owner"</code> also has <code>ref</code>, the ref of the open entry of <code>ownerActions</code> that covers it; several tests run in one sitting may share one. <code>python tools/dashboard/refresh.py --check</code> lists the tests that miss either.</p>
+      <p>Current Tests: the chart at the top draws <code>currentTestCount</code> in the tool's entry, <code>{ "tests", "steps", "counted" }</code>: how many tests the tool's Current Tests page asks for now, how many steps they have in all, and the day they were counted. The session that keeps the page writes it whenever it republishes the page. A page with none has 0 and 0. On a page shared by several tools each tool counts its own part. <code>python tools/dashboard/refresh.py --check</code> lists a tool whose page has no count.</p>
       <p>Phase pages: each block in Build plans opens <code>phase.html?tool=&lt;Tool&gt;&amp;phase=&lt;id&gt;</code>. Its details, and the tests written out step by step, are one file per tool, <code>docs/assets/dashboard/phases/&lt;Tool&gt;.js</code>, kept by the tool's own session. The fields are in <code>tools/dashboard/phases.md</code>, and <code>python tools/dashboard/phases.py</code> checks the files and lists the phases with tests pending that have no test written.</p>
       <p>Release readiness: <code>release.html</code> draws each tool's <code>nextRelease</code>. Beside <code>version</code> and <code>needs</code> it has <code>state</code>, one of <code>ready</code> (built and tested; only the owner's go is left), <code>gated</code> (built; a test or another tool's work is open), <code>building</code>, <code>nothing gathered</code> or <code>no release planned</code>, and <code>gates</code>, a list of <code>{ "what", "refs", "go", "after", "done" }</code>: <code>refs</code> are the IDs of the owner items that meet the gate, <code>go</code> marks a gate only the owner's word meets, <code>after</code> one that may also be met after the release, and <code>done</code> is the day it was met (a met gate stays). The tool's own session keeps them and signs <code>gatesBy</code>; without it the card says it is a first pass. <code>python tools/dashboard/refresh.py --check</code> lists a state its gates do not bear out, and a ref that is unknown.</p>
       <p>Missing screenshots: <code>python tools/dashboard/shots.py</code> counts the placeholders left on the wiki and the platform page and writes <code>shots</code>; with <code>--html &lt;file&gt;</code> it also writes the image dossier&rsquo;s page, which is then published to the artifact at <code>shots.dossier</code>.</p>
@@ -425,6 +448,27 @@ function draw() {
     function (it) { return it.o.since || null; }
   ];
   var plural = function (n, one, many) { return n + " " + (n === 1 ? one : many); };
+  // The chart at the top: how many tests each tool's Current Tests page asks for now, and their steps (currentTestCount in the tool's entry,
+  // written by the session that keeps the page). A tool without a page has a dash, and its column goes to its card.
+  (function () {
+    var num = function (n) { return typeof n === "number" && n >= 0 ? n : null; };
+    var cols = tools.map(function (t, i) {
+      var c = t.currentTestCount || {}, u = ctUrl(t.name);
+      return { name: t.name, i: i, url: u, tests: u ? num(c.tests) : null, steps: u ? num(c.steps) : null, counted: c.counted };
+    }).sort(function (a, b) { return (b.tests == null ? -1 : b.tests) - (a.tests == null ? -1 : a.tests) || (b.url ? 1 : 0) - (a.url ? 1 : 0) || a.i - b.i; });
+    var top = Math.max.apply(null, cols.map(function (c) { return c.tests || 0; }).concat([1]));
+    var total = function (key) { return cols.reduce(function (n, c) { return n + (c[key] || 0); }, 0); };
+    $("ctSum").innerHTML = "<b>" + total("tests") + "</b> tests &middot; <b>" + total("steps") + "</b> steps &middot; a bar opens the tool's Current Tests page";
+    $("ctChart").innerHTML = cols.map(function (c) {
+      var open = c.tests == null ? (c.url ? "not counted yet" : "no Current Tests page") : plural(c.tests, "open test", "open tests");
+      var steps = c.steps == null ? "" : plural(c.steps, "test step", "test steps") + " in all";
+      var go = c.url ? "Click to open its Current Tests page" : "Click to go to its card";
+      var tipHtml = "<b>" + esc(c.name) + "</b><br>" + open + (steps ? "<br>" + steps : "") + (c.counted && c.tests != null ? "<br><small>Counted " + esc(c.counted) + "</small>" : "") + "<br><small>" + go + "</small>";
+      return '<a class="ctcol' + (c.tests ? "" : " zero") + '" href="' + (c.url ? esc(c.url) + '" target="_blank" rel="noopener' : "#" + anchor(c.name)) + '" data-tip="' + esc(tipHtml) + '" aria-label="' + esc(c.name + ": " + open + (steps ? ", " + steps : "") + ". " + go) + '">' +
+        '<span class="plot"><span class="v">' + (c.tests == null ? "&ndash;" : c.tests) + "</span>" + (c.tests ? '<span class="b" style="height:' + Math.max(3, Math.round(c.tests / top * 122)) + 'px"></span>' : "") + '</span><span class="x" style="display:block"><span>' + esc(c.name) + "</span></span></a>";
+    }).join("");
+    $("ctBox").hidden = false;
+  })();
   // Section 01 and the Backburner section are the same table over two halves of the list: each has its own tool list and sort.
   // cfg: table, sel, fig (element ids), has (is this item in this half), empty (the text for no rows), btn (the row's button, or "").
   function board(cfg) {

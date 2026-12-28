@@ -15,7 +15,9 @@ date never falls behind the nightly run. `--refs` leaves it alone.
 
 It also checks the hand tests and only reports: one that is not passed must say what it waits on
 (`waits`: owner, script, other or nothing), and one that waits on the owner must name an open owner
-action by `ref`. `python tools/dashboard/refresh.py --check` does only that and writes nothing.
+action by `ref`. It also reports a Current Tests page without its count (`currentTestCount`: tests,
+steps, counted), which the chart at the top of the dashboard draws.
+`python tools/dashboard/refresh.py --check` does only these checks and writes nothing.
 
 Run from the EDGEweb folder:  python tools/dashboard/refresh.py
 """
@@ -106,6 +108,23 @@ def test_check(data):
     return found
 
 
+def count_check(data):
+    """Prints each tool with a Current Tests page whose count (currentTestCount, the dashboard's top
+    chart) is missing or is not whole numbers with the day of the count. It changes nothing."""
+    found = 0
+    for tool in data["tools"]:
+        if not str(tool.get("currentTests") or "").startswith("https://claude.ai/"):
+            continue
+        count = tool.get("currentTestCount")
+        count = count if isinstance(count, dict) else {}
+        if not all(type(count.get(k)) is int and count[k] >= 0 for k in ("tests", "steps")) or not count.get("counted"):
+            found += 1
+            print(f'{tool["name"]}: its Current Tests page has no count: "currentTestCount": '
+                  '{ "tests": 0, "steps": 0, "counted": "the date" }', file=sys.stderr)
+    print(f"{found} Current Tests pages without a count" if found else "every Current Tests page has its count")
+    return found
+
+
 STATES = ("ready", "gated", "building", "nothing gathered", "no release planned")
 
 
@@ -166,6 +185,7 @@ def main():
     if "--check" in sys.argv:
         test_check(data)
         release_check(data)
+        count_check(data)
         return
     if "--refs" in sys.argv:
         added = owner_refs(data, today)
@@ -173,6 +193,7 @@ def main():
         print(f"{added} new refs written to {FILE.relative_to(ROOT)}")
         test_check(data)
         release_check(data)
+        count_check(data)
         return
 
     # Asking GitHub takes a minute or two, and other sessions edit the file meanwhile. So everything is gathered
@@ -223,6 +244,7 @@ def main():
     print(f"{len(data['issues'])} open issues, {len(data['tools'])} tools written to {FILE.relative_to(ROOT)}")
     test_check(data)
     release_check(data)
+    count_check(data)
 
 
 if __name__ == "__main__":

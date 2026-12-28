@@ -14,6 +14,7 @@ How to keep it:
 
 - Wiki: EDGEfx's Pictures page shows what From Words... says before you have an OpenAI key: https://edgemodders.ai/wiki/edgefx/pictures.html
 - Wiki: EDGEkit's, EDGEmat's and REDcode's install pages show today's Marketplace pages, in the REDnode HUD theme: https://edgemodders.ai/wiki/edgekit/install-pack.html
+- Dashboard: a bar chart at the top shows how many Current Tests each tool has open; pointing at a bar shows its tests and steps, and a click opens that tool's page: https://edgemodders.ai/dashboard.html
 - Dashboard: on the Release readiness page, a tool that is ready has a yellow Release button, which opens the owner's private page to save the go: https://edgemodders.ai/release.html
 - EDGEmap has a card on the landing page and a section on the platform page: https://edgemodders.ai/platform.html#edgemap
 - Wiki: EDGEdeck's Nexus and frameworks pages have their pictures: a mod that needs others and its question, an update waiting, Update all, files from one Nexus page, and the Frameworks group after a game update. The Mods view's picture is new too: https://edgemodders.ai/wiki/edgedeck/nexus.html
