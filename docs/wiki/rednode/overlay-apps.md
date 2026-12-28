@@ -3,7 +3,7 @@ title: Overlay apps
 section: REDnode
 order: 7
 description: "Build in-game windows and HUD widgets from web pages with REDnode: a first app step by step, the UI kit and reading its widgets, themes, a complete HUD widget, game sounds, talking to the game, seeing errors, and the advanced parts: the title bar, keys, pointer lock and window sizes."
-reviewed: 2026-11-21
+reviewed: 2026-12-28
 ---
 
 # Overlay <span class="y">apps</span>
@@ -384,6 +384,32 @@ ui.onAppKey((shown, panels) => {
 
 Every `rn-window` of your app offers **Key binding…**; `<rn-window no-key>` leaves it out of that window's menu. REDnode 0.67.3 or later. Details: [An app's key](https://edgemodders.github.io/REDnode/overlay-apps.html#an-apps-key).
 
+### Keys a mod hears while you play
+
+Since 0.105.1. `ui.hotkey` gives your mod or app a key it hears while the player plays with the overlay closed, which F10 alone can't do:
+
+```js
+import { ui } from 'rednode';
+
+const phone = ui.hotkey('phone', { name: 'Take out the phone', default: 'K' });
+phone.on('down', () => togglePhone());
+```
+
+| | |
+|---|---|
+| When it is heard | With the overlay closed (passive or hidden), a save loaded, and no menu, scene, photo mode or main menu open. With F10 open the key goes to the overlay, as any key does |
+| The game | Gets the key too, unless you pass `keep: true`; a kept key may not be one the game uses |
+| The player | Sees your keys in the Mod Manager (your mod's details), and may change, remove or reset each; their choice is kept |
+| Two mods, one key | A key another mod or app already has is not given twice: `phone.key` is null, `phone.problem` says why, and the player picks another |
+
+### Taking the mouse
+
+Since 0.105.1. `ui.takeMouse(true)` puts the overlay in interactive mode with only your windows, your window in front and Esc held for you, so a window opened from a desktop tool works at once with no F10. `ui.takeMouse(false)` gives it back. It needs the `solo` permission, and everything comes back by itself when the player presses F10, opens a game menu, loads a save or your package stops.
+
+### Solo mode and world pins
+
+Since 0.105.1. In solo mode (`ui.solo`), `ui.hidePins(true)` hides every world pin but your own, for a room of your own. They come back when your solo ends, however it ends. Plain solo leaves the pins, so a world editor in solo still sees them.
+
 ### Holding the cursor (pointer lock)
 
 A 3D editor's camera turns while you hold a mouse button and move: the cursor must stay put while the movement keeps coming. Pages use the web's own Pointer Lock API for this, and REDnode does the holding in the game:
@@ -413,6 +439,14 @@ While locked, the cursor is hidden and stays where it was, and each movement arr
 Use `"fill": "screen"` for a tool that draws over the whole game view while most of the page stays see-through. The UI Workbench does: it outlines widgets anywhere on screen, and its own window is a resizable `rn-window` on that page.
 
 All three passed in game. The **Fill test** sample in REDnode's repo shows a full-view page. Details in the guide: [Resizable windows](https://edgemodders.github.io/REDnode/overlay-apps.html#resizable-windows), [A page that covers the whole game view](https://edgemodders.github.io/REDnode/overlay-apps.html#a-page-that-covers-the-whole-game-view).
+
+### A window drawn in the world
+
+Since 0.97.0, `world.surface` draws one of your windows on a surface in the world, such as the phone in V's hand. Since 0.105.1, with `input: true`, the window also takes clicks, the wheel and the mouse on the drawn face while the overlay has the cursor, at the point you see, perspective and all; a drag keeps going until you let go. A face turned away or out of view takes nothing.
+
+```js
+await world.surface({ window: 'screen', entity, offset: [0, 0, 0.05], size: [0.07, 0.14], input: true });
+```
 
 ### Frames from another address
 

@@ -4,7 +4,7 @@ nav_title: More of the game
 section: REDnode
 order: 8.3
 description: "The rest of the rednode package, each part with a short example: quest facts and the journal, text in the player's language, quickhack functions, game sounds and your own audio, the controller, the game's files through REDbridge, swapping archives, and reading the game's own UI."
-reviewed: 2026-12-01
+reviewed: 2026-12-28
 ---
 
 # More of the <span class="y">game</span>
@@ -332,6 +332,9 @@ console.log(`${r.reloaded.length} swapped in ${r.ms} ms`, r.failed);
 | Risk | A broken archive, or a mod missing its other parts, can crash the game at the swap |
 
 What swaps and what doesn't, sound archives, and the player's side are on [REDswap](redswap.html). The same swap is the MCP tool `archives_reload`. Details for developers: [Swapping archives](https://edgemodders.github.io/REDnode/overlay-apps.html#swapping-archives-in-the-running-game).
+
+
+Since 0.105.1 a modding tool on your PC (such as REDcode's Pack and Play, in a version to come) can swap an archive into the running game even with the **MCP server** switch off, through REDnode's editor channel: the first time, REDnode asks in the game, and you press **Allow**.
 
 ## The game's own UI
 

@@ -4,7 +4,7 @@ nav_title: Mod Editor
 section: REDnode
 order: 9.5
 description: "Mod Editor for REDnode, an optional pack for mod makers: a code editor inside the game for REDnode mods, with errors as you type, Save to run, the mod's log beside it, its debuggers a button away, and new mods from templates."
-reviewed: 2026-12-17
+reviewed: 2026-12-28
 ---
 
 # Mod <span class="y">Editor</span>
@@ -21,7 +21,7 @@ reviewed: 2026-12-17
 
 It edits REDnode mods: page apps, Node mods, HUD widgets and services, in JavaScript, HTML, CSS and JSON. Not redscript, Cyber Engine Tweaks or archive mods.
 
-**Status:** released, version **0.3.1** (2026-12-14), with REDnode 0.97.0 for game 2.51. It is a preview. New in 0.3.1: **Edit in Mod Editor** in every app's title bar. Its tests passed in the game on Windows on game 2.5, with REDnode test builds; with REDnode 0.97.0 on 2.51 it is untested. For game 2.5, keep 0.3.0 with REDnode 0.84.0.
+**Status:** released, version **0.3.2** (2026-12-28), with REDnode 0.105.1 for game 2.51. It is a preview. New in 0.3.2: the paths it shows start at your user folder (`Documents\REDnode\Mods\...`), so your Windows user name stays out of screenshots; the full path is in the tooltip of the line over the files. In 0.3.1: **Edit in Mod Editor** in every app's title bar. Its tests passed in the game on Windows on game 2.5, with REDnode test builds; with REDnode 0.97.0 on 2.51 it is untested. For game 2.5, keep 0.3.0 with REDnode 0.84.0.
 
 ## Install
 
@@ -29,7 +29,7 @@ It edits REDnode mods: page apps, Node mods, HUD widgets and services, in JavaSc
 |---|---|
 | Cyberpunk 2077 **game version 2.51** | |
 | REDnode 0.85.0 or later, so 0.97.0 or later among releases | [Install REDnode](install.html) first |
-| The pack's zip, `Mod-Editor-for-REDnode-0.3.1.zip` | From [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40125) or [REDnode's releases](https://github.com/Edgemodders/REDnode/releases/tag/v0.97.0) |
+| The pack's zip, `Mod-Editor-for-REDnode-0.3.2.zip` | From [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/40125) or [REDnode's releases](https://github.com/Edgemodders/REDnode/releases/tag/v0.105.1) |
 
 1. With the game closed, add the zip to EDGEdeck or Vortex and deploy, or extract it into the game folder. Its two apps land in REDnode's apps folder as `mod-editor` and `api-docs`.
 2. Start the game, press **F10** and open the [Mod Manager](mod-manager.html).

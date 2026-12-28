@@ -4,7 +4,7 @@ nav_title: The world
 section: REDnode
 order: 8.2
 description: "Place things in Cyberpunk 2077's world from a REDnode package: spawn a box in front of V, people and props, moving and removing, objects far from V, EDGEbuilder scenes, what is near V, animations on the people you spawn and on V, lines they speak, the weather, a skeleton's live pose, the world's own objects, and labelled pins over places and objects."
-reviewed: 2026-12-15
+reviewed: 2026-12-28
 ---
 
 # The world: objects, scenes and <span class="y">pins</span>
@@ -245,6 +245,33 @@ Experimental, since 0.97.0, for scene tools such as EDGEdirector. A person your 
 | The subtitle | Shows "…" for now |
 | Who is found | Every person `world.spawn` makes carries a tag of its own, which the slots' scenes find them by |
 
+## Effects on people and places
+
+Since 0.105.1, experimental. `world.playEffect` plays one of the game's `.effect` files (a fire, sparks, a glow), or one of your own swapped in with `archives.reload`, on a person or at a place:
+
+```js
+import { game, world } from 'rednode';
+
+// A small fire at V's feet for five seconds.
+const fx = await world.playEffect('base\\fx\\_library\\fire\\lib_fire_small.effect', {
+  at: await game.player.position(),
+  until: { seconds: 5 },
+});
+await fx.ended; // "time"
+
+// On a person you spawned: it follows them, and ends a second after they die.
+const f2 = await world.playEffect('base\\fx\\_library\\fire\\lib_fire_small.effect', { on: id });
+await f2.stop();
+```
+
+| Option | What it does |
+|---|---|
+| `at` or `on` | A place, or a person (or any entity) to attach it to; `slot` picks where on them (the chest by default) |
+| `until` | `{ seconds }`, a status effect's tag (the effect ends when that status does, such as the burn of Overheat), or the effect's own length |
+| `atDeath` | On a person: how long after they die it ends (1 s by default) |
+
+In a quickhack's `onLand`, `target.playEffect(path)` plays it on the target. A save load ends every effect, and REDnode ends a mod's effects when the mod stops. Tested in the game on 2.51.
+
 ## V as an actor
 
 Since 0.81.0 the same calls play a workspot on **V**: pass `"player"` in place of a person's id. It is for directing V in a scene, as EDGEdirector does, or for watching an animation on V, as REDcode's [EDGEanim](../edgeanim/game.html) does. The workspot can be one of the game's own player workspots, or one you write with `world.writeWorkspot` on V's skeleton.
@@ -282,6 +309,16 @@ await world.stopWorkspot('player');
 | `restrictions` and `blockAim`, experimental, since 0.98.1 | Keep the player from breaking the scene without raising the tier, so the view stays with the animation's own camera. `restrictions: ['GameplayRestriction.NoCombat']` stops V drawing, swapping or firing a weapon; `blockAim: true` stops aiming, which no restriction does and which would take a phone out of V's hand. Both are lifted whenever V is given back, and a save made meanwhile doesn't keep them |
 | `tier`, experimental | Raises V's **scene tier** while the workspot plays, as the game's own scenes do, from 2 to 5. At tier 3 the player can look round but can't walk V out of it or draw a weapon; tiers 4 and 5 only shifted the view slightly in the test. It goes back to tier 1 when V is given back |
 
+### Holding a person mid-clip
+
+Since 0.105.1, experimental, for a person playing a workspot (an animation you wrote with `world.writeWorkspot`):
+
+| Call | What it does |
+|---|---|
+| `world.pauseWorkspot(id)` | Stops the person where they are in their gesture; `world.pauseWorkspot(id, false)` lets them go on |
+| `world.jumpWorkspot(id, clip, { at: 1.2 })` | Starts the clip 1.2 seconds in; with `pause: true` they hold that pose |
+| `enterBlend`, `jumpBlend` and a clip's `blend` in `world.writeWorkspot` | Blend into the workspot, between clips, or into one clip. An `enterBlend` of 1.5 seconds hides the T pose a newly spawned person shows the first time they play a workspot |
+
 ## Weather
 
 On game 2.51 this needs REDnode **0.98.1** or later: 0.97.0 refuses the calls there, and the MCP tools `world_weather` and `world_weather_set`, with the reason.
@@ -310,7 +347,7 @@ await world.resetWeather();                                 // back to the weath
 | Good to know | |
 |---|---|
 | When your mod stops | REDnode gives the weather back the same way. The Console is a package too: closing it gives back what you set from it |
-| Saves | REDnode lets go of a weather it held when a save made meanwhile loads. In one check on 0.98.1 it missed: if the sky stays stuck after a load, `await world.resetWeather()` in the Console lets go |
+| Saves | REDnode lets go of a weather it held when a save made meanwhile loads. Since 0.105.1 it looks for half a minute after each load, since the game can bring the save's weather a little after V arrives (0.98.1 sometimes missed it). If the sky ever stays stuck, `await world.resetWeather()` in the Console lets go |
 | Needs | No permission. V must be in the world |
 | Assistants | `world_weather` reads the weather without asking; `world_weather_set` sets it or gives it back, and asks first |
 | How | The game has no script call for the weather. REDnode does what the game's own quest weather does |
