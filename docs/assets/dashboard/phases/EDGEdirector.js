@@ -779,14 +779,14 @@ window.EDGE_PHASES["EDGEdirector"] = {
   },
   "D6": {
    "summary": "The other tracks of a scene: weather, sound and camera. A weather clip changes the game's weather for its length; a sound clip plays a file of your own or one of the game's sounds; camera shots are not built yet.",
-   "built": "D6a Weather built on 2026-11-18 and D6b Audio on 2026-11-26; in 0.0.38 with the game app 0.7.3 today, on main; neither has run in the game. D6c Camera is not built: it starts with a short trial in the game, Test J, whose package is in the owner's game since 2026-12-04.",
+   "built": "D6a Weather built on 2026-11-18 and D6b Audio on 2026-11-26; in 0.0.38 with the game app 0.7.3 today, on main; neither has run in the game. D6c Camera is not built: its short trial in the game, Test J, was answered on 2026-12-28 (run by script by EDGEweb's session in the owner's game).",
    "left": [
-    "The owner's Test J in the game (about 15 minutes, needs none of the other tests): camera tracks are built from its answers",
-    "D6c Camera itself",
+    "D6c Camera: its plan in detail, for the owner's review, from Test J's answers (cuts, moves and the lens work; V in a shot has no head, and the scene tier does not hold V), then the build",
     "The owner's Tests H and I (weather and sound, in the editor and the game)"
    ],
    "waitsOn": [
-    "The owner: Test J"
+    "The EDGEdirector session: D6c's plan in detail",
+    "The owner: the plan's review, and Tests H and I"
    ],
    "links": [
     {
@@ -806,8 +806,8 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "tests": [
     {
      "name": "Test J: The camera spike",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the game",
      "ref": "DR14",
      "time": "about 15 minutes",
@@ -878,7 +878,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      ],
      "after": "Switch the package off in the Mod Manager. It can be removed from the game when camera tracks are built: ask the EDGEdirector session.",
      "report": "What you saw at each step, by its number. The answers also go to REDnode, which has no camera call yet and would make one from them.",
-     "result": "Not run.",
+     "result": "Answered on 2026-12-28: J1 to J11 run by script by EDGEweb's session in the owner's game (game 2.51, REDnode 0.105.1). Cuts, moves and a cut between two cameras land within about 0.1 s; the lens jumps and must be set before the camera goes on; a blend time glides between cameras; back to V with a blend must not deactivate the old camera first; V in a shot has no head; scene tiers 3 to 5 do not hold V; with the package ended V's view comes back by itself. Nobody judged a glide by eye. Each answer is in docs/testing.md.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test J"
     },
     {
