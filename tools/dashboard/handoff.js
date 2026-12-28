@@ -13,7 +13,8 @@
 //        sittings: [{ title: "Sitting 1: the camera spike", keys: ["DR14-J-r1"], at: element }],
 //      });
 //    `at` is the element the button and the answer are added to the end of. `key` is the start of the test's
-//    feedback keys (<ref>-<test>-r<run>), so a test to be run again is a new request.
+//    feedback keys (<ref>-<test>-r<run>), so a test to be run again is a new request. A database path takes only
+//    A-Z a-z 0-9 _ - . ~ : @ +, so any other character in a key, a space too, becomes a hyphen here.
 //    `sittings` is optional. A sitting of one test needs no button of its own: leave it out.
 // Only the page's owner sees any of it. Nothing is written before a press.
 //
@@ -35,7 +36,10 @@ const handoff = (() => {
   // A step taken off the page since is no change: only a new build, or a step that is new or reworded, is.
   const same = (a, b) => a.build === (b.build ?? "") && b.steps.every((s) => (a.steps ?? []).some((x) => x.step === String(s.step) && x.do === s.do && x.see === (s.see ?? "")));
 
+  const clean = (k) => String(k).replace(/[^\w.~:@+-]/g, "-");
+
   return async ({ tool, tests, sittings = [] }) => {
+    tests = tests.map((t) => ({ ...t, key: clean(t.key) })); sittings = sittings.map((s) => ({ ...s, keys: s.keys.map(clean) }));
     const [db, user, comments] = await Promise.all(["db", "user", "comments"].map((n) => Promise.resolve(window.claude?.use(n)).catch(() => null)));
     if (!db || !(await user?.isOwner())) return;
     document.head.append(el("style", "", CSS));
