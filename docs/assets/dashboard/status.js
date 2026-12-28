@@ -13441,7 +13441,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdb",
    "code": "GD",
-   "ownerSeq": 4,
+   "ownerSeq": 6,
    "group": "In development",
    "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
    "stage": "in development",
@@ -13453,7 +13453,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
     "source": "docs/design.md (draft 0.2, 2026-12-24; DB1 started with the owner's go, the later slices are proposed)",
@@ -13475,8 +13475,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "DB3",
-      "title": "On the server: the service, its read-only login, nginx",
-      "status": "planned"
+      "title": "On the server: the database, the service, its read-only login, nginx, and the pages (explorer, graph, heatmap, console)",
+      "status": "in progress"
      },
      {
       "id": "DB4",
@@ -13493,7 +13493,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The API (DB1) and the sign-in gate (DB2) are built; the server and the extension are not, and there is no release plan. The site with the database stays private while it is built and tested (the owner, 2026-12-24)"
+     "The API (DB1), the sign-in gate (DB2) and the pages on the site are built; the server install (DB3) is under way and the extension is not built. There is no release plan. The site with the database stays private to the owner and the database admin while it is built and tested (the owner, 2026-12-24 and 2026-12-26)"
     ],
     "state": "no release planned",
     "gates": [],
@@ -13502,7 +13502,8 @@ window.EDGE_STATUS = {
    "handTests": [],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's go for the next slice: DB4, the extension, on a PC; or DB3, on the server through the server session",
+    "The server session starts the install (docs/install-database.md, Parts A to C) once the owner says go in its own session (GD5); its read-only checks passed on 2026-12-28",
+    "The database admin's EDGEmods sign-in, for EDGEdb's own allow list (GD6)",
     "Signing in from VS Code is tried with the EDGEdb extension (DB4); from a browser, once EDGEdb is on the server (DB3)"
    ],
    "ownerActions": [
@@ -13527,7 +13528,18 @@ window.EDGE_STATUS = {
     {
      "ref": "GD4",
      "what": "Say which EDGEdb slice comes next: DB4, the extension with Search and Filter, built on a PC; or DB3, EDGEdb on the server (its service, a read-only database login, the nginx snippet in edgemods.ai's site), done by the server session with your yes there",
-     "since": "2026-12-24"
+     "since": "2026-12-24",
+     "done": "2026-12-28"
+    },
+    {
+     "ref": "GD5",
+     "what": "Tell the Lost Realms Server Monitor session, in that session, to go ahead with the EDGEdb install (docs/install-database.md, Parts A to C: the team member's recovery-v1 database, PostgreSQL's contrib package, the edgedb service, the nginx include, EDGEmods updated). It asks for your go there because it adds a service and changes nginx. It also asks whether to make the nightly database dump weekly plus after each load",
+     "since": "2026-12-28"
+    },
+    {
+     "ref": "GD6",
+     "what": "Send the EDGEmods session, in chat, the sign-in the database admin uses on edgemods.ai, so they can be added to EDGEdb's own allow list (EDGEMODS_EDGEDB_USERS) without being an EDGEmods admin",
+     "since": "2026-12-28"
     }
    ],
    "risks": [
