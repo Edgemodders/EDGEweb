@@ -7900,8 +7900,25 @@ window.EDGE_STATUS = {
      "EDGEkit 1.143.4 released 2026-12-20 (run 50694884965, the owner's go): EDGEanim 0.1.0 and EDGEfx 0.1.0 built in, every pin raised (REDcode 0.10.20); pack 0.9.0 with both (run 50696584654: Open VSX lists it, the Marketplace published it); Nexus at 1.143.4, the Primary file; the wiki brought to 1.143.4 the same day",
      "Gathered for the next release: the EDGE tools' top header (EK8, partly run by the owner) and edgekit.pointAt, the ring and note EDGEguide 0.0.12 draws beside a view's button (built 2026-12-27, tested by script 12 of 12 in build-only run 52062966828, not seen by a person). Raise the pins first (EDGEdeck 0.37.1 or later, the tools' releases with their header books)"
     ],
-    "state": "gathering",
-    "gates": [],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "The tools' top header: EK8's last steps (8.4 to 8.6 by script, 8.7 the owner's look)",
+      "refs": [
+       "EK8"
+      ]
+     },
+     {
+      "what": "edgekit.pointAt, the ring beside a tour's button: passed by script 12 of 12 (2026-12-27); not seen by a person"
+     },
+     {
+      "what": "The pins raised (EDGEdeck 0.37.1 or later, the tools' releases with their header books), then a build-only run"
+     },
+     {
+      "what": "The owner's go for the release",
+      "go": true
+     }
+    ],
     "gatesBy": "EDGEkit session, 2026-12-27"
    },
    "handTests": [
