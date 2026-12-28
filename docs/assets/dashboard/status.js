@@ -6968,7 +6968,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEquest",
    "code": "EQ",
-   "ownerSeq": 22,
+   "ownerSeq": 23,
    "currentTests": "https://claude.ai/artifact/9n5GF3pSfiatQ25ubPdfbP#edgequest",
    "group": "Specialist toolkits",
    "role": "Quest maker: reads the game's quests in plain words and makes new ones from a story file",
@@ -7178,7 +7178,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1. Hearing is the owner's: no script can tell a female take from a male one (EQ11)",
+     "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1. Hearing is the owner's: no script can tell a female take from a male one (EQ11). All 5 steps again on the branch study/storyboard-graph at 2df45de on 2026-12-28 (EDGEweb's script), as expected",
      "waits": "owner",
      "ref": "EQ11"
     },
@@ -7273,6 +7273,15 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "script",
      "note": "Run by script 2026-12-24 (EDGEweb's session): steps 1 to 3 at 29ddf82 in EDGEkit with the VSIX packaged for EDGEkit; step 4 in plain VS Code 1.151.1, F5 on the source at a565bbb: no book in the header, no notification, no log line; the palette's Open the EDGEquest Wiki opens a tab of VS Code's integrated browser at the wiki's address (the page itself did not load there: the PC's firewall keeps the test copy offline)"
+    },
+    {
+     "name": "The Storyboard as a graph, its beat page and the Library (branch study/storyboard-graph)",
+     "steps": 14,
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "Every step run by script on the branch: EDGEweb's nightly runs of 2026-12-28 (2df45de: 1, 3, 4, 7 to 12 as expected; 2 and 13 failed, fixed in 6a7cca6 and run again as expected) and the session's own storyboard-tab.mjs in VS Code 1.151.1 (steps 5, 6 and 14, 12 of 12 at d631266; step 14 after EDGEweb found an open story not following Hide). Left for the owner: the looks of steps 1 and 13, asked on the Overnight Results page. Add to Library waits on EDGEbuilder #20",
+     "waits": "owner",
+     "ref": "EQ23"
     },
     {
      "name": "One Clear button (the EDGE rule of 2026-12-23)",
@@ -7477,12 +7486,17 @@ window.EDGE_STATUS = {
      "ref": "EQ22",
      "what": "Agree (or change) EDGEquest's plan for animations in scenes (#6, docs/design.md, Animations in scenes): the read side first, which animations a game scene plays and by whom, for EDGEdirector's index; three questions, each with a recommendation",
      "since": "2026-12-22"
+    },
+    {
+     "ref": "EQ23",
+     "what": "Two looks at the Storyboard on the branch study/storyboard-graph, on the Overnight Results page: step 1 (is it easy to follow which choice leads to which beat, and which ending is good or bad?) and step 13 (does the folded one-row header still say enough?). Every other step has run by script",
+     "since": "2026-12-28"
     }
    ],
    "risks": [
     "Two quests at the same place both fire their scenes; nothing warns yet"
    ],
-   "checkedBy": "EDGEquest session, 2026-12-24 (the header book passed by script, step 4 in plain VS Code; wiki books step 6 waits on nothing), EDGEquest session, 2026-12-24 (EDGEweb's nightly run recorded: One Clear button and folders passed, the wiki books and the header book partly run), EDGEquest session, 2026-12-24 (the header book only in EDGEkit's copy, 29ddf82; Pass, Fail and Notes on the Current Tests page), EDGEquest session, 2026-12-23 (one Clear button, 05ea75d; the Current Tests page in the house style), EDGEquest session, 2026-12-22 (the owner's yes to all: #10 and #11 built for 0.2.0, the #13 test quest made, CLAUDE.md changed, #6's plan drafted, EQ22), EDGEquest session, 2026-12-22 (the book in the side bar's header built, 9aa256f; its test waits on EDGEkit's next build), EDGEquest session, 2026-12-21 (folders keep their state after a filter, 9625b22; the placeholder as the pattern settled it, 120b1fe), EDGEquest session, 2026-12-21 (the Connect pattern test partly run; step 6 waits on an editor with MCP chat), EDGEquest session, 2026-12-21 (Search and Filter passed by script, da3cad4; the Connect pattern built, 8f21733; the cyan focus ring, b3f3b88), EDGEquest session, 2026-12-21 (the owner's n1219-q5 recorded: both ride in 0.2.0; Search and Filter built, 5825fa8, a test for a script), EDGEquest session, 2026-12-20 (the button test passed by script), EDGEquest session, 2026-12-20 (the button test partly run by script; step 5 fixed, 9474f0e), EDGEquest session, 2026-12-19 (Connect an Assistant and the button states built, 93eed8b; a test for a script), EDGEquest session, 2026-12-18 (tests 11 and 12 installed through EDGEdeck at the owner's yes; Current Tests page republished), EDGEquest session, 2026-12-17 (Copy Scene's editor test passed by script), EDGEquest session, 2026-12-17 (Copy Scene built, 27efd27: 0.2.0 is all built; EQ21 for tests 11 and 12), EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
+   "checkedBy": "EDGEquest session, 2026-12-28 (EDGEweb's nightly runs of the Storyboard and Library branch recorded: every step run by script, steps 2 and 13 fixed and passed again; the looks are the owner's), EDGEquest session, 2026-12-24 (the header book passed by script, step 4 in plain VS Code; wiki books step 6 waits on nothing), EDGEquest session, 2026-12-24 (EDGEweb's nightly run recorded: One Clear button and folders passed, the wiki books and the header book partly run), EDGEquest session, 2026-12-24 (the header book only in EDGEkit's copy, 29ddf82; Pass, Fail and Notes on the Current Tests page), EDGEquest session, 2026-12-23 (one Clear button, 05ea75d; the Current Tests page in the house style), EDGEquest session, 2026-12-22 (the owner's yes to all: #10 and #11 built for 0.2.0, the #13 test quest made, CLAUDE.md changed, #6's plan drafted, EQ22), EDGEquest session, 2026-12-22 (the book in the side bar's header built, 9aa256f; its test waits on EDGEkit's next build), EDGEquest session, 2026-12-21 (folders keep their state after a filter, 9625b22; the placeholder as the pattern settled it, 120b1fe), EDGEquest session, 2026-12-21 (the Connect pattern test partly run; step 6 waits on an editor with MCP chat), EDGEquest session, 2026-12-21 (Search and Filter passed by script, da3cad4; the Connect pattern built, 8f21733; the cyan focus ring, b3f3b88), EDGEquest session, 2026-12-21 (the owner's n1219-q5 recorded: both ride in 0.2.0; Search and Filter built, 5825fa8, a test for a script), EDGEquest session, 2026-12-20 (the button test passed by script), EDGEquest session, 2026-12-20 (the button test partly run by script; step 5 fixed, 9474f0e), EDGEquest session, 2026-12-19 (Connect an Assistant and the button states built, 93eed8b; a test for a script), EDGEquest session, 2026-12-18 (tests 11 and 12 installed through EDGEdeck at the owner's yes; Current Tests page republished), EDGEquest session, 2026-12-17 (Copy Scene's editor test passed by script), EDGEquest session, 2026-12-17 (Copy Scene built, 27efd27: 0.2.0 is all built; EQ21 for tests 11 and 12), EDGEquest session, 2026-12-17 (phone calls built, 296eca4; a Storyboard test for a script, EQ21 for test 11), EDGEquest session, 2026-12-16 (EQ15 agreed and EQ20 built, 33a5624; phone calls being built), EDGEquest session, 2026-12-15 (EQ20 for #7 item 3), EDGEquest session, 2026-12-14 (Current Tests page made: EQ11 and EQ12), EDGEquest session, 2026-12-13 (EQ18 for #13, EQ19 for the CLAUDE.md dashboard line), EDGEquest session, 2026-12-13 (EDGEweb's finding fixed, 7ca0b72: with REDcode open, speaking scenes looked up no lines; EQ17 for #10 and #11), EDGEquest session, 2026-12-12 (in-game test 13 passed with REDnode's session and the owner: EQ16 done, #12's 0.2.0 gate met), EDGEquest session, 2026-12-12 (speaking scenes for other tools built, #12; in-game test 13 and EQ16 added; a 0.2.0 gate for it)"
   },
   {
    "name": "EDGEhack",
