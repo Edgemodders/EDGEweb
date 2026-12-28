@@ -869,7 +869,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDagent",
    "code": "RA",
-   "ownerSeq": 2,
+   "ownerSeq": 3,
    "group": "Core toolkits",
    "role": "The in-game modding agent: Claude in the game, writing, running and fixing REDnode mods with the player",
    "stage": "released",
@@ -1021,6 +1021,14 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "owner",
      "note": "Passed in game 2026-11-25 (dev PC, REDagent 0.4.6, REDnode 0.73.1, EDGEchat 0.2.0 from its repo): all 5 steps and EDGEchat's sixth; no key in the handoff"
+    },
+    {
+     "name": "C7 OpenCode spike in the game: a free model reads the game through REDnode",
+     "steps": 4,
+     "status": "partly run",
+     "waits": "owner",
+     "ref": "RA3",
+     "note": "Run by Claude on 2026-12-27 with the owner watching (OpenCode 1.19.6, REDnode 0.105.1): a free model (big-pickle) answered from REDnode's tools that V is in Dogtown, and V's money (539,668 eddies); a shell command and a change to the game (api_call) were refused by OpenCode. Found: OpenCode sometimes drops REDnode's tools in a run (REDnode answered every time), and the ask list must tell reads from writes per tool and cover mods' own tools. The owner's Pass or Fail on steps 1, 2 and 4 (what the game showed) is open. REDagent docs/design.md, C7"
     }
    ],
    "ownerSpotTests": [],
@@ -1045,6 +1053,12 @@ window.EDGE_STATUS = {
      "since": "2026-11-23",
      "done": "2026-11-23",
      "outcome": "Chose B, a handoff from REDagent to Claude Code with EDGEchat; C6a under way"
+    },
+    {
+     "ref": "RA3",
+     "what": "Press Pass or Fail for RA3 on the Current Tests page: the OpenCode spike in the game, run by Claude on 2026-12-27 (was V in Dogtown, with 539,668 eddies, and no water bottle added?)",
+     "since": "2026-12-27",
+     "done": null
     }
    ],
    "risks": [
@@ -1058,11 +1072,14 @@ window.EDGE_STATUS = {
      "done": "2026-11-21"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-26 (C7 OpenCode spike, REDagent d5d1dd3). REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
+   "checkedBy": "REDnode session (Claude), 2026-12-28 (RA3, the OpenCode spike in the game, added as a hand test and owner action). REDnode session (Claude), 2026-12-26 (C7 OpenCode spike, REDagent d5d1dd3). REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redagent",
    "currentTestCount": {
     "tests": 1,
     "steps": 4,
+    "refs": [
+     "RA3"
+    ],
     "counted": "2026-12-28"
    }
   },
@@ -2532,6 +2549,7 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
+    "refs": [],
     "counted": "2026-12-28"
    }
   },
@@ -8702,6 +8720,9 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 1,
     "steps": 5,
+    "refs": [
+     "RS10"
+    ],
     "counted": "2026-12-28"
    }
   },
