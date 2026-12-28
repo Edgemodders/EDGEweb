@@ -1,0 +1,118 @@
+// "Hand to EDGEweb": the button on a Current Tests page that hands a test, or a whole sitting, to EDGEweb's session.
+// EDGEweb's session says for each step whether a script can run it, and writes its answer back to the page.
+// This file is the one copy. A tool's session pastes all of it into its page's script and changes nothing in it.
+//
+// 1. Declare first (add to what the page declares now, keep the rest):
+//      "comments": {}
+//      db rule: { "path": "handoffs", "read": "admin", "write": "owner" }
+// 2. After the page has drawn its tests, call it once:
+//      handoff({
+//        tool: "EDGEdirector",
+//        tests: [{ key: "DR14-J-r1", ref: "DR14", title: "J The camera spike", build: "Camera spike 0.1.0",
+//                  before: "Switch it on...", steps: [{ step: "J1", do: "...", see: "..." }], at: element }],
+//        sittings: [{ title: "Sitting 1: the camera spike", keys: ["DR14-J-r1"], at: element }],
+//      });
+//    `at` is the element the button and the answer are added to the end of. `key` is the start of the test's
+//    feedback keys (<ref>-<test>-r<run>), so a test to be run again is a new request.
+//    `sittings` is optional. A sitting of one test needs no button of its own: leave it out.
+// Only the page's owner sees any of it. Nothing is written before a press.
+//
+// The document handoffs/<key>:
+//   { tool, ref, title, build, before, sitting, steps: [{ step, do, see }], state, asked, answer }
+//   state   "new" | "taken back" (the owner's), "answered" | "ran" (EDGEweb's)
+//   answer  { at, summary, steps: { <step>: { who, why, result, saw } }, ranAt }
+//   who     "script" (EDGEweb runs it) | "game" (EDGEweb runs it once the game is open) | "owner"
+//   result  "as expected" | "not as expected" | "not run", after the run; saw = what was seen
+const handoff = (() => {
+  const WHO = { script: "EDGEweb can run it", game: "EDGEweb can, with the game open", owner: "Needs you" };
+  const CSS = `.ho{margin:0 0 12px;font-size:15px}.ho button{cursor:pointer;color:var(--cyan,#007f99);background:transparent;border:1px solid currentColor;padding:6px 12px;border-radius:4px;font:inherit;font-size:14px;margin:0 8px 6px 0}
+.ho button:hover{text-decoration:underline}.ho button:focus-visible{outline:2px solid currentColor;outline-offset:2px}.ho button:disabled{opacity:.5;cursor:default}.ho [hidden]{display:none}
+.ho-say{color:var(--dim,#667)}.ho-ans{border:1px solid var(--line,#8885);border-left:3px solid var(--cyan,#007f99);border-radius:4px;padding:10px 12px;margin-top:4px}
+.ho-ans p{margin:0 0 6px}.ho-ans ul{list-style:none;margin:0;padding:0}.ho-ans li{padding:5px 0;border-top:1px solid var(--line,#8885);overflow-wrap:anywhere}
+.ho-ans b{margin-right:6px}.ho-who[data-who=owner]{color:var(--yel,#8a6a00)}.ho-who[data-who=script],.ho-who[data-who=game]{color:var(--cyan,#007f99)}.ho-bad{color:var(--red,#b3261e)}@media(pointer:coarse){.ho button{padding-block:10px}}`;
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = String(text); return e; };
+  const when = (at) => { const d = new Date(at); return isNaN(d) ? "" : d.toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }); };
+  const same = (a, b) => a.build === b.build && JSON.stringify((a.steps ?? []).map((s) => [s.step, s.do, s.see])) === JSON.stringify(b.steps.map((s) => [s.step, s.do, s.see]));
+
+  return async ({ tool, tests, sittings = [] }) => {
+    const [db, user, comments] = await Promise.all(["db", "user", "comments"].map((n) => Promise.resolve(window.claude?.use(n)).catch(() => null)));
+    if (!db || !(await user?.isOwner())) return;
+    document.head.append(el("style", "", CSS));
+
+    const saved = {}, known = new Set(), working = new Set(), rows = new Map(tests.map((t) => [t.key, t]));
+    const waiting = (k) => saved[k]?.state === "new";
+    const body = (t, sitting) => ({ tool, ref: t.ref ?? "", title: t.title, build: t.build ?? "", before: t.before ?? "", sitting,
+      steps: t.steps.map((s) => ({ step: String(s.step), do: s.do, see: s.see ?? "" })), state: "new", asked: new Date().toISOString() });
+
+    // Wakes EDGEweb's session if it is open. The request is saved already, so a no here loses nothing.
+    const wake = async (at, title, keys) => {
+      try {
+        if (!comments || (await comments.canSendToClaude()) !== "available") return false;
+        await comments.sendToClaude({ anchor: await comments.anchorFor(at), text:
+          `For EDGEweb's session only. The session that keeps this page: leave this one alone.\nThe owner handed over "${title}" of ${tool}. The request is in this page's database: ${keys.map((k) => `handoffs/${k}`).join(", ")}.` });
+        return true;
+      } catch { return false; }
+    };
+
+    const hand = async (at, title, keys, sitting, note) => {
+      keys.forEach((k) => working.add(k)); paint(); note.textContent = "Handing it over...";
+      const ok = [];
+      for (const k of keys) try { await db.doc(`handoffs/${k}`).set(body(rows.get(k), sitting)); ok.push(k); } catch { /* counted below */ }
+      const awake = ok.length ? await wake(at, title, ok) : false;
+      keys.forEach((k) => working.delete(k));
+      note.textContent = ok.length < keys.length ? `${keys.length - ok.length} of ${keys.length} could not be saved. Press again.`
+        : awake ? "EDGEweb was told now." : "Saved. EDGEweb reads it at its next nightly run, or when you tell it.";
+      paint();
+    };
+
+    const views = [];
+    for (const t of tests) {
+      const box = el("div", "ho"), go = el("button", "", "Hand to EDGEweb"), back = el("button", "", "Take it back"), say = el("span", "ho-say"), note = el("span", "ho-say"), ans = el("div", "ho-ans");
+      go.type = back.type = "button"; say.setAttribute("role", "status"); note.setAttribute("role", "status");
+      box.append(go, back, say, " ", note, ans); t.at.append(box);
+      go.onclick = () => hand(box, t.title, [t.key], "", note);
+      back.onclick = async () => {
+        working.add(t.key); paint();
+        try { await db.doc(`handoffs/${t.key}`).update({ state: "taken back" }); note.textContent = ""; } catch { note.textContent = "Could not take it back. Press again."; }
+        working.delete(t.key); paint();
+      };
+      views.push(() => {
+        const d = saved[t.key], a = d?.answer, live = d && d.state !== "taken back", done = live && !waiting(t.key) && a;
+        go.hidden = waiting(t.key); back.hidden = !waiting(t.key);
+        go.textContent = done ? "Ask EDGEweb again" : "Hand to EDGEweb";
+        go.disabled = back.disabled = !known.size || working.has(t.key);
+        say.textContent = waiting(t.key) ? `Handed to EDGEweb ${when(d.asked)}. No answer yet.` : "";
+        ans.hidden = !done; ans.replaceChildren();
+        if (!done) return;
+        if (!working.has(t.key)) note.textContent = "";
+        const head = el("p"); head.append(el("b", "", `EDGEweb, ${when(a.ranAt || a.at)}:`), String(a.summary ?? "")); ans.append(head);
+        if (!same(d, t)) ans.append(el("p", "ho-bad", "This test has changed since. The answer is for its older steps or build."));
+        const ul = el("ul");
+        for (const s of d.steps ?? []) {
+          const v = a.steps?.[s.step]; if (!v) continue;
+          const li = el("li"), who = el("b", "ho-who", WHO[v.who] ?? v.who ?? ""); who.dataset.who = v.who ?? "";
+          li.append(el("b", "", s.step), who, String(v.why ?? ""));
+          if (v.result) { li.append(el("br"), el("b", v.result === "not as expected" ? "ho-bad" : "", `Ran: ${v.result}.`), String(v.saw ?? "")); }
+          ul.append(li);
+        }
+        ans.append(ul);
+      });
+    }
+    for (const s of sittings) {
+      const keys = s.keys.filter((k) => rows.has(k)); if (!keys.length) continue;
+      const box = el("div", "ho"), go = el("button", "", "Hand the whole sitting to EDGEweb"), note = el("span", "ho-say");
+      go.type = "button"; note.setAttribute("role", "status"); box.append(go, note); s.at.append(box);
+      const left = () => keys.filter((k) => !waiting(k));
+      go.onclick = () => hand(box, s.title, left(), s.title, note);
+      views.push(() => { go.disabled = !known.size || !left().length || keys.some((k) => working.has(k)); go.textContent = left().length ? "Hand the whole sitting to EDGEweb" : "The whole sitting is with EDGEweb"; });
+    }
+    const paint = () => views.forEach((v) => v());
+    paint();
+    db.collection("handoffs").onSnapshot((snap) => {
+      if (snap.metadata.fromCache) return;
+      known.add("yes"); for (const k in saved) delete saved[k];
+      for (const d of snap.docs) if (rows.has(d.id)) saved[d.id] = d.data();
+      paint();
+    }, () => { known.clear(); paint(); });
+  };
+})();
