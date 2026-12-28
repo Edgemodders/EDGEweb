@@ -11475,12 +11475,12 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-26",
+   "lastCommit": "2026-12-28",
    "commitsSinceTag": 0,
    "sessions": [
     "Tool build and maintenance ownership"
    ],
-   "checkedBy": "EDGEspace session (Claude), 2026-12-26 (the bake plan agreed and its first three steps built; the rest of the entry read against the repo on 2026-12-25)",
+   "checkedBy": "EDGEspace session (Claude), 2026-12-28 (the editor tests' second run by script; the bake plan agreed and its first three steps built; the rest of the entry read against the repo on 2026-12-25)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -11587,7 +11587,7 @@ window.EDGE_STATUS = {
      "steps": 36,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Since then, built on main and checked by script by EDGEweb (docs/testing.md has each run): the half-set sun (the owner's look: yes), EDGEfx's button states with a cyan keyboard focus ring (the owner's look: yes), and a Filter in the Desk, Project, Library, Level and Models views (three runs on 2026-12-20, its faults mended, all 17 checks of the last as expected; three looks open for the owner). Not yet seen on screen: the views keeping what was opened or folded by hand over a filter (75bbf41). First run by script on 2026-12-15 (EDGEweb's session, a trial EDGEkit on scratch folders, the editor's first run inside VS Code): all 36 steps ran and nothing failed outright; one fault found and fixed on main (a label stayed behind after Frame), small notes in docs/testing.md. Its five looks (3, 6, 13, 22, 30) have pictures and wait for the owner. docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); it has run inside VS Code and EDGEkit by script since. Added 2026-12-22 (EDGEkit's ask through EDGEweb, the owner's yes): a book in the top side bar header (viewContainer/title) opening the docs front page, shown by EDGEkit only from its next release; seen by script by EDGEweb on 2026-12-24; since then only EDGEkit's own copy of the package has it, because VS Code reports an error for it. On 2026-12-24 and 2026-12-25 also: the wheel zooms over a label, a refused change is named in plain words, a match in a folded row shows, a filled funnel while a filter is on, and a row folded while filtering stays folded (the last two and the shortened notice not yet seen on screen).",
+     "note": "Second run by script on 2026-12-28 (EDGEweb's session, commit 1fe8942, the installed EDGEkit): 35 of 36 steps as expected; a new level opened with its back to the sun (step 2), and the turn ring went twice as far as the pull. Both mended the same day (b692dac), with six smaller texts; the mends have not been seen in an editor. Since then, built on main and checked by script by EDGEweb (docs/testing.md has each run): the half-set sun (the owner's look: yes), EDGEfx's button states with a cyan keyboard focus ring (the owner's look: yes), and a Filter in the Desk, Project, Library, Level and Models views (three runs on 2026-12-20, its faults mended, all 17 checks of the last as expected; three looks open for the owner). Not yet seen on screen: the views keeping what was opened or folded by hand over a filter (75bbf41). First run by script on 2026-12-15 (EDGEweb's session, a trial EDGEkit on scratch folders, the editor's first run inside VS Code): all 36 steps ran and nothing failed outright; one fault found and fixed on main (a label stayed behind after Frame), small notes in docs/testing.md. Its five looks (3, 6, 13, 22, 30) have pictures and wait for the owner. docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); it has run inside VS Code and EDGEkit by script since. Added 2026-12-22 (EDGEkit's ask through EDGEweb, the owner's yes): a book in the top side bar header (viewContainer/title) opening the docs front page, shown by EDGEkit only from its next release; seen by script by EDGEweb on 2026-12-24; since then only EDGEkit's own copy of the package has it, because VS Code reports an error for it. On 2026-12-24 and 2026-12-25 also: the wheel zooms over a label, a refused change is named in plain words, a match in a folded row shows, a filled funnel while a filter is on, and a row folded while filtering stays folded (as expected by script on 2026-12-28, the shortened notice too).",
      "waits": "owner",
      "ref": "ES4"
     },
@@ -11596,16 +11596,16 @@ window.EDGE_STATUS = {
      "steps": 22,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "First run by script on 2026-12-15 (EDGEweb's session, scratch folders): 19 of 22 steps as expected; steps 15, 17 and 22 were stopped at their question, since they move files to the real Recycle Bin. docs/testing.md. In VS Code, no game needed, after E1: a level from the Desk into a scratch WolvenKit project and into the EDGE Library, and back",
+     "note": "Second run by script on 2026-12-28 (EDGEweb's session, commit 1fe8942): all 22 steps as expected, the Recycle Bin steps too. First run by script on 2026-12-15 (EDGEweb's session, scratch folders): 19 of 22 steps as expected; steps 15, 17 and 22 were stopped at their question, since they move files to the real Recycle Bin. docs/testing.md. In VS Code, no game needed, after E1: a level from the Desk into a scratch WolvenKit project and into the EDGE Library, and back",
      "waits": "owner",
      "ref": "ES4"
     },
     {
      "name": "E3: Bake Level (0.1.0)",
      "steps": 8,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "In VS Code with REDcode and the game's files on the PC, the game not running: a level baked into a scratch WolvenKit project, baked again, and taken out. Run by script on 2026-12-26 in a scratch VS Code (all passed); the questions and messages have not been looked at. docs/testing.md",
+     "note": "In VS Code with REDcode and the game's files on the PC, the game not running: a level baked into a scratch WolvenKit project, baked again, and taken out. Run by script on 2026-12-26 in a scratch VS Code, and on 2026-12-28 with the real REDcode in EDGEkit (EDGEweb's session): all 8 steps as expected, the questions and messages read. Not yet by hand. docs/testing.md",
      "waits": "owner",
      "ref": "ES4"
     }
