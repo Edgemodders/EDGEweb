@@ -204,6 +204,7 @@ table.d tr.done td { color: var(--dim); text-decoration: line-through; }
       var slug = (t.name + (nr.version ? "-" + nr.version : "")).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-+$/, "");
       var go = r.state === "ready" && waits && rd && rd.url ? '<div class="relgo"><a class="btn go" href="' + esc(rd.url) + "#" + esc(slug) + '" target="_blank" rel="noopener">Release</a><span>Opens your private decisions page, where one press saves it.</span></div>' : "";
       var parts = [];
+      if ((nr.byRun || []).length) parts.push(more("Checked only by EDGEweb's run, not by you", nr.byRun.length, "<ul>" + nr.byRun.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>"));
       if (r.need.length) parts.push(more("IDs to finish for this release", r.need.length, idTable(r.need)));
       var otherBits = [];
       if (r.others.length) otherBits.push(idTable(r.others));

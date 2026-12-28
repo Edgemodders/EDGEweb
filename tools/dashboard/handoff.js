@@ -23,30 +23,36 @@
 //   state   "new" | "taken back" (the owner's), "answered" | "ran" (EDGEweb's)
 //   answer  { at, summary, steps: { <step>: { who, why, result, saw } }, ranAt }
 //   who     "script" (EDGEweb runs it) | "game" (EDGEweb runs it once the game is open) | "owner"
-//   result  "as expected" | "not as expected" | "not run", after the run; saw = what was seen
+//   result  "as expected" | "not as expected" | "unsure" | "not run", after the run; saw = what was seen
+//   EDGEweb's session also writes documents of its own here, for tests it ran without a press.
 const handoff = (() => {
   const WHO = { script: "EDGEweb can run it", game: "EDGEweb can, with the game open", owner: "Needs you" };
   const CSS = `.ho{margin:0 0 12px;font-size:15px}.ho button{cursor:pointer;color:var(--cyan,#007f99);background:transparent;border:1px solid currentColor;padding:6px 12px;border-radius:4px;font:inherit;font-size:14px;margin:0 8px 6px 0}
 .ho button:hover{text-decoration:underline}.ho button:focus-visible{outline:2px solid currentColor;outline-offset:2px}.ho button:disabled{opacity:.5;cursor:default}.ho [hidden]{display:none}
 .ho-say{color:var(--dim,#667)}.ho-ans{border:1px solid var(--line,#8885);border-left:3px solid var(--cyan,#007f99);border-radius:4px;padding:10px 12px;margin-top:4px}
 .ho-ans p{margin:0 0 6px}.ho-ans ul{list-style:none;margin:0;padding:0}.ho-ans li{padding:5px 0;border-top:1px solid var(--line,#8885);overflow-wrap:anywhere}
-.ho-ans b{margin-right:6px}.ho-who[data-who=owner]{color:var(--yel,#8a6a00)}.ho-who[data-who=script],.ho-who[data-who=game]{color:var(--cyan,#007f99)}.ho-bad{color:var(--red,#b3261e)}.ho-row{margin:6px 0 0;font-size:14px;font-weight:600;color:var(--cyan,#007f99)}.ho-row[data-r=bad]{color:var(--red,#b3261e)}.ho-row[data-r=owner]{color:var(--yel,#8a6a00)}@media(pointer:coarse){.ho button{padding-block:10px}}`;
+.ho-ans b{margin-right:6px}.ho-who[data-who=owner]{color:var(--yel,#8a6a00)}.ho-who[data-who=script],.ho-who[data-who=game]{color:var(--cyan,#007f99)}.ho-bad{color:var(--red,#b3261e)}.ho-row{margin:6px 0 0;font-size:14px;font-weight:600;color:var(--cyan,#007f99)}.ho-row[data-r=pass]{color:var(--ok,#1b7a3d)}.ho-row[data-r=fail]{color:var(--red,#b3261e)}.ho-row:is([data-r=owner],[data-r=note]){color:var(--yel,#8a6a00)}
+[data-ew=pass]:not(:has([data-r][aria-pressed=true])) [data-r=pass]{background:var(--ok,#1b7a3d);border-color:var(--ok,#1b7a3d);color:var(--bg,#fff)}[data-ew=fail]:not(:has([data-r][aria-pressed=true])) [data-r=fail]{background:var(--red,#b3261e);border-color:var(--red,#b3261e);color:var(--bg,#fff)}[data-ew=note] [data-n]{color:var(--yel,#8a6a00);border-color:currentColor}@media(pointer:coarse){.ho button{padding-block:10px}}`;
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = String(text); return e; };
   const when = (at) => { const d = new Date(at); return isNaN(d) ? "" : d.toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }); };
   // A step taken off the page since is no change: only a new build, or a step that is new or reworded, is.
   const same = (a, b) => a.build === (b.build ?? "") && b.steps.every((s) => (a.steps ?? []).some((x) => x.step === String(s.step) && x.do === s.do && x.see === (s.see ?? "")));
 
-  // EDGEweb's word in the step's own row, beside Pass and Fail: those two stay the tester's answer and are never pressed for them.
-  // The row is found by its feedback key, <key>-<step>, on the element with data-k.
+  // EDGEweb's result in the step's own row (the owner's word, 2026-12-28): a pass shows as the Pass button pressed, a fail as Fail,
+  // a doubt as Notes, with a line under them that says it was EDGEweb. It only shows: the tester's saved answers are not touched,
+  // and a press of theirs takes its place. The row is found by its feedback key, <key>-<step>, on the element with data-k.
+  // A result holds for the build and the step's words it was given on.
   const ROW = { script: "EDGEweb runs this", game: "EDGEweb runs this with the game open", owner: "Needs you" };
+  const RAN = { "as expected": ["pass", "EDGEweb ran this: passed"], "not as expected": ["fail", "EDGEweb ran this: failed."], unsure: ["note", "EDGEweb ran this and isn't sure."], "not run": ["", "EDGEweb could not run this."] };
   const mark = (t, d) => {
     for (const b of document.querySelectorAll("[data-k]")) {
       const s = t.steps.find((x) => clean(b.dataset.k) === `${t.key}-${clean(x.step)}`); if (!s) continue;
-      const v = d?.answer?.steps?.[s.step]; let m = b.parentElement.querySelector(":scope > .ho-row");
-      if (!v) { m?.remove(); continue; }
+      const v = d && same(d, { ...t, steps: [s] }) ? d.answer?.steps?.[s.step] : null, [r, line] = RAN[v?.result] ?? ["", ROW[v?.who] ?? ""];
+      let m = b.parentElement.querySelector(":scope > .ho-row");
+      if (r) b.dataset.ew = r; else delete b.dataset.ew;
+      if (!line) { m?.remove(); continue; }
       if (!m) { m = el("p", "ho-row"); b.after(m); }
-      m.dataset.r = v.result === "not as expected" ? "bad" : v.result === "as expected" ? "good" : v.who ?? "";
-      m.textContent = v.result === "not as expected" ? "EDGEweb ran this: failed" : v.result === "as expected" ? "EDGEweb ran this: as expected" : v.result ? "EDGEweb: not run" : ROW[v.who] ?? "";
+      m.dataset.r = r || (v.result ? "note" : v.who); m.textContent = v.result && r !== "pass" && v.saw ? `${line} ${v.saw}` : line;
     }
   };
 
@@ -103,7 +109,7 @@ const handoff = (() => {
         go.textContent = done ? "Ask EDGEweb again" : "Hand to EDGEweb";
         go.disabled = back.disabled = !known.size || working.has(t.key);
         say.textContent = waiting(t.key) ? `Handed to EDGEweb ${when(d.asked)}. No answer yet.` : "";
-        ans.hidden = !done; ans.replaceChildren(); mark(t, done && same(d, t) ? d : null);
+        ans.hidden = !done; ans.replaceChildren(); mark(t, done ? d : null);
         if (!done) return;
         if (!working.has(t.key)) note.textContent = "";
         const head = el("p"); head.append(el("b", "", `EDGEweb, ${when(a.ranAt || a.at)}:`), String(a.summary ?? "")); ans.append(head);
@@ -113,7 +119,7 @@ const handoff = (() => {
           const v = a.steps?.[s.step]; if (!v) continue;
           const li = el("li"), who = el("b", "ho-who", WHO[v.who] ?? v.who ?? ""); who.dataset.who = v.who ?? "";
           li.append(el("b", "", s.step), who, String(v.why ?? ""));
-          if (v.result) { li.append(el("br"), el("b", v.result === "not as expected" ? "ho-bad" : "", `Ran: ${v.result}.`), String(v.saw ?? "")); }
+          if (v.result) { li.append(el("br"), el("b", /^(not as|unsure)/.test(v.result) ? "ho-bad" : "", `Ran: ${v.result}.`), String(v.saw ?? "")); }
           ul.append(li);
         }
         ans.append(ul);
