@@ -9563,7 +9563,7 @@ window.EDGE_STATUS = {
      {
       "id": "N0",
       "title": "Live check: the game's character customization calls (the mirror's) and the camera, read with REDnode",
-      "status": "in progress"
+      "status": "done"
      },
      {
       "id": "ND",
@@ -9686,7 +9686,8 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "EDGEweb's script for Views steps 9 to 11 and CDc steps 12 and 13, on 178b57c or newer",
-    "EDGEbuilder #19 (the Library's character kind by EDGEnpc)"
+    "EDGEbuilder #19 (the Library's character kind by EDGEnpc)",
+    "The owner's word on ND's shape (docs/plan.md: a stand-in is edited, never V) and on ND0, its trial in the running game"
    ],
    "ownerActions": [
     {
