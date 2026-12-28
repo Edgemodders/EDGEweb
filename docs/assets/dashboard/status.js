@@ -11829,10 +11829,10 @@ window.EDGE_STATUS = {
     {
      "name": "Sound from an effect: the game's own sounds and the modder's own, the probe (before Add Sound)",
      "steps": 7,
-     "status": "not run",
+     "status": "partly run",
      "waits": "owner",
      "ref": "FX33",
-     "note": "Built 2026-12-27 for the owner's ask: an effect that plays an EDGEwave sound or a sound file of the modder's own, from where it plays. Four effects in the Desk folder Sound probe (tools/build-sound.mjs in the probe's folder): game effects with sound parts added (effectTrackItemSound in events), one with the modder's own chirp made into a REDmod custom sound by EDGEwave's sound_custom. Not known: whether the sound plays from the effect's place, whether a looping one stops with it, whether a custom sound plays from an effect. docs/testing.md, Sound in an effect, the probe"
+     "note": "EDGEweb's script, 2026-12-28 on a74091b: the four pages say what was built (the editor half). What they sound like in the game is the owner's. Built 2026-12-27 for the owner's ask: an effect that plays an EDGEwave sound or a sound file of the modder's own, from where it plays. Four effects in the Desk folder Sound probe (tools/build-sound.mjs in the probe's folder): game effects with sound parts added (effectTrackItemSound in events), one with the modder's own chirp made into a REDmod custom sound by EDGEwave's sound_custom. Not known: whether the sound plays from the effect's place, whether a looping one stops with it, whether a custom sound plays from an effect. docs/testing.md, Sound in an effect, the probe"
     },
     {
      "name": "Connect an Assistant: a Connect row for each assistant found, seven of them (EDGEfx 0.1.1)",
@@ -11864,15 +11864,15 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "script",
      "ranBy": "script",
-     "note": "Built since, in 05e7cbd (2026-12-26), for EDGEweb's next run: the owner's rules of 2026-12-25 and 26 (a filled funnel, folds kept under a filter, the full state on a line above the rows) and the empty search's line beginning with Clear the Search; npm run smoke checks them, all passed. EDGEweb's runs of 2026-12-24: all as expected after the Desk folder fix (5 of 5). Before: on screen, 2026-12-21, EDGEweb's nightly run on 1de97b4 in EDGEkit: 44 as expected. Not as expected: with a search and a filter on, Effects' title buttons cut its header while pointed at (the owner's question for every tool). Its smaller points fixed in fa46636 and efccda6 (a Desk folder a filter hid comes back as it was); npm run smoke 111 of 111 on efccda6. Since e04b7f0 (the owner's yes, 2026-12-23): one Clear button, the clear-all icon, Clear the Filter first, then Clear the Search; not yet seen on screen. docs/testing.md, Search and Filter"
+     "note": "EDGEweb's script, 2026-12-28 on a74091b: the eight steps as expected; the Library's and Effects' folds went against the owner's rule, and Clear the Filter was not in the Command Palette (fixed in 7d4e33b, for a rerun). Built since, in 05e7cbd (2026-12-26), for EDGEweb's next run: the owner's rules of 2026-12-25 and 26 (a filled funnel, folds kept under a filter, the full state on a line above the rows) and the empty search's line beginning with Clear the Search; npm run smoke checks them, all passed. EDGEweb's runs of 2026-12-24: all as expected after the Desk folder fix (5 of 5). Before: on screen, 2026-12-21, EDGEweb's nightly run on 1de97b4 in EDGEkit: 44 as expected. Not as expected: with a search and a filter on, Effects' title buttons cut its header while pointed at (the owner's question for every tool). Its smaller points fixed in fa46636 and efccda6 (a Desk folder a filter hid comes back as it was); npm run smoke 111 of 111 on efccda6. Since e04b7f0 (the owner's yes, 2026-12-23): one Clear button, the clear-all icon, Clear the Filter first, then Clear the Search; not yet seen on screen. docs/testing.md, Search and Filter"
     },
     {
      "name": "Parts, on the page (EDGEfx 0.1.1)",
      "steps": 7,
-     "status": "not run",
+     "status": "partly run",
      "waits": "owner",
      "ref": "FX30",
-     "note": "Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
+     "note": "EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
     },
     {
      "name": "Play Live, lit in any theme (EDGEfx 0.1.1)",
@@ -12309,7 +12309,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-27",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-28",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx"
   },
   {
