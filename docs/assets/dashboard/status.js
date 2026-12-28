@@ -11942,7 +11942,7 @@ window.EDGE_STATUS = {
      "name": "Search and Filter (EDGEfx 0.1.1)",
      "steps": 6,
      "status": "passed",
-          "ranBy": "script",
+     "ranBy": "script",
      "note": "Passed by EDGEweb's script on 7dcf6df, 2026-12-28, on screen in the REDnode HUD theme: the Effects view's folds in every case of the owner's rule (broad to narrow and back, folds by hand held, with and without a search, a new filter and its Clear), after fixes in 7d4e33b, 5302040 and 7dcf6df. EDGEweb's script, 2026-12-28 on a74091b: the eight steps as expected; the Library's and Effects' folds went against the owner's rule, and Clear the Filter was not in the Command Palette (fixed in 7d4e33b, for a rerun). Built since, in 05e7cbd (2026-12-26), for EDGEweb's next run: the owner's rules of 2026-12-25 and 26 (a filled funnel, folds kept under a filter, the full state on a line above the rows) and the empty search's line beginning with Clear the Search; npm run smoke checks them, all passed. EDGEweb's runs of 2026-12-24: all as expected after the Desk folder fix (5 of 5). Before: on screen, 2026-12-21, EDGEweb's nightly run on 1de97b4 in EDGEkit: 44 as expected. Not as expected: with a search and a filter on, Effects' title buttons cut its header while pointed at (the owner's question for every tool). Its smaller points fixed in fa46636 and efccda6 (a Desk folder a filter hid comes back as it was); npm run smoke 111 of 111 on efccda6. Since e04b7f0 (the owner's yes, 2026-12-23): one Clear button, the clear-all icon, Clear the Filter first, then Clear the Search; not yet seen on screen. docs/testing.md, Search and Filter"
     },
     {
