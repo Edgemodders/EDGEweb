@@ -9525,12 +9525,12 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-26",
+   "lastCommit": "2026-12-28",
    "commitsSinceTag": 0,
    "sessions": [
-    "Character Designer"
+    "EDGEnpc"
    ],
-   "checkedBy": "Character Designer session (Claude), 2026-12-26",
+   "checkedBy": "EDGEnpc session (Claude), 2026-12-28",
    "plan": {
     "name": "The Character Designer as its own tool",
     "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks, bodies and accessories on the doll come here, as proposals)",
@@ -9538,12 +9538,12 @@ window.EDGE_STATUS = {
      {
       "id": "CDa",
       "title": "The doll (built on EDGEfab's branch)",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "CDb",
       "title": "Body and Face",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "CDc",
@@ -9553,7 +9553,7 @@ window.EDGE_STATUS = {
      {
       "id": "CDd",
       "title": "Into the game as an NPC, the face baked",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "NP0",
@@ -9563,7 +9563,7 @@ window.EDGE_STATUS = {
      {
       "id": "N0",
       "title": "Live check: the game's character customization calls (the mirror's) and the camera, read with REDnode",
-      "status": "planned"
+      "status": "in progress"
      },
      {
       "id": "ND",
@@ -9595,7 +9595,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "Part B of CDa to CDd on EDGEnpc's own build (EDGEweb's script), the views tried in VS Code, the owner's word"
+     "Views steps 9 to 11 and CDc steps 12 and 13 (EDGEweb's script), NP2 (the owner), EDGEbuilder #19, the owner's word"
     ],
     "state": "building",
     "gates": []
@@ -9604,18 +9604,26 @@ window.EDGE_STATUS = {
     {
      "name": "CDa to CDd part B again, on EDGEnpc's build (the Character tab, Body and Face, the Wardrobe, Add to Project as an NPC and Add to Library, now EDGEnpc's commands; and the four views)",
      "steps": 36,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)' and a scratch REDcode project; no game",
+     "waits": "nothing",
+     "note": "docs/testing.md, CDa to CDd part B. By EDGEweb's script 2026-12-28 on 5868509 (EDGEkit 1.143.4, REDcode 9616ed3, REDbridge 0.25.0, game closed): all 36 steps as expected, CDd's step 7 with its words brought up to EDGEnpc's own Project view. Two things seen beside CDc (pointed-at buttons unreadable, the page jumping on a pick) were fixed in 178b57c and are CDc's steps 12 and 13, listed on their own."
+    },
+    {
+     "name": "CDc The Wardrobe, steps 12 and 13 (pointed-at slots, items, arrows and Female/Male readable in the REDnode HUD theme; the page stays put on a wardrobe pick with the doll open beside)",
+     "steps": 2,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "script",
-     "note": "docs/testing.md, CDa to CDd part B (8, 10, 8 and 7 steps). They passed on EDGEfab's branch 2026-12-24 (CDd's step 7 not run); the commands and views are EDGEnpc's own now. Part C (the game) passed on the branch 2026-12-25 and doesn't run again for the move. CDc gains steps 9 to 11 (2026-12-26, 2e8686c): the doll's tab stays in its group on a wardrobe pick, a slot's list scrolls in a box, the slot search's x."
+     "note": "docs/testing.md, CDc part B, steps 12 and 13, on 178b57c or newer. Measured offline in headless Chrome on the built page 2026-12-28: contrast 12 or more on each pointed-at button, the page unmoved in one column and in three."
     },
     {
      "name": "Views: The four views, Search and Filter (Desk, Project, Library, Game Assets; Filter's funnel filled while on, a folded row stays folded, Search on the game's clothes)",
      "steps": 11,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)' and a scratch REDcode project; no game",
      "waits": "script",
-     "note": "docs/testing.md, NP1. Built 2026-12-25 (dd66384), the folded-row rule for every tool at 0ffd77d (step 11: a fold made while filtering stays when the words change or on Clear; a new filter opens what it finds inside)."
+     "note": "docs/testing.md, Views. By EDGEweb's script 2026-12-28 on 5868509: steps 1 to 8 as expected, 9 to 11 not (a new search or filter did not open a folded row already on screen; the empty list blamed the search; step 10's word could not match). Fixed in 178b57c (src/openRows.ts, unit tests). Steps 9 to 11 to run again on 178b57c or newer."
     },
     {
      "name": "CDa The doll, in the game (See in Game from the Character tab: the base body with its head and eyes in the Shadow Box, Male switches it, Esc closes it)",
@@ -9636,10 +9644,10 @@ window.EDGE_STATUS = {
     {
      "name": "CDd Into the game as an NPC, in VS Code (branch character: Add to Project as an NPC, its five files, the record, again with no new files, Add to Library and again)",
      "steps": 7,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the worktree .claude/worktrees/character with the launch configuration 'Run EDGEfab (Character Designer, scratch Desk)' and a scratch REDcode project; no game, no key",
-     "waits": "script",
-     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 72 checks offline, 131 with --bridge: an NPC written into a scratch project and read back, its look of 32 components with the face rig, V's head, hair, body, arms and her clothes, no arm cyberware, the .ent, the record, the name, again, a man). Part B, 6 steps in testing.md 'CDd: Into the game as an NPC', after CDc's on the same character. Part C, the NPC spawned in the game, waits for the game folder's repair and is not listed until then. Since 2026-12-21 (80901b9) with the face bake: part A 74 checks offline, 141 with --bridge; the baked face rendered in Blender beside V's base face. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge. Part B by EDGEweb's script 2026-12-24 on 2806d46 (EDGEkit scratch profile, REDcode 0.10.20, REDbridge 0.25.0, game closed): all 6 steps as expected; steps 2 and 4 now count 35 files (the face bake). Found: the NPC only as 'Meshes (14)' in the Project view, the Library's version 2 losing version 1's line. Its findings fixed in 786d888 (character-check 146 with --bridge). Step 7 (the Project view's Characters group) added for the next run. Moved from EDGEfab's dashboard entry 2026-12-25, with the Character Designer."
+     "waits": "nothing",
+     "note": "Part A offline by Claude passed 2026-12-21 (scripts/character-check.mjs: 72 checks offline, 131 with --bridge: an NPC written into a scratch project and read back, its look of 32 components with the face rig, V's head, hair, body, arms and her clothes, no arm cyberware, the .ent, the record, the name, again, a man). Part B, 6 steps in testing.md 'CDd: Into the game as an NPC', after CDc's on the same character. Part C, the NPC spawned in the game, waits for the game folder's repair and is not listed until then. Since 2026-12-21 (80901b9) with the face bake: part A 74 checks offline, 141 with --bridge; the baked face rendered in Blender beside V's base face. On 2026-12-24 main (a39b4e9) was merged into the branch (2806d46): part A passed again for CDa to CDd, 74 checks offline, 141 with --bridge. Part B by EDGEweb's script 2026-12-24 on 2806d46 (EDGEkit scratch profile, REDcode 0.10.20, REDbridge 0.25.0, game closed): all 6 steps as expected; steps 2 and 4 now count 35 files (the face bake). Found: the NPC only as 'Meshes (14)' in the Project view, the Library's version 2 losing version 1's line. Its findings fixed in 786d888 (character-check 146 with --bridge). Step 7 (the Project view's Characters group) added for the next run. Moved from EDGEfab's dashboard entry 2026-12-25, with the Character Designer. Step 7 ran on EDGEnpc's own build 2026-12-28 (5868509): as expected, with its words changed (EDGEnpc's Project view lists the characters directly)."
     },
     {
      "name": "CDc The Wardrobe, in VS Code (branch character: the nine slots, a slot's grid with the game's icons, search, an item put on, the jacket check clip on the doll, Show More, Male's icons, Off, kept over a reload)",
@@ -9677,8 +9685,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's script for part B on EDGEnpc's build",
-    "The owner's game running with REDnode, for N0 (the live check), when back at the PC"
+    "EDGEweb's script for Views steps 9 to 11 and CDc steps 12 and 13, on 178b57c or newer",
+    "EDGEbuilder #19 (the Library's character kind by EDGEnpc)"
    ],
    "ownerActions": [
     {
@@ -9694,7 +9702,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [
-    "REDcode #60 (the character stage) is filed under EDGEfab's name: the doll stays in REDcode's animation view until REDcode builds it"
+    "REDcode #60 (the character stage, asked in EDGEnpc's name since 2026-12-25) is open: the doll stays in REDcode's animation view, without the design on it, until REDcode builds it"
    ],
    "currentTests": "https://claude.ai/artifact/1PWsMbPy5gmsvbqJMBZ1qC#edgenpc",
    "currentTestCount": {
