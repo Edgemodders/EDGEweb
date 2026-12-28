@@ -46,6 +46,7 @@ const handoff = (() => {
 
     const saved = {}, known = new Set(), working = new Set(), rows = new Map(tests.map((t) => [t.key, t]));
     const waiting = (k) => saved[k]?.state === "new";
+    const answered = (k) => !!saved[k]?.answer && ["answered", "ran"].includes(saved[k].state) && same(saved[k], rows.get(k));
     const body = (t, sitting) => ({ tool, ref: t.ref ?? "", title: t.title, build: t.build ?? "", before: t.before ?? "", sitting,
       steps: t.steps.map((s) => ({ step: String(s.step), do: s.do, see: s.see ?? "" })), state: "new", asked: new Date().toISOString() });
 
@@ -108,9 +109,11 @@ const handoff = (() => {
       const keys = s.keys.filter((k) => rows.has(k)); if (!keys.length) continue;
       const box = el("div", "ho"), go = el("button", "", "Hand the whole sitting to EDGEweb"), note = el("span", "ho-say");
       go.type = "button"; note.setAttribute("role", "status"); box.append(go, note); s.at.append(box);
-      const left = () => keys.filter((k) => !waiting(k));
+      // A test already answered as it stands is not handed over again, since that would clear its answer: its own button asks again.
+      const left = () => keys.filter((k) => !waiting(k) && !answered(k));
       go.onclick = () => hand(box, s.title, left(), s.title, note);
-      views.push(() => { go.disabled = !known.size || !left().length || keys.some((k) => working.has(k)); go.textContent = left().length ? "Hand the whole sitting to EDGEweb" : "The whole sitting is with EDGEweb"; });
+      views.push(() => { go.disabled = !known.size || !left().length || keys.some((k) => working.has(k)); const all = keys.every(answered); if (all) note.textContent = "";
+        go.textContent = left().length ? (keys.some(answered) ? "Hand the rest of the sitting to EDGEweb" : "Hand the whole sitting to EDGEweb") : all ? "EDGEweb has answered the whole sitting, below" : "The whole sitting is with EDGEweb"; });
     }
     const paint = () => views.forEach((v) => v());
     paint();
