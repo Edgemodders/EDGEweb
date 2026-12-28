@@ -101,6 +101,7 @@ How to keep it:
 
 **Fixed**
 
+- Wiki: on a narrow page, a link to a heading no longer stops with the heading under the top bar.
 - Wiki: EDGEanim's pages were checked against its releases: where the app in the game puts clips when REDcode is closed, V's body in the animation view, posing the second person of a pair, clip lengths by model, and a changelog link that led nowhere: https://edgemodders.ai/wiki/edgeanim/
 - Wiki: REDagent and EDGEchat are downloaded from GitHub; the links to their Nexus Mods pages, which are not open now, are gone. Getting started names every tool you can install today, with EDGEfab, EDGEanim, EDGEfx, EDGEmap and REDsave added: https://edgemodders.ai/wiki/getting-started.html
 - Platform page: the pictures keep to their column, so the page no longer scrolls sideways.

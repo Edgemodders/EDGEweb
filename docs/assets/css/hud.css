@@ -131,6 +131,9 @@ footer.wrap {
   display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between;
 }
 
+/* the status bar wraps on a narrow page: a heading that a link jumps to stops below it */
+@media (max-width: 680px) { .doc h2, .doc h3 { scroll-margin-top: 76px; } }
+@media (max-width: 378px) { .doc h2, .doc h3 { scroll-margin-top: 108px; } }
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .bar nav { margin-left: 0; }
