@@ -9565,8 +9565,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "ND",
-      "title": "The design in the game: live on V (V's look put back) and the built NPC in the Shadow Box; the camera to the feature",
-      "status": "planned"
+      "title": "The design in the game: the built NPC in the Shadow Box, the camera to the feature, and live editing on a stand-in (never V)",
+      "status": "in progress"
      },
      {
       "id": "NE",
@@ -9685,7 +9685,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     "EDGEweb's script for Views steps 9 to 11 and CDc steps 12 and 13, on 178b57c or newer",
     "EDGEbuilder #19 (the Library's character kind by EDGEnpc)",
-    "The owner's word on ND's shape (docs/plan.md: a stand-in is edited, never V) and on ND0, its trial in the running game"
+    "The owner's choice for ND's live editing: the trial (ND0, 2026-12-28) stopped because REDnode can't make a stand-in the edit's target; recommended, a request to REDnode"
    ],
    "ownerActions": [
     {
