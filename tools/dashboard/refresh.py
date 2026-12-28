@@ -184,10 +184,20 @@ def write(text, start, data):
     FILE.write_text(text[:start] + json.dumps(data, indent=1, ensure_ascii=False) + ";\n", encoding="utf-8", newline="\n")
 
 
+def once(pairs):
+    """Reads one object. A key written twice is reported: only its last copy counts, so an edit to the first is lost."""
+    seen = dict(pairs)
+    if len(seen) < len(pairs):
+        keys = [key for key, _ in pairs]
+        twice = sorted({key for key in keys if keys.count(key) > 1})
+        print(f'{seen.get("name") or seen.get("ref") or "an object"}: written twice: {", ".join(twice)}. Keep one.', file=sys.stderr)
+    return seen
+
+
 def load():
     text = FILE.read_text(encoding="utf-8")
     start = text.index(HEAD) + len(HEAD)
-    return text, start, json.loads(text[start:text.rindex(";")])
+    return text, start, json.loads(text[start:text.rindex(";")], object_pairs_hook=once)
 
 
 def main():
