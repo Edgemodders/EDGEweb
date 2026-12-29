@@ -438,7 +438,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "repo": "EDGEkit",
@@ -477,6 +477,26 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-15",
    "updated": "2026-12-18"
+  },
+  {
+   "repo": "EDGEmat",
+   "number": 35,
+   "title": "Setup editor: an edit made while a save is being written is lost",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-28",
+   "updated": "2026-12-28"
+  },
+  {
+   "repo": "EDGEmat",
+   "number": 36,
+   "title": "Match a picture: an even wall gets a blotchy surface (detail stronger than the picture's, and its size on the part)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-28",
+   "updated": "2026-12-28"
   },
   {
    "repo": "EDGEquest",
@@ -604,7 +624,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-27",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "repo": "REDbridge",
@@ -614,7 +634,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-27",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "repo": "REDcode",
@@ -853,6 +873,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-22",
    "updated": "2026-12-22"
+  },
+  {
+   "repo": "REDnode",
+   "number": 80,
+   "title": "The character creator on a stand-in: let one call take an NPCPuppet as the customization target (for EDGEnpc)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-28",
+   "updated": "2026-12-28"
   }
  ],
  "tools": [
@@ -864,10 +894,10 @@ window.EDGE_STATUS = {
    "role": "The in-game modding agent: Claude in the game, writing, running and fixing REDnode mods with the player",
    "stage": "released",
    "version": "0.4.7",
-   "lastTag": "v0.4.6",
-   "lastTagDate": "2026-11-25",
-   "lastCommit": "2026-12-26",
-   "commitsSinceTag": 10,
+   "lastTag": "v0.4.7",
+   "lastTagDate": "2026-12-29",
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 1,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -1078,10 +1108,10 @@ window.EDGE_STATUS = {
    "role": "The runtime: a Node.js API and an in-game HTML overlay for scripting the game, with REDswap for hot archive swaps",
    "stage": "released",
    "version": "0.105.1",
-   "lastTag": "v0.98.1",
-   "lastTagDate": "2026-12-15",
-   "lastCommit": "2026-12-27",
-   "commitsSinceTag": 59,
+   "lastTag": "v0.105.1",
+   "lastTagDate": "2026-12-28",
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 11,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2592,7 +2622,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-28",
-   "commitsSinceTag": 86,
+   "commitsSinceTag": 95,
    "sessions": [
     "REDcode"
    ],
@@ -4106,8 +4136,8 @@ window.EDGE_STATUS = {
    "version": "0.25.0",
    "lastTag": "v0.25.0",
    "lastTagDate": "2026-12-22",
-   "lastCommit": "2026-12-27",
-   "commitsSinceTag": 7,
+   "lastCommit": "2026-12-28",
+   "commitsSinceTag": 9,
    "sessions": [
     "REDbridge (GPL borders)"
    ],
@@ -4653,7 +4683,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.37.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-28",
-   "commitsSinceTag": 44,
+   "commitsSinceTag": 46,
    "sessions": [
     "EDGEdeck"
    ],
@@ -5162,8 +5192,8 @@ window.EDGE_STATUS = {
    "version": "0.14.1",
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 112,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 113,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -5999,7 +6029,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-28",
-   "commitsSinceTag": 34,
+   "commitsSinceTag": 35,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -7625,15 +7655,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEhack",
    "code": "EH",
-   "ownerSeq": 11,
+   "ownerSeq": 12,
    "group": "Specialist toolkits",
    "role": "Quickhack editor: edits and creates quickhacks as TweakXL and ArchiveXL files",
    "stage": "released",
    "version": "0.1.7",
    "lastTag": "v0.1.5",
    "lastTagDate": "2026-12-17",
-   "lastCommit": "2026-12-26",
-   "commitsSinceTag": 32,
+   "lastCommit": "2026-12-28",
+   "commitsSinceTag": 36,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -8562,7 +8592,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-12-21",
    "lastCommit": "2026-12-28",
-   "commitsSinceTag": 12,
+   "commitsSinceTag": 13,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -8811,8 +8841,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-27",
-   "commitsSinceTag": 203,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 207,
    "sessions": [
     "EDGEfab"
    ],
@@ -9745,10 +9775,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.79",
+   "version": "0.0.81",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-28",
+   "lastCommit": "2026-12-29",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -10409,7 +10439,7 @@ window.EDGE_STATUS = {
    "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-26",
+   "lastCommit": "2026-12-29",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -11827,7 +11857,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-28",
+   "lastCommit": "2026-12-29",
    "commitsSinceTag": 0,
    "sessions": [
     "Tool build and maintenance ownership"
@@ -12153,8 +12183,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 48,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 52,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -12997,8 +13027,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 2217,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 2294,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
@@ -13632,7 +13662,7 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-27",
+   "lastCommit": "2026-12-28",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmods"
