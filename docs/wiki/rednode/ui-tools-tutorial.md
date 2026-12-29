@@ -39,7 +39,7 @@ The status line says `Made Heat Gauge in ...\Documents\REDnode\UI projects\heat-
 4. Press **F10** again and drag the slider slowly to the right. The panel follows while you drag: the bar fills, the number climbs, and from 70 the panel turns to the warning colour (*Running hot*), from 90 to red (*Overheating!*). The count goes up with each change sent.
 5. Press **Reset** in the controls window: back to 50 and 0 changes.
 
-{% include shot.html caption="The template running" shows="The template project running: the HEAT GAUGE panel at the left of the HUD at 50 percent, In the zone, and the Heat Gauge: controls window at the right with its Level slider and Reset button, the Workbench's Edit tab open in front." %}
+{% include shot.html caption="The template running" src="/assets/shots/rednode/ui-tools-tutorial-the-template-running.png" alt="The Heat Gauge panel on the left of the game screen at 50 percent, the UI Workbench with its markup in the middle, and the small Heat Gauge window with its slider on the right." shows="The template project running: the HEAT GAUGE panel at the left of the HUD at 50 percent, In the zone, and the Heat Gauge: controls window at the right with its Level slider and Reset button, the Workbench's Edit tab open in front." %}
 
 ## 3. Read what you made
 

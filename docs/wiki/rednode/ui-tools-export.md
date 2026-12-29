@@ -41,7 +41,7 @@ Paste the path into Explorer's address bar to open the folder. Point at the stat
 
 To export a new version, raise `version` in the project's `rednode-app.json` (in its folder, with any text editor), then export again: the new zip has the new number and the old one stays.
 
-{% include shot.html caption="An exported zip" shows="Windows Explorer open on Documents\REDnode\UI exports with my-panel-0.1.0.zip, and the zip opened to show red4ext\plugins\REDnode\apps\my-panel with its files and README.txt." %}
+{% include shot.html caption="An exported zip" src="/assets/shots/rednode/ui-tools-export-an-exported-zip.png" alt="Two Windows Explorer windows. The first shows my-panel-0.1.0.zip in Documents, REDnode, UI exports. The second shows the zip opened at red4ext, plugins, REDnode, apps, my-panel, with mod.mjs, panel.ink.html, README.txt and rednode-app.json." shows="Windows Explorer open on Documents\REDnode\UI exports with my-panel-0.1.0.zip, and the zip opened to show red4ext\plugins\REDnode\apps\my-panel with its files and README.txt." %}
 
 ## How a player installs it
 
