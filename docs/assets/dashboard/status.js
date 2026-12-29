@@ -12422,7 +12422,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.1",
     "needs": [
-     "FX30: Parts on a copy's page and Play Live's ring, in the game (EDGEweb's run or the owner's)",
+     "FX30: Parts in the game, step 1 again with bigger sparks, and step 7 with the owner's Claude Code",
      "FX32: Connect an Assistant's steps that write the owner's real settings"
     ],
     "state": "gated",
@@ -12437,7 +12437,8 @@ window.EDGE_STATUS = {
       "what": "Play Live shows that it plays in the REDnode HUD theme, with a ring set off by a gap",
       "refs": [
        "FX30"
-      ]
+      ],
+      "done": "2026-12-28"
      },
      {
       "what": "Connect an Assistant: a Connect row for each assistant found, connecting through their own commands and settings files",
@@ -12454,7 +12455,8 @@ window.EDGE_STATUS = {
     "byRun": [
      "Search and Filter in the side bar views (filled funnel, the state line, folds by the owner's rule): passed by EDGEweb's run on 2026-12-28 (7dcf6df)",
      "The wiki's book in the side bar's header, put in by packaging: passed by EDGEweb's run on 2026-12-24 (EDGEkit 1.143.4)",
-     "The filled magnifier while a search is on: passed by EDGEweb's run on 2026-12-28 (589e164)"
+     "The filled magnifier while a search is on: passed by EDGEweb's run on 2026-12-28 (589e164)",
+     "Play Live lit in the REDnode HUD theme (FX30 test 2): passed by EDGEweb's run in the game on 2026-12-28 (589e164)"
     ]
    },
    "handTests": [
@@ -12503,7 +12505,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX30",
-     "note": "EDGEweb's nightly run on 589e164, 2026-12-28: the page half as expected, step 4's picture drawn ($0.11, the owner's yes), the Starts at boxes faded while Remove asks; Play Live not pressed (it asks at the desk), so the looks in the game, step 7 and test 2 stay open. EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
+     "note": "EDGEweb's run in the game on 589e164, 2026-12-28: test 2 (Play Live lit) passed; test 1 steps 2 to 6 as expected, step 1 unsure (sparks_main_cone is that small in the game: the step takes bigger sparks since f911039), step 7 the owner's. EDGEweb's nightly run on 589e164, 2026-12-28: the page half as expected, step 4's picture drawn ($0.11, the owner's yes), the Starts at boxes faded while Remove asks; Play Live not pressed (it asks at the desk), so the looks in the game, step 7 and test 2 stay open. EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
     },
     {
      "name": "Play Live, lit in any theme (EDGEfx 0.1.1)",
@@ -12944,8 +12946,8 @@ window.EDGE_STATUS = {
    "checkedBy": "EDGEfx session (Claude), 2026-12-28",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
-    "tests": 5,
-    "steps": 25,
+    "tests": 4,
+    "steps": 21,
     "refs": [
      "FX30",
      "FX32",
