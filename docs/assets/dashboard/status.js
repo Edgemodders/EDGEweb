@@ -9726,7 +9726,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "Views steps 9 to 12 and CDc steps 12 and 13 (EDGEweb's script), NP2 (the owner), ND part B (the game), EDGEbuilder #19, the owner's word"
+     "Views steps 9 to 12 and CDc steps 12 and 13 (EDGEweb's script), NP2 (the owner), ND part B (the game), the owner's word"
     ],
     "state": "building",
     "gates": [],
@@ -9820,7 +9820,6 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "EDGEweb's script for Views steps 9 to 12 and CDc steps 12 and 13, on b89f7a7 or newer",
-    "EDGEbuilder #19 (the Library's character kind by EDGEnpc)",
     "REDnode #80 (one call that makes a stand-in the edit's target), for ND's live editing",
     "ND part B in the running game, 10 steps (docs/testing.md, 'ND: See in Game'): the built NPC and the camera, built 2026-12-28 and checked offline, not yet seen in the game"
    ],
