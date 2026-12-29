@@ -8491,10 +8491,10 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.2.6",
+    "version": "0.2.7",
     "needs": [
      "Built: edgemap-mcp 0.2.0 added 2026-12-13 (EDGEmap's first release; its server test passed: every option empty, map_icon sends the icon as a picture; Claude Code connects it from the checkout), edgedeck-mcp 0.36.0, its wrapper probe passed 2026-12-11 on game 2.51 (plugin 0.2.6; 0.2.2 to 0.2.5 were never released); the wiki copied again 2026-12-02; released when the owner asks, after the evals are run again",
-     "redcode-mcp 0.10.0 (REDcode#44 released, probed 2026-12-24), edgedeck-mcp 0.37.0, edgemat-mcp 0.5.0 and edgehack-mcp 0.1.5: pins raised in the version after 0.2.6",
+     "Built in 0.2.7 (2026-12-29, 0.2.6 was never released): redcode-mcp 0.10.0 (game_start and game_stop ask; REDcode#44 released), edgedeck-mcp 0.37.0 (REDmod's path fixed since 0.35.0, as EDGEdeck asked), edgemat-mcp 0.5.0, edgehack-mcp 0.1.5, after the probe through main's launch with fake paths",
      "The next feature: EDGEguide's G4 once EDGEguide G1 to G3 exist"
     ],
     "state": "gated",
@@ -8521,11 +8521,12 @@ window.EDGE_STATUS = {
       "go": true
      },
      {
-      "what": "redcode-mcp 0.8.x with game_start and game_stop asking first, on npm (REDcode#44, fixed on REDcode's main). It does not hold 0.2.6, which keeps redcode-mcp 0.7.0: it joins 0.2.6 if it is out first, otherwise a later version",
-      "after": true
+      "what": "redcode-mcp with game_start and game_stop asking first, on npm (REDcode#44): in redcode-mcp 0.10.0, pinned in 0.2.7",
+      "after": true,
+      "done": "2026-12-29"
      }
     ],
-    "gatesBy": "EDGEchat session, 2026-12-13 (from EDGEchat's CLAUDE.md and docs/testing.md)"
+    "gatesBy": "EDGEchat session, 2026-12-29 (from EDGEchat's CLAUDE.md and docs/testing.md)"
    },
    "handTests": [
     {
@@ -8607,7 +8608,7 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Plugin 0.2.6 from main in VS Code, no game needed. Step 3 is a Look: does the icon show in the chat as a picture? Holds up the 0.2.6 release",
+     "note": "Plugin 0.2.7 from main in VS Code, no game needed. Step 3 is a Look: does the icon show in the chat as a picture? Holds up the 0.2.7 release",
      "waits": "owner",
      "ref": "EC6"
     }
@@ -8668,7 +8669,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EC6",
-     "what": "Run EDGEchat's \"edgemap in a session\" test (docs/testing.md, 4 steps, no game): update the plugin to 0.2.6 from main and reload VS Code, run /edge:setup, ask for a new EDGEmap map with one district and an icon for it, and say whether the icon shows in the chat",
+     "what": "Run EDGEchat's \"edgemap in a session\" test (docs/testing.md, 4 steps, no game): update the plugin to 0.2.7 from main and reload VS Code, run /edge:setup, ask for a new EDGEmap map with one district and an icon for it, and say whether the icon shows in the chat",
      "since": "2026-12-13"
     }
    ],
@@ -8676,7 +8677,7 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-26 (EC7 done: the eval suite at 0.2.6, 15 cases, all pass with the plugin, mean +0.71, $11.42, on the owner's yes; 0.2.6 waits on EC6 and EC4)",
+   "checkedBy": "EDGEchat session, 2026-12-29 (0.2.7 on main: redcode-mcp 0.10.0, edgedeck-mcp 0.37.0, edgemat-mcp 0.5.0, edgehack-mcp 0.1.5, as EDGEdeck asked; 0.2.6 never released; the release waits on EC6 and EC4)",
    "currentTests": "https://claude.ai/artifact/XP4KnYzjUpkG9jKYFHXJhZ#edgechat",
    "currentTestCount": {
     "tests": 3,
