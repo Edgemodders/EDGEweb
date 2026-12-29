@@ -9031,7 +9031,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "MO",
-      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, passed 2026-12-29; MOb, Add Motion on the Desk, built the same day, its tests under way; MOc, seen in REDcode's 3D view, asked as REDcode #68)",
+      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, passed 2026-12-29; MOb, Add Motion on the Desk, built the same day, seen right in VS Code and in the game; MOc, seen in REDcode's 3D view, asked as REDcode #68)",
       "status": "in progress"
      },
      {
@@ -9197,7 +9197,7 @@ window.EDGE_STATUS = {
       "done": "2026-12-29"
      },
      {
-      "what": "MOb Add Motion: its 7 steps in the game",
+      "what": "MOb Add Motion in the game: steps 1 to 6 as expected 2026-12-29; step 7, the Shadow Box with time stopped, is left",
       "refs": [
        "EF22"
       ]
@@ -9270,11 +9270,11 @@ window.EDGE_STATUS = {
     {
      "name": "MOb Add Motion, in the game: a windmill with a hanging sign, its look with a decal, a floating idol with a turning head, a box with a fan; far away and in the Shadow Box too",
      "steps": 7,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "EDGEweb's run in the game, through REDnode",
-     "waits": "script",
+     "waits": "owner",
      "ref": "EF22",
-     "note": "Built 2026-12-29 (9acd6b0). Offline check passed (propmotion-check.mjs, 33 checks). The mod, edgefab-add-motion-test, was deployed 2026-12-29 with the owner's yes; EDGEweb runs the steps in its next test session. testing.md, 'MOb: Add Motion', part C"
+     "note": "2026-12-29, EDGEweb's run: steps 1 to 6 as expected (REDnode 0.106.3, game 2.51): everything moves at every distance, no part twice or missing, the tower and the box solid. Left: 7, whether it moves in the Shadow Box with time stopped; either answer is fine. Built 2026-12-29 (9acd6b0). Offline check passed (propmotion-check.mjs, 33 checks). The mod, edgefab-add-motion-test, was deployed 2026-12-29 with the owner's yes. testing.md, 'MOb: Add Motion', part C"
     },
     {
      "name": "MOb Add Motion, in VS Code: a prop or one of its parts spins, swings, bobs or slides by itself, picked from a list",
@@ -9746,9 +9746,8 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF22",
-     "what": "Deploy the Add Motion test mod (edgefab-add-motion-test) for EDGEweb's 7 steps in the game (testing.md, \"MOb: Add Motion\", part C). Deployed 2026-12-29 with your yes, so nothing is left for you here. The older simple motion test mod can leave the game at a later deploy",
-     "since": "2026-12-29",
-     "done": "2026-12-29"
+     "what": "Deploy the Add Motion test mod (edgefab-add-motion-test) for EDGEweb's 7 steps in the game (testing.md, \"MOb: Add Motion\", part C). Deployed 2026-12-29 with your yes, and steps 1 to 6 are as expected. Left for you: one Allow in Claude Code, when EDGEweb asks to show the windmill in the Shadow Box (step 7). Both motion test mods can leave the game after that",
+     "since": "2026-12-29"
     },
     {
      "ref": "EF17",
@@ -9784,7 +9783,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-29 (EF22: the mod is deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (EF15 step 2 needs a new Pack and Play and one Allow). EDGEfab session, 2026-12-29 (MOb part B passed, its game test a gate, EF2 down to one picture). EDGEfab session, 2026-12-29 (MOb part B: 1 to 4 as expected, 5 mended in bcac1fc). EDGEfab session, 2026-12-29 (MOb Add Motion built in 9acd6b0; EF15 and EF17 from EDGEweb's run; EF22 new). EDGEfab session, 2026-12-29 (MOa passed, EF18 closed). EDGEfab session, 2026-12-29 (EF18's mod deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-29 (MOb in the game: 1 to 6 as expected, 7 left). EDGEfab session, 2026-12-29 (EF22: the mod is deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (EF15 step 2 needs a new Pack and Play and one Allow). EDGEfab session, 2026-12-29 (MOb part B passed, its game test a gate, EF2 down to one picture). EDGEfab session, 2026-12-29 (MOb part B: 1 to 4 as expected, 5 mended in bcac1fc). EDGEfab session, 2026-12-29 (MOb Add Motion built in 9acd6b0; EF15 and EF17 from EDGEweb's run; EF22 new). EDGEfab session, 2026-12-29 (MOa passed, EF18 closed). EDGEfab session, 2026-12-29 (EF18's mod deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
     "tests": 3,
     "steps": 8,
