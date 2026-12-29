@@ -11886,10 +11886,9 @@ window.EDGE_STATUS = {
     {
      "name": "The second jack-in spike (Jack-in spike 0.2.4)",
      "steps": 8,
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The second spike\". In the game: a bathtub or a chair spawned at V's feet, V seated with the game's tub and chair poses, the seat moved under V in small steps with the values shown, and V seen from outside (a spawned camera with V's third-person body). App 0.2.4 is in the dev PC's game since 2026-12-14 (it parses; no other check). Partly run that day on game 2.51: the poses play; Ice tub 1 has an entry animation and loops, Ice tub 2 and the Voodoo Boys' ice tub end after a few seconds; the outside view shows V seated only with V's third-person body switched off (with it on V shows crouched); the scavengers' bathtub is too wide. Found in the game's files: the tub the pose was made for is a chest freezer (2.25 x 0.88 x 0.90 m), now the app's first seat; the owner fitted it under Ice tub 1 by hand (0.80 m back, 0.05 m down, turned 90 degrees, no resizing), and app 0.2.4, which starts with that fit, seats V in it with no nudging (a good fit, the owner). Still to run: the chairs, the solid tub",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "the owner, 2026-12-14; the chairs and the solid tub by EDGEweb's run in the game, 2026-12-28",
+     "note": "The chairs and the solid tub (steps 7 and 8) passed by EDGEweb's run on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51): both chairs fit V, and V sits in the solid tub without being pushed out. The chair pose ends by itself within about 7 s, so a door on a chair needs a pose that holds. The numbers are in EDGEspace spike/NOTES.md. Step 6 (other tub poses) was not run again: the owner chose Ice tub 1. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The second spike\". In the game: a bathtub or a chair spawned at V's feet, V seated with the game's tub and chair poses, the seat moved under V in small steps with the values shown, and V seen from outside (a spawned camera with V's third-person body). App 0.2.4 is in the dev PC's game since 2026-12-14 (it parses; no other check). Partly run that day on game 2.51: the poses play; Ice tub 1 has an entry animation and loops, Ice tub 2 and the Voodoo Boys' ice tub end after a few seconds; the outside view shows V seated only with V's third-person body switched off (with it on V shows crouched); the scavengers' bathtub is too wide. Found in the game's files: the tub the pose was made for is a chest freezer (2.25 x 0.88 x 0.90 m), now the app's first seat; the owner fitted it under Ice tub 1 by hand (0.80 m back, 0.05 m down, turned 90 degrees, no resizing), and app 0.2.4, which starts with that fit, seats V in it with no nudging (a good fit, the owner)",
      "ref": "ES5"
     },
     {
@@ -11973,7 +11972,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "The owner's hand tests of the editor, E1, E2 and E3 (ES4)",
-    "The owner's runs in the game: what is left of the second jack-in spike (ES5) and of the trip (ES7)"
+    "The owner's runs in the game: what is left of the trip (ES7)"
    ],
    "ownerActions": [
     {
@@ -12000,7 +11999,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES5",
      "what": "Finish the second jack-in spike in the game: Jack-in spike 0.10.16, the chairs and the solid tub (steps 7 and 8 on the Current Tests page, ES5); the freezer's fit is done. Look: can a chair be made to fit V as well as the tub does?",
-     "since": "2026-12-14"
+     "since": "2026-12-14",
+     "done": "2026-12-28"
     },
     {
      "ref": "ES6",
@@ -12052,11 +12052,10 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 5,
-    "steps": 83,
+    "tests": 4,
+    "steps": 75,
     "refs": [
      "ES4",
-     "ES5",
      "ES7"
     ],
     "counted": "2026-12-28"
