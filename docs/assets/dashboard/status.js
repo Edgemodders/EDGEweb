@@ -2585,7 +2585,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 99,
+   "commitsSinceTag": 100,
    "sessions": [
     "REDcode"
    ],
@@ -6447,7 +6447,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 66,
+   "commitsSinceTag": 69,
    "sessions": [
     "EDGEmat"
    ],
@@ -6591,7 +6591,9 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "byRun": ["Two renders at once, passed by EDGEweb's run on 2026-12-28 (EDGEmat main 08f2a1e)", "An edit during a save (#35), passed by EDGEweb's run on 2026-12-28 (EDGEmat main 5d1f452)", 
+    "byRun": [
+     "Two renders at once, passed by EDGEweb's run on 2026-12-28 (EDGEmat main 08f2a1e)",
+     "An edit during a save (#35), passed by EDGEweb's run on 2026-12-28 (EDGEmat main 5d1f452)",
      "Actions on a part in the 3D view, AP1 to AP7, passed by EDGEweb's run on 2026-12-24 (EDGEmat main 70315bb)",
      "Another tool's setup, OS1 to OS8, passed by EDGEweb's run on 2026-12-24 (EDGEmat main 70315bb)",
      "Remove closes REDcode's tab, RT1 to RT3, passed by EDGEweb's run on 2026-12-24 (EDGEmat main 70315bb)",
@@ -13234,7 +13236,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 2329,
+   "commitsSinceTag": 2336,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
