@@ -7291,10 +7291,8 @@ window.EDGE_STATUS = {
       "done": "2026-12-16"
      },
      {
-      "what": "Phone calls in quests (built 2026-12-16, 296eca4): in-game test 11 passed (a call rings after the arrival, V answers, two lines and a choice; then rejected)",
-      "refs": [
-       "EQ21"
-      ],
+      "what": "Phone calls in quests (built 2026-12-16, 296eca4): in-game test 11 passed, by EDGEweb's run on 2026-12-29 (a call rings after the arrival, V answers, two lines and a choice; then rejected)",
+      "refs": [],
       "done": "2026-12-29"
      },
      {
