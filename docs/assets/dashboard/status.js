@@ -12272,15 +12272,14 @@ window.EDGE_STATUS = {
      "steps": 13,
      "status": "partly run",
      "ranBy": "EDGEweb's run in the game, 2026-12-29",
-     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 passed, and the world places every piece. Steps 6 to 8, the ring, did not: it was drawn at a third of its size and too bright, and stood 18 m up. All three are mended in the bake and the level; they run again once the mended level is in the game, which needs the owner's yes",
-     "waits": "owner",
-     "ref": "ES12"
+     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 passed, and the world places every piece. Steps 6 to 8, the ring, did not: it was drawn at a third of its size and too bright, and stood 18 m up. All three are mended in the bake and the level; the mended level is in the game since 2026-12-29, and EDGEweb runs the three steps again",
+     "waits": "script",
+     "ref": "ES11"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's yes to put the mended test level First Visit in the game, with the game closed (ES12)",
-    "After it, EDGEweb's next test session in the game: the ring of the first visit again, 3 steps"
+    "EDGEweb's next test session in the game: the ring of the first visit again, 3 steps (the mended level is in the game since 2026-12-29)"
    ],
    "ownerActions": [
     {
@@ -12350,7 +12349,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES12",
      "what": "Say yes to putting the mended test level First Visit in the game in place of the old one, through EDGEdeck, with the game closed. EDGEweb then runs steps 6 to 8 of the first visit again: the ring's size, its brightness, and walking through it",
-     "since": "2026-12-29"
+     "since": "2026-12-29",
+     "done": "2026-12-29"
     }
    ],
    "risks": [
@@ -12368,8 +12368,8 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
+    "tests": 1,
+    "steps": 3,
     "refs": [],
     "counted": "2026-12-29"
    }

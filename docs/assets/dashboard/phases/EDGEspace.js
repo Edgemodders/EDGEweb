@@ -377,7 +377,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     "After it: a way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
    ],
    "waitsOn": [
-    "The owner's yes to put the mended test level in the game, with the game closed; EDGEweb then runs the ring's three steps again"
+    "EDGEweb's next test session in the game: the ring's three steps again, with the mended level, in the game since 2026-12-29"
    ],
    "links": [
     {
@@ -458,12 +458,12 @@ window.EDGE_PHASES["EDGEspace"] = {
      "where": "in the game",
      "status": "partly run",
      "ranBy": "script",
-     "ref": "ES12",
+     "ref": "ES11",
      "time": "about 15 minutes",
      "cost": "nothing",
      "what": "V goes into a level made with EDGEspace and comes back, and the look says whether the sky, the sun, the ground and the points draw.",
      "needs": [
-      "The app, in the dev PC's game since 2026-12-29, and the mended level First Visit, which is not in the game yet",
+      "The app and the mended level First Visit, both in the dev PC's game since 2026-12-29",
       "REDnode 0.92.0 or later, Codeware and ArchiveXL"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
