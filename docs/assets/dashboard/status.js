@@ -8183,7 +8183,10 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "EDGEkit session, 2026-12-28"
+    "gatesBy": "EDGEkit session, 2026-12-28",
+    "byRun": [
+     "EK8 8.4 to 8.6, the top header's books (EDGEweb's run, 2026-12-28, test build 6b5845e)"
+    ]
    },
    "handTests": [
     {
@@ -8332,8 +8335,8 @@ window.EDGE_STATUS = {
     "tests": 2,
     "steps": 16,
     "refs": [
-     "EK7",
-     "EK8"
+     "EK8",
+     "EK7"
     ],
     "counted": "2026-12-28"
    }
