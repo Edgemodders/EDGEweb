@@ -6051,7 +6051,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EB23",
-     "what": "Test 44 is deployed (by EDGEweb, 2026-12-29 16:51, on the owner's yes; Decals' step 7 mended, 7b7f99c): EDGEweb runs \"Decals\" step 7 (or the whole test, run 3) at a granted test session with its \"Run code\" box ticked (EDGEbuilder holds REDnode's bridge permission, so its window takes a script only then; not run on 2026-12-29 for want of it); the owner's part is granting that, or running it by hand at the Watson street (x -1440, y 1208, z 19). On test 43 (2026-12-29) EDGEweb's run passed EB5's step 4, the collision check R2 and Decals steps 1 to 6 and 8. (R1 Destruction nodes passed by EDGEweb's run and the Library filter at the top by script, both 2026-12-28; Decals failed on test 42.) docs/testing.md",
+     "what": "\"Decals\" step 8 on test 44 (deployed 2026-12-29): EDGEweb runs it at a granted test session with its \"Run code\" box ticked (EDGEbuilder holds REDnode's bridge permission, so its window takes a script only then); the owner's part is granting that, or running it by hand at the Watson street (x -1440, y 1208, z 19): Decals on, click the red wall away from the graffiti. Steps 1 to 6 passed by EDGEweb's run on test 43 and step 7 on test 44 (18:08, Run code ticked); step 8's run 2 click had picked a pipe, not a wall. (R1 Destruction nodes passed by EDGEweb's run and the Library filter at the top by script, both 2026-12-28; Decals failed on test 42.) docs/testing.md",
      "since": "2026-12-26"
     },
     {
