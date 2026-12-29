@@ -9777,7 +9777,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEnpc",
    "code": "NP",
-   "ownerSeq": 2,
+   "ownerSeq": 3,
    "group": "In development",
    "role": "A character designer in VS Code: design a person with the game's own character creator and wardrobe on a doll in the inventory idle, then add them to a mod as an NPC of their own, the face baked in. An MCP server gives assistants the same (npc_* tools). EDGEfab's Character Designer until 2026-12-25",
    "stage": "in development",
@@ -9859,7 +9859,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "NP2 (the owner), ND part B (the game), the owner's word"
+     "NP2 and NP3 (the owner), ND part B (the game), the owner's word"
     ],
     "state": "building",
     "gates": [],
@@ -9877,7 +9877,8 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "owner",
-     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Two small changes after the run (a message when a refit is added, rows with one name told apart) were not run again in VS Code. docs/testing.md, NMa."
+     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Two small changes after the run (a message when a refit is added, rows with one name told apart) were not run again in VS Code. docs/testing.md, NMa.",
+     "ref": "NP3"
     },
     {
      "name": "CDa to CDd part B again, on EDGEnpc's build (the Character tab, Body and Face, the Wardrobe, Add to Project as an NPC and Add to Library, now EDGEnpc's commands; and the four views)",
@@ -9978,6 +9979,11 @@ window.EDGE_STATUS = {
      "ref": "NP2",
      "what": "Connect EDGEnpc to Claude Code (the Current Tests page, NP2, 3 steps in VS Code through F5): Connect an Assistant lists each assistant found with its state, Connect Claude Code connects it, a new Claude Code session lists your characters through npc_list. It writes your real Claude Code settings, so it's yours",
      "since": "2026-12-26"
+    },
+    {
+     "ref": "NP3",
+     "what": "Clothes from mods on a mod you know (the Current Tests page, NP3: NMa's step 10, 1 step in VS Code through F5): add a published clothing mod with refits to Game Assets, and say whether its pieces, colors and bodies are what the mod's page says. A script can't: it needs a real mod and someone who knows it",
+     "since": "2026-12-29"
     }
    ],
    "risks": [
@@ -9985,12 +9991,13 @@ window.EDGE_STATUS = {
    ],
    "currentTests": "https://claude.ai/artifact/1PWsMbPy5gmsvbqJMBZ1qC#edgenpc",
    "currentTestCount": {
-    "tests": 1,
-    "steps": 3,
+    "tests": 2,
+    "steps": 4,
     "refs": [
-     "NP2"
+     "NP2",
+     "NP3"
     ],
-    "counted": "2026-12-28"
+    "counted": "2026-12-29"
    }
   },
   {

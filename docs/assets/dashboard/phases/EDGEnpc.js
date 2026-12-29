@@ -253,7 +253,8 @@ window.EDGE_PHASES["EDGEnpc"] = {
       }
      ],
      "result": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 is open.",
-     "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\""
+     "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\"",
+     "ref": "NP3"
     }
    ]
   }
