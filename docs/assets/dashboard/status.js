@@ -148,14 +148,14 @@ window.EDGE_STATUS = {
  "shots": {
   "asOf": "2026-12-28",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 408,
-  "missing": 75,
-  "game": 54,
+  "taken": 417,
+  "missing": 66,
+  "game": 45,
   "editor": 21,
   "byTool": [
    {
     "tool": "EDGEfx",
-    "game": 23,
+    "game": 14,
     "editor": 1
    },
    {

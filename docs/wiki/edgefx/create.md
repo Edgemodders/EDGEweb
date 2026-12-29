@@ -308,7 +308,7 @@ These follow the owner's test for this release, run on 2026-12-19 on 0.0.29 and 
 | 4 | Empty **Describe it**. Pick **Many at once, scattered**, press **Create**, then **Play Live** | **New Effect** (or **New Effect 2**, if the Desk has one): many small puffs around one spot, once |
 | 5 | Pick **Fire, small** and press **Create** | **Fire small** on your Desk, and its page: the game's small fire as your own copy, with all its parts |
 
-{% include shot.html caption="Green smoke rising, in the game" shows="In the game, in front of V: green smoke from Create's Rising, again and again start, puff after puff climbing from one spot with no gaps." %}
+{% include shot.html src="/assets/shots/edgefx/create-green-smoke-rising-in-the-game.webp" caption="Green smoke rising, in the game" alt="Thick green smoke climbs from one spot in front of V at night, puff over puff, and hides the crates behind it." shows="In the game, in front of V: green smoke from Create's Rising, again and again start, puff after puff climbing from one spot with no gaps." %}
 
 ### With your own OpenAI key: about $0.11 each
 
@@ -323,7 +323,7 @@ Steps 6 and 8 each draw one sheet.
 
 {% include shot.html src="/assets/shots/edgefx/from-words.webp" caption="From Words... on the Picture page of a small fire's first part. The white dots are a stand-in picture from EDGEfx's own test, not one drawn by OpenAI" alt="The Picture page of a copy of Fire, small, with From Words... open: 'a licking flame' described, Make set to a sheet of 64 pictures, one motion, the Generate button, and Made from your words below" shows="The Picture page of a copy of Fire, small (named Green Smoke Rising Vent 2, from the words left in Create), with From Words... open: 'a licking flame' described, Make set to a sheet of 64 pictures, one motion, the Generate button, and two sheets under Made from your words." %}
 
-{% include shot.html caption="A burst from words, in the game" shows="In the game, in front of V: the purple burst made with Generate from 'a burst of purple magic with curling sparks', caught mid-burst." %}
+{% include shot.html src="/assets/shots/edgefx/create-a-burst-from-words-in-the-game.webp" caption="A burst from words, in the game" alt="A bright purple burst between two crates in front of V, caught in the middle, with thin curling sparks flying out of it." shows="In the game, in front of V: the purple burst made with Generate from 'a burst of purple magic with curling sparks', caught mid-burst." %}
 
 ## Messages you may see
 

@@ -102,7 +102,7 @@ This costs about **$0.11** at OpenAI, on your own key. See [What costs money](#w
 | 1 | "Create a new effect for my Cyberpunk mod: a burst of orange magic with curling sparks, 2 metres wide. Draw its picture." | It names the price and asks you first. After about a minute the effect is on your Desk |
 | 2 | With the game running, ask it to play that effect | The burst plays in front of V, with its own picture, in orange |
 
-{% include shot.html caption="An assistant's effect in the game" shows="The orange burst of magic with curling sparks that Claude Code created from words, playing about 4 m in front of V, with Claude Code's terminal beside the game or in a corner." %}
+{% include shot.html src="/assets/shots/edgefx/assistants-an-assistant-s-effect-in-the-game.webp" caption="An assistant's effect in the game" alt="A large orange burst with sparks flying out of it, about 4 m in front of V at night, its glow on the wet ground." shows="The orange burst of magic with curling sparks that Claude Code created from words, playing about 4 m in front of V, with Claude Code's terminal beside the game or in a corner." %}
 
 ### 3. Use a picture again, for free
 

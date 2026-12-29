@@ -175,7 +175,7 @@ It plays a copy of the effect in which every other emitter makes no particles, p
 
 Some parts look much like the whole effect. In a test that measured pictures of the game, `lib_fire_medium`'s `fire_area_sucked` alone looked like a thinner fire. A part that looks nothing like the whole, such as **heat**, shows the difference at a glance.
 
-{% include shot.html caption="One part alone" shows="In the game, lib_fire_medium's second emitter, heat, played alone with Play This: no flames, only shimmering air, and the fire's light on the ground." %}
+{% include shot.html src="/assets/shots/edgefx/play-one-part-alone.webp" caption="One part alone" alt="No flames, only the fire's orange light on the ground and the crates, and the crates' edges bent a little by the shimmering air." shows="In the game, lib_fire_medium's second emitter, heat, played alone with Play This: no flames, only shimmering air, and the fire's light on the ground." %}
 
 ## Game Tab
 

@@ -12,6 +12,7 @@ How to keep it:
 
 **New**
 
+- Wiki: nine more pictures of EDGEfx's effects in the running game: the Blackwall in blue, a purple and an orange burst drawn from words, a small fire, one part of a fire alone, a fire in green and rising green smoke: https://edgemodders.ai/wiki/edgefx/examples.html
 - Wiki: the first pictures from the running game for EDGEfx and EDGEdirector: the game's fire and a blue copy at night, a scene's pins, an actor being moved, a scene in the rain, both apps in the Mod Manager, and REDnode's Mod Editor: https://edgemodders.ai/wiki/edgefx/first-effect.html
 - Wiki: EDGEfx's Pictures page shows what From Words... says before you have an OpenAI key: https://edgemodders.ai/wiki/edgefx/pictures.html
 - Wiki: EDGEkit's, EDGEmat's and REDcode's install pages show today's Marketplace pages, in the REDnode HUD theme: https://edgemodders.ai/wiki/edgekit/install-pack.html

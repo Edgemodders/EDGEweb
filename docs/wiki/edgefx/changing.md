@@ -120,7 +120,7 @@ Many effects carry a light, such as the glow a fire throws on the ground. It sho
 - **Only the light** changes the light and nothing else.
 - Picking one emitter in **For** leaves the light as it is.
 
-{% include shot.html caption="A copy of the medium fire in green, in the game" shows="In the game, at night: a copy of lib_fire_medium turned green with the colour wheel, played in front of V with Play Live. Green flames, and green light on the ground around them." %}
+{% include shot.html src="/assets/shots/edgefx/changing-a-copy-of-the-medium-fire-in-green-in-the-game.webp" caption="A copy of the medium fire in green, in the game" alt="A fire with pale green flames burns in front of V at night and colours the ground and two crates green." shows="In the game, at night: a copy of lib_fire_medium turned green with the colour wheel, played in front of V with Play Live. Green flames, and green light on the ground around them." %}
 
 ## Recolour as a Group
 
@@ -260,7 +260,7 @@ These are the owner's own test runs, made shorter. Each passed in the game. You 
 1. In **Effects**, find `blackwall dynamic example ground` and press **Play Live**. The Blackwall shows in front of V, in red.
 2. Clone it to the Desk, **Colour...**, a blue, **Save and Play**. It is blue where it was red.
 
-{% include shot.html caption="The Blackwall, recoloured blue, in the game" shows="In the game: a Desk copy of blackwall_dynamic_example_ground played in front of V after Colour... with a blue, the Blackwall's red now blue." %}
+{% include shot.html src="/assets/shots/edgefx/changing-the-blackwall-recoloured-blue-in-the-game.webp" caption="The Blackwall, recoloured blue, in the game" alt="The game at night: columns of bright blue dots and streaks hang in the air in front of V, and a blue pattern of lines and slots glows on the ground, where the game's own Blackwall is red." shows="In the game: a Desk copy of blackwall_dynamic_example_ground played in front of V after Colour... with a blue, the Blackwall's red now blue." %}
 
 The same worked on `blackwall_force_screen`, which covers the screen (press **Stop** in VS Code to end it). The Blackwall on a character's own skin, clothes or eyes is a material on the model, not an effect: that is [EDGEmat](../edgemat/)'s ground.
 

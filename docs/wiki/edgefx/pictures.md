@@ -225,7 +225,7 @@ Use **fire_lick** for this, not **fire_area_sucked**: that one draws its picture
 3. After about a minute your picture plays on top, and is under **Made from your words**.
 4. Press **Save and Play**. The fire still looks like a fire, with your flames in it.
 
-{% include shot.html caption="A small fire with flames drawn from words" shows="In the game: the Fire, small effect from Create burning, with a flame sheet drawn from words on its first emitter" %}
+{% include shot.html src="/assets/shots/edgefx/pictures-a-small-fire-with-flames-drawn-from-words.webp" caption="A small fire with flames drawn from words" alt="A small fire burns on the ground in front of V at night, bright in the middle with loose orange flames round it, and lights the ground." shows="In the game: the Fire, small effect from Create burning, with a flame sheet drawn from words on its first emitter" %}
 
 ### 4. With an assistant
 

@@ -170,7 +170,7 @@ The picture above shows another description, `green smoke rising from a vent`, w
 
 {% include shot.html src="/assets/shots/edgefx/created-effect.webp" caption="An effect made from words" alt="The page of Green Smoke Rising Vent, with its own picture on its emitter" shows="The page of Green Smoke Rising Vent, made from those words, with its own 8 by 8 picture on its emitter. The white dots are a stand-in picture from EDGEfx's own test, not one drawn by OpenAI." %}
 
-{% include shot.html caption="The purple burst in the game" shows="In the game: a burst of purple magic with curling sparks in front of V." %}
+{% include shot.html src="/assets/shots/edgefx/examples-the-purple-burst-in-the-game.webp" caption="The purple burst in the game" alt="The purple burst in front of V: a glowing purple cloud with curling sparks." shows="In the game: a burst of purple magic with curling sparks in front of V." %}
 
 **No key yet?** Create says so in place of **Generate**, with **Add Key...**. REDcode then asks you for the key and keeps it in its Keys view.
 
@@ -290,7 +290,7 @@ The Blackwall's red, turned blue. First one effect, then a whole group into a fo
 
 **You should see** it blue where it was red.
 
-{% include shot.html caption="The Blackwall in blue" shows="In the game: the Blackwall effect on the ground in front of V, blue where the game's is red." %}
+{% include shot.html src="/assets/shots/edgefx/examples-the-blackwall-in-blue.webp" caption="The Blackwall in blue" alt="The Blackwall effect in front of V at night: blue columns and streaks of light between two crates, where the game's own is red." shows="In the game: the Blackwall effect on the ground in front of V, blue where the game's is red." %}
 
 3. Try the same with `blackwall_force_screen`. It covers the whole screen, so use **Stop** in VS Code's status bar.
 
