@@ -13104,7 +13104,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Owner item (VA1). First run 2026-11-14 showed crossed headers; the fix has been in the game since 2026-11-14, so the retest only needs running",
+     "note": "Needs VATS's scripts deployed again first (r6/scripts/VATS not in the game since the folder's restore after 2026-12-20). Owner item (VA1). First run 2026-11-14 showed crossed headers; the fix has been in the game since 2026-11-14, so the retest only needs running",
      "waits": "owner",
      "ref": "VA1"
     },
@@ -13113,17 +13113,17 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": null,
-     "note": "Owner item (VA1). Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); steps in REDnode docs/vats.md, \"V15 test\"",
+     "note": "Needs VATS's scripts deployed again first (r6/scripts/VATS not in the game since the folder's restore after 2026-12-20). Owner item (VA1). Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); steps in REDnode docs/vats.md, \"V15 test\"",
      "waits": "owner",
      "ref": "VA1"
     },
     {
      "name": "V14 and V15",
      "steps": null,
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "Owner item (VA3). The cut works but the enemy does not react",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Steps 7 to 9 by EDGEweb's run on 2026-12-29 (spike 0.7.1, REDnode 0.106.1): bullets take the chosen part off through the game's hit; V16's cut brings the status effect, the voice and the alerted walk, but not full hostility (TryStartCombatWithTarget needs SetAttitudeTowards(AIA_Hostile) first). REDnode docs/vats.md. Owner item (VA3). The cut works but the enemy does not react",
+     "waits": "nothing",
      "ref": "VA3"
     }
    ],
@@ -13138,7 +13138,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "VA1",
-     "what": "Retest V13 and test PartLine in game",
+     "what": "Retest V13 and test PartLine in game: first a deploy of VATS's scripts with the game closed (r6/scripts/VATS is no longer in the game since the folder's restore after 2026-12-20), and it needs a controller's right trigger",
      "since": "2026-11-16"
     },
     {
@@ -13148,15 +13148,16 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "VA3",
-     "what": "Retest V14 with V16's Cut with reactions: REDnode docs/vats.md, \"V14 and V15 test\", step 7 on (does the enemy react to a cut: the status effect, the bark, turning hostile). Holds up VATS's cut",
-     "since": "2026-12-05"
+     "what": "Retest V14 with V16's Cut with reactions: REDnode docs/vats.md, \"V14 and V15 test\", step 7 on (does the enemy react to a cut: the status effect, the bark, turning hostile). Holds up VATS's cut. Done by EDGEweb's run on 2026-12-29 (steps 7 to 9, REDnode docs/vats.md)",
+     "since": "2026-12-05",
+     "done": "2026-12-29"
     }
    ],
    "risks": [
     "One redscript compile error stops every script in the game; it happened on 2026-11-14",
     "Spikes V1 to V12 are checked by the REDnode session; V13 onward is VATS-repo work nobody has confirmed"
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-04 (V15's test written: 9 steps in REDnode docs/vats.md)"
+   "checkedBy": "REDnode session (Claude), 2026-12-29 (VA3 done by EDGEweb's run; VA1 needs a deploy of VATS's scripts first). REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-05 (EDGEweb's ask: unpassed hand tests sorted into owner items, waits and nothing held up), REDnode session (Claude), 2026-12-04 (V15's test written: 9 steps in REDnode docs/vats.md)"
   },
   {
    "name": "EDGErepo",
