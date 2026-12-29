@@ -240,10 +240,9 @@ window.EDGE_PHASES["EDGEfactory"] = {
   },
   "F3": {
    "summary": "From a picture to a textured 3D model: change a picture by words, draw it from four sides, and have Tripo make the model.",
-   "built": "On main, not released: Edit image and Image to views (EDGEfactory 0.14.0, passed), Image to 3D (0.28.0), and a model that turns in its block (0.29.0).",
+   "built": "On main, not released: Edit image and Image to views (EDGEfactory 0.14.0, passed), Image to 3D (0.28.0), and a model that turns in its block (0.29.0, passed).",
    "left": [
-    "The hand test of Image to 3D",
-    "The hand test of Models in their blocks"
+    "The hand test of Image to 3D"
    ],
    "refs": [
     "FT31",
@@ -322,8 +321,8 @@ window.EDGE_PHASES["EDGEfactory"] = {
     },
     {
      "name": "Models in their blocks: a model turns under the mouse in Model file and Image to 3D (EDGEfactory 0.29.0)",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the editor",
      "ref": "FT32",
      "time": "5 minutes",
@@ -371,7 +370,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "By script with a box and with a model Tripo made for EDGEfab. The owner has not run it yet.",
+     "result": "Passed by EDGEweb's run on 2026-12-29, EDGEfactory 0.29.0: all 7 steps.",
      "source": "EDGEfactory docs/testing.md, \"Models in their blocks (EDGEfactory 0.29.0)\""
     }
    ]
