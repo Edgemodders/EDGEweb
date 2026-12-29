@@ -4,7 +4,7 @@ nav_title: Pictures
 section: EDGEfx
 order: 7
 description: "Give a particle effect another picture in EDGEfx: what a picture sheet is, the Picture page, a sheet of the game's, an image of your own, a sheet drawn from your words, what that costs, and how the game plays a sheet."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Pictures for your <span class="y">particles</span>
@@ -196,7 +196,7 @@ So the game's fire sheets look strange in the gallery: they are data, not colour
 
 ## Try it
 
-These are the steps the owner ran, with what was seen. Each one passed. For **Save and Play** and **Play This** you need the game running with REDnode and EDGEfx's small app ([Install and set up](install.html), [Play in the game](play.html)). More ideas are on [Things to try](examples.html).
+These steps were run in the game, and the text says what was seen. For **Save and Play** and **Play This** you need the game running with REDnode and EDGEfx's small app ([Install and set up](install.html), [Play in the game](play.html)). More ideas are on [Things to try](examples.html).
 
 ### 1. Puffs in a fire (free)
 
@@ -207,7 +207,7 @@ These are the steps the owner ran, with what was seen. Each one passed. For **Sa
 
 Use **fire_main** for this, not the third emitter, **fire_area_sucked**: that one draws its picture as streaks along their path, so its puffs are only a faint haze.
 
-{% include shot.html caption="Puffs among the flames of Picture Fire, in the game" shows="In the game: Picture Fire burning in front of V, with amber puffs among the flames after fx_smoke_puff_8x8 was given to fire_main" %}
+{% include shot.html src="/assets/shots/edgefx/pictures-puffs-alone.webp" caption="The puffs alone, with Play This on fire_main" alt="At dusk, a small amber puff of smoke hangs over the paving in front of V, with its warm light on the ground and on the crates behind it." shows="In the game: fire_main of Picture Fire played alone with Play This, an amber puff in the air after fx_smoke_puff_8x8 was given to it." %}
 
 ### 2. Your own picture in the flames (free)
 
@@ -218,7 +218,7 @@ Use **fire_main** for this, not the third emitter, **fire_area_sucked**: that on
 
 Use **fire_lick** for this, not **fire_area_sucked**: that one draws its picture as streaks at 5% strength, so a picture of your own is hard to see on it.
 
-{% include shot.html caption="Your own picture, drawn by the fire's lick emitter" shows="In the game: fire_lick of Picture Fire played alone with Play This, a modder's own shape recognisable in the fire's colours" %}
+{% include shot.html src="/assets/shots/edgefx/pictures-your-own-picture-drawn-by-the-fire-s-lick-emitte.webp" caption="Your own picture, drawn by the fire's lick emitter" alt="At night, a large glowing heart hangs in the air in front of V, white at its middle and amber at its edge, with its light on the wet paving and on the crates beside it. The heart is the picture given to the emitter." shows="In the game: fire_lick of Picture Fire played alone with Play This, a modder's own shape recognisable in the fire's colours" %}
 
 ### 3. Flames from your words (about $0.11)
 

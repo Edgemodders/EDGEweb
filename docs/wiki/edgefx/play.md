@@ -4,7 +4,7 @@ nav_title: Play in the game
 section: EDGEfx
 order: 9
 description: "EDGEfx's Play Live: playing an effect in the running Cyberpunk 2077, in front of V or where V looks, Stop, Play This for one part alone, Try in Game for copies of your own, Install App, Game Tab, effects that need a character or a wall, and what to do when nothing plays."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Play in the <span class="y">game</span>
@@ -117,7 +117,7 @@ The effect plays where V stands, or looks, at the moment you press. It does not 
 
 {% include shot.html src="/assets/shots/edgefx/play-a-fire-in-front-of-v.webp" caption="A fire in front of V" alt="At night, the game's medium fire burns on the paving about 4 m in front of V, its warm light on the ground and on two crates behind it." shows="In the game, the game's lib_fire_medium burning on the ground about 4 m in front of V, with its warm light on the ground." %}
 
-{% include shot.html caption="Where V looks" shows="In the game, the same fire burning on a wall V looks up at, played with Where set to Where V looks." %}
+{% include shot.html src="/assets/shots/edgefx/play-where-v-looks.webp" caption="Where V looks" alt="V looks up at a tall concrete wall, and the game's medium fire burns on it where the look meets it." shows="In the game, the same fire burning on a wall V looks up at, played with Where set to Where V looks." %}
 
 ## How long it plays
 

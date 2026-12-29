@@ -4,7 +4,7 @@ nav_title: Things to try
 section: EDGEfx
 order: 3
 description: "Ten short recipes for EDGEfx 0.1.0: a blue fire, faster sparks, magic from your words, new effects for free, green muzzle flashes, the Blackwall in another colour, your own picture, Fix, Play This and Claude Code."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Things to <span class="y">try</span>
@@ -348,7 +348,7 @@ Puffs among the game's flames, from a sheet of the game's. Then a picture of you
 
 **You should see** your picture's shape, in the fire's colours.
 
-{% include shot.html caption="Your own picture in the fire" shows="In the game: the fire_lick part of the fire alone, drawn with a picture of the modder's own, its shape readable in the fire's colours." %}
+{% include shot.html src="/assets/shots/edgefx/pictures-your-own-picture-drawn-by-the-fire-s-lick-emitte.webp" caption="Your own picture in the fire" alt="At night, a large glowing heart hangs in the air in front of V, white at its middle and amber at its edge, with its light on the wet paving and on the crates beside it. The heart is the picture given to the emitter." shows="In the game: the fire_lick part of the fire alone, drawn with a picture of the modder's own, its shape readable in the fire's colours." %}
 
 Use **fire_lick** for this, not **fire_area_sucked**: that one draws its picture as faint streaks.
 

@@ -12,6 +12,7 @@ How to keep it:
 
 **New**
 
+- Wiki: EDGEfx's pages show more of the running game: a fire on the wall where V looks, a picture of your own in the fire, and puffs drawn with one of the game's sheets: https://edgemodders.ai/wiki/edgefx/pictures.html
 - Wiki: EDGEmap's page on the game shows a map in it: MAPS in the game's hub, and Hong Kong on the map screen with a district lit: https://edgemodders.ai/wiki/edgemap/add-to-project.html
 - Wiki: nine more pictures of EDGEfx's effects in the running game: the Blackwall in blue, a purple and an orange burst drawn from words, a small fire, one part of a fire alone, a fire in green and rising green smoke: https://edgemodders.ai/wiki/edgefx/examples.html
 - Wiki: the first pictures from the running game for EDGEfx and EDGEdirector: the game's fire and a blue copy at night, a scene's pins, an actor being moved, a scene in the rain, both apps in the Mod Manager, and REDnode's Mod Editor: https://edgemodders.ai/wiki/edgefx/first-effect.html

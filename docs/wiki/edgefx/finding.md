@@ -4,7 +4,7 @@ nav_title: Finding and reading
 section: EDGEfx
 order: 4
 description: "Find any of Cyberpunk 2077's 4,382 effects in EDGEfx: the Effects view by kind and place, Find an Effect and the words it understands, an effect's page in plain words (summary, timeline, emitters, picture sheets), Copy the Path, Open in REDcode, and Play Live on the game's own effects."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Finding and <span class="y">reading effects</span>
@@ -376,7 +376,7 @@ With the game running, REDnode in it, a save loaded, and EDGEfx's app installed 
 1. Stand V near a wall and open `lib_fire_medium`.
 2. Set **Where** to **Where V looks**, look up at the wall, and press **Play Live**. The fire burns on the wall. The page says how far away, and how many degrees up V looks.
 
-{% include shot.html caption="A fire on the wall where V looks" shows="In the game: lib_fire_medium burning on a wall V is looking up at, after Play Live with Where set to Where V looks." %}
+{% include shot.html src="/assets/shots/edgefx/finding-a-fire-on-the-wall-where-v-looks.webp" caption="A fire on the wall where V looks" alt="In the dusk, the game's medium fire burns against a concrete wall above V, its orange light on the concrete round it." shows="In the game: lib_fire_medium burning on a wall V is looking up at, after Play Live with Where set to Where V looks." %}
 
 ### One part alone
 
