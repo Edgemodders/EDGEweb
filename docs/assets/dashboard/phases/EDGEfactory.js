@@ -1,0 +1,336 @@
+window.EDGE_PHASES = window.EDGE_PHASES || {};
+window.EDGE_PHASES["EDGEfactory"] = {
+ "checkedBy": "EDGEfactory session (Claude), 2026-12-28",
+ "phases": {
+  "B8": {
+   "summary": "EDGEfx's blocks on the canvas: make an effect from a picture, from words or from one of the game's effects, change it, and play it in the running game.",
+   "built": "On main, in EDGEfactory 0.21.0, not released. Effect picture (0.18.0) and the variations of an effect (0.22.0) have passed.",
+   "left": [
+    "Steps 6 and 7 of the hand test: a new effect plays by itself with Live on, and one of the game's effects in another colour"
+   ],
+   "waitsOn": [
+    "EDGEfx 0.1.1, which is not released: until then the blocks need EDGEfx from its folder"
+   ],
+   "refs": [
+    "FT24"
+   ],
+   "links": [
+    {
+     "label": "How it works",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#effects-in-the-game"
+    },
+    {
+     "label": "The tests",
+     "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
+    }
+   ],
+   "updated": "2026-12-28",
+   "tests": [
+    {
+     "name": "Effects in the game: EDGEfx's Effect, Change effect and Play in the game (EDGEfactory 0.21.0)",
+     "status": "partly run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "FT24",
+     "time": "10 minutes",
+     "cost": "nothing, with an effect picture made already; else about $0.11 of OpenAI credit",
+     "what": "An effect made on the canvas plays in the running game, and changes there.",
+     "needs": [
+      "EDGEfactory and EDGEfx from their folders (Run EDGEfactory with EDGEfx)",
+      "The game with REDnode, a save loaded"
+     ],
+     "before": "close the test window, choose **Run EDGEfactory with EDGEfx** in Run and Debug (Ctrl+Shift+D) and press F5: it runs the EDGEfx from its folder beside this one, which other extensions can ask. Start the game with REDnode and load a save. Open the pipeline with your effect picture.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Wire **Effect picture** into **EDGEfx: Effect**. In its settings choose **Colour** Green, then press ▶ on it",
+       "expect": "In some seconds your burst plays in the block, green",
+       "done": true
+      },
+      {
+       "n": "2",
+       "do": "Wire **Effect** into **EDGEfx: Play in the game** and press ▶ on that",
+       "expect": "The effect plays in front of V. The block says where, and has a button **Stop the Effect**",
+       "done": true
+      },
+      {
+       "n": "3",
+       "do": "**Look:** is what plays in the game the burst from the block, in green?",
+       "expect": "Yes or no",
+       "done": true
+      },
+      {
+       "n": "4",
+       "do": "Press **Stop the Effect**",
+       "expect": "It stops in the game, and the button goes",
+       "done": true
+      },
+      {
+       "n": "5",
+       "do": "Put **EDGEfx: Change effect** between the two: wire Effect into it, and it into Play in the game. Set **Size** 2 and **Colour** Blue, and press ▶ on Play in the game",
+       "expect": "It plays twice as large, in blue. The picture in Change effect is blue too",
+       "done": true
+      },
+      {
+       "n": "6",
+       "do": "In Play in the game's settings turn **Live** on. In Change effect choose **Colour** Red, and press ▶ on **Change effect** only",
+       "expect": "The red one plays in the game by itself"
+      },
+      {
+       "n": "7",
+       "do": "Lay down another **Effect** with nothing wired into it, choose **Start from** Fire, medium and **Colour** Purple, wire it into a second **Play in the game** and press ▶ on that",
+       "expect": "The game's fire plays, in purple. The effect of step 6 is gone: one plays at a time"
+      },
+      {
+       "n": "8",
+       "do": "Close the game, then press ▶ on Play in the game",
+       "expect": "The block turns red and says the game is not running",
+       "done": true
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "The owner passed steps 1 to 5 on 2026-12-27. Step 8 passed by EDGEweb's script on 2026-12-28.",
+     "source": "EDGEfactory docs/testing.md, \"Effects in the game (EDGEfactory 0.21.0)\""
+    }
+   ]
+  },
+  "B15": {
+   "summary": "Judge: an AI model looks at several results and chooses the best by what you write, such as `the more detailed one`. Only that one goes on.",
+   "built": "On main since EDGEfactory 0.24.0, not released. Tried by script with a stand-in for the service.",
+   "left": [
+    "The hand test, with the first real calls"
+   ],
+   "refs": [
+    "FT26"
+   ],
+   "links": [
+    {
+     "label": "How it works",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#judge"
+    },
+    {
+     "label": "The tests",
+     "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
+    }
+   ],
+   "updated": "2026-12-28",
+   "tests": [
+    {
+     "name": "Judge: a model chooses the best of several by a prompt (EDGEfactory 0.24.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the editor",
+     "ref": "FT26",
+     "time": "10 minutes",
+     "cost": "about $0.15 of OpenAI credit; step 7 about $0.05 more with Claude",
+     "what": "A model chooses among three pictures, and a click overrules it.",
+     "needs": [
+      "A key for OpenAI in REDcode's Keys, or typed when the block asks"
+     ],
+     "before": "close the test window and press F5 again. Make a new pipeline. The game is not needed.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Wire a **Text** into **Text to image** and that into a **Judge** (group **Flow**). Write `a rusty vending machine in an alley` in the Text, and set **Pictures per run** of Text to image to 3",
+       "expect": "The wires fit. The Judge has a box to write in"
+      },
+      {
+       "n": "2",
+       "do": "Write `the most rust and detail` in the Judge and press its ▶",
+       "expect": "One question for both: 3 pictures, about $0.12, and that the Judge looks at up to 3"
+      },
+      {
+       "n": "3",
+       "do": "Choose **Run Them** and wait",
+       "expect": "The Judge shows the three, numbered. One is framed, and a sentence below says why"
+      },
+      {
+       "n": "4",
+       "do": "**Look:** is the one it chose the one your words ask for?",
+       "expect": "Yes or no"
+      },
+      {
+       "n": "5",
+       "do": "Click another of the three in the Judge",
+       "expect": "That one is framed, and it says \"You chose Image ...\", with the model's own choice after it. No question comes"
+      },
+      {
+       "n": "6",
+       "do": "Write `the cleanest, simplest one` in the Judge instead and press its ▶",
+       "expect": "A question about 1 call, about a cent. The pictures are not made again. A new choice, with its reason"
+      },
+      {
+       "n": "7",
+       "do": "If you have a key for Claude or Google Gemini: choose it as **Provider** in the Judge's settings and press its ▶. Otherwise choose **Skip**",
+       "expect": "It asks for the key if it has none yet, then chooses, with its reason"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with a stand-in for the service. No real call yet.",
+     "source": "EDGEfactory docs/testing.md, \"Judge (EDGEfactory 0.24.0)\""
+    }
+   ]
+  },
+  "B16": {
+   "summary": "Yes or No: an AI model answers a question about what comes in, such as `is there a car in this picture?`, and the flow goes one way or the other. The blocks on the other way are skipped at no cost.",
+   "built": "On main since EDGEfactory 0.27.0, not released. Tried by script with a stand-in for the service.",
+   "left": [
+    "The hand test, with the first real calls"
+   ],
+   "refs": [
+    "FT30"
+   ],
+   "links": [
+    {
+     "label": "How it works",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#yes-or-no"
+    },
+    {
+     "label": "The tests",
+     "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
+    }
+   ],
+   "updated": "2026-12-28",
+   "tests": [
+    {
+     "name": "Yes or No: a model's answer sends the flow one way or the other (EDGEfactory 0.27.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the editor",
+     "ref": "FT30",
+     "time": "10 minutes",
+     "cost": "about $0.07 of OpenAI credit",
+     "what": "A model's answer sends the flow one way, a click sends it the other, and one it is not sure of waits.",
+     "needs": [
+      "A key for OpenAI in REDcode's Keys, or typed when the block asks"
+     ],
+     "before": "close the test window and press F5 again. Make a new pipeline.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Wire a **Text** into **Text to image**, and that into a **Yes or No** (group **Flow**). Wire its **Yes** into an **Upscale** and its **No** into a second one",
+       "expect": "The wires fit"
+      },
+      {
+       "n": "2",
+       "do": "Write `a red sports car on a street` in the Text and `Is there a car in this picture?` in the Yes or No. Press **Run All**",
+       "expect": "One question for both: 2 calls, up to about $0.05"
+      },
+      {
+       "n": "3",
+       "do": "Choose **Run Them** and wait",
+       "expect": "The Yes or No shows the picture, a sentence that begins with \"Yes:\", and **Yes** framed. The Upscale on Yes has its picture. The other is dim and says \"Skipped: Yes or No said Yes\""
+      },
+      {
+       "n": "4",
+       "do": "Click **No** in it",
+       "expect": "It says \"You said No\", with the model's own answer after it. Now the first Upscale is skipped, and under the Yes or No is **Run On: Upscale**"
+      },
+      {
+       "n": "5",
+       "do": "Press **Run On: Upscale**",
+       "expect": "The second Upscale runs, with no question"
+      },
+      {
+       "n": "6",
+       "do": "Write `Was this picture taken on a Tuesday?` in it instead, press **Run All** and choose **Ask It**",
+       "expect": "Most likely \"Not sure:\", with why, and \"Choose Yes or No to go on\". The Upscales say they wait for you. If the model says No instead, choose **Skip**"
+      },
+      {
+       "n": "7",
+       "do": "Click **Yes**",
+       "expect": "The run goes on: the first Upscale has its picture, and the second is skipped"
+      },
+      {
+       "n": "8",
+       "do": "**Look:** is it plain at a glance which way it went, and why?",
+       "expect": "Yes or no"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with a stand-in for the service. No real call yet.",
+     "source": "EDGEfactory docs/testing.md, \"Yes or No (EDGEfactory 0.27.0)\""
+    }
+   ]
+  },
+  "F3": {
+   "summary": "From a picture to a textured 3D model: change a picture by words, draw it from four sides, and have Tripo make the model.",
+   "built": "On main, not released: Edit image and Image to views (EDGEfactory 0.14.0, passed) and Image to 3D (0.28.0).",
+   "left": [
+    "The hand test of Image to 3D",
+    "The model itself in its block, turning under the mouse"
+   ],
+   "refs": [
+    "FT31"
+   ],
+   "links": [
+    {
+     "label": "How it works",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#image-to-3d"
+    },
+    {
+     "label": "The tests",
+     "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
+    }
+   ],
+   "updated": "2026-12-28",
+   "tests": [
+    {
+     "name": "Image to 3D: a model from the four views, through Tripo (EDGEfactory 0.28.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the editor",
+     "ref": "FT31",
+     "time": "15 minutes",
+     "cost": "60 Tripo credits and about $0.15 of OpenAI credit",
+     "what": "Four views become a model, and one that was stopped is not paid for twice.",
+     "needs": [
+      "A key for OpenAI in REDcode's Keys, or typed when the block asks",
+      "A Tripo key, as EDGEfab uses"
+     ],
+     "before": "close the test window and press F5 again. Make a new pipeline. The game is not needed. Your Tripo key is the one EDGEfab uses, if REDcode's Keys has it; otherwise the block asks for it.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Wire a **Text** into **Text to image**, that into **Image to views**, and that into **Image to 3D** (group **3D**). Try a wire from Text to image straight to Image to 3D too",
+       "expect": "The first three fit. The last is refused, and says to put an Image to views between"
+      },
+      {
+       "n": "2",
+       "do": "Write `a small wooden supply crate with metal corners, on a plain background` in the Text. Press **Run All**",
+       "expect": "If EDGEfab has not asked already: which Tripo plan your key is on. Then one question for 3 calls: about $0.15 and 60 Tripo credits, with how many credits you have left"
+      },
+      {
+       "n": "3",
+       "do": "Choose **Run Them** and wait for Image to 3D",
+       "expect": "The picture, then its four views. Then Image to 3D says how far it is, such as \"Making the shape: 40%\""
+      },
+      {
+       "n": "4",
+       "do": "While it says \"Making the shape\", press **Stop**",
+       "expect": "It stops, and the block says \"Begun before and not fetched yet\""
+      },
+      {
+       "n": "5",
+       "do": "Press ▶ on Image to 3D",
+       "expect": "A question for 20 credits, for the texture only. Choose **Make It**. It goes on with the same shape, and in a few minutes shows a picture of the model"
+      },
+      {
+       "n": "6",
+       "do": "Open its settings and look below them",
+       "expect": "\"By Tripo\", 60 credits, and that it was made on a paid plan"
+      },
+      {
+       "n": "7",
+       "do": "**Look:** is it the crate from the four views?",
+       "expect": "Yes or no"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with a stand-in for Tripo. No real call yet.",
+     "source": "EDGEfactory docs/testing.md, \"Image to 3D (EDGEfactory 0.28.0)\""
+    }
+   ]
+  }
+ }
+};
