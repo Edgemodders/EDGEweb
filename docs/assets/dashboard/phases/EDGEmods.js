@@ -130,7 +130,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise, and what the page said.",
-     "result": "Step 1 as expected by script on 2026-12-04 (EDGEweb's session, at 9a95e33, a scratch site with no sign-in): \"Sign in to download\", Downloads 0, and on the Files tab \"Sign in to download or install\" with no Download link. Steps 2 to 5 need a real sign-in.",
+     "result": "Passed by EDGEweb's run on 2026-12-29 (73e0c7c): steps 1 to 5 with a throwaway account on the PC's site and the owner's yes to downloading the test mod (Downloads 2 to 3, a second download the same day not counted, Downloaded mods (1) Up to date, Most downloaded first). Before that, step 1 as expected by script on 2026-12-04 (EDGEweb's session, at 9a95e33, a scratch site with no sign-in): \"Sign in to download\", Downloads 0, and on the Files tab \"Sign in to download or install\" with no Download link. Steps 2 to 5 need a real sign-in.",
      "source": "EDGEmods docs/testing.md, test 1"
     },
     {
@@ -876,7 +876,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise with a screenshot, step 7's answer, step 10's answer, step 12's answer (did the first tab change by itself?), and anything you would change.",
-     "result": "Partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3, 5, 8 and 9 as expected with the real test mod (steps 8 and 9 in a second run that evening); steps 11 and 12 by script on 2026-12-11 at 13ac181 with three browser profiles. Automated: 178 server tests at 13ac181 (`packages/server/test/deck.test.mjs` for Browser Deck, its placement rules compared with EDGEdeck's).",
+     "result": "Passed by EDGEweb's runs on 2026-12-29 (4cf58e4 and 73e0c7c, Chrome's real folder picker on a made-up game folder, a throwaway account, the owner's yes to downloading the test mod): every step but optional step 6 (Cyber Engine Tweaks in the game); step 10 by the owner's look on 2026-12-09. Its findings mended: the second window now catches up when brought to the front (73e0c7c), and frameworks are found by their own files, not a folder a mod makes (66cca3e; step 2's ticks to be checked again by script). Before that, partly run: by script on 2026-12-08 in headless Chrome with a stand-in game folder, steps 3, 5, 8 and 9 as expected with the real test mod (steps 8 and 9 in a second run that evening); steps 11 and 12 by script on 2026-12-11 at 13ac181 with three browser profiles. Automated: 178 server tests at 13ac181 (`packages/server/test/deck.test.mjs` for Browser Deck, its placement rules compared with EDGEdeck's).",
      "source": "EDGEmods docs/testing.md, test 8"
     }
    ]
@@ -986,8 +986,8 @@ window.EDGE_PHASES["EDGEmods"] = {
       },
       {
        "n": "3",
-       "do": "**Open Folder** (the Explorer's button, or Ctrl+K Ctrl+O), choose the mod folder, and let the site see and then edit its files when Chrome asks",
-       "expect": "Its files in the Explorer, and the address ending in `?folder=file%3A%2F%2F%2F<folder>`",
+       "do": "**Add Folder to Workspace...** (the File menu, or **add a folder** in the Explorer), choose the mod folder, and let the site see and then edit its files when Chrome asks",
+       "expect": "Its files in the Explorer, and the address ending in `?workspace=vscode-userdata%3A...` (Open Folder does not work in the browser build)",
        "done": "By script with a stand-in folder handed to the editor, 2026-12-09; the picker itself needs a person"
       },
       {
@@ -1020,7 +1020,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise with a screenshot, step 6's answer, step 8's answer.",
-     "result": "Partly run: by script on 2026-12-09 in headless Chrome with a stand-in mod folder, steps 1 to 4 and 7's search as expected. Automated: 169 server tests at 5d73258 (`packages/server/test/editor.test.mjs` for the Editor).",
+     "result": "Partly run. EDGEweb's run on 2026-12-29 (4cf58e4, Chrome's real folder picker): Open Folder does not work in the browser build, Add Folder to Workspace does, so step 3 and the Editor page use it (73e0c7c); steps 3, 4 and 6 passed. Open: step 8, the owner's look. Before that: by script on 2026-12-09 in headless Chrome with a stand-in mod folder, steps 1 to 4 and 7's search as expected. Automated: 169 server tests at 5d73258 (`packages/server/test/editor.test.mjs` for the Editor).",
      "source": "EDGEmods docs/testing.md, test 9"
     }
    ]
