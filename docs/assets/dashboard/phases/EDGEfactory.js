@@ -6,10 +6,11 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "summary": "EDGEfx's blocks on the canvas: make an effect from a picture, from words or from one of the game's effects, change it, and play it in the running game.",
    "built": "On main, in EDGEfactory 0.21.0, not released. Effect picture (0.18.0) and the variations of an effect (0.22.0) have passed.",
    "left": [
-    "Steps 6 and 7 of the hand test: a new effect plays by itself with Live on, and one of the game's effects in another colour"
+    "Step 6 of the test again, once EDGEfx's red shows as red"
    ],
    "waitsOn": [
-    "EDGEfx 0.1.1, which is not released: until then the blocks need EDGEfx from its folder"
+    "EDGEfx 0.1.1, which is not released: until then the blocks need EDGEfx from its folder",
+    "EDGEfx: its red plays as pink flames (FT24, step 6)"
    ],
    "refs": [
     "FT24"
@@ -24,7 +25,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "tests": [
     {
      "name": "Effects in the game: EDGEfx's Effect, Change effect and Play in the game (EDGEfactory 0.21.0)",
@@ -79,7 +80,8 @@ window.EDGE_PHASES["EDGEfactory"] = {
       {
        "n": "7",
        "do": "Lay down another **Effect** with nothing wired into it, choose **Start from** Fire, medium and **Colour** Purple, wire it into a second **Play in the game** and press ▶ on that",
-       "expect": "The game's fire plays, in purple. The effect of step 6 is gone: one plays at a time"
+       "expect": "The game's fire plays, in purple. The effect of step 6 is gone: one plays at a time",
+       "done": true
       },
       {
        "n": "8",
@@ -89,7 +91,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "The owner passed steps 1 to 5 on 2026-12-27. Step 8 passed by EDGEweb's script on 2026-12-28.",
+     "result": "Steps 1 to 5 passed by the owner on 2026-12-27, 8 and 7 by EDGEweb's run on 2026-12-28 and 29. In step 6 the new effect played by itself, but red showed as pink flames.",
      "source": "EDGEfactory docs/testing.md, \"Effects in the game (EDGEfactory 0.21.0)\""
     }
    ]
