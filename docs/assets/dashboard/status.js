@@ -12465,7 +12465,8 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEfx session (Claude), 2026-12-28",
     "byRun": [
      "Search and Filter in the side bar views (filled funnel, the state line, folds by the owner's rule): passed by EDGEweb's run on 2026-12-28 (7dcf6df)",
-     "The wiki's book in the side bar's header, put in by packaging: passed by EDGEweb's run on 2026-12-24 (EDGEkit 1.143.4)"
+     "The wiki's book in the side bar's header, put in by packaging: passed by EDGEweb's run on 2026-12-24 (EDGEkit 1.143.4)",
+     "The filled magnifier while a search is on: passed by EDGEweb's run on 2026-12-28 (589e164)"
     ]
    },
    "handTests": [
@@ -12514,7 +12515,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX30",
-     "note": "EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
+     "note": "EDGEweb's nightly run on 589e164, 2026-12-28: the page half as expected, step 4's picture drawn ($0.11, the owner's yes), the Starts at boxes faded while Remove asks; Play Live not pressed (it asks at the desk), so the looks in the game, step 7 and test 2 stay open. EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
     },
     {
      "name": "Play Live, lit in any theme (EDGEfx 0.1.1)",
