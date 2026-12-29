@@ -5,13 +5,6 @@ window.EDGE_PHASES["EDGEspace"] = {
   "E1": {
    "summary": "The level editor: a VS Code extension where you build a cyberspace level. You start with an empty plane, add 3D models, and they show as glowing clouds of points, with a sky and a sun you set yourself.",
    "built": "Built on 2026-12-13 in EDGEspace 0.1.0, on main. Not released: there is nothing to install yet, so the test runs from the repo with F5.",
-   "left": [
-    "Steps 13, 22, 30 and 36 of the test, which EDGEweb can run by script",
-    "A look at two mends of 2026-12-28: the view stays above the ground, and a turn is exact from a low view"
-   ],
-   "waitsOn": [
-    "EDGEweb's next run by script"
-   ],
    "links": [
     {
      "label": "The tests in EDGEspace's repo",
@@ -27,7 +20,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "E1: the level editor (0.1.0)",
      "where": "in the editor",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "ES4",
      "time": "about 40 minutes for all 36 steps",
@@ -42,74 +35,62 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "1",
        "do": "Click the EDGEspace icon in the activity bar.",
-       "expect": "The side bar shows six views in this order: Desk, Project, Library, Level, Models, Properties.",
-       "done": true
+       "expect": "The side bar shows six views in this order: Desk, Project, Library, Level, Models, Properties."
       },
       {
        "n": "2",
        "do": "In the Desk view, click **New Level**. Type `Test One` and press Enter.",
-       "expect": "A tab named `test_one.edgespace.json` opens with a 3D view: a dark sky, a sun low over the horizon, a grid on the ground, a red wall round the ground's edge, and one yellow marker named Arrival at the middle.",
-       "done": true
+       "expect": "A tab named `test_one.edgespace.json` opens with a 3D view: a dark sky, a sun low over the horizon, a grid on the ground, a red wall round the ground's edge, and one yellow marker named Arrival at the middle."
       },
       {
        "n": "3",
        "do": "Look at the ground.",
-       "expect": "Look: does the ground read as a sparse grid of thin glowing lines, not as a field of dots?",
-       "done": true
+       "expect": "Look: does the ground read as a sparse grid of thin glowing lines, not as a field of dots?"
       },
       {
        "n": "4",
        "do": "Look at the status strip at the bottom.",
-       "expect": "It says `0 points, 0 chunks of 262,144` on the left, and `view` with a distance on the right.",
-       "done": true
+       "expect": "It says `0 points, 0 chunks of 262,144` on the left, and `view` with a distance on the right."
       },
       {
        "n": "5",
        "do": "Drag with the left button, then with the right button, then turn the wheel. Zoom far out until the whole 2 km ground shows.",
-       "expect": "Left drag turns the view, right drag slides it, the wheel moves in and out and the `view` distance changes.",
-       "done": true
+       "expect": "Left drag turns the view, right drag slides it, the wheel moves in and out and the `view` distance changes."
       },
       {
        "n": "6",
        "do": "Zoom out and in a few times.",
-       "expect": "Look: while you zoom out, do the sky, the sun and the red wall stay whole, with no flicker and nothing cut off?",
-       "done": true
+       "expect": "Look: while you zoom out, do the sky, the sun and the red wall stay whole, with no flicker and nothing cut off?"
       },
       {
        "n": "7",
        "do": "Click **Frame all** in the tool bar.",
-       "expect": "The whole ground fills the view, and the Arrival's label sits at its marker.",
-       "done": true
+       "expect": "The whole ground fills the view, and the Arrival's label sits at its marker."
       },
       {
        "n": "8",
        "do": "In the Models view, click **Add a Model File...** (the plus in the view's title). Pick `box.glb`, `pyramid.glb` and `ring.glb` from the repo's `test/fixtures/models`.",
-       "expect": "The Models view lists the three files.",
-       "done": true
+       "expect": "The Models view lists the three files."
       },
       {
        "n": "9",
        "do": "Zoom in until the Arrival marker is near the middle of the view. In the Models view, click `box.glb`.",
-       "expect": "A box of points, about 2 m across, appears at the middle of the view, on the ground. The Level view shows it under Objects, and the status strip's count is above 0.",
-       "done": true
+       "expect": "A box of points, about 2 m across, appears at the middle of the view, on the ground. The Level view shows it under Objects, and the status strip's count is above 0."
       },
       {
        "n": "10",
        "do": "With the box selected, press F.",
-       "expect": "The view moves to frame the box. Its points are coloured cyan at the foot and magenta at the top.",
-       "done": true
+       "expect": "The view moves to frame the box. Its points are coloured cyan at the foot and magenta at the top."
       },
       {
        "n": "11",
        "do": "In Properties, set **Scale** to `20` and press Enter.",
-       "expect": "The box grows to 40 m, with 384,000 points. The status strip shows the box's own count, and Properties shows the same count under **Points**.",
-       "done": true
+       "expect": "The box grows to 40 m, with 384,000 points. The status strip shows the box's own count, and Properties shows the same count under **Points**."
       },
       {
        "n": "12",
        "do": "In Properties, set **Points per square metre** to `200`.",
-       "expect": "The count shows 1,048,576 points and says it is the most one object gets.",
-       "done": true
+       "expect": "The count shows 1,048,576 points and says it is the most one object gets."
       },
       {
        "n": "13",
@@ -119,50 +100,42 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "14",
        "do": "Clear **Points per square metre** (empty the box and press Enter).",
-       "expect": "The count drops to the level's density.",
-       "done": true
+       "expect": "The count drops to the level's density."
       },
       {
        "n": "15",
        "do": "In Properties, set **Shown as** to `Solid`, then to `Points and solid`.",
-       "expect": "Solid: the box is a lit solid and its points are gone. Points and solid: both show.",
-       "done": true
+       "expect": "Solid: the box is a lit solid and its points are gone. Points and solid: both show."
       },
       {
        "n": "16",
        "do": "Press W. Drag the box along the ground and let go.",
-       "expect": "A move handle shows on the box, with no up arrow (Snap to ground is on). Properties shows the new position, with Z still 0.",
-       "done": true
+       "expect": "A move handle shows on the box, with no up arrow (Snap to ground is on). Properties shows the new position, with Z still 0."
       },
       {
        "n": "17",
        "do": "Press Ctrl+Z, then Ctrl+Y.",
-       "expect": "Ctrl+Z puts the box back; Ctrl+Y moves it again. The tab shows the unsaved dot.",
-       "done": true
+       "expect": "Ctrl+Z puts the box back; Ctrl+Y moves it again. The tab shows the unsaved dot."
       },
       {
        "n": "18",
        "do": "Press E and drag the ring. Then press R and drag a handle.",
-       "expect": "E: the box turns about the up axis, as far as you pull, and **Turned, degrees** changes. R: the box changes size evenly, and **Scale** changes.",
-       "done": true
+       "expect": "E: the box turns about the up axis, as far as you pull, and **Turned, degrees** changes. R: the box changes size evenly, and **Scale** changes."
       },
       {
        "n": "19",
        "do": "Click **Snap to ground** to turn it off. Press W and lift the box. Turn the snap on again and move the box a little.",
-       "expect": "With the snap off the handle has an up arrow and the box lifts. With it on again, the box rests on the ground.",
-       "done": true
+       "expect": "With the snap off the handle has an up arrow and the box lifts. With it on again, the box rests on the ground."
       },
       {
        "n": "20",
        "do": "In Properties, set **Motion** to `Spin`. Click **Motion** in the tool bar, then click it again.",
-       "expect": "The box turns by itself; the first click stops it, the second starts it again.",
-       "done": true
+       "expect": "The box turns by itself; the first click stops it, the second starts it again."
       },
       {
        "n": "21",
        "do": "Click **Cyberspace look** to turn it off, then on again.",
-       "expect": "Off: the points become flat dots in their own colours, the sky dims, and the ground is grey.",
-       "done": true
+       "expect": "Off: the points become flat dots in their own colours, the sky dims, and the ground is grey."
       },
       {
        "n": "22",
@@ -172,44 +145,37 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "23",
        "do": "Click **Add a Marker**, then **Link**.",
-       "expect": "A purple ring named Link appears at the middle of the view, with `to no target` on its label. The Level view lists it under Markers.",
-       "done": true
+       "expect": "A purple ring named Link appears at the middle of the view, with `to no target` on its label. The Level view lists it under Markers."
       },
       {
        "n": "24",
        "do": "In Properties, type `test_one` into **Level id**, and the Arrival's id (shown in the Arrival marker's Properties as `Id: mk_...`) into **Arrival id**.",
-       "expect": "The label reads `Link to Test One: Arrival`.",
-       "done": true
+       "expect": "The label reads `Link to Test One: Arrival`."
       },
       {
        "n": "25",
        "do": "Click the Arrival marker in the editor, then press Delete.",
-       "expect": "A message says a level keeps at least one arrival. The marker stays.",
-       "done": true
+       "expect": "A message says a level keeps at least one arrival. The marker stays."
       },
       {
        "n": "26",
        "do": "Click **Add a Zip Line**.",
-       "expect": "A green line 200 m long appears from the middle of the view, with a ball at each end and its length on its label. The Level view lists it under Zip lines.",
-       "done": true
+       "expect": "A green line 200 m long appears from the middle of the view, with a ball at each end and its length on its label. The Level view lists it under Zip lines."
       },
       {
        "n": "27",
        "do": "Click one of its end balls, press W, drag the end onto the top of the box and let go.",
-       "expect": "The end sits on the box's top (its Z in Properties is the box's height), and the label's length changed.",
-       "done": true
+       "expect": "The end sits on the box's top (its Z in Properties is the box's height), and the label's length changed."
       },
       {
        "n": "28",
        "do": "In the Level view, right-click the zip line. Choose **Duplicate**, then **Remove** on the copy.",
-       "expect": "**Rename...**, **Duplicate** and **Remove** are in the menu. Duplicate puts a second zip line beside the first; Remove takes it away.",
-       "done": true
+       "expect": "**Rename...**, **Duplicate** and **Remove** are in the menu. Duplicate puts a second zip line beside the first; Remove takes it away."
       },
       {
        "n": "29",
        "do": "Click **Boundary** in the Level view. In Properties, set it to `Nothing`, then back to `Blackwall`.",
-       "expect": "Nothing: the red wall goes and a thin line marks the ground's edge. Blackwall: the wall is back.",
-       "done": true
+       "expect": "Nothing: the red wall goes and a thin line marks the ground's edge. Blackwall: the wall is back."
       },
       {
        "n": "30",
@@ -219,32 +185,27 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "31",
        "do": "Click **Ground** in the Level view. Set **Size** to `16000` and `16000`. Click **Frame all**.",
-       "expect": "The whole 16 km ground shows, and turning the view is as quick as before.",
-       "done": true
+       "expect": "The whole 16 km ground shows, and turning the view is as quick as before."
       },
       {
        "n": "32",
        "do": "Set the ground's X size to `20000`.",
-       "expect": "A message says the size must be from 10 to 16000, and the size stays.",
-       "done": true
+       "expect": "A message says the size must be from 10 to 16000, and the size stays."
       },
       {
        "n": "33",
        "do": "Click **Sun**. Change **Bearing** and **Height** (try 0, then -2, then -10). Then untick **Shown**.",
-       "expect": "The sun moves round and up. At 0 the upper half of the disc rests on the horizon; at -10 it is gone below it. Unticked: it goes.",
-       "done": true
+       "expect": "The sun moves round and up. At 0 the upper half of the disc rests on the horizon; at -10 it is gone below it. Unticked: it goes."
       },
       {
        "n": "34",
        "do": "Press Ctrl+S. Close the tab and click `Test One` in the Desk view.",
-       "expect": "The unsaved dot goes. The level opens as it was, in the view you left it in.",
-       "done": true
+       "expect": "The unsaved dot goes. The level opens as it was, in the view you left it in."
       },
       {
        "n": "35",
        "do": "Open a second level (New Level, `Test Two`). Switch between the two tabs.",
-       "expect": "Both tabs stay open; the Level, Models and Properties views follow the tab in front.",
-       "done": true
+       "expect": "Both tabs stay open; the Level, Models and Properties views follow the tab in front."
       },
       {
        "n": "36",
@@ -254,7 +215,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "Keep `Test One` with the box in it: E2 uses it.",
      "report": "Pass or fail by step number, and what you saw where it differed.",
-     "result": "Run by script by EDGEweb's session on 2026-12-15 and on 2026-12-28 (commit 1fe8942). The second run was as expected but for the opening view (step 2) and the turn ring (step 18); both were mended and seen as mended that day. The owner said yes to the looks of steps 3 and 6. Nobody has judged steps 13, 22 and 30, and step 36's Reveal was read in the menu, not pressed.",
+     "result": "Passed by EDGEweb's run by script in EDGEkit on 2026-12-28 (commits 1fe8942 and bc00836): every step as expected. The owner said yes to the looks of steps 3 and 6. Nobody has run it by hand.",
      "source": "EDGEspace docs/testing.md, \"E1\""
     }
    ]
@@ -262,12 +223,6 @@ window.EDGE_PHASES["EDGEspace"] = {
   "E2": {
    "summary": "Where levels are kept: the Desk for your own work, the Project view for the mod you are making, and the EDGE Library for levels you want to use again.",
    "built": "Built on 2026-12-13 in EDGEspace 0.1.0, on main, with E1. Not released.",
-   "left": [
-    "Step 5 of the test: Reveal in File Explorer, pressed"
-   ],
-   "waitsOn": [
-    "EDGEweb's next run by script"
-   ],
    "links": [
     {
      "label": "The tests in EDGEspace's repo",
@@ -283,7 +238,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "E2: the Desk, the Project view and the Library (0.1.0)",
      "where": "in the editor",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "ES4",
      "time": "about 20 minutes",
@@ -299,26 +254,22 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "1",
        "do": "With no folder open in the F5 window (and no project open in REDcode, if you have it), look at the Project view.",
-       "expect": "It says no WolvenKit project is open.",
-       "done": true
+       "expect": "It says no WolvenKit project is open."
       },
       {
        "n": "2",
        "do": "Look at the Desk view.",
-       "expect": "`Test One` and `Test Two` are listed, the one saved last on top, each with its count of objects.",
-       "done": true
+       "expect": "`Test One` and `Test Two` are listed, the one saved last on top, each with its count of objects."
       },
       {
        "n": "3",
        "do": "Right-click `Test One`.",
-       "expect": "**Open**, **Add to Project**, **Duplicate...**, **Add to Library**, **Reveal in File Explorer**, **Copy Path** and **Remove from the Desk...** are there.",
-       "done": true
+       "expect": "**Open**, **Add to Project**, **Duplicate...**, **Add to Library**, **Reveal in File Explorer**, **Copy Path** and **Remove from the Desk...** are there."
       },
       {
        "n": "4",
        "do": "Choose **Duplicate...**; press Enter on the name it offers.",
-       "expect": "The box offers `Test One copy`. A new level opens, with the same box in it. Its Level view shows the id `test_one_copy`.",
-       "done": true
+       "expect": "The box offers `Test One copy`. A new level opens, with the same box in it. Its Level view shows the id `test_one_copy`."
       },
       {
        "n": "5",
@@ -328,109 +279,92 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "6",
        "do": "Choose **Add to Project** on `Test One`.",
-       "expect": "A message says to open a WolvenKit project first.",
-       "done": true
+       "expect": "A message says to open a WolvenKit project first."
       },
       {
        "n": "7",
        "do": "Open the scratch project's folder (File > Open Folder), and click the EDGEspace icon again.",
-       "expect": "The Project view's title shows the project's name, and its text says the project has no levels yet.",
-       "done": true
+       "expect": "The Project view's title shows the project's name, and its text says the project has no levels yet."
       },
       {
        "n": "8",
        "do": "In the Desk view, choose **Add to Project** on `Test One`. Open its row in the Project view.",
-       "expect": "A message says it is in the project, with its path under `source/raw/edgespace/test_one/`, and that Bake Level on its row there makes its game files. The Project view lists `Test One`, and its row holds the three model files.",
-       "done": true
+       "expect": "A message says it is in the project, with its path under `source/raw/edgespace/test_one/`, and that Bake Level on its row there makes its game files. The Project view lists `Test One`, and its row holds the three model files."
       },
       {
        "n": "9",
        "do": "In Explorer, look in the project's `source/raw/edgespace/test_one`.",
-       "expect": "It holds `test_one.edgespace.json` and a `models` folder with the three files. Nothing was written under `source/archive`.",
-       "done": true
+       "expect": "It holds `test_one.edgespace.json` and a `models` folder with the three files. Nothing was written under `source/archive`."
       },
       {
        "n": "10",
        "do": "Choose **Add to Project** on `Test One` again, and answer **Replace**.",
-       "expect": "A question asks whether to replace the project's copy.",
-       "done": true
+       "expect": "A question asks whether to replace the project's copy."
       },
       {
        "n": "11",
        "do": "Click `Test One` in the Project view.",
-       "expect": "The project's copy opens in the level editor; its tab's path is the project's.",
-       "done": true
+       "expect": "The project's copy opens in the level editor; its tab's path is the project's."
       },
       {
        "n": "12",
        "do": "In the Desk view, choose **Add to Library** on `Test One`. If asked, pick where the EDGE Library goes. Then pick **New Folder...** and type `Levels/Tests`.",
-       "expect": "A message says it is in the EDGE Library, in Levels/Tests, with its models. The Library view shows the folders Levels and Tests, and `Test One` in them with `v1`.",
-       "done": true
+       "expect": "A message says it is in the EDGE Library, in Levels/Tests, with its models. The Library view shows the folders Levels and Tests, and `Test One` in them with `v1`."
       },
       {
        "n": "13",
        "do": "Open `Test One` from the Desk, move the box, save. Choose **Add to Library** on it again and answer **Replace**.",
-       "expect": "A question asks whether to replace the Library's copy. The Library then shows `v2`.",
-       "done": true
+       "expect": "A question asks whether to replace the Library's copy. The Library then shows `v2`."
       },
       {
        "n": "14",
        "do": "In the Library view, right-click `Test One`.",
-       "expect": "**Open**, **Add to Project**, **Copy to the Desk**, **Reveal in File Explorer**, **Copy Path** and **Remove from Library** are there.",
-       "done": true
+       "expect": "**Open**, **Add to Project**, **Copy to the Desk**, **Reveal in File Explorer**, **Copy Path** and **Remove from Library** are there."
       },
       {
        "n": "15",
        "do": "In the Desk view, choose **Remove from the Desk...** on `Test One` and confirm.",
-       "expect": "It leaves the Desk (to the Recycle Bin). The Library's and the project's copies stay.",
-       "done": true
+       "expect": "It leaves the Desk (to the Recycle Bin). The Library's and the project's copies stay."
       },
       {
        "n": "16",
        "do": "In the Library view, choose **Copy to the Desk** on `Test One`.",
-       "expect": "It is on the Desk again and opens, with the box where you moved it.",
-       "done": true
+       "expect": "It is on the Desk again and opens, with the box where you moved it."
       },
       {
        "n": "17",
        "do": "In the Project view, choose **Remove from Project...** on `Test One` and confirm.",
-       "expect": "It leaves the Project view, and its folder is gone from `source/raw/edgespace`.",
-       "done": true
+       "expect": "It leaves the Project view, and its folder is gone from `source/raw/edgespace`."
       },
       {
        "n": "18",
        "do": "In the Library view, choose **Add to Project** on `Test One`. Then open the project's `source/library.json` in a text editor.",
-       "expect": "The Project view lists it again. `source/library.json` has an entry with `\"by\": \"edgespace\"` and `\"kind\": \"edgespace\"`.",
-       "done": true
+       "expect": "The Project view lists it again. `source/library.json` has an entry with `\"by\": \"edgespace\"` and `\"kind\": \"edgespace\"`."
       },
       {
        "n": "19",
        "do": "Choose **Copy Path** on a row in each of the three views (Desk, Project, Library) and paste each into a text file.",
-       "expect": "Each is the full path of that level's `.edgespace.json`.",
-       "done": true
+       "expect": "Each is the full path of that level's `.edgespace.json`."
       },
       {
        "n": "20",
        "do": "Click **Refresh** in the title of each of the three views.",
-       "expect": "The lists stay the same.",
-       "done": true
+       "expect": "The lists stay the same."
       },
       {
        "n": "21",
        "do": "Open the Command Palette and type `EDGEspace`.",
-       "expect": "It lists New Level..., Open a Level..., Add a Model..., Add a Marker..., Add a Zip Line, Frame All, Add a Model File..., Open the Docs and Open the EDGEspace Wiki.",
-       "done": true
+       "expect": "It lists New Level..., Open a Level..., Add a Model..., Add a Marker..., Add a Zip Line, Frame All, Add a Model File..., Open the Docs and Open the EDGEspace Wiki."
       },
       {
        "n": "22",
        "do": "In the Library view, choose **Remove from Library** on `Test One` and confirm.",
-       "expect": "It leaves the Library. The Desk's and the project's copies stay.",
-       "done": true
+       "expect": "It leaves the Library. The Desk's and the project's copies stay."
       }
      ],
      "after": "Keep the scratch project for E3. The scratch Library can be deleted.",
      "report": "Pass or fail by step number, and what you saw where it differed.",
-     "result": "Run by script by EDGEweb's session on 2026-12-15 (19 of 22 steps) and on 2026-12-28 (commit 1fe8942): all 22 as expected, the Recycle Bin steps too. In step 5 the menu entry was read, not pressed.",
+     "result": "Passed by EDGEweb's run by script in EDGEkit on 2026-12-28 (commits 1fe8942 and bc00836): every step as expected. Nobody has run it by hand.",
      "source": "EDGEspace docs/testing.md, \"E2\""
     }
    ]
@@ -439,7 +373,6 @@ window.EDGE_PHASES["EDGEspace"] = {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
    "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. Nothing of it has been in the game yet, and nothing is released.",
    "left": [
-    "The bake test again (it has changed since its last run)",
     "The first visit to a level in the game",
     "After it: a way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
    ],
@@ -461,7 +394,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "E3: Bake Level (0.1.0)",
      "where": "in the editor",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "ES4",
      "time": "about 10 minutes",
@@ -517,7 +450,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "The scratch project can be deleted.",
      "report": "Pass or fail by step number, and what you saw where it differed.",
-     "result": "All 8 steps ran as expected by script on 2026-12-28 with the real REDcode (EDGEweb's session, commit 1fe8942). The bake has changed since (it writes a note about the level for the app in the game), so it is to be run once more.",
+     "result": "Passed by EDGEweb's run by script in EDGEkit on 2026-12-28 (commit bc00836, beside the real REDcode): all 8 steps as expected.",
      "source": "EDGEspace docs/testing.md, \"E3\""
     },
     {

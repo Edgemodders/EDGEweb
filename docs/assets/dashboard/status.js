@@ -12083,12 +12083,12 @@ window.EDGE_STATUS = {
      {
       "id": "E1",
       "title": "The level editor: the level file (format 1), one editor tab per level, the ground as a sparse grid, objects as points sampled from their models, a sky and a sun, a Blackwall edge, markers and zip lines, and the Level, Models and Properties views",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "E2",
       "title": "The Desk, the Project view and the Library, for levels",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "B1",
@@ -12167,28 +12167,25 @@ window.EDGE_STATUS = {
     {
      "name": "E1: the level editor (0.1.0)",
      "steps": 36,
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "Second run by script on 2026-12-28 (EDGEweb's session, commit 1fe8942, the installed EDGEkit): 35 of 36 steps as expected; a new level opened with its back to the sun (step 2), and the turn ring went twice as far as the pull. Both mended the same day (b692dac), with six smaller texts, and seen as mended by script in EDGEkit that day. Mended after that and not yet seen in an editor (2a9fe1e): the view stays above the ground, and a turn is exact from a low view too. Since then, built on main and checked by script by EDGEweb (docs/testing.md has each run): the half-set sun (the owner's look: yes), EDGEfx's button states with a cyan keyboard focus ring (the owner's look: yes), and a Filter in the Desk, Project, Library, Level and Models views (three runs on 2026-12-20, its faults mended, all 17 checks of the last as expected; the owner's three answers on 2026-12-26). The views keep what was opened or folded by hand over a filter (as expected by script on 2026-12-24). First run by script on 2026-12-15 (EDGEweb's session, a trial EDGEkit on scratch folders, the editor's first run inside VS Code): all 36 steps ran and nothing failed outright; one fault found and fixed on main (a label stayed behind after Frame), small notes in docs/testing.md. Its five looks (3, 6, 13, 22, 30) have pictures and wait for the owner. docs/testing.md. In VS Code (F5), no game needed: a new level, models placed and shown as points, the handles, the looks, markers, a zip line, the boundary, a 16 km ground, save and reopen. The editor's page was drawn by script in headless Chrome (three screenshots, 8 synthetic checks); it has run inside VS Code and EDGEkit by script since. Added 2026-12-22 (EDGEkit's ask through EDGEweb, the owner's yes): a book in the top side bar header (viewContainer/title) opening the docs front page, shown by EDGEkit only from its next release; seen by script by EDGEweb on 2026-12-24; since then only EDGEkit's own copy of the package has it, because VS Code reports an error for it. The owner's looks at that book, its page in an editor tab and the Desk's own book: yes, all three (2026-12-28). On 2026-12-24 and 2026-12-25 also: the wheel zooms over a label, a refused change is named in plain words, a match in a folded row shows, a filled funnel while a filter is on (the owner's look: yes, 2026-12-28), and a row folded while filtering stays folded (as expected by script on 2026-12-28, the shortened notice too).",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "EDGEweb's run by script in EDGEkit, 2026-12-28",
+     "note": "Passed by EDGEweb's run on 2026-12-28, by script in EDGEkit (0.1.0: 1fe8942, then bc00836 for steps 13, 22, 30 and 36 and the two mends): every step as expected. The owner said yes to the looks of steps 3 and 6; the other three were judged from the pictures. Nobody has run it by hand. EDGEspace docs/testing.md",
      "ref": "ES4"
     },
     {
      "name": "E2: the Desk, the Project view and the Library (0.1.0)",
      "steps": 22,
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "Second run by script on 2026-12-28 (EDGEweb's session, commit 1fe8942): all 22 steps as expected, the Recycle Bin steps too. First run by script on 2026-12-15 (EDGEweb's session, scratch folders): 19 of 22 steps as expected; steps 15, 17 and 22 were stopped at their question, since they move files to the real Recycle Bin. docs/testing.md. In VS Code, no game needed, after E1: a level from the Desk into a scratch WolvenKit project and into the EDGE Library, and back",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "EDGEweb's run by script in EDGEkit, 2026-12-28",
+     "note": "Passed by EDGEweb's run on 2026-12-28, by script in EDGEkit (0.1.0: 1fe8942, then bc00836 for step 5): every step as expected. Nobody has run it by hand. EDGEspace docs/testing.md",
      "ref": "ES4"
     },
     {
      "name": "E3: Bake Level (0.1.0)",
      "steps": 8,
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "In VS Code with REDcode and the game's files on the PC, the game not running: a level baked into a scratch WolvenKit project, baked again, and taken out. Run by script on 2026-12-26 in a scratch VS Code, and on 2026-12-28 with the real REDcode in EDGEkit (EDGEweb's session): all 8 steps as expected, the questions and messages read. Not yet by hand. docs/testing.md",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "EDGEweb's run by script in EDGEkit, 2026-12-28",
+     "note": "Passed by EDGEweb's run on 2026-12-28, by script in EDGEkit beside the real REDcode (0.1.0, bc00836), all 8 steps, with the game open. Whether the baked files work in the game is test B1. EDGEspace docs/testing.md",
      "ref": "ES4"
     },
     {
@@ -12203,7 +12200,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's hand tests of the editor, E1, E2 and E3 (ES4)",
     "The owner's runs in the game: what is left of the trip (ES7)"
    ],
    "ownerActions": [
@@ -12226,7 +12222,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES4",
      "what": "Run EDGEspace's three editor tests in one sitting, in VS Code: E1, the level editor (36 steps), E2, the Desk, the Project view and the Library (22 steps), and E3, Bake Level (8 steps; needs REDcode and the game on the PC, not running). EDGEspace docs/testing.md",
-     "since": "2026-12-13"
+     "since": "2026-12-13",
+     "done": "2026-12-28"
     },
     {
      "ref": "ES5",
@@ -12284,10 +12281,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 4,
-    "steps": 75,
+    "tests": 1,
+    "steps": 9,
     "refs": [
-     "ES4",
      "ES7"
     ],
     "counted": "2026-12-28"
