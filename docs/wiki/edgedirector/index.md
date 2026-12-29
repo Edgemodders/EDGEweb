@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdirector
 order: 0
 description: "EDGEdirector, a director's tool for Cyberpunk 2077: lay out what the game's people do over time on a timeline in VS Code, watch it in 3D, and play and adjust it in the running game with its app there. What it is, what it can do, and where it stands."
-reviewed: 2026-12-26
+reviewed: 2026-12-29
 ---
 
 # EDGE<span class="y">director</span>
@@ -90,7 +90,7 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 
 ## Status
 
-**Version 0.0.81 with the game app 0.12.1, not released (2026-12-28).** The game was updated to 2.51 on 2026-12-08, and EDGEdirector's tests in the game have not been run on it yet; REDnode has a release for 2.51 since 2026-12-14 (0.97.0). The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.82 with the game app 0.12.1, not released (2026-12-29).** Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
@@ -98,19 +98,20 @@ Not built yet: camera tracks, packing a scene into a mod other players install, 
 | Actors, the animation search, animations as clips | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: the game's animations, the actor picker, animations on a track, the rig rule and a made animation from the Library work: passed |
 | The Library and Project views (0.0.41), the Animations filter (0.0.42) | Yes | In VS Code, by script: every step passed (2026-12-08) |
 | The 3D preview, marks | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed |
-| The viewpoint (new in 0.0.48) | Yes | In VS Code, by script: every step passed (2026-12-08). By hand, the owner, in the editor, the same day: passed. **Not in the game** |
+| The viewpoint (new in 0.0.48) | Yes | In VS Code, by script: every step passed (2026-12-08). By hand, the owner, in the editor, the same day: passed. In the game, by script (2026-12-28): people stand where the viewpoint puts them |
 | Transitions and sequences | Yes | In VS Code, by script: every step passed. By hand, the owner, 2026-12-07: passed |
 | Sets | Yes | In VS Code, by script: every step passed, with a hand-written set file. By hand, the owner, 2026-12-08: passed |
-| Play in Game from VS Code | Yes | Since 0.0.40 it reaches the game through REDnode, with your Allow in the game. In VS Code, by script against a stand-in for the game and for REDnode: every step passed (2026-12-08). **Not yet run in the game** |
-| The game app's window: opening and playing a scene | Yes | By script against a stand-in for the game: every step passed. **In the game** (2026-11-20 and 2026-12-08, the game app 0.7.3): it lists the Desk and plays people through, on time and on the right sides; dragging the playhead, Start Again, Loop, the last pose held, the strip's size, the cast list and Go There, and Stop work. **Pause and Resume do not work right there yet:** people stop a little late, and at Resume they move again only at their next clip change. A fix waits on REDnode |
-| The game app: adjust, pins | Yes | By script against a stand-in for the game, with VS Code open beside it: every step passed. Pins in the scene editor: every step passed. **Not in the game** |
-| Weather | Yes | In VS Code and against a stand-in, by script: 8 of 11 steps passed, and the three misses (a weather clip's inspector had no In the game lines) were fixed in 0.0.30 and passed when run again. By hand, the owner, in the editor, 2026-12-08: passed. The tint that fades with the blend (0.0.51) ran by script as expected (2026-12-08). **Not in the game** |
-| Sound | Yes | In VS Code and against a stand-in, by script: every step passed. By hand, the owner, in the editor, 2026-12-08: a sound file is heard in the preview, and Hear plays. A game sound heard when the preview plays (0.0.51): the page's side ran by script as expected; nobody has listened yet. **Not in the game** |
-| Spoken lines with lip sync | No | Proposed: a line track beside an actor's own. Whether the game can do it from a mod is being tried first |
+| Play in Game from VS Code | Yes | Since 0.0.40 it reaches the game through REDnode, with your Allow in the game. In VS Code, by script against a stand-in for the game and for REDnode: every step passed (2026-12-08). In the game, by script, with the owner's Allow (2026-12-28): a scene plays from VS Code and stops from it |
+| The game app's window: opening and playing a scene | Yes | By script against a stand-in for the game: every step passed. **In the game** (2026-11-20 and 2026-12-08 by the owner, 2026-12-28 by script): it lists the Desk and plays people through, on time and on the right sides; dragging the playhead, Start Again, Loop, the last pose held, the strip's size, the cast list and Go There, and Stop work. **Pause and Resume do not work right there yet:** people stop a little late, and at Resume they move again only at their next clip change. A fix waits on REDnode |
+| The game app: adjust, pins | Yes | By script against a stand-in for the game, with VS Code open beside it: every step passed. Pins in the scene editor: every step passed. In the game, by script (2026-12-28): adjust passed, a playing actor moves and plays on, and a move takes about 10 seconds; pins worked as expected (how a pin looks, and typing its name on a real keyboard, are still to see) |
+| Weather | Yes | In VS Code and against a stand-in, by script: 8 of 11 steps passed, and the three misses (a weather clip's inspector had no In the game lines) were fixed in 0.0.30 and passed when run again. By hand, the owner, in the editor, 2026-12-08: passed. The tint that fades with the blend (0.0.51) ran by script as expected (2026-12-08). In the game, by script (2026-12-28): passed. The rain came in over about 4 to 5 seconds where the clip asked for 3 |
+| Sound | Yes | In VS Code and against a stand-in, by script: every step passed. By hand, the owner, in the editor, 2026-12-08: a sound file is heard in the preview, and Hear plays. A game sound heard when the preview plays (0.0.51): the page's side ran by script as expected; nobody has listened yet. In the game: the sound's lane shows and plays without an error (by script, 2026-12-28); **nobody has listened in the game yet** |
+| Spoken lines with lip sync | Yes | In VS Code and against a stand-in, by script: every step passed. In the game, by script (2026-12-28): the subtitle, the moving face and the timing are right, and a new line is swapped in with no reload. **Nobody has listened yet** (the voices, and whether the lips fit them). It needs EDGEquest's speaking scene writer, which is not released yet, and REDnode 0.105.3 or later |
+| Animations you made, in the game | Yes | In VS Code and against a stand-in, by script: every step passed. In the game, by script (2026-12-28): a made clip plays between the game's own, from the project and from the Library. Not tried: the same clip also packed into the game by REDcode |
 | Camera | No | |
 | Packing a scene into a mod | No | |
 
-"By script" means a Claude session ran the test's steps with real mouse and key presses, in a VS Code window or in the game app's page in a browser; nobody watched. A "stand-in" runs the game app's own code with no game and prints each thing it would ask the game to do. The owner's own tests by hand, and everything in the game, are still to come. The full record is on [EDGEdirector's Tests page](https://edgemodders.github.io/EDGEdirector/testing.html).
+"By script" means a Claude session ran the test's steps with real mouse and key presses, in a VS Code window or in the game app's page in a browser; nobody watched. A "stand-in" runs the game app's own code with no game and prints each thing it would ask the game to do. In the game, "by script" means a Claude session pressed the app's buttons in the owner's running game and read the result from pictures and from the game; it cannot hear. What needs ears is still to come. The full record is on [EDGEdirector's Tests page](https://edgemodders.github.io/EDGEdirector/testing.html).
 
 What is known not to match yet between the preview and the game is listed on [Playing in the game](director.html#what-the-game-will-not-match).
 

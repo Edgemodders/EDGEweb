@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEdirector"] = {
- "checkedBy": "EDGEdirector session, 2026-12-07, from docs/testing.md, \"The owner's tests\"",
+ "checkedBy": "EDGEdirector session, 2026-12-29 (LN and MA added; PG, LV and D6 brought up to date on 2026-12-26 and 28), from docs/testing.md, \"The owner's tests\"",
  "phases": {
   "D1": {
    "summary": "The scene editor: a timeline with tracks and clips, like a video editor's. Scenes are kept on the Desk, EDGEdirector's own list of your work.",
@@ -1255,6 +1255,124 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "report": "Each step as expected or not, and whether the Project view followed the project without its refresh button.",
      "result": "Not run in VS Code. Its 2 unit tests pass; a tree view cannot be looked at in the page harness, so nothing of it has been seen yet.",
      "source": "EDGEdirector docs/testing.md, \"The Library and Project views\""
+    }
+   ]
+  },
+  "LN": {
+   "summary": "An actor says one of the game's own lines, with lips, voice and subtitle, while their body goes on with its clips. A line sits on a line lane under its actor's track. Each line is a small game scene that EDGEdirector writes when the scene is saved (with EDGEquest installed) and the game app swaps into the running game.",
+   "built": "The plan was agreed by the owner on 2026-12-12 and built by 2026-12-13 as EDGEdirector 0.0.54 to 0.0.59 with the game app 0.11.1; the game has the game app 0.12.1. The rounds by script in VS Code passed. In the game, EDGEweb's runs of 2026-12-28 showed K1 to K3 and K5 to K11 as expected by what can be seen; K11 (closing the app in the middle of a line) crashed the game at first and passed the same night with REDnode 0.105.3.",
+   "left": [
+    "The owner's ears: the voices, whether the lips fit them, and whether a voice comes from its speaker (K2 to K4)",
+    "For the game app's next build: a left-out line's note names the wrong second; Start Again after a scene's end left a line out; a line that runs longer in the game than in the editor gives no warning",
+    "The voice heard in the preview has no route yet"
+   ],
+   "waitsOn": [
+    "The owner: K2 to K4, on the Current Tests page"
+   ],
+   "notes": "Lines need EDGEquest's speaking scene writer, which is on EDGEquest's main and not released, and REDnode 0.105.3 or later to be safe when the app is closed in the middle of a line. Lines are in the game's English voice only.",
+   "links": [
+    {
+     "label": "The plan",
+     "url": "https://edgemodders.github.io/EDGEdirector/lines.html"
+    },
+    {
+     "label": "The test record",
+     "url": "https://edgemodders.github.io/EDGEdirector/testing.html#test-k-spoken-lines"
+    }
+   ],
+   "refs": [
+    "DR20"
+   ],
+   "updated": "2026-12-29",
+   "tests": [
+    {
+     "name": "Test K: Spoken lines, what is left",
+     "status": "partly run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "DR20",
+     "time": "about 5 minutes",
+     "cost": "nothing",
+     "what": "Listening: a script saw the subtitles, the faces and the timing, and cannot hear.",
+     "needs": [
+      "The game with REDnode 0.105.3 or later and the game app 0.12.1, a save loaded",
+      "The scene EDGEweb Test Lines on the Desk"
+     ],
+     "before": "EDGEweb left a scene for this on your Desk, **EDGEweb Test Lines**: Judy speaks at 3 s, Panam at 7.2 s, Judy again at about 11.4 s, in front of V. Load a save outdoors, open the game app, open that scene and press **Play**. Only your ears are asked: the subtitles, the faces and the timing were seen by script.",
+     "steps": [
+      {
+       "n": "K2",
+       "do": "Watch Judy at 3 s",
+       "expect": "Whether she says the line: her voice, her lips moving, the subtitle. Whether her body goes on with its animation meanwhile"
+      },
+      {
+       "n": "K3",
+       "do": "Watch the second actor's line, then Judy's second",
+       "expect": "Whether each is said by the right person, at about the right moment (a second early or late is worth saying)"
+      },
+      {
+       "n": "K4",
+       "do": "Walk round the speaker while a line is said",
+       "expect": "Whether the voice comes from them or sounds flat at V"
+      }
+     ],
+     "report": "What you heard at each step.",
+     "result": "K1 to K3 and K5 to K11 as expected by EDGEweb's runs in the owner's game on 2026-12-28, by what can be seen. The owner's listening is not done.",
+     "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test K"
+    }
+   ]
+  },
+  "MA": {
+   "summary": "A clip made in REDcode or EDGEanim plays on a scene's actors in the game, between the game's own clips, as it does in the preview. A scene keeps a packed copy of its made clips beside its file, and the game app swaps it into the running game before the cast is spawned.",
+   "built": "The plan was agreed by the owner on 2026-12-20 and built that day as EDGEdirector 0.0.62 to 0.0.66 with the game app 0.12.1. The round by script in VS Code passed on 2026-12-21. In the game, EDGEweb's runs of 2026-12-28 showed L1 to L5, L7 and L8 as expected: a made clip plays, from the project and from the Library with VS Code closed, and a clip changed in REDcode plays changed.",
+   "left": [
+    "The owner's L6: the same clip in the scene's own archive and in REDcode's packed project in the game at once",
+    "A made clip whose animation's name is not in its file plays nothing and says nothing: a check when the clips are written",
+    "The still hold at a made clip's end (the plan's M4)"
+   ],
+   "waitsOn": [
+    "The owner: L6, on the Current Tests page"
+   ],
+   "notes": "Not in it: V as an actor, root motion, clips for two people together.",
+   "links": [
+    {
+     "label": "The plan",
+     "url": "https://edgemodders.github.io/EDGEdirector/made-animations-in-the-game.html"
+    },
+    {
+     "label": "The test record",
+     "url": "https://edgemodders.github.io/EDGEdirector/testing.html#test-l-made-animations-in-the-game"
+    }
+   ],
+   "refs": [
+    "DR23"
+   ],
+   "updated": "2026-12-29",
+   "tests": [
+    {
+     "name": "Test L: Made animations in the game, what is left",
+     "status": "partly run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "DR23",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "One step that packs a mod into the game with REDcode, so it is the owner's.",
+     "needs": [
+      "The game with the game app 0.12.1",
+      "REDcode with a project that has a clip you made, and a scene that uses it"
+     ],
+     "before": "The game app 0.12.1 deployed; REDnode 0.92.3 or later. REDcode with a project open that has a clip you made for a man or a woman of the game (Make, or EDGEanim), about 5 s or longer. In VS Code: a scene in front of V with one actor whose rig the clip is for (a medic for a man's clip), and on their track one of the game's animations, then your clip, joined by a transition, then a game animation again. Save it, and see in the output channel that the made clip's game file was copied and packed.",
+     "steps": [
+      {
+       "n": "L6",
+       "do": "With REDcode's project also packed and in the game (REDcode's Pack and Play on the same project), play the first scene again",
+       "expect": "Say whether anything differs: the same clip is then in two archives"
+      }
+     ],
+     "report": "Whether anything differs with the clip in two archives.",
+     "result": "L1 to L5, L7 and L8 as expected by EDGEweb's runs in the owner's game on 2026-12-28. L6 is not run.",
+     "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test L"
     }
    ]
   }
