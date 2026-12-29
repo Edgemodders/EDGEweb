@@ -11904,8 +11904,8 @@ window.EDGE_STATUS = {
      "name": "The trip spike (Jack-in spike 0.4.1)",
      "steps": 8,
      "status": "partly run",
-     "ranBy": "owner",
-     "note": "The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
+     "ranBy": "the owner, 2026-12-14; EDGEweb's run in the game, 2026-12-28",
+     "note": "Run again by EDGEweb on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), four trips: the trip works each time, but steps 3 and 6 failed: the game's warp is over before the swap, so the swap shows going in and coming out. No polished floor is seen (step 4, unsure). The mend, a black sheet that closes behind the warp, is in 0.10.18: built, not in the game. Left: the ice sound (step 2, the owner's ears), and steps 3, 4 and 6 again with 0.10.18. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
      "waits": "owner",
      "ref": "ES7"
     },
@@ -11973,7 +11973,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "The owner's hand tests of the editor, E1, E2 and E3 (ES4)",
-    "The owner's runs in the game: the sunlight and the lights (ES9), what is left of the second jack-in spike (ES5) and of the trip (ES7)"
+    "The owner's runs in the game: what is left of the second jack-in spike (ES5) and of the trip (ES7)"
    ],
    "ownerActions": [
     {
@@ -12010,7 +12010,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES7",
-     "what": "Finish the trip spike in the game: Jack-in spike 0.10.16, the ice sound and the game's own transition (steps 2 and 3 on the Current Tests page, ES7); the trip itself ran on 2026-12-14. Look: does the warp hide the tub turning into the room?",
+     "what": "In the game, Jack-in spike 0.10.16: listen for the ice sound as V climbs into the tub (step 2 on the Current Tests page, ES7). The trip was run by EDGEweb on 2026-12-28: it works, but the swap shows; steps 3, 4 and 6 are asked again when the mend (0.10.18) is in the game",
      "since": "2026-12-14"
     },
     {
