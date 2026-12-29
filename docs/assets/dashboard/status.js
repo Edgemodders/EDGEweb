@@ -7397,8 +7397,7 @@ window.EDGE_STATUS = {
      "status": "passed",
      "ranBy": "script",
      "note": "Run by script 2026-12-05 (EDGEweb's session): all 5 steps as expected, step 1 by page state only; step 5 again after the on box fixes (1d87a3e), as expected; lowercase v counts as V since 56ba1c6. Left for the owner: hear step 1. Hearing is the owner's: no script can tell a female take from a male one (EQ11). All 5 steps again on the branch study/storyboard-graph at 2df45de on 2026-12-28 (EDGEweb's script), as expected. Step 1's hearing passed by EDGEweb's run on 2026-12-29 (EDGEquest 6016a72, the owner's hand-over of H7): every take started at once and played to the end, Windows' speech recognition named each take's line (0.94 to 0.99), the F takes measured 179 to 289 Hz and the M takes 83 to 155 Hz, one take at a time; the acting was not judged (not asked). All 5 steps passed",
-     "ref": "EQ11",
-     "done": "2026-12-29"
+     "ref": "EQ11"
     },
     {
      "name": "In-game test 9: a sound on a thing in the world (on:)",
@@ -7646,7 +7645,8 @@ window.EDGE_STATUS = {
     {
      "ref": "EQ11",
      "what": "Finish the #7 hand test (F5, docs/testing.md; every step ran as expected by script on 2026-12-05): hear step 1, ▶ F and ▶ M on each line of \"You're home\" play the right take, female and male",
-     "since": "2026-12-04"
+     "since": "2026-12-04",
+     "done": "2026-12-29"
     },
     {
      "ref": "EQ12",
