@@ -12125,7 +12125,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 11,
+   "ownerSeq": 12,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12165,7 +12165,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; a first level and the app are in the game since 2026-12-29, not run yet: that is hand test B1",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; V visited a first level in the game on 2026-12-29 (hand test B1): all passed but its one object, which was drawn too small, is mended and runs again",
       "status": "in progress"
      }
     ]
@@ -12173,7 +12173,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The bake: a level can be made into game files and the app that takes V into one is built, but neither has run in the game, and there is no release plan"
+     "The bake: a level can be made into game files and the app that takes V into one is built, and both ran in the game on 2026-12-29; one object of a level still has to pass at its true size, and there is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12207,10 +12207,9 @@ window.EDGE_STATUS = {
     {
      "name": "The trip spike (Jack-in spike 0.4.1)",
      "steps": 8,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "the owner, 2026-12-14; EDGEweb's runs in the game, 2026-12-28 and 29",
-     "note": "Run again by EDGEweb on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), four trips: the trip works each time, but steps 3 and 6 failed: the game's warp is over before the swap, so the swap shows going in and coming out. No polished floor is seen (step 4, unsure). The mend, a black sheet that closes behind the warp, is in 0.10.18, not run yet. Step 2, the ice sound, passed by EDGEweb's run on 2026-12-29 (0.10.16): the game accepted the sound and loaded its recording as V got in; nobody has listened for it. Left: steps 3, 4 and 6 again with 0.10.18, in the game since 2026-12-29; EDGEweb runs them. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
-     "waits": "script",
+     "note": "Run again by EDGEweb on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), four trips: the trip works each time, but steps 3 and 6 failed: the game's warp is over before the swap, so the swap shows going in and coming out. No polished floor is seen (step 4, unsure). The mend, a black sheet that closes behind the warp, is in 0.10.18: steps 3, 4 and 6 passed by EDGEweb's run on 2026-12-29 (0.10.18, REDnode 0.106.3), three trips, with nothing of the swap seen and the polished floor there. Still to better: the street's paving stands through about half of that floor, and Jack out goes to black before any points are seen moving. Step 2, the ice sound, passed by EDGEweb's run on 2026-12-29 (0.10.16): the game accepted the sound and loaded its recording as V got in; nobody has listened for it. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. The app in the dev PC's game is 0.10.18",
      "ref": "ES7"
     },
     {
@@ -12226,7 +12225,7 @@ window.EDGE_STATUS = {
      "steps": 7,
      "status": "passed",
      "ranBy": "the owner, 2026-12-23; the lights by EDGEweb's run in the game, 2026-12-28",
-     "note": "The lights passed by EDGEweb's run on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), all 7 steps: our sun's light (EV 10, 10 m from V) and the soft light (EV 8, 5 m over V) both light the props and V's gun. Lights of ours go dark past about 15 m; the likely cure is in 0.10.17, not in the game yet. The sky dome's colour is still open. The README of Projects\\CyberspaceSpike on the dev PC. Run by the owner on 2026-12-21 (game 2.51), with Claude looking through game_image, app 0.7.3 to 0.10.5 swapped into the running game: the owner can now set the look from the app and gets the looks wanted (grid spacing, colour, glow and reach; sky sunset, dusk or midnight at EV 0 to 12; stars as geometry; our own sun's size, colour, brightness, height, distance and direction; the game's own sun and sky with a held time of day; settings kept between starts). Found: a mesh 12 km across stores its corners in 18 cm steps, so the grid is 1 km tiles; the glowing material takes colour only from its colour setting, so the horizon band is 48 coloured strips, which the owner says looks great; far lines shimmer under the anti-aliasing (wider and coarser far lines help; DLSS off being checked); the see-through material for the haze and rings is not see-through (removed). The cyberspace vehicle (the Archer Hella and Jackie's Arch as a point cloud and/or glowing wireframe, drivable): the wireframe rides on the vehicle and the bike looks good, but the vehicle's own surfaces could not yet be switched off (the spawn's id does not reach the vehicle) and it sinks into our floor (likely the ground's collision); the owner parked vehicles for later. Left: the no-appearance try for light vehicles, the point cloud's render layer, the grid with DLSS off. The owner's full run on 2026-12-23 (0.10.5): every step worked but these: the sky dome is a white band at every kind (the glow material takes colour only from its colour setting; a sky colour is next, waiting for REDcode's connection); a sun at 4500 m hid behind the band's ring (0.10.6 keeps it in front); no haze (removed); the game's own sun and sky lights V's weapon better than our darkness (next: a soft ambient light in our darkness, in the colour of our sun, as an option beside the game's sun and sky). Then, on 2026-12-23, the sun at 4500 m showed, the bike spawned with an appearance that does not exist had no hard surfaces (only the glowing lines; the owner: it looks amazing), and with frame generation off the far grid did not flicker. The soft light did nothing: read live, a light component given to world.spawn starts switched off (strength 0). 0.10.9 switches it on and adds our sun's light at the owner's ask: a spot light in the sun's colour, 80 m from V toward our sun, aimed at V and following V. Seen with 0.10.9: no light; read live, both were on but in lumens with inverse-square falloff, so 0.10.10 sets them in EV with linear falloff; still none on the gun with 0.10.10: they lit no character or player light channel, which 0.10.11 adds; 0.10.12 adds Test props (a freezer and a bathtub in front of V) for the lights to fall on; neither light lit them, though the camera of our darkness is fixed and very sensitive, so most likely a spawned light does not draw (unverified); 0.10.13 adds Light test, a white light beside V anywhere; it lit in Night City and at our darkness (2 m from V, reaching 12 m), so distance and reach are what differ; 0.10.15 makes them choices to find the limit. The game's directional sun is a test of its own since 2026-12-25 (the next one). Left: the seven steps on the Current Tests page, to find how far and how strong a light of our own may be.",
+     "note": "The lights passed by EDGEweb's run on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), all 7 steps: our sun's light (EV 10, 10 m from V) and the soft light (EV 8, 5 m over V) both light the props and V's gun. Lights of ours went dark past about 15 m until 0.10.17's cure, passed on 2026-12-29 (a test of its own). The sky dome's colour is still open. The README of Projects\\CyberspaceSpike on the dev PC. Run by the owner on 2026-12-21 (game 2.51), with Claude looking through game_image, app 0.7.3 to 0.10.5 swapped into the running game: the owner can now set the look from the app and gets the looks wanted (grid spacing, colour, glow and reach; sky sunset, dusk or midnight at EV 0 to 12; stars as geometry; our own sun's size, colour, brightness, height, distance and direction; the game's own sun and sky with a held time of day; settings kept between starts). Found: a mesh 12 km across stores its corners in 18 cm steps, so the grid is 1 km tiles; the glowing material takes colour only from its colour setting, so the horizon band is 48 coloured strips, which the owner says looks great; far lines shimmer under the anti-aliasing (wider and coarser far lines help; DLSS off being checked); the see-through material for the haze and rings is not see-through (removed). The cyberspace vehicle (the Archer Hella and Jackie's Arch as a point cloud and/or glowing wireframe, drivable): the wireframe rides on the vehicle and the bike looks good, but the vehicle's own surfaces could not yet be switched off (the spawn's id does not reach the vehicle) and it sinks into our floor (likely the ground's collision); the owner parked vehicles for later. Left: the no-appearance try for light vehicles, the point cloud's render layer, the grid with DLSS off. The owner's full run on 2026-12-23 (0.10.5): every step worked but these: the sky dome is a white band at every kind (the glow material takes colour only from its colour setting; a sky colour is next, waiting for REDcode's connection); a sun at 4500 m hid behind the band's ring (0.10.6 keeps it in front); no haze (removed); the game's own sun and sky lights V's weapon better than our darkness (next: a soft ambient light in our darkness, in the colour of our sun, as an option beside the game's sun and sky). Then, on 2026-12-23, the sun at 4500 m showed, the bike spawned with an appearance that does not exist had no hard surfaces (only the glowing lines; the owner: it looks amazing), and with frame generation off the far grid did not flicker. The soft light did nothing: read live, a light component given to world.spawn starts switched off (strength 0). 0.10.9 switches it on and adds our sun's light at the owner's ask: a spot light in the sun's colour, 80 m from V toward our sun, aimed at V and following V. Seen with 0.10.9: no light; read live, both were on but in lumens with inverse-square falloff, so 0.10.10 sets them in EV with linear falloff; still none on the gun with 0.10.10: they lit no character or player light channel, which 0.10.11 adds; 0.10.12 adds Test props (a freezer and a bathtub in front of V) for the lights to fall on; neither light lit them, though the camera of our darkness is fixed and very sensitive, so most likely a spawned light does not draw (unverified); 0.10.13 adds Light test, a white light beside V anywhere; it lit in Night City and at our darkness (2 m from V, reaching 12 m), so distance and reach are what differ; 0.10.15 makes them choices to find the limit. The game's directional sun is a test of its own since 2026-12-25 (the next one).",
      "ref": "ES9"
     },
     {
@@ -12264,25 +12263,24 @@ window.EDGE_STATUS = {
     {
      "name": "Our own lights from far away (Jack-in spike 0.10.18)",
      "steps": 2,
-     "status": "not run",
-     "ranBy": "script",
-     "note": "EDGEspace spike/NOTES.md, \"Our own lights work\". With 0.10.16 our lights went dark past about 15 m from V. 0.10.18 changes the likely cause: does a light at 40 m, and our sun's light at 80 m, now fall on the props? In the dev PC's game since 2026-12-29",
-     "waits": "script"
+     "status": "passed",
+     "ranBy": "EDGEweb's run in the game, 2026-12-29",
+     "note": "Passed by EDGEweb's run on 2026-12-29 (Jack-in spike 0.10.18, REDnode 0.106.3, game 2.51), both steps: a light 40 m off lights the props strongly, and our sun's light from 80 m is even, with no edge. EDGEspace spike/NOTES.md, \"Our own lights work\""
     },
     {
      "name": "B1: the first visit to a baked level (EDGEspace for REDnode 0.1.0)",
      "steps": 13,
-     "status": "not run",
-     "ranBy": "owner",
-     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. In the dev PC's game since 2026-12-29, not run: EDGEweb runs it from a save the owner makes on a street",
+     "status": "partly run",
+     "ranBy": "EDGEweb's run in the game, 2026-12-29",
+     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 passed, and the world places every piece. Steps 6 to 8, the ring, did not: it was drawn at a third of its size and too bright, and stood 18 m up. All three are mended in the bake and the level; they run again once the mended level is in the game, which needs the owner's yes",
      "waits": "owner",
-     "ref": "ES11"
+     "ref": "ES12"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "A save the owner makes on a street, from which EDGEweb runs the first visit to a level (ES11)",
-    "EDGEweb's next test session in the game: the rest of the trip (ES7) and our lights from far away"
+    "The owner's yes to put the mended test level First Visit in the game, with the game closed (ES12)",
+    "After it, EDGEweb's next test session in the game: the ring of the first visit again, 3 steps"
    ],
    "ownerActions": [
     {
@@ -12346,7 +12344,13 @@ window.EDGE_STATUS = {
     {
      "ref": "ES11",
      "what": "For the first visit to a level (B1): make a new save in the game with V on a street in Night City, out of any vehicle. EDGEweb runs the 13 steps from it (Current Tests page, ES11). The app and the level First Visit are in the game since 2026-12-29",
-     "since": "2026-12-28"
+     "since": "2026-12-28",
+     "done": "2026-12-29"
+    },
+    {
+     "ref": "ES12",
+     "what": "Say yes to putting the mended test level First Visit in the game in place of the old one, through EDGEdeck, with the game closed. EDGEweb then runs steps 6 to 8 of the first visit again: the ring's size, its brightness, and walking through it",
+     "since": "2026-12-29"
     }
    ],
    "risks": [
@@ -12364,11 +12368,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 3,
-    "steps": 18,
-    "refs": [
-     "ES11"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2026-12-29"
    }
   },

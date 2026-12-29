@@ -371,13 +371,13 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. The app and a first level are in the dev PC's game since 2026-12-29, not run yet. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29: all passed but its one object, which was drawn too small and is mended. Nothing is released.",
    "left": [
-    "The first visit to a level in the game",
+    "The ring of the first level again, at its true size",
     "After it: a way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
    ],
    "waitsOn": [
-    "A save the owner makes on a street; EDGEweb then runs the first visit from it"
+    "The owner's yes to put the mended test level in the game, with the game closed; EDGEweb then runs the ring's three steps again"
    ],
    "links": [
     {
@@ -389,7 +389,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "url": "https://edgemodders.github.io/EDGEspace/design.html"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "tests": [
     {
      "name": "E3: Bake Level (0.1.0)",
@@ -456,14 +456,14 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B1: the first visit to a baked level (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "not run",
-     "ranBy": "owner",
-     "ref": "ES11",
+     "status": "partly run",
+     "ranBy": "script",
+     "ref": "ES12",
      "time": "about 15 minutes",
      "cost": "nothing",
      "what": "V goes into a level made with EDGEspace and comes back, and the look says whether the sky, the sun, the ground and the points draw.",
      "needs": [
-      "The app and the level First Visit, both in the dev PC's game since 2026-12-29, through EDGEdeck",
+      "The app, in the dev PC's game since 2026-12-29, and the mended level First Visit, which is not in the game yet",
       "REDnode 0.92.0 or later, Codeware and ArchiveXL"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
@@ -506,11 +506,11 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "8",
        "do": "Press F10 and walk to the ring and through it.",
-       "expect": "V walks on firm ground, and passes through the ring's points."
+       "expect": "V walks on firm ground, and passes through the ring's points (its rim is 6 m thick and stands on the ground)."
       },
       {
        "n": "9",
-       "do": "Turn round and run away from the sun for about 700 m (two minutes), past the last line, until V runs off the edge.",
+       "do": "Turn round and run away from the sun for about 700 m (two minutes), and 100 m on past the last line, where the unseen ground ends.",
        "expect": "V falls a little, the screen goes black, and V stands at the arrival again."
       },
       {
@@ -536,7 +536,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 2, what the window says when the level does not load.",
-     "result": "Not run. In the game since 2026-12-29. Checked outside the game on real game files and against a made-up game.",
+     "result": "Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 as expected. Steps 6 to 8 not: the ring was 10 m across and not 30, a solid white, and 18 m up. Mended in the bake and the level; steps 6 to 8 run again with the mended level.",
      "source": "EDGEspace docs/testing.md, \"B1: the first visit to a level, in the game\""
     }
    ]
