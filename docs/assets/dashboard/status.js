@@ -926,7 +926,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.4.8",
     "needs": [
-     "The test session's REDagent box with REDnode 0.106.0: built, not deployed or run (REDnode's RN56)"
+     "The test session's REDagent box with REDnode 0.106.1: deployed 2026-12-29, not run (REDnode's RN56)"
     ],
     "state": "gated",
     "gates": [
@@ -1038,7 +1038,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-21"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-28 (REDagent 0.4.8 built with REDnode 0.106.0: the test session's REDagent box and $2.00 cap; in EDGEdeck's library as redagent, not deployed). REDnode session (Claude), 2026-12-28 (REDagent 0.4.7 released at the owner's go, run 52417346104: GitHub v0.4.7 with its zip, Nexus 35670 0.4.7 primary and 0.4.6 archived; the wiki brought to 0.4.7). REDnode session (Claude), 2026-12-28 (RA3, the OpenCode spike in the game, added as a hand test and owner action). REDnode session (Claude), 2026-12-26 (C7 OpenCode spike, REDagent d5d1dd3). REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
+   "checkedBy": "REDnode session (Claude), 2026-12-29 (REDagent 0.4.8 in the game with EDGEweb's whole deploy, 12:06; its step is RN56's step 9). REDnode session (Claude), 2026-12-28 (REDagent 0.4.8 built with REDnode 0.106.0: the test session's REDagent box and $2.00 cap; in EDGEdeck's library as redagent, not deployed). REDnode session (Claude), 2026-12-28 (REDagent 0.4.7 released at the owner's go, run 52417346104: GitHub v0.4.7 with its zip, Nexus 35670 0.4.7 primary and 0.4.6 archived; the wiki brought to 0.4.7). REDnode session (Claude), 2026-12-28 (RA3, the OpenCode spike in the game, added as a hand test and owner action). REDnode session (Claude), 2026-12-26 (C7 OpenCode spike, REDagent d5d1dd3). REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redagent",
    "currentTestCount": {
     "tests": 1,
@@ -2152,7 +2152,7 @@ window.EDGE_STATUS = {
      "status": "not run",
      "waits": "owner",
      "ref": "RN56",
-     "note": "11 steps since 2026-12-29: RN55's steps left (the tools box, the late Allow) folded in. Built 2026-12-28 in REDnode 0.106.0 (abaa92e), now 0.106.1 (dce89b8: sound_trace, the Editor request window's name, input fixes) with REDagent 0.4.8 (42fbe80), from EDGEweb's ask and the owner's six boxes (look, mods, code, saves, agent, tools; a $2.00 REDagent cap counted by REDnode). Two reviews before commit, their findings fixed. In EDGEdeck's library as rednode-20 (0.106.1) and redagent; deployed 2026-12-29 11:56 (rednode-20, the owner's yes); REDagent 0.4.8 rides EDGEweb's next whole deploy. Mock check scratchpad t106/run.sh (28, dev and packaged host). docs/game-tests.md, 'A test session's boxes: test'."
+     "note": "11 steps since 2026-12-29: RN55's steps left (the tools box, the late Allow) folded in. Built 2026-12-28 in REDnode 0.106.0 (abaa92e), now 0.106.1 (dce89b8: sound_trace, the Editor request window's name, input fixes) with REDagent 0.4.8 (42fbe80), from EDGEweb's ask and the owner's six boxes (look, mods, code, saves, agent, tools; a $2.00 REDagent cap counted by REDnode). Two reviews before commit, their findings fixed. In EDGEdeck's library as rednode-20 (0.106.1) and redagent; deployed 2026-12-29 11:56 (rednode-20, the owner's yes); REDagent 0.4.8 deployed with EDGEweb's whole deploy at 12:06. Mock check scratchpad t106/run.sh (28, dev and packaged host). docs/game-tests.md, 'A test session's boxes: test'."
     }
    ],
    "ownerSpotTests": [],
@@ -2529,7 +2529,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RN56",
-     "what": "Watch the test session boxes' test once while an assistant drives it (REDnode 0.106.1, deployed 2026-12-29; REDagent 0.4.8 for step 9 with EDGEweb's next deploy): 11 steps on the Current Tests page, RN56",
+     "what": "Watch the test session boxes' test once while an assistant drives it (REDnode 0.106.1, deployed 2026-12-29; REDagent 0.4.8 deployed too): 11 steps on the Current Tests page, RN56",
      "since": "2026-12-28",
      "done": null
     },
