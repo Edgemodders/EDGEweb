@@ -4,13 +4,9 @@ window.EDGE_PHASES["EDGEfactory"] = {
  "phases": {
   "B8": {
    "summary": "EDGEfx's blocks on the canvas: make an effect from a picture, from words or from one of the game's effects, change it, and play it in the running game.",
-   "built": "On main, in EDGEfactory 0.21.0, not released. Effect picture (0.18.0) and the variations of an effect (0.22.0) have passed.",
-   "left": [
-    "Step 6 of the test again, once EDGEfx's red shows as red"
-   ],
+   "built": "On main since EDGEfactory 0.21.0, not released. Its tests have passed.",
    "waitsOn": [
-    "EDGEfx 0.1.1, which is not released: until then the blocks need EDGEfx from its folder",
-    "EDGEfx: its red plays as pink flames (FT24, step 6)"
+    "EDGEfx 0.1.1, which is not released: until then the blocks need EDGEfx from its folder"
    ],
    "refs": [
     "FT24"
@@ -29,7 +25,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "tests": [
     {
      "name": "Effects in the game: EDGEfx's Effect, Change effect and Play in the game (EDGEfactory 0.21.0)",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "FT24",
@@ -45,32 +41,27 @@ window.EDGE_PHASES["EDGEfactory"] = {
       {
        "n": "1",
        "do": "Wire **Effect picture** into **EDGEfx: Effect**. In its settings choose **Colour** Green, then press ▶ on it",
-       "expect": "In some seconds your burst plays in the block, green",
-       "done": true
+       "expect": "In some seconds your burst plays in the block, green"
       },
       {
        "n": "2",
        "do": "Wire **Effect** into **EDGEfx: Play in the game** and press ▶ on that",
-       "expect": "The effect plays in front of V. The block says where, and has a button **Stop the Effect**",
-       "done": true
+       "expect": "The effect plays in front of V. The block says where, and has a button **Stop the Effect**"
       },
       {
        "n": "3",
        "do": "**Look:** is what plays in the game the burst from the block, in green?",
-       "expect": "Yes or no",
-       "done": true
+       "expect": "Yes or no"
       },
       {
        "n": "4",
        "do": "Press **Stop the Effect**",
-       "expect": "It stops in the game, and the button goes",
-       "done": true
+       "expect": "It stops in the game, and the button goes"
       },
       {
        "n": "5",
        "do": "Put **EDGEfx: Change effect** between the two: wire Effect into it, and it into Play in the game. Set **Size** 2 and **Colour** Blue, and press ▶ on Play in the game",
-       "expect": "It plays twice as large, in blue. The picture in Change effect is blue too",
-       "done": true
+       "expect": "It plays twice as large, in blue. The picture in Change effect is blue too"
       },
       {
        "n": "6",
@@ -80,18 +71,16 @@ window.EDGE_PHASES["EDGEfactory"] = {
       {
        "n": "7",
        "do": "Lay down another **Effect** with nothing wired into it, choose **Start from** Fire, medium and **Colour** Purple, wire it into a second **Play in the game** and press ▶ on that",
-       "expect": "The game's fire plays, in purple. The effect of step 6 is gone: one plays at a time",
-       "done": true
+       "expect": "The game's fire plays, in purple. The effect of step 6 is gone: one plays at a time"
       },
       {
        "n": "8",
        "do": "Close the game, then press ▶ on Play in the game",
-       "expect": "The block turns red and says the game is not running",
-       "done": true
+       "expect": "The block turns red and says the game is not running"
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "Steps 1 to 5 passed by the owner on 2026-12-27, 8 and 7 by EDGEweb's run on 2026-12-28 and 29. In step 6 the new effect played by itself, but red showed as pink flames.",
+     "result": "Passed: steps 1 to 5 by the owner on 2026-12-27, 6 to 8 by EDGEweb's run on 2026-12-28 and 29. Step 6 passed on EDGEfx f911039, where red is red.",
      "source": "EDGEfactory docs/testing.md, \"Effects in the game (EDGEfactory 0.21.0)\""
     }
    ]
