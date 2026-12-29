@@ -12484,10 +12484,10 @@ window.EDGE_STATUS = {
     {
      "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.4)",
      "steps": 5,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "ref": "FX31",
-     "note": "Run 3, EDGEweb's run in the game on edgefx-finger 0.1.4, 2026-12-28: steps 1, 2, 3 and 5 as expected; the triangle closes (lag 0.15 s, the lines drawing to 3.40 s), with V's weapon put away. Runs 1 and 2 drew early (fixed in 0.1.3 and 0.1.4). Left: the owner's choice of look. Built 2026-12-24 for the owner's mod: their clip draw_test (Finger Draw Test project, V's woman skeleton) in a workspot on V, and a line on the fingertip (RightHandIndex3) drawing from 2.0 to 3.33 s, the owner's timing, in four looks; attached to fx_right_hand shifted to the fingertip from V's live bones, or moved to it by the app. Probe: tools/build-finger.mjs, apps/edgefx-finger. docs/testing.md, Signs in the air, The owner's clip, on the fingertip"
+     "note": "Passed by EDGEweb's run in the game on edgefx-finger 0.1.4, 2026-12-28 (steps 1, 2, 3, 5); the look needs no answer, the owner's word on 2026-12-29: just experiments, they may make a new effect for the mod. Run 3, EDGEweb's run in the game on edgefx-finger 0.1.4, 2026-12-28: steps 1, 2, 3 and 5 as expected; the triangle closes (lag 0.15 s, the lines drawing to 3.40 s), with V's weapon put away. Runs 1 and 2 drew early (fixed in 0.1.3 and 0.1.4). Left: the owner's choice of look. Built 2026-12-24 for the owner's mod: their clip draw_test (Finger Draw Test project, V's woman skeleton) in a workspot on V, and a line on the fingertip (RightHandIndex3) drawing from 2.0 to 3.33 s, the owner's timing, in four looks; attached to fx_right_hand shifted to the fingertip from V's live bones, or moved to it by the app. Probe: tools/build-finger.mjs, apps/edgefx-finger. docs/testing.md, Signs in the air, The owner's clip, on the fingertip"
     },
     {
      "name": "The wiki's book in the side bar's header (EDGEfx 0.1.1)",
@@ -12928,7 +12928,8 @@ window.EDGE_STATUS = {
     {
      "ref": "FX31",
      "what": "Choose the look for your finger drawing mod: Neon, Lightning 1, Lightning 2 or Fire (EDGEweb ran the rest in the game on 0.1.4: the triangle closes). Pictures on EDGEweb's results page; Sitting 18 on the Current Tests page",
-     "since": "2026-12-24"
+     "since": "2026-12-24",
+     "done": "2026-12-29"
     },
     {
      "ref": "FX33",
@@ -12949,11 +12950,10 @@ window.EDGE_STATUS = {
    "checkedBy": "EDGEfx session (Claude), 2026-12-28",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
-    "tests": 6,
-    "steps": 30,
+    "tests": 5,
+    "steps": 25,
     "refs": [
      "FX30",
-     "FX31",
      "FX32",
      "FX33"
     ],
