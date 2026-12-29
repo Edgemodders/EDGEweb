@@ -4,10 +4,8 @@ window.EDGE_PHASES["EDGEnpc"] = {
  "phases": {
   "CDc": {
    "summary": "The Wardrobe on the Character tab: every clothing item in the game, by slot, with the game's own picture and name. A click puts an item on the character.",
-   "built": "On main, not released. Steps 1 to 11 of its editor test have passed.",
-   "left": [
-    "Steps 12 and 13 of the editor test, for two faults found on 2026-12-28 and fixed the same day"
-   ],
+   "built": "On main, not released. All 13 steps of its editor test have passed.",
+   "left": [],
    "links": [
     {
      "label": "The test",
@@ -18,7 +16,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "tests": [
     {
      "name": "CDc The Wardrobe, steps 12 and 13 (pointed-at slots, items, arrows and Female/Male readable in the REDnode HUD theme; the page stays put on a wardrobe pick with the doll open beside)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "cost": "nothing",
@@ -33,24 +31,25 @@ window.EDGE_PHASES["EDGEnpc"] = {
       {
        "n": 12,
        "do": "In the REDnode HUD theme, point at a slot, an item, an arrow in Body and Face, and Female or Male, whichever is not pressed (added 2026-12-28)",
-       "expect": "Each turns to a yellow border and yellow words on a dark fill, easy to read; the pressed one of Female and Male keeps its yellow fill and dark words"
+       "expect": "Each turns to a yellow border and yellow words on a dark fill, easy to read; the pressed one of Female and Male keeps its yellow fill and dark words",
+       "done": true
       },
       {
        "n": 13,
        "do": "With the doll open beside, so the tab is one column: scroll **Outer Torso**'s list down a few rows, then pick a jacket, three times (added 2026-12-28)",
-       "expect": "The page doesn't move on any pick, and the list stays where it was"
+       "expect": "The page doesn't move on any pick, and the list stays where it was",
+       "done": true
       }
      ],
-     "result": "Measured offline in headless Chrome on 2026-12-28: every pointed-at button readable, the page unmoved. Not yet run in VS Code.",
+     "result": "Passed by EDGEweb's run on 2026-12-28 (6086fa2).",
      "source": "EDGEnpc docs/testing.md, \"CDc: The Wardrobe\", part B"
     }
    ]
   },
   "NP0": {
    "summary": "EDGEnpc as a tool of its own: its own repository, and four side bar views, Desk, Project, Library and Game Assets, with Filter in each and Search on the game's clothes.",
-   "built": "On main, not released.",
+   "built": "On main, not released. All 12 steps of the views' test have passed.",
    "left": [
-    "Steps 9 to 12 of the views' test: 9 to 11 again after their fix, 12 new",
     "NP2, connecting EDGEnpc to Claude Code, which is the owner's"
    ],
    "refs": [
@@ -66,7 +65,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "tests": [
     {
      "name": "Views: The four views, Search and Filter (Desk, Project, Library, Game Assets; Filter's funnel filled while on, a folded row stays folded, Search on the game's clothes, its magnifier filled while on)",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "cost": "nothing",
@@ -129,25 +128,29 @@ window.EDGE_PHASES["EDGEnpc"] = {
       {
        "n": 9,
        "do": "Game Assets: **Search...**, type `leather jacket`",
-       "expect": "Only Clothes, with the slots that hold a match open, the jackets listed; above the rows Search: \"leather jacket\" and how many clothes it found of how many (not \"1 of\"), in the header \"Searched\""
+       "expect": "Only Clothes, with the slots that hold a match open, the jackets listed; above the rows Search: \"leather jacket\" and how many clothes it found of how many (not \"1 of\"), in the header \"Searched\"",
+       "done": true
       },
       {
        "n": 10,
        "do": "Game Assets: **Filter...** with the search on, type `bolero`; then change it to `aviator`; then **Clear the Filter**, then **Clear the Search**",
-       "expect": "The search's hits narrowed to boleros; with `aviator` (the game's aviators are glasses, so no jacket has it) \"Nothing passes the filter\", not \"The search found nothing\"; clearing one keeps the other; then the whole tree"
+       "expect": "The search's hits narrowed to boleros; with `aviator` (the game's aviators are glasses, so no jacket has it) \"Nothing passes the filter\", not \"The search found nothing\"; clearing one keeps the other; then the whole tree",
+       "done": true
       },
       {
        "n": 11,
        "do": "Game Assets: open **Clothes**, fold **Outer Torso**. **Filter...** `jacket`; fold **Outer Torso** again if it opened, then change the filter to `leather`; then **Clear the Filter**; then **Filter...** `bomber` (a new filter); then **Clear the Filter**",
-       "expect": "Folded under `leather` (a fold made while filtering stays when the words change); folded after Clear; open under the new filter `bomber`, which finds jackets in it; folded again after its Clear (the owner's rule for every tool, 2026-12-25)"
+       "expect": "Folded under `leather` (a fold made while filtering stays when the words change); folded after Clear; open under the new filter `bomber`, which finds jackets in it; folded again after its Clear (the owner's rule for every tool, 2026-12-25)",
+       "done": true
       },
       {
        "n": 12,
        "do": "Game Assets: look at the magnifier, **Search...** `boots`, look again, click the magnifier, then **Clear the Search** (added 2026-12-28)",
-       "expect": "Plain; filled, in the same place and size, while the search is on; the click asks again with `boots` in the box; plain after Clear. The command palette lists one Search for it, not \"Search... (on)\""
+       "expect": "Plain; filled, in the same place and size, while the search is on; the click asks again with `boots` in the box; plain after Clear. The command palette lists one Search for it, not \"Search... (on)\"",
+       "done": true
       }
      ],
-     "result": "Steps 1 to 8 passed by EDGEweb's run on 2026-12-28 (5868509). Steps 9 to 11 did not and are fixed. Step 12 is new.",
+     "result": "Passed by EDGEweb's runs on 2026-12-28: steps 1 to 8 on 5868509, 9 to 12 on 6086fa2.",
      "source": "EDGEnpc docs/testing.md, \"Views: The four views, Search and Filter\""
     }
    ]

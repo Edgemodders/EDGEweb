@@ -9750,7 +9750,7 @@ window.EDGE_STATUS = {
      {
       "id": "CDc",
       "title": "The Wardrobe",
-      "status": "built, tests pending"
+      "status": "done"
      },
      {
       "id": "CDd",
@@ -9797,12 +9797,14 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "Views steps 9 to 12 and CDc steps 12 and 13 (EDGEweb's script), NP2 (the owner), ND part B (the game), the owner's word"
+     "NP2 (the owner), ND part B (the game), the owner's word"
     ],
     "state": "building",
     "gates": [],
     "byRun": [
-     "The Character tab, Body and Face, the Wardrobe, Add to Project and Add to Library: CDa to CDd part B on EDGEnpc's build, 36 steps"
+     "The Character tab, Body and Face, the Wardrobe, Add to Project and Add to Library: CDa to CDd part B on EDGEnpc's build, 36 steps",
+     "The Wardrobe's pointed-at buttons and the page staying put on a pick: CDc steps 12 and 13",
+     "The four views, Search and Filter: Views, 12 steps"
     ]
    },
    "handTests": [
@@ -9817,18 +9819,18 @@ window.EDGE_STATUS = {
     {
      "name": "CDc The Wardrobe, steps 12 and 13 (pointed-at slots, items, arrows and Female/Male readable in the REDnode HUD theme; the page stays put on a wardrobe pick with the doll open beside)",
      "steps": 2,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
-     "waits": "script",
-     "note": "docs/testing.md, CDc part B, steps 12 and 13, on 178b57c or newer. Measured offline in headless Chrome on the built page 2026-12-28: contrast 12 or more on each pointed-at button, the page unmoved in one column and in three."
+     "waits": "nothing",
+     "note": "Passed by EDGEweb's run, 2026-12-28, on 6086fa2: contrast 12.9 pointed at, 16.5 on the pressed one; 6 picks in one column, the page and the list still in every frame. docs/testing.md, CDc, run 5."
     },
     {
      "name": "Views: The four views, Search and Filter (Desk, Project, Library, Game Assets; Filter's funnel filled while on, a folded row stays folded, Search on the game's clothes, its magnifier filled while on)",
      "steps": 12,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)' and a scratch REDcode project; no game",
-     "waits": "script",
-     "note": "docs/testing.md, Views. Steps 1 to 8 passed by EDGEweb's run, 2026-12-28, on 5868509; 9 to 11 not, fixed in 178b57c (src/openRows.ts, unit tests). Step 12, the filled magnifier, added 2026-12-28 in b89f7a7. Steps 9 to 12 to run on b89f7a7 or newer."
+     "waits": "nothing",
+     "note": "Passed by EDGEweb's runs, 2026-12-28: steps 1 to 8 on 5868509, 9 to 12 on 6086fa2 (9 to 11 after their fix in 178b57c; 12, the filled magnifier). docs/testing.md, Views, runs 1 and 2."
     },
     {
      "name": "CDa The doll, in the game (See in Game from the Character tab: the base body with its head and eyes in the Shadow Box, Male switches it, Esc closes it)",
@@ -9890,7 +9892,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's script for Views steps 9 to 12 and CDc steps 12 and 13, on b89f7a7 or newer",
     "REDnode #80 (one call that makes a stand-in the edit's target), for ND's live editing",
     "ND part B in the running game, 10 steps (docs/testing.md, 'ND: See in Game'): the built NPC and the camera, built 2026-12-28 and checked offline, not yet seen in the game"
    ],
