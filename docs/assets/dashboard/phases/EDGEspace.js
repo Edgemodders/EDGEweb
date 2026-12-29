@@ -1,0 +1,612 @@
+window.EDGE_PHASES = window.EDGE_PHASES || {};
+window.EDGE_PHASES["EDGEspace"] = {
+ "checkedBy": "EDGEspace session (Claude), 2026-12-28",
+ "phases": {
+  "E1": {
+   "summary": "The level editor: a VS Code extension where you build a cyberspace level. You start with an empty plane, add 3D models, and they show as glowing clouds of points, with a sky and a sun you set yourself.",
+   "built": "Built on 2026-12-13 in EDGEspace 0.1.0, on main. Not released: there is nothing to install yet, so the test runs from the repo with F5.",
+   "left": [
+    "Steps 13, 22, 30 and 36 of the test, which EDGEweb can run by script",
+    "A look at two mends of 2026-12-28: the view stays above the ground, and a turn is exact from a low view"
+   ],
+   "waitsOn": [
+    "EDGEweb's next run by script"
+   ],
+   "links": [
+    {
+     "label": "The tests in EDGEspace's repo",
+     "url": "https://edgemodders.github.io/EDGEspace/testing.html"
+    },
+    {
+     "label": "Design",
+     "url": "https://edgemodders.github.io/EDGEspace/design.html"
+    }
+   ],
+   "updated": "2026-12-28",
+   "tests": [
+    {
+     "name": "E1: the level editor (0.1.0)",
+     "where": "in the editor",
+     "status": "partly run",
+     "ranBy": "script",
+     "ref": "ES4",
+     "time": "about 40 minutes for all 36 steps",
+     "cost": "nothing",
+     "what": "A level is made in the editor, with models as points, the look, the handles, markers, a zip line and the boundary, and it saves and opens again. No game is needed.",
+     "needs": [
+      "VS Code with the EDGEspace repo open, `npm install` and `npm run build` done",
+      "The test models in the repo's `test/fixtures/models`"
+     ],
+     "before": "Get the repo https://github.com/Edgemodders/EDGEspace (clone it, or pull if you have it). In its folder run `npm install`, then `npm run build`. Open the folder in VS Code and press F5 (**Run EDGEspace**): a second VS Code window opens, and every step happens there. The test models are in the repo's `test/fixtures/models`. Use the REDnode HUD colour theme if you take pictures.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Click the EDGEspace icon in the activity bar.",
+       "expect": "The side bar shows six views in this order: Desk, Project, Library, Level, Models, Properties.",
+       "done": true
+      },
+      {
+       "n": "2",
+       "do": "In the Desk view, click **New Level**. Type `Test One` and press Enter.",
+       "expect": "A tab named `test_one.edgespace.json` opens with a 3D view: a dark sky, a sun low over the horizon, a grid on the ground, a red wall round the ground's edge, and one yellow marker named Arrival at the middle.",
+       "done": true
+      },
+      {
+       "n": "3",
+       "do": "Look at the ground.",
+       "expect": "Look: does the ground read as a sparse grid of thin glowing lines, not as a field of dots?",
+       "done": true
+      },
+      {
+       "n": "4",
+       "do": "Look at the status strip at the bottom.",
+       "expect": "It says `0 points, 0 chunks of 262,144` on the left, and `view` with a distance on the right.",
+       "done": true
+      },
+      {
+       "n": "5",
+       "do": "Drag with the left button, then with the right button, then turn the wheel. Zoom far out until the whole 2 km ground shows.",
+       "expect": "Left drag turns the view, right drag slides it, the wheel moves in and out and the `view` distance changes.",
+       "done": true
+      },
+      {
+       "n": "6",
+       "do": "Zoom out and in a few times.",
+       "expect": "Look: while you zoom out, do the sky, the sun and the red wall stay whole, with no flicker and nothing cut off?",
+       "done": true
+      },
+      {
+       "n": "7",
+       "do": "Click **Frame all** in the tool bar.",
+       "expect": "The whole ground fills the view, and the Arrival's label sits at its marker.",
+       "done": true
+      },
+      {
+       "n": "8",
+       "do": "In the Models view, click **Add a Model File...** (the plus in the view's title). Pick `box.glb`, `pyramid.glb` and `ring.glb` from the repo's `test/fixtures/models`.",
+       "expect": "The Models view lists the three files.",
+       "done": true
+      },
+      {
+       "n": "9",
+       "do": "Zoom in until the Arrival marker is near the middle of the view. In the Models view, click `box.glb`.",
+       "expect": "A box of points, about 2 m across, appears at the middle of the view, on the ground. The Level view shows it under Objects, and the status strip's count is above 0.",
+       "done": true
+      },
+      {
+       "n": "10",
+       "do": "With the box selected, press F.",
+       "expect": "The view moves to frame the box. Its points are coloured cyan at the foot and magenta at the top.",
+       "done": true
+      },
+      {
+       "n": "11",
+       "do": "In Properties, set **Scale** to `20` and press Enter.",
+       "expect": "The box grows to 40 m, with 384,000 points. The status strip shows the box's own count, and Properties shows the same count under **Points**.",
+       "done": true
+      },
+      {
+       "n": "12",
+       "do": "In Properties, set **Points per square metre** to `200`.",
+       "expect": "The count shows 1,048,576 points and says it is the most one object gets.",
+       "done": true
+      },
+      {
+       "n": "13",
+       "do": "Watch the editor while the points are made.",
+       "expect": "Look: did the editor stay usable (the view still turned), with `Making points...` in the status strip? (It may show only for a moment.)"
+      },
+      {
+       "n": "14",
+       "do": "Clear **Points per square metre** (empty the box and press Enter).",
+       "expect": "The count drops to the level's density.",
+       "done": true
+      },
+      {
+       "n": "15",
+       "do": "In Properties, set **Shown as** to `Solid`, then to `Points and solid`.",
+       "expect": "Solid: the box is a lit solid and its points are gone. Points and solid: both show.",
+       "done": true
+      },
+      {
+       "n": "16",
+       "do": "Press W. Drag the box along the ground and let go.",
+       "expect": "A move handle shows on the box, with no up arrow (Snap to ground is on). Properties shows the new position, with Z still 0.",
+       "done": true
+      },
+      {
+       "n": "17",
+       "do": "Press Ctrl+Z, then Ctrl+Y.",
+       "expect": "Ctrl+Z puts the box back; Ctrl+Y moves it again. The tab shows the unsaved dot.",
+       "done": true
+      },
+      {
+       "n": "18",
+       "do": "Press E and drag the ring. Then press R and drag a handle.",
+       "expect": "E: the box turns about the up axis, as far as you pull, and **Turned, degrees** changes. R: the box changes size evenly, and **Scale** changes.",
+       "done": true
+      },
+      {
+       "n": "19",
+       "do": "Click **Snap to ground** to turn it off. Press W and lift the box. Turn the snap on again and move the box a little.",
+       "expect": "With the snap off the handle has an up arrow and the box lifts. With it on again, the box rests on the ground.",
+       "done": true
+      },
+      {
+       "n": "20",
+       "do": "In Properties, set **Motion** to `Spin`. Click **Motion** in the tool bar, then click it again.",
+       "expect": "The box turns by itself; the first click stops it, the second starts it again.",
+       "done": true
+      },
+      {
+       "n": "21",
+       "do": "Click **Cyberspace look** to turn it off, then on again.",
+       "expect": "Off: the points become flat dots in their own colours, the sky dims, and the ground is grey.",
+       "done": true
+      },
+      {
+       "n": "22",
+       "do": "Compare the look on and off.",
+       "expect": "Look: with the look on, do the points glow against the dark, and does the look off show the same level plainly?"
+      },
+      {
+       "n": "23",
+       "do": "Click **Add a Marker**, then **Link**.",
+       "expect": "A purple ring named Link appears at the middle of the view, with `to no target` on its label. The Level view lists it under Markers.",
+       "done": true
+      },
+      {
+       "n": "24",
+       "do": "In Properties, type `test_one` into **Level id**, and the Arrival's id (shown in the Arrival marker's Properties as `Id: mk_...`) into **Arrival id**.",
+       "expect": "The label reads `Link to Test One: Arrival`.",
+       "done": true
+      },
+      {
+       "n": "25",
+       "do": "Click the Arrival marker in the editor, then press Delete.",
+       "expect": "A message says a level keeps at least one arrival. The marker stays.",
+       "done": true
+      },
+      {
+       "n": "26",
+       "do": "Click **Add a Zip Line**.",
+       "expect": "A green line 200 m long appears from the middle of the view, with a ball at each end and its length on its label. The Level view lists it under Zip lines.",
+       "done": true
+      },
+      {
+       "n": "27",
+       "do": "Click one of its end balls, press W, drag the end onto the top of the box and let go.",
+       "expect": "The end sits on the box's top (its Z in Properties is the box's height), and the label's length changed.",
+       "done": true
+      },
+      {
+       "n": "28",
+       "do": "In the Level view, right-click the zip line. Choose **Duplicate**, then **Remove** on the copy.",
+       "expect": "**Rename...**, **Duplicate** and **Remove** are in the menu. Duplicate puts a second zip line beside the first; Remove takes it away.",
+       "done": true
+      },
+      {
+       "n": "29",
+       "do": "Click **Boundary** in the Level view. In Properties, set it to `Nothing`, then back to `Blackwall`.",
+       "expect": "Nothing: the red wall goes and a thin line marks the ground's edge. Blackwall: the wall is back.",
+       "done": true
+      },
+      {
+       "n": "30",
+       "do": "Look at the Blackwall from near, then from far away.",
+       "expect": "Look: is it a tall translucent red wall with a pattern of glowing dots from near, and still a clear red edge from far away?"
+      },
+      {
+       "n": "31",
+       "do": "Click **Ground** in the Level view. Set **Size** to `16000` and `16000`. Click **Frame all**.",
+       "expect": "The whole 16 km ground shows, and turning the view is as quick as before.",
+       "done": true
+      },
+      {
+       "n": "32",
+       "do": "Set the ground's X size to `20000`.",
+       "expect": "A message says the size must be from 10 to 16000, and the size stays.",
+       "done": true
+      },
+      {
+       "n": "33",
+       "do": "Click **Sun**. Change **Bearing** and **Height** (try 0, then -2, then -10). Then untick **Shown**.",
+       "expect": "The sun moves round and up. At 0 the upper half of the disc rests on the horizon; at -10 it is gone below it. Unticked: it goes.",
+       "done": true
+      },
+      {
+       "n": "34",
+       "do": "Press Ctrl+S. Close the tab and click `Test One` in the Desk view.",
+       "expect": "The unsaved dot goes. The level opens as it was, in the view you left it in.",
+       "done": true
+      },
+      {
+       "n": "35",
+       "do": "Open a second level (New Level, `Test Two`). Switch between the two tabs.",
+       "expect": "Both tabs stay open; the Level, Models and Properties views follow the tab in front.",
+       "done": true
+      },
+      {
+       "n": "36",
+       "do": "Right-click `Test One` in the Desk view, **Reveal in File Explorer**, and open its `.edgespace.json` in Notepad. Change `\"format\": 1` to `\"format\": 2` and save. Then put `1` back and save.",
+       "expect": "With 2, the editor in VS Code shows a red line saying the file has a fault and the last good version is shown. With 1 again, the line goes."
+      }
+     ],
+     "after": "Keep `Test One` with the box in it: E2 uses it.",
+     "report": "Pass or fail by step number, and what you saw where it differed.",
+     "result": "Run by script by EDGEweb's session on 2026-12-15 and on 2026-12-28 (commit 1fe8942). The second run was as expected but for the opening view (step 2) and the turn ring (step 18); both were mended and seen as mended that day. The owner said yes to the looks of steps 3 and 6. Nobody has judged steps 13, 22 and 30, and step 36's Reveal was read in the menu, not pressed.",
+     "source": "EDGEspace docs/testing.md, \"E1\""
+    }
+   ]
+  },
+  "E2": {
+   "summary": "Where levels are kept: the Desk for your own work, the Project view for the mod you are making, and the EDGE Library for levels you want to use again.",
+   "built": "Built on 2026-12-13 in EDGEspace 0.1.0, on main, with E1. Not released.",
+   "left": [
+    "Step 5 of the test: Reveal in File Explorer, pressed"
+   ],
+   "waitsOn": [
+    "EDGEweb's next run by script"
+   ],
+   "links": [
+    {
+     "label": "The tests in EDGEspace's repo",
+     "url": "https://edgemodders.github.io/EDGEspace/testing.html"
+    },
+    {
+     "label": "Design",
+     "url": "https://edgemodders.github.io/EDGEspace/design.html"
+    }
+   ],
+   "updated": "2026-12-28",
+   "tests": [
+    {
+     "name": "E2: the Desk, the Project view and the Library (0.1.0)",
+     "where": "in the editor",
+     "status": "partly run",
+     "ranBy": "script",
+     "ref": "ES4",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "A level goes from the Desk into a scratch project and into the Library, and back. No game is needed.",
+     "needs": [
+      "VS Code with the EDGEspace repo open, `npm install` and `npm run build` done",
+      "E1's level `Test One` with the box in it",
+      "A scratch WolvenKit project and a scratch folder for the Library"
+     ],
+     "before": "Do E1 first: this test uses its `Test One` level with the box in it, in the same F5 window. Make a scratch WolvenKit project: an empty folder with an empty file named `Scratch.cpmodproj` and an empty folder named `source` inside it. The first Add to Library asks where the EDGE Library goes, unless another EDGE tool has set it: a scratch folder is fine. Steps 15, 17 and 22 move a level's files to the Recycle Bin (only the test's own copies).",
+     "steps": [
+      {
+       "n": "1",
+       "do": "With no folder open in the F5 window (and no project open in REDcode, if you have it), look at the Project view.",
+       "expect": "It says no WolvenKit project is open.",
+       "done": true
+      },
+      {
+       "n": "2",
+       "do": "Look at the Desk view.",
+       "expect": "`Test One` and `Test Two` are listed, the one saved last on top, each with its count of objects.",
+       "done": true
+      },
+      {
+       "n": "3",
+       "do": "Right-click `Test One`.",
+       "expect": "**Open**, **Add to Project**, **Duplicate...**, **Add to Library**, **Reveal in File Explorer**, **Copy Path** and **Remove from the Desk...** are there.",
+       "done": true
+      },
+      {
+       "n": "4",
+       "do": "Choose **Duplicate...**; press Enter on the name it offers.",
+       "expect": "The box offers `Test One copy`. A new level opens, with the same box in it. Its Level view shows the id `test_one_copy`.",
+       "done": true
+      },
+      {
+       "n": "5",
+       "do": "Choose **Reveal in File Explorer** on the copy.",
+       "expect": "Explorer shows `test_one_copy.edgespace.json`, with a `models` folder beside it holding the three GLB files."
+      },
+      {
+       "n": "6",
+       "do": "Choose **Add to Project** on `Test One`.",
+       "expect": "A message says to open a WolvenKit project first.",
+       "done": true
+      },
+      {
+       "n": "7",
+       "do": "Open the scratch project's folder (File > Open Folder), and click the EDGEspace icon again.",
+       "expect": "The Project view's title shows the project's name, and its text says the project has no levels yet.",
+       "done": true
+      },
+      {
+       "n": "8",
+       "do": "In the Desk view, choose **Add to Project** on `Test One`. Open its row in the Project view.",
+       "expect": "A message says it is in the project, with its path under `source/raw/edgespace/test_one/`, and that Bake Level on its row there makes its game files. The Project view lists `Test One`, and its row holds the three model files.",
+       "done": true
+      },
+      {
+       "n": "9",
+       "do": "In Explorer, look in the project's `source/raw/edgespace/test_one`.",
+       "expect": "It holds `test_one.edgespace.json` and a `models` folder with the three files. Nothing was written under `source/archive`.",
+       "done": true
+      },
+      {
+       "n": "10",
+       "do": "Choose **Add to Project** on `Test One` again, and answer **Replace**.",
+       "expect": "A question asks whether to replace the project's copy.",
+       "done": true
+      },
+      {
+       "n": "11",
+       "do": "Click `Test One` in the Project view.",
+       "expect": "The project's copy opens in the level editor; its tab's path is the project's.",
+       "done": true
+      },
+      {
+       "n": "12",
+       "do": "In the Desk view, choose **Add to Library** on `Test One`. If asked, pick where the EDGE Library goes. Then pick **New Folder...** and type `Levels/Tests`.",
+       "expect": "A message says it is in the EDGE Library, in Levels/Tests, with its models. The Library view shows the folders Levels and Tests, and `Test One` in them with `v1`.",
+       "done": true
+      },
+      {
+       "n": "13",
+       "do": "Open `Test One` from the Desk, move the box, save. Choose **Add to Library** on it again and answer **Replace**.",
+       "expect": "A question asks whether to replace the Library's copy. The Library then shows `v2`.",
+       "done": true
+      },
+      {
+       "n": "14",
+       "do": "In the Library view, right-click `Test One`.",
+       "expect": "**Open**, **Add to Project**, **Copy to the Desk**, **Reveal in File Explorer**, **Copy Path** and **Remove from Library** are there.",
+       "done": true
+      },
+      {
+       "n": "15",
+       "do": "In the Desk view, choose **Remove from the Desk...** on `Test One` and confirm.",
+       "expect": "It leaves the Desk (to the Recycle Bin). The Library's and the project's copies stay.",
+       "done": true
+      },
+      {
+       "n": "16",
+       "do": "In the Library view, choose **Copy to the Desk** on `Test One`.",
+       "expect": "It is on the Desk again and opens, with the box where you moved it.",
+       "done": true
+      },
+      {
+       "n": "17",
+       "do": "In the Project view, choose **Remove from Project...** on `Test One` and confirm.",
+       "expect": "It leaves the Project view, and its folder is gone from `source/raw/edgespace`.",
+       "done": true
+      },
+      {
+       "n": "18",
+       "do": "In the Library view, choose **Add to Project** on `Test One`. Then open the project's `source/library.json` in a text editor.",
+       "expect": "The Project view lists it again. `source/library.json` has an entry with `\"by\": \"edgespace\"` and `\"kind\": \"edgespace\"`.",
+       "done": true
+      },
+      {
+       "n": "19",
+       "do": "Choose **Copy Path** on a row in each of the three views (Desk, Project, Library) and paste each into a text file.",
+       "expect": "Each is the full path of that level's `.edgespace.json`.",
+       "done": true
+      },
+      {
+       "n": "20",
+       "do": "Click **Refresh** in the title of each of the three views.",
+       "expect": "The lists stay the same.",
+       "done": true
+      },
+      {
+       "n": "21",
+       "do": "Open the Command Palette and type `EDGEspace`.",
+       "expect": "It lists New Level..., Open a Level..., Add a Model..., Add a Marker..., Add a Zip Line, Frame All, Add a Model File..., Open the Docs and Open the EDGEspace Wiki.",
+       "done": true
+      },
+      {
+       "n": "22",
+       "do": "In the Library view, choose **Remove from Library** on `Test One` and confirm.",
+       "expect": "It leaves the Library. The Desk's and the project's copies stay.",
+       "done": true
+      }
+     ],
+     "after": "Keep the scratch project for E3. The scratch Library can be deleted.",
+     "report": "Pass or fail by step number, and what you saw where it differed.",
+     "result": "Run by script by EDGEweb's session on 2026-12-15 (19 of 22 steps) and on 2026-12-28 (commit 1fe8942): all 22 as expected, the Recycle Bin steps too. In step 5 the menu entry was read, not pressed.",
+     "source": "EDGEspace docs/testing.md, \"E2\""
+    }
+   ]
+  },
+  "B1": {
+   "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. Nothing of it has been in the game yet, and nothing is released.",
+   "left": [
+    "The bake test again (it has changed since its last run)",
+    "The first visit to a level in the game",
+    "After it: a way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
+   ],
+   "waitsOn": [
+    "The owner's yes to put the app and the test level in the game, with the game closed"
+   ],
+   "links": [
+    {
+     "label": "The tests in EDGEspace's repo",
+     "url": "https://edgemodders.github.io/EDGEspace/testing.html"
+    },
+    {
+     "label": "Design, \"The bake: the first piece\"",
+     "url": "https://edgemodders.github.io/EDGEspace/design.html"
+    }
+   ],
+   "updated": "2026-12-28",
+   "tests": [
+    {
+     "name": "E3: Bake Level (0.1.0)",
+     "where": "in the editor",
+     "status": "partly run",
+     "ranBy": "script",
+     "ref": "ES4",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "Bake Level makes a level's game files in a scratch project, makes them again, and takes them out.",
+     "needs": [
+      "VS Code with the EDGEspace repo open, `npm install` and `npm run build` done",
+      "Cyberpunk 2077 on the PC, not running: its files are read, and nothing is put in it",
+      "The REDcode extension, with its game folder set"
+     ],
+     "before": "Cyberpunk 2077 must be on this PC (it need not run, and nothing is put in it), and the REDcode extension installed in your VS Code, with its game folder set. Pull the repo, run `npm install` and `npm run build`, and press F5 (**Run EDGEspace**). Use E2's scratch project, or make one: an empty folder with an empty file named `Scratch.cpmodproj` and an empty folder named `source` inside it.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the F5 window, with no folder open, click **New Level** in the Desk view. Type `Bake One` and press Enter.",
+       "expect": "The level opens in the editor."
+      },
+      {
+       "n": "2",
+       "do": "In the Models view, click **Add a Model File...** and pick `box.glb` from the repo's `test/fixtures/models`. Click `box.glb` in the list, and set **Scale** to `10` in Properties. Press Ctrl+S.",
+       "expect": "A box of points stands on the ground, and the unsaved dot goes."
+      },
+      {
+       "n": "3",
+       "do": "Open the scratch project's folder (File > Open Folder). In the Desk view, choose **Add to Project** on `Bake One`.",
+       "expect": "A message says it is in the project, and that Bake Level on its row makes its game files."
+      },
+      {
+       "n": "4",
+       "do": "In the Project view, point at `Bake One` and click the button with a box on it, **Bake Level**.",
+       "expect": "A notification says `Baking Bake One` and what it is doing. Within a minute a message says `Bake One is baked into` the project."
+      },
+      {
+       "n": "5",
+       "do": "Click **Show What to Know** on that message.",
+       "expect": "The Output panel lists how many files there are, the level's place in the game's world, and that the Blackwall at the edges is not in the game yet."
+      },
+      {
+       "n": "6",
+       "do": "In Explorer, look in the project's `source/archive/mod/edgespace/bake_one`, then in `source/resources/archive/pc/mod`.",
+       "expect": "The first holds the level's files, with `level.streamingsector` among them. The second holds `edgespace_bake_one.archive.xl`."
+      },
+      {
+       "n": "7",
+       "do": "Click **Bake Level** again and cancel. Click it once more and answer **Bake**.",
+       "expect": "A question asks whether to bake it again. Cancelled, nothing changes. Answered, the message of step 4 comes again."
+      },
+      {
+       "n": "8",
+       "do": "In the Project view, choose **Remove from Project...** on `Bake One` and confirm.",
+       "expect": "The question says that the game files of its bake are deleted. The row goes, and so do the folder and the file of step 6."
+      }
+     ],
+     "after": "The scratch project can be deleted.",
+     "report": "Pass or fail by step number, and what you saw where it differed.",
+     "result": "All 8 steps ran as expected by script on 2026-12-28 with the real REDcode (EDGEweb's session, commit 1fe8942). The bake has changed since (it writes a note about the level for the app in the game), so it is to be run once more.",
+     "source": "EDGEspace docs/testing.md, \"E3\""
+    },
+    {
+     "name": "B1: the first visit to a baked level (EDGEspace for REDnode 0.1.0)",
+     "where": "in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "ref": "ES11",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "V goes into a level made with EDGEspace and comes back, and the look says whether the sky, the sun, the ground and the points draw.",
+     "needs": [
+      "The app and the level First Visit, deployed through EDGEdeck before the game starts. Neither is in the game yet",
+      "REDnode 0.92.0 or later, Codeware and ArchiveXL"
+     ],
+     "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10, open the launcher and switch on **EDGEspace**.",
+       "expect": "Its window lists `First Visit` with **Enter**."
+      },
+      {
+       "n": "2",
+       "do": "Click **Enter**.",
+       "expect": "The screen goes black, and within about 15 seconds V stands in the level. The window says `V is in First Visit.`"
+      },
+      {
+       "n": "3",
+       "do": "Look around",
+       "expect": "Look: is there a sky that glows at the horizon and darkens upwards, with no city, no clouds and no stars of the game?"
+      },
+      {
+       "n": "4",
+       "do": "Look around",
+       "expect": "Look: is there a round orange sun low ahead, a little to the right?"
+      },
+      {
+       "n": "5",
+       "do": "Look around",
+       "expect": "Look: does the ground show as thin glowing lines on black?"
+      },
+      {
+       "n": "6",
+       "do": "Look around",
+       "expect": "Look: does a large ring made of points stand ahead of V?"
+      },
+      {
+       "n": "7",
+       "do": "Look around",
+       "expect": "Look: is the ring's brightness right, neither a white glare nor too faint?"
+      },
+      {
+       "n": "8",
+       "do": "Press F10 and walk to the ring and through it.",
+       "expect": "V walks on firm ground, and passes through the ring's points."
+      },
+      {
+       "n": "9",
+       "do": "Turn round and run away from the sun for about 700 m (two minutes), past the last line, until V runs off the edge.",
+       "expect": "V falls a little, the screen goes black, and V stands at the arrival again."
+      },
+      {
+       "n": "10",
+       "do": "Press F10 and click **Leave**.",
+       "expect": "V stands on the street of the start, facing the same way."
+      },
+      {
+       "n": "11",
+       "do": "Click **Enter** again, then **Leave** again.",
+       "expect": "Both work as before."
+      },
+      {
+       "n": "12",
+       "do": "Think back over the test",
+       "expect": "Look: was V unhurt all the time?"
+      },
+      {
+       "n": "13",
+       "do": "Click **Enter**. Then load the save you made before the test from the pause menu.",
+       "expect": "V is on the street, and the window no longer says that V is in the level."
+      }
+     ],
+     "after": "V is on the street again. Nothing else to put back.",
+     "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 2, what the window says when the level does not load.",
+     "result": "Not run. Checked outside the game only, on real game files and against a made-up game.",
+     "source": "EDGEspace docs/testing.md, \"B1: the first visit to a level, in the game\""
+    }
+   ]
+  }
+ }
+};
