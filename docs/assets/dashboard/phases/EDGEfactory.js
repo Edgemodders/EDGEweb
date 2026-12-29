@@ -240,13 +240,14 @@ window.EDGE_PHASES["EDGEfactory"] = {
   },
   "F3": {
    "summary": "From a picture to a textured 3D model: change a picture by words, draw it from four sides, and have Tripo make the model.",
-   "built": "On main, not released: Edit image and Image to views (EDGEfactory 0.14.0, passed) and Image to 3D (0.28.0).",
+   "built": "On main, not released: Edit image and Image to views (EDGEfactory 0.14.0, passed), Image to 3D (0.28.0), and a model that turns in its block (0.29.0).",
    "left": [
     "The hand test of Image to 3D",
-    "The model itself in its block, turning under the mouse"
+    "The hand test of Models in their blocks"
    ],
    "refs": [
-    "FT31"
+    "FT31",
+    "FT32"
    ],
    "links": [
     {
@@ -254,11 +255,15 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#image-to-3d"
     },
     {
+     "label": "Models in their blocks",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#models-in-their-blocks"
+    },
+    {
      "label": "The tests",
      "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "tests": [
     {
      "name": "Image to 3D: a model from the four views, through Tripo (EDGEfactory 0.28.0)",
@@ -314,6 +319,60 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
      "result": "By script with a stand-in for Tripo. No real call yet.",
      "source": "EDGEfactory docs/testing.md, \"Image to 3D (EDGEfactory 0.28.0)\""
+    },
+    {
+     "name": "Models in their blocks: a model turns under the mouse in Model file and Image to 3D (EDGEfactory 0.29.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the editor",
+     "ref": "FT32",
+     "time": "5 minutes",
+     "cost": "nothing",
+     "what": "A model shows as a picture in its block, and turns under the mouse once clicked.",
+     "needs": [
+      "Any model as a GLB"
+     ],
+     "before": "close the test window and press F5 again. Make a new pipeline. The game is not needed. For a model, take any GLB: EDGEfab keeps those it made in `%LOCALAPPDATA%\\EDGEfab\\desk`, under each prop's `source\\raw`.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Lay down two **Model file** blocks (group **Inputs**). Click in each and choose a GLB",
+       "expect": "Each shows a picture of its model, with its colours"
+      },
+      {
+       "n": "2",
+       "do": "Click the picture in one",
+       "expect": "A yellow frame round it"
+      },
+      {
+       "n": "3",
+       "do": "Drag in it, then scroll over it",
+       "expect": "It turns with the mouse and comes nearer. The block and the paper stay where they are"
+      },
+      {
+       "n": "4",
+       "do": "Click the picture in the other",
+       "expect": "That one turns now. The first is a picture again, as you left it"
+      },
+      {
+       "n": "5",
+       "do": "Double-click the one that turns, then press Esc",
+       "expect": "It is seen as at first, then it is a picture again"
+      },
+      {
+       "n": "6",
+       "do": "Click the file's name under a picture",
+       "expect": "The dialog to choose another file. Press Cancel"
+      },
+      {
+       "n": "7",
+       "do": "**Look:** does turning it feel right, in speed and direction?",
+       "expect": "Yes or no"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with a box and with a model Tripo made for EDGEfab. The owner has not run it yet.",
+     "source": "EDGEfactory docs/testing.md, \"Models in their blocks (EDGEfactory 0.29.0)\""
     }
    ]
   }
