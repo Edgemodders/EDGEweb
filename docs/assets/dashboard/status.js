@@ -12142,7 +12142,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "Tool build and maintenance ownership"
    ],
-   "checkedBy": "EDGEspace session (Claude), 2026-12-28 (the editor tests' second run by script; the bake plan agreed and all four steps built; the rest of the entry read against the repo on 2026-12-25)",
+   "checkedBy": "EDGEspace session (Claude), 2026-12-29 (the tests; the rest of the entry read against the repo on 2026-12-25)",
    "plan": {
     "name": "The editor, then the bake and the in-game half",
     "source": "docs/design.md, docs/index.md",
@@ -12169,7 +12169,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; none of it has been in the game yet: that is hand test B1",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; a first level and the app are in the game since 2026-12-29, not run yet: that is hand test B1",
       "status": "in progress"
      }
     ]
@@ -12177,7 +12177,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The bake: a level can be made into game files and the app that takes V into one is built, but neither has been in the game, and there is no release plan"
+     "The bake: a level can be made into game files and the app that takes V into one is built, but neither has run in the game, and there is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12213,8 +12213,8 @@ window.EDGE_STATUS = {
      "steps": 8,
      "status": "partly run",
      "ranBy": "the owner, 2026-12-14; EDGEweb's runs in the game, 2026-12-28 and 29",
-     "note": "Run again by EDGEweb on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), four trips: the trip works each time, but steps 3 and 6 failed: the game's warp is over before the swap, so the swap shows going in and coming out. No polished floor is seen (step 4, unsure). The mend, a black sheet that closes behind the warp, is in 0.10.18: built, not in the game. Step 2, the ice sound, passed by EDGEweb's run on 2026-12-29 (0.10.16): the game accepted the sound and loaded its recording as V got in; nobody has listened for it. Left: steps 3, 4 and 6 again with 0.10.18, by EDGEweb, once it is in the game; that needs the owner's yes and no restart. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
-     "waits": "owner",
+     "note": "Run again by EDGEweb on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), four trips: the trip works each time, but steps 3 and 6 failed: the game's warp is over before the swap, so the swap shows going in and coming out. No polished floor is seen (step 4, unsure). The mend, a black sheet that closes behind the warp, is in 0.10.18, not run yet. Step 2, the ice sound, passed by EDGEweb's run on 2026-12-29 (0.10.16): the game accepted the sound and loaded its recording as V got in; nobody has listened for it. Left: steps 3, 4 and 6 again with 0.10.18, in the game since 2026-12-29; EDGEweb runs them. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
+     "waits": "script",
      "ref": "ES7"
     },
     {
@@ -12266,18 +12266,27 @@ window.EDGE_STATUS = {
      "ref": "ES4"
     },
     {
+     "name": "Our own lights from far away (Jack-in spike 0.10.18)",
+     "steps": 2,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "EDGEspace spike/NOTES.md, \"Our own lights work\". With 0.10.16 our lights went dark past about 15 m from V. 0.10.18 changes the likely cause: does a light at 40 m, and our sun's light at 80 m, now fall on the props? In the dev PC's game since 2026-12-29",
+     "waits": "script"
+    },
+    {
      "name": "B1: the first visit to a baked level (EDGEspace for REDnode 0.1.0)",
      "steps": 13,
      "status": "not run",
      "ranBy": "owner",
-     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. Not in the game yet: it waits for the owner's yes to a deploy and a restart, so it is not on the Current Tests page yet",
+     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. In the dev PC's game since 2026-12-29, not run: EDGEweb runs it from a save the owner makes on a street",
      "waits": "owner",
      "ref": "ES11"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's yes to two builds going into the game: Jack-in spike 0.10.18, for the rest of the trip (ES7), and the app with the level First Visit, for the first visit to a level (ES11)"
+    "A save the owner makes on a street, from which EDGEweb runs the first visit to a level (ES11)",
+    "EDGEweb's next test session in the game: the rest of the trip (ES7) and our lights from far away"
    ],
    "ownerActions": [
     {
@@ -12317,7 +12326,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES7",
      "what": "Say yes to Jack-in spike 0.10.18 going into the game (two files, no restart). EDGEweb then runs what is left of the trip: steps 3, 4 and 6, does the swap stay hidden going in and coming out, and is there a floor. The rest of the trip has passed, the ice sound by EDGEweb's run on 2026-12-29",
-     "since": "2026-12-14"
+     "since": "2026-12-14",
+     "done": "2026-12-29"
     },
     {
      "ref": "ES8",
@@ -12339,7 +12349,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES11",
-     "what": "Run the first visit to a baked level in the game: B1, 13 steps in EDGEspace docs/testing.md. First say yes to putting the app and the test level into the game (through EDGEdeck, then a restart). Look: does V stand in the level, under its sky and sun, with the ring of points ahead?",
+     "what": "For the first visit to a level (B1): make a new save in the game with V on a street in Night City, out of any vehicle. EDGEweb runs the 13 steps from it (Current Tests page, ES11). The app and the level First Visit are in the game since 2026-12-29",
      "since": "2026-12-28"
     }
    ],
@@ -12358,9 +12368,11 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 3,
+    "steps": 18,
+    "refs": [
+     "ES11"
+    ],
     "counted": "2026-12-29"
    }
   },

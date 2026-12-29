@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEspace"] = {
- "checkedBy": "EDGEspace session (Claude), 2026-12-28",
+ "checkedBy": "EDGEspace session (Claude), 2026-12-29",
  "phases": {
   "E1": {
    "summary": "The level editor: a VS Code extension where you build a cyberspace level. You start with an empty plane, add 3D models, and they show as glowing clouds of points, with a sky and a sun you set yourself.",
@@ -371,13 +371,13 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. Nothing of it has been in the game yet, and nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. The app and a first level are in the dev PC's game since 2026-12-29, not run yet. Nothing is released.",
    "left": [
     "The first visit to a level in the game",
     "After it: a way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
    ],
    "waitsOn": [
-    "The owner's yes to put the app and the test level in the game, with the game closed"
+    "A save the owner makes on a street; EDGEweb then runs the first visit from it"
    ],
    "links": [
     {
@@ -463,7 +463,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "cost": "nothing",
      "what": "V goes into a level made with EDGEspace and comes back, and the look says whether the sky, the sun, the ground and the points draw.",
      "needs": [
-      "The app and the level First Visit, deployed through EDGEdeck before the game starts. Neither is in the game yet",
+      "The app and the level First Visit, both in the dev PC's game since 2026-12-29, through EDGEdeck",
       "REDnode 0.92.0 or later, Codeware and ArchiveXL"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
@@ -536,7 +536,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 2, what the window says when the level does not load.",
-     "result": "Not run. Checked outside the game only, on real game files and against a made-up game.",
+     "result": "Not run. In the game since 2026-12-29. Checked outside the game on real game files and against a made-up game.",
      "source": "EDGEspace docs/testing.md, \"B1: the first visit to a level, in the game\""
     }
    ]
