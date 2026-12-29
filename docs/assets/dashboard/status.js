@@ -11674,12 +11674,16 @@ window.EDGE_STATUS = {
     "version": "0.2.1",
     "needs": [
      "EDGEmap 0.2.0 released 2026-12-13 (run 49142038358, the owner's go): Marketplace, Open VSX, GitHub, npm and Nexus page 41085, which stays unpublished until the owner publishes it (MP11)",
-     "Gathered on main for 0.2.1: the Fit framing fix (2026-12-14), Filter and Search in the side bar, the EDGE button states, Connect an Assistant (MCP)... (2026-12-20), the rows' open state after a filter (2026-12-21), the wiki book in the side bar's header (2026-12-22). Its 16-step editor test is partly run; the wiki book's 5-step test waits on EDGEkit's next release. At the release, the Nexus summary must name no paid service or assistant (the changelog's line names Claude Code)"
+     "Gathered on main for 0.2.1: the Fit framing fix (2026-12-14), Filter and Search in the side bar with one Clear and the filled funnel and magnifier, the EDGE button states, Connect an Assistant (MCP...) with seven assistants, the rows' open state after a filter, the wiki book in the side bar's header, the books in an editor tab, the bake's folder guard (2026-12-20 to 28). Left: Filter step 14 and Connect steps 2 to 6 (the owner's, MP12), Filter step 20 and X1 (EDGEweb's script). At the release, the Nexus summary must name no paid service or assistant (the changelog's line names Claude Code)"
+    ],
+    "byRun": [
+     "The wiki book in the side bar's header: passed by EDGEweb's run on 2026-12-24 (EDGEmap 0.2.1 at bb63726 and 1fb25e2)",
+     "Add to Project leaves a folder it did not make alone: passed by EDGEweb's run on 2026-12-28 (EDGEmap 0.2.1 at 4214df6)"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "The 19-step editor test of Filter, Search, the buttons and Connect an Assistant, with the Fit fix (docs/testing.md): every step but 14 as expected by EDGEweb's script (2026-12-20 to 28, steps 16, 18 and 19 on 2026-12-28); step 14 is the owner's (MP12)",
+      "what": "The 20-step editor test of Filter, Search, the buttons and Connect an Assistant, with the Fit fix (docs/testing.md): every step but 14 and 20 as expected by EDGEweb's script (2026-12-20 to 28); step 20 (the filled magnifier) for the script; step 14 is the owner's (MP12)",
       "refs": [
        "MP12"
       ]
@@ -11717,6 +11721,14 @@ window.EDGE_STATUS = {
      "waits": "owner"
     },
     {
+     "name": "X1: an assistant works on a real map (the MCP server, 0.2.1, on main)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "docs/testing.md. Written 2026-12-28 at 6c50930 for phase X1, which had no steps: an assistant session with EDGEmap's MCP server (EDGEweb's, through the EDGE plugin) on a scratch copy of the Hong Kong starter finds and describes the map, adds a marker, draws and sets a district icon as SVG, reads the icon sheet, bakes into a scratch project (the game folder only read), and the editor shows the changes. Its first use by an assistant on a real map",
+     "waits": "script"
+    },
+    {
      "name": "Add to Project leaves a folder it did not make alone (0.2.1, on main)",
      "steps": 4,
      "status": "passed",
@@ -11734,11 +11746,11 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Filter, Search, the buttons and Connect an Assistant (0.2.1, on main)",
-     "steps": 19,
+     "steps": 20,
      "status": "partly run",
      "ranBy": "script",
      "ref": "MP12",
-     "note": "docs/testing.md. Steps 1 to 13, 15 and 17 as expected by EDGEweb's script; step 16 and its three cases passed on the rerun at 1fb25e2 on the night of 2026-12-24 (every case twice). Since 0602941 (the owner's answers of 2026-12-25): a fold made while filtered stays after the Clear (step 16 reworded, to run again) and the funnel is filled while a filter is on (new step 18). The owner's rule for every tool, also 2026-12-25 (a row folded while filtering stays folded through changed words and the Clear, until a new filter finds something inside it), is what 0602941 does: step 19 checks it. Steps 16 (twice), 18 (all five views) and 19 (twice) as expected by EDGEweb's script on 2026-12-28 (the VSIX from 4214df6 in EDGEkit 1.143.4). Left: only step 14 (VS Code 1.101+ with AI features on), in MP12. Steps 1 to 13 as expected by EDGEweb's script on the night of 2026-12-20 (5 to 11 rerun at a68c2da: 19 of 19, with the extra tries). Night of 2026-12-24, on the VSIX from bb63726: steps 7, 8, 15 and 17 as expected; step 16 FAILED in three cases (a row that stayed on screen kept VS Code's own open state: folded under a filter, or wrong after the clear). Fixed at 1fb25e2: narrowed rows carry ids of their own (EDGEdeck's 4708afb); step 16 and the three cases passed on the rerun. One Clear button since 2026-12-23 (8243b81, the owner's yes for every tool): Clear the Search wears clear-all and shares Clear the Filter's slot, shown only when no filter is on; steps 7 and 8 reworded and to run again, with the new step 17 (both Clears in the palette), all in MP12. Steps 15 and 16 added 2026-12-21 at f1a52c0: EDGEfx's finding (efccda6) held here too, a row a filter hid came back in its default open state; each view now keeps what was opened and folded by hand. Step 14 left: it needs VS Code 1.101+ with AI features on, not EDGEkit. The look EDGEweb put to the owner (both states plain in the Markers view?) is on its results page. Editor only, no game, no Look step, on the Hong Kong starter's map. Built 2026-12-20 at the owner's ask through EDGEweb (ebde8fa, 487cffd): Filter (funnel) on Maps, Project, Markers, Districts and Gangs, Search (magnifier) on Markers only, both states in the header with their own Clear and an empty view naming which emptied it; EDGEfx's buttons.css (f48c8db) on the editor's toolbar and Properties; Connect an Assistant (MCP)... in the Maps view's ... menu (EDGEfx's list, the owner's pattern). Step 1 also checks the Fit fix of 2026-12-14. Script run on the night of 2026-12-20 at ff7ff68: steps 1 to 4, 12 and 13 as expected, 14 not run (no chat in that EDGEkit; step 14 needs VS Code 1.101+ with AI features on, so it waits other, not on a script in EDGEkit; its line corrected at b6b6067 as EDGEfx 1cd8735), 5 to 11 failed: the Filter and Search boxes never opened (box.show() missing). Fixed at a68c2da, with the whole state also on a line above the rows; steps 5 to 11 to run again by script. Unit tests 63 passing",
+     "note": "docs/testing.md. New step 20 at 6c50930 (the owner's word of 2026-12-28): the magnifier filled while a search is on, from EDGEweb's icon font, for EDGEweb's script. Steps 1 to 13, 15 and 17 as expected by EDGEweb's script; step 16 and its three cases passed on the rerun at 1fb25e2 on the night of 2026-12-24 (every case twice). Since 0602941 (the owner's answers of 2026-12-25): a fold made while filtered stays after the Clear (step 16 reworded, to run again) and the funnel is filled while a filter is on (new step 18). The owner's rule for every tool, also 2026-12-25 (a row folded while filtering stays folded through changed words and the Clear, until a new filter finds something inside it), is what 0602941 does: step 19 checks it. Steps 16 (twice), 18 (all five views) and 19 (twice) as expected by EDGEweb's script on 2026-12-28 (the VSIX from 4214df6 in EDGEkit 1.143.4). Left: only step 14 (VS Code 1.101+ with AI features on), in MP12. Steps 1 to 13 as expected by EDGEweb's script on the night of 2026-12-20 (5 to 11 rerun at a68c2da: 19 of 19, with the extra tries). Night of 2026-12-24, on the VSIX from bb63726: steps 7, 8, 15 and 17 as expected; step 16 FAILED in three cases (a row that stayed on screen kept VS Code's own open state: folded under a filter, or wrong after the clear). Fixed at 1fb25e2: narrowed rows carry ids of their own (EDGEdeck's 4708afb); step 16 and the three cases passed on the rerun. One Clear button since 2026-12-23 (8243b81, the owner's yes for every tool): Clear the Search wears clear-all and shares Clear the Filter's slot, shown only when no filter is on; steps 7 and 8 reworded and to run again, with the new step 17 (both Clears in the palette), all in MP12. Steps 15 and 16 added 2026-12-21 at f1a52c0: EDGEfx's finding (efccda6) held here too, a row a filter hid came back in its default open state; each view now keeps what was opened and folded by hand. Step 14 left: it needs VS Code 1.101+ with AI features on, not EDGEkit. The look EDGEweb put to the owner (both states plain in the Markers view?) is on its results page. Editor only, no game, no Look step, on the Hong Kong starter's map. Built 2026-12-20 at the owner's ask through EDGEweb (ebde8fa, 487cffd): Filter (funnel) on Maps, Project, Markers, Districts and Gangs, Search (magnifier) on Markers only, both states in the header with their own Clear and an empty view naming which emptied it; EDGEfx's buttons.css (f48c8db) on the editor's toolbar and Properties; Connect an Assistant (MCP)... in the Maps view's ... menu (EDGEfx's list, the owner's pattern). Step 1 also checks the Fit fix of 2026-12-14. Script run on the night of 2026-12-20 at ff7ff68: steps 1 to 4, 12 and 13 as expected, 14 not run (no chat in that EDGEkit; step 14 needs VS Code 1.101+ with AI features on, so it waits other, not on a script in EDGEkit; its line corrected at b6b6067 as EDGEfx 1cd8735), 5 to 11 failed: the Filter and Search boxes never opened (box.show() missing). Fixed at a68c2da, with the whole state also on a line above the rows; steps 5 to 11 to run again by script. Unit tests 63 passing",
      "waits": "owner"
     },
     {
