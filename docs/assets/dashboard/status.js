@@ -9063,12 +9063,6 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
-      "what": "F3a's step 5 in the game: a prop from Blender is solid",
-      "refs": [
-       "EF5"
-      ]
-     },
-     {
       "what": "F3d Assistants in Blender: part B, 6 steps with a real Blender MCP server",
       "refs": [
        "EF7"
@@ -9085,12 +9079,6 @@ window.EDGE_STATUS = {
      {
       "what": "FMa into the project: step 5, Add to Library carries the look, by script on eb931a1",
       "done": "2026-12-08"
-     },
-     {
-      "what": "FMa into the project: part C, the weathered vending machine is solid in the game",
-      "refs": [
-       "EF8"
-      ]
      },
      {
       "what": "FMb Decals on a part: part B, 5 VS Code steps, by script on eb931a1 (step 2's Look is in the looks gate)",
@@ -9185,7 +9173,8 @@ window.EDGE_STATUS = {
      "FVa2 Change a look",
      "FVa3 A car look into a project",
      "SB1 View in the Shadow Box with the game closed",
-     "SB2 Your own props in the Shadow Box, in the game"
+     "SB2 Your own props in the Shadow Box, in the game",
+     "F3a to F3c Blender files, Fix Mesh and Edit in Blender, in the game"
     ],
     "gatesBy": "EDGEfab session, 2026-12-28 (the open tests since 0.2.1 as gates, the car gates closed, byRun set). EDGEfab session, 2026-12-13 (the looks gate met: EF9 all answered by 2026-12-12), EDGEfab session, 2026-12-08 (0.2.2 is what is on main since 0.2.1: F3 and FM so far, FMa, FMb, the Project view; the release gate takes every test since 0.2.1, so F3 can't go alone. EF1 and EF2 gate nothing: 0.2.0 and 0.2.1 went out without them)"
    },
@@ -9431,11 +9420,11 @@ window.EDGE_STATUS = {
     {
      "name": "FMa a weathered look in the game (the clean and the weathered vending machine side by side)",
      "steps": 2,
-     "status": "partly run",
-     "ranBy": "owner",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "EDGEweb by script, in the game",
+     "waits": "nothing",
      "ref": "EF8",
-     "note": "2026-12-29, EDGEweb's run in the game (a preview placed on the street): the looks as expected, the clean one unchanged. Left: both solid (a preview has no collision; ab3ab03 can give it one for the test). Mended the same night: a part keeps its own color under the wear. Part C of testing.md \"FMa: a weathered look into the project\", after part B. Holds up FMa and the next release"
+     "note": "2026-12-29, EDGEweb's run in the game on ab3ab03, with the preview's collision on: both solid; every step has passed. 2026-12-29, EDGEweb's run in the game (a preview placed on the street): the looks as expected, the clean one unchanged. Left: both solid (a preview has no collision; ab3ab03 can give it one for the test). Mended the same night: a part keeps its own color under the wear. Part C of testing.md \"FMa: a weathered look into the project\", after part B. Holds up FMa and the next release"
     },
     {
      "name": "Game Assets, the Project view's meshes and a game prop's click (the game's meshes onto the Desk from EDGEfab, the project's own meshes listed, REDcode's editor on a click)",
@@ -9482,11 +9471,11 @@ window.EDGE_STATUS = {
     {
      "name": "F3a Blender files onto the Desk (.blend, FBX, OBJ through Blender in the background)",
      "steps": 5,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "EF5",
-     "note": "2026-12-29, EDGEweb's run in the game (a preview placed on the street): step 5's textures and front as expected. Left: solid. 2026-12-28, EDGEweb's script on ea2165b: step 5's editor half as expected; only the game is left, the owner's. Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
+     "note": "2026-12-29, EDGEweb's run in the game on ab3ab03, with the preview's collision on: the crate is solid and stays where it was put; every step has passed. 2026-12-29, EDGEweb's run in the game (a preview placed on the street): step 5's textures and front as expected. Left: solid. 2026-12-28, EDGEweb's script on ea2165b: step 5's editor half as expected; only the game is left, the owner's. Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
      "name": "Keys in REDcode's Keys (EDGEfab #10): moved, asked, read over MCP, changed, cleared, Don't Allow",
@@ -9627,7 +9616,9 @@ window.EDGE_STATUS = {
     {
      "ref": "EF5",
      "what": "In the game, one thing left of F3a to F3c (testing.md, \"F3a: Blender files onto the Desk\", step 5): walk into a prop made from a Blender file, packed into the game, and say whether V stops at it. The rest passed in EDGEweb's run of 2026-12-29, which may settle this one too",
-     "since": "2026-11-26"
+     "since": "2026-11-26",
+     "done": "2026-12-29",
+     "outcome": "Passed by EDGEweb's run in the game, 2026-12-29, solid too"
     },
     {
      "ref": "EF6",
@@ -9645,7 +9636,9 @@ window.EDGE_STATUS = {
     {
      "ref": "EF8",
      "what": "In the game, one thing left of FMa (testing.md, \"FMa: a weathered look into the project\", part C): walk into the vending machine, clean and weathered, packed into the game, and say whether V stops at both. The looks passed in EDGEweb's run of 2026-12-29, which may settle this one too",
-     "since": "2026-12-07"
+     "since": "2026-12-07",
+     "done": "2026-12-29",
+     "outcome": "Passed by EDGEweb's run in the game, 2026-12-29, both solid; FMc's recipes with it"
     },
     {
      "ref": "EF9",
@@ -9718,7 +9711,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
     "tests": 5,
     "steps": 13,
