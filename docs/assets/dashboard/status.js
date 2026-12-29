@@ -12361,7 +12361,8 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.1",
     "needs": [
-     "The owner's run of FX30: Parts on a copy's page (7 steps) and Play Live's ring (4 steps)"
+     "FX30: Parts on a copy's page and Play Live's ring, in the game (EDGEweb's run or the owner's)",
+     "FX32: Connect an Assistant's steps that write the owner's real settings"
     ],
     "state": "gated",
     "gates": [
@@ -12378,11 +12379,21 @@ window.EDGE_STATUS = {
       ]
      },
      {
+      "what": "Connect an Assistant: a Connect row for each assistant found, connecting through their own commands and settings files",
+      "refs": [
+       "FX32"
+      ]
+     },
+     {
       "what": "The owner's go",
       "go": true
      }
     ],
-    "gatesBy": "EDGEfx session (Claude), 2026-12-20"
+    "gatesBy": "EDGEfx session (Claude), 2026-12-28",
+    "byRun": [
+     "Search and Filter in the side bar views (filled funnel, the state line, folds by the owner's rule): passed by EDGEweb's run on 2026-12-28 (7dcf6df)",
+     "The wiki's book in the side bar's header, put in by packaging: passed by EDGEweb's run on 2026-12-24 (EDGEkit 1.143.4)"
+    ]
    },
    "handTests": [
     {
@@ -12871,7 +12882,7 @@ window.EDGE_STATUS = {
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
     "tests": 6,
-    "steps": 31,
+    "steps": 30,
     "refs": [
      "FX30",
      "FX31",
