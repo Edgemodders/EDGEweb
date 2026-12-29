@@ -8702,7 +8702,7 @@ window.EDGE_STATUS = {
   {
    "name": "REDsave",
    "code": "RS",
-   "ownerSeq": 10,
+   "ownerSeq": 11,
    "group": "Specialist toolkits",
    "role": "Save game manager: finds saves, keeps loadouts of saves outside the game, swaps them in and titles them",
    "stage": "released",
@@ -8785,9 +8785,7 @@ window.EDGE_STATUS = {
      },
      {
       "what": "RS11, the filled magnifier: passed by EDGEweb's run, two rounds",
-      "refs": [
-       "RS11"
-      ],
+      "refs": [],
       "done": "2026-12-28"
      },
      {
