@@ -10572,7 +10572,10 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "EDGEmobile session, 2026-12-18 (the platform first, Chooms! later on GitHub only: the owner's choice, 2026-12-18; Chooms!'s C3 test (MB6), C4 (MB2), C5 and the non-Corpo check (MB4) no longer gate it)"
+    "gatesBy": "EDGEmobile session, 2026-12-18 (the platform first, Chooms! later on GitHub only: the owner's choice, 2026-12-18; Chooms!'s C3 test (MB6), C4 (MB2), C5 and the non-Corpo check (MB4) no longer gate it)",
+    "byRun": [
+     "The phone in V's hand (MB8), steps 1 to 7 and 9, EDGEweb's run of 2026-12-28 on the 0.2.0 test build"
+    ]
    },
    "handTests": [
     {
