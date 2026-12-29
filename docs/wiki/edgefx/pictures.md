@@ -198,18 +198,20 @@ So the game's fire sheets look strange in the gallery: they are data, not colour
 
 These are the steps the owner ran, with what was seen. Each one passed. For **Save and Play** and **Play This** you need the game running with REDnode and EDGEfx's small app ([Install and set up](install.html), [Play in the game](play.html)). More ideas are on [Things to try](examples.html).
 
-### 1. Puffs of smoke in a fire (free)
+### 1. Puffs in a fire (free)
 
 1. In **Effects**, find `lib fire medium`. Right-click `lib_fire_medium`, **Clone to the Desk**, and call it `Picture Fire`.
-2. On its page, on the third emitter, **fire_area_sucked**, press **Picture...**. The gallery opens beside the page, with the sheet it has now playing on top.
-3. Click `fx_smoke_puff_8x8`, then **Save and Play**. There are puffs among the flames that were not there before.
+2. On its page, on the fourth emitter, **fire_main**, press **Picture...**. The gallery opens beside the page, with the sheet it has now playing on top.
+3. Click `fx_smoke_puff_8x8`, then **Save and Play**. There are puffs among the flames that were not there before, in the fire's amber: a fire colours whatever it draws by its heat, so they are not grey.
 4. Press **Play This** on that emitter. You see the puffs alone.
 
-{% include shot.html caption="Puffs of smoke among the flames of Picture Fire, in the game" shows="In the game: Picture Fire burning in front of V, with grey puffs of smoke among the flames after fx_smoke_puff_8x8 was given to fire_area_sucked" %}
+Use **fire_main** for this, not the third emitter, **fire_area_sucked**: that one draws its picture as streaks along their path, so its puffs are only a faint haze.
+
+{% include shot.html caption="Puffs among the flames of Picture Fire, in the game" shows="In the game: Picture Fire burning in front of V, with amber puffs among the flames after fx_smoke_puff_8x8 was given to fire_main" %}
 
 ### 2. Your own picture in the flames (free)
 
-1. On the sixth emitter of `Picture Fire`, **fire_lick**, press **Picture...**, then **Use an Image of Your Own...**. Pick any picture with a clear shape on black or on nothing.
+1. On the sixth emitter of `Picture Fire`, **fire_lick**, press **Picture...**, then **Use an Image of Your Own...**. Pick a bold, filled shape on black or on nothing, such as a heart. A lick is only 25 to 50 cm across, so thin lines get lost: a filled heart shows at once from 2 m, a thin lightning bolt cannot be made out.
 2. Set **Plays** to **one picture, at random**, and press **Save**.
 3. Press **Play This** on **fire_lick**. You can make out your picture, in the fire's colours.
 4. With a REDcode project open, press **Add to Project** on `Picture Fire`, then open the mod's `fx` folder: `picture_fire.effect` and `picture_fire_picture.xbm` are both there.

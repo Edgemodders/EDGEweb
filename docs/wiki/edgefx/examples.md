@@ -315,18 +315,18 @@ The Blackwall's red, turned blue. First one effect, then a whole group into a fo
 
 ## 7. Your own picture in a fire
 
-Puffs of smoke among the game's flames, from a sheet of the game's. Then a picture of your own, burning.
+Puffs among the game's flames, from a sheet of the game's. Then a picture of your own, burning.
 
 | | |
 |---|---|
 | **Time** | Ten minutes |
 | **You learn** | Picture..., the game's sheets, Use an Image of Your Own..., Plays |
-| **Needs** | The game running. Any picture with a clear shape on black or on nothing (a PNG with a clear background is ideal) |
+| **Needs** | The game running. A picture with a bold, filled shape on black or on nothing, such as a heart (a PNG with a clear background is ideal). Thin lines get lost |
 
 **A sheet of the game's**
 
 1. Clone `lib_fire_medium` to the Desk as `Picture Fire`.
-2. On the third emitter, **fire_area_sucked**, press **Picture...**.
+2. On the fourth emitter, **fire_main**, press **Picture...**.
 
 **You should see** a page beside the effect's: the sheet it has now playing on top, and below it a gallery of the game's sheets this emitter's material can read, filling in.
 
@@ -334,7 +334,7 @@ Puffs of smoke among the game's flames, from a sheet of the game's. Then a pictu
 
 3. Click `fx_smoke_puff_8x8` in the gallery. Type `smoke` in **Find** to find it sooner. Then press **Save and Play**.
 
-**You should see** puffs among the flames that were not there before.
+**You should see** puffs among the flames that were not there before, in the fire's amber (a fire colours whatever it draws by its heat).
 
 4. Press **Play This** on that emitter.
 
@@ -344,7 +344,7 @@ Puffs of smoke among the game's flames, from a sheet of the game's. Then a pictu
 
 5. On the sixth emitter, **fire_lick**, press **Picture...**, then **Use an Image of Your Own...**, and pick your picture.
 6. Set **Plays** to **one picture, at random**. Press **Save**.
-7. Press **Play This** on **fire_lick**.
+7. Press **Play This** on **fire_lick**, stand about 2 m away, and wait a few seconds: a lick starts 2 to 5 s in.
 
 **You should see** your picture's shape, in the fire's colours.
 
