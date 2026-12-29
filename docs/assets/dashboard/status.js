@@ -303,26 +303,6 @@ window.EDGE_STATUS = {
    "updated": "2026-12-26"
   },
   {
-   "repo": "EDGEbuilder",
-   "number": 19,
-   "title": "Library shared rules: the character kind is EDGEnpc's (was EDGEfab's, draft 8)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-25",
-   "updated": "2026-12-25"
-  },
-  {
-   "repo": "EDGEbuilder",
-   "number": 20,
-   "title": "Library rules: a 'quest' kind (EDGEquest's quests)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-26",
-   "updated": "2026-12-26"
-  },
-  {
    "repo": "EDGEchat",
    "number": 9,
    "title": "Linux: POSIX launchers for the MCP servers and a Node.js check (for EDGEkit's Linux test, EDGEkit#11)",
@@ -390,7 +370,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-10-31",
-   "updated": "2026-12-09"
+   "updated": "2026-12-29"
   },
   {
    "repo": "EDGEfab",
@@ -477,26 +457,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-15",
    "updated": "2026-12-18"
-  },
-  {
-   "repo": "EDGEmat",
-   "number": 35,
-   "title": "Setup editor: an edit made while a save is being written is lost",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-28",
-   "updated": "2026-12-28"
-  },
-  {
-   "repo": "EDGEmat",
-   "number": 36,
-   "title": "Match a picture: an even wall gets a blotchy surface (detail stronger than the picture's, and its size on the part)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-28",
-   "updated": "2026-12-28"
   },
   {
    "repo": "EDGEquest",
@@ -672,7 +632,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-12",
-   "updated": "2026-12-15"
+   "updated": "2026-12-29"
   },
   {
    "repo": "REDcode",
@@ -802,7 +762,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-25",
-   "updated": "2026-12-25"
+   "updated": "2026-12-29"
   },
   {
    "repo": "REDcode",
@@ -822,7 +782,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-27",
-   "updated": "2026-12-27"
+   "updated": "2026-12-29"
   },
   {
    "repo": "REDnode",
@@ -2624,8 +2584,8 @@ window.EDGE_STATUS = {
    "version": "0.10.20",
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 95,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 99,
    "sessions": [
     "REDcode"
    ],
@@ -5242,7 +5202,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 113,
+   "commitsSinceTag": 115,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -6077,8 +6037,8 @@ window.EDGE_STATUS = {
    "version": "0.5.0",
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 35,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 38,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -6476,8 +6436,8 @@ window.EDGE_STATUS = {
    "version": "0.5.0",
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-27",
-   "commitsSinceTag": 64,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 66,
    "sessions": [
     "EDGEmat"
    ],
@@ -7769,8 +7729,8 @@ window.EDGE_STATUS = {
    "version": "0.1.7",
    "lastTag": "v0.1.5",
    "lastTagDate": "2026-12-17",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 36,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 37,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -8709,8 +8669,8 @@ window.EDGE_STATUS = {
    "version": "0.3.2",
    "lastTag": "v0.3.0",
    "lastTagDate": "2026-12-21",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 13,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 15,
    "sessions": [],
    "plan": {
     "name": "Phases S0 to S5",
@@ -8979,7 +8939,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 207,
+   "commitsSinceTag": 208,
    "sessions": [
     "EDGEfab"
    ],
@@ -9777,7 +9737,7 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-28",
+   "lastCommit": "2026-12-29",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEnpc"
@@ -9979,7 +9939,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.81",
+   "version": "0.0.82",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-29",
@@ -10979,7 +10939,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-28",
+   "lastCommit": "2026-12-29",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -11730,8 +11690,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-13",
-   "lastCommit": "2026-12-28",
-   "commitsSinceTag": 31,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 34,
    "sessions": [],
    "checkedBy": "EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
@@ -12407,7 +12367,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 52,
+   "commitsSinceTag": 54,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -13263,7 +13223,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 2294,
+   "commitsSinceTag": 2329,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
@@ -13312,7 +13272,7 @@ window.EDGE_STATUS = {
    "version": "0.28.1",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-28",
+   "lastCommit": "2026-12-29",
    "commitsSinceTag": 0,
    "sessions": [],
    "checkedBy": "EDGEfactory session (Claude), 2026-12-28 (FT26 and FT30 passed by EDGEweb's run). EDGEfactory session (Claude), 2026-12-28 (Image to 3D, 0.28.0, FT31). EDGEfactory session (Claude), 2026-12-28 (FT24: steps 1 to 5 passed, 8 by script). EDGEfactory session (Claude), 2026-12-27 (FT20, FT22, FT23, FT27 and FT28 passed). EDGEfactory session (Claude), 2026-12-27 (Yes or No, 0.27.0, FT30). EDGEfactory session (Claude), 2026-12-27 (FT25 passed). EDGEfactory session (Claude), 2026-12-27 (0.26.1; FT29 decided; the Game block's trial passed, REDbridge#35). EDGEfactory session (Claude), 2026-12-27 (Game, a block with the running game's picture, on the build list; FT29). EDGEfactory session (Claude), 2026-12-27 (Run On, 0.26.0, FT28; FT25's steps 1 to 6 passed). EDGEfactory session (Claude), 2026-12-27 (FT17, FT18, FT19 and FT21 passed; FT20's step 4 failed and put right in 0.25.1; auto-save, 0.25.0, FT27). EDGEfactory session (Claude), 2026-12-27 (Judge, 0.24.0, FT26). EDGEfactory session (Claude), 2026-12-27 (B15 to B17 planned, the owner's ideas). EDGEfactory session (Claude), 2026-12-27 (Connect an Assistant with five more, 0.23.0, FT23). EDGEfactory session (Claude), 2026-12-26 (Variations of an effect, 0.22.0, FT25). EDGEfactory session (Claude), 2026-12-26 (Connect an Assistant, 0.20.0, FT23; EDGEfx's blocks, 0.21.0, FT24). EDGEfactory session (Claude), 2026-12-26 (Run from Here, 0.19.0, FT22). EDGEfactory session (Claude), 2026-12-26 (FT15 and FT16 passed). EDGEfactory session (Claude), 2026-12-26 (Effect pictures, 0.18.0, FT21). EDGEfactory session (Claude), 2026-12-26 (A new pipeline in a group, 0.17.0, FT20). EDGEfactory session (Claude), 2026-12-26 (Open in the theme's yellow, a lost drag fixed, 0.16.3). EDGEfactory session (Claude), 2026-12-26 (Open at the top of a pipeline's page, 0.16.2). EDGEfactory session (Claude), 2026-12-26 (Quick access: a click shows the page, 0.16.1). EDGEfactory session (Claude), 2026-12-26 (Quick access and icons built, 0.16.0, FT19). EDGEfactory session (Claude), 2026-12-26 (Filter built, 0.15.0, FT18). EDGEfactory session (Claude), 2026-12-25 (FT14 passed). EDGEfactory session (Claude), 2026-12-25 (FT14's answer: the tab's yellow line, 0.14.1). EDGEfactory session (Claude), 2026-12-25 (F3a built, 0.14.0, FT17; the plans for F3 and EDGEfx's blocks agreed). EDGEfactory session (Claude), 2026-12-25 (embedded pipelines built, 0.13.0, FT16). EDGEfactory session (Claude), 2026-12-24 (Text to image through Google Gemini built, 0.12.0, FT15). EDGEfactory session (Claude), 2026-12-24 (FT9, FT12 and FT13 passed; 0.11.1 shows that a pipeline is opening, FT14). EDGEfactory session (Claude), 2026-12-24 (0.11.0: a pipeline opened from its block shows that block's results, found by the owner). EDGEfactory session (Claude), 2026-12-24 (0.10.2: the flicker on switching tabs, found by the owner, is gone). EDGEfactory session (Claude), 2026-12-24 (0.10.1: Make Pipeline can replace the blocks with the new one, the owner's yes). EDGEfactory session (Claude), 2026-12-24 (0.10.0: cut, copy and paste of blocks, Make Pipeline and the Desk, the owner's requests; four more steps in FT13). EDGEfactory session (Claude), 2026-12-24 (pipeline blocks run, 0.9.0, hand test FT13; FT10 and FT11 passed). EDGEfactory session (Claude), 2026-12-24 (FT9 run by the owner: 9 of 10 steps passed; the working lines stood still, put right in 0.8.1; a click in a file block chooses its file). EDGEfactory session (Claude), 2026-12-24 (pipelines as blocks, part one, 0.8.0: the block, its drawer and pipeline groups, the owner's request, its plan agreed in chat; its hand test is on the Current Tests page, FT12; running them is next). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups done: FT8 passed, all 9 steps). EDGEfactory session (Claude), 2026-12-24 (0.7.0: a block's page beside the canvas's drawer, the owner's request; FT10 has two more steps). EDGEfactory session (Claude), 2026-12-24 (0.6.1: the Blocks view's book last, the owner's word). EDGEfactory session (Claude), 2026-12-24 (F2 Running done: the owner's hand test FT7 passed, all 11 steps). EDGEfactory session (Claude), 2026-12-24 (a Properties view, a book on each view and tab, a pipeline that fits when opened again, 0.6.0, the owner's requests; its hand test is on the Current Tests page, FT11). EDGEfactory session (Claude), 2026-12-24 (0.5.1: the activity bar icon is a factory, the owner's choice). EDGEfactory session (Claude), 2026-12-24 (the canvas's blocks in a drawer, 0.5.0, the owner's idea to try; its hand test is on the Current Tests page, FT10). EDGEfactory session (Claude), 2026-12-24 (errors on their blocks, Resume, progress and the order of references built, 0.4.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT9). EDGEfactory session (Claude), 2026-12-24 (Blocks and groups built, 0.3.0, the owner's request during F2's test; its hand test is on the Current Tests page, FT8). EDGEfactory session (Claude), 2026-12-23 (F2 Running built, 0.2.0; its hand test is on the Current Tests page, FT7). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas done: the owner's hand test FT6 passed; 0.1.2 answers their two observations; F2 Running next). EDGEfactory session (Claude), 2026-12-23 (F1 Canvas built, 0.1.0; its hand test is on the Current Tests page, FT6). REDnode session (Claude), 2026-12-23 (design draft 1 and its phases agreed by the owner; build plan for F1 and a start-here written; handed to a session of its own, which keeps this entry from now on). REDnode session (Claude), 2026-12-23 (design draft 1 from the owner's description: the canvas, blocks, runner, agents, the pipeline file, phases F1 to F6). REDnode session (Claude), 2026-12-23 (S0: the repo set up at the owner's word, the scaffold checked against EDGEfx, REDcode and EDGEmat, the brand rendered, the design's draft 0)",
