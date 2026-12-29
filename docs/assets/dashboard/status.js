@@ -9233,9 +9233,9 @@ window.EDGE_STATUS = {
      "steps": 7,
      "status": "partly run",
      "ranBy": "EDGEweb's run in the game, through REDnode",
-     "waits": "owner",
+     "waits": "script",
      "ref": "EF18",
-     "note": "The owner's ask, 2026-12-23 (plan.md, Simple motion): the easy half of F7a moved forward; also for EDGEspace's levels. Built the same day (7a54d43): offline check passed (motion-check.mjs). In the game 2026-12-28 (EDGEweb's run): every motion works; steps 1, 2, 5 and 7 passed by EDGEweb's run; 3, 4 and 6 stood too low (the game drops the place of an entity's first component), mended the same day with a still root first. Waits for the owner's deploy of edgefab-simple-motion-test-2, then EDGEweb runs 3, 4 and 6 again"
+     "note": "edgefab-simple-motion-test-2 deployed 2026-12-29 (the mended archive, checked in the game's folder); EDGEweb runs 3, 4 and 6 again at its next session in the game. The owner's ask, 2026-12-23 (plan.md, Simple motion): the easy half of F7a moved forward; also for EDGEspace's levels. Built the same day (7a54d43): offline check passed (motion-check.mjs). In the game 2026-12-28 (EDGEweb's run): every motion works; steps 1, 2, 5 and 7 passed by EDGEweb's run; 3, 4 and 6 stood too low (the game drops the place of an entity's first component), mended the same day with a still root first. Left: 3, 4 and 6 again"
     },
     {
      "name": "GM8 What's painted on a part (Match Materials tells rust, grime and drawings from the surface under them: wear put back as the game's layers, drawings as a decal; Painted On to correct it; a drawing swapped for one of the game's own decals; a clean object asked for at Generate, weathered after on top of its game material), in VS Code; steps 5, 8 and 12 in the Shadow Box",
@@ -9707,7 +9707,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF18",
-     "what": "Deploy the mended simple motion test mod, with the game closed (EDGEdeck's edgefab-simple-motion-test-2). Every motion works in the game (EDGEweb's run, 2026-12-28); the gems and the sign stood too low. EDGEweb then looks at them again (testing.md, \"MOa: Simple motion\", steps 3, 4 and 6)",
+     "what": "Nothing for you now but the game open: the mended simple motion test mod is deployed (2026-12-29), and EDGEweb looks at the gems and the sign again in its next session (testing.md, \"MOa: Simple motion\", steps 3, 4 and 6)",
      "since": "2026-12-23"
     },
     {
@@ -9721,14 +9721,13 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-29 (EF18's mod deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
-    "tests": 4,
-    "steps": 11,
+    "tests": 3,
+    "steps": 8,
     "refs": [
      "EF15",
      "EF17",
-     "EF18",
      "EF21"
     ],
     "counted": "2026-12-29"
