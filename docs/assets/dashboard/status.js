@@ -9063,7 +9063,7 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
-      "what": "F3a to F3c in the game: F3a's step 5, F3b's step 5, F3c's step 6",
+      "what": "F3a's step 5 in the game: a prop from Blender is solid",
       "refs": [
        "EF5"
       ]
@@ -9087,7 +9087,7 @@ window.EDGE_STATUS = {
       "done": "2026-12-08"
      },
      {
-      "what": "FMa into the project: part C, the weathered vending machine in the game",
+      "what": "FMa into the project: part C, the weathered vending machine is solid in the game",
       "refs": [
        "EF8"
       ]
@@ -9097,23 +9097,11 @@ window.EDGE_STATUS = {
       "done": "2026-12-08"
      },
      {
-      "what": "FMb Decals on a part: part C, the decals in the game",
-      "refs": [
-       "EF10"
-      ]
-     },
-     {
       "what": "EDGEmat's next release, with edgemat-core 0.6 on npm: Match Materials, Painted On and the Drawings tab need it (layerPart is on npm since 0.4.0, in use as 0.5.0); then EDGEfab's pin raised and the release tests run again"
      },
      {
       "what": "FMc Weathering recipes: part B, 5 VS Code steps by script (1, 3, 4, 5 on 43d8924; step 2 fixed, 1 to 3 again on 84c116a)",
       "done": "2026-12-09"
-     },
-     {
-      "what": "FMc Weathering recipes: its game step, with FMa's",
-      "refs": [
-       "EF8"
-      ]
      },
      {
       "what": "The Library's shared rules, draft 5, with the kind weathering (EDGEbuilder #13): the owner said yes 2026-12-09; written the same day in EDGEbuilder's docs/library.md (d790490) and the wiki's Library page (09198af), #13 closed",
@@ -9434,20 +9422,20 @@ window.EDGE_STATUS = {
     {
      "name": "FMb decals in the game (the weathered vending machine's decals beside the clean one)",
      "steps": 2,
-     "status": "not run",
-     "ranBy": "owner",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "EDGEweb by script, in the game",
+     "waits": "nothing",
      "ref": "EF10",
-     "note": "Part C of testing.md \"FMb: Decals on a part\", after part B. Unverified until then: the patches have no vertex colors or second UV set (the game's own decals do), and whether the 2 mm lift flickers. Holds up FMb and the next release"
+     "note": "2026-12-29, EDGEweb's run in the game (a preview placed on the street): as expected on c4d37ad, by day and at night, after a fix the same night (every other look showed a white plate in the decal's place). Part C of testing.md \"FMb: Decals on a part\", after part B. Unverified until then: the patches have no vertex colors or second UV set (the game's own decals do), and whether the 2 mm lift flickers. Holds up FMb and the next release"
     },
     {
      "name": "FMa a weathered look in the game (the clean and the weathered vending machine side by side)",
      "steps": 2,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "waits": "owner",
      "ref": "EF8",
-     "note": "Part C of testing.md \"FMa: a weathered look into the project\", after part B. Holds up FMa and the next release"
+     "note": "2026-12-29, EDGEweb's run in the game (a preview placed on the street): the looks as expected, the clean one unchanged. Left: both solid (a preview has no collision; ab3ab03 can give it one for the test). Mended the same night: a part keeps its own color under the wear. Part C of testing.md \"FMa: a weathered look into the project\", after part B. Holds up FMa and the next release"
     },
     {
      "name": "Game Assets, the Project view's meshes and a game prop's click (the game's meshes onto the Desk from EDGEfab, the project's own meshes listed, REDcode's editor on a click)",
@@ -9476,20 +9464,20 @@ window.EDGE_STATUS = {
     {
      "name": "F3c Edit in Blender (a Desk prop opened in Blender by hand, each save back on the Desk, Undo Blender Edits)",
      "steps": 6,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "EDGEweb script (steps 1 to 5), owner (step 6)",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "EF5",
-     "note": "2026-12-28, EDGEweb's script on ea2165b: step 6's editor half as expected (a part added in Blender, added again and packed); only the game is left, the owner's. Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Steps 3 and 4 again and F3d's save warning ran by script 2026-11-30 on 2336986, as expected; two small findings fixed 2026-12-01 (266349b, dist/edgefab-0.2.1-266349b.vsix): a box on the floor beside the prop is named by its side, not base_2, and the simplify note names the part with separators (new offline check names-check.mjs passed), both seen fixed in VS Code by script 2026-12-01 on 266349b. Step 6 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
+     "note": "2026-12-29, EDGEweb's run in the game (a preview placed on the street): step 6 as expected; every step has passed. 2026-12-28, EDGEweb's script on ea2165b: step 6's editor half as expected (a part added in Blender, added again and packed); only the game is left, the owner's. Part A offline by Claude passed 2026-11-29 (51 checks; 52 since 2026-11-30: Blender in the background as the modder on a crate, a Tripo prop's copy through Blender and back unchanged, Add to Project before and after an edit through REDbridge; Blender's window by timer; fab_edit through the MCP server). Part B steps 1 to 5 ran by script 2026-11-29 on 9bd95a9, as expected; two small findings fixed 2026-11-30 (e3f0128, dist/edgefab-0.2.1-e3f0128.vsix): the status bar counts the Desk's saves, and a save keeps the prop's own facing and scale notes. Steps 3 and 4 again and F3d's save warning ran by script 2026-11-30 on 2336986, as expected; two small findings fixed 2026-12-01 (266349b, dist/edgefab-0.2.1-266349b.vsix): a box on the floor beside the prop is named by its side, not base_2, and the simplify note names the part with separators (new offline check names-check.mjs passed), both seen fixed in VS Code by script 2026-12-01 on 266349b. Step 6 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
      "name": "F3b Fix Mesh (Fix Mesh and Undo Fix Mesh on a Desk prop, Blender in the background)",
      "steps": 5,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
-     "waits": "owner",
+     "waits": "nothing",
      "ref": "EF5",
-     "note": "2026-12-28, EDGEweb's script on ea2165b: step 5's editor half as expected; only the game is left, the owner's. Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail, seen as expected by script the same night on 9bd95a9; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
+     "note": "2026-12-29, EDGEweb's run in the game (a preview placed on the street): step 5 as expected, no worse than before the fix; every step has passed. 2026-12-28, EDGEweb's script on ea2165b: step 5's editor half as expected; only the game is left, the owner's. Part A offline by Claude passed 2026-11-29 (35 checks: a test model with every fault, a Tripo prop's copy, Add to Library through REDbridge; fab_fix through the MCP server). Part B steps 1 to 4 ran by script 2026-11-28 on 903b317, as expected. Its findings settled 2026-11-29: the message now counts the game model's triangles per level of detail, seen as expected by script the same night on 9bd95a9; LOD 2 and 4 heavier only because that prop predates the chart-keeping levels (measured). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
      "name": "F3a Blender files onto the Desk (.blend, FBX, OBJ through Blender in the background)",
@@ -9498,7 +9486,7 @@ window.EDGE_STATUS = {
      "ranBy": "EDGEweb script (steps 1 to 4), owner (step 5)",
      "waits": "owner",
      "ref": "EF5",
-     "note": "2026-12-28, EDGEweb's script on ea2165b: step 5's editor half as expected; only the game is left, the owner's. Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
+     "note": "2026-12-29, EDGEweb's run in the game (a preview placed on the street): step 5's textures and front as expected. Left: solid. 2026-12-28, EDGEweb's script on ea2165b: step 5's editor half as expected; only the game is left, the owner's. Part A offline by Claude passed again 2026-11-28 (47 checks with Add to Project, and the facing check 3 of 3). Part B steps 1 to 4 ran by script 2026-11-27 on e38806c, as expected except the parts came unnamed (crate_00...); fixed 2026-11-28 (d2bf8ad). The same day, at the owner's word, Blender models and GLBs are turned to face forward (8bfc76b). Step 2 seen again 2026-11-28 on 903b317, as expected (5 named parts, front at glTF -Z). Step 5 (in the game) not run: the owner's (EF5); it holds up F3 and the next release"
     },
     {
      "name": "Keys in REDcode's Keys (EDGEfab #10): moved, asked, read over MCP, changed, cleared, Don't Allow",
@@ -9638,7 +9626,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF5",
-     "what": "In the game: F3a's step 5 (testing.md, \"F3a: Blender files onto the Desk\": the crate added, its front the way the entity faces) and F3b's step 5 (\"F3b: Fix Mesh\": a fixed Tripo prop added, no worse than before); F3c's step 6 (\"F3c: Edit in Blender\": a cube added in Blender, then the prop in the game with every part's own material)",
+     "what": "In the game, one thing left of F3a to F3c (testing.md, \"F3a: Blender files onto the Desk\", step 5): walk into a prop made from a Blender file, packed into the game, and say whether V stops at it. The rest passed in EDGEweb's run of 2026-12-29, which may settle this one too",
      "since": "2026-11-26"
     },
     {
@@ -9656,7 +9644,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF8",
-     "what": "FMa in the game (testing.md, \"FMa: a weathered look into the project\", part C, 2 steps, after part B by script): Pack and Play the scratch project, place the vending machine's clean and weathered entities side by side, and say whether the weathered one looks rusted where a real one would and the clean one unchanged. Needs EDGEmat's main build (layerPart) installed. Since 2026-12-09 the same trip covers FMc's part C, once its VS Code steps pass: the looks harbour and garage from its script's prop placed too (does Harbour rust read as rusted paint, Garage dust as dusty worn steel?)",
+     "what": "In the game, one thing left of FMa (testing.md, \"FMa: a weathered look into the project\", part C): walk into the vending machine, clean and weathered, packed into the game, and say whether V stops at both. The looks passed in EDGEweb's run of 2026-12-29, which may settle this one too",
      "since": "2026-12-07"
     },
     {
@@ -9669,7 +9657,9 @@ window.EDGE_STATUS = {
     {
      "ref": "EF10",
      "what": "FMb decals in the game (testing.md, \"FMb: Decals on a part\", part C, 2 steps): Pack and Play a project with the vending machine's look weathered (the Dope decal on its left side), place it beside the clean one, and say whether the decals sit on the surface without flicker, up close and at an angle, and the clean one has none. Can be the same trip as EF8",
-     "since": "2026-12-09"
+     "since": "2026-12-09",
+     "done": "2026-12-29",
+     "outcome": "Passed by EDGEweb's run in the game, 2026-12-29, after a fix the same night (c4d37ad)"
     },
     {
      "ref": "EF12",
@@ -9728,7 +9718,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
     "tests": 5,
     "steps": 13,
