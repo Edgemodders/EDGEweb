@@ -1381,9 +1381,9 @@ window.EDGE_STATUS = {
       "done": "2026-12-28"
      },
      {
-      "what": "The test session's switch for tools, and 408 for no answer: deployed 2026-12-28, not run",
+      "what": "The test session's switch for tools (now the tools box) and 408 for no answer: all passed on EDGEweb's runs but the late Allow, which is RN56's last step",
       "refs": [
-       "RN55"
+       "RN56"
       ],
       "done": null
      },
@@ -2146,8 +2146,8 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "waits": "owner",
-     "ref": "RN55",
-     "note": "EDGEweb's run 2026-12-29 (0.105.3, EDGEdirector 0.0.82): steps 4, 5 and step 6 up to the Allow as expected. Left for the owner: steps 1 to 3 and step 6's Allow; with 0.106.0 they fold into RN56. Built 2026-12-28 in REDnode 0.105.3 (cb3f785) from EDGEweb's EDGEdirector sitting, the owner's choice: the Test session window's switch (off by default) lets the editor channel's service calls through for the session; a request stays 15 minutes, an unanswered call is 408 with answered: false. Deployed 2026-12-28 through EDGEdeck (rednode-18), on the Current Tests page. Mock check scratchpad t1053/run.sh (15, dev and packaged host). docs/game-tests.md, 'A test session that lets tools call mods: test'."
+     "ref": "RN56",
+     "note": "Folded into RN56 on 2026-12-29 (its late Allow is RN56's last step; its other steps passed on EDGEweb's runs). EDGEweb's run 2026-12-29 (0.105.3, EDGEdirector 0.0.82): steps 4, 5 and step 6 up to the Allow as expected. Left for the owner: steps 1 to 3 and step 6's Allow; with 0.106.0 they fold into RN56. Built 2026-12-28 in REDnode 0.105.3 (cb3f785) from EDGEweb's EDGEdirector sitting, the owner's choice: the Test session window's switch (off by default) lets the editor channel's service calls through for the session; a request stays 15 minutes, an unanswered call is 408 with answered: false. Deployed 2026-12-28 through EDGEdeck (rednode-18), on the Current Tests page. Mock check scratchpad t1053/run.sh (15, dev and packaged host). docs/game-tests.md, 'A test session that lets tools call mods: test'."
     },
     {
      "name": "A test session's boxes: an assistant uses REDnode's own windows by the boxes the player ticks",
