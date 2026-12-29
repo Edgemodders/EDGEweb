@@ -10388,11 +10388,11 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmobile",
    "code": "MB",
-   "ownerSeq": 8,
+   "ownerSeq": 9,
    "group": "In development",
    "role": "A phone OS for the game as REDnode apps, in game and on the player's real phone; includes the Chooms! social app",
    "stage": "in development",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-26",
@@ -10529,16 +10529,16 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB8) In the game, a woman V; about 10 minutes; 1 look step; step 4 finds the screen's place on the phone with sliders if it comes out turned or flipped. Needs EDGEmobile-0.2.0-draft.zip (rebuilt 2026-12-26 with EDGEphone.archive) deployed through EDGEdeck and the game restarted. Built 2026-12-26 (f88631b, 3e0c5e8 to dda1698); 17 new checks in the boot mode passed (243 offline). View only until REDnode #78, taken out from EDGEmobile's window until #77. docs/design.md, \"The phone in V's hand: test\". REDnode #67 closes once it passes"
+     "note": "(MB8) In the game, a woman V; about 10 minutes; 1 look step; step 4 finds the screen's place on the phone with sliders if it comes out turned or flipped. Deployed 2026-12-28 through EDGEdeck (the owner's go): the test zips rebuilt that day from main dda1698 (EDGEmobile-0.2.0-draft.zip with EDGEphone.archive, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), REDnode 0.105.3 in the game; the game must start after the deploy (it loads EDGEphone.archive at its start). Built 2026-12-26 (f88631b, 3e0c5e8 to dda1698); 17 new checks in the boot mode passed (243 offline). View only until REDnode #78, taken out from EDGEmobile's window until #77. docs/design.md, \"The phone in V's hand: test\"; on the Current Tests page (#MB8). REDnode #67 closes once it passes"
     },
     {
      "name": "M4 test (switching apps, pages, the sample app Night City Now)",
      "waits": "owner",
-     "ref": "MB8",
+     "ref": "MB9",
      "steps": 11,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB8) In the game and on the owner's Android phone; about 15 minutes; 3 look steps. First the owner adds the three test zips (release/EDGEmobile-0.2.0-draft.zip, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip, built 2026-12-26) to EDGEdeck's library and deploys them (his answer of 2026-12-26); tools/deploy.ps1 is retired (90e95b0), per his rule of the same day. Built 2026-12-26 (0ac0899 to b67d692); 22 new checks in the apps mode passed (226 offline in all). docs/design.md, M4 test. Goes on the Current Tests page once the zips are deployed"
+     "note": "(MB9) In the game and on the owner's Android phone; about 15 minutes; 3 look steps. Deployed 2026-12-28 through EDGEdeck (the owner's go): the test zips rebuilt that day from main dda1698 (EDGEmobile-0.2.0-draft.zip with EDGEphone.archive, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), REDnode 0.105.3 in the game. Built 2026-12-26 (0ac0899 to b67d692); 22 new checks in the apps mode passed (226 offline then, 243 now). docs/design.md, M4 test; on the Current Tests page (#MB9)"
     },
     {
      "name": "M5 test (installing the app on the phone)",
@@ -10547,7 +10547,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB7) On the owner's Android phone, with the game running and EDGEmobile's tunnel started; about 10 minutes; 2 look steps; all 9 left. Ready since 2026-12-23: EDGEmobile and EDGEphone 0.1.0 deployed again from main 34b3715 after the game folder's repair (the loader is on the web, live at mobile.edgemodders.ai from 711f6b5). Built 2026-12-21; tests/loader.mjs, 18 checks in headless Chrome, passed (203 offline in all). docs/design.md, M5 test; on the Current Tests page (#m5-test)"
+     "note": "(MB7) On the owner's Android phone, with the game running and EDGEmobile's tunnel started; about 10 minutes; 2 look steps; all 9 left. Ready since 2026-12-23 (EDGEmobile and EDGEphone 0.1.0 then; 0.2.0 since the deploy of 2026-12-28, as good for this test) (the loader is on the web, live at mobile.edgemodders.ai from 711f6b5). Built 2026-12-21; tests/loader.mjs, 18 checks in headless Chrome, passed (203 offline in all). docs/design.md, M5 test; on the Current Tests page (#MB7)"
     },
     {
      "name": "C3 test (Chooms! posts by themselves)",
@@ -10673,8 +10673,13 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB8",
-     "what": "Add EDGEmobile's three test zips to EDGEdeck's library and deploy them (E:\\Modding\\Cyberpunk 2077\\EDGEmobile\\release\\: EDGEmobile-0.2.0-draft.zip, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), or tell the EDGEmobile session to; then run the M4 test in the game and on your Android phone (docs/design.md, M4 test; 11 steps, 3 of them looks; about 15 minutes), and the phone in V's hand test in the game (docs/design.md, \"The phone in V's hand: test\"; 9 steps, 1 look; about 10 minutes; the EDGEmobile zip rebuilt 2026-12-26 carries EDGEphone.archive, so restart the game after deploying)",
-     "since": "2026-12-26"
+     "what": "Run the phone in V's hand test in the game (docs/design.md, \"The phone in V's hand: test\"; 9 steps, 1 look; about 10 minutes; a woman V; the game started after the deploy of 2026-12-28). On the Current Tests page (#MB8)",
+     "since": "2026-12-28"
+    },
+    {
+     "ref": "MB9",
+     "what": "Run the M4 test in the game and on your Android phone: switching apps, pages, the sample app Night City Now (docs/design.md, M4 test; 11 steps, 3 of them looks; about 15 minutes). On the Current Tests page (#MB9)",
+     "since": "2026-12-28"
     },
     {
      "ref": "MB7",
@@ -10699,13 +10704,15 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-26 (M4 built; the phone in V's hand built on the owner's clips, REDnode #77 and #78 filed; test zips for EDGEdeck's library, MB8)",
+   "checkedBy": "EDGEmobile session, 2026-12-28 (the 0.2.0 test zips deployed through EDGEdeck; MB8 is now the phone in V's hand test and MB9 the M4 test, both on the Current Tests page; Hand to EDGEweb on the page)",
    "currentTestCount": {
-    "tests": 2,
-    "steps": 28,
+    "tests": 4,
+    "steps": 48,
     "refs": [
      "MB6",
-     "MB7"
+     "MB7",
+     "MB8",
+     "MB9"
     ],
     "counted": "2026-12-28"
    }
