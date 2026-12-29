@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEnpc"] = {
- "checkedBy": "EDGEnpc session, 2026-12-28",
+ "checkedBy": "EDGEnpc session, 2026-12-29",
  "phases": {
   "CDc": {
    "summary": "The Wardrobe on the Character tab: every clothing item in the game, by slot, with the game's own picture and name. A click puts an item on the character.",
@@ -152,6 +152,99 @@ window.EDGE_PHASES["EDGEnpc"] = {
      ],
      "result": "Passed by EDGEweb's runs on 2026-12-28: steps 1 to 8 on 5868509, 9 to 12 on 6086fa2.",
      "source": "EDGEnpc docs/testing.md, \"Views: The four views, Search and Filter\""
+    }
+   ]
+  },
+  "NM": {
+   "summary": "Clothes from mods: see what a clothing mod holds, piece by piece, then put its clothes on a character. From CyberTrim by ratstick, with the author's permission.",
+   "built": "The first of three parts, on main, not released: Game Assets lists a clothing mod's pieces, slots, colors, sizes and the bodies they fit. The mod is only read.",
+   "left": [
+    "Try it on published clothing mods with refits",
+    "Trimming a mod, asked of EDGEdeck as its #22",
+    "A mod's clothes in the Wardrobe, worn by an NPC"
+   ],
+   "waitsOn": [
+    "A few clothing mods with refits, from the owner"
+   ],
+   "links": [
+    {
+     "label": "The plan",
+     "url": "https://edgemodders.github.io/EDGEnpc/plan.html"
+    },
+    {
+     "label": "The test",
+     "url": "https://edgemodders.github.io/EDGEnpc/testing.html#nma-read-a-clothing-mod"
+    }
+   ],
+   "updated": "2026-12-29",
+   "tests": [
+    {
+     "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "cost": "nothing",
+     "what": "A clothing mod added to Game Assets lists its pieces, colors and refits, and the mod itself is not changed.",
+     "needs": [
+      "EDGEnpc main ca72919 or newer",
+      "REDcode with its game path set",
+      "For step 10, a clothing mod with refits"
+     ],
+     "before": "The EDGEnpc checkout in VS Code, `npm install` and `npm run build`. In `extensions/edgenpc`, `node scripts/mod-check.mjs --make <a new folder>` makes the small test mod there: **Check Clothes** (a folder and a .zip) and **Check Refit**. Then F5 with **Run EDGEnpc (scratch Desk)**. The game need not run.",
+     "steps": [
+      {
+       "n": 1,
+       "do": "Game Assets: open **Clothes from mods**, click **Add a clothing mod...**, **A folder**, pick **Check Clothes**",
+       "expect": "A progress note, then \"Check Clothes has 4 pieces to wear\"; the mod in the list with \"4 pieces\""
+      },
+      {
+       "n": 2,
+       "do": "Open **Check Clothes**, then **Check Boots**",
+       "expect": "cmod hat (Head), cmod lost (Face), cmod bag (Outer Torso), Check Boots (Feet, 3 colors); under Check Boots its three colors with their records, \"Fits base_body\" and \"Fits ebb\""
+      },
+      {
+       "n": 3,
+       "do": "Open **cmod lost**",
+       "expect": "A note: its entity isn't listed by this mod"
+      },
+      {
+       "n": 4,
+       "do": "Right-click **Check Clothes**, **Add Its Refits...**, **A folder**, pick **Check Refit**",
+       "expect": "Still one mod in the list; Check Boots has \"Fits solo\" too"
+      },
+      {
+       "n": 5,
+       "do": "**Filter...** `boots blue`; then **Clear the Filter**",
+       "expect": "Only Clothes from mods, with Check Boots and its blue pair; the count above the rows; then everything again"
+      },
+      {
+       "n": 6,
+       "do": "**Search...** `check boots`; then **Clear the Search**",
+       "expect": "Check Boots under Clothes from mods, beside any of the game's clothes that match"
+      },
+      {
+       "n": 7,
+       "do": "Right-click a color, **Copy Record Name**, paste it somewhere",
+       "expect": "Such as `Items.cmod_boots_red`"
+      },
+      {
+       "n": 8,
+       "do": "The + on **Clothes from mods**, **A download**, pick **Check Clothes.zip**",
+       "expect": "A second mod in the list, with the same 4 pieces"
+      },
+      {
+       "n": 9,
+       "do": "Right-click a mod, **Remove from This List**",
+       "expect": "It goes; its files are still in the folder"
+      },
+      {
+       "n": 10,
+       "do": "With a clothing mod of your own that has refits: add it",
+       "expect": "**Look:** are the pieces, the colors and the bodies what the mod's page says?"
+      }
+     ],
+     "result": "Part A, offline by Claude, passed 2026-12-29 (30 checks). These steps have not been run.",
+     "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\""
     }
    ]
   }

@@ -9796,7 +9796,7 @@ window.EDGE_STATUS = {
      {
       "id": "NM",
       "title": "Clothes from mods (from CyberTrim, with its author's permission): read a clothing mod, trim it, wear it in the Wardrobe",
-      "status": "planned"
+      "status": "in progress"
      },
      {
       "id": "NE",
@@ -9834,6 +9834,14 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
+     "steps": 10,
+     "status": "not run",
+     "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
+     "waits": "script",
+     "note": "docs/testing.md, NMa, part B. Its small mod: node scripts/mod-check.mjs --make <a new folder> in extensions/edgenpc. Step 10 needs a clothing mod of the owner's with refits, so a script stops at 9. Part A offline by Claude passed 2026-12-29 on ca72919, 30 checks."
+    },
     {
      "name": "CDa to CDd part B again, on EDGEnpc's build (the Character tab, Body and Face, the Wardrobe, Add to Project as an NPC and Add to Library, now EDGEnpc's commands; and the four views)",
      "steps": 36,
@@ -9920,7 +9928,7 @@ window.EDGE_STATUS = {
    "waitingOn": [
     "REDnode #80 (one call that makes a stand-in the edit's target), for ND's live editing",
     "ND part B in the running game, 10 steps (docs/testing.md, 'ND: See in Game'): the built NPC and the camera, built 2026-12-28 and checked offline, not yet seen in the game",
-    "CyberTrim's author, for permission to use its code under MIT (NM, clothes from mods); the owner wrote to them 2026-12-29"
+    "A few clothing mods with refits, as samples for NMa (Read a clothing mod, built 2026-12-29)"
    ],
    "ownerActions": [
     {
