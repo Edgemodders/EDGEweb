@@ -8995,7 +8995,7 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "EDGEmat 0.4.0 released (layerPart on npm), then EDGEfab's edgemat-core pin raised from ~0.3.2 and the release tests run again; without it a weathered look is skipped"
+      "what": "EDGEmat's next release, with edgemat-core 0.6 on npm: Match Materials, Painted On and the Drawings tab need it (layerPart is on npm since 0.4.0, in use as 0.5.0); then EDGEfab's pin raised and the release tests run again"
      },
      {
       "what": "FMc Weathering recipes: part B, 5 VS Code steps by script (1, 3, 4, 5 on 43d8924; step 2 fixed, 1 to 3 again on 84c116a)",
@@ -9024,13 +9024,16 @@ window.EDGE_STATUS = {
       "done": "2026-12-15"
      },
      {
-      "what": "FVa2 Weathering on a car: part B by script, 7 VS Code steps (Weather the Paint on a look of the Type-66 Jen Rowley: Rusty edges and Dust on top, too many kinds refused, the starter Harbour rust cut to the room, the game's look clean, Take the Weathering Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26"
+      "what": "FVa2 Weathering on a car: part B by script, 7 VS Code steps (Weather the Paint on a look of the Type-66 Jen Rowley: Rusty edges and Dust on top, too many kinds refused, the starter Harbour rust cut to the room, the game's look clean, Take the Weathering Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26",
+      "done": "2026-12-26"
      },
      {
-      "what": "FVa2 Decals on a car: part B by script, 7 VS Code steps (Put a Decal On a look of the Type-66 Jen Rowley: the body's opening naming the door, the Militech logo on the driver's door, a label on the hood from the top, Take a Decal Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26"
+      "what": "FVa2 Decals on a car: part B by script, 7 VS Code steps (Put a Decal On a look of the Type-66 Jen Rowley: the body's opening naming the door, the Militech logo on the driver's door, a label on the hood from the top, Take a Decal Off). Run 1 on b2f7a54, 2026-12-14: all 7 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26",
+      "done": "2026-12-26"
      },
      {
-      "what": "FVa3 A car look into a project: part B by script, 6 VS Code steps (Add to Project... on a look of the Type-66 with paint, weathering and a decal, into a scratch REDcode project; Reveal in REDcode; Pack; Add to Project Again and Take Out of the Project). Run 1 on b2f7a54, 2026-12-14: all 6 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26"
+      "what": "FVa3 A car look into a project: part B by script, 6 VS Code steps (Add to Project... on a look of the Type-66 with paint, weathering and a decal, into a scratch REDcode project; Reveal in REDcode; Pack; Add to Project Again and Take Out of the Project). Run 1 on b2f7a54, 2026-12-14: all 6 as expected; step 3's Look answered \"Yes\" by the owner, 2026-12-26",
+      "done": "2026-12-26"
      },
      {
       "what": "Wiki buttons (EDGEfab #13): part B, 4 VS Code steps by script, all as expected on 689132d",
@@ -9039,11 +9042,72 @@ window.EDGE_STATUS = {
      {
       "what": "FMb's new decal warning seen in VS Code (FMb part B step 4 again, by script on 689132d): as expected",
       "done": "2026-12-11"
+     },
+     {
+      "what": "SB2 Your own props in the Shadow Box, in the game",
+      "refs": [
+       "EF14"
+      ]
+     },
+     {
+      "what": "GM1 and GM4 Game materials on a Desk prop, in VS Code and the game",
+      "refs": [
+       "EF15"
+      ]
+     },
+     {
+      "what": "GM6 Match Materials: step 10, in the game",
+      "refs": [
+       "EF17"
+      ]
+     },
+     {
+      "what": "GM8 What's painted on a part: steps 2, 5, 8, 9, 10 and 12",
+      "refs": [
+       "EF20"
+      ]
+     },
+     {
+      "what": "Connect an Assistant on the owner's own PC",
+      "refs": [
+       "EF21"
+      ]
+     },
+     {
+      "what": "MOa Simple motion: steps 3, 4 and 6 again on the mended test mod",
+      "refs": [
+       "EF18"
+      ]
+     },
+     {
+      "what": "The filled magnifier, 4 VS Code steps by EDGEweb's script"
      }
     ],
-    "gatesBy": "EDGEfab session, 2026-12-13 (the looks gate met: EF9 all answered by 2026-12-12), EDGEfab session, 2026-12-08 (0.2.2 is what is on main since 0.2.1: F3 and FM so far, FMa, FMb, the Project view; the release gate takes every test since 0.2.1, so F3 can't go alone. EF1 and EF2 gate nothing: 0.2.0 and 0.2.1 went out without them)"
+    "byRun": [
+     "Search and Filter in the side bar views, and the folded rows",
+     "Connect an Assistant on a made-up home folder",
+     "The Project view, Game Assets and a game prop's click",
+     "Wiki buttons",
+     "FMa Weathering on a part, and into a project",
+     "FMb Decals on a part",
+     "FMc Weathering recipes",
+     "FMd A game prop in EDGEfab",
+     "FVa1 Open a Car",
+     "FVa2 Change a look",
+     "FVa3 A car look into a project",
+     "SB1 View in the Shadow Box with the game closed"
+    ],
+    "gatesBy": "EDGEfab session, 2026-12-28 (the open tests since 0.2.1 as gates, the car gates closed, byRun set). EDGEfab session, 2026-12-13 (the looks gate met: EF9 all answered by 2026-12-12), EDGEfab session, 2026-12-08 (0.2.2 is what is on main since 0.2.1: F3 and FM so far, FMa, FMb, the Project view; the release gate takes every test since 0.2.1, so F3 can't go alone. EF1 and EF2 gate nothing: 0.2.0 and 0.2.1 went out without them)"
    },
    "handTests": [
+    {
+     "name": "The filled magnifier (Search... on the Desk, the Library and Game Assets is filled while a search is on)",
+     "steps": 4,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in VS Code; no game, no key",
+     "waits": "script",
+     "note": "The owner's word to EDGEweb, 2026-12-28. Built the same day; viewquery-check.mjs passes. testing.md, Search and Filter"
+    },
     {
      "name": "Search and Filter in the side bar views (the owner's rule of 2026-12-20): Filter on the Desk, Project, Library and Game Assets; Search on the Desk, Library and Game Assets; both marks in the header, one Clear button, empty lists saying which emptied them",
      "steps": 5,
@@ -9560,7 +9624,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
     "tests": 6,
     "steps": 22,
