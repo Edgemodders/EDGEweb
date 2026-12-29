@@ -10513,7 +10513,7 @@ window.EDGE_STATUS = {
     },
     {
      "id": "I",
-     "feature": "Sound: in the editor, then in the game (I1 to I5 passed in the editor on 2026-12-08; I6 as expected by script in the game on 2026-12-28; I10 in the editor passed by EDGEweb's run of 2026-12-29, measured and not heard: the game sound starts 0.1 to 0.3 s after its clip; open, by the owner's ear: I7 to I9 in the game. 0.0.83 gets EDGEwave ready when a scene with a game sound opens, since the first sound came late: step I11, for a script, not run)",
+     "feature": "Sound: in the editor, then in the game (I1 to I5 passed in the editor on 2026-12-08; I6 as expected by script in the game on 2026-12-28; I10 in the editor passed by EDGEweb's run of 2026-12-29, measured and not heard: the game sound starts 0.1 to 0.3 s after its clip; open, by the owner's ear: I7 to I9 in the game. 0.0.83 gets EDGEwave ready when a scene with a game sound opens, since the first sound came late: step I11: by EDGEweb's run on 0.0.83 the first sound is always heard now, 0.7 to 1.6 s after its clip, not yet within half a second; it needs EDGEwave's warmUp(), built on EDGEwave's main for its 0.6.0, and is to run again with that)",
      "status": "partly run",
      "since": "2026-11-26",
      "ref": "DR13"
