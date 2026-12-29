@@ -7874,11 +7874,11 @@ window.EDGE_STATUS = {
       "done": "2026-12-23"
      },
      {
-      "what": "The book in the side bar's header (EDGEhack docs/testing.md): steps 1, 2 and 4 as expected in EDGEkit by EDGEweb's script on 2026-12-28; step 3 in VS Code to run again",
+      "what": "The book in the side bar's header (EDGEhack docs/testing.md): passed by EDGEweb's runs (steps 1 to 4), after the owner's steps 3 and 4",
       "refs": [],
       "go": false,
       "after": false,
-      "done": null
+      "done": "2026-12-28"
      },
      {
       "what": "The filled funnel and folded rows (EDGEhack docs/testing.md), 8 steps: passed on EDGEweb's script run, the owner's word of 2026-12-28",
@@ -7908,7 +7908,7 @@ window.EDGE_STATUS = {
       "done": "2026-12-28"
      },
      {
-      "what": "Connect an Assistant (EDGEhack docs/testing.md), 8 steps by the owner, writing the real settings",
+      "what": "Connect an Assistant (EDGEhack docs/testing.md): steps 1 and 2 passed by EDGEweb's run; steps 3 to 8 by the owner, writing the real settings",
       "refs": [
        "EH12"
       ],
@@ -7917,11 +7917,11 @@ window.EDGE_STATUS = {
       "done": null
      },
      {
-      "what": "Six fixes from EDGEweb's run of 2026-12-28 (EDGEhack docs/testing.md), 6 steps by script, step 4 a look",
+      "what": "Six fixes from EDGEweb's run of 2026-12-28 (EDGEhack docs/testing.md): passed by EDGEweb's run on d1e33ab",
       "refs": [],
       "go": false,
       "after": false,
-      "done": null
+      "done": "2026-12-28"
      },
      {
       "what": "The owner's go for the release",
@@ -7936,26 +7936,28 @@ window.EDGE_STATUS = {
      "The tier names' tooltip (EH9)",
      "The filled funnel and folded rows (EH11)",
      "H7.3 Visuals, the editor's part: steps 1 to 3 and 5 to 8 (EH10)",
-     "The book in the side bar's header, in EDGEkit: steps 1, 2 and 4"
+     "The book in the side bar's header: steps 1, 2 and 4 in EDGEkit, step 3 in VS Code",
+     "Six fixes from EDGEweb's run of 2026-12-28 (all 6 steps)",
+     "Connect an Assistant: steps 1 and 2, on a made-up settings folder (EH12)"
     ]
    },
    "handTests": [
     {
      "name": "Connect an Assistant, a Connect row for each assistant found (EDGEhack 0.1.7)",
      "steps": 8,
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "partly run",
+     "ranBy": "EDGEweb session, by script (steps 1 and 2, a made-up settings folder, 2026-12-28); owner (steps 3 to 8)",
      "waits": "owner",
      "ref": "EH12",
-     "note": "Built 2026-12-28 (4635247), EDGEfx's pattern (main e7bebd5) at the owner's yes for every tool: a Connect row for Claude Code and Codex (their own commands) and for Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode (an entry in their own settings file, after a backup); the EDGE plugin's registration said, connected twice offered its remove line to copy; an F5 window leaves the server file alone at start. 9 unit tests with a scratch home (226 pass). The steps write the owner's real settings, so they are the owner's; on the owner's PC Claude Code shows connected twice. EDGEhack docs/testing.md, \"Connect an Assistant, a row for each assistant found\""
+     "note": "Steps 1 and 2 passed by EDGEweb's run on 2026-12-28 (d1e33ab): connected twice said, the remove line copied, not run; the Claude Code row's state is cut at its end at that width. Steps 3 to 8 write real assistants' settings: the owner's. Built 2026-12-28 (4635247), EDGEfx's pattern (main e7bebd5) at the owner's yes for every tool: a Connect row for Claude Code and Codex (their own commands) and for Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode (an entry in their own settings file, after a backup); the EDGE plugin's registration said, connected twice offered its remove line to copy; an F5 window leaves the server file alone at start. 9 unit tests with a scratch home (226 pass). The steps write the owner's real settings, so they are the owner's; on the owner's PC Claude Code shows connected twice. EDGEhack docs/testing.md, \"Connect an Assistant, a row for each assistant found\""
     },
     {
      "name": "Six fixes from EDGEweb's run of 2026-12-28 (EDGEhack 0.1.7)",
      "steps": 6,
-     "status": "not run",
-     "ranBy": "script",
-     "waits": "script",
-     "note": "Built 2026-12-28 (9754fa7) at the owner's yes to all six: Clone Quickhack's name box, the status effects list's last line says Filter, the vehicles' icon (a speedometer: no icon font has a car), the dropdowns in the page's font, the palette's Clear the Filter while a filter is on and no look-alike Refresh entries, Play When a Quickhack Lands' message starting with the save. Step 4 is a look for the owner. Unit tests 226, smoke test passes. EDGEhack docs/testing.md, \"Six fixes from EDGEweb's run of 2026-12-28\""
+     "status": "passed",
+     "ranBy": "EDGEweb session, by script, 2026-12-28 (d1e33ab)",
+     "waits": "nothing",
+     "note": "Passed by EDGEweb's run on 2026-12-28 (d1e33ab, in EDGEkit), all 6 steps; step 4's Look judged from the picture. Step 3's words corrected: the vehicle hacks keep the game's own pictures, the row has the speedometer. Built 2026-12-28 (9754fa7) at the owner's yes to all six: Clone Quickhack's name box, the status effects list's last line says Filter, the vehicles' icon (a speedometer: no icon font has a car), the dropdowns in the page's font, the palette's Clear the Filter while a filter is on and no look-alike Refresh entries, Play When a Quickhack Lands' message starting with the save. Step 4 is a look for the owner. Unit tests 226, smoke test passes. EDGEhack docs/testing.md, \"Six fixes from EDGEweb's run of 2026-12-28\""
     },
     {
      "name": "The filled funnel and folded rows, Add Effect's Filter box, and Clone Quickhack (EDGEhack 0.1.7)",
@@ -7987,10 +7989,10 @@ window.EDGE_STATUS = {
     {
      "name": "The book in the side bar's header (EDGEhack 0.1.6), in EDGEkit; every book in the integrated browser",
      "steps": 4,
-     "status": "partly run",
-     "ranBy": "owner",
-     "waits": "script",
-     "note": "Steps 1, 2 and 4 as expected in EDGEkit by EDGEweb's script on 2026-12-28 (35c211e packaged, 0.1.7, in EDGEkit), the packaged copy; step 3, in VS Code, not run again since the 2026-12-25 change. Since 43f40d0 (2026-12-25, the owner's word for the ten tools): the entry is only in the packaged copy (tools/package-extension.mjs, npm run package; Open VSX and EDGEkit's local builds), not in package.json, so steps 1 and 2 need that copy installed in EDGEkit, and VS Code logs no error. Steps 3 and 4 passed on 2026-12-22 (the owner, VS Code 1.151.1, F5 on 7a4157e): every book opens in the integrated browser; no book in VS Code's header, one proposed-menu error as expected. Steps 1 and 2 wait on EDGEkit's next release. Built 2026-12-22 (3b63ee6), the owner's choice: viewContainer/title with EDGEhack: Open the Wiki, on EDGEhack's container only, no proposed API asked for. Shows only in EDGEkit from its next release (its main 6b5845e); VS Code shows no book there and may log one error. Waits on EDGEkit's release or a build from its session. Step 4 (7a4157e, the owner's word to EDGEkit on 2026-12-22): every book opens in the editor's integrated browser first, then the Simple Browser, then the system browser; steps 3 and 4 run in VS Code. EDGEhack docs/testing.md, \"The book in the side bar's header\""
+     "status": "passed",
+     "ranBy": "owner (steps 3 and 4, 2026-12-22), then EDGEweb session, by script, 2026-12-28 (steps 1, 2, 4 in EDGEkit; step 3 in VS Code on d1e33ab)",
+     "waits": "nothing",
+     "note": "Passed by EDGEweb's run on 2026-12-28: step 3 in VS Code 1.151.1 on d1e33ab (only ... in the header, each view's book in place, no viewContainer/title log line), after steps 1, 2 and 4 in EDGEkit. Steps 1, 2 and 4 as expected in EDGEkit by EDGEweb's script on 2026-12-28 (35c211e packaged, 0.1.7, in EDGEkit), the packaged copy; step 3, in VS Code, not run again since the 2026-12-25 change. Since 43f40d0 (2026-12-25, the owner's word for the ten tools): the entry is only in the packaged copy (tools/package-extension.mjs, npm run package; Open VSX and EDGEkit's local builds), not in package.json, so steps 1 and 2 need that copy installed in EDGEkit, and VS Code logs no error. Steps 3 and 4 passed on 2026-12-22 (the owner, VS Code 1.151.1, F5 on 7a4157e): every book opens in the integrated browser; no book in VS Code's header, one proposed-menu error as expected. Steps 1 and 2 wait on EDGEkit's next release. Built 2026-12-22 (3b63ee6), the owner's choice: viewContainer/title with EDGEhack: Open the Wiki, on EDGEhack's container only, no proposed API asked for. Shows only in EDGEkit from its next release (its main 6b5845e); VS Code shows no book there and may log one error. Waits on EDGEkit's release or a build from its session. Step 4 (7a4157e, the owner's word to EDGEkit on 2026-12-22): every book opens in the editor's integrated browser first, then the Simple Browser, then the system browser; steps 3 and 4 run in VS Code. EDGEhack docs/testing.md, \"The book in the side bar's header\""
     },
     {
      "name": "H7.1 Visuals spike, in the game (a REDnode app, no EDGEhack build)",
@@ -8169,7 +8171,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EH12",
-     "what": "Run EDGEhack's Connect an Assistant steps (Current Tests EH12, 8 steps; EDGEhack docs/testing.md): they write your real assistants' settings, so they are yours. Claude Code will say connected twice: keeping or removing your own entry is your call",
+     "what": "Run steps 3 to 8 of EDGEhack's Connect an Assistant (Current Tests EH12; EDGEhack docs/testing.md): they write your real assistants' settings. Steps 1 and 2 passed by EDGEweb's run",
      "since": "2026-12-28",
      "done": null
     }
@@ -8178,11 +8180,11 @@ window.EDGE_STATUS = {
     "The VS Code Marketplace took 0.1.2 on 2026-11-19 after support's review, and 0.1.3 passed on its own on 2026-11-22 (listed minutes after the run)",
     "Try Live cannot change names: the game reads its text tables at load"
    ],
-   "checkedBy": "EDGEhack session (Claude), 2026-12-28 (nextRelease.byRun listed, EDGEweb's rule of 2026-12-28). EDGEhack session (Claude), 2026-12-28 (EH10 step 9's Look: the owner's Yes, d1e33ab). EDGEhack session (Claude), 2026-12-28 (EH9 and EH11 passed on EDGEweb's script runs, the owner's word, ce26138). EDGEhack session (Claude), 2026-12-28 (six fixes from EDGEweb's run, 9754fa7, for its script). EDGEhack session (Claude), 2026-12-28 (Connect an Assistant built, EDGEfx's pattern e7bebd5, 4635247; EH12 for the owner; EDGEweb's script runs of EH9, EH10, EH11 and the header book recorded). EDGEhack session (Claude), 2026-12-26 (the Desk's + renamed Clone Quickhack at the owner's word, 35c211e; EH11 step 8). EDGEhack session (Claude), 2026-12-26 (the owner's Yes to the buttons Look recorded, 77748bb; Add Effect's box says Filter, c201662, EH11 step 7). EDGEhack session (Claude), 2026-12-25 (43f40d0: the filled funnel, folded rows kept, the header book only in the packaged copy; EH11 for the owner). EDGEhack session (Claude), 2026-12-24 (H7.3's editor part built in 0.1.7, 40e20be, its test EH10 and the tooltip's EH9 on the owner's Current Tests page; 0.1.7 the next release). EDGEhack session (Claude), 2026-12-23 (H7.2 asked for as REDnode #76; the tier names' tooltip, 2213a66). EDGEhack session (Claude), 2026-12-23 (Button states passed, 55cb35b; EH8 done; 0.1.6's release gates: only the header book's EDGEkit steps and the owner's go left). EDGEhack session (Claude), 2026-12-23 (Search and Filter passed, the recheck too, a7090a5; EH7 done). EDGEhack session (Claude), 2026-12-23 (Search and Filter: all 14 steps passed, one clear button and the texts file changed after, 9bab916, a recheck on Current Tests). EDGEhack session (Claude), 2026-12-23 (H7.1 Visuals spike passed in the game, all 12 steps, ad908b9; EH6 done; H7 in progress). EDGEhack session (Claude), 2026-12-22 (the header book's steps 3 and 4 passed by the owner, b3b50ae). EDGEhack session (Claude), 2026-12-22 (every wiki book in the integrated browser first, 7a4157e). EDGEhack session (Claude), 2026-12-22 (EH6, EH7 and EH8 on the owner's Current Tests page: the H7.1 spike, Search and Filter and Button states by hand). EDGEhack session (Claude), 2026-12-22 (the book in the side bar's header, 3b63ee6, for EDGEkit). EDGEhack session (Claude), 2026-12-21 (H7.1 Visuals spike written, 8d758b3, EH6 for the owner's run once the game folder is restored). EDGEhack session (Claude), 2026-12-21 (H7 Visuals from EDGEfx agreed by the owner, 1d2f590). EDGEhack session (Claude), 2026-12-21 (Button states: EDGEfx's file again and the three findings fixed, 71e2ca1, to run again). EDGEhack session (Claude), 2026-12-21 (Search and Filter built in 0.1.6, 4c1af2e, its test offered to EDGEweb's script; H7 Visuals from EDGEfx proposed, 5a9583a; next release gated). REDnode session (Claude), 2026-12-17 (0.1.5 released at the owner's word, run 50059559057; Generate left off the Nexus page). REDnode session (Claude), 2026-12-14 (EDGEhack #6's test passed by EDGEweb's script). REDnode session (Claude), 2026-12-14 (#6 built in 0.1.5, its hand test offered to EDGEweb's script). REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)",
+   "checkedBy": "EDGEhack session (Claude), 2026-12-28 (EDGEweb's run on d1e33ab recorded: six fixes and the header book passed by its run, Connect's steps 1 and 2; 7f5fe35). EDGEhack session (Claude), 2026-12-28 (nextRelease.byRun listed, EDGEweb's rule of 2026-12-28). EDGEhack session (Claude), 2026-12-28 (EH10 step 9's Look: the owner's Yes, d1e33ab). EDGEhack session (Claude), 2026-12-28 (EH9 and EH11 passed on EDGEweb's script runs, the owner's word, ce26138). EDGEhack session (Claude), 2026-12-28 (six fixes from EDGEweb's run, 9754fa7, for its script). EDGEhack session (Claude), 2026-12-28 (Connect an Assistant built, EDGEfx's pattern e7bebd5, 4635247; EH12 for the owner; EDGEweb's script runs of EH9, EH10, EH11 and the header book recorded). EDGEhack session (Claude), 2026-12-26 (the Desk's + renamed Clone Quickhack at the owner's word, 35c211e; EH11 step 8). EDGEhack session (Claude), 2026-12-26 (the owner's Yes to the buttons Look recorded, 77748bb; Add Effect's box says Filter, c201662, EH11 step 7). EDGEhack session (Claude), 2026-12-25 (43f40d0: the filled funnel, folded rows kept, the header book only in the packaged copy; EH11 for the owner). EDGEhack session (Claude), 2026-12-24 (H7.3's editor part built in 0.1.7, 40e20be, its test EH10 and the tooltip's EH9 on the owner's Current Tests page; 0.1.7 the next release). EDGEhack session (Claude), 2026-12-23 (H7.2 asked for as REDnode #76; the tier names' tooltip, 2213a66). EDGEhack session (Claude), 2026-12-23 (Button states passed, 55cb35b; EH8 done; 0.1.6's release gates: only the header book's EDGEkit steps and the owner's go left). EDGEhack session (Claude), 2026-12-23 (Search and Filter passed, the recheck too, a7090a5; EH7 done). EDGEhack session (Claude), 2026-12-23 (Search and Filter: all 14 steps passed, one clear button and the texts file changed after, 9bab916, a recheck on Current Tests). EDGEhack session (Claude), 2026-12-23 (H7.1 Visuals spike passed in the game, all 12 steps, ad908b9; EH6 done; H7 in progress). EDGEhack session (Claude), 2026-12-22 (the header book's steps 3 and 4 passed by the owner, b3b50ae). EDGEhack session (Claude), 2026-12-22 (every wiki book in the integrated browser first, 7a4157e). EDGEhack session (Claude), 2026-12-22 (EH6, EH7 and EH8 on the owner's Current Tests page: the H7.1 spike, Search and Filter and Button states by hand). EDGEhack session (Claude), 2026-12-22 (the book in the side bar's header, 3b63ee6, for EDGEkit). EDGEhack session (Claude), 2026-12-21 (H7.1 Visuals spike written, 8d758b3, EH6 for the owner's run once the game folder is restored). EDGEhack session (Claude), 2026-12-21 (H7 Visuals from EDGEfx agreed by the owner, 1d2f590). EDGEhack session (Claude), 2026-12-21 (Button states: EDGEfx's file again and the three findings fixed, 71e2ca1, to run again). EDGEhack session (Claude), 2026-12-21 (Search and Filter built in 0.1.6, 4c1af2e, its test offered to EDGEweb's script; H7 Visuals from EDGEfx proposed, 5a9583a; next release gated). REDnode session (Claude), 2026-12-17 (0.1.5 released at the owner's word, run 50059559057; Generate left off the Nexus page). REDnode session (Claude), 2026-12-14 (EDGEhack #6's test passed by EDGEweb's script). REDnode session (Claude), 2026-12-14 (#6 built in 0.1.5, its hand test offered to EDGEweb's script). REDnode session (Claude), 2026-12-13 (the owner answered the Project view's step 6 Look \"Yes\" on 2026-12-12: the test passed, EH5 done), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: every step as expected by script; EH5 for the owner's Look), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 and step 12's last sentence recorded, #4 closed, b0868a4), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: rerun on f9f7c42 recorded, every step as expected), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e, #4 in f9f7c42), REDnode session (Claude), 2026-12-08 (EDGEhack's Project view: EDGEweb's script run recorded, fixes in bd5f75e), REDnode session (Claude), 2026-12-07 (the Project view built in EDGEhack 0.1.4, 67b4b57; its editor test waits on EDGEweb's script run), REDnode session (Claude), 2026-12-04 (H4.5 and the spikes' steps 16 and 18 passed, recorded in docs/testing.md)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#edgehack",
    "currentTestCount": {
     "tests": 2,
-    "steps": 9,
+    "steps": 7,
     "refs": [
      "EH10",
      "EH12"
