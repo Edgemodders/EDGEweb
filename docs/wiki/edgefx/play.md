@@ -62,7 +62,7 @@ You do this the first time only. After that, **Play Live** just plays.
 
 {% include shot.html caption="REDnode asks the first time" shows="In the game, REDnode's Editor request window asking whether EDGEfx may call its app, with Allow and Deny." %}
 
-{% include shot.html caption="The archives permission" shows="REDnode's Mod Manager (F10) with EDGEfx selected and its permission, swapping archives in the game's mod folder while the game runs, switched to Allowed." %}
+{% include shot.html src="/assets/shots/edgefx/play-the-archives-permission.png" caption="The archives permission" alt="REDnode's Mod Manager with EDGEfx chosen, and at the bottom right its one permission, swapping archives in the game's mod folder while the game runs, switched to Allowed." shows="REDnode's Mod Manager (F10) with EDGEfx selected and its permission, swapping archives in the game's mod folder while the game runs, switched to Allowed." %}
 
 **Install App** is also in the **...** menu at the top of the Effects view, as **Install App in the Game...**. You can run it before you ever press **Play Live**.
 
@@ -115,7 +115,7 @@ The effect plays where V stands, or looks, at the moment you press. It does not 
 
 **Where** is kept while VS Code runs, on every page and for the play buttons in the side bar. After VS Code starts again it is **In front of V**.
 
-{% include shot.html caption="A fire in front of V" shows="In the game, the game's lib_fire_medium burning on the ground about 4 m in front of V, with its warm light on the ground." %}
+{% include shot.html src="/assets/shots/edgefx/play-a-fire-in-front-of-v.webp" caption="A fire in front of V" alt="At night, the game's medium fire burns on the paving about 4 m in front of V, its warm light on the ground and on two crates behind it." shows="In the game, the game's lib_fire_medium burning on the ground about 4 m in front of V, with its warm light on the ground." %}
 
 {% include shot.html caption="Where V looks" shows="In the game, the same fire burning on a wall V looks up at, played with Where set to Where V looks." %}
 

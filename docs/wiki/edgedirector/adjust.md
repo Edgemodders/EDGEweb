@@ -37,7 +37,7 @@ Choose an actor: click their name at the left of the strip, or their row in **Ca
 
 The mark changes in the scene's file at once, playing or not. An actor who is playing in the game is meant to move at once and play on; as said above, that does not work yet, and they stand at the new mark from the next **Play**.
 
-{% include shot.html src="/assets/shots/edgedirector/adjust-in-game.png" caption="Moving an actor in the game" shows="The game with a scene playing: an actor with a pin of their name over them, standing where V stood a moment ago, and the game app's Adjust section with Move to V beside them." %}
+{% include shot.html src="/assets/shots/edgedirector/adjust-in-game.webp" caption="Moving an actor in the game" alt="The game with a scene playing: Judy Álvarez stands in front of V with a pin of her name over her, and beside her EDGEdirector's window with her lane chosen and the Adjust section's Move to V, Left, Right, Forward, Back and Turn buttons." shows="The game with a scene playing: an actor with a pin of their name over them, standing where V stood a moment ago, and the game app's Adjust section with Move to V beside them." %}
 
 Two cases where it says no:
 
@@ -79,7 +79,7 @@ For each pin:
 
 An actor can stand at a pin only in a scene that has a place: at a pin, at a spot (**The Scene Is Here**), or on a set. In a scene that plays in front of V, places in the world mean nothing, and the window says so.
 
-{% include shot.html src="/assets/shots/edgedirector/pins-in-game.png" caption="A scene's pins in the world" shows="The game with two of the scene's pins standing in the world with their names over them, an actor standing at one, and the game app's Pins section beside them." %}
+{% include shot.html src="/assets/shots/edgedirector/pins-in-game.webp" caption="A scene's pins in the world" alt="Two of the scene's pins stand in the world as tall cyan lines named door and car, with their distances. Judy stands at the car pin, and EDGEdirector's Pins section beside them lists both, the scene at door and Judy at car." shows="The game with two of the scene's pins standing in the world with their names over them, an actor standing at one, and the game app's Pins section beside them." %}
 
 ## Pins in VS Code
 

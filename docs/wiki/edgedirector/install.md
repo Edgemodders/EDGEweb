@@ -86,7 +86,7 @@ The game app is its own file, as REDnode's app packs are. When EDGEdirector is r
 3. Start the game and load a save. Press **F10**, open REDnode's **Mod Manager**, and switch **EDGEdirector** on. Allow its two permissions, **bridge** and **archives**: it uses them to write each actor's animations into a form the game plays.
 4. Pin it to the launcher, so its window is one click away.
 
-{% include shot.html src="/assets/shots/edgedirector/install-mod-manager.png" caption="The game app in REDnode's Mod Manager" shows="The game with REDnode's Mod Manager open: the game app selected, switched on, with its two permissions, bridge and archives, allowed." %}
+{% include shot.html src="/assets/shots/edgedirector/install-mod-manager.png" caption="The game app in REDnode's Mod Manager" alt="REDnode's Mod Manager with EDGEdirector 0.12.1 chosen and running, and its details on the right: what it requires, its service, and its two permissions, REDbridge and swapping archives, both Allowed." shows="The game with REDnode's Mod Manager open: the game app selected, switched on, with its two permissions, bridge and archives, allowed." %}
 
 EDGEdirector in VS Code never copies anything into your game folder by itself. When you press **Play in Game** and the game app is missing or too old, it says so and offers its download.
 

@@ -107,7 +107,7 @@ A good first test is `lib_fire_medium`. It is the fire EDGEfx's own tests in the
 | Some effects of a group did not change | An effect with nothing EDGEfx can colour says so in its row. Of the 52 pistol muzzle flashes, 8 have no colour to change |
 | `edgefx_try.archive` is in the game's `archive\pc\mod` | Expected. It holds only the effect you tried last, under `edgefx\try\`, so it never replaces a mod's file or the game's. Delete it when you like |
 
-{% include shot.html caption="EDGEfx may swap archives" shows="REDnode's Mod Manager in the game (F10) with EDGEfx selected: its details, version 0.2.2, and its archives permission (swapping archives) switched to Allowed." %}
+{% include shot.html src="/assets/shots/edgefx/troubleshooting-edgefx-may-swap-archives.png" caption="EDGEfx may swap archives" alt="REDnode's Mod Manager with EDGEfx 0.2.2 running: its details on the right end with the archives permission, Allowed and on." shows="REDnode's Mod Manager in the game (F10) with EDGEfx selected: its details, version 0.2.2, and its archives permission (swapping archives) switched to Allowed." %}
 
 ## Game Tab
 

@@ -112,7 +112,7 @@ This part needs the game running with REDnode and Codeware, and a save loaded. E
 
 **You should see** the fire burn about 4 m in front of V. In VS Code, **Stop lib_fire_medium** shows in the status bar at the bottom, and a line below the page's buttons says where it plays.
 
-{% include shot.html caption="The game's medium fire, played live" shows="In the game, the game's lib_fire_medium burning about 4 m in front of V, played from EDGEfx's Play Live, with nothing else around it." %}
+{% include shot.html src="/assets/shots/edgefx/first-effect-the-game-s-medium-fire-played-live.webp" caption="The game's medium fire, played live" alt="The game's own medium fire, orange and yellow, burning in front of V at night, with warm light on the ground around it." shows="In the game, the game's lib_fire_medium burning about 4 m in front of V, played from EDGEfx's Play Live, with nothing else around it." %}
 
 Now try the controls:
 
@@ -170,7 +170,7 @@ If it says that EDGEfx may not swap archives yet, allow it in the Mod Manager as
 
 {% include shot.html src="/assets/shots/edgefx/play-controls.webp" caption="My Blue Fire, playing" alt="My Blue Fire's page while it plays, Stop My Blue Fire in the status bar at the bottom, and Stop beside lib_fire_medium in the Effects view." shows="A copy, My Blue Fire, playing: &quot;Stop My Blue Fire&quot; in the status bar, and Stop beside lib_fire_medium in the Effects view." %}
 
-{% include shot.html caption="My Blue Fire in the game" shows="In the game, My Blue Fire burning in front of V: blue flames where the game's fire was orange, and the light on the ground blue too." %}
+{% include shot.html src="/assets/shots/edgefx/first-effect-my-blue-fire-in-the-game.webp" caption="My Blue Fire in the game" alt="The same fire turned blue, burning in front of V at night: cyan and white flames, and blue light on the ground and the crates." shows="In the game, My Blue Fire burning in front of V: blue flames where the game's fire was orange, and the light on the ground blue too." %}
 
 There is no restart: each change shows the next time you play.
 

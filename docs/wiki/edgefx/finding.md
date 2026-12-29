@@ -343,7 +343,7 @@ Some things to know:
 
 More on all of this, and what to do when it does not play: [Play in the game](play.html) and [Troubleshooting](troubleshooting.html).
 
-{% include shot.html caption="The game's lib_fire_medium, played in front of V" shows="In the game: the medium fire from the game's effect library burning about 4 m in front of V, with VS Code's Stop button or the effect's page visible beside it if possible." %}
+{% include shot.html src="/assets/shots/edgefx/finding-the-game-s-lib-fire-medium-played-in-front-of-v.webp" caption="The game's lib_fire_medium, played in front of V" alt="The medium fire from the game's effect library burning in front of V at night: yellow and white flames with orange edges, between two crates it lights up." shows="In the game: the medium fire from the game's effect library burning about 4 m in front of V, with VS Code's Stop button or the effect's page visible beside it if possible." %}
 
 ## Try it
 

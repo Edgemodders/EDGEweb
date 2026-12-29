@@ -166,7 +166,7 @@ The game's own effects play now. A copy of your own, on the Desk, in a project o
 
 You can take it back the same way at any time. Without it, the game's own effects still play. REDnode's page on [permissions](../rednode/mod-manager.html#permissions) says what this one allows.
 
-{% include shot.html caption="EDGEfx allowed to swap archives" shows="REDnode's Mod Manager in the game with EDGEfx's details open, and Allowed switched on beside swapping archives in the game's mod folder while the game runs." %}
+{% include shot.html src="/assets/shots/edgefx/install-edgefx-allowed-to-swap-archives.png" caption="EDGEfx allowed to swap archives" alt="REDnode's Mod Manager with EDGEfx 0.2.2 chosen and running; on the right, under Permissions, swapping archives in the game's mod folder while the game runs is Allowed." shows="REDnode's Mod Manager in the game with EDGEfx's details open, and Allowed switched on beside swapping archives in the game's mod folder while the game runs." %}
 
 This passed in the owner's run of the Install App test: from nothing to one of the game's effects playing, with nothing to switch on first, and then a copy from the Desk. [Your first effect](first-effect.html) goes on from here, and [Play in the game](play.html) explains **Where V looks**, **Metres ahead of V**, and what plays how long.
 

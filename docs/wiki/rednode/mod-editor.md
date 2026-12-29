@@ -58,7 +58,7 @@ To go back to the installed version, switch the copy off, or delete its folder f
 
 ## Edit
 
-{% include shot.html caption="The Mod Editor" shows="The Mod Editor window over the game: the mod list and file tree on the left, mod.mjs open in a tab with coloured code, the toolbar with Save, Run, Stop, Debug and Inspect page, and the mod's log under the editor." %}
+{% include shot.html src="/assets/shots/rednode/mod-editor-the-mod-editor.webp" caption="The Mod Editor" alt="The Mod Editor over the game with Hello mod open: the mod list and the files on the left, mod.mjs in a tab with coloured code, the buttons Save, Save All, Run, Stop, Debug and Inspect Page, and the mod's log under the editor." shows="The Mod Editor window over the game: the mod list and file tree on the left, mod.mjs open in a tab with coloured code, the toolbar with Save, Run, Stop, Debug and Inspect page, and the mod's log under the editor." %}
 
 | Part | What it's for |
 |---|---|

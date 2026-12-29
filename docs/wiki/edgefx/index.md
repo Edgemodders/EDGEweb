@@ -61,7 +61,7 @@ EDGEfx does this for you:
 
 Adding parts to an effect, and taking parts away, come in a later version.
 
-{% include shot.html caption="An effect of your own in the game" shows="A copy of lib_fire_medium turned blue with Colour..., burning about 4 m in front of V after Play Live, with the light it casts on the ground blue too. Somewhere dark, so the colour shows." %}
+{% include shot.html src="/assets/shots/edgefx/index-an-effect-of-your-own-in-the-game.webp" caption="An effect of your own in the game" alt="At night, a blue copy of the game's medium fire burns about 4 m in front of V, and the ground around it is lit blue." shows="A copy of lib_fire_medium turned blue with Colour..., burning about 4 m in front of V after Play Live, with the light it casts on the ground blue too. Somewhere dark, so the colour shows." %}
 
 ## Words you'll meet
 

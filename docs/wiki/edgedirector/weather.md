@@ -53,7 +53,7 @@ The tint comes in over the clip's **Blend** (the line reads "coming in" until it
 | **Stop** | The weather goes back, too |
 | The game app is switched off mid-scene | REDnode itself gives the weather back |
 
-{% include shot.html src="/assets/shots/edgedirector/weather-in-game.png" caption="A scene's rain in the game" shows="The game with a scene playing in the rain its weather clip set, and the game app's strip with the playhead inside the Rain clip." %}
+{% include shot.html src="/assets/shots/edgedirector/weather-in-game.webp" caption="A scene's rain in the game" alt="Judy and Panam stand on wet ground in heavy rain under a dark sky, and EDGEdirector's strip beside them shows the playhead inside the Rain clip on the Weather lane." shows="The game with a scene playing in the rain its weather clip set, and the game app's strip with the playhead inside the Rain clip." %}
 
 Two things to know:
 

@@ -84,7 +84,7 @@ The game's medium fire, in blue, with its light blue too.
 
 **You should see** the fire burn blue in front of V, and the light it throws on the ground blue too.
 
-{% include shot.html caption="My Blue Fire in the game" shows="In the game: V in front of a blue fire, the light on the ground blue as well." %}
+{% include shot.html src="/assets/shots/edgefx/examples-my-blue-fire-in-the-game.webp" caption="My Blue Fire in the game" alt="A blue fire burning in front of V between two crates, the light on the ground and the crates blue as well." shows="In the game: V in front of a blue fire, the light on the ground blue as well." %}
 
 **Why the fire stays a fire.** Fire, smoke, sparks and lightning take their colour from heat. EDGEfx turns their hue as near to the one you pick as it goes. So a fire can be blue, green or red, but not white or grey. Other effects take the colour as it is. More in [Changing an effect](changing.html).
 
