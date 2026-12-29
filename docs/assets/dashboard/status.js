@@ -9007,7 +9007,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "MO",
-      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, passed 2026-12-29; now MOb, Add Motion on the Desk)",
+      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, passed 2026-12-29; MOb, Add Motion on the Desk, built the same day, its tests under way; MOc, seen in REDcode's 3D view, asked as REDcode #68)",
       "status": "in progress"
      },
      {
@@ -9227,7 +9227,7 @@ window.EDGE_STATUS = {
      "ranBy": "the owner in the game, with Claude for step 3",
      "waits": "owner",
      "ref": "EF15",
-     "note": "2026-12-29, EDGEweb's run in the game: step 1 as expected. Left: 2 (writes a mod into the game), 3 and 4 (taste), the owner's. Part C in testing.md 'GM1 and GM4: Game materials on a Desk prop'. Needs the Shadow Box installed (EF14) and part B's prop"
+     "note": "2026-12-29, EDGEweb's runs in the game: step 1 as expected; 3 and 4 work, and which looks better is the owner's to say from the pictures on the Overnight Results page; 2 is packed and waits for the owner's Allow in the game. Part C in testing.md 'GM1 and GM4: Game materials on a Desk prop'. Needs the Shadow Box installed (EF14) and part B's prop"
     },
     {
      "name": "EDGEfab on Linux",
@@ -9235,6 +9235,23 @@ window.EDGE_STATUS = {
      "status": "not run",
      "waits": "other",
      "note": "#14, first stage, built 2026-12-24 (537d1a6): game paths written into real folders, REDbridge found as REDbridge, a linux-x64 package in the release workflow's artifact only. Part A by Claude passed the same day in Ubuntu under WSL with REDbridge's first Linux build, but for pictures, which that build can't make. Part B (L1 to L6) waits on REDbridge's Linux build (its linux-native branch), REDcode's and EDGEmat's Linux packages and a build-only run, then the owner's Linux laptop (for EDGEkit #11)."
+    },
+    {
+     "name": "MOb Add Motion, in the game: a windmill with a hanging sign, its look with a decal, a floating idol with a turning head, a box with a fan; far away and in the Shadow Box too",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "EDGEweb's run in the game, through REDnode, once the owner has said yes to the deploy",
+     "waits": "owner",
+     "ref": "EF22",
+     "note": "Built 2026-12-29 (9acd6b0). Offline check passed (propmotion-check.mjs, 29 checks). The mod is edgefab-add-motion-test in EDGEdeck's library, not deployed. testing.md, 'MOb: Add Motion', part C"
+    },
+    {
+     "name": "MOb Add Motion, in VS Code: a prop or one of its parts spins, swings, bobs or slides by itself, picked from a list",
+     "steps": 5,
+     "status": "partly run",
+     "ranBy": "script (EDGEweb), in VS Code; no game, no key",
+     "waits": "script",
+     "note": "2026-12-29: steps 1, 2 and 4 as expected, driven by Claude in a test window; 3 and 5 to run. testing.md, 'MOb: Add Motion', part B"
     },
     {
      "name": "MOa Simple motion: six simple shapes that spin, bob, slide and swing by themselves in the game, with no skeleton or clip",
@@ -9261,7 +9278,7 @@ window.EDGE_STATUS = {
      "ranBy": "the owner, in VS Code",
      "waits": "owner",
      "ref": "EF17",
-     "note": "2026-12-29, EDGEweb's run in the game: step 10 works, the two side by side; which looks better is the owner's to say. 2026-12-29, EDGEweb's script on 383d8a3: the flash after a save is gone (4 rounds, none). Left: step 10, in the game, the owner's. 2026-12-28, EDGEweb's script on 7fa938f: step 13 as expected in full (6 of 6, Don't Save 5 of 5; EDGEmat 5d1f452, REDcode f75fabf), GM7's part B with it. Its small finding, the model flashing back to the saved color for under a second after a save, is mended in 383d8a3, for the script to see again. Left: step 10, in the game, the owner's. 2026-12-28, EDGEweb's script on ea2165b: steps 11 and 12 as expected, 13 failed (the first color after a save didn't show on the model), mended the same night in 1544f2f and as expected in the script's next run, 7 of 7. A color picked while a save is still being written is lost, in EDGEmat's own editor (EDGEmat #35). Left for the owner: step 10, in the game. 2026-12-25: the owner passed steps 1 to 9; 10 (in the game) and 11 to 13 (Edit) are left. A row lost its small picture after an edit saved in EDGEmat (the owner's finding), fixed the same evening. Earlier that day, on the vending machine: the matched top came out warmer and bumpier than the original. Causes measured, asked as EDGEmat #31; a trial on a scratch copy comes out right. Built by EDGEmat the same day (c54493d) and right on a scratch copy: the owner matched again and the top looked great to them (step 3). Step 10, in the game, still to run. The owner's demo, asked and started 2026-12-22 (plan.md, GM6). Part A offline by Claude passed the same day (match-check.mjs, 17 checks; a copy of the owner's vending machine: the first part at 21 s, all at 37 s, where a first look took 648 s). Built with EDGEmat's core from its checkout until edgemat-core 0.6 is on npm. GM6b, the parts changing in REDcode's 3D view with a section, a bar and buttons, built the same day (3474348) on REDcode main 1a7af75 (#62, not released): its offline check passed (11), and Claude drove it in a VS Code test window, as expected. Replace All and Lock per part, the owner's ask, built 2026-12-23 (42b6ff6): offline checks passed (26 and 13), driven in the test window as expected. GM7, Edit: a matched part's material opened in EDGEmat, the owner's ask, built 2026-12-24 (ec84eeb): offline check passed (28), driven in the test window as expected"
+     "note": "2026-12-29, EDGEweb's run in the game: step 10 works, the two side by side; which looks better is the owner's to say, from the pictures on the Overnight Results page. 2026-12-29, EDGEweb's script on 383d8a3: the flash after a save is gone (4 rounds, none). Left: step 10, in the game, the owner's. 2026-12-28, EDGEweb's script on 7fa938f: step 13 as expected in full (6 of 6, Don't Save 5 of 5; EDGEmat 5d1f452, REDcode f75fabf), GM7's part B with it. Its small finding, the model flashing back to the saved color for under a second after a save, is mended in 383d8a3, for the script to see again. Left: step 10, in the game, the owner's. 2026-12-28, EDGEweb's script on ea2165b: steps 11 and 12 as expected, 13 failed (the first color after a save didn't show on the model), mended the same night in 1544f2f and as expected in the script's next run, 7 of 7. A color picked while a save is still being written is lost, in EDGEmat's own editor (EDGEmat #35). Left for the owner: step 10, in the game. 2026-12-25: the owner passed steps 1 to 9; 10 (in the game) and 11 to 13 (Edit) are left. A row lost its small picture after an edit saved in EDGEmat (the owner's finding), fixed the same evening. Earlier that day, on the vending machine: the matched top came out warmer and bumpier than the original. Causes measured, asked as EDGEmat #31; a trial on a scratch copy comes out right. Built by EDGEmat the same day (c54493d) and right on a scratch copy: the owner matched again and the top looked great to them (step 3). Step 10, in the game, still to run. The owner's demo, asked and started 2026-12-22 (plan.md, GM6). Part A offline by Claude passed the same day (match-check.mjs, 17 checks; a copy of the owner's vending machine: the first part at 21 s, all at 37 s, where a first look took 648 s). Built with EDGEmat's core from its checkout until edgemat-core 0.6 is on npm. GM6b, the parts changing in REDcode's 3D view with a section, a bar and buttons, built the same day (3474348) on REDcode main 1a7af75 (#62, not released): its offline check passed (11), and Claude drove it in a VS Code test window, as expected. Replace All and Lock per part, the owner's ask, built 2026-12-23 (42b6ff6): offline checks passed (26 and 13), driven in the test window as expected. GM7, Edit: a matched part's material opened in EDGEmat, the owner's ask, built 2026-12-24 (ec84eeb): offline check passed (28), driven in the test window as expected"
     },
     {
      "name": "Connect an Assistant (MCP)...: a row for each assistant found (Claude Code, Codex, Claude Desktop, Gemini CLI, Cursor, Windsurf, OpenCode) with its state, EDGEfx's pattern",
@@ -9693,12 +9710,17 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF15",
-     "what": "Game materials on a Desk prop (your use case of 2026-12-18; plan.md, \"Game materials for a made prop\"), built while you were away: in VS Code, Use a Game Material... on a part of a made prop, then View in the Shadow Box; and ask the EDGEfab session to match all of the vending machine's parts. testing.md, 'GM1 and GM4', part C, steps 2 to 4, on the Current Tests page",
+     "what": "Game materials on a Desk prop (your use case of 2026-12-18; plan.md, \"Game materials for a made prop\"), built while you were away: in VS Code, Use a Game Material... on a part of a made prop, then View in the Shadow Box; and ask the EDGEfab session to match all of the vending machine's parts. testing.md, 'GM1 and GM4', part C. Left for you: the same one question as EF17's, from the pictures on EDGEweb's Overnight Results page, and step 2, pressing Allow for REDcode in the game",
      "since": "2026-12-18"
     },
     {
+     "ref": "EF22",
+     "what": "Say yes to deploying the Add Motion test mod (edgefab-add-motion-test in EDGEdeck's library), with the game closed. EDGEweb then runs its 7 steps in the game (testing.md, \"MOb: Add Motion\", part C). The older simple motion test mod can leave the game at the same deploy",
+     "since": "2026-12-29"
+    },
+    {
      "ref": "EF17",
-     "what": "Match Materials in VS Code (testing.md, \"GM6: Match Materials\", part B, 13 steps, on the Current Tests page): one press in the 3D view on the vending machine, watch the parts change, before and after, undo, lock, replace all, stop; step 10 side by side in the Shadow Box; steps 11 to 13 Edit a part in EDGEmat. Only step 10 is left for you: 1 to 9 passed 2026-12-25, 11 to 13 are the script's",
+     "what": "Match Materials in VS Code (testing.md, \"GM6: Match Materials\", part B, 13 steps, on the Current Tests page): one press in the 3D view on the vending machine, watch the parts change, before and after, undo, lock, replace all, stop; step 10 side by side in the Shadow Box; steps 11 to 13 Edit a part in EDGEmat. Only step 10's question is left for you, one yes or no from the pictures on EDGEweb's Overnight Results page: which looks better in the game?",
      "since": "2026-12-22"
     },
     {
@@ -9730,7 +9752,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-29 (MOa passed, EF18 closed). EDGEfab session, 2026-12-29 (EF18's mod deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-29 (MOb Add Motion built in 9acd6b0; EF15 and EF17 from EDGEweb's run; EF22 new). EDGEfab session, 2026-12-29 (MOa passed, EF18 closed). EDGEfab session, 2026-12-29 (EF18's mod deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
     "tests": 3,
     "steps": 8,
