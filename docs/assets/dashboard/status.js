@@ -12486,10 +12486,7 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "Play Live shows that it plays in the REDnode HUD theme, with a ring set off by a gap",
-      "refs": [
-       "FX30"
-      ],
+      "what": "Play Live shows that it plays in the REDnode HUD theme, with a ring set off by a gap: passed by EDGEweb's run in the game on 589e164 (FX30 test 2)",
       "done": "2026-12-28"
      },
      {
