@@ -96,10 +96,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
   },
   "B15": {
    "summary": "Judge: an AI model looks at several results and chooses the best by what you write, such as `the more detailed one`. Only that one goes on.",
-   "built": "On main since EDGEfactory 0.24.0, not released. Tried by script with a stand-in for the service.",
-   "left": [
-    "The hand test, with the first real calls"
-   ],
+   "built": "On main since EDGEfactory 0.24.0, not released. Its test has passed.",
    "refs": [
     "FT26"
    ],
@@ -117,8 +114,8 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "tests": [
     {
      "name": "Judge: a model chooses the best of several by a prompt (EDGEfactory 0.24.0)",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the editor",
      "ref": "FT26",
      "time": "10 minutes",
@@ -166,17 +163,14 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "By script with a stand-in for the service. No real call yet.",
+     "result": "Passed by EDGEweb's run on 2026-12-28, EDGEfactory 0.28.0, with real calls: about $0.16.",
      "source": "EDGEfactory docs/testing.md, \"Judge (EDGEfactory 0.24.0)\""
     }
    ]
   },
   "B16": {
    "summary": "Yes or No: an AI model answers a question about what comes in, such as `is there a car in this picture?`, and the flow goes one way or the other. The blocks on the other way are skipped at no cost.",
-   "built": "On main since EDGEfactory 0.27.0, not released. Tried by script with a stand-in for the service.",
-   "left": [
-    "The hand test, with the first real calls"
-   ],
+   "built": "On main since EDGEfactory 0.27.0, not released. Its test has passed.",
    "refs": [
     "FT30"
    ],
@@ -194,8 +188,8 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "tests": [
     {
      "name": "Yes or No: a model's answer sends the flow one way or the other (EDGEfactory 0.27.0)",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the editor",
      "ref": "FT30",
      "time": "10 minutes",
@@ -248,7 +242,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "By script with a stand-in for the service. No real call yet.",
+     "result": "Passed by EDGEweb's run on 2026-12-28, EDGEfactory 0.28.0, with real calls: about $0.05.",
      "source": "EDGEfactory docs/testing.md, \"Yes or No (EDGEfactory 0.27.0)\""
     }
    ]
