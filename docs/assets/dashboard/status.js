@@ -9731,7 +9731,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEnpc"
    ],
-   "checkedBy": "EDGEnpc session (Claude), 2026-12-28",
+   "checkedBy": "EDGEnpc session (Claude), 2026-12-29",
    "plan": {
     "name": "The Character Designer as its own tool",
     "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks, bodies and accessories on the doll come here, as proposals)",
@@ -9770,6 +9770,11 @@ window.EDGE_STATUS = {
       "id": "ND",
       "title": "The design in the game: the built NPC in the Shadow Box, the camera to the feature, and live editing on a stand-in (never V)",
       "status": "in progress"
+     },
+     {
+      "id": "NM",
+      "title": "Clothes from mods (from CyberTrim, with its author's permission): read a clothing mod, trim it, wear it in the Wardrobe",
+      "status": "planned"
      },
      {
       "id": "NE",
@@ -9892,7 +9897,8 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "REDnode #80 (one call that makes a stand-in the edit's target), for ND's live editing",
-    "ND part B in the running game, 10 steps (docs/testing.md, 'ND: See in Game'): the built NPC and the camera, built 2026-12-28 and checked offline, not yet seen in the game"
+    "ND part B in the running game, 10 steps (docs/testing.md, 'ND: See in Game'): the built NPC and the camera, built 2026-12-28 and checked offline, not yet seen in the game",
+    "CyberTrim's author, for permission to use its code under MIT (NM, clothes from mods); the owner wrote to them 2026-12-29"
    ],
    "ownerActions": [
     {
