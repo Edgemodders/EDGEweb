@@ -180,7 +180,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "tests": [
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
      "where": "in the editor",
      "cost": "nothing",
@@ -195,47 +195,56 @@ window.EDGE_PHASES["EDGEnpc"] = {
       {
        "n": 1,
        "do": "Game Assets: open **Clothes from mods**, click **Add a clothing mod...**, **A folder**, pick **Check Clothes**",
-       "expect": "A progress note, then \"Check Clothes has 4 pieces to wear\"; the mod in the list with \"4 pieces\""
+       "expect": "A progress note, then \"Check Clothes has 4 pieces to wear\"; the mod in the list with \"4 pieces\"",
+       "done": true
       },
       {
        "n": 2,
        "do": "Open **Check Clothes**, then **Check Boots**",
-       "expect": "cmod hat (Head), cmod lost (Face), cmod bag (Outer Torso), Check Boots (Feet, 3 colors); under Check Boots its three colors with their records, \"Fits base_body\" and \"Fits ebb\""
+       "expect": "cmod hat (Head), cmod lost (Face), cmod bag (Outer Torso), Check Boots (Feet, 3 colors); under Check Boots its three colors with their records, \"Fits base_body\" and \"Fits ebb\"",
+       "done": true
       },
       {
        "n": 3,
        "do": "Open **cmod lost**",
-       "expect": "A note: its entity isn't listed by this mod"
+       "expect": "A note: its entity isn't listed by this mod",
+       "done": true
       },
       {
        "n": 4,
        "do": "Right-click **Check Clothes**, **Add Its Refits...**, **A folder**, pick **Check Refit**",
-       "expect": "Still one mod in the list; Check Boots has \"Fits solo\" too"
+       "expect": "Still one mod in the list; Check Boots has \"Fits solo\" too",
+       "done": true
       },
       {
        "n": 5,
        "do": "**Filter...** `boots blue`; then **Clear the Filter**",
-       "expect": "Only Clothes from mods, with Check Boots and its blue pair; the count above the rows; then everything again"
+       "expect": "Only Clothes from mods, with Check Boots and its blue pair; the count above the rows; then everything again",
+       "done": true
       },
       {
        "n": 6,
        "do": "**Search...** `check boots`; then **Clear the Search**",
-       "expect": "Check Boots under Clothes from mods, beside any of the game's clothes that match"
+       "expect": "Check Boots under Clothes from mods, beside any of the game's clothes that match",
+       "done": true
       },
       {
        "n": 7,
        "do": "Right-click a color, **Copy Record Name**, paste it somewhere",
-       "expect": "Such as `Items.cmod_boots_red`"
+       "expect": "Such as `Items.cmod_boots_red`",
+       "done": true
       },
       {
        "n": 8,
        "do": "The + on **Clothes from mods**, **A download**, pick **Check Clothes.zip**",
-       "expect": "A second mod in the list, with the same 4 pieces"
+       "expect": "A second mod in the list, with the same 4 pieces",
+       "done": true
       },
       {
        "n": 9,
        "do": "Right-click a mod, **Remove from This List**",
-       "expect": "It goes; its files are still in the folder"
+       "expect": "It goes; its files are still in the folder",
+       "done": true
       },
       {
        "n": 10,
@@ -243,7 +252,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "**Look:** are the pieces, the colors and the bodies what the mod's page says?"
       }
      ],
-     "result": "Part A, offline by Claude, passed 2026-12-29 (30 checks). These steps have not been run.",
+     "result": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 is open.",
      "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\""
     }
    ]

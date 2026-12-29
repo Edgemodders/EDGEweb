@@ -9834,17 +9834,18 @@ window.EDGE_STATUS = {
     "byRun": [
      "The Character tab, Body and Face, the Wardrobe, Add to Project and Add to Library: CDa to CDd part B on EDGEnpc's build, 36 steps",
      "The Wardrobe's pointed-at buttons and the page staying put on a pick: CDc steps 12 and 13",
-     "The four views, Search and Filter: Views, 12 steps"
+     "The four views, Search and Filter: Views, 12 steps",
+     "Clothes from mods: NMa, steps 1 to 9"
     ]
    },
    "handTests": [
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
      "steps": 10,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
-     "waits": "script",
-     "note": "docs/testing.md, NMa, part B. Its small mod: node scripts/mod-check.mjs --make <a new folder> in extensions/edgenpc. Step 10 needs a clothing mod of the owner's with refits, so a script stops at 9. Part A offline by Claude passed 2026-12-29 on ca72919, 30 checks."
+     "waits": "owner",
+     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Two small changes after the run (a message when a refit is added, rows with one name told apart) were not run again in VS Code. docs/testing.md, NMa."
     },
     {
      "name": "CDa to CDd part B again, on EDGEnpc's build (the Character tab, Body and Face, the Wardrobe, Add to Project as an NPC and Add to Library, now EDGEnpc's commands; and the four views)",
