@@ -8848,7 +8848,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "MO",
-      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, is built and deployed, EF18; then Add Motion on the Desk)",
+      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game: every motion works, the height mended and to be seen again, EF18; then Add Motion on the Desk)",
       "status": "in progress"
      },
      {
@@ -9042,11 +9042,11 @@ window.EDGE_STATUS = {
     {
      "name": "MOa Simple motion: six simple shapes that spin, bob, slide and swing by themselves in the game, with no skeleton or clip",
      "steps": 7,
-     "status": "not run",
-     "ranBy": "the owner, in the game, Claude driving REDnode",
+     "status": "partly run",
+     "ranBy": "EDGEweb's run in the game, through REDnode",
      "waits": "owner",
      "ref": "EF18",
-     "note": "The owner's ask, 2026-12-23 (plan.md, Simple motion): the easy half of F7a moved forward; also for EDGEspace's levels. Built the same day (7a54d43): offline check passed (motion-check.mjs, 9 checks). EDGEdeck's edgefab-simple-motion-test, deployed 2026-12-23"
+     "note": "The owner's ask, 2026-12-23 (plan.md, Simple motion): the easy half of F7a moved forward; also for EDGEspace's levels. Built the same day (7a54d43): offline check passed (motion-check.mjs). In the game 2026-12-28 (EDGEweb's run): every motion works; steps 1, 2, 5 and 7 passed by EDGEweb's run; 3, 4 and 6 stood too low (the game drops the place of an entity's first component), mended the same day with a still root first. Waits for the owner's deploy of edgefab-simple-motion-test-2, then EDGEweb runs 3, 4 and 6 again"
     },
     {
      "name": "GM8 What's painted on a part (Match Materials tells rust, grime and drawings from the surface under them: wear put back as the game's layers, drawings as a decal; Painted On to correct it; a drawing swapped for one of the game's own decals; a clean object asked for at Generate, weathered after on top of its game material), in VS Code; steps 5, 8 and 12 in the Shadow Box",
@@ -9508,7 +9508,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF18",
-     "what": "Simple motion in the game (testing.md, \"MOa: Simple motion\", 7 steps, on the Current Tests page): with EDGEdeck's edgefab-simple-motion-test in the game (deployed), look at a windmill, a turning cube, floating gems, a sliding block and a swinging sign, Claude spawning them",
+     "what": "Deploy the mended simple motion test mod, with the game closed (EDGEdeck's edgefab-simple-motion-test-2). Every motion works in the game (EDGEweb's run, 2026-12-28); the gems and the sign stood too low. EDGEweb then looks at them again (testing.md, \"MOa: Simple motion\", steps 3, 4 and 6)",
      "since": "2026-12-23"
     },
     {
@@ -9522,10 +9522,10 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
     "tests": 6,
-    "steps": 26,
+    "steps": 22,
     "refs": [
      "EF14",
      "EF15",
