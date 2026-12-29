@@ -3,7 +3,7 @@ title: Add to Project and the game
 section: EDGEmap
 order: 5
 description: "EDGEmap's Add to Project: what it needs and asks, what it writes into the project, packing and deploying, what the map looks like in the game, a place V can stand with fast travel, and the limits."
-reviewed: 2026-12-14
+reviewed: 2026-12-28
 ---
 
 # Add to Project and <span class="y">the game</span>
@@ -105,9 +105,9 @@ The game needs redscript, Codeware and TweakXL: see [What each feature needs](in
 | The edges | The cursor stops at the map's ground corners |
 | V's marker | Not shown, unless V can stand in the map's place and is there |
 
-{% include shot.html src="/assets/shots/edgemap/game-maps-list.webp" caption="MAPS in the hub" shows="The game's hub menu with the map cell reading MAPS and its panel open: a NIGHT CITY button and a HONG KONG button." %}
+{% include shot.html src="/assets/shots/edgemap/game-maps-list.png" caption="MAPS in the hub" alt="The game's hub menu with the cursor on MAPS: a NIGHT CITY button above it and a HONG KONG button below it" shows="The game's hub menu with the map cell reading MAPS and its panel open: a NIGHT CITY button and a HONG KONG button." %}
 
-{% include shot.html src="/assets/shots/edgemap/game-map-screen.webp" caption="A baked map on the game's map screen" shows="The game's map screen showing the Hong Kong map: pink buildings, teal roads and dark water, a few of the map's own pins, the cursor over a district with its outline lit, and the bar naming the district with its icon and gang rows." %}
+{% include shot.html src="/assets/shots/edgemap/game-map-screen.webp" caption="A baked map on the game's map screen" alt="The game's map screen showing Hong Kong: red buildings, teal roads and blue map pins. Mong Kok's outline is lit under the cursor, and the bar at the bottom right names it with its icon and three gangs" shows="The game's map screen showing the Hong Kong map: pink buildings, teal roads and dark water, a few of the map's own pins, the cursor over a district with its outline lit, and the bar naming the district with its icon and gang rows." %}
 
 ## A place V can stand
 
