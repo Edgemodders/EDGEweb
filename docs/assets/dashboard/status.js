@@ -12127,7 +12127,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 12,
+   "ownerSeq": 13,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12167,7 +12167,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; V visited a first level in the game on 2026-12-29 (hand test B1): all passed but its one object, which was drawn too small, is mended and runs again",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; V visited a first level in the game on 2026-12-29 (hand test B1): passed, all 13 steps. The rest of a level comes next",
       "status": "in progress"
      }
     ]
@@ -12175,7 +12175,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The bake: a level can be made into game files and the app that takes V into one is built, and both ran in the game on 2026-12-29; one object of a level still has to pass at its true size, and there is no release plan"
+     "The bake: a level can be made into game files and the app that takes V into one is built, and both ran in the game on 2026-12-29; their first test passed; a level still takes one object only, and there is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12272,16 +12272,15 @@ window.EDGE_STATUS = {
     {
      "name": "B1: the first visit to a baked level (EDGEspace for REDnode 0.1.0)",
      "steps": 13,
-     "status": "partly run",
-     "ranBy": "EDGEweb's run in the game, 2026-12-29",
-     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 passed, and the world places every piece. Steps 6 to 8, the ring, did not: it was drawn at a third of its size and too bright, and stood 18 m up. All three are mended in the bake and the level; the mended level is in the game since 2026-12-29, and EDGEweb runs the three steps again",
-     "waits": "script",
+     "status": "passed",
+     "ranBy": "EDGEweb's runs in the game, 2026-12-29",
+     "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 passed, and the world places every piece. Steps 6 to 8, the ring, passed in a second run the same day with the mended level: 30.1 m across, on the ground, its points clear and not glaring, and V walks through it",
      "ref": "ES11"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's next test session in the game: the ring of the first visit again, 3 steps (the mended level is in the game since 2026-12-29)"
+    "The owner's word on what to build next: the plan for the rest of a level (ES13)"
    ],
    "ownerActions": [
     {
@@ -12345,13 +12344,19 @@ window.EDGE_STATUS = {
     {
      "ref": "ES11",
      "what": "The first visit to a level (B1): steps 1 to 5 and 9 to 13 passed on 2026-12-29, from the save you made. EDGEweb runs steps 6 to 8 again, the ring, with the mended level in the game since 2026-12-29 (Current Tests page, ES11). Nothing for you to do, unless the ring's brightness turns out to be a matter of taste",
-     "since": "2026-12-28"
+     "since": "2026-12-28",
+     "done": "2026-12-29"
     },
     {
      "ref": "ES12",
      "what": "Say yes to putting the mended test level First Visit in the game in place of the old one, through EDGEdeck, with the game closed. EDGEweb then runs steps 6 to 8 of the first visit again: the ring's size, its brightness, and walking through it",
      "since": "2026-12-29",
      "done": "2026-12-29"
+    },
+    {
+     "ref": "ES13",
+     "what": "Agree what EDGEspace builds next, now that a first level passed in the game: the plan for the rest of a level (more objects, solid ones, ground V can walk on, the Blackwall), asked in EDGEspace's chat",
+     "since": "2026-12-29"
     }
    ],
    "risks": [
@@ -12369,11 +12374,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 3,
-    "refs": [
-     "ES11"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2026-12-29"
    }
   },

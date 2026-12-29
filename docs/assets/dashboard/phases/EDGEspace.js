@@ -371,13 +371,13 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29: all passed but its one object, which was drawn too small and is mended. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Nothing is released.",
    "left": [
-    "The ring of the first level again, at its true size",
-    "After it: a way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
+    "The rest of a level: more objects, solid ones, ground V can walk on, the Blackwall at the edges",
+    "A way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
    ],
    "waitsOn": [
-    "EDGEweb's next test session in the game: the ring's three steps again, with the mended level, in the game since 2026-12-29"
+    "The owner's word on the plan for the rest of a level"
    ],
    "links": [
     {
@@ -456,7 +456,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B1: the first visit to a baked level (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "ES11",
      "time": "about 15 minutes",
@@ -536,7 +536,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 2, what the window says when the level does not load.",
-     "result": "Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 as expected. Steps 6 to 8 not: the ring was 10 m across and not 30, a solid white, and 18 m up. Mended in the bake and the level; steps 6 to 8 run again with the mended level.",
+     "result": "Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): all 13 steps passed, in two runs. In the first the ring was 10 m across and not 30, a solid white, and 18 m up; it was mended the same day, and steps 6 to 8 passed with the mended level.",
      "source": "EDGEspace docs/testing.md, \"B1: the first visit to a level, in the game\""
     }
    ]
