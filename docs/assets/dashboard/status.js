@@ -10542,9 +10542,9 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "MB8",
      "steps": 9,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "(MB8) In the game, a woman V; about 10 minutes; 1 look step; step 4 finds the screen's place on the phone with sliders if it comes out turned or flipped. Deployed 2026-12-28 through EDGEdeck (the owner's go): the test zips rebuilt that day from main dda1698 (EDGEmobile-0.2.0-draft.zip with EDGEphone.archive, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), REDnode 0.105.3 in the game; the game must start after the deploy (it loads EDGEphone.archive at its start). Built 2026-12-26 (f88631b, 3e0c5e8 to dda1698); 17 new checks in the boot mode passed (243 offline). View only until REDnode #78, taken out from EDGEmobile's window until #77. docs/design.md, \"The phone in V's hand: test\"; on the Current Tests page (#MB8). REDnode #67 closes once it passes"
+     "note": "(MB8) First run 2026-12-28 by EDGEweb's session in the game (the 0.2.0 test build, REDnode 0.105.3, game 2.51; handoff MB8-Hand-r1): steps 1 to 7 and 9 passed (EDGEweb's runs pass tests, the owner's rule of that day): V holds the phone with EDGEphone's screen drawn on it, turned with it; the clock goes on; no weapon or mouse view while held; put away cleanly. Step 4 found a better width, 67.5 mm, made the default (HAND_FACE, 3d58f4f; not yet in the game's build). Step 8 left: it loads a save, a woman V, about 2 minutes; on the Current Tests page (#MB8). docs/design.md, \"The phone in V's hand: test\". REDnode #67's condition (the screen shown in V's hand) is met"
     },
     {
      "name": "M4 test (switching apps, pages, the sample app Night City Now)",
@@ -10688,7 +10688,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB8",
-     "what": "Run the phone in V's hand test in the game (docs/design.md, \"The phone in V's hand: test\"; 9 steps, 1 look; about 10 minutes; a woman V; the game started after the deploy of 2026-12-28). On the Current Tests page (#MB8)",
+     "what": "Run step 8 of the phone in V's hand test in the game: take the phone out, then load a save; V should stand free with no phone or screen floating (docs/design.md, \"The phone in V's hand: test\"; about 2 minutes; a woman V). Steps 1 to 7 and 9 passed in EDGEweb's run of 2026-12-28. On the Current Tests page (#MB8)",
      "since": "2026-12-28"
     },
     {
@@ -10719,10 +10719,10 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-28 (the 0.2.0 test zips deployed through EDGEdeck; MB8 is now the phone in V's hand test and MB9 the M4 test, both on the Current Tests page; Hand to EDGEweb on the page)",
+   "checkedBy": "EDGEmobile session, 2026-12-28 (MB8 first run by EDGEweb in the game: steps 1 to 7 and 9 passed, step 8 left; the screen's default width 67.5 mm; the 0.2.0 test builds deployed through EDGEdeck; MB9 the M4 test)",
    "currentTestCount": {
     "tests": 4,
-    "steps": 48,
+    "steps": 40,
     "refs": [
      "MB6",
      "MB7",
