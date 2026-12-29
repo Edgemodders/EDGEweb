@@ -10715,7 +10715,8 @@ window.EDGE_STATUS = {
       "what": "M4: a sample mobile app and a guide for modders, on EDGEmobile's docs site (built 2026-12-26; the M4 test in the game and on Android left)"
      },
      {
-      "what": "V's phone clip: the owner's clip made in REDcode (REDcode #40 and #41, released in 0.10.19 on 2026-12-17), a REDnode call that plays it on V, and EDGEphone drawing its screen on the phone with REDnode's world.surface (REDnode #67, route C, enough for the first release by the owner's word of 2026-12-04)"
+      "what": "V's phone clip: the owner's clips (phone_ws_v, phone_ws_v_out), played on V by EDGEphone with REDnode's workspots, and EDGEphone's screen drawn on the phone in V's hand with world.surface (REDnode #67, route C). The phone in V's hand test passed by EDGEweb's runs, 2026-12-28 and 29",
+      "done": "2026-12-29"
      },
      {
       "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone"
@@ -10744,27 +10745,26 @@ window.EDGE_STATUS = {
     ],
     "gatesBy": "EDGEmobile session, 2026-12-18 (the platform first, Chooms! later on GitHub only: the owner's choice, 2026-12-18; Chooms!'s C3 test (MB6), C4 (MB2), C5 and the non-Corpo check (MB4) no longer gate it)",
     "byRun": [
-     "The phone in V's hand (MB8), steps 1 to 7 and 9, EDGEweb's run of 2026-12-28 on the 0.2.0 test build"
+     "The phone in V's hand (all nine steps), EDGEweb's runs of 2026-12-28 and 29 on the 0.2.0 test build",
+     "M4 test step 1 (MB9), EDGEweb's run of 2026-12-29"
     ]
    },
    "handTests": [
     {
      "name": "The phone in V's hand test (V takes the phone out, EDGEphone's screen on it)",
-     "waits": "owner",
-     "ref": "MB8",
      "steps": 9,
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "(MB8) First run 2026-12-28 by EDGEweb's session in the game (the 0.2.0 test build, REDnode 0.105.3, game 2.51; handoff MB8-Hand-r1): steps 1 to 7 and 9 passed (EDGEweb's runs pass tests, the owner's rule of that day): V holds the phone with EDGEphone's screen drawn on it, turned with it; the clock goes on; no weapon or mouse view while held; put away cleanly. Step 4 found a better width, 67.5 mm, made the default (HAND_FACE, 3d58f4f; not yet in the game's build). Step 8 left: it loads a save, a woman V, about 2 minutes; on the Current Tests page (#MB8). docs/design.md, \"The phone in V's hand: test\". REDnode #67's condition (the screen shown in V's hand) is met"
+     "status": "passed",
+     "ranBy": "EDGEweb's run",
+     "note": "Passed by EDGEweb's runs in the game: steps 1 to 7 and 9 on 2026-12-28, step 8 (a save loaded while V held the phone) on 2026-12-29; the 0.2.0 test build from main dda1698, REDnode 0.105.3, game 2.51. The screen shows on the phone in V's hand, so REDnode #67's condition is met. Two changes on main since, not yet in the game: the default width 67.5 mm (step 4, 3d58f4f) and no stale \"following the phone failed\" after a load (0660ad4; 244 offline). docs/design.md, \"The phone in V's hand: test\""
     },
     {
      "name": "M4 test (switching apps, pages, the sample app Night City Now)",
      "waits": "owner",
      "ref": "MB9",
      "steps": 11,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "(MB9) In the game and on the owner's Android phone; about 15 minutes; 3 look steps. Deployed 2026-12-28 through EDGEdeck (the owner's go): the test zips rebuilt that day from main dda1698 (EDGEmobile-0.2.0-draft.zip with EDGEphone.archive, Chooms-0.2.0-draft.zip, NightCityNow-0.1.0-draft.zip), REDnode 0.105.3 in the game. Built 2026-12-26 (0ac0899 to b67d692); 22 new checks in the apps mode passed (226 offline then, 243 now). docs/design.md, M4 test; on the Current Tests page (#MB9)"
+     "note": "(MB9) Step 1 passed by EDGEweb's run in the game on 2026-12-29 (handoff MB9-M4-r1). Steps 2 to 7 need clicks inside EDGEphone's screen, an inner page, which REDnode's tools give after 0.106.0 (then EDGEweb runs them); steps 8 to 11 need the owner's Android phone; 3 look steps (3, 9, 10). About 15 minutes. The test builds deployed through EDGEdeck 2026-12-28 (EDGEmobile 0.2.0 with EDGEphone, Chooms! 0.2.0, Night City Now 0.1.0, from main dda1698). Built 2026-12-26 (0ac0899 to b67d692). docs/design.md, M4 test; on the Current Tests page (#MB9)"
     },
     {
      "name": "M5 test (installing the app on the phone)",
@@ -10898,13 +10898,8 @@ window.EDGE_STATUS = {
      "since": "2026-11-25"
     },
     {
-     "ref": "MB8",
-     "what": "Run step 8 of the phone in V's hand test in the game: take the phone out, then load a save; V should stand free with no phone or screen floating (docs/design.md, \"The phone in V's hand: test\"; about 2 minutes; a woman V). Steps 1 to 7 and 9 passed in EDGEweb's run of 2026-12-28. On the Current Tests page (#MB8)",
-     "since": "2026-12-28"
-    },
-    {
      "ref": "MB9",
-     "what": "Run the M4 test in the game and on your Android phone: switching apps, pages, the sample app Night City Now (docs/design.md, M4 test; 11 steps, 3 of them looks; about 15 minutes). On the Current Tests page (#MB9)",
+     "what": "Run the M4 test from step 2, in the game and on your Android phone: switching apps, pages, the sample app Night City Now (docs/design.md, M4 test; step 1 passed by EDGEweb's run; 10 steps left, 3 of them looks; about 15 minutes). Steps 2 to 7 EDGEweb can run once REDnode's tools click inside the phone's screen (after 0.106.0); 8 to 11 need your phone. On the Current Tests page (#MB9)",
      "since": "2026-12-28"
     },
     {
@@ -10930,17 +10925,16 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-28 (MB8 first run by EDGEweb in the game: steps 1 to 7 and 9 passed, step 8 left; the screen's default width 67.5 mm; the 0.2.0 test builds deployed through EDGEdeck; MB9 the M4 test)",
+   "checkedBy": "EDGEmobile session, 2026-12-29 (the phone in V's hand passed by EDGEweb's runs, all nine steps; a stale message after a load fixed on main; M4's step 1 passed by its run; the phone clip gate met)",
    "currentTestCount": {
-    "tests": 4,
-    "steps": 40,
+    "tests": 3,
+    "steps": 38,
     "refs": [
      "MB6",
      "MB7",
-     "MB8",
      "MB9"
     ],
-    "counted": "2026-12-28"
+    "counted": "2026-12-29"
    }
   },
   {

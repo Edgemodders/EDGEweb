@@ -26,12 +26,12 @@ window.EDGE_PHASES["EDGEmobile"] = {
      "url": "https://edgemodders.github.io/EDGEmobile/mobile-apps.html"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "tests": [
     {
      "name": "M4 test (switching apps, pages, the sample app Night City Now)",
      "where": "in the game, and on your Android phone",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "ref": "MB9",
      "time": "about 15 minutes",
@@ -46,7 +46,8 @@ window.EDGE_PHASES["EDGEmobile"] = {
       {
        "n": "1",
        "do": "Start the game and load a save. Open EDGEphone (the phone in the game).",
-       "expect": "Night City Now's icon beside Chooms! and Settings."
+       "expect": "Night City Now's icon beside Chooms! and Settings.",
+       "done": true
       },
       {
        "n": "2",
@@ -99,6 +100,7 @@ window.EDGE_PHASES["EDGEmobile"] = {
        "expect": "Chooms! works as before."
       }
      ],
+     "result": "Step 1 passed by EDGEweb's run in the game on 2026-12-29. Steps 2 to 7 wait for clicks by script inside EDGEphone's screen (REDnode, after 0.106.0) or for you; 8 to 11 need your phone.",
      "report": "Pass or Fail on each step of the Current Tests page (#MB9), with a note for anything odd; for the three looks, yes or no.",
      "source": "EDGEmobile docs/design.md, \"M4 test\""
     }
