@@ -217,7 +217,7 @@ An option with nothing after it (`then: []`) ends the scene, and the beat carrie
 
 So at a high level, `hard` asks for 20, the top of the scale. For a check most players can pass, use `easy` or `medium`.
 
-{% include shot.html caption="Kinds of options in the game" shows="A choice in the game with five options: a yellow one, a white one, one with the Corpo lifepath tag, a dimmed Body check showing 15 / 20, and one with a 500 eddies price tag." %}
+{% include shot.html caption="Kinds of options in the game" src="/assets/shots/edgequest/story-file-kinds-of-options-in-the-game.png" alt="A choice in the game with six options: Look closer and Go inside in yellow, one with the Corpo lifepath tag, a passed Body check with the attribute's icon and 15, one with a 500 eddies price tag, and a plain white one." shows="A choice in the game with five options: a yellow one, a white one, one with the Corpo lifepath tag, a dimmed Body check showing 15 / 20, and one with a 500 eddies price tag." %}
 
 ## Facts
 

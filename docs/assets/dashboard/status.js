@@ -148,9 +148,9 @@ window.EDGE_STATUS = {
  "shots": {
   "asOf": "2026-12-29",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
-  "taken": 427,
-  "missing": 56,
-  "game": 35,
+  "taken": 428,
+  "missing": 55,
+  "game": 34,
   "editor": 21,
   "byTool": [
    {
@@ -179,14 +179,14 @@ window.EDGE_STATUS = {
     "editor": 0
    },
    {
-    "tool": "EDGEquest",
-    "game": 4,
-    "editor": 0
-   },
-   {
     "tool": "EDGEmat",
     "game": 1,
     "editor": 2
+   },
+   {
+    "tool": "EDGEquest",
+    "game": 3,
+    "editor": 0
    },
    {
     "tool": "EDGEanim",
@@ -4391,7 +4391,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "RB5",
-     "note": "First run 2026-12-15 on the dev PC: steps 2 to 9 passed (particle, effect, decal, a collision block V stands on, a crate with a fitted collision box, copies of a cooked mesh, a destructible and an entity). Step 1, the light, not seen: baked lights lit no channel, fixed on main (ba33698, unverified). Steps 10 to 13, edits of the game's own objects, could not be judged (ArchiveXL applied them all, but the steps did not lead to the objects). A second version, each edited object with an untouched copy beside it, a marker and a map, waits on the owner's screenshots of the hall"
+     "note": "First run 2026-12-15 on the dev PC: steps 2 to 9 passed (particle, effect, decal, a collision block V stands on, a crate with a fitted collision box, copies of a cooked mesh, a destructible and an entity). Step 1, the light, not seen: baked lights lit no channel, fixed on main (ba33698, unverified). Steps 10 to 13, edits of the game's own objects, could not be judged (ArchiveXL applied them all, but the steps did not lead to the objects). A second version, each edited object with an untouched copy beside it, a marker and a map, waited on pictures of the hall: EDGEweb took them in the game on 2026-12-29, with a map of the edited objects (Projects\\REDbridgeSceneTest\\hall-2026-12-29). Next: REDbridge's session builds it"
     },
     {
      "name": "Probe and REDcode's smoke test on the 0.15.0 build",
@@ -4621,7 +4621,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "RB5",
-     "what": "With the game running, start a REDnode test session so REDbridge's session can look over the hall outside V's apartment door; then run the test mod's second version: the light, the game's own things moved, scaled and restyled, a road, a cable, a traffic lane and a patch of terrain",
+     "what": "Start REDbridge's session and ask it to build the test mod's second version (the light, the game's own things moved, scaled and restyled, a road, a cable, a traffic lane and a patch of terrain); then close the game once for its deploy, and EDGEweb runs it at a granted test session. The hall outside V's apartment is looked over: EDGEweb took its pictures and a map on 2026-12-29 (Projects\\REDbridgeSceneTest\\hall-2026-12-29)",
      "since": "2026-12-14"
     },
     {
