@@ -927,7 +927,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       { "n": "10", "do": "Clear both; open the Command Palette and type `EDGEmods`", "expect": "EDGEmods: Search... and EDGEmods: Open a mod..., no Find a mod; Clear the Search and Clear the Filter only while each is on; one Search... and one Filter... (the filled buttons' own commands not listed); Open a mod... opens a picker" }
      ],
      "report": "The step that went otherwise, with a picture in the HUD theme.",
-     "result": "Partly run: by EDGEweb's script in EDGEkit on 2026-12-21 (the VSIX of a29f752), steps 1, 3, 4 and 8 to 10 as expected; steps 2 and 5 to 7 as expected but the header line, which VS Code does not draw for a view alone in its container (MD17, the owner's call). Two small points it saw fixed at cc75d7b (the Clear buttons first in the title bar; an empty focused box cyan). Automated: 56 extension tests; the panel alone, 26 checks in headless Chrome.",
+     "result": "Passed: by EDGEweb's run on 2026-12-24 (the 0.1.1 VSIX of bc4c3ad) and the owner's look and ruling on the header line on 2026-12-25 (MD17); steps 5 and 10, with the filled magnifier, passed by EDGEweb's run on 2026-12-28 (1e00923). Before that, partly run by EDGEweb's script in EDGEkit on 2026-12-21 (the VSIX of a29f752): steps 1, 3, 4 and 8 to 10 as expected; steps 2 and 5 to 7 as expected but the header line, which VS Code does not draw for a view alone in its container (MD17, the owner's call). Two small points it saw fixed at cc75d7b (the Clear buttons first in the title bar; an empty focused box cyan). Automated: 56 extension tests; the panel alone, 26 checks in headless Chrome.",
      "source": "EDGEmods docs/testing.md, test 10"
     }
    ]
