@@ -11929,10 +11929,9 @@ window.EDGE_STATUS = {
     {
      "name": "The game's own sunlight in our darkness (Jack-in spike 0.10.16)",
      "steps": 8,
-     "status": "not run",
-     "ranBy": "owner",
-     "note": "EDGEspace spike/NOTES.md, \"The game's sunlight in our darkness\". In the game: at two new sites the game's directional light is left on in orange, with no disc and a black sky, at nine strengths chosen by the clock (the right one is not known), the second site with the sun's turn set to 90 degrees. Asks: does it light V's gun and props, at which strength, from which side, and through our sky dome. The archive was read back after packing; nothing of it was run. In the dev PC's game since 2026-12-25 (copied while it was closed)",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "EDGEweb's run in the game, through REDnode, 2026-12-28",
+     "note": "Passed by EDGEweb's run on 2026-12-28 (Jack-in spike 0.10.16, REDnode 0.105.3, game 2.51), all 8 steps: the game's own sun lights the props, V's hands and V's gun in our darkness, best at strengths 5 to 7, and turning the sun works. Two things to mend before a level uses it: the sky dome shades it, and the horizon band takes light it should not (EDGEspace docs/design.md). EDGEspace spike/NOTES.md, \"The game's sunlight in our darkness\". In the game: at two new sites the game's directional light is left on in orange, with no disc and a black sky, at nine strengths chosen by the clock (the right one is not known), the second site with the sun's turn set to 90 degrees. Asks: does it light V's gun and props, at which strength, from which side, and through our sky dome",
      "ref": "ES9"
     },
     {
@@ -12023,7 +12022,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES9",
-     "what": "Run the light tests in the game: Jack-in spike 0.10.16, on the Current Tests page: the game's own sunlight in our darkness (8 steps, ES9-SUN), then the lights of our own (7 steps, ES9). Look: does orange light fall on the props or V's gun, and from which strength?",
+     "what": "Run the test of our own lights in the game: Jack-in spike 0.10.16, 7 steps on the Current Tests page (ES9). The game's own sunlight passed on 2026-12-28, so these lights matter less. Look: at which reach and distance does a light of ours stop showing?",
      "since": "2026-12-14"
     },
     {
@@ -12053,8 +12052,8 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 7,
-    "steps": 98,
+    "tests": 6,
+    "steps": 90,
     "refs": [
      "ES4",
      "ES5",
