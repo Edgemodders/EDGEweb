@@ -2148,11 +2148,11 @@ window.EDGE_STATUS = {
     },
     {
      "name": "A test session's boxes: an assistant uses REDnode's own windows by the boxes the player ticks",
-     "steps": 9,
+     "steps": 11,
      "status": "not run",
      "waits": "owner",
      "ref": "RN56",
-     "note": "Built 2026-12-28 in REDnode 0.106.0 (abaa92e) with REDagent 0.4.8 (42fbe80), from EDGEweb's ask and the owner's six boxes (look, mods, code, saves, agent, tools; a $2.00 REDagent cap counted by REDnode). Two reviews before commit, their findings fixed. In EDGEdeck's library as rednode-19 and redagent, not deployed. Mock check scratchpad t106/run.sh (28, dev and packaged host). docs/game-tests.md, 'A test session's boxes: test'."
+     "note": "11 steps since 2026-12-29: RN55's steps left (the tools box, the late Allow) folded in. Built 2026-12-28 in REDnode 0.106.0 (abaa92e) with REDagent 0.4.8 (42fbe80), from EDGEweb's ask and the owner's six boxes (look, mods, code, saves, agent, tools; a $2.00 REDagent cap counted by REDnode). Two reviews before commit, their findings fixed. In EDGEdeck's library as rednode-19 and redagent, not deployed. Mock check scratchpad t106/run.sh (28, dev and packaged host). docs/game-tests.md, 'A test session's boxes: test'."
     }
    ],
    "ownerSpotTests": [],
@@ -2529,7 +2529,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RN56",
-     "what": "Say yes to deploying REDnode 0.106.0 and REDagent 0.4.8 (the game closed), then the test session boxes' test with an assistant driving: 9 steps, REDnode docs/game-tests.md, 'A test session's boxes: test'",
+     "what": "Say yes to deploying REDnode 0.106.0 and REDagent 0.4.8 (the game closed), then the test session boxes' test with an assistant driving: 11 steps, RN55's rest folded in, REDnode docs/game-tests.md, 'A test session's boxes: test'",
      "since": "2026-12-28",
      "done": null
     },
