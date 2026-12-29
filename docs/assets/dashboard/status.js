@@ -12245,12 +12245,12 @@ window.EDGE_STATUS = {
      "note": "Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
     },
     {
-     "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.0)",
-     "steps": 6,
-     "status": "not run",
+     "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.4)",
+     "steps": 5,
+     "status": "partly run",
      "waits": "owner",
      "ref": "FX31",
-     "note": "Built 2026-12-24 for the owner's mod: their clip draw_test (Finger Draw Test project, V's woman skeleton) in a workspot on V, and a line on the fingertip (RightHandIndex3) drawing from 2.0 to 3.33 s, the owner's timing, in four looks; attached to fx_right_hand shifted to the fingertip from V's live bones, or moved to it by the app. Probe: tools/build-finger.mjs, apps/edgefx-finger. docs/testing.md, Signs in the air, The owner's clip, on the fingertip"
+     "note": "Run 3, EDGEweb's run in the game on edgefx-finger 0.1.4, 2026-12-28: steps 1, 2, 3 and 5 as expected; the triangle closes (lag 0.15 s, the lines drawing to 3.40 s), with V's weapon put away. Runs 1 and 2 drew early (fixed in 0.1.3 and 0.1.4). Left: the owner's choice of look. Built 2026-12-24 for the owner's mod: their clip draw_test (Finger Draw Test project, V's woman skeleton) in a workspot on V, and a line on the fingertip (RightHandIndex3) drawing from 2.0 to 3.33 s, the owner's timing, in four looks; attached to fx_right_hand shifted to the fingertip from V's live bones, or moved to it by the app. Probe: tools/build-finger.mjs, apps/edgefx-finger. docs/testing.md, Signs in the air, The owner's clip, on the fingertip"
     },
     {
      "name": "The wiki's book in the side bar's header (EDGEfx 0.1.1)",
@@ -12690,7 +12690,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX31",
-     "what": "In the game: switch on EDGEfx finger drawing, add its test archive, and watch V draw the triangle from your clip draw_test with a line on her fingertip, in four looks (6 steps, on the Current Tests page)",
+     "what": "Choose the look for your finger drawing mod: Neon, Lightning 1, Lightning 2 or Fire (EDGEweb ran the rest in the game on 0.1.4: the triangle closes). Pictures on EDGEweb's results page; Sitting 18 on the Current Tests page",
      "since": "2026-12-24"
     },
     {
