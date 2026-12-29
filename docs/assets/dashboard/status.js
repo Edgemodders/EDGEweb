@@ -12342,9 +12342,8 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES11",
-     "what": "For the first visit to a level (B1): make a new save in the game with V on a street in Night City, out of any vehicle. EDGEweb runs the 13 steps from it (Current Tests page, ES11). The app and the level First Visit are in the game since 2026-12-29",
-     "since": "2026-12-28",
-     "done": "2026-12-29"
+     "what": "The first visit to a level (B1): steps 1 to 5 and 9 to 13 passed on 2026-12-29, from the save you made. EDGEweb runs steps 6 to 8 again, the ring, with the mended level in the game since 2026-12-29 (Current Tests page, ES11). Nothing for you to do, unless the ring's brightness turns out to be a matter of taste",
+     "since": "2026-12-28"
     },
     {
      "ref": "ES12",
@@ -12370,7 +12369,9 @@ window.EDGE_STATUS = {
    "currentTestCount": {
     "tests": 1,
     "steps": 3,
-    "refs": [],
+    "refs": [
+     "ES11"
+    ],
     "counted": "2026-12-29"
    }
   },
