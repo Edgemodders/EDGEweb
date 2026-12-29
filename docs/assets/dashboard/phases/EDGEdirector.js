@@ -1324,15 +1324,12 @@ window.EDGE_PHASES["EDGEdirector"] = {
   },
   "MA": {
    "summary": "A clip made in REDcode or EDGEanim plays on a scene's actors in the game, between the game's own clips, as it does in the preview. A scene keeps a packed copy of its made clips beside its file, and the game app swaps it into the running game before the cast is spawned.",
-   "built": "The plan was agreed by the owner on 2026-12-20 and built that day as EDGEdirector 0.0.62 to 0.0.66 with the game app 0.12.1. The round by script in VS Code passed on 2026-12-21. In the game, EDGEweb's runs of 2026-12-28 showed L1 to L5, L7 and L8 as expected: a made clip plays, from the project and from the Library with VS Code closed, and a clip changed in REDcode plays changed.",
+   "built": "The plan was agreed by the owner on 2026-12-20 and built that day as EDGEdirector 0.0.62 to 0.0.66 with the game app 0.12.1. The round by script in VS Code passed on 2026-12-21. In the game, EDGEweb's runs of 2026-12-28 showed L1 to L5, L7 and L8 as expected: a made clip plays, from the project and from the Library with VS Code closed, and a clip changed in REDcode plays changed. L6 passed by EDGEweb's run on 2026-12-29: nothing differs with REDcode's packed copy also in the game.",
    "left": [
-    "The owner's L6: the same clip in the scene's own archive and in REDcode's packed project in the game at once",
     "A made clip whose animation's name is not in its file plays nothing and says nothing: a check when the clips are written",
     "The still hold at a made clip's end (the plan's M4)"
    ],
-   "waitsOn": [
-    "The owner: L6, on the Current Tests page"
-   ],
+   "waitsOn": [],
    "notes": "Not in it: V as an actor, root motion, clips for two people together.",
    "links": [
     {
@@ -1350,9 +1347,9 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "updated": "2026-12-29",
    "tests": [
     {
-     "name": "Test L: Made animations in the game, what is left",
-     "status": "partly run",
-     "ranBy": "owner",
+     "name": "Test L: Made animations in the game",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the game",
      "ref": "DR23",
      "time": "about 10 minutes",
@@ -1371,7 +1368,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
       }
      ],
      "report": "Whether anything differs with the clip in two archives.",
-     "result": "L1 to L5, L7 and L8 as expected by EDGEweb's runs in the owner's game on 2026-12-28. L6 is not run.",
+     "result": "Passed by EDGEweb's runs in the owner's game: L1 to L5, L7 and L8 on 2026-12-28, L6 on 2026-12-29 (the extension 0.0.82, the game app 0.12.1, REDnode 0.105.3). In L6 the packed file was put in by EDGEweb's test session, not by REDcode's own swap.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test L"
     }
    ]
