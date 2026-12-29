@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "releaseDecisions": {
   "url": "https://claude.ai/artifact/4XtjAT3w2U53cTpkDJwMCW"
  },
@@ -399,16 +399,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-15",
    "updated": "2026-12-25"
-  },
-  {
-   "repo": "EDGEfx",
-   "number": 1,
-   "title": "An API for other extensions: make, change and play an effect (for EDGEfactory's blocks)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-25",
-   "updated": "2026-12-26"
   },
   {
    "repo": "EDGEkit",
@@ -1071,7 +1061,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.105.1",
    "lastTagDate": "2026-12-28",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 11,
+   "commitsSinceTag": 14,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2592,7 +2582,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 100,
+   "commitsSinceTag": 101,
    "sessions": [
     "REDcode"
    ],
@@ -5219,7 +5209,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.14.0",
    "lastTagDate": "2026-11-27",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 115,
+   "commitsSinceTag": 117,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -6032,9 +6022,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EB24",
-     "done": "2026-12-29",
      "what": "On 0.14.1 test 42 (deployed 2026-12-26), stand at the box_scene crates with Box Scene closed and tell the session: it picks the bake's entry 0 through EDGEbuilder's service and checks Selected Node names the sector, not its hash (\"A bake's sector record\", R1). docs/testing.md",
-     "since": "2026-12-26"
+     "since": "2026-12-26",
+     "done": "2026-12-29"
     }
    ],
    "risks": [
@@ -6456,7 +6446,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 69,
+   "commitsSinceTag": 72,
    "sessions": [
     "EDGEmat"
    ],
@@ -7189,8 +7179,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-26",
-   "commitsSinceTag": 76,
+   "lastCommit": "2026-12-29",
+   "commitsSinceTag": 78,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -7752,7 +7742,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.5",
    "lastTagDate": "2026-12-17",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 37,
+   "commitsSinceTag": 39,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -8960,7 +8950,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 208,
+   "commitsSinceTag": 221,
    "sessions": [
     "EDGEfab"
    ],
@@ -12361,7 +12351,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 54,
+   "commitsSinceTag": 64,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -13219,7 +13209,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-29",
-   "commitsSinceTag": 2336,
+   "commitsSinceTag": 2362,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
