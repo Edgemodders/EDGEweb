@@ -60,7 +60,7 @@ You do this the first time only. After that, **Play Live** just plays.
 
 {% include shot.html src="/assets/shots/edgefx/install-app.webp" caption="Install App" alt="A copy's page in VS Code, and at the bottom right a warning notice: EDGEfx's small app for REDnode is not running in the game. Install it, or switch EDGEfx on in REDnode's Mod Manager if it is there. Its buttons are Install App and How to Play Live." shows="The notice EDGEfx's small app for REDnode is not running in the game, with the buttons Install App and How to Play Live." %}
 
-{% include shot.html caption="REDnode asks the first time" shows="In the game, REDnode's Editor request window asking whether EDGEfx may call its app, with Allow and Deny." %}
+{% include shot.html src="/assets/shots/edgefx/play-rednode-asks-the-first-time.webp" caption="REDnode asks the first time" alt="A dark window over the game, titled A tool asks to call a mod: EDGEfx on this PC asks to call EDGEfx, a mod you have installed. Allow lasts until REDnode restarts. Press F10 to use the mouse here. Its buttons are Deny and Allow." shows="In the game, REDnode's Editor request window asking whether EDGEfx may call its app, with Allow and Deny." %}
 
 {% include shot.html src="/assets/shots/edgefx/play-the-archives-permission.png" caption="The archives permission" alt="REDnode's Mod Manager with EDGEfx chosen, and at the bottom right its one permission, swapping archives in the game's mod folder while the game runs, switched to Allowed." shows="REDnode's Mod Manager (F10) with EDGEfx selected and its permission, swapping archives in the game's mod folder while the game runs, switched to Allowed." %}
 

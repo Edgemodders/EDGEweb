@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEfx
 order: 1
 description: "What EDGEfx needs, what each feature needs, installing it in VS Code, the first read of the game's effects, setting up Play Live with REDnode, Game Tab, an OpenAI key for pictures from words, updating and uninstalling."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Install and set up <span class="y">EDGEfx</span>
@@ -152,7 +152,7 @@ You can also install it before you start the game: **Install App in the Game...*
 
 Press **Play Live** again. The first time, REDnode asks in the game, in its **Editor request** window, whether EDGEfx may play there. Press **Allow**. Your answer holds until the game closes, so REDnode asks again each time the game is restarted.
 
-{% include shot.html caption="REDnode asks in the game" shows="In the game, REDnode's Editor request window asking whether EDGEfx may call its app, with the Allow button, and the game's world behind it." %}
+{% include shot.html src="/assets/shots/edgefx/play-rednode-asks-the-first-time.webp" caption="REDnode asks in the game" alt="A dark window over the game, titled A tool asks to call a mod: EDGEfx on this PC asks to call EDGEfx, a mod you have installed. Allow lasts until REDnode restarts. Press F10 to use the mouse here. Its buttons are Deny and Allow." shows="In the game, REDnode's Editor request window asking whether EDGEfx may call its app, with the Allow button, and the game's world behind it." %}
 
 **You should see** the effect play 4 m in front of V (12 m for an explosion), and **Stop** with the effect's name in VS Code's status bar.
 

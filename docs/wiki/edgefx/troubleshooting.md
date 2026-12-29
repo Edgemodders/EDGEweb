@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEfx
 order: 13
 description: "What to do when EDGEfx's list of effects is not read, Play Live says the app is not running, nothing shows in the game, Game Tab or pictures from words are missing, OpenAI refuses, the check's report says Fix cannot, or Claude Code can't see EDGEfx's tools."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Troubleshooting <span class="y">EDGEfx</span>
@@ -70,7 +70,7 @@ When the game doesn't play, EDGEfx says why. Most of its notices have **How to P
 | "The one before is still on its way to the game." | One effect goes to the game at a time. Wait a moment, then press again |
 | "Try in Game needs a REDcode that can pack. Update REDcode in the Extensions view." | Your copies are packed by REDcode. Update it |
 
-{% include shot.html caption="REDnode asks in the game" shows="In the game, REDnode's Editor request window asking whether EDGEfx may call its app, with Allow and Deny. Taken the first time Play Live is pressed after the game starts." %}
+{% include shot.html src="/assets/shots/edgefx/play-rednode-asks-the-first-time.webp" caption="REDnode asks in the game" alt="A dark window over the game, titled A tool asks to call a mod: EDGEfx on this PC asks to call EDGEfx, a mod you have installed. Allow lasts until REDnode restarts. Press F10 to use the mouse here. Its buttons are Deny and Allow." shows="In the game, REDnode's Editor request window asking whether EDGEfx may call its app, with Allow and Deny. Taken the first time Play Live is pressed after the game starts." %}
 
 ### Install App
 
