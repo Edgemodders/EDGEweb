@@ -12196,8 +12196,8 @@ window.EDGE_STATUS = {
      "name": "The trip spike (Jack-in spike 0.4.1)",
      "steps": 8,
      "status": "partly run",
-     "ranBy": "the owner, 2026-12-14; EDGEweb's run in the game, 2026-12-28",
-     "note": "Run again by EDGEweb on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), four trips: the trip works each time, but steps 3 and 6 failed: the game's warp is over before the swap, so the swap shows going in and coming out. No polished floor is seen (step 4, unsure). The mend, a black sheet that closes behind the warp, is in 0.10.18: built, not in the game. Left: the ice sound (step 2, the owner's ears), and steps 3, 4 and 6 again with 0.10.18. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
+     "ranBy": "the owner, 2026-12-14; EDGEweb's runs in the game, 2026-12-28 and 29",
+     "note": "Run again by EDGEweb on 2026-12-28 (0.10.16, REDnode 0.105.3, game 2.51), four trips: the trip works each time, but steps 3 and 6 failed: the game's warp is over before the swap, so the swap shows going in and coming out. No polished floor is seen (step 4, unsure). The mend, a black sheet that closes behind the warp, is in 0.10.18: built, not in the game. Step 2, the ice sound, passed by EDGEweb's run on 2026-12-29 (0.10.16): the game accepted the sound and loaded its recording as V got in; nobody has listened for it. Left: steps 3, 4 and 6 again with 0.10.18, by EDGEweb, once it is in the game; that needs the owner's yes and no restart. Before that: The README of Projects\\CyberspaceSpike on the dev PC, \"The trip spike\". In the game: the freezer with the game's own ice bath in it; Jack in, V lies in the tub about 7 s, a curtain falls (two rectangles drawn with ink), and V stands in the first spike's point cloud room on the polished floor at the tub's place; \"Jack out\" brings V back into the tub and out of it. Run on 2026-12-14 with 0.4.1 (game 2.51): the whole trip ran in and out, the choices showing, and the ice looks right. Left: the game's own transition over the swap and the sound of the ice, in the trip (0.4.2 and later; steps 2 and 3 on the Current Tests page). The app in the dev PC's game is 0.10.16",
      "waits": "owner",
      "ref": "ES7"
     },
@@ -12261,7 +12261,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's runs in the game: what is left of the trip (ES7)"
+    "The owner's yes to two builds going into the game: Jack-in spike 0.10.18, for the rest of the trip (ES7), and the app with the level First Visit, for the first visit to a level (ES11)"
    ],
    "ownerActions": [
     {
@@ -12300,7 +12300,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES7",
-     "what": "In the game, Jack-in spike 0.10.16: listen for the ice sound as V climbs into the tub (step 2 on the Current Tests page, ES7). The trip was run by EDGEweb on 2026-12-28: it works, but the swap shows; steps 3, 4 and 6 are asked again when the mend (0.10.18) is in the game",
+     "what": "Say yes to Jack-in spike 0.10.18 going into the game (two files, no restart). EDGEweb then runs what is left of the trip: steps 3, 4 and 6, does the swap stay hidden going in and coming out, and is there a floor. The rest of the trip has passed, the ice sound by EDGEweb's run on 2026-12-29",
      "since": "2026-12-14"
     },
     {
@@ -12342,12 +12342,10 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 9,
-    "refs": [
-     "ES7"
-    ],
-    "counted": "2026-12-28"
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
+    "counted": "2026-12-29"
    }
   },
   {
