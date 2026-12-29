@@ -3,7 +3,7 @@ title: Using REDagent
 section: REDagent
 order: 3
 description: "Find your way around REDagent's chat window: what to ask, changes and Undo, saved chats, and every control in one table."
-reviewed: 2026-11-25
+reviewed: 2026-12-28
 ---
 
 # Using <span class="y">REDagent</span>
@@ -21,6 +21,8 @@ New to REDagent? Start with [Your first mod](first-mod.html). This page is the t
 ## The window
 
 Press **F10** in the game: a cursor appears, and REDagent's window shows on the right. Press **Esc** to go back to playing. The window hides while you play, unless you switch on **Pin to HUD** for REDagent in REDnode's Mod Manager.
+
+The window's **✕** switches REDagent off; switch it on again in the launcher (from REDagent 0.4.7). Drag the window's lower right corner to make it larger or smaller (420 x 480 at the smallest); REDnode keeps the size across starts.
 
 If you closed the window, press **F10**, open the launcher (the **REDNODE** tab), switch on **Mod Manager** and press **Show** on REDagent. **Pin to launcher** there gives REDagent its own entry in the launcher.
 

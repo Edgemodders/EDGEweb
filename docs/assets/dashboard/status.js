@@ -873,7 +873,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The in-game modding agent: Claude in the game, writing, running and fixing REDnode mods with the player",
    "stage": "released",
-   "version": "0.4.4",
+   "version": "0.4.7",
    "lastTag": "v0.4.6",
    "lastTagDate": "2026-11-25",
    "lastCommit": "2026-12-26",
@@ -954,30 +954,11 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.4.7",
-    "needs": [
-     "0.4.7 is built and checked in the game (a close button and a resizable window, passed 2026-12-11 on the dev PC with REDnode 0.92.1 on game 2.51); only the owner's go is left"
-    ],
-    "state": "ready",
-    "gates": [
-     {
-      "what": "0.4.7's window checked in the game: its close button, and resizing (added 2026-12-11)",
-      "done": "2026-12-11"
-     },
-     {
-      "what": "The owner's Nexus account fixed (the owner said so on 2026-12-10)",
-      "refs": [
-       "ER2"
-      ],
-      "go": true,
-      "done": "2026-12-10"
-     },
-     {
-      "what": "The owner's go",
-      "go": true
-     }
-    ],
-    "gatesBy": "REDnode session (Claude), 2026-12-11"
+    "version": null,
+    "needs": [],
+    "state": "nothing gathered",
+    "gates": [],
+    "gatesBy": "REDnode session (Claude), 2026-12-28"
    },
    "handTests": [
     {
@@ -1072,7 +1053,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-21"
     }
    ],
-   "checkedBy": "REDnode session (Claude), 2026-12-28 (RA3, the OpenCode spike in the game, added as a hand test and owner action). REDnode session (Claude), 2026-12-26 (C7 OpenCode spike, REDagent d5d1dd3). REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
+   "checkedBy": "REDnode session (Claude), 2026-12-28 (REDagent 0.4.7 released at the owner's go, run 52417346104: GitHub v0.4.7 with its zip, Nexus 35670 0.4.7 primary and 0.4.6 archived; the wiki brought to 0.4.7). REDnode session (Claude), 2026-12-28 (RA3, the OpenCode spike in the game, added as a hand test and owner action). REDnode session (Claude), 2026-12-26 (C7 OpenCode spike, REDagent d5d1dd3). REDnode session (Claude), 2026-12-11 (0.4.7's window passed in game: close button and resizing; c1946b9), REDnode session (Claude), 2026-12-08 (release gates checked against the repos, EDGEweb's ask), REDnode session, 2026-11-25 (REDagent 0.4.6 released; the wiki brought up to it)",
    "currentTests": "https://claude.ai/artifact/1CR7zTjn7YxDEK7LcmMg95#redagent",
    "currentTestCount": {
     "tests": 1,
