@@ -7470,6 +7470,14 @@ window.EDGE_STATUS = {
      "ref": "EQ23"
     },
     {
+     "name": "Filled icons and folded rows in the views (branch study/storyboard-graph)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "Built 2026-12-28 at b971bda on tonight's rules: the magnifier (EDGEweb's edge-search-filled.ttf) and the funnel filled while a search or a filter is on, and a row folded under either staying folded through new words and Clear (core/openRows.ts, unit-checked). Editor only, for EDGEweb's script",
+     "waits": "script"
+    },
+    {
      "name": "One Clear button (the EDGE rule of 2026-12-23)",
      "steps": 5,
      "status": "passed",
