@@ -8249,6 +8249,9 @@ window.EDGE_STATUS = {
     "gates": [
      {
       "what": "The tools' top header: EK8 passed (8.1 to 8.3 the owner, 8.4 to 8.7 EDGEweb's run, test build 6b5845e)",
+      "refs": [
+       "EK8"
+      ],
       "done": "2026-12-29"
      },
      {
@@ -8394,6 +8397,12 @@ window.EDGE_STATUS = {
      "ref": "EK7",
      "what": "Install EDGEkit's .deb on the Linux laptop and run steps 7.1 to 7.9 (EDGEkit alone; REDcode and EDGEdeck have no Linux build yet). Only the .deb of run 49664811444: earlier ones add Microsoft's apt repository",
      "since": "2026-12-15"
+    },
+    {
+     "ref": "EK8",
+     "what": "Run EDGEkit's test 8 on this PC: install the 1.143.4 test build (run 50973881643, E:\\Modding\\EDGEkit-build\\k5\\installer-50973881643) and the VSIXs of EDGEmat, EDGEfx and EDGEdirector, then check each tool's book in its side bar's top header (steps 8.1 to 8.7 on the Current Tests page)",
+     "since": "2026-12-22",
+     "done": "2026-12-29"
     }
    ],
    "risks": [
