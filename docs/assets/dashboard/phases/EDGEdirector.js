@@ -684,12 +684,12 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "url": "https://edgemodders.ai/wiki/edgedirector/adjust.html"
     }
    ],
-   "updated": "2026-12-07",
+   "updated": "2026-12-29",
    "tests": [
     {
      "name": "Test G: EDGEdirector in the game: pins",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "where": "in the game",
      "ref": "DR11",
      "time": "about 10 minutes",
@@ -746,7 +746,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
      ],
      "after": "The scene keeps its pins and its place at the first pin. Test D's last spot, S15, uses them in VS Code.",
      "report": "What you saw at each step, by its number.",
-     "result": "Not run in the game. The tests with a stand-in for the game, DR3 Pins (10 steps) and DR3 Pins in the editor (10 steps), passed by script.",
+     "result": "Passed by EDGEweb's runs in the owner's game (the game app 0.12.1, REDnode 0.105.3): G1 to G8 on 2026-12-28, and G1 again on 2026-12-29 with Hide all off: the pin stands in the world with its name and distance, and typing its name does not move V.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test G"
     },
     {
