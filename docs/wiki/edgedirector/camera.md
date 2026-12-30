@@ -32,6 +32,8 @@ A scene can take the game's view. Each clip on the **camera track** is a **shot*
 
 With **Through the Camera** off, each shot is drawn in the preview as a small camera shape with its frame. The shot under the playhead is yellow.
 
+{% include shot.html src="/assets/shots/edgedirector/camera-shots.png" caption="A camera track with two shots, and each shot's camera in the preview" alt="The EDGEdirector editor with two actors in the preview. A yellow camera shape on the left is the shot under the playhead and points at the first actor; a grey one on the right is the other shot; the pink one is the viewpoint, where V stands. Below, a pink camera lane holds Shot 1 and Shot 2, which glides in over 1 second, and the inspector shows Shot 2's numbers." %}
+
 ## Through the Camera
 
 **Through the Camera**, beside **Frame** in the preview, shows the scene as the camera track has it: the view is the shot under the playhead, and it cuts or glides as the scene plays. Where no shot is, it shows V's own view, from the scene's [viewpoint](preview.html#the-viewpoint).
