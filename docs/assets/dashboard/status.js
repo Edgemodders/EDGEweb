@@ -11074,7 +11074,7 @@ window.EDGE_STATUS = {
      "steps": 11,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "(MB9) Step 1 passed by EDGEweb's run in the game on 2026-12-29 (handoff MB9-M4-r1). Steps 2 to 7 need clicks inside EDGEphone's screen, an inner page, which REDnode's tools give after 0.106.0 (then EDGEweb runs them); steps 8 to 11 need the owner's Android phone; 3 look steps (3, 9, 10). About 15 minutes. The test builds through EDGEdeck: EDGEmobile and EDGEphone 0.2.0 from main b2007fe (2026-12-30), Chooms! 0.2.0 and Night City Now 0.1.0 from dda1698 (2026-12-28). Built 2026-12-26 (0ac0899 to b67d692). docs/design.md, M4 test; on the Current Tests page (#MB9)"
+     "note": "(MB9) Step 1 passed by EDGEweb's run in the game on 2026-12-29 (handoff MB9-M4-r1). Steps 2 to 7 need clicks inside EDGEphone's screen, an inner page, which REDnode's tools do not give yet: tried again on 0.106.3 on 2026-12-30, when step 1 passed again (window_input skips the router that carries the mouse into frames; REDnode mends it in its next build, then EDGEweb runs them; the owner may run them by hand, about 5 minutes, but need not); steps 8 to 11 need the owner's Android phone; 3 look steps (3, 9, 10). About 15 minutes. The test builds through EDGEdeck: EDGEmobile and EDGEphone 0.2.0 from main b2007fe (2026-12-30), Chooms! 0.2.0 and Night City Now 0.1.0 from dda1698 (2026-12-28). Built 2026-12-26 (0ac0899 to b67d692). docs/design.md, M4 test; on the Current Tests page (#MB9)"
     },
     {
      "name": "M5 test (installing the app on the phone)",
@@ -11238,7 +11238,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-30 (REDnode #77 and #78 shipped in 0.105.0, EDGEphone to use them next; the width and load fix in the game; phase pages brought up to date)",
+   "checkedBy": "EDGEmobile session, 2026-12-30 (MB9's steps 2 to 7 wait on REDnode's next build; REDnode #77 and #78 shipped in 0.105.0; the width and load fix in the game)",
    "currentTestCount": {
     "tests": 3,
     "steps": 38,
