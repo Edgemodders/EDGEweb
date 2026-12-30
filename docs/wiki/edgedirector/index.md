@@ -58,7 +58,7 @@ EDGEdirector reads the characters and animations from your own game and lets you
 | **Name places** with pins, and have actors and the scene follow them | [Adjusting and pins](adjust.html#pins) |
 | **Change the weather** for part of a scene | [Weather](weather.html) |
 | **Add sound**: your own sound files, and the game's own sounds | [Sound](sound.html) |
-| **Direct the camera**: shots the game's view cuts or glides to (built, not tested yet) | [Camera](camera.html) |
+| **Direct the camera**: shots the game's view cuts or glides to (built, not run in the game yet) | [Camera](camera.html) |
 
 Not built yet: a camera that moves during a shot, packing a scene into a mod other players install, and V acting in a scene in the game. The timeline already has script, video and AI tracks, which hold named blocks for now.
 
@@ -91,7 +91,7 @@ Not built yet: a camera that moves during a shot, packing a scene into a mod oth
 
 ## Status
 
-**Version 0.0.87 with the game app 0.13.0, not released (2026-12-30).** The camera track is new in it and has not been tested. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.88 with the game app 0.13.0, not released (2026-12-30).** The camera track is new in it and has not run in the game. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
@@ -109,7 +109,7 @@ Not built yet: a camera that moves during a shot, packing a scene into a mod oth
 | Sound | Yes | In VS Code and against a stand-in, by script: every step passed. By hand, the owner, in the editor, 2026-12-08: a sound file is heard in the preview, and Hear plays. A game sound heard when the preview plays (0.0.51): by script, measured and not heard (2026-12-29): it starts 0.1 to 0.3 seconds after its clip and stops with it; the first sound after a window opens came late, and with EDGEwave 0.6.0, which is not released yet, it comes within half a second (by script, 2026-12-29); with EDGEwave 0.5.0 the first one is still late. In the game, by script, measured with REDnode's sound trace and not heard (2026-12-29): a sound file starts at its clip and from its trim point, fades, stops at Pause and goes on at Resume, and fades out at Stop: passed |
 | Spoken lines with lip sync | Yes | In VS Code and against a stand-in, by script: every step passed. In the game, by script (2026-12-28): the subtitle, the moving face and the timing are right, and a new line is swapped in with no reload. Each voice starts at its line's time (measured, 2026-12-29). The lips fit the voice (measured, 2026-12-29). **Nobody has judged yet** whether a voice comes from where its speaker stands. An actor's lines need about 4.5 seconds between them: with the game app 0.12.1 a line with barely 4 could be left out; 0.12.2 has it wait and say it late (passed in the game by script). It needs EDGEquest's speaking scene writer, which is not released yet, and REDnode 0.105.3 or later |
 | Animations you made, in the game | Yes | In VS Code and against a stand-in, by script: every step passed. In the game, by script (2026-12-28): a made clip plays between the game's own, from the project and from the Library. Not tried: the same clip also packed into the game by REDcode |
-| Camera: shots, cuts and glides | Yes (0.0.87, the game app 0.13.0) | Not tested yet: its rules pass their automated tests and the page was looked at in a browser. Not run in VS Code or in the game. A camera that moves during a shot is not built |
+| Camera: shots, cuts and glides | Yes (0.0.87, the game app 0.13.0) | In the editor and against a stand-in, by script (2026-12-30): every step passed. Not run in the game. A camera that moves during a shot is not built |
 | Packing a scene into a mod | No | |
 
 "By script" means a Claude session ran the test's steps with real mouse and key presses, in a VS Code window or in the game app's page in a browser; nobody watched. A "stand-in" runs the game app's own code with no game and prints each thing it would ask the game to do. In the game, "by script" means a Claude session pressed the app's buttons in the owner's running game and read the result from pictures and from the game; it cannot hear. What needs ears is still to come. The full record is on [EDGEdirector's Tests page](https://edgemodders.github.io/EDGEdirector/testing.html).
@@ -132,6 +132,6 @@ What is known not to match yet between the preview and the game is listed on [Pl
 | [Weather](weather.html) | The weather track |
 | [Sound](sound.html) | Audio tracks: sound files and the game's own sounds |
 | [Spoken lines](lines.html) | An actor's line lane and the game's own lines on it (the editor's half; not in the game yet) |
-| [Camera](camera.html) | The camera track: shots, Through the Camera, cuts and glides (built, not tested yet) |
+| [Camera](camera.html) | The camera track: shots, Through the Camera, cuts and glides (built, not run in the game yet) |
 | [Settings, commands and keys](settings.html) | Every setting, command, view and key |
 | [Troubleshooting](troubleshooting.html) | When something does not work |

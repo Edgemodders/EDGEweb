@@ -13,7 +13,7 @@ reviewed: 2026-12-30
 
 A scene can take the game's view. Each clip on the **camera track** is a **shot**: where the camera stands, where it looks, and its lens. In the game the view cuts to each shot at its start, or glides to it, and comes back to V where no shot is.
 
-**Not tested yet.** The camera track was built on 2026-12-30 (0.0.87 with the game app 0.13.0). Its rules pass their automated tests and the page was looked at in a browser; it has not run in VS Code or in the game. The route in the game (a spawned camera, a cut, a glide, the view given back) was tried with a small trial package on 2026-12-28 and worked.
+**Not tested in the game yet.** The camera track was built on 2026-12-30 (0.0.87 with the game app 0.13.0). In the editor and against a stand-in for the game, a test by script passed all of its 20 steps that day. It has not run in the game. The route in the game (a spawned camera, a cut, a glide, the view given back) was tried with a small trial package on 2026-12-28 and worked.
 
 | On this page | |
 |---|---|
