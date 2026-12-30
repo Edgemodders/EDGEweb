@@ -373,13 +373,12 @@ window.EDGE_PHASES["EDGEspace"] = {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
    "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29. Nothing is released.",
    "left": [
-    "Points far from V: past about 130 m they rise and stretch (seen on 2026-12-30). A test level that looks for the cause is built",
-    "The second run of the level with many objects, once that is mended",
+    "The second run of the level with many objects: points far from V are mended since 2026-12-30, and not seen in the game yet",
     "Solid objects, objects V can walk on, and the Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "The owner's yes to put the test level Far Points in the game, with the game closed"
+    "The owner's yes to the mended level Many Objects taking the old one's place in the game, with the game closed"
    ],
    "links": [
     {
@@ -546,12 +545,12 @@ window.EDGE_PHASES["EDGEspace"] = {
      "where": "in the game",
      "status": "failed",
      "ranBy": "script",
-     "ref": "ES14",
+     "ref": "ES16",
      "time": "about 10 minutes",
      "cost": "nothing",
-     "what": "V goes into a level with 28 objects, and the look says whether each stands where the level has it, is as bright as it should be, and runs smoothly.",
+     "what": "V goes into a level with 29 objects, and the look says whether each stands where the level has it, is as bright as it should be, and runs smoothly.",
      "needs": [
-      "The app and the level Many Objects, both in the dev PC's game since 2026-12-30",
+      "The app, in the dev PC's game since 2026-12-29, and the mended level Many Objects, not in the game yet",
       "REDnode 0.92.0 or later, Codeware and ArchiveXL"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
@@ -579,7 +578,7 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "5",
        "do": "Look at these three, then at the larger things behind them.",
-       "expect": "Look: are the three as bright as the larger things, neither a white glare nor too faint? Say if they are brighter or fainter."
+       "expect": "Look: are the three as bright as the first large box on each side, neither a white glare nor too faint? Say if they are brighter or fainter."
       },
       {
        "n": "6",
@@ -589,7 +588,7 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "7",
        "do": "Look along the avenue.",
-       "expect": "Look: does a ring 20 m across stand over its start, and a very large pyramid at its far end?"
+       "expect": "Look: does a ring 20 m across stand over its start, and a very large pyramid at its far end? Does one more box stand far off to the left, 2 km away and small?"
       },
       {
        "n": "8",
@@ -619,20 +618,20 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 5, whether the small ones are brighter or fainter than the large ones.",
-     "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected. Steps 6, 7, 9 and 10 not: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points.",
+     "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected. Steps 6, 7, 9 and 10 not: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Mended the same day; the second run waits for the mended level to go into the game.",
      "source": "EDGEspace docs/testing.md, \"B2: a level of many objects, in the game\""
     },
     {
      "name": "B2-FAR: what lifts far points (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "ES15",
      "time": "about 10 minutes",
      "cost": "nothing",
      "what": "Twelve boxes alike stand far from V, each with one setting changed. The ones that stand whole show how to mend the far points.",
      "needs": [
-      "The app, in the dev PC's game since 2026-12-29, and the level Far Points, not in the game yet",
+      "The app and the level Far Points, both in the dev PC's game on 2026-12-30",
       "REDnode 0.92.0 or later, Codeware and ArchiveXL"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
@@ -675,7 +674,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "What stands at each of the twelve places, at 400, 200 and 60 m. No box has to look right for the test to be of use.",
-     "result": "Not run yet.",
+     "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3), all 7 steps. Boxes 2 and 3 stood whole at 400, 200 and 60 m: the setting UnRevealTime below 0 is the mend. Every other box far from V was lifted.",
      "source": "EDGEspace docs/testing.md, \"B2-FAR: what lifts far points, in the game\""
     }
    ]
