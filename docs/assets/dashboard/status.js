@@ -4807,10 +4807,12 @@ window.EDGE_STATUS = {
    ],
    "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (RB5's second test mod in the game; Current Tests page and docs/testing.md match it, with Pass/Fail/Notes)",
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
-    "counted": "2026-12-28"
+    "tests": 1,
+    "steps": 7,
+    "refs": [
+     "RB5"
+    ],
+    "counted": "2026-12-30"
    }
   },
   {
