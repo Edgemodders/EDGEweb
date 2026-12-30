@@ -374,15 +374,15 @@ window.EDGE_PHASES["EDGEfactory"] = {
   },
   "F4": {
    "summary": "From a 3D model to an object in the game: a prop, a project, a packed mod, and the Shadow Box to look at it in.",
-   "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), and Project: Pack (0.31.0).",
+   "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), Project: Pack (0.31.0) and the Shadow Box (0.32.0).",
    "left": [
-    "The hand tests of Make a prop and Add to project, and of Project: Pack",
-    "The Shadow Box",
+    "The three hand tests",
     "New material, then Game materials, which waits for releases of EDGEfab and EDGEmat"
    ],
    "refs": [
     "FT33",
-    "FT34"
+    "FT34",
+    "FT35"
    ],
    "links": [
     {
@@ -392,6 +392,10 @@ window.EDGE_PHASES["EDGEfactory"] = {
     {
      "label": "Project: Pack",
      "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#project-pack"
+    },
+    {
+     "label": "Shadow Box",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#shadow-box"
     },
     {
      "label": "The plan",
@@ -514,6 +518,57 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
      "result": "By script with a stand-in, and with REDcode's own packing code and the real REDbridge outside the editor. The owner has not run it yet.",
      "source": "EDGEfactory docs/testing.md, \"Project: Pack (EDGEfactory 0.31.0)\""
+    },
+    {
+     "name": "Shadow Box: a prop from the pipeline in the running game (EDGEfactory 0.32.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "FT35",
+     "time": "10 minutes",
+     "cost": "nothing",
+     "what": "The prop a pipeline made stands in the game's black room, and a change to it shows there.",
+     "needs": [
+      "The game with REDnode and the Shadow Box, and a save",
+      "REDcode, with the game's folder set",
+      "The pipeline of Make a prop and Add to project"
+     ],
+     "before": "close the test window and press F5 again (**Run EDGEfactory** is enough). Start the game with REDnode and load a save, somewhere quiet. The Shadow Box (0.1.11) is in your game already. Take the pipeline from **Make a prop and Add to project**, with its prop in a project. Each run of the block writes one file into the game, `edgefactory_preview.archive` in `archive\\pc\\mod`.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Drag **Shadow Box** from the drawer's **Game** group and wire **Add to project** into it. Press its ▶",
+       "expect": "\"Asking the game\". In the game, a request from EDGEfactory: press F10 and allow it"
+      },
+      {
+       "n": "2",
+       "do": "Look at the game",
+       "expect": "The prop stands in the black room. The block says that it is in the Shadow Box"
+      },
+      {
+       "n": "3",
+       "do": "**Look:** drag to turn it. Is it the thing from the block, upright, with its colours?",
+       "expect": "Yes or no"
+      },
+      {
+       "n": "4",
+       "do": "Press Esc in the game. In **Make a prop** change the height to twice as much, and press ▶ on **Shadow Box**",
+       "expect": "It is made, added and shown again, twice as high, with no request in the game"
+      },
+      {
+       "n": "5",
+       "do": "Write a **Title** in the block's settings and press ▶",
+       "expect": "Only the Shadow Box runs. The title is on the panel in the game"
+      },
+      {
+       "n": "6",
+       "do": "Close the game and press ▶ on **Shadow Box**",
+       "expect": "The block is red and says to start the game with REDnode and load a save"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with a stand-in for the game, and packed with the real REDbridge. Not yet seen in the game.",
+     "source": "EDGEfactory docs/testing.md, \"Shadow Box (EDGEfactory 0.32.0)\""
     }
    ]
   }
