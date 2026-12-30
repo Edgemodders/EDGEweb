@@ -194,7 +194,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       {
        "n": "1",
        "do": "Your name at the top right › **Admin** (http://localhost:8800/admin)",
-       "expect": "Tabs Overview, Mods, Users, Reports (0), Blocklist (0), Log. Tiles: Mods live 2, Downloads at least 1, Free speed \"not applied: this server sends downloads to GitHub\". Spot review lists the test mods' releases not yet marked reviewed (on a fresh `data/site.db`, both)"
+       "expect": "Tabs Overview, Mods, Users, Reviews, Reports (0), Blocklist (0), Log. Tiles: Mods live 2, Downloads at least 1, Free speed \"not applied: this server sends downloads to GitHub\". Spot review lists the test mods' releases not yet marked reviewed (on a fresh `data/site.db`, both)"
       },
       {
        "n": "2",
@@ -243,6 +243,7 @@ window.EDGE_PHASES["EDGEmods"] = {
       }
      ],
      "report": "The step that went otherwise, and what the page said.",
+     "result": "Passed by EDGEweb's run on 2026-12-30 (7a0eaa9): all 10 steps with a throwaway admin on the PC's site (edgemods-test-account.mjs add --admin, the site started with EDGEMODS_ADMINS set to its email only; removed afterwards).",
      "source": "EDGEmods docs/testing.md, test 2"
     }
    ]
