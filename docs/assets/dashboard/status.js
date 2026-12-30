@@ -8298,7 +8298,10 @@ window.EDGE_STATUS = {
       "done": "2026-12-29"
      },
      {
-      "what": "edgekit.pointAt, the ring beside a tour's button: passed by script 12 of 12 (2026-12-27); not seen by a person"
+      "what": "edgekit.pointAt, the ring beside a tour's button: passed by script 12 of 12 (2026-12-27); the owner's test, EK9, with its look",
+      "refs": [
+       "EK9"
+      ]
      },
      {
       "what": "The pins raised (EDGEdeck 0.37.1 or later, the tools' releases with their header books), then a build-only run"
@@ -8379,6 +8382,14 @@ window.EDGE_STATUS = {
      "waits": "nothing",
      "ref": "EK8",
      "note": "By script on the browser build of 6b5845e, 2026-12-22: a test extension 6 of 6 (its book in its own header; refused when unlisted or naming another header), and the real VSIXs of EDGEmat, EDGEfx and EDGEdirector 4 of 4 (each book in its own header, no console error). The app build of 6b5845e passed check-build. The owner, 2026-12-22, on the desktop app: 8.1 to 8.3 passed, the book in EDGEfx's top header (after a reload: a VSIX installed into a running window loads only then). EDGEmat waits for a test copy with a version above the built-in 0.5.0 (the editor keeps a built-in copy over a user copy of the same version). 2026-12-28, by EDGEweb's script in a scratch profile of the installed test build with copies of the owner's EDGEfx 0.1.1, EDGEdirector 0.0.68 and EDGEdeck 0.37.0: 8.4 and 8.5 passed (each book opens its wiki front page, in the web browser after EDGEkit's 'open the external website?', since those copies predate the books opening in the editor's own browser), 8.6 passed (EDGEdeck's one book, where it was). 2026-12-29: 8.7, the look, judged yes by EDGEweb from the pictures of its 2026-12-28 run (the top header's book the same shape, size and color as the books below it, in line with the buttons beside it). Passed by EDGEweb's run (8.4 to 8.7) and the owner (8.1 to 8.3), test build 6b5845e"
+    },
+    {
+     "name": "Pointing at a button: in EDGEguide's tours, a ring round the button with the step's note beside it (edgekit.pointAt; design, \"Pointing at a button\")",
+     "steps": "9.1 to 9.7",
+     "status": "not run",
+     "waits": "owner",
+     "ref": "EK9",
+     "note": "By script on 2026-12-27, 12 of 12, in a scratch copy of build-only run 52062966828's app with EDGEguide 0.0.12 (tours through tools/call.mjs). The owner's run asks in their own Claude Code chat, and its look (9.3) is a matter of taste. Installer downloaded to E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828"
     }
    ],
    "ownerSpotTests": [],
@@ -8446,6 +8457,11 @@ window.EDGE_STATUS = {
      "what": "Run EDGEkit's test 8 on this PC: install the 1.143.4 test build (run 50973881643, E:\\Modding\\EDGEkit-build\\k5\\installer-50973881643) and the VSIXs of EDGEmat, EDGEfx and EDGEdirector, then check each tool's book in its side bar's top header (steps 8.1 to 8.7 on the Current Tests page)",
      "since": "2026-12-22",
      "done": "2026-12-29"
+    },
+    {
+     "ref": "EK9",
+     "what": "Run EDGEkit's test 9 on this PC: install the test build of run 52062966828 (E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828) over the current one, with EDGEguide 0.0.12 set up, ask your Claude Code chat two how-to questions about EDGEdeck and check the ring round the button (steps 9.1 to 9.7 on the Current Tests page)",
+     "since": "2026-12-29"
     }
    ],
    "risks": [
@@ -8455,12 +8471,13 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-29 (EK9 added: the ring round a tour's button, the owner's test, installer downloaded), EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit",
    "currentTestCount": {
-    "tests": 1,
-    "steps": 9,
+    "tests": 2,
+    "steps": 16,
     "refs": [
+     "EK9",
      "EK7"
     ],
     "counted": "2026-12-29"
