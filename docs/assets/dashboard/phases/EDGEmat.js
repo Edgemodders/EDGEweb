@@ -4,15 +4,13 @@ window.EDGE_PHASES["EDGEmat"] = {
  "phases": {
   "M4": {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
-   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture), View in Shadow Box, and part actions in REDcode's 3D view. Every test of these has passed.",
+   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. Every test of these has passed.",
    "left": [
-    "Match a Picture misses thin lettering on signs and labels when it splits a picture by itself. Not started; it waits on the owner's word",
-    "A new surface when no game surface fits (step T3). Not started; its first step is a check in the game",
+    "A new surface when no game surface fits (step T3): next. Its first step is a check in the game",
     "A REDnode service for Match a Picture (step T4). Not started",
     "The phase's own test: a Blender model with a generated and a game material, in two looks, in the game, once in the UI and once by asking Claude"
    ],
    "waitsOn": [
-    "The owner's word on which comes next: thin lettering, or a new surface",
     "REDcode's release with its #57, so part actions reach modders"
    ],
    "requests": [
@@ -161,44 +159,39 @@ window.EDGE_PHASES["EDGEmat"] = {
      "cost": "nothing",
      "what": "EDGEmat lists the assistants on the PC with their state, and connects one.",
      "needs": [
-      "EDGEmat main 8fbaf77 or newer, already built on the dev PC",
-      "One of Claude Desktop, Gemini CLI, Cursor, Windsurf or OpenCode"
+      "EDGEmat main b2a13a5 or newer, already built on the dev PC",
+      "Claude Desktop"
      ],
      "before": "Close any open F5 window. In VS Code on the EDGEmat repo, press F5 with **Run EDGEmat**, and use the window that opens. These steps read and write your real assistant settings.",
      "steps": [
       {
        "n": "CA4.1",
        "do": "EDGEmat's side bar › point at the **Desk** header › **...** › **Connect an Assistant (MCP)...**",
-       "expect": "Seven **Connect** lines: **Claude Code**, with **connected twice: by the EDGE plugin (plugin:edge:edgemat) and by an entry of its own**, then **Codex**, **Claude Desktop**, **Gemini CLI**, **Cursor**, **Windsurf** and **OpenCode**, with nothing beside them"
+       "expect": "**Connect** lines at the top. **Connect Claude Code** has **connected by the EDGE plugin (plugin:edge:edgemat)** beside it, and **Connect Claude Desktop** has nothing. Lines for other apps may be there too: leave those"
       },
       {
        "n": "CA4.2",
        "do": "Pick **Connect Claude Code**",
-       "expect": "A message says EDGEmat is connected twice and nothing was changed, with a button **Copy the Remove Command**. Close it: on this PC the entry of its own has newer tools than the plugin's, so keep it for now"
+       "expect": "A message says the EDGE plugin already connects EDGEmat to Claude Code, and that nothing was added"
       },
       {
        "n": "CA4.3",
-       "do": "Open the list again and pick **Connect Claude Desktop** (or another of the last five that you use)",
-       "expect": "\"EDGEmat is connected to Claude Desktop: its entry is in ...\", with the name of the copy of the file as it was (none for Cursor, which has no such file yet), and how to start the app again"
+       "do": "Open the list again and pick **Connect Claude Desktop**",
+       "expect": "\"EDGEmat is connected to Claude Desktop: its entry is in ...\", with the name of the copy of the file as it was, and how to start the app again"
       },
       {
        "n": "CA4.4",
-       "do": "Do what the message says to start that app again, then ask it: \"Which EDGEmat tools do you have?\"",
+       "do": "Do what the message says to start Claude Desktop again, then ask it: \"Which EDGEmat tools do you have?\"",
        "expect": "It names EDGEmat's tools, such as `mat_find` and `mat_describe`"
-      },
-      {
-       "n": "CA4.5",
-       "do": "Only if you use Codex: open the list and pick **Connect Codex**",
-       "expect": "\"EDGEmat is connected to Codex. Start a new Codex session and ask it about a garment's materials.\""
       },
       {
        "n": "CA4.6",
        "do": "Open the list once more",
-       "expect": "The ones you connected have **connected** beside them"
+       "expect": "**Connect Claude Desktop** has **connected** beside it"
       }
      ],
      "report": "Pass or fail for each step, on the Current Tests page or in chat.",
-     "result": "CA1 to CA3 (2026-12-26), and CA5 and CA6 (2026-12-27), went as expected by script with a scratch home folder. CA4 is left, shown here.",
+     "result": "CA1 to CA3 (2026-12-26), and CA5 and CA6 (2026-12-27), went as expected by script with a scratch home folder. CA4 is left, shown here. Codex, Gemini CLI, Cursor, Windsurf and OpenCode are skipped, not tried: the owner has none of them.",
      "source": "EDGEmat docs/testing.md, \"Connect an assistant\", CA4"
     },
     {
