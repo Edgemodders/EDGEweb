@@ -252,7 +252,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "**Look:** are the pieces, the colors and the bodies what the mod's page says?"
       }
      ],
-     "result": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 is open.",
+     "result": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30. Step 10 is open.",
      "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\"",
      "ref": "NP3"
     }

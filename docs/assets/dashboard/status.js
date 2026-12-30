@@ -9981,7 +9981,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "owner",
-     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Two small changes after the run (a message when a refit is added, rows with one name told apart) and the icon of the Fits rows (a359c16) are for steps 2, 4 and 8 to be run again by script. docs/testing.md, NMa.",
+     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. docs/testing.md, NMa.",
      "ref": "NP3"
     },
     {
