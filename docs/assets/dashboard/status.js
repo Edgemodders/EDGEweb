@@ -7676,7 +7676,7 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Agreed by the owner 2026-12-30 (all four recommendations) and built the same day (3330538): a beat's places and a game quest's map pins and trigger areas drawn in REDcode's 3D sector view, the sector chosen by its grid cell, a click back to the beat; index version 7 keeps each trigger area's shape (from its outline's buffer) and sector; MCP quest_places. Unit 165 and smoke 48 passed (V's apartment's shape and its interior sector from the game); quest_places checked over stdio. Steps 1 to 5 need REDcode's main (d24fe5a or later) beside EDGEquest's, for a script; step 6 is the owner's look. Ships in the release after 0.2.0 (the owner's word)",
-     "waits": "EDGEweb's run with REDcode's main"
+     "waits": "script"
     }
    ],
    "ownerSpotTests": [
