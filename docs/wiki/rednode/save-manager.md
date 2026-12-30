@@ -4,7 +4,7 @@ nav_title: Save Manager
 section: REDnode
 order: 9.6
 description: "Save Manager for REDnode, an optional pack for players: the game's saves shown like files in File Explorer, in folders of your own, with the game's pictures as large icons or a sortable details list, Save here with a name, Load, Move and Delete. Your saves never move or change."
-reviewed: 2026-12-01
+reviewed: 2026-12-29
 ---
 
 # Save <span class="y">Manager</span>
@@ -42,7 +42,7 @@ To remove the pack, remove it in your mod manager or delete `red4ext/plugins/RED
 
 ## See your saves
 
-{% include shot.html caption="All saves as large icons" shows="Save Manager over the game on All saves: the tree on the left (All saves, Unfiled, Folders), and the saves as the game's pictures with their names and dates underneath." %}
+{% include shot.html src="/assets/shots/rednode/save-manager-all-saves-as-large-icons.png" caption="All saves as large icons" alt="Save Manager on All saves: a tree with All saves, Unfiled and Folders on the left, and nine saves as the game's pictures, each with its place and date underneath." shows="Save Manager over the game on All saves: the tree on the left (All saves, Unfiled, Folders), and the saves as the game's pictures with their names and dates underneath." %}
 
 | In the tree | Shows |
 |---|---|
@@ -68,7 +68,7 @@ A save is in at most one of your folders, like a file. Folders can hold folders.
 
 ## Save, load, delete
 
-{% include shot.html caption="Save here" shows="Save Manager in a folder of its own, with the Save here dialog open and a name typed in." %}
+{% include shot.html src="/assets/shots/rednode/save-manager-save-here.png" caption="Save here" alt="Save Manager in the folder Dogtown Saves, with the Save the game here dialog open: the name Before the stadium job is typed in, above the buttons Cancel and Save." shows="Save Manager in a folder of its own, with the Save here dialog open and a name typed in." %}
 
 | Button | What it does |
 |---|---|

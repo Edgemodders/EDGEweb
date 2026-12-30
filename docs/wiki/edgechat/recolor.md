@@ -4,7 +4,7 @@ nav_title: Recolor a jacket
 section: EDGEchat
 order: 3
 description: "A clothing mod the way most are made: Claude makes a WolvenKit project with EDGEmat, packs it, and EDGEdeck puts it in the game. The NCPD badge coat, in red."
-reviewed: 2026-11-26
+reviewed: 2026-12-29
 ---
 
 # Recolor a <span class="y">jacket</span>
@@ -137,7 +137,7 @@ Load a save and look at V.
 | The same red in the inventory preview | In the inventory screen |
 | The vest, belt and patch unchanged | You recolored only the jacket's material |
 
-{% include shot.html caption="The red badge coat" shows="V in the game wearing the NCPD badge coat with its jacket recolored bright red, the tactical vest over it unchanged." %}
+{% include shot.html src="/assets/shots/edgechat/recolor-the-red-badge-coat.png" caption="The red badge coat" alt="V outdoors in Dogtown in the NCPD badge coat: its sleeves and collar are bright red, and the black tactical vest over it is as it was." shows="V in the game wearing the NCPD badge coat with its jacket recolored bright red, the tactical vest over it unchanged." %}
 
 ## If it isn't red
 

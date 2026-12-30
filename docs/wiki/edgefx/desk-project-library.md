@@ -4,7 +4,7 @@ nav_title: Desk, Project and Library
 section: EDGEfx
 order: 10
 description: "EDGEfx's Desk, Project and Library views: copies you work on, the effects in your REDcode project, and the EDGE Library. Folders, Add to Project, Replace the Game's Own, the game path an effect gets in each place, Add to Library, Refresh from Library, and removing."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Desk, Project and <span class="y">Library</span>
@@ -163,7 +163,7 @@ It is in the right-click menu of an effect on the Desk or in the Library, and of
 
 **In place of the game's own passed in the game.** On 2026-12-20 the pistols' muzzle flashes, recoloured green and put in the project in place of the game's own, played green in the game. That test put them there from the group page (below), which writes them the same way as this command. Try it yourself with [Green muzzle flashes](examples.html#5-green-muzzle-flashes) on Things to try.
 
-{% include shot.html caption="A muzzle flash in place of the game's own" shows="V firing a pistol in the game, somewhere dark, with a green muzzle flash from a mod made with Replace the Game's Own." %}
+{% include shot.html src="/assets/shots/edgefx/desk-project-library-a-muzzle-flash-replaced.png" caption="A muzzle flash in place of the game's own" alt="Night: V fires a pistol in the dark, with a green flash at the muzzle and the spent case in the air." shows="V firing a pistol in the game, somewhere dark, with a green muzzle flash from a mod made with Replace the Game's Own." %}
 
 | Good to know | |
 |---|---|

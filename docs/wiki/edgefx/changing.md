@@ -4,7 +4,7 @@ nav_title: Changing an effect
 section: EDGEfx
 order: 6
 description: "Changing an effect in EDGEfx 0.1.0: Change... (bigger, more, longer, faster), the colour wheel, what fire, sparks and lightning do with a colour, the light, Recolour as a Group, Replace the Game's Own, Rename and Duplicate."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Changing an <span class="y">effect</span>
@@ -275,7 +275,7 @@ You also need a REDcode project for a test mod, and V with any pistol.
 5. Draw a pistol and fire it, somewhere dark if you can. The flash is green.
 6. Take the mod out again when you are done.
 
-{% include shot.html caption="A green muzzle flash, from a recoloured group" shows="In the game, somewhere dark: V firing a pistol, its muzzle flash green, from the 44 pistol flashes recoloured in place of the game's own and installed as a mod." %}
+{% include shot.html src="/assets/shots/edgefx/changing-a-green-muzzle-flash.png" caption="A green muzzle flash, from a recoloured group" alt="Night: V fires a pistol at an old digger, and the flash at the muzzle is green." shows="In the game, somewhere dark: V firing a pistol, its muzzle flash green, from the 44 pistol flashes recoloured in place of the game's own and installed as a mod." %}
 
 [Things to try](examples.html) has more, and [Desk, Project and Library](desk-project-library.html) has a group that goes into a Desk folder first, then into a project.
 

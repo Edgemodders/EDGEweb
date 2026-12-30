@@ -4,7 +4,7 @@ nav_title: Your first mod
 section: REDagent
 order: 2
 description: "Make a working Cyberpunk 2077 mod with REDagent without writing code: ask for it, approve its files, test it in the game, change it, undo it and keep it."
-reviewed: 2026-11-13
+reviewed: 2026-12-29
 ---
 
 # Your first mod with <span class="y">REDagent</span>
@@ -35,9 +35,9 @@ The last line of the chat says **WORKING...** while REDagent looks up how the ga
 
 ## 2. Approve its files
 
-A mod is a folder with a few small files. Before REDagent creates each one, the chat shows a **change card** and the last line turns to **WAITING FOR YOU...**. The card shows the file's name and the lines REDagent wants to write, in green.
+A mod is a folder with a few small files. Before REDagent creates each one, the chat shows a **change card** and the last line turns to **WAITING FOR YOU...**. The card shows the file's name and the lines REDagent wants to write, each with a plus sign.
 
-{% include shot.html caption="A change card" shows="The REDagent chat with a change card for a new file: the file's name and folder at the top, its lines in green, and the three buttons Allow, Allow all in this chat and Deny." %}
+{% include shot.html src="/assets/shots/redagent/first-mod-a-change-card.png" caption="A change card" alt="REDagent's chat with a change card: it wants to create low-health-warning/rednode-app.json, shows the file's 16 lines, each with a plus sign, and has the buttons Allow, Allow all in this chat and Deny. The last line reads Waiting for you." shows="The REDagent chat with a change card for a new file: the file's name and folder at the top, its lines, each with a plus sign, and the three buttons Allow, Allow all in this chat and Deny." %}
 
 | Button | What happens |
 |---|---|
@@ -63,7 +63,7 @@ REDagent asks your permission first, with a card, because this changes your game
 
 The warning shows on screen. What it looks like and where it sits is REDagent's choice, so yours may differ from someone else's.
 
-{% include shot.html caption="The warning in the game" shows="Gameplay with V's health low and the new mod's warning on screen, with the REDagent window on the right showing the files it created." %}
+{% include shot.html src="/assets/shots/redagent/first-mod-the-warning-in-the-game.png" caption="The warning in the game" alt="The game with V's health low, the picture flickering red: a banner at the top reads Low health 25%. REDagent's window on the right lists the two files it created, each with an Undo button." shows="Gameplay with V's health low and the new mod's warning on screen, with the REDagent window on the right showing the files it created." %}
 
 | If | Do this |
 |---|---|

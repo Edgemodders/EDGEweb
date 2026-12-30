@@ -4,7 +4,7 @@ nav_title: "Tutorial: first HUD panel"
 section: REDnode
 order: 10.7
 description: "Step by step in the UI Workbench: make a project from the template, read its markup and script, change the title, add a line, change a colour threshold, see each change live, then export it and install it as a mod of its own."
-reviewed: 2026-11-13
+reviewed: 2026-12-29
 ---
 
 # Tutorial: your first native <span class="y">HUD panel</span>
@@ -224,7 +224,7 @@ The project must step aside first, or REDnode keeps running the project instead 
 4. Start the game and load a save. Press **F10**, open the **Mod Manager** and find **Heat Gauge**: installed, with no **DEV** tag. Switch it on.
 5. The controls window and the panel show, with your title, your extra line and your thresholds. The slider drives the panel. The UI Workbench isn't needed for it to run.
 
-{% include shot.html caption="The exported mod, installed" shows="The Mod Manager with Heat Gauge selected: installed, running, with no DEV tag, and its controls window open beside it." %}
+{% include shot.html src="/assets/shots/rednode/ui-tools-tutorial-the-exported-mod-installed.png" caption="The exported mod, installed" alt="The Mod Manager with Heat Gauge selected: its Running switch is on and it has no DEV tag. Its controls window, with a Level slider, is open to the right." shows="The Mod Manager with Heat Gauge selected: installed, running, with no DEV tag, and its controls window open beside it." %}
 
 To keep working on the project, bring it back:
 

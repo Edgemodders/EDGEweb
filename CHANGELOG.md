@@ -12,6 +12,7 @@ How to keep it:
 
 **New**
 
+- Wiki: fifteen more pictures from the running game: Save Manager, REDagent's change card and the warning mod it writes, a red badge coat, a blue bomber, a renamed pair of shoes, green muzzle flashes, and a mod exported from the UI Workbench: https://edgemodders.ai/wiki/redagent/first-mod.html
 - Wiki: pictures of Claude Code using the EDGE tools: it asks before a deploy and before copying an effect, reads a jacket's layers and a mesh's materials, ends /edge:setup with everything connected, makes and packs a recolored jacket, writes a tweak, and reports what is wrong with a mod: https://edgemodders.ai/wiki/edgechat/safety.html
 - Wiki: EDGEfx's pages show more of the running game: a fire on the wall where V looks, a picture of your own in the fire, puffs drawn with one of the game's sheets, and the window where REDnode asks you the first time: https://edgemodders.ai/wiki/edgefx/pictures.html
 - Wiki: EDGEmap's page on the game shows a map in it: MAPS in the game's hub, and Hong Kong on the map screen with a district lit: https://edgemodders.ai/wiki/edgemap/add-to-project.html

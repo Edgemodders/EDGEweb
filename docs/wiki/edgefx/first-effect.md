@@ -4,7 +4,7 @@ nav_title: Your first effect
 section: EDGEfx
 order: 2
 description: "A walk-through of EDGEfx: find the game's medium fire, read its page, play it in front of V, clone it, turn it blue, play your copy live, add it to a REDcode project, then pack a mod and see your colours in the game."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Your first <span class="y">effect</span>
@@ -231,7 +231,7 @@ The picture shows the same page for four fires, sent to a folder on the Desk: yo
 
 **You should see** a green muzzle flash.
 
-{% include shot.html caption="A green muzzle flash" shows="In the game, at night or somewhere dark, V firing a pistol, with a green muzzle flash where the game's is orange." %}
+{% include shot.html src="/assets/shots/edgefx/first-effect-a-green-muzzle-flash.png" caption="A green muzzle flash" alt="Dogtown at night: V fires a pistol, and the flash at its muzzle is green." shows="In the game, at night or somewhere dark, V firing a pistol, with a green muzzle flash where the game's is orange." %}
 
 If the flash is not green, see [Troubleshooting](troubleshooting.html).
 

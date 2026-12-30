@@ -4,7 +4,7 @@ nav_title: "Tutorial: recolor a jacket"
 section: EDGEmat
 order: 2
 description: "Step by step, by hand and with no paid key: find the Rocker's Heart bomber by its name, turn its biggest layer blue, save it into a mod project for both body types, and wear it in the game."
-reviewed: 2026-12-20
+reviewed: 2026-12-29
 ---
 
 # Tutorial: recolor a <span class="y">jacket</span>
@@ -141,7 +141,7 @@ Don't press **Pack and Play** yet: the next step does it with the game closed.
 | After step 4 | The Console answers `1 × Items.Jacket_01_old_01 added` |
 | After step 6 | The jacket on V, with its biggest area in your blue |
 
-{% include shot.html caption="The result: the bomber in blue" shows="V in photo mode wearing the Rocker's Heart crystaljock bomber, its main panels blue where they were black and red, the trim and other layers unchanged." %}
+{% include shot.html src="/assets/shots/edgemat/tutorial-recolor-the-bomber-in-blue.png" caption="The result: the bomber in blue" alt="V in photo mode in the bomber: the main panels are bright blue, and the red collar lining and the dark cuffs are unchanged." shows="V in photo mode wearing the Rocker's Heart crystaljock bomber, its main panels blue where they were black and red, the trim and other layers unchanged." %}
 
 ## What to look for
 

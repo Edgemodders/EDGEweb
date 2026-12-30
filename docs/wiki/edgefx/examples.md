@@ -262,7 +262,7 @@ Every pistol's muzzle flash in green, in the game itself. Not copies: the game's
 
 **You should see** a green flash at the muzzle.
 
-{% include shot.html caption="A green muzzle flash" shows="In the game: V firing a pistol, the muzzle flash green." %}
+{% include shot.html src="/assets/shots/edgefx/examples-a-green-muzzle-flash.png" caption="A green muzzle flash" alt="Night: V fires a pistol among containers, with a green flash at the muzzle." shows="In the game: V firing a pistol, the muzzle flash green." %}
 
 7. Take the mod out again when you are done, with [EDGEdeck](../edgedeck/) or as you installed it.
 

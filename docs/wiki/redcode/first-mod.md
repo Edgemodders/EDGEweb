@@ -4,7 +4,7 @@ nav_title: Your first mod
 section: REDcode
 order: 2
 description: "Make a working Cyberpunk 2077 mod in REDcode without writing code: rename an item, from a new project to the name showing in the game, and take it out again."
-reviewed: 2026-11-13
+reviewed: 2026-12-29
 ---
 
 # Your first mod with <span class="y">REDcode</span>
@@ -117,7 +117,7 @@ If a warning mentions capital letters or spaces, the project's name has some: se
 | The name changed in one place but not another | The game has a second entry with the same text. Do steps 2 to 5 for it as well |
 | The game doesn't start | Take the mod out (step 7) and see [Troubleshooting](troubleshooting.html#pack-install-and-the-game) |
 
-{% include shot.html caption="The new name in the game" shows="The game's inventory with the renamed item selected, its tooltip showing the new name." %}
+{% include shot.html src="/assets/shots/redcode/first-mod-the-new-name-in-the-game.png" caption="The new name in the game" alt="The game's inventory with a pair of shoes selected; the tooltip gives their name as MY VERY FIRST MOD SHOES." shows="The game's inventory with the renamed item selected, its tooltip showing the new name." %}
 
 ## 7. Take it out again
 
