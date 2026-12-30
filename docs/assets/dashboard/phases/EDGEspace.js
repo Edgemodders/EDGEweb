@@ -378,7 +378,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     "A way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
    ],
    "waitsOn": [
-    "The owner's yes to put the test level Many Objects in the game, with the game closed"
+    "EDGEweb's next test session in the game: the level Many Objects, in the game since 2026-12-30"
    ],
    "links": [
     {

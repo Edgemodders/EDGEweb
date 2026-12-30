@@ -12339,14 +12339,14 @@ window.EDGE_STATUS = {
      "steps": 12,
      "status": "not run",
      "ranBy": "script",
-     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Asks whether each stands where the level has it, whether the brightness is right now that every point is drawn once, and whether it runs smoothly. Built on 2026-12-29 and checked on real game files, point for point. Not in the game yet: it waits for the owner's yes, so it is not on the Current Tests page yet",
-     "waits": "owner",
+     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Asks whether each stands where the level has it, whether the brightness is right now that every point is drawn once, and whether it runs smoothly. Built on 2026-12-29 and checked on real game files, point for point. In the dev PC's game since 2026-12-30, not run: EDGEweb runs it in its next test session",
+     "waits": "script",
      "ref": "ES14"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's yes to put the test level Many Objects in the game, with the game closed (ES14)"
+    "EDGEweb's next test session in the game: a level of many objects, 12 steps (ES14; the level is in the game since 2026-12-30)"
    ],
    "ownerActions": [
     {
@@ -12427,7 +12427,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES14",
-     "what": "Say yes to putting a second test level, Many Objects, in the game beside First Visit, through EDGEdeck, with the game closed. EDGEweb then runs its 12 steps: do 28 objects stand where the level has them, are small ones as bright as large ones, and does it run smoothly",
+     "what": "A level of many objects (B2): the level is in the game since 2026-12-30, on your yes. EDGEweb runs its 12 steps in the next test session you allow (Current Tests page, ES14). Nothing else for you to do, unless the brightness turns out to be a matter of taste",
      "since": "2026-12-29"
     }
    ],
@@ -12446,10 +12446,12 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
-    "counted": "2026-12-29"
+    "tests": 1,
+    "steps": 12,
+    "refs": [
+     "ES14"
+    ],
+    "counted": "2026-12-30"
    }
   },
   {
