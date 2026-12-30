@@ -10144,7 +10144,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "owner",
-     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. docs/testing.md, NMa.",
+     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10: two published mods with refits read by the EDGEnpc session, 2026-12-30, the same pieces, slots, bodies and sizes as CyberTrim shows; the owner's look at them in VS Code is left. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. docs/testing.md, NMa.",
      "ref": "NP3"
     },
     {
@@ -10231,8 +10231,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "REDnode #80 (one call that makes a stand-in the edit's target), for ND's live editing",
-    "A few clothing mods with refits, as samples for NMa (Read a clothing mod, built 2026-12-29)"
+    "REDnode #80 (one call that makes a stand-in the edit's target), for ND's live editing"
    ],
    "ownerActions": [
     {
@@ -10248,7 +10247,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "NP3",
-     "what": "Clothes from mods on a mod you know (the Current Tests page, NP3: NMa's step 10, 1 step in VS Code through F5): add a published clothing mod with refits to Game Assets, and say whether its pieces, colors and bodies are what the mod's page says. A script can't: it needs a real mod and someone who knows it",
+     "what": "Clothes from mods on a mod you know (the Current Tests page, NP3: NMa's step 10, 1 step in VS Code through F5): add one of the two clothing mods you downloaded to Game Assets, and say whether its pieces, colors and bodies are what the mod's page says. The EDGEnpc session has read both, and they match what CyberTrim shows",
      "since": "2026-12-29"
     },
     {
