@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEfactory"] = {
- "checkedBy": "EDGEfactory session (Claude), 2026-12-28",
+ "checkedBy": "EDGEfactory session (Claude), 2026-12-30",
  "phases": {
   "B8": {
    "summary": "EDGEfx's blocks on the canvas: make an effect from a picture, from words or from one of the game's effects, change it, and play it in the running game.",
@@ -369,6 +369,92 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
      "result": "Passed by EDGEweb's run on 2026-12-29, EDGEfactory 0.29.0: all 7 steps.",
      "source": "EDGEfactory docs/testing.md, \"Models in their blocks (EDGEfactory 0.29.0)\""
+    }
+   ]
+  },
+  "F4": {
+   "summary": "From a 3D model to an object in the game: a prop, a project, a packed mod, and the Shadow Box to look at it in.",
+   "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0).",
+   "left": [
+    "The hand test of Make a prop and Add to project",
+    "Project: Pack",
+    "The Shadow Box",
+    "New material, then Game materials, which waits for releases of EDGEfab and EDGEmat"
+   ],
+   "refs": [
+    "FT33"
+   ],
+   "links": [
+    {
+     "label": "How it works",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#make-a-prop-and-add-to-project"
+    },
+    {
+     "label": "The plan",
+     "url": "https://edgemodders.github.io/EDGEfactory/build-plan.html"
+    },
+    {
+     "label": "The tests",
+     "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
+    }
+   ],
+   "updated": "2026-12-30",
+   "tests": [
+    {
+     "name": "Make a prop and Add to project: a model becomes a prop in a WolvenKit project (EDGEfactory 0.30.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the editor",
+     "ref": "FT33",
+     "time": "10 minutes",
+     "cost": "nothing",
+     "what": "A model becomes a prop at its real size and is built into a WolvenKit project.",
+     "needs": [
+      "Any model as a GLB",
+      "REDcode, with the game's folder set",
+      "A WolvenKit project that may change"
+     ],
+     "before": "close the test window and press F5 again. REDcode must be on in it, with the game's folder set. The game is not needed. For a model, take any GLB: EDGEfab keeps those it made in `%LOCALAPPDATA%\\EDGEfab\\desk`, under each prop's `source\\raw`; choose an `original.glb`. For a project, take one that may change, or make a new one: a prop goes into it.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Wire a **Model file** into **EDGEfab: Make a prop**, that into **Add to project**, and a **Project** into it too. Choose the GLB and the project's folder",
+       "expect": "The wires fit, and no block says \"Comes in a later version\""
+      },
+      {
+       "n": "2",
+       "do": "Open Make a prop's settings. Write a **Name**, and the thing's real height in **Height in metres**. Press its ▶",
+       "expect": "\"Preparing it for the game\", for up to half a minute. Then the model in the block, and its size under it"
+      },
+      {
+       "n": "3",
+       "do": "Press ▶ on **Add to project**",
+       "expect": "It says what it does, step by step. Then \"Added in\", with the project's name and the entity's path. A model from Tripo takes two to three minutes"
+      },
+      {
+       "n": "4",
+       "do": "Look in the project's folder, under `source\\archive`, the project's name, `props`",
+       "expect": "A folder with the prop's name, with a `.mesh`, an `.ent` and its materials"
+      },
+      {
+       "n": "5",
+       "do": "Change the height in Make a prop, then press ▶ on **Add to project**",
+       "expect": "Both run, with no question. It says \"Replaced in\", and much sooner, as the materials are kept"
+      },
+      {
+       "n": "6",
+       "do": "Copy the Add to project block (Ctrl+D), wire the same prop and project into the copy, and press its ▶",
+       "expect": "It asks before it replaces the prop, since this block did not put it there. Press **Cancel**: the block is red and says that the prop was left as it is"
+      },
+      {
+       "n": "7",
+       "do": "**Look:** in Make a prop, click the model and turn it. Does it stand upright, as it should in the game?",
+       "expect": "Yes or no"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with a box, and with a model from Tripo and the real REDbridge into a scratch project. The owner has not run it yet.",
+     "source": "EDGEfactory docs/testing.md, \"Make a prop and Add to project (EDGEfactory 0.30.0)\""
     }
    ]
   }
