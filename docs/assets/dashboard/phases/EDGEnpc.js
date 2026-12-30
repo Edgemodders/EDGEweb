@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEnpc"] = {
- "checkedBy": "EDGEnpc session, 2026-12-29",
+ "checkedBy": "EDGEnpc session, 2026-12-30",
  "phases": {
   "CDc": {
    "summary": "The Wardrobe on the Character tab: every clothing item in the game, by slot, with the game's own picture and name. A click puts an item on the character.",
@@ -159,9 +159,9 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "summary": "Clothes from mods: see what a clothing mod holds, piece by piece, then put its clothes on a character. From CyberTrim by ratstick, with the author's permission.",
    "built": "The first of three parts, on main, not released: Game Assets lists a clothing mod's pieces, slots, colors, sizes and the bodies they fit. The mod is only read.",
    "left": [
-    "Try it on published clothing mods with refits",
-    "Trimming a mod, asked of EDGEdeck as its #22",
-    "A mod's clothes in the Wardrobe, worn by an NPC"
+    "Try it on published clothing mods with refits (NP3)",
+    "Clothes from several mods in the Wardrobe, and an NPC that takes along only what it wears (agreed 2026-12-29, after the owner's tests)",
+    "Trimming a mod, asked of EDGEdeck as its #22"
    ],
    "waitsOn": [
     "A few clothing mods with refits, from the owner"
@@ -176,7 +176,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "url": "https://edgemodders.github.io/EDGEnpc/testing.html#nma-read-a-clothing-mod"
     }
    ],
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "tests": [
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
@@ -255,6 +255,100 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "result": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 is open.",
      "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\"",
      "ref": "NP3"
+    }
+   ]
+  },
+  "ND": {
+   "summary": "See the whole design, face, hair and clothes, as the running game draws it, with the view going to the part being changed.",
+   "built": "On main, not released: the design built as an NPC and shown in the Shadow Box, and the views. Checked offline, not yet seen in the game.",
+   "left": [
+    "The test in the game (NP4)",
+    "Live editing on a stand-in"
+   ],
+   "waitsOn": [
+    "REDnode #80, for live editing"
+   ],
+   "links": [
+    {
+     "label": "The plan",
+     "url": "https://edgemodders.github.io/EDGEnpc/plan.html"
+    },
+    {
+     "label": "The test",
+     "url": "https://edgemodders.github.io/EDGEnpc/testing.html#nd-see-in-game"
+    }
+   ],
+   "updated": "2026-12-30",
+   "tests": [
+    {
+     "name": "ND See in Game, in the game (the whole design as an NPC in the Shadow Box, the view brought to what is changed, a man, the game closed)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "NP4",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "The game draws the whole design, and the view goes to what is changed.",
+     "needs": [
+      "EDGEnpc main a359c16 or later",
+      "REDnode and the Shadow Box in the game",
+      "The EDGEnpc session, which runs it with you"
+     ],
+     "before": "It puts `edgenpc_preview.archive` in the game's mod folder through REDnode while the game runs. A throwaway save loaded; a character with a hairstyle, eyes and nose changed and a jacket, trousers and boots on. The first time, REDnode asks in the game: press F10, then **Allow**.",
+     "steps": [
+      {
+       "n": 1,
+       "do": "In the Character tab, **See in Game**",
+       "expect": "The status says it is building, then the Shadow Box opens. **Look:** the whole design from the front, face, hair and clothes as chosen, standing in an idle, breathing and blinking"
+      },
+      {
+       "n": 2,
+       "do": "In the tab, step **Nose** once",
+       "expect": "The view goes to the face. **Look:** the face fills most of the picture and is not washed out by the lamp. The tab says the box shows the design before the change"
+      },
+      {
+       "n": 3,
+       "do": "Zoom with the mouse, then step **Nose** again",
+       "expect": "The view stays where the mouse put it"
+      },
+      {
+       "n": 4,
+       "do": "**See in Game** again",
+       "expect": "The new nose, from the same view"
+      },
+      {
+       "n": 5,
+       "do": "Change **Hairstyle**, then **Nails**, then open **Legs** and **Feet** in the Wardrobe",
+       "expect": "The view goes to the head, the hands, the legs and the feet. **Look:** each part is in the middle of the picture"
+      },
+      {
+       "n": 6,
+       "do": "Put other trousers on, then **See in Game**",
+       "expect": "Quicker than step 1; the new trousers; the face the same"
+      },
+      {
+       "n": 7,
+       "do": "**Whole body** under In the game",
+       "expect": "The whole body again, the lamp as bright as in step 1"
+      },
+      {
+       "n": 8,
+       "do": "**Male**, then **See in Game**, then **Face**",
+       "expect": "The man's design in the woman's place. **Look:** his face is in the middle of the picture"
+      },
+      {
+       "n": 9,
+       "do": "Esc in the game, then **Face**",
+       "expect": "The tab says the character isn't in the Shadow Box any more"
+      },
+      {
+       "n": 10,
+       "do": "Close the game, then **See in Game**",
+       "expect": "\"Start the game with REDnode and load a save to use the Shadow Box.\", at once, with nothing built"
+      }
+     ],
+     "result": "Part A, offline by Claude, passed 2026-12-28 (25 checks). These steps have not been run.",
+     "source": "EDGEnpc docs/testing.md, \"ND: See in Game\""
     }
    ]
   }

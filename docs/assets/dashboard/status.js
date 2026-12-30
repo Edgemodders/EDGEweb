@@ -9877,19 +9877,19 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEnpc",
    "code": "NP",
-   "ownerSeq": 3,
+   "ownerSeq": 4,
    "group": "In development",
    "role": "A character designer in VS Code: design a person with the game's own character creator and wardrobe on a doll in the inventory idle, then add them to a mod as an NPC of their own, the face baked in. An MCP server gives assistants the same (npc_* tools). EDGEfab's Character Designer until 2026-12-25",
    "stage": "in development",
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-29",
+   "lastCommit": "2026-12-30",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEnpc"
    ],
-   "checkedBy": "EDGEnpc session (Claude), 2026-12-29",
+   "checkedBy": "EDGEnpc session (Claude), 2026-12-30",
    "plan": {
     "name": "The Character Designer as its own tool",
     "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks, bodies and accessories on the doll come here, as proposals)",
@@ -9931,7 +9931,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "NM",
-      "title": "Clothes from mods (from CyberTrim, with its author's permission): read a clothing mod, trim it, wear it in the Wardrobe",
+      "title": "Clothes from mods (from CyberTrim, with its author's permission): read a clothing mod, then an NPC takes along only the mod clothes it wears; trimming a mod is asked of EDGEdeck",
       "status": "in progress"
      },
      {
@@ -9959,7 +9959,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.1.0",
     "needs": [
-     "NP2 and NP3 (the owner), ND part B (the game), the owner's word"
+     "NP2, NP3 and NP4 (the owner), the owner's word"
     ],
     "state": "building",
     "gates": [],
@@ -9972,12 +9972,21 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "ND See in Game, in the game (the whole design as an NPC in the Shadow Box, the view brought to what is changed, a man, the game closed)",
+     "steps": 10,
+     "status": "not run",
+     "ranBy": "the owner, in the game and VS Code, with the EDGEnpc session",
+     "waits": "owner",
+     "ref": "NP4",
+     "note": "docs/testing.md, ND: See in Game, part B. Part A offline by Claude passed 2026-12-28, 25 checks. It puts edgenpc_preview.archive in the game's mod folder through REDnode while the game runs; nothing is deployed beforehand."
+    },
+    {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
      "steps": 10,
      "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "owner",
-     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Two small changes after the run (a message when a refit is added, rows with one name told apart) were not run again in VS Code. docs/testing.md, NMa.",
+     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10 needs a published clothing mod with refits from the owner. Two small changes after the run (a message when a refit is added, rows with one name told apart) and the icon of the Fits rows (a359c16) are for steps 2, 4 and 8 to be run again by script. docs/testing.md, NMa.",
      "ref": "NP3"
     },
     {
@@ -10065,7 +10074,6 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "REDnode #80 (one call that makes a stand-in the edit's target), for ND's live editing",
-    "ND part B in the running game, 10 steps (docs/testing.md, 'ND: See in Game'): the built NPC and the camera, built 2026-12-28 and checked offline, not yet seen in the game",
     "A few clothing mods with refits, as samples for NMa (Read a clothing mod, built 2026-12-29)"
    ],
    "ownerActions": [
@@ -10084,6 +10092,11 @@ window.EDGE_STATUS = {
      "ref": "NP3",
      "what": "Clothes from mods on a mod you know (the Current Tests page, NP3: NMa's step 10, 1 step in VS Code through F5): add a published clothing mod with refits to Game Assets, and say whether its pieces, colors and bodies are what the mod's page says. A script can't: it needs a real mod and someone who knows it",
      "since": "2026-12-29"
+    },
+    {
+     "ref": "NP4",
+     "what": "See in Game with a whole design (the Current Tests page, NP4, 10 steps, about 20 minutes with the EDGEnpc session): the game running with REDnode and a throwaway save loaded; press F10 and Allow when REDnode asks; say whether the design looks right and the view goes to what is changed",
+     "since": "2026-12-28"
     }
    ],
    "risks": [
@@ -10091,13 +10104,14 @@ window.EDGE_STATUS = {
    ],
    "currentTests": "https://claude.ai/artifact/1PWsMbPy5gmsvbqJMBZ1qC#edgenpc",
    "currentTestCount": {
-    "tests": 2,
-    "steps": 4,
+    "tests": 3,
+    "steps": 14,
     "refs": [
      "NP2",
+     "NP4",
      "NP3"
     ],
-    "counted": "2026-12-29"
+    "counted": "2026-12-30"
    }
   },
   {
