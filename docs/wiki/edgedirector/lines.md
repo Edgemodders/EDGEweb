@@ -72,7 +72,7 @@ When a part is missing, the scene plays without its lines and says which: the ga
 | Know | |
 |---|---|
 | Stop | A line that has started is let end before the cast is removed: the window reads "Waiting for a line to end" |
-| Two lines of one actor | The second must start about 4.5 seconds after the first has ended. One that comes a little sooner waits for the first to let go and is said late, by up to a second and a half (the game app 0.12.2; not run in the game yet); sooner than that, it is left out, with a note. With the game app 0.12.1 a line with less than 4 seconds was left out, and one with just over 4 could be lost to a short freeze of the game |
+| Two lines of one actor | The second must start about 4.5 seconds after the first has ended. One that comes a little sooner waits for the first to let go and is said late, by up to a second and a half (the game app 0.12.2; passed in the game by script: in six looped rounds with short freezes all the lines were said, the latest 0.6 seconds late); sooner than that, it is left out, with a note. With the game app 0.12.1 a line with less than 4 seconds was left out, and one with just over 4 could be lost to a short freeze of the game |
 | Closing the game app | With REDnode 0.105.3 or later the speaker finishes the line and then goes. With an older REDnode, closing or switching off the app in the middle of a line crashed the game: press Stop first |
 | A play from the middle, or a jump into a line | That line is not said part way in |
 | Saving the game | Do not save while a line is being said: a save made then may leave lines silent until the game is started again (likely, not proven) |
