@@ -11666,7 +11666,7 @@ window.EDGE_STATUS = {
      "steps": "docs/testing.md, test 12",
      "status": "partly run",
      "ranBy": "script",
-     "note": "Built 2026-12-27 at 89c41f2 on EDGEfx's e7bebd5 pattern (the owner's yes for every tool, 2026-12-26 and 2026-12-27; Claude Code and Codex at 611b2d3). Tested on a scratch home with stand-in commands: extension 82 (connect 10). Run by EDGEweb's script on 2026-12-28 in EDGEkit 1.143.4 (VSIX of 16f827d, a scratch home, the five apps only): steps 1, 3 and 5 as expected, every entry with --site and --editor, other entries kept, five byte-identical backups, all five rows then connected; the server started from Cursor's written entry. Steps 2 and 4 (Claude Code, and a real app) are the owner's: they write the real settings files. Step 4 for the server passed by EDGEweb's run on 2026-12-28 (1e00923, a made-up home, the entry written for Cursor, mods_search answered; no real Cursor). Open for the owner: step 2, asking the real app in step 4, and step 5's look. For a script, step 2 waits on EDGEmods' MCP server being on npm (EDGEchat, 2026-12-28)"
+     "note": "Built 2026-12-27 at 89c41f2 on EDGEfx's e7bebd5 pattern (the owner's yes for every tool, 2026-12-26 and 2026-12-27; Claude Code and Codex at 611b2d3). Tested on a scratch home with stand-in commands: extension 82 (connect 10). Run by EDGEweb's script on 2026-12-28 in EDGEkit 1.143.4 (VSIX of 16f827d, a scratch home, the five apps only): steps 1, 3 and 5 as expected, every entry with --site and --editor, other entries kept, five byte-identical backups, all five rows then connected; the server started from Cursor's written entry. Steps 2 and 4 (Claude Code, and a real app) are the owner's: they write the real settings files. Step 4 for the server passed by EDGEweb's run on 2026-12-28 (1e00923, a made-up home, the entry written for Cursor, mods_search answered; no real Cursor). Open for the owner: step 2, asking the real app in step 4, and step 5's look. For a script, step 2 waits on EDGEmods' MCP server being on npm (EDGEchat, 2026-12-28). The owner has Claude Code and Claude Desktop only, so the test is for those two; Codex, Gemini CLI, Cursor, Windsurf and OpenCode skipped, not tried (the owner, 2026-12-30, on REDcode's Current Tests page)"
     }
    ],
    "ownerSpotTests": [],
@@ -11777,7 +11777,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD18",
-     "what": "Run hand test 12, Connect an Assistant, with the assistants you use (docs/testing.md, test 12). It writes your real settings files, and only for the rows you pick: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf or OpenCode by an entry in their own settings file, after a copy of the file is kept beside it",
+     "what": "Run hand test 12, Connect an Assistant, for Claude Code and Claude Desktop (docs/testing.md, test 12): step 2, Connect Claude Code through its own command; step 4, start Claude Desktop again and ask it to find a mod; step 5's look. It writes your real settings files, and only for the rows you pick, Claude Desktop's after a copy of the file is kept beside it. Codex, Gemini CLI, Cursor, Windsurf and OpenCode skipped, not tried: you have none of them (2026-12-30)",
      "since": "2026-12-27"
     }
    ],

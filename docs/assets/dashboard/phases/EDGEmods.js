@@ -397,8 +397,8 @@ window.EDGE_PHASES["EDGEmods"] = {
      "steps": [
       { "n": "1", "do": "**EDGEmods: Connect an Assistant (MCP)...** from the Command Palette", "expect": "A **Connect …** row for each assistant you have with its state, a **Copy the … command** or **Copy the … entry** row for each, then **Copy a JSON entry** and **Reveal the server file** last" },
       { "n": "2", "do": "**Connect Claude Code** (if you have it)", "expect": "\"EDGEmods is connected to Claude Code\", once, and a note to connect again after an EDGEmods update; `claude mcp list` lists `edgemods`" },
-      { "n": "3", "do": "**Connect** one app you use, such as **Connect Claude Desktop**", "expect": "\"EDGEmods is connected to Claude Desktop: its entry is in …\", naming the copy kept beside the file; the entry has `--site` and `--editor` among its arguments, every other entry as it was" },
-      { "n": "4", "do": "Start that app again as the message says, and ask it to find a mod on EDGEmods", "expect": "Its EDGEmods tools answer (`mods_search`)" },
+      { "n": "3", "do": "**Connect Claude Desktop** (quit it from its icon by the clock first)","expect": "\"EDGEmods is connected to Claude Desktop: its entry is in …\", naming the copy kept beside the file; the entry has `--site` and `--editor` among its arguments, every other entry as it was" },
+      { "n": "4", "do": "Start Claude Desktop again, and ask it to find a mod on EDGEmods","expect": "Its EDGEmods tools answer (`mods_search`)" },
       { "n": "5", "do": "Open the list again", "expect": "The rows you connected say \"connected\"" }
      ],
      "report": "The step that went otherwise, and the EDGEmods output channel's lines starting MCP:.",
