@@ -10631,10 +10631,10 @@ window.EDGE_STATUS = {
     {
      "name": "D6c Camera",
      "steps": 23,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "Round 1 by EDGEweb's run (2026-12-30, in EDGEkit, 0.0.87 with the stand-in at 0.13.0): steps 1 to 20 as expected, the Look (step 20) judged yes by EDGEweb from its picture. 0.0.88 has three small fixes from its notes, steps 21 to 23, not run: a double-click on the camera lane makes a shot on a frame, a refusal's red line goes when the next change is taken, Stop brings a zoomed-in timeline back to the playhead.0.0.87 with the game app 0.13.0 (2026-12-30, at the owner's yes to the camera plan): a camera track whose clips are shots made from the preview's view (Shot from View), Through the Camera, camera shapes in the preview, a shot's lens, aim (angles or an actor) and glide, and against the stand-in the game app's two cameras: cuts, glides, the view given back to V. 19 steps for a script in VS Code and one Look for the owner. The page's side was seen in a headless browser by the EDGEdirector session; nothing has run in VS Code",
-     "waits": "script"
+     "note": "Passed by EDGEweb's runs: round 2 the same day on 0.0.88, steps 21 to 23 as expected, so all 23 have passed in the editor and against the stand-in; the camera has not run in the game (Test M). Round 1 by EDGEweb's run (2026-12-30, in EDGEkit, 0.0.87 with the stand-in at 0.13.0): steps 1 to 20 as expected, the Look (step 20) judged yes by EDGEweb from its picture. 0.0.88 has three small fixes from its notes, steps 21 to 23, not run: a double-click on the camera lane makes a shot on a frame, a refusal's red line goes when the next change is taken, Stop brings a zoomed-in timeline back to the playhead.0.0.87 with the game app 0.13.0 (2026-12-30, at the owner's yes to the camera plan): a camera track whose clips are shots made from the preview's view (Shot from View), Through the Camera, camera shapes in the preview, a shot's lens, aim (angles or an actor) and glide, and against the stand-in the game app's two cameras: cuts, glides, the view given back to V. 19 steps for a script in VS Code and one Look for the owner. The page's side was seen in a headless browser by the EDGEdirector session; nothing had run in VS Code before these rounds",
+     "waits": "nothing"
     },
     {
      "name": "Paths from a set",
