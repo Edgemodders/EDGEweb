@@ -5641,7 +5641,7 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "waits": "nothing",
      "ref": "EB19",
-     "note": "Passed 2026-12-22 on test 41, all 6 steps. The owner then asked for the box at the top, above the tree: moved (016c315); its check R1 passed by EDGEweb's script on 2026-12-28 (e943b35). Asked for by the owner in EB15's run and built 2026-12-22 (021182f): a filter box at the bottom of the Library drawer, the tree by name with the folders around what matches. Deployed as 0.14.1 test 40 on 2026-12-22, with the scene-switch fix found in EB15 (8dcc032) and the instanced entries' fly-to (c305781). docs/testing.md, \"The Library drawer's filter\""
+     "note": "Passed 2026-12-22 on test 41, all 6 steps. The owner then asked for the box at the top, above the tree: moved (016c315); its check R1 passed by EDGEweb's script on 2026-12-28 (e943b35). Found by EDGEweb on 2026-12-30: a shelf whose only matches were in subfolders was skipped; fixed in c06722e, check R2 (type \"new test\", New Test Scene in Alleys > Kabuki shows) not run, by script in REDnode's host with a scratch Library or on test 46. Asked for by the owner in EB15's run and built 2026-12-22 (021182f): a filter box at the bottom of the Library drawer, the tree by name with the folders around what matches. Deployed as 0.14.1 test 40 on 2026-12-22, with the scene-switch fix found in EB15 (8dcc032) and the instanced entries' fly-to (c305781). docs/testing.md, \"The Library drawer's filter\""
     },
     {
      "name": "B3e-1 Paths in the editor (Unreleased, in game; B3e)",
