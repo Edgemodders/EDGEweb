@@ -10957,8 +10957,9 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "REDnode #67: EDGEphone's screen drawn onto the phone prop's screen face during V's phone clip, so it looks part of the phone; an investigation first (the game's world UI, a material's dynamic texture, or a quad projected in the overlay). Filed 2026-12-02, for the launch. The owner, 2026-12-04: the overlay route (C) is enough for the first release. R67-1 (world.surface) passed in the game 2026-12-05 with REDnode 0.87.1; the phone's screen face on crowd_cellphone measured by REDcode 2026-12-08 (design.md, Phone clip). Closed once EDGEphone's screen shows on the phone in V's hand in the game",
-     "ref": "https://github.com/Edgemodders/REDnode/issues/67"
+     "what": "REDnode #67: EDGEphone's screen drawn onto the phone in V's hand during V's phone clip (route C, world.surface; R67-1 passed in the game 2026-12-05 with REDnode 0.87.1). Closed 2026-12-29 on the owner's word, after the phone in V's hand test passed by EDGEweb's runs (2026-12-28 and 29)",
+     "ref": "https://github.com/Edgemodders/REDnode/issues/67",
+     "done": "2026-12-29"
     },
     {
      "who": "Frameworks",
@@ -11001,7 +11002,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-29 (the phone in V's hand passed by EDGEweb's runs, all nine steps; a stale message after a load fixed on main; M4's step 1 passed by its run; the phone clip gate met)",
+   "checkedBy": "EDGEmobile session, 2026-12-29 (REDnode #67 closed; the phone in V's hand passed by EDGEweb's runs; M4's step 1 passed by its run)",
    "currentTestCount": {
     "tests": 3,
     "steps": 38,
