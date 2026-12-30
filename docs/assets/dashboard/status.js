@@ -9319,7 +9319,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "not run",
      "waits": "script",
-     "note": "testing.md, \"F3 and FM: the phase tests\". Found missing 2026-12-30: every stage passed one by one, mostly through previews, but not the phases' own tests on packed props. The mod is made (2026-12-30, Projects/EDGEfab_Phase, 12 offline checks passed). EDGEweb's run with the game open, once it is deployed with the owner's yes"
+     "note": "testing.md, \"F3 and FM: the phase tests\". Found missing 2026-12-30: every stage passed one by one, mostly through previews, but not the phases' own tests on packed props. The mod is made (2026-12-30, Projects/EDGEfab_Phase, 11 offline checks passed). EDGEweb's run with the game open, once it is deployed with the owner's yes"
     },
     {
      "name": "The filled magnifier (Search... on the Desk, the Library and Game Assets is filled while a search is on)",
