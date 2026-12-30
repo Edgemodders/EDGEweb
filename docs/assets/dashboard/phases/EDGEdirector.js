@@ -1260,14 +1260,14 @@ window.EDGE_PHASES["EDGEdirector"] = {
   },
   "LN": {
    "summary": "An actor says one of the game's own lines, with lips, voice and subtitle, while their body goes on with its clips. A line sits on a line lane under its actor's track. Each line is a small game scene that EDGEdirector writes when the scene is saved (with EDGEquest installed) and the game app swaps into the running game.",
-   "built": "The plan was agreed by the owner on 2026-12-12 and built by 2026-12-13 as EDGEdirector 0.0.54 to 0.0.59 with the game app 0.11.1; the game has the game app 0.12.1. The rounds by script in VS Code passed. In the game, EDGEweb's runs of 2026-12-28 showed K1 to K3 and K5 to K11 as expected by what can be seen; K11 (closing the app in the middle of a line) crashed the game at first and passed the same night with REDnode 0.105.3.",
+   "built": "The plan was agreed by the owner on 2026-12-12 and built by 2026-12-13 as EDGEdirector 0.0.54 to 0.0.59; the game has the game app 0.12.2. The rounds by script in VS Code passed. In the game, EDGEweb's runs of 2026-12-28 to 30 showed K1 to K3 and K5 to K12 as expected: the subtitle, the right speaker and the body seen, the voices' timing and the lips' fit measured. K11 (closing the app in the middle of a line) crashed the game at first and passed with REDnode 0.105.3. A line that came barely 4 s after the same actor's last one was left out after a short freeze of the game; the game app 0.12.2 has it wait and say it late, and the editor asks for 4.5 s (K12 passed).",
    "left": [
-    "The owner's ears: the voices, whether the lips fit them, and whether a voice comes from its speaker (K2 to K4)",
-    "For the game app's next build: a left-out line's note names the wrong second; Start Again after a scene's end left a line out; a line that runs longer in the game than in the editor gives no warning",
+    "The owner's ears: whether a voice comes from where its speaker stands (K4)",
+    "A line that ran longer in the game than in the editor, seen once, is not explained",
     "The voice heard in the preview has no route yet"
    ],
    "waitsOn": [
-    "The owner: K2 to K4, on the Current Tests page"
+    "The owner: K4, on the Current Tests page"
    ],
    "notes": "Lines need EDGEquest's speaking scene writer, which is on EDGEquest's main and not released, and REDnode 0.105.3 or later to be safe when the app is closed in the middle of a line. Lines are in the game's English voice only.",
    "links": [
@@ -1283,7 +1283,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "refs": [
     "DR20"
    ],
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "tests": [
     {
      "name": "Test K: Spoken lines, what is left",
@@ -1291,25 +1291,15 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "ranBy": "owner",
      "where": "in the game",
      "ref": "DR20",
-     "time": "about 5 minutes",
+     "time": "about 3 minutes",
      "cost": "nothing",
-     "what": "Listening: a script saw the subtitles, the faces and the timing, and cannot hear.",
+     "what": "Listening: whether a voice comes from where its speaker stands. A script saw the subtitles and the faces and measured the voices' timing and the lips, and cannot judge this.",
      "needs": [
-      "The game with REDnode 0.105.3 or later and the game app 0.12.1, a save loaded",
+      "The game with REDnode 0.105.3 or later and the game app 0.12.2, a save loaded",
       "The scene EDGEweb Test Lines on the Desk"
      ],
-     "before": "EDGEweb left a scene for this on your Desk, **EDGEweb Test Lines**: Judy speaks at 3 s, Panam at 7.2 s, Judy again at about 11.4 s, in front of V. Load a save outdoors, open the game app, open that scene and press **Play**. Only your ears are asked: the subtitles, the faces and the timing were seen by script.",
+     "before": "EDGEweb left a scene for this on your Desk, **EDGEweb Test Lines**: Judy speaks at 3 s, Panam at 7.2 s, Judy again at about 11.4 s, in front of V. Load a save outdoors, open the game app, open that scene and press **Play**.",
      "steps": [
-      {
-       "n": "K2",
-       "do": "Watch Judy at 3 s",
-       "expect": "Whether she says the line: her voice, her lips moving, the subtitle. Whether her body goes on with its animation meanwhile"
-      },
-      {
-       "n": "K3",
-       "do": "Watch the second actor's line, then Judy's second",
-       "expect": "Whether each is said by the right person, at about the right moment (a second early or late is worth saying)"
-      },
       {
        "n": "K4",
        "do": "Walk round the speaker while a line is said",
@@ -1317,7 +1307,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
       }
      ],
      "report": "What you heard at each step.",
-     "result": "K1 to K3 and K5 to K11 as expected by EDGEweb's runs in the owner's game on 2026-12-28, by what can be seen. The owner's listening is not done.",
+     "result": "K1 to K3 and K5 to K12 as expected by EDGEweb's runs in the owner's game on 2026-12-28 to 30. K4 is not run.",
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test K"
     }
    ]
