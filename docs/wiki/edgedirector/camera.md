@@ -13,7 +13,7 @@ reviewed: 2026-12-30
 
 A scene can take the game's view. Each clip on the **camera track** is a **shot**: where the camera stands, where it looks, and its lens. In the game the view cuts to each shot at its start, or glides to it, and comes back to V where no shot is.
 
-**Tested by script, in the editor and in the game.** The camera track was built on 2026-12-30 (0.0.87 with the game app 0.13.0). In the editor and against a stand-in for the game, a test by script passed all of its 23 steps that day. In the game the same day, by script: the cuts are clean and on time, a glide is one smooth move, the view comes back to V at a shot's end and at Stop, and V can walk during a shot. One fault was found there and mended in 0.0.89: the lens (see [In the game](#in-the-game)). The mend has not been measured in the game yet.
+**Tested by script, in the editor and in the game.** The camera track was built on 2026-12-30 (0.0.87 with the game app 0.13.0). In the editor and against a stand-in for the game, a test by script passed all of its 23 steps that day. In the game the same day, by script: the cuts are clean and on time, a glide is one smooth move, the view comes back to V at a shot's end and at Stop, and V can walk during a shot. One fault was found there and mended in 0.0.89: the lens (see [In the game](#in-the-game)). Measured again in the game with two lenses, the editor and the game frame a shot alike.
 
 | On this page | |
 |---|---|
@@ -67,7 +67,7 @@ The game app spawns two cameras with the cast and removes them with it. At each 
 
 Shots need the game app 0.13.0 or later. If V is ever left without a view, switch the game app off in REDnode's Mod Manager: the game gives the view back by itself.
 
-**The lens number** is the angle over the picture's height, in the preview and in the game alike (from 0.0.89). In the first camera builds the editor read it across the picture's width, and a test in the game on 2026-12-30 showed every shot wider there than in the editor; that is mended in the editor, and has not been measured again in the game yet.
+**The lens number** is the angle over the picture's height, in the preview and in the game alike (from 0.0.89). In the first camera builds the editor read it across the picture's width, and a test in the game on 2026-12-30 showed every shot wider there than in the editor; that is mended in the editor, and measured again with two lenses: the editor and the game now frame a shot alike.
 
 A glide that starts from V's own view passes through V's body on its way out: for about half a second V's clothes fill the bottom of the picture. The inspector says so on such a shot.
 
