@@ -11602,7 +11602,7 @@ window.EDGE_STATUS = {
      "steps": "docs/testing.md, test 6",
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). The release check (built 2026-12-04) makes the PC's record for the test mod: one command before the test, in the steps. The owner's (MD9; docs/testing.md, test 6)"
+     "note": "Built 2026-11-27; tested against a stand-in site and Auth0. Auth0 step 10 done 2026-11-28; the REDnode test mod is on the registry (PR #4, 2026-11-29). The release check (built 2026-12-04) makes the PC's record for the test mod: one command before the test, in the steps. The owner's (MD9; docs/testing.md, test 6). The app 0.1.0 is in the game since 2026-12-30, deployed through EDGEdeck by EDGEweb's session with the owner's yes (library id edgemods-in-game-app-0-1-0-test; the zip E:\\Modding\\EDGEmods-build\\edgemods-rednode-app-0.1.0.zip, packed from 769e401). Step 1 needs the owner's press (switch it on, allow admin in REDnode's Mod Manager); EDGEweb checks the list after it. Steps 2 to 4 are the owner's: a real sign-in from the game, the PC's site started by the EDGEmods session when the owner says"
     },
     {
      "name": "Add a mod on the website: connect GitHub, pick a repository, fill in a draft, upload the card and a zip, write the page, Publish, then Edit the page (PW1 to PW5)",
@@ -11723,7 +11723,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD9",
-     "what": "Run the RN4 hand test in the game (docs/testing.md, test 6). The REDnode test mod is published (PR #4, 2026-11-29); first, one command records its release check on the PC's site (built 2026-12-04)",
+     "what": "Run the RN4 hand test in the game (docs/testing.md, test 6). The app is in the game since 2026-12-30 (EDGEdeck: edgemods-in-game-app-0-1-0-test): step 1 is one press in REDnode's Mod Manager (switch EDGEmods on, allow admin), then tell the EDGEmods session before steps 2 to 4 (sign in from the game, install and remove the REDnode test mod) so it starts the site on this PC",
      "since": "2026-11-27"
     },
     {

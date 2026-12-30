@@ -571,7 +571,7 @@ window.EDGE_PHASES["EDGEmods"] = {
      "steps": [
       {
        "n": "1",
-       "do": "Copy `rednode/apps/edgemods` from the checkout into the game's `red4ext/plugins/REDnode/apps/`. In REDnode's Mod Manager, switch on **EDGEmods** and allow **admin**",
+       "do": "The app is in the game (EDGEdeck: `edgemods-in-game-app-0-1-0-test`, since 2026-12-30). In REDnode's Mod Manager, switch on **EDGEmods** and allow **admin**",
        "expect": "The window lists the REDnode test mod (EDGEmods Test HUD)"
       },
       {
@@ -638,7 +638,7 @@ window.EDGE_PHASES["EDGEmods"] = {
      "steps": [
       {
        "n": "1",
-       "do": "Copy `rednode/apps/edgemods` from the checkout into the game's `red4ext/plugins/REDnode/apps/`. In REDnode's Mod Manager, switch on **EDGEmods** and allow **admin**",
+       "do": "The app is in the game (EDGEdeck: `edgemods-in-game-app-0-1-0-test`, since 2026-12-30). In REDnode's Mod Manager, switch on **EDGEmods** and allow **admin**",
        "expect": "The window lists the REDnode test mod (EDGEmods Test HUD)"
       },
       {
