@@ -779,14 +779,12 @@ window.EDGE_PHASES["EDGEdirector"] = {
   },
   "D6": {
    "summary": "The other tracks of a scene: weather, sound and camera. A weather clip changes the game's weather for its length; a sound clip plays a file of your own or one of the game's sounds; camera shots are not built yet.",
-   "built": "D6a Weather built on 2026-11-18 and D6b Audio on 2026-11-26; in 0.0.38 with the game app 0.7.3 today, on main; neither has run in the game. D6c Camera is not built: its short trial in the game, Test J, was answered on 2026-12-28 (run by script by EDGEweb's session in the owner's game).",
+   "built": "D6a Weather built on 2026-11-18 and D6b Audio on 2026-11-26; in 0.0.38 with the game app 0.7.3 today, on main; both passed in the game by EDGEweb's runs of 2026-12-28 and 29 (Tests H and I; the sound measured, not heard). D6c Camera is not built: its short trial in the game, Test J, was answered on 2026-12-28 (run by script by EDGEweb's session in the owner's game), and its plan in detail was written on 2026-12-30 (https://edgemodders.github.io/EDGEdirector/d6c-camera.html).",
    "left": [
-    "D6c Camera: its plan in detail, for the owner's review, from Test J's answers (cuts, moves and the lens work; V in a shot has no head, and the scene tier does not hold V), then the build",
-    "The owner's Tests H and I (weather and sound, in the editor and the game)"
+    "D6c Camera: the owner's answers to the plan's five questions, CA1 to CA5 (DR29), then the build: shots, cuts and glides on one camera track; V in a shot has no head; moving shots come after, with their own plan"
    ],
    "waitsOn": [
-    "The EDGEdirector session: D6c's plan in detail",
-    "The owner: the plan's review, and Tests H and I"
+    "The owner: the camera plan's review (DR29)"
    ],
    "links": [
     {
