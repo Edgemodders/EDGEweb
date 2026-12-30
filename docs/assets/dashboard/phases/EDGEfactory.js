@@ -374,15 +374,16 @@ window.EDGE_PHASES["EDGEfactory"] = {
   },
   "F4": {
    "summary": "From a 3D model to an object in the game: a prop, a project, a packed mod, and the Shadow Box to look at it in.",
-   "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), Project: Pack (0.31.0) and the Shadow Box (0.32.0).",
+   "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), Project: Pack (0.31.0), the Shadow Box (0.32.0), and Material picture and New material (0.33.0).",
    "left": [
-    "The three hand tests",
-    "New material, then Game materials, which waits for releases of EDGEfab and EDGEmat"
+    "The four hand tests",
+    "Game materials, which waits for releases of EDGEfab and EDGEmat"
    ],
    "refs": [
     "FT33",
     "FT34",
-    "FT35"
+    "FT35",
+    "FT36"
    ],
    "links": [
     {
@@ -392,6 +393,10 @@ window.EDGE_PHASES["EDGEfactory"] = {
     {
      "label": "Project: Pack",
      "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#project-pack"
+    },
+    {
+     "label": "New material",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#new-material"
     },
     {
      "label": "Shadow Box",
@@ -569,6 +574,57 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
      "result": "By script with a stand-in for the game, and packed with the real REDbridge. Not yet seen in the game.",
      "source": "EDGEfactory docs/testing.md, \"Shadow Box (EDGEfactory 0.32.0)\""
+    },
+    {
+     "name": "New material: a picture becomes a material on a prop (EDGEfactory 0.33.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "FT36",
+     "time": "15 minutes",
+     "cost": "about 5 cents",
+     "what": "A picture made from words becomes a material on a prop, on all of it or one part, in its block and in the game.",
+     "needs": [
+      "The game with REDnode and the Shadow Box, and a save",
+      "REDcode, with the game's folder set",
+      "The pipeline of the Shadow Box test"
+     ],
+     "before": "close the test window and press F5 again (**Run EDGEfactory** is enough). Take the pipeline from **Shadow Box**, with its prop in a project. For steps 3 and 6 the game runs with REDnode and a save loaded.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Drag **Text** and, from the **EDGEmat** group, **Material picture** onto the canvas. Write \"rusty steel plate\" in Text, wire it into **Words** and press ▶ on Material picture. Agree to the cost",
+       "expect": "A flat square picture of rusty steel, with no objects and no shadows"
+      },
+      {
+       "n": "2",
+       "do": "Drag **New material** between **Add to project** and **Shadow Box**. Wire the picture and Add to project into it, and its **Game object** into Shadow Box. Press its ▶",
+       "expect": "It says what it does, for a minute or so with a prop of several parts. The block then shows the prop in rusty steel, and says which parts it is on"
+      },
+      {
+       "n": "3",
+       "do": "**Look:** press ▶ on **Shadow Box**. In the game, is the prop in rusty steel, with its own shape and bumps still there?",
+       "expect": "Yes or no"
+      },
+      {
+       "n": "4",
+       "do": "Look at the text under **Add to project**. If it names parts, write one of them in New material's **Part** and press ▶ on New material. With a prop of one part, change **Repeats** to 8 instead",
+       "expect": "Only that part is rusty and the others are as they were; or the rust is finer. No picture is paid for again"
+      },
+      {
+       "n": "5",
+       "do": "Write \"nose\" in **Part** and press ▶",
+       "expect": "The block is red and says which parts there are. Empty **Part** again"
+      },
+      {
+       "n": "6",
+       "do": "Change **Shine** to Glossy and turn **Metal** on. Press ▶ on **Shadow Box** and agree",
+       "expect": "New material runs, then the Shadow Box. The prop shines like metal in the game"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with stand-ins, and with the real REDbridge on a prop of six parts. Not yet seen in the game.",
+     "source": "EDGEfactory docs/testing.md, \"New material (EDGEfactory 0.33.0)\""
     }
    ]
   }
