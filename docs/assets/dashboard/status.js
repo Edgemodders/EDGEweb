@@ -9808,7 +9808,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF22",
-     "what": "Deploy the Add Motion test mod (edgefab-add-motion-test) for EDGEweb's 7 steps in the game (testing.md, \"MOb: Add Motion\", part C). Deployed 2026-12-29 with your yes, and all 7 steps passed. Both motion test mods can leave the game at your next deploy",
+     "what": "Deploy the Add Motion test mod (edgefab-add-motion-test) for EDGEweb's 7 steps in the game (testing.md, \"MOb: Add Motion\", part C). Deployed 2026-12-29 with your yes, and all 7 steps passed. Both motion test mods left the game 2026-12-30 with your yes",
      "since": "2026-12-29",
      "done": "2026-12-29"
     },
@@ -9831,7 +9831,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EF18",
-     "what": "Deploy the mended simple motion test mod, for steps 3, 4 and 6 again (testing.md, \"MOa: Simple motion\"). Deployed and passed 2026-12-29 by EDGEweb's run: both gems float clear of the ground, the sign swings from its top edge. The test mod can leave the game at your next deploy",
+     "what": "Deploy the mended simple motion test mod, for steps 3, 4 and 6 again (testing.md, \"MOa: Simple motion\"). Deployed and passed 2026-12-29 by EDGEweb's run: both gems float clear of the ground, the sign swings from its top edge. The test mod left the game 2026-12-30 with your yes",
      "since": "2026-12-23",
      "done": "2026-12-29"
     },
@@ -11841,7 +11841,7 @@ window.EDGE_STATUS = {
    "lastCommit": "2026-12-29",
    "commitsSinceTag": 34,
    "sessions": [],
-   "checkedBy": "EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
+   "checkedBy": "EDGEmap session, 2026-12-30 (MP13 deployed at the owner's yes, the released Hong Kong zip on the official frameworks; ready, a script's but step 7). Before, EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
     "name": "Phase 1: the map editor",
     "source": "docs/design.md, docs/index.md",
@@ -11942,8 +11942,8 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": "owner",
      "ref": "MP13",
-     "note": "HongKong docs/testing.md, The built mod in the game, run again: the owner's yes of 2026-12-26 to running the mod on the released frameworks before publishing (\"put its steps on the Current Tests page\"). The released 0.0.1 zip on game 2.51 with RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0 and REDnode 0.97.0 or later; until now it ran only on the owner's earlier 2.51 builds. On the Current Tests page under Hong Kong (#MP13). Needs the mod and the official frameworks deployed through EDGEdeck, best after the owner's switch to the official frameworks (EDGEdeck's test 58, ED13). The game folder is whole again since 2026-12-25 (ED16, EDGEdeck d9c1f08). Looked at by EDGEweb's session on 2026-12-28, read only (HongKong ddb6ca2): steps 2 to 4 looked right, but the build in the game is an older one, not the released zip, and TweakXL 1.12.2 is below the official 1.13.0 (RED4ext 1.32.3, Codeware 1.23.0 and ArchiveXL 1.29.4, newer releases, suit). So no step passes until the switch to the official frameworks (ED13) and a deploy of the released zip, both the owner's. The named versions are the lowest that suit",
-     "waits": "owner"
+     "note": "HongKong docs/testing.md, The built mod in the game, run again: the owner's yes of 2026-12-26 to running the mod on the released frameworks before publishing (\"put its steps on the Current Tests page\"). The released 0.0.1 zip on game 2.51 with RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0 and REDnode 0.97.0 or later; until now it ran only on the owner's earlier 2.51 builds. On the Current Tests page under Hong Kong (#MP13). Needs the mod and the official frameworks deployed through EDGEdeck, best after the owner's switch to the official frameworks (EDGEdeck's test 58, ED13). The game folder is whole again since 2026-12-25 (ED16, EDGEdeck d9c1f08). Looked at by EDGEweb's session on 2026-12-28, read only (HongKong ddb6ca2): steps 2 to 4 looked right, but the build in the game is an older one, not the released zip, and TweakXL 1.12.2 is below the official 1.13.0 (RED4ext 1.32.3, Codeware 1.23.0 and ArchiveXL 1.29.4, newer releases, suit). The named versions are the lowest that suit. Deployed on 2026-12-30 at 03:42 at the owner's yes, by EDGEweb's session: the released zip as EDGEdeck mod hong-kong-0-0-1-released-mp13 (the GitHub asset's bytes), the test-3 build off, and the official frameworks (TweakXL 1.13.2 in place of the owner's fork build, ArchiveXL 1.29.6, Codeware 1.23.1, RED4ext 1.32.3, redscript 0.5.32). Ready; the game not started with it yet. A script with real mouse and keyboard input can take every step but 7 (5, 9, 12 and 13 only with real clicks; 10 if it can drive the main menu); step 7, the walk, is the owner's (HongKong docs/testing.md)",
+     "waits": "script"
     },
     {
      "name": "Connect an Assistant, a row for each assistant found (0.2.1, on main)",
@@ -12161,7 +12161,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP13",
-     "what": "Run the Hong Kong mod's 14-step game test on the frameworks' releases (RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0, REDnode 0.97.0 or later) with the released 0.0.1 zip, before publishing the Nexus pages (MP11); the owner's yes of 2026-12-26 (Current Tests page, #MP13; HongKong docs/testing.md). Before it: the mod and the official frameworks deployed through EDGEdeck, best after the switch from the owner's own framework builds (EDGEdeck's test 58, ED13)",
+     "what": "Run the Hong Kong mod's 14-step game test on the frameworks' releases (RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0, REDnode 0.97.0 or later) with the released 0.0.1 zip, before publishing the Nexus pages (MP11); the owner's yes of 2026-12-26 (Current Tests page, #MP13; HongKong docs/testing.md). Deployed with the official frameworks on 2026-12-30 at the owner's yes; EDGEweb's script takes every step but 7, the walk, which is the owner's",
      "since": "2026-12-26"
     }
    ],
