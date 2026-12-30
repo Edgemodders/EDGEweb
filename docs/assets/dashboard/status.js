@@ -12341,7 +12341,7 @@ window.EDGE_STATUS = {
      "steps": 8,
      "status": "passed",
      "ranBy": "EDGEweb's run by script in EDGEkit, 2026-12-28",
-     "note": "Passed by EDGEweb's run on 2026-12-28, by script in EDGEkit beside the real REDcode (0.1.0, bc00836), all 8 steps, with the game open. Whether the baked files work in the game is test B1. EDGEspace docs/testing.md",
+     "note": "Passed by EDGEweb's run on 2026-12-28, by script in EDGEkit beside the real REDcode (0.1.0, bc00836), all 8 steps, with the game open; and again on 2026-12-30 (2d1d4f4, the bake that takes many objects). Whether the baked files work in the game is test B1. EDGEspace docs/testing.md",
      "ref": "ES4"
     },
     {

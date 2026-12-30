@@ -451,7 +451,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "The scratch project can be deleted.",
      "report": "Pass or fail by step number, and what you saw where it differed.",
-     "result": "Passed by EDGEweb's run by script in EDGEkit on 2026-12-28 (commit bc00836, beside the real REDcode): all 8 steps as expected.",
+     "result": "Passed by EDGEweb's run by script in EDGEkit on 2026-12-28 (commit bc00836, beside the real REDcode) and again on 2026-12-30 (2d1d4f4, the bake that takes many objects): all 8 steps as expected.",
      "source": "EDGEspace docs/testing.md, \"E3\""
     },
     {
