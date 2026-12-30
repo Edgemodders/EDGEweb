@@ -12823,11 +12823,11 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "3D effects, the probe: a sphere broken into its triangles, each a mesh particle carrying fire (burst, one fire across it, fall and land, 80 pieces)",
-     "steps": 4,
-     "status": "not run",
+     "steps": 6,
+     "status": "partly run",
      "waits": "other",
      "ref": "FX35",
-     "note": "Built 2026-12-29 (fdb7e6e, the design's draft section) at the owner's yes, for their idea of a 3D shape whose pieces carry a flat effect. Four effects in the Desk folder Shatter probe (tools/build-shatter.mjs in the probe's folder), made from the game's burning paper; their 120 meshes are in EDGEdeck as edgefx-shatter-probe-meshes, since Try in Game carries only pictures. Waits on EDGEdeck's next deploy, then a run in the game (all four steps are looks). By script: each reads back the same, 140 packed copies the same. docs/testing.md, 3D effects, the probe"
+     "note": "EDGEweb's run, 2026-12-30 14:25: step 1 crashed the game as it began to play (access violation at Cyberpunk2077.exe+0xde7060 on a worker thread); steps 2 to 4 not run. Two things are new at once: piece meshes from REDbridge's import (no DestructionIndices and MultilayerPaint streams, which the game's particle meshes have) and a module set the paper never had. Steps 5 and 6 (tools/build-bisect.mjs, one emitter each) tell which: 5 the new modules on the game's mesh, then 6 the game's paper on a piece mesh. Built 2026-12-29 (fdb7e6e, the design's draft section) at the owner's yes, for their idea of a 3D shape whose pieces carry a flat effect. Four effects in the Desk folder Shatter probe (tools/build-shatter.mjs in the probe's folder), made from the game's burning paper; their 120 meshes are in EDGEdeck as edgefx-shatter-probe-meshes, since Try in Game carries only pictures. Waits on EDGEdeck's next deploy, then a run in the game (all four steps are looks). By script: each reads back the same, 140 packed copies the same. docs/testing.md, 3D effects, the probe"
     },
     {
      "name": "Plays in a granted test session: fx_pack, then EDGEfx's app 0.2.3's play, stop and swap through REDnode (the split of fx_play)",
