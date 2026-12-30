@@ -4,7 +4,7 @@ nav_title: Spoken lines
 section: EDGEdirector
 order: 12
 description: "EDGEdirector's line lane: an actor's spoken lines on a lane under their track, picked from the game's own lines by a voice. Adding the lane, choosing a voice and a line, the rules of a line clip, and what is not built yet."
-reviewed: 2026-12-13
+reviewed: 2026-12-29
 ---
 
 # <span class="y">Spoken</span> lines
@@ -44,7 +44,7 @@ The line lands as a clip as long as its voice, labelled with its words. **Change
 
 ## Too soon
 
-In the game each line will be a small scene of its own, and a person is in one scene at a time. So the same actor needs about 3 seconds after a line before the next one. A line that starts sooner says so under **In the game** in the inspector and in its tooltip. It stays where you put it.
+In the game each line is a small scene of its own, and a person is in one scene at a time. A line's scene holds its speaker for about 3 seconds after the words, and the next line's scene starts a second before its own words. So the same actor needs about 4.5 seconds between the end of one line and the start of the next (it said 3 until 0.0.86, which was too short). A line that starts sooner says so under **In the game** in the inspector and in its tooltip. It stays where you put it.
 
 ## In the preview
 
@@ -58,7 +58,7 @@ In the game each line is a small scene of the game's own kind. When you save a s
 
 ## In the game
 
-**Not tested in the game yet.** With the game app 0.11.0 or later, **Play** in the game app and **Play in Game** in VS Code have each actor say their lines, with lips, voice and subtitle, while the body goes on with its clips.
+**Tested in the game on 2026-12-28 and 29, by script and by measurement:** the subtitle, the right speaker, the voice's timing and the lips' fit are right, a changed line is swapped in with no reload, and closing the app in the middle of a line is safe with REDnode 0.105.3 or later. Not judged yet: whether a voice comes from where its speaker stands. With the game app 0.11.0 or later, **Play** in the game app and **Play in Game** in VS Code have each actor say their lines, with lips, voice and subtitle, while the body goes on with its clips.
 
 | It needs | |
 |---|---|
@@ -72,7 +72,8 @@ When a part is missing, the scene plays without its lines and says which: the ga
 | Know | |
 |---|---|
 | Stop | A line that has started is let end before the cast is removed: the window reads "Waiting for a line to end" |
-| Two lines of one actor | The second must start about 3 seconds after the first has ended, or it is left out, with a note |
+| Two lines of one actor | The second must start about 4.5 seconds after the first has ended. One that comes a little sooner waits for the first to let go and is said late, by up to a second and a half (the game app 0.12.2; not run in the game yet); sooner than that, it is left out, with a note. With the game app 0.12.1 a line with less than 4 seconds was left out, and one with just over 4 could be lost to a short freeze of the game |
+| Closing the game app | With REDnode 0.105.3 or later the speaker finishes the line and then goes. With an older REDnode, closing or switching off the app in the middle of a line crashed the game: press Stop first |
 | A play from the middle, or a jump into a line | That line is not said part way in |
 | Saving the game | Do not save while a line is being said: a save made then may leave lines silent until the game is started again (likely, not proven) |
 
