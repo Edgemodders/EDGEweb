@@ -4,7 +4,7 @@ nav_title: Save Manager
 section: REDnode
 order: 9.6
 description: "Save Manager for REDnode, an optional pack for players: the game's saves shown like files in File Explorer, in folders of your own, with the game's pictures as large icons or a sortable details list, Save here with a name, Load, Move and Delete. Your saves never move or change."
-reviewed: 2026-12-29
+reviewed: 2026-12-30
 ---
 
 # Save <span class="y">Manager</span>
@@ -21,15 +21,15 @@ Your saves never leave the game's save folder and are never changed. The folders
 | Load or delete a save | [Load and Delete](#save-load-delete) |
 | Back your folders up, or share them between PCs | [Library…](#where-your-folders-are-kept) |
 
-**Status:** released, version **0.1.2** (2026-12-01), for game 2.5, with REDnode 0.84.0. It passed its test in the game on Windows. It is a preview.
+**Status:** released, version **0.1.3** (2026-12-30), with REDnode 0.106.3 for game 2.51; it still runs on REDnode 0.84.0 and game 2.5. New in 0.1.3: in a test session you allow, an assistant may load, save, delete or move saves only if you ticked the **Saves** box (it passed its test in the game on 2026-12-30). It is a preview.
 
 ## Install
 
 | You need | |
 |---|---|
-| Cyberpunk 2077 **game version 2.5** | |
+| Cyberpunk 2077 **game version 2.51** (2.5 with REDnode 0.84.0) | |
 | REDnode **0.84.0** or later | [Install REDnode](install.html) first |
-| The pack's zip, `Save-Manager-for-REDnode-0.1.2.zip` | From [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39757) or [REDnode's releases](https://github.com/Edgemodders/REDnode/releases/tag/v0.84.0) |
+| The pack's zip, `Save-Manager-for-REDnode-0.1.3.zip` | From [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/39757) or [REDnode's releases](https://github.com/Edgemodders/REDnode/releases/tag/v0.106.3) |
 
 1. With the game closed, add the zip to EDGEdeck or Vortex and deploy, or extract it into the game folder. The app lands in REDnode's apps folder as `save-manager`.
 2. Start the game, press **F10** and open the [Mod Manager](mod-manager.html).

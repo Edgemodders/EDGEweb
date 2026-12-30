@@ -3,7 +3,7 @@ title: Agents and MCP
 section: REDnode
 order: 10
 description: "Connect Claude Code to the running game through REDnode's MCP server: the easy route with EDGEchat, first things to ask, what each tool does and what asks you first. For mod makers: tools from mods, and asking REDagent from a mod."
-reviewed: 2026-12-28
+reviewed: 2026-12-30
 ---
 
 # Agents and <span class="y">MCP</span>
@@ -111,7 +111,7 @@ The question comes from Claude Code, in its own window, not from the game. For t
 | `mod_call`, and a mod's own tools | Run a tool one of your mods offers, unless the mod's author marked it as read-only |
 | `apps`, when it acts | Opens, closes, restarts or pins one of your packages |
 | `game_input` | Presses keys, moves and clicks the mouse in your game, as your own keyboard and mouse would (since 0.105.1). Open F10, or end the test session, and it stops at once with every key let up |
-| `window_input` | Clicks, scrolls, drags and types in one of your mods' windows (since 0.105.1; tried in the game: typing into a field and pressing Enter). Never in REDnode's own windows, the Console, debuggers, or a mod you gave admin, agent or key permissions, and typed passwords are never read back |
+| `window_input` | Clicks, scrolls, drags and types in one of your mods' windows (since 0.105.1; tried in the game: typing into a field and pressing Enter). REDnode's own windows, and mods you gave admin, agent or key permissions, only in a test session and only as far as the boxes you ticked allow (since 0.106.3, see [Test sessions](#test-sessions)). Typed passwords are never read back |
 | `overlay_mode` | Opens or closes the overlay, as F10 does (since 0.105.1), so an assistant can take pictures of REDnode's windows |
 
 **Tools that only look** carry no such rule. Claude Code's own permission settings decide whether it asks before using one.
@@ -124,7 +124,8 @@ The question comes from Claude Code, in its own window, not from the game. For t
 | `perf` | Frame rate, the overlay's cost, memory |
 | `gameapi_lookup` | The game's types and functions, with REDnode's notes |
 | `window_text`, `window_image`, `window_console` | The text in an overlay window, a picture of it, and its console messages and errors |
-| `window_controls` | The buttons, fields and tabs a window shows, with their boxes (since 0.105.1), for `window_input` |
+| `window_controls` | The buttons, fields and tabs a window shows, with their boxes (since 0.105.1), for `window_input`; since 0.106.3 also the test session box each control needs |
+| `sound_trace` | The names of the sounds and voice lines the game starts, for up to 45 seconds (since 0.106.3). It shows that a sound was started, not how it sounds, and records nothing |
 | `window_places` | Where each open overlay window is on the screen, front to back, and what hides the ones you can't see, so a window can be cut out of a `game_image` picture (since 0.81.0) |
 | `game_image` | A picture of the game's screen, with or without the overlay. On an HDR screen the colours are approximate |
 | `tweakdb` | Values and records from TweakDB, the game's database of items and stats |
@@ -170,6 +171,19 @@ Both share REDnode's own REDbridge, so only one runs while you play. These tools
 ## Test sessions
 
 Since 0.97.0, an assistant can run a test of many steps in your game without asking you at each one. It asks once, with the tool `test_session_start`: REDnode's **Test session** window shows which assistant, for how long and why, with **Allow** and **Deny**. Since 0.105.1 you choose the length in the window before **Allow**, from 1 minute to 8 hours, and the assistant is told the length you set.
+
+Since 0.106.3 the window also has six boxes, all off each time, for what else the assistant may do while the session runs:
+
+| Box | Lets the assistant |
+|---|---|
+| **Look round REDnode** | Open, scroll, filter and select in REDnode's windows (the launcher, Mod Manager, Pins, Mod log), and browse the Mod Editor, UI Workbench and Save Manager |
+| **Change mods and settings** | Switch mods and settings, most permissions, spaces, pins, restarts, Get, Update and Remove |
+| **Run code** | The Console, editing and running in the Mod Editor and UI Workbench, debuggers on mods. The Console runs as you do, so tick it only for an assistant you would trust at your keyboard |
+| **Saves** | Load, save, delete and move saves in Save Manager |
+| **REDagent and other assistants** | Use REDagent's chat, up to $2.00 of your key a session |
+| **Tools on this PC call mods** | Tools such as EDGEdirector in VS Code call a mod without the Editor request window |
+
+Always yours alone, whatever you tick: REDnode's questions (like the Test session window itself), the MCP server and sign-ins, your keys and the permissions that reach them, and which tools assistants have. The launcher's red **TEST** line lists the boxes of the session.
 
 | While a session runs | |
 |---|---|
