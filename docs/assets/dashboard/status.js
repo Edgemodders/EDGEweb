@@ -8743,8 +8743,10 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls): passed 2026-12-26, 15 cases, all pass with the plugin, mean +0.71, $11.42 (was EC7)",
-      "refs": [],
+      "what": "The plugin's evals run again and pass, with the owner's OK on the cost (about $11 of API calls): passed 2026-12-26, 15 cases, all pass with the plugin, mean +0.71, $11.42",
+      "refs": [
+       "EC7"
+      ],
       "done": "2026-12-26"
      },
      {
@@ -8823,7 +8825,7 @@ window.EDGE_STATUS = {
      "steps": 11,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "The script part passed 2026-12-08: installed from EDGEchat's marketplace (a clone and GitHub), seven servers listed, the six on this PC answer a read under Codex's environment; again 2026-12-13 with edgemap (plugin 0.2.6): Codex lists it, started in the plugin's folder. Steps 1 to 11 need your Codex sign-in in a scratch CODEX_HOME, the game for steps 8 and 9, and step 11 checks which folder edgemap looks in. The session part is NOT RUN and not passed: the owner has no Codex (2026-12-30, \"I Don't have Codex, we can skip\"), so it came off the owner's list (was EC5). Whether to keep the Codex support untested on the branch or drop it is the owner's call, asked in EDGEchat's chat. Holds up no release: Codex support is only on the branch",
+     "note": "The script part passed 2026-12-08: installed from EDGEchat's marketplace (a clone and GitHub), seven servers listed, the six on this PC answer a read under Codex's environment; again 2026-12-13 with edgemap (plugin 0.2.6): Codex lists it, started in the plugin's folder. Steps 1 to 11 need your Codex sign-in in a scratch CODEX_HOME, the game for steps 8 and 9, and step 11 checks which folder edgemap looks in. The session part is NOT RUN and not passed: the owner has no Codex (2026-12-30, \"I Don't have Codex, we can skip\"), so it came off the owner's list (EC5, closed). Whether to keep the Codex support untested on the branch or drop it is EC8. Holds up no release: Codex support is only on the branch",
      "waits": "nothing"
     },
     {
@@ -8893,9 +8895,28 @@ window.EDGE_STATUS = {
      "since": "2026-11-27"
     },
     {
+     "ref": "EC5",
+     "what": "Run EDGEchat's Codex test, steps 1 to 11 (EDGEchat docs/testing.md on the branch codex-test, section Codex): sign in to Codex with your OpenAI or ChatGPT account in a scratch CODEX_HOME, then the session steps; the game running for steps 8 and 9 (REDnode's sign-in, api_call asking)",
+     "since": "2026-12-09",
+     "done": "2026-12-30",
+     "outcome": "Closed, not run: the owner has no Codex (\"I Don't have Codex, we can skip\"). Not a pass; the question of keeping Codex support is EC8"
+    },
+    {
      "ref": "EC6",
      "what": "Run EDGEchat's \"edgemap in a session\" test (docs/testing.md, 4 steps, no game): update the plugin to 0.2.7 from main and reload VS Code, run /edge:setup, ask for a new EDGEmap map with one district and an icon for it, and say whether the icon shows in the chat",
      "since": "2026-12-13"
+    },
+    {
+     "ref": "EC7",
+     "what": "Say yes or no to running EDGEchat's evals again before 0.2.6: about $11 of API calls on your account (claude plugin eval, the whole suite, judge Sonnet; EDGEchat docs/testing.md, \"Evals: the whole suite\"). Holds up the 0.2.6 release",
+     "since": "2026-12-13",
+     "done": "2026-12-26",
+     "outcome": "Yes (2026-12-26). Run the same day at 0.2.6: 15 cases, all pass with the plugin, mean +0.71, $11.42"
+    },
+    {
+     "ref": "EC8",
+     "what": "Keep EDGEchat's Codex support (the branch codex-test: its scripted checks passed, never tried in a real Codex session) parked and untested, or drop it? The EDGEchat session recommends keeping it parked, with no more work until a user with Codex asks. Holds up no release",
+     "since": "2026-12-30"
     }
    ],
    "risks": [
