@@ -4,7 +4,7 @@ nav_title: Writing a quest
 section: EDGEquest
 order: 4
 description: "How writing a quest works in EDGEquest: the story file, the Storyboard and its beat pages, what happens when you save, the Project Quests view, playing the quest, sharing it and removing it."
-reviewed: 2026-11-13
+reviewed: 2026-12-30
 ---
 
 # Writing a <span class="y">quest</span>
@@ -129,7 +129,7 @@ Before the first time, make sure ArchiveXL and RED4ext are in the game ([What yo
 3. Start the game and **load your test save.**
 4. The quest is in the journal. Track it and follow its marker.
 
-{% include shot.html caption="The quest in the game" shows="Cyberpunk 2077 with the new quest's objective in the tracker, its map marker at V's apartment door, and the scene's choice on screen with its options." %}
+{% include shot.html src="/assets/shots/edgequest/writing-the-quest-in-the-game.webp" caption="The quest in the game" alt="A quest's scene playing in V's apartment: the subtitle V: Home. Something feels different. and three options, Look around, Leave and Walk away." shows="A quest's scene in V's apartment: V's line as a subtitle and the choice with its options." %}
 
 **Why a test save.** A quest starts once in each save, the first time that save loads with the quest installed. Saves made after that carry the quest's progress. A save from before the first install always starts the quest from the beginning, so it is the one to test with.
 

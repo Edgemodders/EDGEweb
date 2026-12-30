@@ -4,7 +4,7 @@ nav_title: Your first quest
 section: EDGEquest
 order: 2
 description: "A walkthrough for EDGEquest: start a quest from the template, change a line, add an option with its own ending, save, catch a mistake on purpose, pack it, and play it in Cyberpunk 2077. With what you should see at each step."
-reviewed: 2026-11-13
+reviewed: 2026-12-30
 ---
 
 # Your first <span class="y">quest</span>
@@ -171,7 +171,7 @@ There are no voices: in this preview, lines show as subtitles.
 
 To see another ending, load the test save again. **Why the test save matters:** a new quest starts once in each save, the first time that save loads with the mod installed. Saves you make afterwards remember how far the quest got. Your test save, made before the first install, always starts it from the beginning.
 
-{% include shot.html caption="The quest in the game" shows="Cyberpunk 2077 with the new quest's objective in the tracker, its map marker at V's apartment door, and the scene's choice on screen with its three options." %}
+{% include shot.html src="/assets/shots/edgequest/first-quest-the-quest-in-the-game.webp" caption="The quest in the game: V steps inside the apartment" alt="V's apartment in Cyberpunk 2077. The subtitle at the bottom reads V: Home. Something feels different. Above it are the choice's three options: Look around, highlighted, Leave and Walk away." shows="The quest's scene in V's apartment: V's line as a subtitle and the choice with its three options." %}
 
 | If | Do this |
 |---|---|
