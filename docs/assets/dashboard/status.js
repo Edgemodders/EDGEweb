@@ -12103,7 +12103,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "REDbridge #34 (terrain, step 11 of its NCWE review) for T3, walkable ground; filed 2026-12-26 at the owner's word, one ground kind with EDGEworld's W4; collision built on its main 2026-12-28 (bd85af9), surface meshes and its in-game test to come",
-    "The owner's run of the Hong Kong mod on the frameworks' releases (MP13) before publishing the two Nexus pages (MP11)"
+    "The run of the Hong Kong mod on the frameworks' releases (MP13: deployed 2026-12-30, EDGEweb's script with real input, step 7 the owner's) before publishing the two Nexus pages (MP11)"
    ],
    "ownerActions": [
     {
