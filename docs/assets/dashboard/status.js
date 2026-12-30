@@ -8823,9 +8823,8 @@ window.EDGE_STATUS = {
      "steps": 11,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "The script part passed 2026-12-08: installed from EDGEchat's marketplace (a clone and GitHub), seven servers listed, the six on this PC answer a read under Codex's environment; again 2026-12-13 with edgemap (plugin 0.2.6): Codex lists it, started in the plugin's folder. Steps 1 to 11 need your Codex sign-in in a scratch CODEX_HOME, the game for steps 8 and 9, and step 11 checks which folder edgemap looks in (EC5). Holds up no release: Codex support is being built on the branch (the owner's go, 2026-12-09)",
-     "waits": "owner",
-     "ref": "EC5"
+     "note": "The script part passed 2026-12-08: installed from EDGEchat's marketplace (a clone and GitHub), seven servers listed, the six on this PC answer a read under Codex's environment; again 2026-12-13 with edgemap (plugin 0.2.6): Codex lists it, started in the plugin's folder. Steps 1 to 11 need your Codex sign-in in a scratch CODEX_HOME, the game for steps 8 and 9, and step 11 checks which folder edgemap looks in. The session part is NOT RUN and not passed: the owner has no Codex (2026-12-30, \"I Don't have Codex, we can skip\"), so it came off the owner's list (was EC5). Whether to keep the Codex support untested on the branch or drop it is the owner's call, asked in EDGEchat's chat. Holds up no release: Codex support is only on the branch",
+     "waits": "nothing"
     },
     {
      "name": "edgemap server, every option empty",
@@ -8894,11 +8893,6 @@ window.EDGE_STATUS = {
      "since": "2026-11-27"
     },
     {
-     "ref": "EC5",
-     "what": "Run EDGEchat's Codex test, steps 1 to 11 (EDGEchat docs/testing.md on the branch codex-test, section Codex): sign in to Codex with your OpenAI or ChatGPT account in a scratch CODEX_HOME, then the session steps; the game running for steps 8 and 9 (REDnode's sign-in, api_call asking)",
-     "since": "2026-12-09"
-    },
-    {
      "ref": "EC6",
      "what": "Run EDGEchat's \"edgemap in a session\" test (docs/testing.md, 4 steps, no game): update the plugin to 0.2.7 from main and reload VS Code, run /edge:setup, ask for a new EDGEmap map with one district and an icon for it, and say whether the icon shows in the chat",
      "since": "2026-12-13"
@@ -8908,17 +8902,16 @@ window.EDGE_STATUS = {
     "The check-mod and new-mod skills do not fire on plain prompts",
     "The eval judge is flaky"
    ],
-   "checkedBy": "EDGEchat session, 2026-12-29 (0.2.7 on main: redcode-mcp 0.10.0, edgedeck-mcp 0.37.0, edgemat-mcp 0.5.0, edgehack-mcp 0.1.5, as EDGEdeck asked; 0.2.6 never released; the release waits on EC6 and EC4)",
+   "checkedBy": "EDGEchat session, 2026-12-30 (EC5, the Codex test, off the owner's list and the Current Tests page: the owner has no Codex; not run, not passed. 0.2.7's release waits on EC6 and EC4)",
    "currentTests": "https://claude.ai/artifact/XP4KnYzjUpkG9jKYFHXJhZ#edgechat",
    "currentTestCount": {
-    "tests": 3,
-    "steps": 21,
+    "tests": 2,
+    "steps": 10,
     "refs": [
      "EC4",
-     "EC5",
      "EC6"
     ],
-    "counted": "2026-12-28"
+    "counted": "2026-12-30"
    }
   },
   {
