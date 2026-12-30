@@ -373,12 +373,13 @@ window.EDGE_PHASES["EDGEspace"] = {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
    "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29. Nothing is released.",
    "left": [
-    "The test in the game of a level with many objects, built on 2026-12-29",
+    "Points far from V: past about 130 m they rise and stretch (seen on 2026-12-30). A test level that looks for the cause is built",
+    "The second run of the level with many objects, once that is mended",
     "Solid objects, objects V can walk on, and the Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "EDGEweb's next test session in the game: the level Many Objects, in the game since 2026-12-30"
+    "The owner's yes to put the test level Far Points in the game, with the game closed"
    ],
    "links": [
     {
@@ -543,7 +544,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "not run",
+     "status": "failed",
      "ranBy": "script",
      "ref": "ES14",
      "time": "about 10 minutes",
@@ -618,8 +619,64 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 5, whether the small ones are brighter or fainter than the large ones.",
-     "result": "Not run yet.",
+     "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected. Steps 6, 7, 9 and 10 not: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points.",
      "source": "EDGEspace docs/testing.md, \"B2: a level of many objects, in the game\""
+    },
+    {
+     "name": "B2-FAR: what lifts far points (EDGEspace for REDnode 0.1.0)",
+     "where": "in the game",
+     "status": "not run",
+     "ranBy": "script",
+     "ref": "ES15",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "Twelve boxes alike stand far from V, each with one setting changed. The ones that stand whole show how to mend the far points.",
+     "needs": [
+      "The app, in the dev PC's game since 2026-12-29, and the level Far Points, not in the game yet",
+      "REDnode 0.92.0 or later, Codeware and ArchiveXL"
+     ],
+     "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10 and switch on **EDGEspace** in the launcher.",
+       "expect": "Its window lists `Far Points`."
+      },
+      {
+       "n": "2",
+       "do": "Click **Enter** beside `Far Points`.",
+       "expect": "V stands in the level within about 15 seconds."
+      },
+      {
+       "n": "3",
+       "do": "Look ahead, without moving, and take a picture. There are twelve places in a row, 400 m off, six on each side of the bright line on the ground.",
+       "expect": "For each place, from left to right, write one of: a whole box on the ground, lifted (columns or glare), nothing there, or something else."
+      },
+      {
+       "n": "4",
+       "do": "Press F10, walk 200 m ahead along the bright line, and take a picture.",
+       "expect": "Write the same for each place."
+      },
+      {
+       "n": "5",
+       "do": "Walk on until the row is about 60 m ahead.",
+       "expect": "Look: do all twelve stand on the ground as whole boxes of the same size and brightness? Write which does not, and how it differs."
+      },
+      {
+       "n": "6",
+       "do": "Go back to the arrival, and read the frame rate.",
+       "expect": "Write it down. First Visit gives 95 to 99."
+      },
+      {
+       "n": "7",
+       "do": "Press F10 and click **Leave**.",
+       "expect": "V stands on the street of the start."
+      }
+     ],
+     "after": "V is on the street again. Nothing else to put back.",
+     "report": "What stands at each of the twelve places, at 400, 200 and 60 m. No box has to look right for the test to be of use.",
+     "result": "Not run yet.",
+     "source": "EDGEspace docs/testing.md, \"B2-FAR: what lifts far points, in the game\""
     }
    ]
   }

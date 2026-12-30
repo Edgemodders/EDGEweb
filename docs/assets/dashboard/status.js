@@ -12363,7 +12363,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 14,
+   "ownerSeq": 15,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12516,16 +12516,25 @@ window.EDGE_STATUS = {
     {
      "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
      "steps": 12,
+     "status": "failed",
+     "ranBy": "EDGEweb's run in the game, 2026-12-30",
+     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected, 97 frames a second. Steps 6, 7, 9 and 10 not, all from one fault: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Waits on this session's mend, which test B2-FAR comes before",
+     "waits": "nothing",
+     "ref": "ES14"
+    },
+    {
+     "name": "B2-FAR: what lifts far points (the level Far Points)",
+     "steps": 7,
      "status": "not run",
      "ranBy": "script",
-     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Asks whether each stands where the level has it, whether the brightness is right now that every point is drawn once, and whether it runs smoothly. Built on 2026-12-29 and checked on real game files, point for point. In the dev PC's game since 2026-12-30, not run: EDGEweb runs it in its next test session",
-     "waits": "script",
-     "ref": "ES14"
+     "note": "EDGEspace docs/testing.md. Twelve boxes alike, 400 m from V, each with one setting of the points' material changed. The ones that stand whole show how to mend B2's fault. Built on 2026-12-30, each change read back from the files. Not in the game: it waits for the owner's yes, so it is not on the Current Tests page yet",
+     "waits": "owner",
+     "ref": "ES15"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's next test session in the game: a level of many objects, 12 steps (ES14; the level is in the game since 2026-12-30)"
+    "The owner's yes to put the test level Far Points in the game (ES15): it looks for what draws points far from V wrong"
    ],
    "ownerActions": [
     {
@@ -12606,8 +12615,14 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES14",
-     "what": "A level of many objects (B2): the level is in the game since 2026-12-30, on your yes. EDGEweb runs its 12 steps in the next test session you allow (Current Tests page, ES14). Nothing else for you to do, unless the brightness turns out to be a matter of taste",
-     "since": "2026-12-29"
+     "what": "A level of many objects (B2): EDGEweb ran its 12 steps on 2026-12-30. Seven were right; points more than about 130 m from V were drawn wrong. It runs again once that is mended (ES15 comes first)",
+     "since": "2026-12-29",
+     "done": "2026-12-30"
+    },
+    {
+     "ref": "ES15",
+     "what": "Say yes to putting the test level Far Points in the game, through EDGEdeck, with the game closed (nothing is taken out). It shows twelve boxes far from V, each with one setting changed, to find what draws far points wrong. EDGEweb then runs its 7 steps in a test session you allow",
+     "since": "2026-12-30"
     }
    ],
    "risks": [
@@ -12625,11 +12640,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 12,
-    "refs": [
-     "ES14"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2026-12-30"
    }
   },
