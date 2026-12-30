@@ -373,11 +373,12 @@ window.EDGE_PHASES["EDGEspace"] = {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
    "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Nothing is released.",
    "left": [
-    "The rest of a level: more objects, solid ones, ground V can walk on, the Blackwall at the edges",
+    "The test in the game of a level with many objects, built on 2026-12-29",
+    "Solid objects, objects V can walk on, and the Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
    ],
    "waitsOn": [
-    "The owner's word on the plan for the rest of a level"
+    "The owner's yes to put the test level Many Objects in the game, with the game closed"
    ],
    "links": [
     {

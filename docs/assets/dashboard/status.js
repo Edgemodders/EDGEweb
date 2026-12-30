@@ -12142,7 +12142,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 13,
+   "ownerSeq": 14,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12182,7 +12182,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; V visited a first level in the game on 2026-12-29 (hand test B1): passed, all 13 steps. The rest of a level comes next",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; V visited a first level in the game on 2026-12-29 (hand test B1): passed, all 13 steps. The rest of a level, in the order the owner agreed to on 2026-12-29: many objects (built, not run in the game), solid ones, walkable ones, the Blackwall",
       "status": "in progress"
      }
     ]
@@ -12190,7 +12190,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The bake: a level can be made into game files and the app that takes V into one is built, and both ran in the game on 2026-12-29; their first test passed; a level still takes one object only, and there is no release plan"
+     "The bake: a level can be made into game files and the app that takes V into one is built, and both ran in the game on 2026-12-29; their first test passed; many objects are built and not tested in the game, solid and walkable ones are not built, and there is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12291,11 +12291,20 @@ window.EDGE_STATUS = {
      "ranBy": "EDGEweb's runs in the game, 2026-12-29",
      "note": "EDGEspace docs/testing.md. In the game: the app lists the level First Visit; Enter takes V there, a fall off its edge brings V back to the arrival, Leave takes V back to the street. Asks whether the sky, sun, floor lines and points draw when the world places them. Built on 2026-12-28 and checked against a made-up game and on real game files. Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): steps 1 to 5 and 9 to 13 passed, and the world places every piece. Steps 6 to 8, the ring, passed in a second run the same day with the mended level: 30.1 m across, on the ground, its points clear and not glaring, and V walks through it",
      "ref": "ES11"
+    },
+    {
+     "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
+     "steps": 12,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Asks whether each stands where the level has it, whether the brightness is right now that every point is drawn once, and whether it runs smoothly. Built on 2026-12-29 and checked on real game files, point for point. Not in the game yet: it waits for the owner's yes, so it is not on the Current Tests page yet",
+     "waits": "owner",
+     "ref": "ES14"
     }
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's word on what to build next: the plan for the rest of a level (ES13)"
+    "The owner's yes to put the test level Many Objects in the game, with the game closed (ES14)"
    ],
    "ownerActions": [
     {
@@ -12371,6 +12380,12 @@ window.EDGE_STATUS = {
     {
      "ref": "ES13",
      "what": "Agree what EDGEspace builds next, now that a first level passed in the game: the plan for the rest of a level (more objects, solid ones, ground V can walk on, the Blackwall), asked in EDGEspace's chat",
+     "since": "2026-12-29",
+     "done": "2026-12-29"
+    },
+    {
+     "ref": "ES14",
+     "what": "Say yes to putting a second test level, Many Objects, in the game beside First Visit, through EDGEdeck, with the game closed. EDGEweb then runs its 12 steps: do 28 objects stand where the level has them, are small ones as bright as large ones, and does it run smoothly",
      "since": "2026-12-29"
     }
    ],
