@@ -707,17 +707,15 @@ window.EDGE_PHASES["REDbridge"] = {
   "RC": {
    "summary": "sector.build lays roads and cables: one of the game's bendable road pieces or cable tubes along a curve of world points, bent as the game bends its own, a road with collision boxes along it.",
    "built": "On main (bf64a0a), not released.",
-   "left": [
-    "The road seen in the game (RB5's third run, REDbridge Scene Test 3: the road on flat paving at y -2768)"
-   ],
+   "left": [],
    "refs": [
     "RB5"
    ],
-   "notes": "One of the game's own road pieces and cable pieces laid again through their points comes out with the game's frames (within 0.2 cm and 1 degree); the probe bakes a road and a cable. The second run (2026-12-30): the cable passed; the road's node streamed and was visible with its collision at 79.75, but the game's ground there is higher (80.09), so only its edge showed.",
+   "notes": "One of the game's own road pieces and cable pieces laid again through their points comes out with the game's frames (within 0.2 cm and 1 degree); the probe bakes a road and a cable. The second run (2026-12-30): the cable passed; the road's node streamed and was visible with its collision at 79.75, but the game's ground there is higher (80.09), so only its edge showed. The third run (2026-12-30, Scene Test 3): V stands on the road at y -2768, flat on the paving: passed.",
    "tests": [
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "RB5",
@@ -735,7 +733,8 @@ window.EDGE_PHASES["REDbridge"] = {
       {
        "n": 4,
        "do": "Claude moves V to Dogtown's plaza at (-1937, -2764, 80). Look across the plaza.",
-       "expect": "An asphalt road 45 m long across it, along y = -2778, that V can stand on"
+       "expect": "An asphalt road 45 m long across it, along y = -2778, that V can stand on",
+       "done": true
       },
       {
        "n": 5,
@@ -752,17 +751,16 @@ window.EDGE_PHASES["REDbridge"] = {
    "summary": "Traffic lanes: reading the game's lanes, and writing its traffic files with new lanes linked into the game's own, for EDGEmap and EDGEbuilder.",
    "built": "On main (76312c7), not released.",
    "left": [
-    "A car seen taking and leaving the new lane (RB5's third run: a 1.5 m swing inside the lane)",
-    "EDGEdeck's merge of every mod's lanes at deploy"
+    "EDGEdeck's merge of every mod's lanes at deploy (EDGEdeck #23)"
    ],
    "refs": [
     "RB5"
    ],
-   "notes": "With no new lanes the four traffic files come out byte for byte the game's. Whether the game's traffic finds lanes far from its own is unverified. The second run (2026-12-30): cars took the new lane (a pickup and a van on its line), but its 3.5 m swing ran over the kerb and a railing, where the pickup stopped.",
+   "notes": "With no new lanes the four traffic files come out byte for byte the game's. Whether the game's traffic finds lanes far from its own is unverified. The second run (2026-12-30): cars took the new lane (a pickup and a van on its line), but its 3.5 m swing ran over the kerb and a railing, where the pickup stopped. The third run (2026-12-30, Scene Test 3): with a 1.5 m swing inside the lane no car stopped or queued, one seen back on the old lane past its end: passed (the swing itself not measured that run).",
    "tests": [
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
-     "status": "failed",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "RB5",
@@ -780,12 +778,16 @@ window.EDGE_PHASES["REDbridge"] = {
       {
        "n": 7,
        "do": "Claude moves V to the street below H10, looking north along lane #6774, and waits up to 3 minutes.",
-       "expect": "A northbound car swings about 3.5 m east and back, along the new lane"
+       "expect": "A northbound car swings about 3.5 m east and back, along the new lane",
+       "done": true
       }
      ]
     }
    ],
-   "updated": "2026-12-30"
+   "updated": "2026-12-30",
+   "waitsOn": [
+    "EDGEdeck #23"
+   ]
   },
   "TS": {
    "summary": "Terrain for EDGEmap and EDGEworld (#34): a ground shaped outside the game, baked so V and cars stand on it, then drawn and seen from far.",

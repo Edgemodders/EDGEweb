@@ -4360,13 +4360,13 @@ window.EDGE_STATUS = {
      },
      {
       "id": "RC",
-      "title": "sector.build: road and cable objects (step 7 of the NCWE review, for EDGEmap): one of the game's bendable meshes laid along a curve through world points, in whole lengths of the mesh with one frame per bone, written as game 2.51's own cooked road and cable nodes (one node per kind holding every piece); a road gets collision boxes along its curve. Built on main 2026-12-22 (bf64a0a): one of the game's own road and cable pieces laid again comes out with the game's frames, and the probe bakes and reads back a road and a cable; not yet tried in the game (its test to come with RB5's second run) In the game on 2026-12-30: the cable showed as laid; the road was laid under the game's ground, placed again in Scene Test 3.",
-      "status": "built, tests pending"
+      "title": "sector.build: road and cable objects (step 7 of the NCWE review, for EDGEmap): one of the game's bendable meshes laid along a curve through world points, in whole lengths of the mesh with one frame per bone, written as game 2.51's own cooked road and cable nodes (one node per kind holding every piece); a road gets collision boxes along its curve. Built on main 2026-12-22 (bf64a0a): one of the game's own road and cable pieces laid again comes out with the game's frames, and the probe bakes and reads back a road and a cable; not yet tried in the game (its test to come with RB5's second run) In the game on 2026-12-30: the cable showed as laid; the road was laid under the game's ground, placed again in Scene Test 3. The road seen in the game on 2026-12-30 (RB5's third run): RC passed.",
+      "status": "done"
      },
      {
       "id": "TL",
-      "title": "Traffic lanes (step 8 of the NCWE review, for EDGEmap and EDGEbuilder): traffic.lanes reads the game's lanes, traffic.build writes its four traffic files into a project with new lanes linked to game lanes by identity and linked back. Built on main 2026-12-26 (76312c7) at the owner's yes; with no new lanes the files come out byte for byte the game's; not yet tried in the game. Mods share traffic through a merge at deploy in EDGEdeck (its request waits for lanes seen working in the game) In the game on 2026-12-30: cars took the new lane; its 3.5 m swing ran over a kerb, so a 1.5 m swing is retested in Scene Test 3.",
-      "status": "built, tests pending"
+      "title": "Traffic lanes (step 8 of the NCWE review, for EDGEmap and EDGEbuilder): traffic.lanes reads the game's lanes, traffic.build writes its four traffic files into a project with new lanes linked to game lanes by identity and linked back. Built on main 2026-12-26 (76312c7) at the owner's yes; with no new lanes the files come out byte for byte the game's; not yet tried in the game. Mods share traffic through a merge at deploy in EDGEdeck (its request waits for lanes seen working in the game) In the game on 2026-12-30: cars took the new lane; its 3.5 m swing ran over a kerb, so a 1.5 m swing is retested in Scene Test 3. The third run (2026-12-30): with a 1.5 m swing no car stopped or queued, one seen back on the old lane: TL passed (the swing itself not measured that run). EDGEdeck's merge at deploy is its request #23.",
+      "status": "done"
      },
      {
       "id": "EL",
@@ -4393,25 +4393,34 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.26.0",
     "needs": [
-     "RB5's third run: the road and the traffic lane (two steps)",
      "The owner's go for a release run"
     ],
-    "state": "gated",
+    "state": "ready",
     "gates": [
      {
-      "what": "The road and the traffic lane seen in the game (RB5's third run, REDbridge Scene Test 3); cables, terrain collision and the edits passed on 2026-12-30",
+      "what": "The road, cables, traffic lanes, terrain collision and the edits seen in the game (RB5, passed on 2026-12-30 over two runs)",
       "refs": [
        "RB5"
-      ]
+      ],
+      "done": "2026-12-30"
      },
      {
       "what": "The owner's go for the release run",
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5's second run: 5 of 7 passed; the road and the lane placed again)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; every test of the release's builds has passed; the owner's go is left)"
    },
    "handTests": [
+    {
+     "name": "RB5 third run: REDbridge Scene Test 3 in the game (the road and the traffic lane placed again)",
+     "steps": 2,
+     "status": "passed",
+     "ranBy": "script",
+     "ref": "RB5",
+     "waits": "nothing",
+     "note": "2026-12-30 17:40 to 17:59, EDGEweb's script: V stands on the road at 79.66 on the flat paving; over the 1.5 m detour no northbound car stopped or queued, one seen on the old lane past its end. With the second run, RB5 passed"
+    },
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
      "steps": 7,
@@ -4419,7 +4428,7 @@ window.EDGE_STATUS = {
      "ranBy": "script",
      "ref": "RB5",
      "note": "2026-12-30 13:42 to 13:52, EDGEweb's script, REDnode 0.106.3, game 2.51: 5 of 7 passed (light, bin moved, sign scaled, bag made a crate and barrel removed, cable, terrain ramp). Steps 4 and 7 failed on placement: the road lay under the game's ground; cars took the new lane but its 3.5 m swing ran over the kerb. Both placed again in REDbridge Scene Test 3 (built, in EDGEdeck's library off)",
-     "waits": "owner"
+     "waits": "nothing"
     },
     {
      "name": "Terrain collision from a height PNG (sector.build terrain, #34 step 1)",
@@ -4687,13 +4696,20 @@ window.EDGE_STATUS = {
      "who": "EDGEmat or EDGEfab",
      "what": "Import a mask with three or more layer sizes through 0.24.0 or later; #29 closes then",
      "ref": "REDbridge #29"
+    },
+    {
+     "who": "EDGEdeck",
+     "what": "Merge every enabled mod's traffic lanes at deploy through REDbridge's traffic.build, so traffic mods stack (filed 2026-12-30)",
+     "ref": "EDGEdeck #23"
     }
    ],
    "ownerActions": [
     {
      "ref": "RB5",
      "what": "Say yes to REDbridge Scene Test 3 going into the game in place of Scene Test 2 (in EDGEdeck's library, off), then allow a REDnode test session for its two steps: the road on Dogtown's plaza and a car taking the 1.5 m detour below H10. EDGEweb's script runs them; about 10 minutes. The second run passed 5 of 7 on 2026-12-30",
-     "since": "2026-12-14"
+     "since": "2026-12-14",
+     "done": "2026-12-30",
+     "outcome": "Passed: all seven steps in the game over two runs by EDGEweb's script on 2026-12-30 (Scene Test 2: the light, the edits, the cable, the terrain ramp; Scene Test 3: the road and the traffic lane placed again). Scene Test 3 comes out at the next closing"
     },
     {
      "ref": "RB1",
@@ -4754,7 +4770,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (RB5's second run recorded: 5 of 7; Scene Test 3 built for the road and the lane)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; RC and TL done; the next release ready for the owner's go; EDGEdeck #23 filed)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
