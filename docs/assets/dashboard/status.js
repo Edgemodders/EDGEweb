@@ -10890,7 +10890,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "passed",
      "ranBy": "EDGEweb's run",
-     "note": "Passed by EDGEweb's runs in the game: steps 1 to 7 and 9 on 2026-12-28, step 8 (a save loaded while V held the phone) on 2026-12-29; the 0.2.0 test build from main dda1698, REDnode 0.105.3, game 2.51. The screen shows on the phone in V's hand, so REDnode #67's condition is met. Two changes on main since, not yet in the game: the default width 67.5 mm (step 4, 3d58f4f) and no stale \"following the phone failed\" after a load (0660ad4; 244 offline). docs/design.md, \"The phone in V's hand: test\""
+     "note": "Passed by EDGEweb's runs in the game: steps 1 to 7 and 9 on 2026-12-28, step 8 (a save loaded while V held the phone) on 2026-12-29; the 0.2.0 test build from main dda1698, REDnode 0.105.3, game 2.51. The screen shows on the phone in V's hand, so REDnode #67's condition is met. Two changes from the run, in the game since 2026-12-30 (test build from main b2007fe, through EDGEdeck; EDGEweb looks at both in its next game session): the default width 67.5 mm (step 4, 3d58f4f) and no stale \"following the phone failed\" after a load (0660ad4; 244 offline). docs/design.md, \"The phone in V's hand: test\""
     },
     {
      "name": "M4 test (switching apps, pages, the sample app Night City Now)",
@@ -10899,7 +10899,7 @@ window.EDGE_STATUS = {
      "steps": 11,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "(MB9) Step 1 passed by EDGEweb's run in the game on 2026-12-29 (handoff MB9-M4-r1). Steps 2 to 7 need clicks inside EDGEphone's screen, an inner page, which REDnode's tools give after 0.106.0 (then EDGEweb runs them); steps 8 to 11 need the owner's Android phone; 3 look steps (3, 9, 10). About 15 minutes. The test builds deployed through EDGEdeck 2026-12-28 (EDGEmobile 0.2.0 with EDGEphone, Chooms! 0.2.0, Night City Now 0.1.0, from main dda1698). Built 2026-12-26 (0ac0899 to b67d692). docs/design.md, M4 test; on the Current Tests page (#MB9)"
+     "note": "(MB9) Step 1 passed by EDGEweb's run in the game on 2026-12-29 (handoff MB9-M4-r1). Steps 2 to 7 need clicks inside EDGEphone's screen, an inner page, which REDnode's tools give after 0.106.0 (then EDGEweb runs them); steps 8 to 11 need the owner's Android phone; 3 look steps (3, 9, 10). About 15 minutes. The test builds through EDGEdeck: EDGEmobile and EDGEphone 0.2.0 from main b2007fe (2026-12-30), Chooms! 0.2.0 and Night City Now 0.1.0 from dda1698 (2026-12-28). Built 2026-12-26 (0ac0899 to b67d692). docs/design.md, M4 test; on the Current Tests page (#MB9)"
     },
     {
      "name": "M5 test (installing the app on the phone)",
@@ -11061,7 +11061,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-29 (REDnode #67 closed; the phone in V's hand passed by EDGEweb's runs; M4's step 1 passed by its run)",
+   "checkedBy": "EDGEmobile session, 2026-12-30 (the width and load fix in the game through EDGEdeck; REDnode #67 closed; the phone in V's hand passed by EDGEweb's runs)",
    "currentTestCount": {
     "tests": 3,
     "steps": 38,
