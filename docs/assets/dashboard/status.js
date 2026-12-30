@@ -10968,7 +10968,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "A phone OS for the game as REDnode apps, in game and on the player's real phone; includes the Chooms! social app",
    "stage": "in development",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-30",
@@ -11103,6 +11103,14 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "The phone in V's hand, key and taps test (P takes the phone out, taps on its screen, Esc puts it away)",
+     "waits": "other",
+     "steps": 10,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Built 2026-12-30 (8b1b1cc, 059e518; EDGEmobile and EDGEphone 0.2.1, on REDnode #77 and #78 in 0.105.0); 10 new checks, 254 offline. Waits for its test zip (release/EDGEmobile-0.2.1-draft.zip) to go into EDGEdeck's library and be deployed, on the owner's word; then in the game, a woman V, about 10 minutes, 1 look step; before it, allow EDGEphone's solo mode in the Mod Manager. Unverified until then: taps reaching the apps inside the phone's screen, and the solo mode while V holds the phone. docs/design.md, \"The phone in V's hand, key and taps: test\""
+    },
     {
      "name": "The phone in V's hand test (V takes the phone out, EDGEphone's screen on it)",
      "steps": 9,
@@ -11281,7 +11289,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-30 (MB9's steps 2 to 7 wait on REDnode's next build; REDnode #77 and #78 shipped in 0.105.0; the width and load fix in the game)",
+   "checkedBy": "EDGEmobile session, 2026-12-30 (the key and taps built, 0.2.1, waiting for the deploy; the Chooms! Dossiers page brought up to date)",
    "currentTestCount": {
     "tests": 3,
     "steps": 38,
