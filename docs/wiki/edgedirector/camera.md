@@ -13,7 +13,7 @@ reviewed: 2026-12-30
 
 A scene can take the game's view. Each clip on the **camera track** is a **shot**: where the camera stands, where it looks, and its lens. In the game the view cuts to each shot at its start, or glides to it, and comes back to V where no shot is.
 
-**Not tested in the game yet.** The camera track was built on 2026-12-30 (0.0.87 with the game app 0.13.0). In the editor and against a stand-in for the game, a test by script passed all of its 20 steps that day. It has not run in the game. The route in the game (a spawned camera, a cut, a glide, the view given back) was tried with a small trial package on 2026-12-28 and worked.
+**Tested by script, in the editor and in the game.** The camera track was built on 2026-12-30 (0.0.87 with the game app 0.13.0). In the editor and against a stand-in for the game, a test by script passed all of its 23 steps that day. In the game the same day, by script: the cuts are clean and on time, a glide is one smooth move, the view comes back to V at a shot's end and at Stop, and V can walk during a shot. One fault was found there and mended in 0.0.89: the lens (see [In the game](#in-the-game)). The mend has not been measured in the game yet.
 
 | On this page | |
 |---|---|
@@ -48,7 +48,7 @@ Select a shot's clip. The inspector has:
 |---|---|
 | **Right, Forward, Height (m)** | Where the camera stands, in metres from the scene's origin, as an actor's mark is; Height is above the scene's floor |
 | **Aims** | **By its own angles**, with **Turn** (0 looks Forward, 90 to the left) and **Pitch** (above 0 looks up); or **At** one of the scene's actors, with **At height** (1.6 m is a standing person's face). A shot that aims at an actor follows the actor's mark when you move it |
-| **Lens (°)** | The field of view, 10 to 120. A small number is a long lens: a narrow, close picture |
+| **Lens (°)** | The field of view, 10 to 120: the angle over the picture's height. A small number is a long lens: a narrow, close picture |
 | **Glide in (s)** | How long the view takes to arrive at this shot from what was on before: the shot before it, or V's view. 0 is a cut. It cannot be longer than the clip. On the lane a glide is a ramp at the clip's start |
 | **Shot from View** | Puts the shot where the preview's view is now. Its lens stays |
 
@@ -67,7 +67,9 @@ The game app spawns two cameras with the cast and removes them with it. At each 
 
 Shots need the game app 0.13.0 or later. If V is ever left without a view, switch the game app off in REDnode's Mod Manager: the game gives the view back by itself.
 
-**Unverified:** whether the same lens number frames a shot alike in the preview and in the game. The preview takes the number as the angle across the width of a 16:9 picture, as the game's own field of view setting reads.
+**The lens number** is the angle over the picture's height, in the preview and in the game alike (from 0.0.89). In the first camera builds the editor read it across the picture's width, and a test in the game on 2026-12-30 showed every shot wider there than in the editor; that is mended in the editor, and has not been measured again in the game yet.
+
+A glide that starts from V's own view passes through V's body on its way out: for about half a second V's clothes fill the bottom of the picture. The inspector says so on such a shot.
 
 ## What it does not do yet
 
