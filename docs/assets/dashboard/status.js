@@ -4468,10 +4468,10 @@ window.EDGE_STATUS = {
     {
      "name": "sector.build in the game: new objects, collision, copies and edits of the game's own things (hall outside V's apartment, test mod REDbridge Scene Test)",
      "steps": 13,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "waits": "nothing",
      "ref": "RB5",
-     "note": "First run 2026-12-15 on the dev PC: steps 2 to 9 passed (particle, effect, decal, a collision block V stands on, a crate with a fitted collision box, copies of a cooked mesh, a destructible and an entity). Step 1, the light, not seen: baked lights lit no channel, fixed on main (ba33698, unverified). Steps 10 to 13, edits of the game's own objects, could not be judged (ArchiveXL applied them all, but the steps did not lead to the objects). A second version, each edited object with an untouched copy beside it, a marker and a map, waited on pictures of the hall: EDGEweb took them in the game on 2026-12-29, with a map of the edited objects (Projects\\REDbridgeSceneTest\\hall-2026-12-29). Next: REDbridge's session builds it"
+     "note": "First run 2026-12-15 on the dev PC: steps 2 to 9 passed (particle, effect, decal, a collision block V stands on, a crate with a fitted collision box, copies of a cooked mesh, a destructible and an entity). Step 1, the light, not seen: baked lights lit no channel, fixed on main (ba33698, unverified). Steps 10 to 13, edits of the game's own objects, could not be judged (ArchiveXL applied them all, but the steps did not lead to the objects). A second version, each edited object with an untouched copy beside it, a marker and a map, waited on pictures of the hall: EDGEweb took them in the game on 2026-12-29, with a map of the edited objects (Projects\\REDbridgeSceneTest\\hall-2026-12-29). Next: REDbridge's session builds it Its open steps (the light, and the edits of the game's own things) passed in RB5's second run on 2026-12-30."
     },
     {
      "name": "Probe and REDcode's smoke test on the 0.15.0 build",
