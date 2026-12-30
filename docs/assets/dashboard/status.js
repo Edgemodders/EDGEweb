@@ -9145,7 +9145,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "MO",
-      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, passed 2026-12-29; MOb, Add Motion on the Desk, built and passed the same day, in VS Code and in the game; MOc, seen in REDcode's 3D view, asked as REDcode #68)",
+      "title": "Simple motion: a prop or a part spins, swings, bobs or slides by itself, picked from a list (the owner, 2026-12-23; MOa, the check in the game, passed 2026-12-29; MOb, Add Motion on the Desk, built and passed the same day, in VS Code and in the game; MOc, seen in REDcode's 3D view as you pick, built 2026-12-30, its VS Code steps to run)",
       "status": "in progress"
      },
      {
@@ -9209,7 +9209,7 @@ window.EDGE_STATUS = {
     "version": "0.2.2",
     "needs": [
      "0.2.1 released 2026-11-25 (Marketplace, Open VSX, GitHub, npm, Nexus). Unreleased: props from .blend, FBX and OBJ files through Blender (F3a), the Blender Path setting, named parts for a few named pieces, Blender models and GLBs turned to face forward, Fix Mesh with Undo (F3b, fab_fix), Edit in Blender with Undo (F3c, fab_edit), assistants in Blender through a Blender MCP server with checks after each save (F3d, fab_edit 'last'), and a part too detailed for the game named in plain words; then FM so far: Weather a Part and Remove Weathering (FMa, fab_weather), a look carried into a project and the Library through EDGEmat's layerPart, Put a Decal On (FMb, fab_decal), weathering recipes (FMc), the Project view, Open a Game Prop and Open in EDGEfab on a .mesh, weathered on its own layers and added to a project as a copy (FMd, fab_open), MCP tool annotations for Codex (EDGEfab #12); then FVa1 Open a Game Car and Switch Look (fab_vehicle), and the rest of FVa: Change Look, weathering and decals on a car, and a car look into a project (fab_vehicle_look); then the Shadow Box, game materials on a made prop (Use a Game Material, Match Materials, Painted On, Edit in EDGEmat; fab_material), a clean object at Generate, Connect an Assistant for the other assistants, and Add Motion (fab_motion). Every hand test since 0.2.1 must pass before a release (the gates)",
-     "Next work: MO's 3D view once REDcode has it (#68), then FS buildings (the owner's word on its stages first), clothing (F4a, F4b), FW wearables, F2 (the order agreed with the owner 2026-12-25, when the Character Designer, NPC looks and bodies went to EDGEnpc; 1.0 is props, clothing and vehicle looks: F1, F3, FM, FVa, F4a, F4b, F2)"
+     "Next work: FS buildings (the owner's word on its stages first), clothing (F4a, F4b), FW wearables, F2 (the order agreed with the owner 2026-12-25, when the Character Designer, NPC looks and bodies went to EDGEnpc; 1.0 is props, clothing and vehicle looks: F1, F3, FM, FVa, F4a, F4b, F2)"
     ],
     "state": "gated",
     "gates": [
@@ -9339,11 +9339,19 @@ window.EDGE_STATUS = {
      "SB2 Your own props in the Shadow Box, in the game",
      "F3a to F3c Blender files, Fix Mesh and Edit in Blender, in the game",
      "GM8 What's painted on a part",
-     "MOb Add Motion, in VS Code"
+     "MOb Add Motion, in VS Code",
+     "MOc Motion in the 3D view"
     ],
     "gatesBy": "EDGEfab session, 2026-12-28 (the open tests since 0.2.1 as gates, the car gates closed, byRun set). EDGEfab session, 2026-12-13 (the looks gate met: EF9 all answered by 2026-12-12), EDGEfab session, 2026-12-08 (0.2.2 is what is on main since 0.2.1: F3 and FM so far, FMa, FMb, the Project view; the release gate takes every test since 0.2.1, so F3 can't go alone. EF1 and EF2 gate nothing: 0.2.0 and 0.2.1 went out without them)"
    },
    "handTests": [
+    {
+     "name": "MOc Motion in the 3D view: a prop's 3D tab plays what Add Motion set, and each choice while it is picked; an assistant's change, a new size, a reload, a look's decal; the way a spin turns, here and in the game",
+     "steps": 8,
+     "status": "not run",
+     "waits": "script",
+     "note": "Built 2026-12-30 (0513cb2) on REDcode's main (#68, 3fc4c0a). Offline check passed (propmotion-check.mjs, 40 checks, 7 of them new). Driven by Claude in a test window the same day, steps 1 to 6 as expected; 7 (a decal) and 8 (which way it turns, against the game) not run. testing.md, 'MOc: Motion in the 3D view', part B"
+    },
     {
      "name": "F3 and FM: the phase tests, in the game (props from a .blend and an FBX placed with EDGEbuilder; a game prop and a Desk prop with rust beside their clean looks; a prop of 27 parts at every distance)",
      "steps": 5,
@@ -9747,7 +9755,7 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDcode",
-     "what": "Not blocking: a prop's simple motion seen in the 3D view (MOc); it plays in the Shadow Box and the game today",
+     "what": "Built on both sides, not blocking: a prop's simple motion in the 3D view (MOc) plays with REDcode's next release after 0.10.20. With an older one the view stands still and EDGEfab says so",
      "ref": "REDcode #68"
     },
     {
@@ -9876,7 +9884,7 @@ window.EDGE_STATUS = {
     "The Nexus page is not live until the owner publishes it; the wiki says it opens soon",
     "Generate from Words uses paid AI services with the modder's own keys; it is optional, and the rest needs no key"
    ],
-   "checkedBy": "EDGEfab session, 2026-12-30 (EDGEweb's round: closed requests off waitingOn, F3's and FM's phase tests added). EDGEfab session, 2026-12-29 (EF2 handed to EDGEweb). EDGEfab session, 2026-12-29 (MOb passed, EF22 and its gate closed). EDGEfab session, 2026-12-29 (MOb in the game: 1 to 6 as expected, 7 left). EDGEfab session, 2026-12-29 (EF22: the mod is deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (EF15 step 2 needs a new Pack and Play and one Allow). EDGEfab session, 2026-12-29 (MOb part B passed, its game test a gate, EF2 down to one picture). EDGEfab session, 2026-12-29 (MOb part B: 1 to 4 as expected, 5 mended in bcac1fc). EDGEfab session, 2026-12-29 (MOb Add Motion built in 9acd6b0; EF15 and EF17 from EDGEweb's run; EF22 new). EDGEfab session, 2026-12-29 (MOa passed, EF18 closed). EDGEfab session, 2026-12-29 (EF18's mod deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
+   "checkedBy": "EDGEfab session, 2026-12-30 (MOc built, its test for EDGEweb's script). EDGEfab session, 2026-12-30 (EDGEweb's round: closed requests off waitingOn, F3's and FM's phase tests added). EDGEfab session, 2026-12-29 (EF2 handed to EDGEweb). EDGEfab session, 2026-12-29 (MOb passed, EF22 and its gate closed). EDGEfab session, 2026-12-29 (MOb in the game: 1 to 6 as expected, 7 left). EDGEfab session, 2026-12-29 (EF22: the mod is deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (EF15 step 2 needs a new Pack and Play and one Allow). EDGEfab session, 2026-12-29 (MOb part B passed, its game test a gate, EF2 down to one picture). EDGEfab session, 2026-12-29 (MOb part B: 1 to 4 as expected, 5 mended in bcac1fc). EDGEfab session, 2026-12-29 (MOb Add Motion built in 9acd6b0; EF15 and EF17 from EDGEweb's run; EF22 new). EDGEfab session, 2026-12-29 (MOa passed, EF18 closed). EDGEfab session, 2026-12-29 (EF18's mod deployed, EDGEweb's to run). EDGEfab session, 2026-12-29 (GM8 passed, EF20 closed). EDGEfab session, 2026-12-29 (GM8 step 10's wedge mended in d860e18, to run again). EDGEfab session, 2026-12-29 (GM8 step 9 as expected, step 10 mended in c8da067, to run again). EDGEfab session, 2026-12-29 (EF5 and EF8 passed, solid too). EDGEfab session, 2026-12-29 (EF10 passed; EF5 and EF8 but for solid, in EDGEweb's run in the game). EDGEfab session, 2026-12-29 (SB2 passed, EF14 closed). EDGEfab session, 2026-12-29 (EDGEweb's runs in the game: GM8 5, 8 and 12, SB2 1 and 2, GM1 B3 and C1; SB2 3 mended in 2c962bc). EDGEfab session, 2026-12-29 (GM8 step 2 passed by the owner). EDGEfab session, 2026-12-29 (EDGEweb's run on 383d8a3 recorded: the flash gone, GM8 step 2 unsure). EDGEfab session, 2026-12-29 (EDGEweb's run on 7fa938f recorded: the magnifier and GM6 step 13 passed; GM8 step 2 mended in 383d8a3). EDGEfab session, 2026-12-28 (EDGEweb's round: the filled magnifier, the release gates brought up to date, byRun). EDGEfab session, 2026-12-28 (EDGEweb's run of MOa recorded: every motion works, three shapes too low, mended, EF18 now a deploy). EDGEfab session, 2026-12-28 (EDGEweb's script run on ea2165b and 1544f2f recorded; its findings mended in 1544f2f and 269952b; EDGEmat #35 and #36 filed). EDGEfab session, 2026-12-27 (Connect an Assistant: the five apps, ea2165b, EF21). EDGEfab session, 2026-12-26 (Connect an Assistant by EDGEfx's pattern; EF11's three Looks and the Pictures tab's buttons yes: FVa done). EDGEfab session, 2026-12-25 (a clean object at Generate, weathering on a game material; a painted drawing swapped for a game decal; GM6 steps 1 to 9 passed; EDGEmat #34; the split with EDGEnpc, the new order and 1.0; a prop's 3D tab back after a reload; folds kept, 3cb0f26; GM8 built, EF20; GM6: the owner's finding on the vending machine, EDGEmat #31; the filled funnel, folds kept under a filter, 985c11d). EDGEfab Character Designer session, 2026-12-25",
    "currentTestCount": {
     "tests": 3,
     "steps": 8,
