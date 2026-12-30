@@ -12554,6 +12554,14 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "3D effects, the probe: a sphere broken into its triangles, each a mesh particle carrying fire (burst, one fire across it, fall and land, 80 pieces)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "other",
+     "ref": "FX35",
+     "note": "Built 2026-12-29 (fdb7e6e, the design's draft section) at the owner's yes, for their idea of a 3D shape whose pieces carry a flat effect. Four effects in the Desk folder Shatter probe (tools/build-shatter.mjs in the probe's folder), made from the game's burning paper; their 120 meshes are in EDGEdeck as edgefx-shatter-probe-meshes, since Try in Game carries only pictures. Waits on EDGEdeck's next deploy, then a run in the game (all four steps are looks). By script: each reads back the same, 140 packed copies the same. docs/testing.md, 3D effects, the probe"
+    },
+    {
      "name": "Plays in a granted test session: fx_pack, then EDGEfx's app 0.2.3's play, stop and swap through REDnode (the split of fx_play)",
      "steps": 4,
      "status": "not run",
