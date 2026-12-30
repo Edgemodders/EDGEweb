@@ -389,7 +389,8 @@ function draw() {
   });
   var notRun = tests.filter(function (x) { return kind(x.status) !== "done"; });
   // A hand test not passed says what it waits on: owner, script, other or nothing. One for the owner names its row in Section 01 by ref.
-  var forOwner = notRun.filter(function (x) { return x.waits === "owner"; }).length;
+  var waitsFor = function (w) { return notRun.filter(function (x) { return x.waits === w; }).length; };
+  var forOwner = waitsFor("owner");
   var unsorted = notRun.filter(function (x) { return !x.waits; }).length;
   var spotsOpen = spots.filter(function (x) { return kind(x.status) !== "done" && !x.done; });
   // An item the owner has finished keeps its row, struck through, with the day it was done.
@@ -414,7 +415,7 @@ function draw() {
     k(oc.open, "Items waiting on the owner", withTests + " hold those tests, " + (oc.open - withTests) + " are decisions, page chores and later tests", "#owner", oc.open > 0) +
     k(bc.open, "Backburner", bc.open ? plural(bc.actions, "action", "actions") + ", " + plural(bc.spots, "spot test", "spot tests") + " set aside" : "nothing set aside", "#backburner", false) +
     k(issues.length, "Open requests", oldReq + " untouched for 14+ days", "#requests", false) +
-    k(notRun.length, "Hand tests not passed", forOwner + " for the owner, " + (notRun.length - forOwner - unsorted) + " other" + (unsorted ? ", " + unsorted + " not sorted yet" : ""), "#tests", notRun.length > 0) +
+    k(notRun.length, "Hand tests not passed", forOwner + " for the owner, " + waitsFor("script") + " for a script, " + waitsFor("other") + " wait on other work, " + waitsFor("nothing") + " hold nothing up" + (unsorted ? ", " + unsorted + " not sorted yet" : ""), "#tests", notRun.length > 0) +
     k(pend, "Phases built, untested", "of " + phases.length + " phases in all plans", "#plans", false) +
     k(crossWaits.length, "Waits on another tool", new Set(crossWaits.map(function (w) { return w.tool; })).size + " tools are waiting", "#waiting", false) +
     k(tools.filter(function (t) { return t.checkedBy; }).length + "/" + tools.length, "Entries checked", "by the tool's own session", "#tools", false) +
