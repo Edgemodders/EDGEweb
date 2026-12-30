@@ -12115,7 +12115,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script",
      "ref": "MP12",
-     "note": "docs/testing.md. Steps 1, 2 (twice) and 5 passed by EDGEweb's runs on 2026-12-28 (the VSIX from 4214df6 and 6c50930, a made-up EDGEMAP_CONNECT_HOME; step 2 by the owner's word of that day). Left for the owner: step 3 (the real codex, a real account) and the looks, 4 and 6, with step 5 on a real app before step 6. Built 2026-12-26 at cf08888 and, the final round, 2026-12-27 at 1277bee (EDGEfx e7bebd5 copied, the owner's yes of each day for every tool): a Connect row for each assistant found, Claude Code and Codex through their own commands, Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a timestamped backup; a copy row for each, then the JSON entry and the server file; the EDGE plugin carrying edgemap is said and nothing added; connected twice offers the remove lines to copy, one a line. An F5 window leaves the assistants' server file alone; claude and codex found off the PATH; the name once. EDGEfx's unit tests copied (85 in all, a scratch home and stand-in commands). Steps 2, 3 and 5 write the owner's real assistant settings, so they are the owner's; on the Current Tests page in MP12",
+     "note": "docs/testing.md. Steps 1, 2 (twice) and 5 passed by EDGEweb's runs on 2026-12-28 (the VSIX from 4214df6 and 6c50930, a made-up EDGEMAP_CONNECT_HOME; step 2 by the owner's word of that day). Step 3 (Codex) and the other four apps of step 5 (Gemini CLI, Cursor, Windsurf, OpenCode): skipped, not tried, since the owner has none of them (their word on REDcode's Current Tests page, 2026-12-30). Left for the owner: step 4 with Claude Code, and steps 5 and 6 with Claude Desktop. Built 2026-12-26 at cf08888 and, the final round, 2026-12-27 at 1277bee (EDGEfx e7bebd5 copied, the owner's yes of each day for every tool): a Connect row for each assistant found, Claude Code and Codex through their own commands, Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a timestamped backup; a copy row for each, then the JSON entry and the server file; the EDGE plugin carrying edgemap is said and nothing added; connected twice offers the remove lines to copy, one a line. An F5 window leaves the assistants' server file alone; claude and codex found off the PATH; the name once. EDGEfx's unit tests copied (85 in all, a scratch home and stand-in commands). Steps 2, 3 and 5 write the owner's real assistant settings, so they are the owner's; on the Current Tests page in MP12",
      "waits": "owner"
     },
     {
@@ -12320,7 +12320,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP12",
-     "what": "Run the rest of EDGEmap 0.2.1's editor tests in plain VS Code, F5 on main, no game, about 5 minutes (Current Tests page, #MP12): Filter, Search, the buttons and Connect an Assistant, step 14 (the editor's MCP server list, needs VS Code 1.101+ with AI features on); EDGEweb's script ran the rest (2026-12-20 to 28), the wiki book test included. Also the Connect an Assistant test, a row for each assistant found (1277bee, with Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode): its steps 3, 4 and 6, with step 5 on a real app (EDGEweb's runs passed steps 1, 2 and 5 on a made-up home on 2026-12-28)",
+     "what": "Run the rest of EDGEmap 0.2.1's editor tests in plain VS Code, F5 on main, no game, about 5 minutes (Current Tests page, #MP12): Filter, Search, the buttons and Connect an Assistant, step 14 (the editor's MCP server list, needs VS Code 1.101+ with AI features on); EDGEweb's script ran the rest (2026-12-20 to 28), the wiki book test included. Also the Connect an Assistant test, a row for each assistant found (1277bee): step 4 with Claude Code, and steps 5 and 6 with Claude Desktop (EDGEweb's runs passed steps 1, 2 and 5 on a made-up home on 2026-12-28). Step 3 (Codex) and the other four apps (Gemini CLI, Cursor, Windsurf, OpenCode) are skipped, not tried: the owner has none of them (2026-12-30, on REDcode's Current Tests page)",
      "since": "2026-12-22"
     },
     {
@@ -12337,12 +12337,12 @@ window.EDGE_STATUS = {
    "currentTests": "https://claude.ai/artifact/7JxcG3bnRrNRd5ZJrsZ1Lg#edgemap",
    "currentTestCount": {
     "tests": 3,
-    "steps": 19,
+    "steps": 18,
     "refs": [
      "MP12",
      "MP13"
     ],
-    "counted": "2026-12-29"
+    "counted": "2026-12-30"
    }
   },
   {
