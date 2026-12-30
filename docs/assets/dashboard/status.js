@@ -1381,7 +1381,12 @@ window.EDGE_STATUS = {
      "RN59: deploy rednode-23, then its two tests"
     ],
     "gates": [
-     "RN59"
+     {
+      "what": "REDnode 0.107.0 deployed (rednode-23, the game closed), then its two tests run in the game: mods' tools, frames and the TEST line (7 steps), and the game's menu cursor (6 steps)",
+      "refs": [
+       "RN59"
+      ]
+     }
     ],
     "gatesBy": "REDnode session (Claude), 2026-12-30"
    },
