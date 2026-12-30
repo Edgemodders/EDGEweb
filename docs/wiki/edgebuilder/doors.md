@@ -2,26 +2,28 @@
 title: Removing the game's doors
 section: EDGEbuilder
 order: 7.5
-description: "Pick the game's own doors and meshes with EDGEbuilder, remove them from the world as part of a scene, bring them back, bake the removals into a mod so the doors stay gone, and open, close or lock a door: the World tab, Pick under the cursor, Show tooltip, Remove from world, stand-ins, door states, and walkthroughs."
-reviewed: 2026-11-29
+description: "Pick the game's own doors, meshes and decals with EDGEbuilder, remove them from the world as part of a scene, bring them back, bake the removals into a mod so they stay gone, and open, close or lock a door: the World tab, Pick under the cursor, Show tooltip, Decals, pins and Look At, Remove from world, what a removal takes, stand-ins, door states, and walkthroughs."
+reviewed: 2026-12-30
 ---
 
 # Removing the game's <span class="y">doors</span>
 
-Everything else in EDGEbuilder adds things to the world. This page is about taking something away: a door the game placed. Open up a doorway for a scene, take a painted-on door off a wall, or clear a blocked passage. You pick the door in the game, remove it, and see the result at once. When you bake the scene, the removal goes into your mod, and the door stays gone for anyone who installs it.
+Everything else in EDGEbuilder adds things to the world. This page is about taking something away: a door the game placed, and from there anything else it placed, down to graffiti on a wall. Open up a doorway for a scene, take a painted-on door off a wall, or clear a blocked passage. You pick the thing in the game, remove it, and see the result at once. When you bake the scene, the removal goes into your mod, and it stays gone for anyone who installs it.
 
 | On this page | |
 |---|---|
 | [What you need](#what-you-need) | For removing live, and for baking |
-| [Three kinds of door](#three-kinds-of-door) | Doors, painted-on doors, and other meshes |
+| [Three kinds of door](#three-kinds-of-door) | Doors, painted-on doors, other meshes, and the Decals switch |
 | [Finding a door](#finding-a-door) | The World tab, or a click in the world |
 | [Pick under the cursor](#pick-under-the-cursor) | Any mesh the game placed, its details, Drop a copy, and Show tooltip |
-| [Removing and bringing back](#removing-and-bringing-back) | Remove from world, Restore, Undo |
+| [Decals](#decals) | Graffiti, posters, stains and road markings |
+| [Pins and Look At](#pins-and-look-at) | Finding what you picked again |
+| [Removing and bringing back](#removing-and-bringing-back) | Remove from world, Restore, Undo, and what a removal takes |
 | [Stand-ins](#stand-ins) | The copy the game shows in a door's place |
 | [Opening, closing and locking](#opening-closing-and-locking) | A door kept open, closed or locked while your scene is open |
 | [Baking the removals](#baking-the-removals) | Making it last, without EDGEbuilder |
-| [Try it](#try-it-remove-vs-door) | Six short walkthroughs |
-| [Good to know](#good-to-know) | Quests, saves, and what comes later |
+| [Try it](#try-it-remove-vs-door) | Seven short walkthroughs, graffiti included |
+| [Good to know](#good-to-know) | Quests, saves, game updates, and what comes later |
 
 ## What you need
 
@@ -30,6 +32,7 @@ Everything else in EDGEbuilder adds things to the world. This page is about taki
 | **Find and remove doors while you play** | EDGEbuilder 0.12.5 or later, [REDnode](../rednode/) 0.67.3 or later, and a scene open on the [Scene tab](scenes.html). A removal is kept in the open scene |
 | **Open, close and lock doors** | EDGEbuilder 0.13.2 or later |
 | **Pick under the cursor and Show tooltip** | EDGEbuilder 0.14.0 or later |
+| **Decals, Add Pin and Look At** | EDGEbuilder 0.14.1 or later, with REDnode 0.81.0 or later (0.97.0 or later on game 2.51) |
 | **Bake removals into a mod** | Also [REDbridge](../redbridge/) **0.16.0** or later, a [REDcode](../redcode/) project open in VS Code, and ArchiveXL in the game. Get the newest REDbridge with **Get REDbridge** in EDGEdeck, or **Update REDbridge** in REDnode's Mod Manager |
 
 ## Three kinds of door
@@ -41,6 +44,8 @@ The game has doors that work and doors that are only painted on. EDGEbuilder kno
 | **Doors** | Doors that open and close: apartment doors, elevator doors, shutters. EDGEbuilder shows whether each is open, closed or locked | On |
 | **Painted-on doors** | Doors that never open, placed as decoration on walls where there is nothing behind | On |
 | **Meshes** | Any model the game placed: a bin, a bench, a sign, a wall. Some painted-on doors are plain meshes and are only found this way | Off, so a click on a wall doesn't pick the wall |
+
+A fourth switch, **Decals** (0.14.1, off at first), is not about doors: with it on, a click picks graffiti, a poster or a stain instead of the wall it is painted on. See [Decals](#decals).
 
 ## Finding a door
 
@@ -55,8 +60,11 @@ The **Selected Node** panel on the World tab says what you picked (before 0.14.0
 - its file and appearance, such as `single_door.ent` and `doors_single_kitsch_g_frameless`;
 - for a working door, its state: open or closed, locked, how it starts, and whether it closes by itself;
 - where it is, and which part of the world's files placed it;
-- **Solid: Yes** or **No**, and for a mesh **Collision data: Yes** or **No** (0.14.0; see [Pick under the cursor](#pick-under-the-cursor));
-- **warnings**: a door a quest uses (V's own apartment door is one), a door in one of the game's quest areas, or a mesh that holds several models as one, so removing it removes them all.
+- **Solid: Yes** or **No**, and for a mesh **Collision data: Yes** or **No** (0.14.0; see [Pick under the cursor](#pick-under-the-cursor)). When a mesh's file can't be read, it says so;
+- **warnings**: a door a quest uses (V's own apartment door is one), or a door in one of the game's quest areas;
+- **what a removal would take**, before you remove it (0.14.1): how many copies go with it, and that it may still show from far off. See [What a removal takes](#what-a-removal-takes).
+
+Under the details are the panel's buttons: **Remove from world**, a door's **Open**, **Close** and **Lock**, **Go to** (the camera flies to it), **Look At** and **Add Pin** (see [Pins and Look At](#pins-and-look-at)), and **Open in REDcode**, which opens its sector in REDcode (see [Sectors](sectors.html#open-in-redcode)).
 
 {% include shot.html caption="The World tab" src="/assets/shots/edgebuilder/doors-the-world-tab.png" alt="V's apartment door outlined in the game, with EDGEbuilder's World tab beside it: the Doors, Painted-on doors and Meshes switches on, Scan Doors, four doors listed with their state and distance, and the Selected Node panel for the door with its quest warning and the Remove from world, Open, Close, Lock and Go to buttons." shows="EDGEbuilder's World tab at V's apartment: the Doors, Painted-on doors and Meshes switches, the list of doors near V with their state and distance, and the Selected Node panel for V's door with its quest warning and the Remove from world button." %}
 
@@ -65,6 +73,13 @@ The **Selected Node** panel on the World tab says what you picked (before 0.14.0
 From 0.14.0, the **Selected Node** panel has two switches for picking with the mouse. EDGEbuilder remembers both.
 
 **Pick under the cursor.** With Edit on, whatever a click would pick gets an outline as the mouse moves: a door, or any mesh the game placed, such as a wall, a floor, a bench or a crate. Your own scene's objects are left out. A click picks it, whatever the **Meshes** switch says. This also picks meshes the game places as solid props, and the solid objects of a bake.
+
+From 0.14.1 it also picks:
+
+- **destruction nodes**: the game's breakable pieces, and some barriers that block the player. Selected Node names them, such as `worldBakedDestructionNode`, and they can be removed like any mesh;
+- **bent walls and railings**, which game 2.51 places as cooked bent meshes.
+
+A long bent piece, such as a road, is picked only where the click hits the piece itself. Before 0.14.1, a click on a wall could pick a road whose box reached over it. Where a wall has no node of its own (the game keeps some walls only in a sector's collision), nothing is picked, and the message line says **Nothing to pick there**, with why. The same goes for a vending machine or another device.
 
 The picked object's details open in a drawer at the left edge of the screen, so the middle stays clear:
 
@@ -83,6 +98,36 @@ The drawer's **✕** closes it, and so does a click on nothing in the world. A d
 
 Before 0.14.0, a click on a bake's solid object picked whatever was behind it, and a merged mesh (the game's `worldCookedStaticMeshNode`) had no 3D picture and no Drop a copy.
 
+## Decals
+
+A **decal** is a picture the game lays on a surface: graffiti, a poster, a stain, a road marking. It is not part of the wall. It is a thing of its own, placed on top, so it can be taken away.
+
+From 0.14.1, the World tab has a **Decals** switch, after **Meshes**. It starts off. With it on and Edit on:
+
+| Do | What happens |
+|---|---|
+| Move the mouse over graffiti, with [Pick under the cursor](#pick-under-the-cursor) on | The graffiti gets an outline, not the wall under it |
+| Click it | It is picked. Selected Node names it, such as `worldCookedStaticDecalNode`, with its entry and sector, and a moment later its file (a material, ending in `.mi`). The Preview drawer says "No 3D preview for this kind of file." |
+| **Remove from world** | The decal goes, and the wall stays. The removal is kept in the open scene, as for a door |
+| **Restore** on the Scene tab, or **Ctrl+Z** | The decal is back |
+
+A bake removes the decal too. A decal has no [stand-in](#stand-ins), so there is nothing else to remove with it.
+
+A click takes a decal only where the surface you clicked is inside the decal's box. A decal out of sight whose box the click only passed through, such as a road patch on the deck above, is not picked.
+
+**Good to know.** A pick goes by a decal's box, not by what it draws, and the box is often bigger than the picture. So a bare spot close to graffiti can still pick the graffiti. Where a dirt decal lies over the graffiti, the dirt is picked first. With **Decals** off, a click on the same spot picks the wall, or says **Nothing to pick there**.
+
+## Pins and Look At
+
+Two buttons in the Selected Node panel help you find what you picked (0.14.1):
+
+| Button | Does |
+|---|---|
+| **Add Pin** | Puts a pin at the picked object, seen from far off and through walls, labelled with its file, entry and sector. The button then reads **Remove Pin**. One pin per object. Pins are not saved: they go when you load a save or EDGEbuilder stops |
+| **Look At** | Turns the camera to face the picked object, where the camera is. With Edit off, it switches Edit on first |
+
+A pin is for objects the game cannot outline, such as a row of trash cans placed as one: pick it in the [Sector drawer](sectors.html#the-sector-drawer) and add a pin to see where it stands. You can add a pin to anything you picked, though, and keep several.
+
 ## Removing and bringing back
 
 Press **Remove from world** in the panel, or **Delete**. The door goes, and so does what makes it solid: V walks through the doorway. The removal is kept in the open scene, saved like everything else.
@@ -98,6 +143,25 @@ Press **Remove from world** in the panel, or **Delete**. The door goes, and so d
 The Scene tab counts what a scene does to the world: **"3 added, 2 removed"** means three objects of yours and two of the game's removed. The Library tab shows the same as **+3 −2**.
 
 A removal follows the scene: it comes back after you load a save, when you open the scene, and when the scene is shown beside the one you edit. Switching EDGEbuilder off in REDnode's Mod Manager brings every door back until it runs again.
+
+Press **Remove from world** with a mesh, a decal or anything else picked, and it works the same way. A door is only the most common case.
+
+### What a removal takes
+
+Before you remove one of the game's own objects, the **Selected Node** panel says what the removal takes beyond what you clicked, and what it can't take (0.14.1):
+
+| The panel says | Means |
+|---|---|
+| "Its entry places 2 copies of this mesh as one: Remove takes all 2." | The game placed several copies of the mesh as one entry, such as a row of trash cans. A removal takes the whole entry, so every copy goes |
+| "From far off the game may still draw it: far views are merged meshes of many objects, and a removal cannot change them." | Seen from a long way off, the game draws a merged copy of a whole area. A removed mesh can still show in that copy, though it is gone up close |
+
+A door shows neither line: its stand-in goes with it (see [Stand-ins](#stand-ins)). The Bake tab says both again before a bake.
+
+### After a game update
+
+Game 2.51 numbered the objects in each part of the world again: V's door went from number 288 to 238. From 0.14.1, EDGEbuilder checks each removal before it hides or bakes it, and finds the object again by its id, or by its file and place. A scene made before the update removes the right objects after it, and its file is updated to the new numbers.
+
+A removal whose object can't be found any more is neither hidden nor baked. The Scene tab marks it **not found** in its World edits, and its tooltip says why.
 
 ## Stand-ins
 
@@ -124,10 +188,12 @@ Between those moments the door is still a door: V can open a door the scene keep
 
 ## Baking the removals
 
-A bake writes the scene's removals into your mod, as instructions for ArchiveXL to leave those doors out of the world, and their stand-ins with them. With the mod installed, the doors are gone for anyone, with EDGEbuilder closed or uninstalled.
+A bake writes the scene's removals into your mod, as instructions for ArchiveXL to leave those doors out of the world, and their stand-ins with them. With the mod installed, the doors are gone for anyone, with EDGEbuilder closed or uninstalled. Meshes and decals you removed are baked the same way; they have no stand-ins.
 
 - A scene can **only** remove things. Its bake has no objects, just the instructions, in one small file (`<scene>.archive.xl`).
-- The **Bake** tab says how many doors the bake removes and that the mod needs ArchiveXL. After the bake, the bake's line says **"0 added, 2 removed (and their 2 stand-ins)"**, and the list of bakes shows **+0 −2**.
+- The **Bake** tab says how many of the game's objects the bake removes and that the mod needs ArchiveXL. After the bake, the bake's line says **"0 added, 2 removed (and their 2 stand-ins)"**, and the list of bakes shows **+0 −2**.
+- From 0.14.1, the Bake tab also says when a removal takes several copies of a mesh at once, and that removed meshes may still show from far off. See [What a removal takes](#what-a-removal-takes). It speaks of stand-ins only for doors and other entities.
+- A removal marked **not found** after a game update is left out, and the Bake tab warns you.
 - Finding the stand-ins reads part of the world's files. The first bake around a place can take half a minute; after that it's quick.
 - Once the bake is in the game, EDGEbuilder knows: opening that scene doesn't hide the doors a second time.
 
@@ -179,11 +245,24 @@ You need a REDcode project open in VS Code (the Bake tab names it) and REDbridge
 4. Press **Drop a copy**, move the mouse to an empty spot and click. A copy of the bench is in your scene.
 5. Click the wall, then give the right button a quick tap: the wall is unpicked and its drawer closes.
 
+## Try it: take graffiti off a wall
+
+Find a wall with graffiti or a poster on it, with a scene open.
+
+1. On the **World** tab, switch on **Decals**, and **Pick under the cursor** in the Selected Node panel. Switch **Edit** on.
+2. Move the mouse over the graffiti: it gets an outline, not the wall.
+3. Click it. Selected Node names the decal and its sector, and then its `.mi` file.
+4. Press **Add Pin**: a pin stands at the graffiti. Turn the camera away and press **Look At**: the camera turns back to face it.
+5. Press **Remove from world**. The graffiti is gone, and the wall is still there. The Scene tab lists the removal.
+6. Press **Restore** next to it on the Scene tab: the graffiti is back. Press **Remove Pin**.
+
 ## Good to know
 
 - **Quests.** Removing a door a quest opens, locks or walks you through can break that mission, or let V into places that aren't finished. EDGEbuilder warns you; it doesn't stop you.
 - **Saves.** A removal isn't written into your save. Without EDGEbuilder running and without a bake, the door is back.
 - **Door states are not baked.** A door stays open, closed or locked only while the scene is open in EDGEbuilder.
-- **Picking around the camera** rather than V: the [Sectors](sectors.html) part of the World tab finds what is around the camera. [Pick under the cursor](#pick-under-the-cursor) picks any mesh where you click, and **Drop a copy** copies it into your scene. Changing the rest of what the game placed comes later. See [EDGEbuilder's design](https://edgemodders.github.io/EDGEbuilder/world-objects.html).
+- **Doors far from V.** The doors a click can pick are looked up around V, within 30 m. A click on a door far from V can pick what is behind it instead: walk V nearer, or pick the door in [Sectors](sectors.html).
+- **Copies placed as one, on game 2.51.** A mesh the game places as several copies in one entry, such as the row of trash cans, can't be picked with a click on game 2.51, and doesn't disappear live when you remove it. Pick it in the [Sector drawer](sectors.html#the-sector-drawer), and use **Add Pin** to see where it is. The removal is still kept in the scene, and the bake takes the whole entry.
+- **Picking around the camera** rather than V: the [Sectors](sectors.html) part of the World tab finds what is around the camera. [Pick under the cursor](#pick-under-the-cursor) picks any mesh where you click, and **Drop a copy** copies it into your scene. See [EDGEbuilder's design](https://edgemodders.github.io/EDGEbuilder/world-objects.html) for what comes later.
 - **Other mods** that load your scene through REDnode see its objects but not yet its removals.
 - **Just want doors gone while you play?** [Remove Doors](remove-doors.html), a small app of its own, does that without scenes, REDbridge or a project.

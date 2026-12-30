@@ -3,8 +3,8 @@ title: The camera and builder mode
 nav_title: Camera and builder mode
 section: EDGEbuilder
 order: 5
-description: "EDGEbuilder's own camera: look, fly, orbit, pan and frame while V stays put, and builder mode, which hides the game's HUD and other windows while Edit is on."
-reviewed: 2026-11-27
+description: "EDGEbuilder's own camera: look, fly, orbit, pan and frame while V stays put, Remember camera position, and builder mode, which hides the game's HUD and other windows while Edit is on."
+reviewed: 2026-12-30
 ---
 
 # The camera and <span class="y">builder mode</span>
@@ -31,6 +31,8 @@ Placing things from V's eyes is awkward: you can't see behind a crate, or look d
 | The help line | At the bottom of the screen, now also lists the camera keys |
 
 Switch **Edit** off and the view snaps back to V's eyes and the HUD returns. Switch it on again and the camera starts from V's view again. If you load a save with Edit on, Edit stays on, and the camera starts again from V's view.
+
+**Remember camera position** (0.14.1). To pick up where you left off instead, switch on **Remember camera position** on the Settings tab. Edit off still gives V's view back. Edit on again puts EDGEbuilder's camera back where you left it, facing the same way, even after you restart the game. It is off at first.
 
 **F10 pauses builder mode.** Press F10 with Edit on, to leave REDnode's interactive mode, and V gets the view and the HUD back: you can walk and play. Press F10 again and you are back in EDGEbuilder's camera where you left it, with Edit still on and your selection kept. From 0.14.0, the green outline on your selected objects, and on a picked object of the game's, goes while you play, and comes back with the second F10.
 
@@ -60,6 +62,10 @@ A quick tap of the right button (under a quarter of a second, with the mouse sti
 
 Selecting and the gizmo keep working from wherever the camera is. **Drop where I look** then drops onto the surface the camera looks at: fly to a spot, look at it, and drop. See [Drop it](browsing.html#drop-it).
 
+**Look At** in the World tab's Selected Node panel turns the camera, where it stands, to face the object you picked (0.14.1). See [Pins and Look At](doors.html#pins-and-look-at).
+
+**A camera move along a path.** To plan a camera move for another tool, lay out a [path](paths.html) and press **Fly along**: EDGEbuilder's camera glides along it (0.14.1).
+
 ## How far can the camera go?
 
 You can fly anywhere, and you don't need to bring V along. In the tests the camera flew about 200 m from V and the world there stayed fully drawn. Your scene's objects are placed wherever they are, however far V is.
@@ -84,9 +90,13 @@ Solo mode needs your permission:
 
 Either way, switch Edit off to use another window.
 
+If you end solo mode in the launcher while Edit is on, the windows it hid come back above EDGEbuilder and take your clicks. That needs REDnode 0.81.0 or later, which EDGEbuilder 0.14.1 requires. Before, a click on one of them went to the world.
+
 ## If V's view gets stuck
 
-If EDGEbuilder stops while Edit is on (it crashed, or you closed it), V's view may stay on the editor camera with the HUD hidden.
+The **✕** at the right end of EDGEbuilder's title bar closes the window safely (0.14.1): it turns Edit off first, so V's camera and HUD come back, and other packages' windows if solo mode hid them.
+
+If EDGEbuilder stops while Edit is on in another way (it crashed, or it was switched off), V's view may stay on the editor camera with the HUD hidden.
 
 - **Load a save.** That gives V's camera back.
 - EDGEbuilder also repairs it by itself the next time it starts, and the message line says so.

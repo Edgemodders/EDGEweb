@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEbuilder
 order: 1
 description: "What EDGEbuilder needs, getting REDbridge, installing it with EDGEdeck, opening it in the game, allowing its permissions, and checking the three status pills."
-reviewed: 2026-11-19
+reviewed: 2026-12-30
 ---
 
 # Install and set up <span class="y">EDGEbuilder</span>
@@ -19,7 +19,7 @@ Setting up takes four steps. If you already followed [Getting started](../gettin
 | [3. Open it and allow its permissions](#3-open-it-and-allow-its-permissions) | In the game |
 | [4. Check the three pills](#4-check-the-three-pills) | What ready looks like |
 | [Where EDGEbuilder keeps things](#where-edgebuilder-keeps-things) | Settings and scenes |
-| [Updating](#updating) and [Uninstalling](#uninstalling) | |
+| [Updating](#updating), [Closing the window](#closing-the-window) and [Uninstalling](#uninstalling) | |
 
 ## What you need
 
@@ -27,9 +27,9 @@ To place and arrange objects:
 
 | You need | Why |
 |---|---|
-| Cyberpunk 2077 on PC, game version 2.5 | And a save to load: EDGEbuilder works in the world, not in the menus |
+| Cyberpunk 2077 on PC, game version 2.5 or 2.51 | And a save to load: EDGEbuilder works in the world, not in the menus. EDGEbuilder runs on 2.51 from 0.14.1 |
 | RED4ext | The framework that loads REDnode and Codeware into the game |
-| [REDnode](../rednode/install.html) 0.58.0 or later | Runs EDGEbuilder inside the game and draws its window |
+| [REDnode](../rednode/install.html) 0.81.0 or later; on game 2.51, 0.97.0 or later | Runs EDGEbuilder inside the game and draws its window |
 | [Codeware](https://www.nexusmods.com/cyberpunk2077/mods/7780) 1.14 or later | REDnode needs it to place and move objects |
 | [REDbridge](../redbridge/) 0.12.1 or later (0.16.0 or later to bake removed doors) | The helper program that reads the game's files. It builds EDGEbuilder's list of models, and writes your bakes |
 | [EDGEdeck](../edgedeck/) 0.20.0 or later | Installs EDGEbuilder. Vortex or copying by hand work too: see [Other ways to install](#other-ways-to-install) |
@@ -41,7 +41,7 @@ To bake a scene into a mod, also:
 | [REDcode](../redcode/) 0.10.5 or later, in VS Code | A bake goes into a REDcode project, and REDcode packs the project into a mod |
 | [ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/4198) | The framework the game reads a baked scene through. Anyone who plays your mod needs it too. The bakes were tested with ArchiveXL 1.28.6 |
 
-You can skip the second table for now. Nothing in it is needed until you bake.
+You can skip the second table for now. Nothing in it is needed until you bake. One more thing uses REDcode: **Open in REDcode**, which opens a sector you see in the game in REDcode's 3D view, needs REDcode 0.10.18 or later. See [Sectors](sectors.html#open-in-redcode).
 
 ## 1. Get the frameworks and REDbridge
 
@@ -95,6 +95,8 @@ EDGEbuilder doesn't open by itself. A newly installed package is listed only in 
 
 REDnode asks because REDbridge can read and write files on your PC. A permission stays off until you allow it, and you can switch it off again in the same place.
 
+Under **Calls**, there is one more line, `redcode.openSector`, for [Open in REDcode](sectors.html#open-in-redcode). You don't need it to start. The first time you press Open in REDcode, EDGEbuilder's message tells you to allow it here.
+
 **What you should see:** EDGEbuilder's panel at the right of the screen. In the Mod Manager, the **Requires** line lists Codeware with a tick.
 
 {% include shot.html src="/assets/shots/edgebuilder/install-permissions.webp" caption="Allowing REDbridge" shows="REDnode's Mod Manager with EDGEbuilder selected, its Requires line showing Codeware with a tick, and the Allowed switches for REDbridge and solo mode under Permissions." %}
@@ -132,6 +134,10 @@ A pill that stays red? See [Troubleshooting](troubleshooting.html#setting-up-and
 ## Updating
 
 With the game closed, add the newer zip to EDGEdeck the same way and deploy. The new version takes the old one's place in the same row. Your settings, your scenes and your bakes stay.
+
+## Closing the window
+
+The **✕** at the right end of EDGEbuilder's title bar closes its window (0.14.1). It turns Edit off first, so V's camera and HUD come back. The open scene stays in the world. Open EDGEbuilder again from REDnode's launcher.
 
 ## Uninstalling
 

@@ -41,7 +41,7 @@ More toolkits build on those five for particular jobs:
 | Quickhacks | [EDGEhack](edgehack/) | A quickhack editor. Read any quickhack in plain words, change it, or make new ones and try them in the running game | 0.1.5, a preview |
 | Sound | [EDGEwave](edgewave/) | A sound studio. Find a game sound, cut, fade and mix it, and put your version into the game | 0.5.0, a preview |
 | Quests | [EDGEquest](edgequest/) | A quest maker. Read the game's quests in plain words, and write a small quest of your own as a short story | 0.1.1, a preview |
-| Build in the world | [EDGEbuilder](edgebuilder/) | A world builder inside the game. Place the game's own objects and people, arrange them, and bake a scene into a mod | 0.14.0, a public preview |
+| Build in the world | [EDGEbuilder](edgebuilder/) | A world builder inside the game. Place the game's own objects and people, arrange them, and bake a scene into a mod | 0.14.1, a public preview |
 
 EDGE is made for **game version 2.5** on Windows. A **preview** is released and usable, but young. Each toolkit's Overview has a **Status** section: what was tested in the game, what was not, and what comes next. [Getting started](getting-started.html#how-each-tool-installs-today) says where each tool installs from, and the [FAQ](faq.html#which-game-versions-and-stores-does-it-work-with) covers a game kept on 2.31.
 

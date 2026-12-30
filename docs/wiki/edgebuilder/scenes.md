@@ -2,8 +2,8 @@
 title: Scenes and the Library
 section: EDGEbuilder
 order: 7
-description: "How EDGEbuilder keeps your work: previews and scenes, the three places a scene can be kept, the Scene tab, Bring V, the Library tab and its drawer, the Objects drawer, and giving a scene to someone else."
-reviewed: 2026-11-27
+description: "How EDGEbuilder keeps your work: previews and scenes, the three places a scene can be kept, the Scene tab, Bring V, the Library tab and its drawer with its filter, deleting a scene, the Objects drawer, and giving a scene to someone else."
+reviewed: 2026-12-30
 ---
 
 # Scenes and the <span class="y">Library</span>
@@ -15,11 +15,11 @@ EDGEbuilder keeps everything you place in a **scene**, saves it after every chan
 | [Previews and scenes](#previews-and-scenes) | What is saved, and what you see |
 | [Where a scene is kept](#where-a-scene-is-kept) | Library, Project or This PC |
 | [The Scene tab](#the-scene-tab) | The open scene: its name, its objects, the Selected Object panel, Bring V |
-| [The Library tab](#the-library-tab) | Every scene you have, as one tree, in the window or in a drawer |
+| [The Library tab](#the-library-tab) | Every scene you have, as one tree, in the window or in a drawer. Deleting a scene |
 | [The Objects drawer](#the-objects-drawer) | A scene's objects as a list, each with a 3D card |
-| [Try it](#try-it-the-library) | Folders, copies, open and close, a card, Bring V |
+| [Try it](#try-it-the-library) | Folders, copies, open and close, a card, Bring V, the filter, Delete |
 | [Giving a scene to someone else](#giving-a-scene-to-someone-else) | |
-| [Scenes with people](#scenes-with-people) | And a note for mod makers |
+| [Scenes with people](#scenes-with-people) | And notes for mod makers, with a scene's id |
 
 ## Previews and scenes
 
@@ -56,7 +56,7 @@ The Library is never required. Scenes work the same in all three.
 
 **Before you name a scene.** On a fresh install, EDGEbuilder opens a scene called **Working scene**, kept on This PC, so your first drops have somewhere to go. Make a named scene when you want to keep something: see [Try it](#try-it-the-library).
 
-**With no scene open.** After **Close**, no scene is open. A drop then does nothing, and the message says **No scene is open: open one or make one on the Library tab.**
+**With no scene open.** After **Close**, no scene is open. A drop goes into the open scene, so from 0.14.1 the Drop buttons (**Drop where I look**, **Drop at click**, and **Drop** and **Drop a copy** in the previews) are greyed out, and their tooltip says to open a scene first.
 
 ## The Scene tab
 
@@ -68,9 +68,10 @@ The **Scene** tab shows the open scene. From top to bottom:
 | The line under it | Where the scene is, for example **In Library > Alleys. Saved after every change.** |
 | **Save**, **Save as**, **New**, **Open**, **Close**, and **Bring V** at the right | See the next table |
 | The count | What the scene does to the world, how many groups, and how many are selected: **5 added, 2 removed, 1 group; 3 selected** means five objects of yours and two of the game's own removed |
-| **World edits** | Shown when the scene removes some of the game's own objects or keeps a door open, closed or locked: each one, with **Restore** to put it back. See [Removing the game's doors](doors.html) |
+| **World edits** | Shown when the scene removes some of the game's own objects or keeps a door open, closed or locked: each one, with **Restore** to put it back. A removal whose object a game update moved out of reach is marked **not found** (0.14.1). See [Removing the game's doors](doors.html) |
 | **This scene needs:** | Shown when the scene uses files from mods or a REDcode project. It names them. Without that mod installed, those objects can't be placed |
 | **Undo**, **Redo**, **Duplicate**, **Group**, **Ungroup** | The same as their keys. See [Arranging a scene](arranging.html) |
+| **New path** | Adds a path to the scene: a row of points for a camera or another tool to follow (0.14.1). See [Paths](paths.html) |
 | **Objects** and the list | Every object, with its kind, and at the far right an eye and a bin. Groups show as folders. See [The object list](#the-object-list) |
 | The **Selected Object** panel | The selected object's name, asset and numbers, and the buttons that act on it. Before 0.14.0 it was called **Selected** |
 
@@ -125,7 +126,9 @@ The **Library** tab shows all three places as one tree: **Library** with your fo
 
 Without a Library yet, the tab says **No Library folder yet** and offers **Make the Library**, which makes `Documents\EDGE Library`. To use another folder, see [Library folder](settings.html#settings) on the Settings tab.
 
-Click a scene or a folder to pick it. The **Selected Scene** panel under the tree then acts on it (before 0.14.0 it was called **Picked**). It has a pin and a minimize button, like the [Selected Object panel](#the-selected-object-panel).
+Click a scene or a folder to pick it. The panel under the tree then acts on it. From 0.14.1 its title says what you picked: **Selected Scene**, **Selected Bake**, **Selected Folder**, or **Selected Asset** for a model to import (before 0.14.0 it was called **Picked**). It has a pin and a minimize button, like the [Selected Object panel](#the-selected-object-panel).
+
+For a scene, its name stands out at the top of the panel, larger and in the theme's emphasis colour (bright red in REDnode's HUD theme, yellow in the others). The line under it starts with **Opened** when it is the open scene, or **Shown in the world** when it is shown beside it.
 
 | Button | Does |
 |---|---|
@@ -133,7 +136,8 @@ Click a scene or a folder to pick it. The **Selected Scene** panel under the tre
 | **Close** | Closes the open scene |
 | **Show in world** | Shows the picked scene's objects beside the one you're editing. Useful to line a new scene up against one you made earlier. They can't be selected: open the scene to change it. **Hide from world** takes them away |
 | **Objects** | Slides out the [Objects drawer](#the-objects-drawer) |
-| **Refresh** | Looks at the folders again, after you changed them outside the game |
+| **Refresh** | Looks at the folders again, after you changed them outside the game, and asks REDcode again which project is open |
+| **Delete** | Deletes the picked scene, after asking (0.14.1). See [Deleting a scene](#deleting-a-scene) |
 | **Name** | The name for a new scene or folder. The line under it says where it goes: **In Library > Alleys** |
 | **New scene here** | Makes an empty scene in the picked folder, and opens it |
 | **Save open scene here** | Saves a copy of the open scene in the picked folder. The copy becomes the open scene |
@@ -150,6 +154,26 @@ Two buttons sit at the right of the **Library** title, above the tree (0.14.0):
 In the drawer the Library works as in the window: a pick there shows the Library tab with its Selected Scene panel. The drawer's two arrows make it wider, in steps up to 840 px, or narrower again, and EDGEbuilder remembers the width.
 
 {% include shot.html src="/assets/shots/edgebuilder/scenes-library.webp" caption="The Library tab" shows="The Library tab: the tree with Library and two folders (Alleys, with Kabuki inside), scenes with their object counts and dates, one tagged open and one shown, Project: EDGEbuilder_Testing and This PC below, and the Selected Scene panel with Open, Close, Show in world, Objects, Refresh, the Name field and New scene here, Save open scene here and New folder." %}
+
+**The filter** (0.14.1). At the top of the drawer, above the tree, is a box that says **Filter by name**. Type part of a name: the tree keeps only the scenes, bakes and models whose name has it, with the folders they are in opened, however deep. Letters no name has leave one line saying nothing has them. The box's **✕** brings the whole tree back, its folders as they were. Putting the Library back in the window clears the filter.
+
+### Deleting a scene
+
+From 0.14.1, the panel has **Delete** beside **Refresh** when a scene is picked.
+
+1. Pick the scene in the tree and press **Delete**.
+2. A box at the centre of the screen asks first, with the rest of the screen dimmed. It says where the scene is, and that its file goes to Windows' Recycle Bin and bakes made from it stay. Nothing else can be clicked until you answer, and no key confirms.
+3. Press **Delete** in the box. **Cancel**, **Esc** or a click beside the box keeps the scene.
+
+The row leaves the tree, and the message says the file is in the Recycle Bin. To get it back, restore it from Windows' Recycle Bin and press **Refresh**.
+
+| If the scene is | Then |
+|---|---|
+| The open scene | It closes first, and its objects leave the world. Afterwards no scene is open |
+| Shown in the world | It is hidden first |
+| Baked | Its bakes stay, in the project or the Library |
+
+A picked Library bake has a **Delete** of its own, in its row of buttons. That one deletes the bake, not a scene: see [Bakes in the Library](baking.html#bakes-in-the-library).
 
 ## The Objects drawer
 
@@ -179,6 +203,8 @@ Use the drawer to find one object in a big scene, or to see what is where.
 9. Press **Objects**. Click a crate in the drawer twice quickly: the camera flies to it and selects it.
 10. Press the eye on another crate's row: its card shows beside the drawer. Press **Drop a copy** and click in the world: a copy, with the same look and size, joins the scene.
 11. With Edit on, fly up onto a roof and press **Bring V** on the Scene tab. Switch Edit off: V stands on the roof.
+12. Move the Library into its drawer (the icon at the right of the **Library** title) and type `copy` in the filter at its top: only **Back lot copy** is left, in **Alleys**. Press the filter's **✕**.
+13. Pick **Back lot copy** and press **Delete**, then **Delete** in the box at the centre of the screen. It leaves the tree, and its file is in Windows' Recycle Bin.
 
 ## Giving a scene to someone else
 
@@ -198,6 +224,8 @@ Handing over a scene file follows from how scenes are stored. It was not part of
 A scene can hold the game's people as well as objects: see [People (NPCs)](browsing.html#people-npcs). They are saved with the scene and come back with it. People are not baked.
 
 **For mod makers.** REDnode can load an EDGEbuilder scene file by itself, people included, without EDGEbuilder running. A REDnode mod does it with `world.load`, and an AI assistant with REDnode's `world_load` tool. See [Scenes, and what's near V](../rednode/world.html#scenes-and-whats-near-v) and the [scene format](https://edgemodders.github.io/EDGEbuilder/scene.html).
+
+**A scene's own id.** From 0.14.1, a scene file has an `id`, made the first time EDGEbuilder saves it. It stays the same through a rename or a move; **Save as** makes a new one. Other tools find a scene by it, such as EDGEdirector's sets, and EDGEbuilder's REDnode service gives it (`scenes()`, `scene-changed`; `refs()` takes it). A [Library bake](baking.html#bakes-in-the-library) finds a scene by it after you move or rename it inside the Library. Older scene files stay valid and get their id at their next save.
 
 <a id="bake"></a><a id="the-solid-switch"></a><a id="seen-from"></a><a id="after-a-bake"></a><a id="bakes-in-the-library"></a>
 

@@ -3,7 +3,7 @@ title: Importing a model
 section: EDGEbuilder
 order: 3.5
 description: "Bring a 3D model of your own into the running game from EDGEbuilder: a textured GLB from Blender, a store or an AI model maker, or a prop on EDGEfab's Desk, imported into your REDcode project and ready to drop."
-reviewed: 2026-11-27
+reviewed: 2026-12-30
 ---
 
 # Importing a <span class="y">model</span>
@@ -23,7 +23,7 @@ The game's own models are a lot, but sometimes you want your own: a sign you mod
 
 | | |
 |---|---|
-| **A REDcode project, open in VS Code** | The prop's files go into it, so the prop becomes part of your mod. Without one, **Import** is greyed out. With projects open in several VS Code windows, the Import box has a **Project** row to choose one (0.13.2). See [REDcode](../redcode/) |
+| **A REDcode project, open in VS Code** | The prop's files go into it, so the prop becomes part of your mod. Without one, **Import** is greyed out, and its tooltip says "Open a REDcode Project to receive the import". With projects open in several VS Code windows, the Import box has a **Project** row to choose one (0.13.2). See [REDcode](../redcode/) |
 | **The Archives permission** | In REDnode's Mod Manager, EDGEbuilder, **Permissions**: switch **Allowed** on for the line "swapping archives in the game's mod folder while the game runs". It lets EDGEbuilder put the new prop into the running game. See [Install and set up](install.html#3-open-it-and-allow-its-permissions) |
 | **A model** | A **GLB** file (a 3D model with its textures, in one file), or a prop already on [EDGEfab](../edgefab/)'s Desk |
 | **A loaded save** | The prop goes into the world you are playing |
@@ -40,7 +40,7 @@ Open the **Library** tab. Below your scenes and bakes, the tree lists the models
 | **<project>: source\raw** | GLB files in the open REDcode project's `source\raw` folder, where a project keeps models it hasn't turned into game files yet | `glb` |
 | **EDGEfab's Desk** | Props you made or brought in with EDGEfab, already prepared | `prop`, "prepared" |
 
-Click one to pick it. The Selected Scene panel says what it is and where Import will put it.
+Click one to pick it. The panel under the tree, titled **Selected Asset** (0.14.1), shows the Import box. The tree's row already says the model's name, place and kind, and its tooltip the file, so the panel doesn't repeat them.
 
 A model somewhere else on your PC: type its full path in the path box above the tree, and press **Pick**. A prop's `.prop.asset` folder works there too.
 
@@ -57,7 +57,7 @@ The picker opens again at the last folder you used.
 
 ## Import it
 
-The Selected Scene panel shows the Import box:
+The Selected Asset panel shows the Import box:
 
 | Field | What to put |
 |---|---|
@@ -98,7 +98,7 @@ Each Import makes every texture again, so a second Import takes as long as the f
 
 | You see | Why | Do |
 |---|---|---|
-| **Import** is greyed out, and "Open a REDcode project to import into" | No project is open | Open your project in VS Code. Then **Refresh** on the Bake tab, so EDGEbuilder asks REDcode again |
+| **Import** is greyed out, its tooltip says "Open a REDcode Project to receive the import", and the panel says "Open a REDcode project" | No project is open | Open your project in VS Code. Then press **Refresh** in the same panel, so EDGEbuilder asks REDcode again. You don't need the Bake tab's |
 | "Not in the game yet" and "Allow Archives in REDnode's Mod Manager" | The prop is in your project and packed, but EDGEbuilder may not put it into the game | Allow Archives (see [What you need](#what-you-need)), then press **Drop**: it puts the prop in and drops it, with no second Import |
 | "The world is not loaded; load a save" | No save was loaded when the Import finished | Load a save, then press **Drop** |
 | It stopped, "the project holds part of the model" | You pressed **Stop** | Import it again with the same name |

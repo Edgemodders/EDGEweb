@@ -3,7 +3,7 @@ title: Your first scene
 section: EDGEbuilder
 order: 2
 description: "A first walk through EDGEbuilder, start to finish: make a scene, drop a crate, fly the camera, move and stack crates, group and copy them, undo, then bake the scene so the crates are part of Night City."
-reviewed: 2026-11-27
+reviewed: 2026-12-30
 ---
 
 # Your first <span class="y">scene</span>
@@ -60,7 +60,7 @@ A **scene** is the list of everything you place. EDGEbuilder saves it after ever
 1. Open the **Library** tab. It shows a tree of the places a scene can be kept.
 2. If it says **No Library folder yet**, press **Make the Library**. That makes `Documents\EDGE Library`, a folder the EDGE tools share for your work. (You can skip it: click **This PC** in the tree instead, and the scene is kept in EDGEbuilder's own folder.)
 3. Click **Library** at the top of the tree, so new things go there.
-4. In the **Selected Scene** panel, type `Construction Crates` in **Name**.
+4. In the panel under the tree, type `Construction Crates` in **Name**. Its title says **Selected Folder** while a folder is picked, and **Selected Scene** for a scene.
 5. Press **New scene here**.
 
 **What you should see:** the message line says **New scene Construction Crates in Library**, and the scene shows in the tree with an **open** tag. On the **Scene** tab, the field labelled **Open scene's name** now reads Construction Crates.

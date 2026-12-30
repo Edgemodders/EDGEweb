@@ -3,8 +3,8 @@ title: Troubleshooting EDGEbuilder
 nav_title: Troubleshooting
 section: EDGEbuilder
 order: 10
-description: "What to do when EDGEbuilder's pills are red, REDbridge is missing, a search or a drop fails, keys do nothing, the camera is stuck, previews are missing, or a bake doesn't show, isn't solid or pops in."
-reviewed: 2026-11-27
+description: "What to do when EDGEbuilder's pills are red, REDbridge is missing, a search or a drop fails, keys do nothing, the camera is stuck, previews are missing, a pick or a removal goes wrong, or a bake doesn't show, isn't solid or pops in."
+reviewed: 2026-12-30
 ---
 
 # Troubleshooting <span class="y">EDGEbuilder</span>
@@ -21,6 +21,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 | [Scenes and previews](#scenes-and-previews) | Objects gone, or not in world |
 | [People](#people) | NPCs |
 | [Importing a model](#importing-a-model) | Import is off, or the prop isn't in the game |
+| [Removing doors and other objects](#removing-doors) | Picking, removing, decals, a game update |
 | [Baking](#baking) | The Bake tab, a bake that doesn't show, isn't solid or pops in |
 | [Anything else](#anything-else) | The logs, and where to ask |
 
@@ -32,6 +33,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 |---|---|
 | EDGEbuilder isn't in the launcher | A new package is listed only in the Mod Manager. Press **F10**, open the launcher, switch on **Mod Manager**, click **EDGEbuilder**, and switch it on and **Pin to launcher** on. See [Open it and allow its permissions](install.html#3-open-it-and-allow-its-permissions) |
 | EDGEbuilder isn't in the Mod Manager either | It isn't in the game folder. In EDGEdeck, check that EDGEbuilder is ticked and deployed. See [Install EDGEbuilder](install.html#2-install-edgebuilder) |
+| The Mod Manager says EDGEbuilder needs a newer REDnode | EDGEbuilder 0.14.1 needs REDnode 0.81.0 or later, and 0.97.0 or later on game 2.51. Update REDnode. See [What you need](install.html#what-you-need) |
 | First pill: **No game** | REDnode isn't connected to a running game. Searching still works, dropping doesn't. Start the game with REDnode deployed |
 | First pill: **Load a save** | EDGEbuilder works in the world, not in the main menu. Load a save |
 | First pill: **Needs Codeware 1.14+** | Add Codeware to EDGEdeck, deploy, and start the game again. In REDnode's Mod Manager, EDGEbuilder's **Requires** line shows a tick when it's right |
@@ -62,11 +64,12 @@ The message line under the pills says why a drop failed:
 | "Not connected to the game..." | Start the game with REDnode, then load a save |
 | "Load a save first." | Load a save |
 | "The world is not ready yet; try again in a moment." | Wait a moment after a save loads, and try again |
-| "No scene is open: open one or make one on the Library tab." | You closed the scene. Open one, or make a new one, on the Library tab |
+| "No scene is open: open one or make one on the Library tab." | You closed the scene. Open one, or make a new one, on the Library tab. From 0.14.1 the Drop buttons are greyed out while no scene is open, and their tooltip says so |
 | "Drop failed, nothing was added: ..." | The game refused the drop, and the rest of the line says why. Nothing is left behind. If it keeps happening with one asset, report it with the log |
 
 | You see | Do this |
 |---|---|
+| **Drop where I look** and **Drop at click** are greyed out | No scene is open. Open one, or make one with **New scene here**, on the Library tab |
 | **Drop at click** or **Drop to floor** finds nothing | The game makes its ground solid only near the camera, even where you can see it from afar. Fly closer and try again |
 | Drop at click or Drop to floor goes through a baked floor, to the ground below | Update EDGEbuilder: from 0.14.0, both land on a bake's solid objects |
 | Drop at click cancels when I try to look around | Hold the right button to look: a quick tap cancels. With **Use EDGEbuilder's own camera** off, any right-click cancels |
@@ -95,6 +98,7 @@ The message line under the pills says why a drop failed:
 | After F10, V moves but the view doesn't | Update EDGEbuilder: from 0.12.5, F10 with Edit on gives V the view back, and F10 again returns to the editor camera |
 | After F10, the green outline of my selected objects shows through walls while I play | Update EDGEbuilder: from 0.14.0, F10 takes it off, and F10 again puts it back |
 | I can't click another REDnode window while Edit is on | EDGEbuilder's layer covers it. Switch **Edit** off, use the other window, and switch Edit back on |
+| I closed EDGEbuilder with the **✕** in its title bar | Open it again from REDnode's launcher. The ✕ turned Edit off first, and your open scene stayed in the world |
 | Other REDnode windows stay on screen while Edit is on | EDGEbuilder isn't allowed solo mode. See [Builder mode and other windows](camera.html#builder-mode-and-other-windows) |
 | <a id="edgebuilder-disappears-when-i-open-a-menu"></a>EDGEbuilder disappears when I open a menu | That is on purpose. The whole window, with the gizmo, hides while the game shows a menu: pause, Settings, inventory or map. It comes back when the menu closes, with Edit and the camera as they were. A move under way when the menu opened is cancelled |
 | The editor doesn't fill my ultrawide screen | It should cover the whole game view at any width. Check that EDGEbuilder and REDnode are up to date, and tell us on Discord |
@@ -124,7 +128,7 @@ The message line under the pills says why a drop failed:
 
 | You see | Do this |
 |---|---|
-| **Import** is greyed out | Import needs a REDcode project open in VS Code. Open one, then press **Refresh** on the Bake tab. It is also off while something else is busy |
+| **Import** is greyed out | Rest the cursor on it: its tooltip says why. Import needs a REDcode project open in VS Code. Open one, then press **Refresh** in the same panel on the Library tab. It is also off while something else is busy |
 | My GLB isn't on the Library tab | The tree lists GLBs in your Library's folders, in the open project's `source\raw` and props on EDGEfab's Desk. Anywhere else, press the folder button beside the path box above the tree and find the file, or type its full path in the box and press **Pick** |
 | "It is not in the game yet", and Drop says so too | EDGEbuilder may not put the prop into the game. In REDnode's Mod Manager, EDGEbuilder, **Permissions**, allow **Archives**, then press **Drop**: it puts the prop in, with no second Import |
 | An Import takes minutes | Making textures is slow: about 10 s for each large (4096 px) texture. A model with small textures takes seconds. **Stop** ends it within one texture |
@@ -137,10 +141,18 @@ See [Importing a model](importing.html).
 
 | You see | Do this |
 |---|---|
-| The World tab's list is empty, or a click on a door picks nothing | The list shows doors within 30 m of **V**, not the camera: walk V closer, then **Scan Doors** (Look again before 0.13.2). **Doors** must be on. With Edit on, click the door itself |
+| The World tab's list is empty, or a click on a door picks nothing, or picks what is behind it | The list, and the doors a click can pick, are within 30 m of **V**, not the camera: walk V closer, then **Scan Doors** (Look again before 0.13.2). **Doors** must be on. With Edit on, click the door itself |
+| "Nothing to pick there" | What the click hit has no node EDGEbuilder can pick: a wall the game keeps only in a sector's collision, part of a bigger piece such as a road, or a machine or other device. Try a little to one side, or find the thing in [Sectors](sectors.html) |
+| A click on a wall picks a road, or graffiti picks a road patch out of sight | Update EDGEbuilder: from 0.14.1, a long bent piece is picked only where the click hits it, and a decal only where the click lands inside its box |
+| A click on graffiti picks the wall | Switch **Decals** on, on the World tab. See [Decals](doors.html#decals) |
+| A bare spot near graffiti picks the graffiti, or dirt picks first | A decal is picked by its box, which is often bigger than its picture, and the nearest one wins. Switch **Decals** off to pick the wall |
+| A row of trash cans, or another mesh placed as copies, can't be clicked and doesn't go when removed | On game 2.51, such a mesh gets no outline and isn't hidden live. Pick it in the [Sector drawer](sectors.html#the-sector-drawer) and use **Add Pin** to see it. The bake takes the whole entry |
+| A removal on the Scene tab says **not found** | A game update changed that part of the world, and EDGEbuilder can't find the object by its id or by its file and place. It hides and bakes nothing in its place. Restore it, and pick and remove the object again if it is still there |
+| Selected Node stays on "Collision data: reading..." | Update EDGEbuilder: from 0.14.1 it says Yes, No, or that the file can't be read |
 | The World tab says the registry "knows no part of the world yet" | EDGEbuilder started after your save loaded, so REDnode didn't see that part of the world load. **Load the save again**, or fast travel, and pick the door again |
 | **Remove from world** is greyed | No scene is open: a removal is kept in the open scene. Open or make one on the Library tab. Or the panel says the door's node was not found: move away and back, or load the save again |
 | A door I brought back looks right but doesn't open | It is the door's **stand-in**: after a save loads with a door removed, the real door never comes in. Fast travel away and back, or load a save. See [Stand-ins](doors.html#stand-ins) |
+| On game 2.51, a scene made on 2.5 removes the wrong thing (a piece of trash instead of a door) | Update EDGEbuilder to 0.14.1. Game 2.51 numbered the objects again, and 0.14.1 finds each removal again by its id, or its file and place. See [After a game update](doors.html#after-a-game-update) |
 | A removed door is back | Removals last while their scene is open in EDGEbuilder, or once baked. Open the scene, or bake it. Switching EDGEbuilder off brings every unbaked door back |
 | The Bake tab says REDbridge "cannot bake removals" | Update REDbridge to 0.16.0 or later: **Get REDbridge** in EDGEdeck, or **Update REDbridge** in REDnode's Mod Manager. Then **Refresh** |
 | A picked floor or wall's drawer says "Its file is not known", with no 3D picture | Update EDGEbuilder: from 0.14.0, a merged mesh (`worldCookedStaticMeshNode`) gets its file from its sector, so it shows in 3D, with its collision data, and **Drop a copy** works |

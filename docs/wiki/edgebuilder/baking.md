@@ -4,7 +4,7 @@ nav_title: Baking
 section: EDGEbuilder
 order: 8
 description: "Bake an EDGEbuilder scene into a mod: what baking is, what you need, the steps from scene to world, solid objects, people in a baked scene, draw distance (Seen from), changing and removing a bake, sharing it, bakes kept in the EDGE Library, and baking from the command line."
-reviewed: 2026-11-27
+reviewed: 2026-12-30
 ---
 
 # Baking a scene <span class="y">into the world</span>
@@ -72,6 +72,11 @@ The Bake tab lists what it found before you bake. A red check stops the bake. Th
 | This project has a bake with this name, from another scene | Warning | Baking replaces it. Rename your scene to keep both |
 | REDbridge writes no solid meshes, or does not pass Seen from on | Warning | Your REDbridge is older than 0.12.1. Update it |
 | An NPC is never baked | Note | People are left out of the bake. They still show while EDGEbuilder runs |
+| A path is not baked | Note | Paths are data for other tools, which read them from the scene file. See [Paths](paths.html) (0.14.1) |
+| So many of the game's own objects are removed | Note | The bake writes the removals for ArchiveXL. See [Doors and other things you removed](#doors-you-removed) |
+| So many removals take several copies of a mesh at once | Note | The game placed those copies as one entry, and a removal takes the whole entry (0.14.1) |
+| Removed meshes: from far off the game may still draw them | Note | The game's far views are merged meshes of many objects, which a removal can't change (0.14.1) |
+| A removal was left out, not found after a game update | Warning | See [After a game update](doors.html#after-a-game-update) |
 | So many meshes will stop V, bullets and cars | Note | Those meshes will be solid |
 | So many meshes are set not solid | Note | V will walk through those. See [The Solid switch](#the-solid-switch) |
 
@@ -90,6 +95,7 @@ REDcode's setting `redcode.pack.redmod` is off by default, and most people can s
 | **A mesh, Solid off** | Only drawn: V, bullets and cars pass through |
 | **A mesh from a mod** | Bakes too, and the Bake tab names the mod. If a player doesn't have that mod, the game doesn't crash: that object is missing, and the rest are there |
 | **A person (NPC)** | Left out. The Bake tab says which |
+| **A path** | Left out: a path is data for other tools. See [Paths](paths.html) |
 
 **People walk through solid objects.** Solid stops V, bullets and cars, but the game's people don't look at collision: they follow walking routes and crowd lanes the game made ahead of time. A passing NPC walks straight through a solid crate standing on their route. Keep baked objects off pavements, doorways and the paths people use.
 
@@ -125,6 +131,8 @@ For now the people stand friendly and idle. Walking, sitting and talking are for
 ## Doors you removed
 
 A scene that removes some of the game's own doors bakes them too: the bake writes instructions for ArchiveXL to leave those doors out of the world, with the stand-in copies the game shows of them from afar. A scene can do nothing but remove things; its bake is then one small `.archive.xl` file and no objects. The Bake tab and the list of bakes say both numbers, **0 added, 2 removed**. See [Removing the game's doors](doors.html#baking-the-removals), with a walkthrough.
+
+Meshes, decals and anything else you removed are baked the same way, without stand-ins: they have none. Before a bake, the Bake tab says when a removal takes several copies of a mesh at once, and that removed meshes may still show from far off. See [What a removal takes](doors.html#what-a-removal-takes).
 
 A door the scene keeps open, closed or locked is **not** baked: the game's files cannot hold a door's state. See [Opening, closing and locking](doors.html#opening-closing-and-locking).
 

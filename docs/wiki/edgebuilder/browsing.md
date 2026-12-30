@@ -3,7 +3,7 @@ title: Browsing and dropping
 section: EDGEbuilder
 order: 3
 description: "Find something to place in EDGEbuilder and put it in the world: the game's meshes, entities and people (NPCs), your mods' and your REDcode project's models, search, Previews in 3D, the Explorer, appearances, Drop where I look and Drop at click."
-reviewed: 2026-11-27
+reviewed: 2026-12-30
 ---
 
 # Browsing and <span class="y">dropping</span>
@@ -58,7 +58,7 @@ Each result shows a name, with tags at the right:
 | **mesh**, **entity** or **NPC** | The kind |
 | **PL** | An asset from Phantom Liberty |
 | A mod's name | The file comes from that mod |
-| **project** and a name | The file comes from the REDcode project of that name |
+| **project** and a name | The file comes from the REDcode project of that name. **· in game** after it means the project's packed mod has put it in the game (0.14.1). Such a file has one row, not one for the project and one for the packed mod; hover it to see whether it is packed yet |
 | **changes a game file** | A mod's file that replaces one of the game's own, so dropping it shows the mod's version |
 
 Hover a result for its full path, and for a mod's file, the archive it is in.
@@ -101,7 +101,9 @@ To skip the details, switch **A picture's details before Drop** off on the [Sett
 
 **The Preview drawer.** With the Preview switch on, a click on a result shows it to the left of the window: the model in 3D on top, **Properties** and **Appearances** under it, and **Drop** at the bottom. Drag in the picture to turn it, and turn the wheel over it to come nearer; it starts turning by itself again two seconds after you let go. With the Previews pictures open, the result shows beside them instead.
 
-Only one drawer is open at a time to the left of the window: Previews, the Explorer (with its Preview), the Library, Objects, Import's file picker or a sector. Opening one closes the other.
+While a model loads, a spinner turns in the middle of the picture with what is being done, such as "Reading the model from its file..." (0.14.1). When there is no picture to show, the middle of the picture says why. A person, for example: "People have no 3D preview yet."
+
+Only one drawer is open at a time to the left of the window: Previews, the Explorer (with its Preview), the Library, Objects, Import's file picker or a sector. Opening one closes the other. Each drawer's book, in its title row, opens its page of this wiki in the game (0.14.1): see [The wiki in the game](settings.html#the-wiki-in-the-game).
 
 ## The Explorer
 
@@ -146,6 +148,8 @@ Click an appearance to use it for the next drop.
 Before 0.14.0, the Selected Asset panel was called **Picked**.
 
 ## Drop it
+
+A drop goes into the open scene. With no scene open, the Drop buttons are greyed out, and their tooltip says to open a scene first, or make one on the Library tab (0.14.1). See [Scenes and the Library](scenes.html#where-a-scene-is-kept).
 
 Press **Drop where I look**.
 

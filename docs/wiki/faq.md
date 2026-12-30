@@ -132,7 +132,8 @@ Game version 2.5, the current one, on Windows. The game's main menu shows your v
 |---|---|---|
 | REDnode | Yes, the current release | Use REDnode 0.37.0, the last release for 2.31 |
 | REDagent | Yes, the current release | Use REDagent 0.3.1 with REDnode 0.37.0 |
-| EDGEbuilder, EDGEhack, EDGEquest | Yes. They are for 2.5 only | Not supported |
+| EDGEbuilder | Yes. From 0.14.1 it also runs on game 2.51, with REDnode 0.97.0 or later | Not supported |
+| EDGEhack, EDGEquest | Yes. They are for 2.5 only | Not supported |
 | EDGEchat | Yes | See [EDGEchat on 2.31](edgechat/troubleshooting.html#game-231) |
 | REDbridge | Yes | See [REDbridge on 2.31](redbridge/install.html#game-231) |
 | REDcode, EDGEanim | Yes. REDcode's tests ran on 2.5 with Phantom Liberty | |
