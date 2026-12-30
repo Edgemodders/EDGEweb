@@ -11914,7 +11914,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "T3",
-      "title": "Walkable ground: the terrain baked into the place V walks, V and cars standing on it, in place of the stepped ground the Hong Kong mod spawns. Waits on REDbridge #34 (terrain, step 11 of its NCWE review), one ground kind with EDGEworld's W4",
+      "title": "Walkable ground: the terrain baked into the place V walks, V and cars standing on it, in place of the stepped ground the Hong Kong mod spawns. Waits on REDbridge #34 (terrain, step 11 of its NCWE review), one ground kind with EDGEworld's W4; its step 1, collision, built on REDbridge's main at bd85af9 on 2026-12-28 (not released, not tried in the game), the surface meshes next",
       "status": "planned"
      }
     ]
@@ -12102,7 +12102,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "REDbridge #34 (terrain, step 11 of its NCWE review) for T3, walkable ground; filed 2026-12-26 at the owner's word, one ground kind with EDGEworld's W4",
+    "REDbridge #34 (terrain, step 11 of its NCWE review) for T3, walkable ground; filed 2026-12-26 at the owner's word, one ground kind with EDGEworld's W4; collision built on its main 2026-12-28 (bd85af9), surface meshes and its in-game test to come",
     "The owner's run of the Hong Kong mod on the frameworks' releases (MP13) before publishing the two Nexus pages (MP11)"
    ],
    "ownerActions": [
