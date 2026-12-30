@@ -11046,13 +11046,15 @@ window.EDGE_STATUS = {
     },
     {
      "who": "REDnode",
-     "what": "REDnode #77: a key a package can listen for with the overlay closed (ui.hotkey), so the player takes the phone out in V's hand with a key; until then, from EDGEmobile's window. Filed 2026-12-26",
-     "ref": "https://github.com/Edgemodders/REDnode/issues/77"
+     "what": "REDnode #77: a key a package can listen for with the overlay closed (ui.hotkey), so the player takes the phone out in V's hand with a key. Passed in the game 2026-12-27 in REDnode 0.105.0 and closed. EDGEphone uses it next, on the owner's word; until then the phone is taken out from EDGEmobile's window",
+     "ref": "https://github.com/Edgemodders/REDnode/issues/77",
+     "done": "2026-12-27"
     },
     {
      "who": "REDnode",
-     "what": "REDnode #78: clicks on a surface (world.surface({ input: true })), so the phone's screen in V's hand can be used, not only looked at. Filed 2026-12-26",
-     "ref": "https://github.com/Edgemodders/REDnode/issues/78"
+     "what": "REDnode #78: clicks on a surface (world.surface({ input: true })), so the phone's screen in V's hand can be used, not only looked at. Passed in the game 2026-12-27 in REDnode 0.105.0 and closed. EDGEphone uses it next, on the owner's word",
+     "ref": "https://github.com/Edgemodders/REDnode/issues/78",
+     "done": "2026-12-27"
     },
     {
      "who": "REDnode",
@@ -11101,7 +11103,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-30 (the width and load fix in the game through EDGEdeck; REDnode #67 closed; the phone in V's hand passed by EDGEweb's runs)",
+   "checkedBy": "EDGEmobile session, 2026-12-30 (REDnode #77 and #78 shipped in 0.105.0, EDGEphone to use them next; the width and load fix in the game; phase pages brought up to date)",
    "currentTestCount": {
     "tests": 3,
     "steps": 38,
