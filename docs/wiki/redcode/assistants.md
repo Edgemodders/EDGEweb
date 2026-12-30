@@ -123,7 +123,7 @@ For Claude Code without EDGEchat, or another assistant, when you'd rather not in
 
 3. Start a new Claude Code session, in your project's folder, and ask it to find a game file.
 
-{% include shot.html caption="Connect an Assistant" shows="The Project view's ... menu open with Connect an Assistant (MCP)... at its end, and the quick pick with Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal in File Explorer." %}
+{% include shot.html caption="Connect an Assistant" src="/assets/shots/redcode/assistants-connect-an-assistant.png" alt="REDcode's Connect an Assistant (MCP) list: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal in File Explorer, each with a line on what it does." shows="The quick pick with Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal in File Explorer." %}
 
 | After | You should see |
 |---|---|

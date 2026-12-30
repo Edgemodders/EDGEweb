@@ -56,7 +56,7 @@ You need [Claude Code](https://claude.com/claude-code) and EDGEfx in VS Code.
 
 **Check that it worked:** ask "Find a looping steam effect with sound". The assistant should answer with effects of the game. The first search reads every effect of your game, which takes about 20 seconds. After that the list is kept until the game updates.
 
-{% include shot.html caption="Connect an Assistant (MCP)..." shows="The list Connect an Assistant (MCP)... opens in VS Code: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file, and the notification &quot;EDGEfx is connected to Claude Code&quot; after the first." %}
+{% include shot.html caption="Connect an Assistant (MCP)..." src="/assets/shots/edgefx/assistants-connect-an-assistant-mcp.png" alt="EDGEfx's Connect an Assistant (MCP) list: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file, each with a line on what it does." shows="The list Connect an Assistant (MCP)... opens in VS Code: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file." %}
 
 The menu has three other choices:
 

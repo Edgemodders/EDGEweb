@@ -41,7 +41,7 @@ It works because EDGEfab comes with an **MCP server**: a small program that offe
 
 Claude works on the same [Desk](desk.html) and [Library](library.html) as the extension. A picture Claude draws shows in the Pictures tab at once, and a prop you made by hand is there for Claude.
 
-{% include shot.html caption="Claude Code making a prop with EDGEfab" src="/assets/shots/edgefab/assistants-claude.png" shows="A Claude Code session in VS Code answering 'change picture 2 of the vending machine to have a cracked screen' with EDGEfab's fab_picture, and the new picture in the Pictures tab beside it." %}
+{% include shot.html caption="Claude Code making a prop with EDGEfab" shows="A Claude Code session in VS Code answering 'change picture 2 of the vending machine to have a cracked screen' with EDGEfab's fab_picture, and the new picture in the Pictures tab beside it." %}
 
 ## Connect Claude Code
 

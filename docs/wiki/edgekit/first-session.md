@@ -93,7 +93,7 @@ Claude Code is Anthropic's AI assistant: a chat panel in EDGEkit that can read f
 3. EDGEkit opens a new Claude Code chat with `/edge:setup` already typed in its box. Press **Enter** to send it.
 4. Claude checks its connections to the EDGE tools and lists what is ready and what is missing, with the next step for each. Expect some to be missing the first time: EDGEchat's settings aren't filled in yet. [EDGEchat's Install and connect](../edgechat/install.html#step-3-fill-in-the-settings) takes it from there.
 
-{% include shot.html caption="Set up Claude Code for EDGE" shows="EDGEkit's one-time question Set up Claude Code for EDGE?, with its Set Up and No, Thanks buttons, and Claude Code's plugin dialog open on EDGEchat." %}
+{% include shot.html caption="Set up Claude Code for EDGE" src="/assets/shots/edgekit/first-session-set-up-claude-code-for-edge.png" alt="EDGEkit's notification: Set up Claude Code for EDGE? Claude Code shows you EDGEchat, the Edgemodders plugin for Claude Code, to install. Buttons Set Up and No, Thanks." shows="EDGEkit's one-time question Set up Claude Code for EDGE?, with its Set Up and No, Thanks buttons." %}
 
 This passed the developer's test on a fresh install of EDGEkit 1.140.2. The first start as a whole, REDbridge's notification and the game found included, passed again on a fresh install of 1.143.1.
 
