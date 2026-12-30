@@ -1,0 +1,77 @@
+---
+title: Camera
+nav_title: Camera
+section: EDGEdirector
+order: 13
+description: "EDGEdirector's camera track: each clip is a shot, with where the camera stands, where it looks, its lens and a glide. Making a shot from the preview's view, Through the Camera, and what the game does with the shots."
+reviewed: 2026-12-30
+---
+
+# <span class="y">Camera</span>
+
+**EDGEdirector is not released yet.** This page describes what is built on its `main`, for review before the first release; see the [Overview](./) for what has been tested.
+
+A scene can take the game's view. Each clip on the **camera track** is a **shot**: where the camera stands, where it looks, and its lens. In the game the view cuts to each shot at its start, or glides to it, and comes back to V where no shot is.
+
+**Not tested yet.** The camera track was built on 2026-12-30 (0.0.87 with the game app 0.13.0). Its rules pass their automated tests and the page was looked at in a browser; it has not run in VS Code or in the game. The route in the game (a spawned camera, a cut, a glide, the view given back) was tried with a small trial package on 2026-12-28 and worked.
+
+| On this page | |
+|---|---|
+| [Make a shot](#make-a-shot) | |
+| [Through the Camera](#through-the-camera) | |
+| [A shot's numbers](#a-shots-numbers) | |
+| [In the game](#in-the-game) | |
+| [What it does not do yet](#what-it-does-not-do-yet) | |
+
+## Make a shot
+
+1. **Add Track**, then **Camera**. A scene has one camera track: the game shows one view at a time, so a second is refused.
+2. In the preview, move the view to where the camera should be, looking the way it should look.
+3. Select the camera lane, put the playhead where the shot should start, and click **Shot from View** (it stands where Add Clip does on other tracks). A double-click on the lane does the same.
+4. Move and stretch the clip: its length is how long the shot is held.
+
+With **Through the Camera** off, each shot is drawn in the preview as a small camera shape with its frame. The shot under the playhead is yellow.
+
+## Through the Camera
+
+**Through the Camera**, beside **Frame** in the preview, shows the scene as the camera track has it: the view is the shot under the playhead, and it cuts or glides as the scene plays. Where no shot is, it shows V's own view, from the scene's [viewpoint](preview.html#the-viewpoint).
+
+With it on and a shot's clip selected, **moving the view changes that shot**, when the playhead is inside it. Moving the view at any other time goes back when you let go. Click the button again for the free view, which is where you left it.
+
+## A shot's numbers
+
+Select a shot's clip. The inspector has:
+
+| Field | What |
+|---|---|
+| **Right, Forward, Height (m)** | Where the camera stands, in metres from the scene's origin, as an actor's mark is; Height is above the scene's floor |
+| **Aims** | **By its own angles**, with **Turn** (0 looks Forward, 90 to the left) and **Pitch** (above 0 looks up); or **At** one of the scene's actors, with **At height** (1.6 m is a standing person's face). A shot that aims at an actor follows the actor's mark when you move it |
+| **Lens (°)** | The field of view, 10 to 120. A small number is a long lens: a narrow, close picture |
+| **Glide in (s)** | How long the view takes to arrive at this shot from what was on before: the shot before it, or V's view. 0 is a cut. It cannot be longer than the clip. On the lane a glide is a ramp at the clip's start |
+| **Shot from View** | Puts the shot where the preview's view is now. Its lens stays |
+
+## In the game
+
+The game app spawns two cameras with the cast and removes them with it. At each shot's start the camera that is off is put in place with its lens and switched on: at once for a cut, or over the glide's seconds, by the game's own blend between cameras. Where a shot ends with no other starting there, and at **Stop**, the view is V's own again.
+
+| Thing | What happens |
+|---|---|
+| V during a shot | V can still walk and look around; the view stays the shot's |
+| V in the picture | The game shows V's first person body, with no head. The inspector says so, under **In the game**, on a shot that has V's starting place in its frame. Frame V out, or keep the shot for V's hands or back |
+| A glide | The preview shows a straight move; the game's own blend may look different |
+| Play from the middle, a jump along the strip, Loop | The shot under the new moment goes on as a cut |
+| Pause | The shot stays on |
+| A scene with only shots | It plays: a scene needs nobody to have a camera |
+
+Shots need the game app 0.13.0 or later. If V is ever left without a view, switch the game app off in REDnode's Mod Manager: the game gives the view back by itself.
+
+**Unverified:** whether the same lens number frames a shot alike in the preview and in the game. The preview takes the number as the angle across the width of a 16:9 picture, as the game's own field of view setting reads.
+
+## What it does not do yet
+
+| Thing | State |
+|---|---|
+| A camera that moves while a shot is held, along keys or a path | Planned as its own part, after the shots are tested in the game |
+| A V with a head in a shot | Waits on V acting in a scene |
+| Holding V still during a shot | Not built |
+| A shot at a pin | Not built |
