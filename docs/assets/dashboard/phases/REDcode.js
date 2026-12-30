@@ -2,6 +2,17 @@ window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDcode"] = {
  "checkedBy": "REDcode session, 2026-12-30, from REDcode's docs/testing.md at main",
  "phases": {
+  "PT": {
+   "summary": "A Perk Tree editor in REDcode. It shows the game's own perk trees as the game draws them and changes them. It also draws new perk screens, circuits included, that a mod opens in the game.",
+   "built": "Nothing yet. The game's files and scripts are studied: all 178 links in the game's trees have a circuit ready in the screen's file, so the circuits follow when a perk is moved.",
+   "left": [
+    "PT0, three tests in the game with hand-made files.",
+    "PT1 the trees shown, PT2 the trees changed, PT3 a new screen drawn, PT4 a new screen in the game, PT5 new perks in the game's own trees if saves survive them."
+   ],
+   "waitsOn": [
+    "The owner agreeing `docs/design/perk-trees.md` (RC64)."
+   ]
+  },
   "ST": {
    "summary": "REDcode's half of Sector Tools. The sector view in REDcode and EDGEbuilder's Sector drawer in the game follow each other. Pick a thing in REDcode and **Show in Game** flies EDGEbuilder's camera to it. In the game, **Open Sector Here** opens the sector V stands in.",
    "built": "L1 was released in REDcode 0.10.18 on 2026-12-02. It has **Show in Game**, every pick sent to EDGEbuilder's Sector drawer and **REDcode: Open Sector Here**. It also has `openSector` and `place` in the `redcode` REDnode package (0.4.1), and an offer of EDGEbuilder shown once. Every step of its hand test passed (the owner, 2026-12-01 and 2026-12-02).",
