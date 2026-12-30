@@ -4418,7 +4418,8 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script",
      "ref": "RB5",
-     "note": "2026-12-30 13:42 to 13:52, EDGEweb's script, REDnode 0.106.3, game 2.51: 5 of 7 passed (light, bin moved, sign scaled, bag made a crate and barrel removed, cable, terrain ramp). Steps 4 and 7 failed on placement: the road lay under the game's ground; cars took the new lane but its 3.5 m swing ran over the kerb. Both placed again in REDbridge Scene Test 3 (built, in EDGEdeck's library off)"
+     "note": "2026-12-30 13:42 to 13:52, EDGEweb's script, REDnode 0.106.3, game 2.51: 5 of 7 passed (light, bin moved, sign scaled, bag made a crate and barrel removed, cable, terrain ramp). Steps 4 and 7 failed on placement: the road lay under the game's ground; cars took the new lane but its 3.5 m swing ran over the kerb. Both placed again in REDbridge Scene Test 3 (built, in EDGEdeck's library off)",
+     "waits": "owner"
     },
     {
      "name": "Terrain collision from a height PNG (sector.build terrain, #34 step 1)",
