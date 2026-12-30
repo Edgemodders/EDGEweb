@@ -5,7 +5,6 @@ What changed on https://edgemodders.ai and its wiki, for players and modders. Ev
 How to keep it:
 
 - With each change a reader would notice, add a line under **Unreleased**, in its group: **New**, **Changed**, **Fixed** or **Other**. One change per line, in the commit that makes the change. Leave out typo fixes and changes only the build sees.
-- Dashboard: "Hand tests not passed" says what those tests wait on: the owner, a script, other work, or nothing.
 - For a release, rename **Unreleased** to `## <version> (<date>)`, start a new empty **Unreleased** above it, then tag `v<version>` and make the GitHub release from that section.
 - Links are full URLs, since the same text may go to GitHub, Discord and Nexus.
 
@@ -136,6 +135,7 @@ How to keep it:
 
 **Changed**
 
+- Dashboard: "Hand tests not passed" says what those tests wait on: the owner, a script, other work, or nothing.
 - Wiki: on a narrow page, such as a phone or a tab in the editor, the list of all pages is folded behind an All wiki pages button, so the page you opened starts at the top: https://edgemodders.ai/wiki/
 - EDGEdir is renamed EDGEdirector, and its wiki section moved to https://edgemodders.ai/wiki/edgedirector/ (it was wiki/edgedir/). Its app in the game is called the game app on the wiki. Its pages follow 0.0.38 with the game app 0.7.3, the three pictures of the app's window are taken again, and Troubleshooting says what to move if you used the old name: https://edgemodders.ai/wiki/edgedirector/troubleshooting.html#the-old-name
 - Wiki: screenshots of EDGEbuilder's World tab on a door, the Remove Doors window, the UI Workbench's Try part and its admin permission in the Mod Manager: https://edgemodders.ai/wiki/edgebuilder/doors.html, https://edgemodders.ai/wiki/edgebuilder/remove-doors.html and https://edgemodders.ai/wiki/rednode/ui-tools.html
