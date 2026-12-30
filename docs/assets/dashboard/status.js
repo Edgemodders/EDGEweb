@@ -11417,7 +11417,8 @@ window.EDGE_STATUS = {
       "what": "Hand tests 1 and 2 on this PC: downloads, then admin",
       "refs": [
        "MD12"
-      ]
+      ],
+      "done": "2026-12-30"
      },
      {
       "what": "The EDGEmods GitHub App made, then hand test 7, Add a mod (the only way a mod joins EDGEmods since 2026-12-07)",
