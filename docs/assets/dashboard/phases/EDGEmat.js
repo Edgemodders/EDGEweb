@@ -161,7 +161,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "cost": "nothing",
      "what": "EDGEmat lists the assistants on the PC with their state, and connects one.",
      "needs": [
-      "EDGEmat main e1e5afa or newer, already built on the dev PC",
+      "EDGEmat main 8fbaf77 or newer, already built on the dev PC",
       "One of Claude Desktop, Gemini CLI, Cursor, Windsurf or OpenCode"
      ],
      "before": "Close any open F5 window. In VS Code on the EDGEmat repo, press F5 with **Run EDGEmat**, and use the window that opens. These steps read and write your real assistant settings.",
