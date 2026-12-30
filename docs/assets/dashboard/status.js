@@ -12557,6 +12557,14 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Plays in a granted test session: fx_pack, then EDGEfx's app 0.2.3's play, stop and swap through REDnode (the split of fx_play)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "other",
+     "ref": "FX34",
+     "note": "Built 2026-12-29 (cf35734) at the owner's yes (n1229-q1): EDGEfx's app 0.2.3 offers play, stop and swap as REDnode tools (hello read only); swap takes only edgefx_try.archive. Waits on EDGEdeck's next deploy (in its library as edgefx-app-for-rednode; the 0.2.2 Install App put in the game goes to EDGEdeck's backup folder), then EDGEweb's run in a granted test session. By script: unit tests (150) and npm run smoke:mcp (fx_pack). docs/testing.md, Plays in a granted test session"
+    },
+    {
      "name": "Sound from an effect: the game's own sounds and the modder's own, the probe (before Add Sound)",
      "steps": 7,
      "status": "partly run",
@@ -13039,7 +13047,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-28",
+   "checkedBy": "EDGEfx session (Claude), 2026-12-29",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
     "tests": 4,
