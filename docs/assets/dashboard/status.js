@@ -12391,7 +12391,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12527,6 +12527,15 @@ window.EDGE_STATUS = {
      "ref": "ES4"
     },
     {
+     "name": "E4: Show What to Know, and models side by side (0.1.0)",
+     "steps": 7,
+     "status": "not run",
+     "ranBy": "script",
+     "note": "EDGEspace docs/testing.md. What a bake said can be read again at any time, and a model added where another stands goes beside it. Built on 2026-12-30; both ran inside a scratch VS Code the same day",
+     "waits": "script",
+     "ref": "ES17"
+    },
+    {
      "name": "Our own lights from far away (Jack-in spike 0.10.18)",
      "steps": 2,
      "status": "passed",
@@ -12546,8 +12555,8 @@ window.EDGE_STATUS = {
      "steps": 12,
      "status": "failed",
      "ranBy": "EDGEweb's run in the game, 2026-12-30",
-     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected, 97 frames a second. Steps 6, 7, 9 and 10 not, all from one fault: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Mended the same day (commit bcc4674). The mended level, with a box 2 km away added, is built and not in the game: run 2 waits for the owner's yes",
-     "waits": "owner",
+     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected, 97 frames a second. Steps 6, 7, 9 and 10 not, all from one fault: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Mended the same day (commit bcc4674). The mended level, with a box 2 km away added, is built and not in the game: the owner said yes the same day, and it goes in when the game is closed",
+     "waits": "script",
      "ref": "ES16"
     },
     {
@@ -12561,7 +12570,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's yes to the mended test level Many Objects taking the old one's place in the game (ES16)"
+    "The game being closed: the mended level Many Objects then goes in (ES16, the owner's yes of 2026-12-30)",
+    "EDGEweb's next editor run: two small mends, 7 steps (ES17)"
    ],
    "ownerActions": [
     {
@@ -12654,7 +12664,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES16",
-     "what": "Say yes to the mended test level Many Objects taking the old one's place in the game, and Far Points coming out, through EDGEdeck, with the game closed. EDGEweb then runs what is left of B2: do things far from V stand right now?",
+     "what": "The mended level of many objects (B2): you said yes on 2026-12-30, and it goes into the game when the game is next closed. EDGEweb then runs what is left of its steps. Nothing else for you to do",
+     "since": "2026-12-30"
+    },
+    {
+     "ref": "ES17",
+     "what": "Two small mends in the editor (E4): EDGEweb runs its 7 steps, no game needed (Current Tests page, ES17). Nothing for you to do",
      "since": "2026-12-30"
     }
    ],
@@ -12673,9 +12688,11 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 1,
+    "steps": 7,
+    "refs": [
+     "ES17"
+    ],
     "counted": "2026-12-30"
    }
   },

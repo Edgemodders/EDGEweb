@@ -378,7 +378,8 @@ window.EDGE_PHASES["EDGEspace"] = {
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "The owner's yes to the mended level Many Objects taking the old one's place in the game, with the game closed"
+    "The game being closed: the mended level Many Objects then goes in",
+    "EDGEweb's next editor run (E4)"
    ],
    "links": [
     {
@@ -453,6 +454,62 @@ window.EDGE_PHASES["EDGEspace"] = {
      "report": "Pass or fail by step number, and what you saw where it differed.",
      "result": "Passed by EDGEweb's run by script in EDGEkit on 2026-12-28 (commit bc00836, beside the real REDcode) and again on 2026-12-30 (2d1d4f4, the bake that takes many objects): all 8 steps as expected.",
      "source": "EDGEspace docs/testing.md, \"E3\""
+    },
+    {
+     "name": "E4: Show What to Know, and models side by side (0.1.0)",
+     "where": "in the editor",
+     "status": "not run",
+     "ranBy": "script",
+     "ref": "ES17",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "What a bake said can be read again at any time, and a model added where another stands goes beside it.",
+     "needs": [
+      "EDGEspace from the repo, 2026-12-30 or later",
+      "The game on the PC, not running, and REDcode"
+     ],
+     "before": "A Desk and a project that are only for tests. The game need not run, and nothing is put in it.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the Desk view, click **New Level** and make `Side by Side`. In the Models view, click **Add a Model File...** and pick `box.glb` from the repo's `test/fixtures/models`.",
+       "expect": "The level opens, and `box.glb` is in the Models view."
+      },
+      {
+       "n": "2",
+       "do": "Click `box.glb` in the list three times, without moving the view.",
+       "expect": "Look: do three boxes stand beside each other, a metre apart, none inside another?"
+      },
+      {
+       "n": "3",
+       "do": "Select the first box and set **Scale** to `20` in Properties. Click `box.glb` in the list once more.",
+       "expect": "The new box stands inside the big one, at the middle of the view or beside the small ones."
+      },
+      {
+       "n": "4",
+       "do": "Save. Open the project's folder and choose **Add to Project** on `Side by Side`. In the Project view, right-click it and choose **Show What to Know**.",
+       "expect": "A message says that the level is not baked yet."
+      },
+      {
+       "n": "5",
+       "do": "Click **Bake Level** on its row.",
+       "expect": "A message says that it is baked, and closes by itself after some seconds."
+      },
+      {
+       "n": "6",
+       "do": "Right-click the level and choose **Show What to Know**.",
+       "expect": "The Output panel opens at EDGEspace with this bake: when it was, the files' count, the place in the world, `Its 4 objects have ... points`, and that the mod needs ArchiveXL."
+      },
+      {
+       "n": "7",
+       "do": "Run **Developer: Reload Window**, then choose **Show What to Know** again.",
+       "expect": "The same lines show."
+      }
+     ],
+     "after": "Remove the test level from the project and the Desk.",
+     "report": "Pass or fail by step number.",
+     "result": "Not run yet.",
+     "source": "EDGEspace docs/testing.md, \"E4: Show What to Know, and models side by side\""
     },
     {
      "name": "B1: the first visit to a baked level (EDGEspace for REDnode 0.1.0)",
