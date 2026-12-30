@@ -558,9 +558,7 @@ window.EDGE_PHASES["REDbridge"] = {
   "SK": {
    "summary": "sector.build bakes particle systems, effects, projected decals and occluders, and gives a baked light the game's hide distance (9 times its radius) and its light channels.",
    "built": "Released in 0.25.0 (2026-12-22).",
-   "left": [
-    "The light retested in the game (RB5's second run, step 1): the first run did not see it; the channel fix is in 0.25.0"
-   ],
+   "left": [],
    "refs": [
     "RB5"
    ],
@@ -568,7 +566,7 @@ window.EDGE_PHASES["REDbridge"] = {
    "tests": [
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "RB5",
@@ -586,7 +584,8 @@ window.EDGE_PHASES["REDbridge"] = {
       {
        "n": 1,
        "do": "In the hall outside V's apartment door, Claude pins the light. Look: is the hall lit red near V's door?",
-       "expect": "A red glow at eye height in the middle of the hall"
+       "expect": "A red glow at eye height in the middle of the hall",
+       "done": true
       }
      ]
     }
@@ -611,7 +610,7 @@ window.EDGE_PHASES["REDbridge"] = {
    "summary": "sector.build changes the game's own world in place through ArchiveXL: an object moved, turned or scaled, given another mesh, look or record, or removed, each checked against its game sector first.",
    "built": "Released in 0.25.0 (2026-12-22).",
    "left": [
-    "Moves, scales and new resources seen in the game (RB5's second run, steps 2 and 3)"
+    "New appearances and records tried in the game (not in a test yet)"
    ],
    "refs": [
     "RB5"
@@ -620,7 +619,7 @@ window.EDGE_PHASES["REDbridge"] = {
    "tests": [
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "RB5",
@@ -638,12 +637,14 @@ window.EDGE_PHASES["REDbridge"] = {
       {
        "n": 2,
        "do": "Look at the grey bin by the fence and the CAUTION sign above it (both pinned).",
-       "expect": "The bin floats at chest height (moved up 1.5 m) and the sign is three times its old size"
+       "expect": "The bin floats at chest height (moved up 1.5 m) and the sign is three times its old size",
+       "done": true
       },
       {
        "n": 3,
        "do": "Look south along the hall, where the barrel and the rubbish bag stood (pinned).",
-       "expect": "A cargo crate where the bag was (its resource changed), and no barrel (removed)"
+       "expect": "A cargo crate where the bag was (its resource changed), and no barrel (removed)",
+       "done": true
       }
      ]
     }
@@ -707,16 +708,16 @@ window.EDGE_PHASES["REDbridge"] = {
    "summary": "sector.build lays roads and cables: one of the game's bendable road pieces or cable tubes along a curve of world points, bent as the game bends its own, a road with collision boxes along it.",
    "built": "On main (bf64a0a), not released.",
    "left": [
-    "Seen in the game (RB5's second run, steps 4 and 5)"
+    "The road seen in the game (RB5's third run, REDbridge Scene Test 3: the road on flat paving at y -2768)"
    ],
    "refs": [
     "RB5"
    ],
-   "notes": "One of the game's own road pieces and cable pieces laid again through their points comes out with the game's frames (within 0.2 cm and 1 degree); the probe bakes a road and a cable.",
+   "notes": "One of the game's own road pieces and cable pieces laid again through their points comes out with the game's frames (within 0.2 cm and 1 degree); the probe bakes a road and a cable. The second run (2026-12-30): the cable passed; the road's node streamed and was visible with its collision at 79.75, but the game's ground there is higher (80.09), so only its edge showed.",
    "tests": [
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "RB5",
@@ -739,7 +740,8 @@ window.EDGE_PHASES["REDbridge"] = {
       {
        "n": 5,
        "do": "Look up over the plaza, along y = -2786.",
-       "expect": "A cable hung between two points 87 m high, sagging to 84.5 m in the middle"
+       "expect": "A cable hung between two points 87 m high, sagging to 84.5 m in the middle",
+       "done": true
       }
      ]
     }
@@ -750,17 +752,17 @@ window.EDGE_PHASES["REDbridge"] = {
    "summary": "Traffic lanes: reading the game's lanes, and writing its traffic files with new lanes linked into the game's own, for EDGEmap and EDGEbuilder.",
    "built": "On main (76312c7), not released.",
    "left": [
-    "Seen in the game (RB5's second run, step 7)",
-    "EDGEdeck's merge of every mod's lanes at deploy (its request waits for this test)"
+    "A car seen taking and leaving the new lane (RB5's third run: a 1.5 m swing inside the lane)",
+    "EDGEdeck's merge of every mod's lanes at deploy"
    ],
    "refs": [
     "RB5"
    ],
-   "notes": "With no new lanes the four traffic files come out byte for byte the game's. Whether the game's traffic finds lanes far from its own is unverified.",
+   "notes": "With no new lanes the four traffic files come out byte for byte the game's. Whether the game's traffic finds lanes far from its own is unverified. The second run (2026-12-30): cars took the new lane (a pickup and a van on its line), but its 3.5 m swing ran over the kerb and a railing, where the pickup stopped.",
    "tests": [
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
-     "status": "not run",
+     "status": "failed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "RB5",
@@ -792,7 +794,6 @@ window.EDGE_PHASES["REDbridge"] = {
     34
    ],
    "left": [
-    "Step 1 seen in the game (RB5's second run, step 6)",
     "Step 2: the surface meshes",
     "Step 3: the far stand-in",
     "Later: the ground under roads, and plants"
@@ -804,7 +805,7 @@ window.EDGE_PHASES["REDbridge"] = {
    "tests": [
     {
      "name": "RB5 second run: REDbridge Scene Test 2 in the game",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "RB5",
@@ -822,7 +823,8 @@ window.EDGE_PHASES["REDbridge"] = {
       {
        "n": 6,
        "do": "Walk V north from (-1923, -2752) into the pinned ramp (x -1935 to -1911, y -2750 to -2726).",
-       "expect": "V walks up into the air, rising about 6 m over 24 m: the terrain collision holds V though nothing is drawn"
+       "expect": "V walks up into the air, rising about 6 m over 24 m: the terrain collision holds V though nothing is drawn",
+       "done": true
       }
      ]
     }

@@ -4335,8 +4335,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SK",
-      "title": "sector.build: particle, effect, decal and occluder objects, and a light's hide distance (9 times its radius), with the defaults game 2.51's own sectors hold. Built on main 2026-12-14 (b508286), checked by the probe, released in 0.25.0 (2026-12-22) (whether 2.51 draws a plain decal node is unverified: the game keeps its own decals only cooked). For EDGEbuilder's B5-1 to B5-3 and EDGEfx",
-      "status": "built, tests pending"
+      "title": "sector.build: particle, effect, decal and occluder objects, and a light's hide distance (9 times its radius), with the defaults game 2.51's own sectors hold. Built on main 2026-12-14 (b508286), checked by the probe, released in 0.25.0 (2026-12-22) (whether 2.51 draws a plain decal node is unverified: the game keeps its own decals only cooked). For EDGEbuilder's B5-1 to B5-3 and EDGEfx The light seen in the game on 2026-12-30 (RB5's second run); an occluder draws nothing, so it is not seen.",
+      "status": "done"
      },
      {
       "id": "SC",
@@ -4345,8 +4345,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SE",
-      "title": "sector.build: the game's own world edited in place through ArchiveXL (changes: a node moved, turned, scaled, given another resource, appearance or spawner record, single instanced copies and collision actors moved, a moved entity's proxy meshes with it; removals of single copies or actors), each checked against its 2.51 sector; sector.nodes lists collision actors. Built on main 2026-12-14 (1603254), checked by the probe, released in 0.25.0 (2026-12-22). For EDGEbuilder's edits of the game's world.",
-      "status": "built, tests pending"
+      "title": "sector.build: the game's own world edited in place through ArchiveXL (changes: a node moved, turned, scaled, given another resource, appearance or spawner record, single instanced copies and collision actors moved, a moved entity's proxy meshes with it; removals of single copies or actors), each checked against its 2.51 sector; sector.nodes lists collision actors. Built on main 2026-12-14 (1603254), checked by the probe, released in 0.25.0 (2026-12-22). For EDGEbuilder's edits of the game's world. Seen in the game on 2026-12-30 (RB5's second run): a copy moved, a mesh scaled, a mesh given another mesh, an entry removed; new appearances and records not yet tried.",
+      "status": "done"
      },
      {
       "id": "SP",
@@ -4360,12 +4360,12 @@ window.EDGE_STATUS = {
      },
      {
       "id": "RC",
-      "title": "sector.build: road and cable objects (step 7 of the NCWE review, for EDGEmap): one of the game's bendable meshes laid along a curve through world points, in whole lengths of the mesh with one frame per bone, written as game 2.51's own cooked road and cable nodes (one node per kind holding every piece); a road gets collision boxes along its curve. Built on main 2026-12-22 (bf64a0a): one of the game's own road and cable pieces laid again comes out with the game's frames, and the probe bakes and reads back a road and a cable; not yet tried in the game (its test to come with RB5's second run)",
+      "title": "sector.build: road and cable objects (step 7 of the NCWE review, for EDGEmap): one of the game's bendable meshes laid along a curve through world points, in whole lengths of the mesh with one frame per bone, written as game 2.51's own cooked road and cable nodes (one node per kind holding every piece); a road gets collision boxes along its curve. Built on main 2026-12-22 (bf64a0a): one of the game's own road and cable pieces laid again comes out with the game's frames, and the probe bakes and reads back a road and a cable; not yet tried in the game (its test to come with RB5's second run) In the game on 2026-12-30: the cable showed as laid; the road was laid under the game's ground, placed again in Scene Test 3.",
       "status": "built, tests pending"
      },
      {
       "id": "TL",
-      "title": "Traffic lanes (step 8 of the NCWE review, for EDGEmap and EDGEbuilder): traffic.lanes reads the game's lanes, traffic.build writes its four traffic files into a project with new lanes linked to game lanes by identity and linked back. Built on main 2026-12-26 (76312c7) at the owner's yes; with no new lanes the files come out byte for byte the game's; not yet tried in the game. Mods share traffic through a merge at deploy in EDGEdeck (its request waits for lanes seen working in the game)",
+      "title": "Traffic lanes (step 8 of the NCWE review, for EDGEmap and EDGEbuilder): traffic.lanes reads the game's lanes, traffic.build writes its four traffic files into a project with new lanes linked to game lanes by identity and linked back. Built on main 2026-12-26 (76312c7) at the owner's yes; with no new lanes the files come out byte for byte the game's; not yet tried in the game. Mods share traffic through a merge at deploy in EDGEdeck (its request waits for lanes seen working in the game) In the game on 2026-12-30: cars took the new lane; its 3.5 m swing ran over a kerb, so a 1.5 m swing is retested in Scene Test 3.",
       "status": "built, tests pending"
      },
      {
@@ -4380,7 +4380,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "TS",
-      "title": "Terrain (step 11, REDbridge #34, for EDGEmap's T3 and EDGEworld's W4; the owner put it next on 2026-12-28). Step 1, collision, built on main 2026-12-28 (bd85af9): a terrain object (a greyscale height PNG with origin, spacing and range) becomes the game's own terrain collision cells; a game cell baked again comes back within 1 mm; not yet tried in the game. Next: the surface meshes, then the far stand-in, later roads and plants",
+      "title": "Terrain (step 11, REDbridge #34, for EDGEmap's T3 and EDGEworld's W4; the owner put it next on 2026-12-28). Step 1, collision, built on main 2026-12-28 (bd85af9): a terrain object (a greyscale height PNG with origin, spacing and range) becomes the game's own terrain collision cells; a game cell baked again comes back within 1 mm; not yet tried in the game. Next: the surface meshes, then the far stand-in, later roads and plants Step 1 seen in the game on 2026-12-30: V walked up a ramp of it.",
       "status": "in progress"
      },
      {
@@ -4393,13 +4393,13 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.26.0",
     "needs": [
-     "RB5's second run, with roads, cables, a traffic lane and a terrain",
+     "RB5's third run: the road and the traffic lane (two steps)",
      "The owner's go for a release run"
     ],
     "state": "gated",
     "gates": [
      {
-      "what": "Roads, cables, traffic lanes and terrain collision (bf64a0a, 76312c7, bd85af9) tried in the game, in RB5's second run",
+      "what": "The road and the traffic lane seen in the game (RB5's third run, REDbridge Scene Test 3); cables, terrain collision and the edits passed on 2026-12-30",
       "refs": [
        "RB5"
       ]
@@ -4409,9 +4409,17 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-28 (sound banks and #32's fix need no game; roads, cables, traffic lanes and terrain collision need RB5's second run)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5's second run: 5 of 7 passed; the road and the lane placed again)"
    },
    "handTests": [
+    {
+     "name": "RB5 second run: REDbridge Scene Test 2 in the game",
+     "steps": 7,
+     "status": "partly run",
+     "ranBy": "script",
+     "ref": "RB5",
+     "note": "2026-12-30 13:42 to 13:52, EDGEweb's script, REDnode 0.106.3, game 2.51: 5 of 7 passed (light, bin moved, sign scaled, bag made a crate and barrel removed, cable, terrain ramp). Steps 4 and 7 failed on placement: the road lay under the game's ground; cars took the new lane but its 3.5 m swing ran over the kerb. Both placed again in REDbridge Scene Test 3 (built, in EDGEdeck's library off)"
+    },
     {
      "name": "Terrain collision from a height PNG (sector.build terrain, #34 step 1)",
      "steps": null,
@@ -4683,7 +4691,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "RB5",
-     "what": "Run RB5's second test (REDbridge Scene Test 2, in the game since 2026-12-30 12:11): start the game near H10, allow the REDnode test session, and answer seven looks on the Current Tests page (#RB5): the hall's light and edits, Dogtown's plaza (road, cable, terrain ramp) and the street below H10 (a traffic lane). REDbridge's or EDGEweb's session drives V; about 30 to 40 minutes. The mod comes out at a deploy afterwards",
+     "what": "Say yes to REDbridge Scene Test 3 going into the game in place of Scene Test 2 (in EDGEdeck's library, off), then allow a REDnode test session for its two steps: the road on Dogtown's plaza and a car taking the 1.5 m detour below H10. EDGEweb's script runs them; about 10 minutes. The second run passed 5 of 7 on 2026-12-30",
      "since": "2026-12-14"
     },
     {
@@ -4745,13 +4753,11 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (RB5's second test mod in the game; Current Tests page and docs/testing.md match it, with Pass/Fail/Notes)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (RB5's second run recorded: 5 of 7; Scene Test 3 built for the road and the lane)",
    "currentTestCount": {
-    "tests": 1,
-    "steps": 7,
-    "refs": [
-     "RB5"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2026-12-30"
    }
   },
