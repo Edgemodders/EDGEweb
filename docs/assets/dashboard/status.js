@@ -4633,7 +4633,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "RB5",
-     "what": "Start REDbridge's session and ask it to build the test mod's second version (the light, the game's own things moved, scaled and restyled, a road, a cable, a traffic lane and a patch of terrain); then close the game once for its deploy, and EDGEweb runs it at a granted test session. The hall outside V's apartment is looked over: EDGEweb took its pictures and a map on 2026-12-29 (Projects\\REDbridgeSceneTest\\hall-2026-12-29)",
+     "what": "Run RB5's second test (REDbridge Scene Test 2, built 2026-12-29, in EDGEdeck's library switched off; a game slot asked of EDGEweb): deploy it with the game closed, start the game near H10 and answer a REDnode test session; REDbridge's session drives V through the hall (the light, a bin moved, a sign scaled, a bag made a crate, a barrel removed), Dogtown's plaza (a road, a cable, an invisible terrain ramp) and the street below H10 (a traffic lane); about 30 to 40 minutes",
      "since": "2026-12-14"
     },
     {
@@ -4695,7 +4695,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-28 (#34 step 1 built, bd85af9; #35 accepted and queued; the folder rule written into CLAUDE.md at the owner's word)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-29 (RB5's second test mod built and in EDGEdeck's library, off; slot asked of EDGEweb)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
