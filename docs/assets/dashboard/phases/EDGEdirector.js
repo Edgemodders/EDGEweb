@@ -778,13 +778,16 @@ window.EDGE_PHASES["EDGEdirector"] = {
    ]
   },
   "D6": {
-   "summary": "The other tracks of a scene: weather, sound and camera. A weather clip changes the game's weather for its length; a sound clip plays a file of your own or one of the game's sounds; camera shots are not built yet.",
-   "built": "D6a Weather built on 2026-11-18 and D6b Audio on 2026-11-26; in 0.0.38 with the game app 0.7.3 today, on main; both passed in the game by EDGEweb's runs of 2026-12-28 and 29 (Tests H and I; the sound measured, not heard). D6c Camera is not built: its short trial in the game, Test J, was answered on 2026-12-28 (run by script by EDGEweb's session in the owner's game), and its plan in detail was written on 2026-12-30 (https://edgemodders.github.io/EDGEdirector/d6c-camera.html).",
+   "summary": "The other tracks of a scene: weather, sound and camera. A weather clip changes the game's weather for its length; a sound clip plays a file of your own or one of the game's sounds; a camera clip is a shot the game's view cuts or glides to.",
+   "built": "D6a Weather built on 2026-11-18 and D6b Audio on 2026-11-26; in 0.0.38 with the game app 0.7.3 today, on main; both passed in the game by EDGEweb's runs of 2026-12-28 and 29 (Tests H and I; the sound measured, not heard). D6c Camera: its plan in detail (https://edgemodders.github.io/EDGEdirector/d6c-camera.html) was agreed by the owner on 2026-12-30, and shots, cuts and glides were built the same day as 0.0.87 with the game app 0.13.0: a camera track, Shot from View, Through the Camera, and in the game two cameras that take turns. Unit tested and seen in a headless browser; not run in VS Code or in the game.",
    "left": [
-    "D6c Camera: the owner's answers to the plan's five questions, CA1 to CA5 (DR29), then the build: shots, cuts and glides on one camera track; V in a shot has no head; moving shots come after, with their own plan"
+    "D6c Camera's round by script in VS Code with the stand-in (20 steps, one a Look for the owner)",
+    "Test M, camera shots in the game (12 steps), once the game app 0.13.0 is in the game",
+    "Moving shots (a camera along keys or a path): their own plan, after Test M, with a REDnode call to ask for"
    ],
    "waitsOn": [
-    "The owner: the camera plan's review (DR29)"
+    "A script: the round in VS Code",
+    "The owner: the word for the game app 0.13.0 test build in the EDGEdeck library, then Test M (DR30)"
    ],
    "links": [
     {
@@ -798,9 +801,13 @@ window.EDGE_PHASES["EDGEdirector"] = {
     {
      "label": "The plan",
      "url": "https://edgemodders.github.io/EDGEdirector/d6-audio-camera-weather.html"
+    },
+    {
+     "label": "The camera's plan",
+     "url": "https://edgemodders.github.io/EDGEdirector/d6c-camera.html"
     }
    ],
-   "updated": "2026-12-07",
+   "updated": "2026-12-30",
    "tests": [
     {
      "name": "Test J: The camera spike",
