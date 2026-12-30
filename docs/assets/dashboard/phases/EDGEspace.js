@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEspace"] = {
- "checkedBy": "EDGEspace session (Claude), 2026-12-29",
+ "checkedBy": "EDGEspace session (Claude), 2026-12-30",
  "phases": {
   "E1": {
    "summary": "The level editor: a VS Code extension where you build a cyberspace level. You start with an empty plane, add 3D models, and they show as glowing clouds of points, with a sky and a sun you set yourself.",
@@ -371,11 +371,11 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29. Nothing is released.",
    "left": [
     "The test in the game of a level with many objects, built on 2026-12-29",
     "Solid objects, objects V can walk on, and the Blackwall at the edges",
-    "A way in through a chair or an ice bath, markers that set quest facts, maps, and more than one kind of object"
+    "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
     "EDGEweb's next test session in the game: the level Many Objects, in the game since 2026-12-30"
@@ -390,7 +390,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "url": "https://edgemodders.github.io/EDGEspace/design.html"
     }
    ],
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "tests": [
     {
      "name": "E3: Bake Level (0.1.0)",
@@ -539,6 +539,87 @@ window.EDGE_PHASES["EDGEspace"] = {
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 2, what the window says when the level does not load.",
      "result": "Run by EDGEweb on 2026-12-29 (REDnode 0.106.3, game 2.51): all 13 steps passed, in two runs. In the first the ring was 10 m across and not 30, a solid white, and 18 m up; it was mended the same day, and steps 6 to 8 passed with the mended level.",
      "source": "EDGEspace docs/testing.md, \"B1: the first visit to a level, in the game\""
+    },
+    {
+     "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
+     "where": "in the game",
+     "status": "not run",
+     "ranBy": "script",
+     "ref": "ES14",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "V goes into a level with 28 objects, and the look says whether each stands where the level has it, is as bright as it should be, and runs smoothly.",
+     "needs": [
+      "The app and the level Many Objects, both in the dev PC's game since 2026-12-30",
+      "REDnode 0.92.0 or later, Codeware and ArchiveXL"
+     ],
+     "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10 and switch on **EDGEspace** in the launcher.",
+       "expect": "Its window lists `First Visit` and `Many Objects`."
+      },
+      {
+       "n": "2",
+       "do": "Click **Enter** beside `Many Objects`.",
+       "expect": "V stands in the level within about 15 seconds."
+      },
+      {
+       "n": "3",
+       "do": "Look down, about 12 m ahead.",
+       "expect": "Look: do two boxes 2 m wide stand there, left and right, with a pyramid 1 m wide between them a little farther on?"
+      },
+      {
+       "n": "4",
+       "do": "Look at the two boxes.",
+       "expect": "Look: is the box on the right turned by 45 degrees, a corner towards V, and the one on the left square to V?"
+      },
+      {
+       "n": "5",
+       "do": "Look at these three, then at the larger things behind them.",
+       "expect": "Look: are the three as bright as the larger things, neither a white glare nor too faint? Say if they are brighter or fainter."
+      },
+      {
+       "n": "6",
+       "do": "Look ahead.",
+       "expect": "Look: does an avenue of boxes 10 m wide run away from V, 11 on each side, those on the left turned a little and those on the right square?"
+      },
+      {
+       "n": "7",
+       "do": "Look along the avenue.",
+       "expect": "Look: does a ring 20 m across stand over its start, and a very large pyramid at its far end?"
+      },
+      {
+       "n": "8",
+       "do": "Look up to the right.",
+       "expect": "Look: does a pyramid 20 m wide hang in the air, about 40 m up?"
+      },
+      {
+       "n": "9",
+       "do": "Look around.",
+       "expect": "Look: is the brightness right on all of them, near and far?"
+      },
+      {
+       "n": "10",
+       "do": "Press F10 and walk through the ring and 200 m down the avenue.",
+       "expect": "Look: does everything stay where it is and stay whole, with nothing gone, flickering or in two places?"
+      },
+      {
+       "n": "11",
+       "do": "Turn round slowly once.",
+       "expect": "Look: does the game run as smoothly here as in First Visit? Write the frame rate if you can see it."
+      },
+      {
+       "n": "12",
+       "do": "Press F10 and click **Leave**.",
+       "expect": "V stands on the street of the start."
+      }
+     ],
+     "after": "V is on the street again. Nothing else to put back.",
+     "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 5, whether the small ones are brighter or fainter than the large ones.",
+     "result": "Not run yet.",
+     "source": "EDGEspace docs/testing.md, \"B2: a level of many objects, in the game\""
     }
    ]
   }
