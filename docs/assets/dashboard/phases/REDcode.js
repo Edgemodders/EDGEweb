@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDcode"] = {
- "checkedBy": "REDcode session, 2026-12-04, from REDcode's docs/testing.md at main",
+ "checkedBy": "REDcode session, 2026-12-30, from REDcode's docs/testing.md at main",
  "phases": {
   "ST": {
    "summary": "REDcode's half of Sector Tools. The sector view in REDcode and EDGEbuilder's Sector drawer in the game follow each other. Pick a thing in REDcode and **Show in Game** flies EDGEbuilder's camera to it. In the game, **Open Sector Here** opens the sector V stands in.",
@@ -50,26 +50,18 @@ window.EDGE_PHASES["REDcode"] = {
   },
   "GT": {
    "summary": "An assistant can run a test in the game by itself. It starts Cyberpunk 2077, checks that it is ready and closes it again, and your own window mode and size are put back. These are the tools `game_start`, `game_status` and `game_stop` in redcode-mcp.",
-   "built": "The three tools were released in redcode-mcp 0.8.0 on 2026-12-02. Their test T1 to T5 and the retests passed (the owner, 2026-11-29). Since 2026-12-03 main also has #44, not yet released: `game_start` and `game_stop` make Claude Code ask you before every call, in every permission mode, auto included.",
-   "left": [
-    "Your test of #44, Q1 to Q4, below.",
-    "Release #44 with the next REDcode release (redcode-mcp goes out with it), then close #44.",
-    "REDnode's part, for tests that play: loading a save, a consent for a test session, and input to the game (REDnode #57)."
-   ],
-   "waitsOn": [
-    "You, for the #44 test.",
-    "REDnode #57, for loading a save and input. It is open and not built."
-   ],
-   "requests": [44],
+   "built": "The three tools were released in redcode-mcp 0.8.0 on 2026-12-02. Their test T1 to T5 and the retests passed (the owner, 2026-11-29). `game_start` and `game_stop` make Claude Code ask you before every call, in every permission mode, auto included (#44, passed by the owner on 2026-12-17 and closed). REDnode's part is done too: loading a save, test sessions you allow, and input to the game (REDnode #57, closed 2026-12-21).",
+   "left": [],
+   "waitsOn": [],
    "links": [
     { "label": "Design: game tests by an assistant", "url": "https://edgemodders.github.io/REDcode/design/game-testing.html" },
     { "label": "The test record", "url": "https://edgemodders.github.io/REDcode/testing.html#the-game-tools-for-assistants-redcode-mcp-game_" }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-30",
    "tests": [
     {
      "name": "The game tools ask first (#44)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in Claude Code, with the game",
      "time": "about 10 minutes",
@@ -89,7 +81,7 @@ window.EDGE_PHASES["REDcode"] = {
      ],
      "after": "Nothing to put back: `game_stop` restores the game's window settings. Leave the session's mode as you like it.",
      "report": "Each step's number with pass or fail. If Q1 started the game without a question, say which permission mode the footer showed.",
-     "result": "Not run. Checked only by an MCP client against the built server on 2026-12-03: 65 tools, and the two that start and stop the game carry the flag.",
+     "result": "Passed on 2026-12-17 (the owner, Claude Code 2.1.347, redcode-mcp 0.8.0 from the checkout, game 2.51): every step as expected.",
      "source": "REDcode docs/testing.md, \"The game tools for assistants\", \"The game tools ask first (#44)\""
     },
     {
@@ -134,20 +126,15 @@ window.EDGE_PHASES["REDcode"] = {
   },
   "GV": {
    "summary": "The game runs inside a VS Code tab, beside the code. **REDcode: Run Game in Tab** starts it windowed at the tab's size and keeps its window over the tab. The tab has a **Size** list and a release key, Ctrl+Alt+Backspace, that gives the mouse back to VS Code.",
-   "built": "Built on main, but only in a checkout: the command is hidden in a release because it runs a helper script from the repo (`tools/probes/game-view/helper.ps1`). G2 passed (the owner, 2026-11-23, steps 1 to 8; its retests R1 and R2 passed on 2026-11-29). The Size list, which goes through the `redcode` REDnode package 0.3.0, passed S1 to S5 and the retest R6 on 2026-11-29.",
-   "left": [
-    "Replace the helper script with REDbridge's `window.*`. It was released in REDbridge 0.20.0 with the status line inset and the release key during a hang, and `window.reclip` for size changes came in 0.22.0. REDcode must start REDbridge with `--windows` to use it.",
-    "Then show the command in a release, with a CHANGELOG line and a hand test of the swap."
-   ],
-   "waitsOn": [
-    "Nothing outside REDcode: the swap is REDcode's own work. The animation work for the phone scene (TL10, then TL9 and TL8) comes first."
-   ],
+   "built": "Released in REDcode 0.10.20 on 2026-12-20, over REDbridge's `window.*` in place of the helper script, with `REDcodeApi.gameTab` for other tools such as EDGEfx (#58). Its test on the real game passed the same day (the owner, GT-1 to GT-10 and the retests: RC50, RC51). Before that, on the script, G2 passed (the owner, 2026-11-23, steps 1 to 8; its retests R1 and R2 passed on 2026-11-29). The Size list, which goes through the `redcode` REDnode package 0.3.0, passed S1 to S5 and the retest R6 on 2026-11-29.",
+   "left": [],
+   "waitsOn": [],
    "notes": "Closing the tab leaves the game running: the owner chose to keep it so on 2026-11-29. Never test the helper on another program's windows: a Notepad stand-in was left hung on 2026-11-22.",
    "links": [
     { "label": "Design: the game in an editor tab", "url": "https://edgemodders.github.io/REDcode/design/game-view.html" },
-    { "label": "The test record", "url": "https://edgemodders.github.io/REDcode/testing.html#run-game-in-tab-g2-redcodes-side" }
+    { "label": "The test record", "url": "https://edgemodders.github.io/REDcode/testing.html#run-game-in-tab-over-redbridge" }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-30",
    "tests": [
     {
      "name": "Run Game in Tab (G2)",
@@ -158,7 +145,7 @@ window.EDGE_PHASES["REDcode"] = {
      "cost": "nothing",
      "what": "The game starts windowed at the tab's size and stays docked in the tab: it follows the tab, hides with it, and gives the mouse back on the release key.",
      "needs": [
-      "The REDcode checkout, F5 with **Run REDcode**: the command is hidden in a released REDcode",
+      "REDcode 0.10.20 or later (this run was on the checkout, F5 with **Run REDcode**)",
       "The game closed"
      ],
      "steps": [
