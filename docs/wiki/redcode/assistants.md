@@ -51,7 +51,7 @@ Once it's connected, for example:
 
 > Write me a sector script that selects every light.
 
-{% include shot.html caption="An assistant using redcode-mcp" shows="Claude Code in a terminal answering a request about a game file, with its calls to redcode-mcp tools such as archive_search and cr2w_read visible." %}
+{% include shot.html caption="An assistant using redcode-mcp" src="/assets/shots/redcode/assistants-an-assistant-using-redcode-mcp.png" alt="Claude Code in a terminal, asked which mesh the Arasaka samurai jacket uses and which materials it names. It called redcode twice and answers with the mesh&#39;s game path and its 20 materials, grouped by look." shows="Claude Code in a terminal answering a request about a game file, with its calls to redcode-mcp tools such as archive_search and cr2w_read visible." %}
 
 ### An example, start to finish
 

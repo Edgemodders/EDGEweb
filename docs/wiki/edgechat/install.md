@@ -163,7 +163,7 @@ Type `/edge:setup` and press Enter. Claude checks each connection, changes nothi
 | edgehack | Connected: it reads the game's quickhacks |
 | edgequest | Connected: the quest index, or that it isn't built yet |
 
-{% include shot.html caption="/edge:setup, all connected" shows="Claude Code showing the table /edge:setup ends with: rednode, redcode, edgedeck, edgemat, edgefab, edgehack and edgequest, each connected, with no next steps." %}
+{% include shot.html caption="/edge:setup, all connected" src="/assets/shots/edgechat/install-edge-setup-all-connected.png" alt="The table /edge:setup ends with: rednode, redcode, edgedeck, edgemat, edgefab, edgehack and edgequest, each connected with a few words on what it found, and None under Next step for all of them." shows="Claude Code showing the table /edge:setup ends with: rednode, redcode, edgedeck, edgemat, edgefab, edgehack and edgequest, each connected, with no next steps." %}
 
 Anything not connected comes with one next step. The usual ones:
 

@@ -95,9 +95,9 @@ The six that run on your PC are downloaded the first time they start, so that st
 
 New versions come from EDGEchat's marketplace, the source on GitHub that Claude Code installed it from. Claude Code leaves auto-update off for marketplaces like this one, so you stay on the version you installed until you update.
 
-**Turn on auto-update** (recommended). On the **Marketplaces** tab of `/plugins` (VS Code, EDGEkit) or `/plugin` (terminal), select `edgemodders`, then **Enable auto-update**. Claude Code then updates the plugin when a session starts, and the next session uses it.
+**Turn on auto-update** (recommended). On the **Marketplaces** tab of `/plugins` (VS Code, EDGEkit) or `/plugin` (terminal), select `edgemodders`, then **Enable auto-update** (the terminal calls it **Turn on auto-update**). Claude Code then updates the plugin when a session starts, and the next session uses it.
 
-{% include shot.html caption="Turning on auto-update" shows="The Marketplaces tab of Claude Code's /plugins dialog with the edgemodders marketplace selected and its Enable auto-update choice." %}
+{% include shot.html caption="Turning on auto-update" src="/assets/shots/edgechat/settings-turning-on-auto-update.png" alt="The Marketplaces tab of the plugin screen in Claude Code&#39;s terminal, with edgemodders open: Browse plugins, Update marketplace, Turn on auto-update, which is selected, and Remove marketplace." shows="The Marketplaces tab of Claude Code's /plugins dialog with the edgemodders marketplace selected and its Enable auto-update choice." %}
 
 **Or update by hand.** Use the pair that matches where you are:
 

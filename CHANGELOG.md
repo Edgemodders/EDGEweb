@@ -12,6 +12,7 @@ How to keep it:
 
 **New**
 
+- Wiki: pictures of Claude Code using the EDGE tools: it asks before a deploy and before copying an effect, reads a jacket's layers and a mesh's materials, and ends /edge:setup with everything connected: https://edgemodders.ai/wiki/edgechat/safety.html
 - Wiki: EDGEfx's pages show more of the running game: a fire on the wall where V looks, a picture of your own in the fire, puffs drawn with one of the game's sheets, and the window where REDnode asks you the first time: https://edgemodders.ai/wiki/edgefx/pictures.html
 - Wiki: EDGEmap's page on the game shows a map in it: MAPS in the game's hub, and Hong Kong on the map screen with a district lit: https://edgemodders.ai/wiki/edgemap/add-to-project.html
 - Wiki: nine more pictures of EDGEfx's effects in the running game: the Blackwall in blue, a purple and an orange burst drawn from words, a small fire, one part of a fire alone, a fire in green and rising green smoke: https://edgemodders.ai/wiki/edgefx/examples.html

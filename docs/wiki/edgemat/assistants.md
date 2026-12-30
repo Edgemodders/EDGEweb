@@ -43,7 +43,7 @@ The assistant answers from the same data you see in EDGEmat, and names the files
 
 Step by step: [Tutorial: snakeskin by asking Claude](tutorial-snakeskin.html), and EDGEchat's [Recolor a jacket](../edgechat/recolor.html).
 
-{% include shot.html caption="Claude Code asking EDGEmat" shows="A Claude Code session in a terminal answering 'describe the Arasaka samurai jacket's layers' with EDGEmat's mat_describe: the layers in plain words and their shares." %}
+{% include shot.html caption="Claude Code asking EDGEmat" src="/assets/shots/edgemat/assistants-claude-code-asking-edgemat.png" alt="Claude Code in a terminal, asked to describe the Arasaka samurai jacket&#39;s layers with EDGEmat. It called EDGEmat three times and lists the layers in plain words with their shares, from a dark grey oxford cloth base at 42% to faint dirt at 5%." shows="A Claude Code session in a terminal answering 'describe the Arasaka samurai jacket's layers' with EDGEmat's mat_describe: the layers in plain words and their shares." %}
 
 ## The easy way: EDGEchat
 

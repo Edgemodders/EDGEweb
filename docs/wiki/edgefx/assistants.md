@@ -186,7 +186,7 @@ The other five only read, or stop what plays: `fx_find`, `fx_describe`, `fx_chec
 
 Other MCP clients may not ask by themselves.
 
-{% include shot.html caption="Claude Code asks first" shows="Claude Code in a terminal asking for permission to run fx_clone, with the game path of a steam effect and the name Test Steam shown, and the choice to allow it or not." %}
+{% include shot.html caption="Claude Code asks first" src="/assets/shots/edgefx/assistants-claude-code-asks-first.png" alt="Claude Code in a terminal, asked to copy a steam effect and call it Roof Steam. It stops at EDGEfx&#39;s Fx Clone tool, shows the path of the game&#39;s e_steam_stream_01 effect and the new name, says what the tool does, and asks: Do you want to proceed? Yes or No." shows="Claude Code in a terminal asking for permission to run fx_clone, with the game path of a steam effect and the name Test Steam shown, and the choice to allow it or not." %}
 
 Some mistakes are caught before anything is written or drawn: a name already on the Desk, a description to draw for a copy of one of the game's effects, or an emitter the effect does not have. The assistant then gets a plain message saying what was wrong.
 

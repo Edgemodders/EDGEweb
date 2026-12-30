@@ -36,7 +36,7 @@ You can always say no.
 
 Before an action that needs your OK, Claude Code stops and shows a **permission prompt**: a box that names the tool and says what it is about to do. **Allow** runs it once. **Deny** stops it, and Claude carries on without it or asks you what to do instead. Depending on where you run Claude Code, the two choices can be worded Yes and No.
 
-{% include shot.html caption="A permission prompt" shows="Claude Code asking before an EDGEdeck deploy, with the tool's name, what it will do, and the Allow and Deny choices." %}
+{% include shot.html caption="A permission prompt" src="/assets/shots/edgechat/safety-a-permission-prompt.png" alt="Claude Code in a terminal, asked what a deploy would change and to deploy. It says which files would be replaced and added, then stops at EDGEdeck&#39;s Deploy tool with a line on what the tool does, and asks: Do you want to proceed? Yes or No." shows="Claude Code asking before an EDGEdeck deploy, with the tool's name, what it will do, and the Allow and Deny choices." %}
 
 Claude Code has several **permission modes**, from asking about everything to working on its own (auto mode). Normally a mode decides how often you are asked, and a prompt can offer "don't ask again".
 
