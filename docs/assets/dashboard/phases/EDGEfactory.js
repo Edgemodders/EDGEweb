@@ -374,20 +374,24 @@ window.EDGE_PHASES["EDGEfactory"] = {
   },
   "F4": {
    "summary": "From a 3D model to an object in the game: a prop, a project, a packed mod, and the Shadow Box to look at it in.",
-   "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0).",
+   "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), and Project: Pack (0.31.0).",
    "left": [
-    "The hand test of Make a prop and Add to project",
-    "Project: Pack",
+    "The hand tests of Make a prop and Add to project, and of Project: Pack",
     "The Shadow Box",
     "New material, then Game materials, which waits for releases of EDGEfab and EDGEmat"
    ],
    "refs": [
-    "FT33"
+    "FT33",
+    "FT34"
    ],
    "links": [
     {
      "label": "How it works",
      "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#make-a-prop-and-add-to-project"
+    },
+    {
+     "label": "Project: Pack",
+     "url": "https://edgemodders.github.io/EDGEfactory/canvas.html#project-pack"
     },
     {
      "label": "The plan",
@@ -455,6 +459,61 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
      "result": "By script with a box, and with a model from Tripo and the real REDbridge into a scratch project. The owner has not run it yet.",
      "source": "EDGEfactory docs/testing.md, \"Make a prop and Add to project (EDGEfactory 0.30.0)\""
+    },
+    {
+     "name": "Project: Pack: WolvenKit projects packed into one mod (EDGEfactory 0.31.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the editor",
+     "ref": "FT34",
+     "time": "10 minutes",
+     "cost": "nothing",
+     "what": "A WolvenKit project becomes a mod, and two projects one mod, packed again only when a file changed.",
+     "needs": [
+      "Two WolvenKit projects, a small one that may change",
+      "REDcode from its folder: Run EDGEfactory with REDcode"
+     ],
+     "before": "REDcode's part is not released, so take REDcode from its folder: close the test window, choose **Run EDGEfactory with REDcode** at the top of the editor's **Run and Debug** view, and press F5. When the game has REDnode, this REDcode also updates its own small REDnode package in the game (0.5.0 to 0.5.1), as an update of REDcode does. Have two WolvenKit projects at hand, one of them small and yours to change. They are only read by the blocks.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Add a **Project** and choose the small project's folder. Open its settings and set **Action** to **Pack**",
+       "expect": "It is called **Project: Pack**, has **Add** and **Mod**, and keeps the folder"
+      },
+      {
+       "n": "2",
+       "do": "Press its ▶",
+       "expect": "\"Packing\", then the mod's name and how many files are in it. No question about cost"
+      },
+      {
+       "n": "3",
+       "do": "Press **Open Folder** in the block",
+       "expect": "The mod's folder opens, with `archive\\pc\\mod` and the project's archive in it"
+      },
+      {
+       "n": "4",
+       "do": "Drag **Project: Pack** from the drawer's **Game** group and choose the other project. Wire the first one's **Mod** into its **Add**, and press **Run All**",
+       "expect": "Only the second one runs. It says one mod, from both projects by name"
+      },
+      {
+       "n": "5",
+       "do": "Put a copy of any file in the small project's `source\\archive`, come back to the window, and press **Run All**",
+       "expect": "Both blocks were out of date, and both pack again, with one file more. Take the copy out again after"
+      },
+      {
+       "n": "6",
+       "do": "Set the first block's **Action** to **Give the folder**, then press Ctrl+Z",
+       "expect": "It is a Project again, and a note says that a wire was taken off. Ctrl+Z brings back the action and the wire"
+      },
+      {
+       "n": "7",
+       "do": "**Look:** does the second block tell you all you want to know about the mod?",
+       "expect": "Yes or no"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script with a stand-in, and with REDcode's own packing code and the real REDbridge outside the editor. The owner has not run it yet.",
+     "source": "EDGEfactory docs/testing.md, \"Project: Pack (EDGEfactory 0.31.0)\""
     }
    ]
   }
