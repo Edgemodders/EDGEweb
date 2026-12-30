@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDbridge"] = {
- "checkedBy": "REDnode session (Claude), 2026-12-04",
+ "checkedBy": "REDbridge session (GPL borders), 2026-12-30",
  "phases": {
   "K4a": {
    "summary": "The shared key store in REDbridge. The calls keys.get, set, delete, info and list read and write the AI service keys in `%APPDATA%\\Edgemodders\\keys` with Windows' own encryption, done in .NET, so no VS Code package carries decryption code. It is off unless REDbridge is started with `--keys`. REDcode's Keys view is what uses it.",
@@ -10,8 +10,14 @@ window.EDGE_PHASES["REDbridge"] = {
    ],
    "notes": "REDnode's overlay host lends its own REDbridge to mods and in-game assistants with no filter on the calls. That is why the key calls are off unless REDbridge is started with `--keys`, and why REDnode's REDbridge runs without it. A key is never logged.",
    "links": [
-    { "label": "REDcode's keys design (K4)", "url": "https://edgemodders.github.io/REDcode/design/keys.html" },
-    { "label": "REDbridge 0.18.0 release", "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.18.0" }
+    {
+     "label": "REDcode's keys design (K4)",
+     "url": "https://edgemodders.github.io/REDcode/design/keys.html"
+    },
+    {
+     "label": "REDbridge 0.18.0 release",
+     "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.18.0"
+    }
    ],
    "updated": "2026-12-04",
    "tests": [
@@ -28,7 +34,11 @@ window.EDGE_PHASES["REDbridge"] = {
       "REDnode checked out beside REDbridge, or `REDNODE_KEYS_MJS` naming its `tools/keys/keys.mjs`"
      ],
      "steps": [
-      { "n": "1", "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `node tools/keys-check.mjs <REDbridge.exe>`", "expect": "Every check passes (23 in the first run). It works in a scratch key folder with test keys it makes itself, never your own keys" }
+      {
+       "n": "1",
+       "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `node tools/keys-check.mjs <REDbridge.exe>`",
+       "expect": "Every check passes (23 in the first run). It works in a scratch key folder with test keys it makes itself, never your own keys"
+      }
      ],
      "result": "Passed on 2026-11-20: 23 checks both ways against REDnode's keys.mjs, and the dev PC's own store read the same through both (nothing printed). Passed again on the builds of 0.18.0, 0.19.0, 0.20.0, 0.21.0 and 0.22.0, and on #28's fix.",
      "source": "REDbridge `tools/keys-check.mjs`; results in REDbridge's CLAUDE.md, K4a and each release line"
@@ -47,14 +57,46 @@ window.EDGE_PHASES["REDbridge"] = {
      ],
      "before": "These steps use your real key store, `%APPDATA%\\Edgemodders\\keys`, which REDnode's in-game Keys view shares. Use a test key on a service you do not use, or note which keys are set first.",
      "steps": [
-      { "n": "1", "do": "In the F5 window, **REDcode: Update REDbridge**", "expect": "The REDcode output says REDbridge 0.18.0 (or newer)" },
-      { "n": "2", "do": "Open the **Keys** view in REDcode's sidebar (below LocKeys)", "expect": "Anthropic, Gemini, OpenAI, ElevenLabs and Tripo, each \"not set\", or the last four characters and the tools that read it" },
-      { "n": "3", "do": "The pencil on Tripo (or any service you do not use), paste `tsk-test-1234`", "expect": "The row shows `…1234 · not used yet`" },
-      { "n": "4", "do": "The pencil again, type `not a key`", "expect": "The box asks again with REDbridge's reason; Escape leaves the key as it was" },
-      { "n": "5", "do": "Command Palette: **Opens Test: Read a Key**", "expect": "\"Opens Test wants your Tripo key\". **Allow** shows the key's last four characters, and the row says `used by Opens Test`" },
-      { "n": "6", "do": "**Opens Test: Read a Key** again", "expect": "No question this time" },
-      { "n": "7", "do": "The view's `...` menu: **Forget Tool Permissions for Keys**, then **Opens Test: Read a Key**, and **Don't Allow**", "expect": "The question comes back; Don't Allow gives \"no key\", and the next read does not ask again" },
-      { "n": "8", "do": "The trash can on Tripo, **Remove**", "expect": "The row is back to \"not set\"" }
+      {
+       "n": "1",
+       "do": "In the F5 window, **REDcode: Update REDbridge**",
+       "expect": "The REDcode output says REDbridge 0.18.0 (or newer)"
+      },
+      {
+       "n": "2",
+       "do": "Open the **Keys** view in REDcode's sidebar (below LocKeys)",
+       "expect": "Anthropic, Gemini, OpenAI, ElevenLabs and Tripo, each \"not set\", or the last four characters and the tools that read it"
+      },
+      {
+       "n": "3",
+       "do": "The pencil on Tripo (or any service you do not use), paste `tsk-test-1234`",
+       "expect": "The row shows `…1234 · not used yet`"
+      },
+      {
+       "n": "4",
+       "do": "The pencil again, type `not a key`",
+       "expect": "The box asks again with REDbridge's reason; Escape leaves the key as it was"
+      },
+      {
+       "n": "5",
+       "do": "Command Palette: **Opens Test: Read a Key**",
+       "expect": "\"Opens Test wants your Tripo key\". **Allow** shows the key's last four characters, and the row says `used by Opens Test`"
+      },
+      {
+       "n": "6",
+       "do": "**Opens Test: Read a Key** again",
+       "expect": "No question this time"
+      },
+      {
+       "n": "7",
+       "do": "The view's `...` menu: **Forget Tool Permissions for Keys**, then **Opens Test: Read a Key**, and **Don't Allow**",
+       "expect": "The question comes back; Don't Allow gives \"no key\", and the next read does not ask again"
+      },
+      {
+       "n": "8",
+       "do": "The trash can on Tripo, **Remove**",
+       "expect": "The row is back to \"not set\""
+      }
      ],
      "result": "Passed with the owner on 2026-11-21, steps 1 to 8 on REDbridge 0.18.0. The optional step 9 (an older REDbridge) was not run; its message was checked against 0.17.0 outside VS Code on 2026-11-20. The follow-up Key status test (S1 to S7) passed on 2026-11-22.",
      "source": "REDcode docs/testing.md, \"Keys (K4b)\""
@@ -72,12 +114,23 @@ window.EDGE_PHASES["REDbridge"] = {
    "waitsOn": [
     "REDcode: the move to window.*, and its hand test"
    ],
-   "requests": [22],
+   "requests": [
+    22
+   ],
    "notes": "Not yet tried with the real game in a VS Code webview. The webview is an iframe inside VS Code's page, unlike the stand-in's top-level page (unverified). Other display scalings and VS Code zoom are untried. window-check.mjs fails now and then on the dev PC at \"the webview is found by UI Automation\", with older code too (2026-11-26, 2026-12-03): the machine's fault, cause still open. #26 (window.reclip, DPI per thread) is open beside it and not hand-tested in a real window.",
    "links": [
-    { "label": "REDbridge #22", "url": "https://github.com/Edgemodders/REDbridge/issues/22" },
-    { "label": "REDcode's game view design", "url": "https://edgemodders.github.io/REDcode/design/game-view.html" },
-    { "label": "REDbridge 0.20.0 release", "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.20.0" }
+    {
+     "label": "REDbridge #22",
+     "url": "https://github.com/Edgemodders/REDbridge/issues/22"
+    },
+    {
+     "label": "REDcode's game view design",
+     "url": "https://edgemodders.github.io/REDcode/design/game-view.html"
+    },
+    {
+     "label": "REDbridge 0.20.0 release",
+     "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.20.0"
+    }
    ],
    "updated": "2026-12-04",
    "tests": [
@@ -94,7 +147,11 @@ window.EDGE_PHASES["REDbridge"] = {
       "Any Electron, such as REDnode's `node_modules/electron/dist/electron.exe`"
      ],
      "steps": [
-      { "n": "1", "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `node tools/window-check.mjs <REDbridge.exe> <electron.exe>`", "expect": "Two windows show for about 8 seconds and the check presses Ctrl+Alt+Shift+F11 once. Every check passes (37 since 2026-11-30)" }
+      {
+       "n": "1",
+       "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `node tools/window-check.mjs <REDbridge.exe> <electron.exe>`",
+       "expect": "Two windows show for about 8 seconds and the check presses Ctrl+Alt+Shift+F11 once. Every check passes (37 since 2026-11-30)"
+      }
      ],
      "result": "Passed on 2026-11-22 with 24 checks (refused without the flag, find, frame off with the client size kept, owned, centred, follows a moved owner, a moved window put back, hidden and shown, the release key, undock, lost). 31 checks passed on the final 0.20.0 code on 2026-11-25. 37 passed on 2026-11-30 on the prepared 0.22.0 (4210095), including the release key while the stand-in does not answer. It stopped at \"the webview is found by UI Automation\" on 2026-11-26 and 2026-12-03, with older code too: the dev PC's fault, cause open.",
      "source": "REDbridge `tools/window-check.mjs`; results in REDbridge's CLAUDE.md and the comments on #22"
@@ -133,11 +190,19 @@ window.EDGE_PHASES["REDbridge"] = {
    "waitsOn": [
     "REDcode: raising its minimum REDbridge"
    ],
-   "requests": [24],
+   "requests": [
+    24
+   ],
    "notes": "Limits: a buffer's fields can be replaced or added to, not removed (refused in words); an add or remove on a list WolvenKit rebuilds at each read (`CR2WList`) is not kept. A save with no change rewrites a few header bytes, as before. Search now finds words inside cooked nodes, which made REDcode's 3D search select too much until REDcode fixed it on 2026-11-30.",
    "links": [
-    { "label": "REDbridge #24", "url": "https://github.com/Edgemodders/REDbridge/issues/24" },
-    { "label": "REDbridge 0.20.0 release", "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.20.0" }
+    {
+     "label": "REDbridge #24",
+     "url": "https://github.com/Edgemodders/REDbridge/issues/24"
+    },
+    {
+     "label": "REDbridge 0.20.0 release",
+     "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.20.0"
+    }
    ],
    "updated": "2026-12-04",
    "tests": [
@@ -154,7 +219,11 @@ window.EDGE_PHASES["REDbridge"] = {
       "A REDbridge build (`npm run build` in `e:/Modding/Cyberpunk 2077/REDbridge`)"
      ],
      "steps": [
-      { "n": "1", "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `npm run probe -- \"<game folder>\"`", "expect": "It exits 0, with its #24 assertions. The 15-case scratch check itself is not in the repo" }
+      {
+       "n": "1",
+       "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `npm run probe -- \"<game folder>\"`",
+       "expect": "It exits 0, with its #24 assertions. The 15-case scratch check itself is not in the repo"
+      }
      ],
      "result": "Passed on 2026-11-25 on game 2.5: 15 checks on `exterior_-11_11_0_1` (570 InnerNodes and TransformRanges, 2,314 Transforms; `InnerNodes.541.mesh` read and found by search; two patches saved, reopened, read back and undone; an item added to TransformRanges). The probe and REDcode's smoke test passed on the same build, and on 0.20.0's.",
      "source": "REDbridge's CLAUDE.md, #24 and #23; the comment on #24"
@@ -171,10 +240,30 @@ window.EDGE_PHASES["REDbridge"] = {
      ],
      "before": "F5 with **Run REDcode**. Open `base\\worlds\\03_night_city\\_compiled\\default\\exterior_-6_4_0_2.streamingsector` from Game Assets.",
      "steps": [
-      { "n": "R1", "do": "**Tree**; in the search box type `nodeData.Data.2579`, Enter", "expect": "Above the fields: \"26 copies, each with its own place…\". Below them, first: 26 copies → nodes[251] transforms 1541 to 1566, one line a copy, with **open**", "done": true },
-      { "n": "R2", "do": "**open** on copy 0", "expect": "The tree goes to `…Transforms.1541`. The grid shows transform as x, y, z in metres with the four turn numbers, and scale", "done": true },
-      { "n": "R3", "do": "In the tree open transform, Position, and click `x`", "expect": "The row says `-1299.9252 m`. The grid shows metres above Bits", "done": true },
-      { "n": "R9", "do": "A project's copy of the sector (**Add to Project**), **Tree**, a copy's transform, type a new x in metres, Enter, save, open 3D", "expect": "The copy stands at the new place. On a REDbridge older than 0.20.0 the field is read-only", "done": true }
+      {
+       "n": "R1",
+       "do": "**Tree**; in the search box type `nodeData.Data.2579`, Enter",
+       "expect": "Above the fields: \"26 copies, each with its own place…\". Below them, first: 26 copies → nodes[251] transforms 1541 to 1566, one line a copy, with **open**",
+       "done": true
+      },
+      {
+       "n": "R2",
+       "do": "**open** on copy 0",
+       "expect": "The tree goes to `…Transforms.1541`. The grid shows transform as x, y, z in metres with the four turn numbers, and scale",
+       "done": true
+      },
+      {
+       "n": "R3",
+       "do": "In the tree open transform, Position, and click `x`",
+       "expect": "The row says `-1299.9252 m`. The grid shows metres above Bits",
+       "done": true
+      },
+      {
+       "n": "R9",
+       "do": "A project's copy of the sector (**Add to Project**), **Tree**, a copy's transform, type a new x in metres, Enter, save, open 3D",
+       "expect": "The copy stands at the new place. On a REDbridge older than 0.20.0 the field is read-only",
+       "done": true
+      }
      ],
      "result": "#24 half: REDcode's test \"A modder's report: copies, metres, proxies\" passed with the owner on 2026-12-04 (R1 to R3, then R4 to R9 after REDcode's fixes); R9 edits inside a WorldTransformsBuffer through #24. EDGEweb ran R1 to R9 by script on 2026-11-29 on REDbridge 0.21.0. #23 half: not run, REDcode does not use #23 yet and has no test for it.",
      "source": "REDcode docs/testing.md, \"A modder's report: copies, metres, proxies\""
@@ -192,11 +281,19 @@ window.EDGE_PHASES["REDbridge"] = {
    "waitsOn": [
     "REDcode: using the options, and a test for it"
    ],
-   "requests": [23],
+   "requests": [
+    23
+   ],
    "notes": "Unverified: `.xl` files beside REDmod archives (`mods\\<name>\\archives`) are not read, only `archive\\pc\\mod`; `.xl` files ArchiveXL may load from other places; whether ArchiveXL itself reads `.xl` files in subfolders (REDbridge does).",
    "links": [
-    { "label": "REDbridge #23", "url": "https://github.com/Edgemodders/REDbridge/issues/23" },
-    { "label": "REDcode's sector layers design", "url": "https://edgemodders.github.io/REDcode/design/sector-layers.html" }
+    {
+     "label": "REDbridge #23",
+     "url": "https://github.com/Edgemodders/REDbridge/issues/23"
+    },
+    {
+     "label": "REDcode's sector layers design",
+     "url": "https://edgemodders.github.io/REDcode/design/sector-layers.html"
+    }
    ],
    "updated": "2026-12-04",
    "tests": [
@@ -213,7 +310,11 @@ window.EDGE_PHASES["REDbridge"] = {
       "A REDbridge build (`npm run build` in `e:/Modding/Cyberpunk 2077/REDbridge`)"
      ],
      "steps": [
-      { "n": "1", "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `npm run probe -- \"<game folder>\"`", "expect": "It exits 0, with its #23 assertions (the probe's own baked project gives its four sectors). The 20-case scratch check itself is not in the repo" }
+      {
+       "n": "1",
+       "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `npm run probe -- \"<game folder>\"`",
+       "expect": "It exits 0, with its #23 assertions (the probe's own baked project gives its four sectors). The 20-case scratch check itself is not in the repo"
+      }
      ],
      "result": "Passed on 2026-11-25 on game 2.5: 20 checks; 5,190 sectors with 21,079 variants, all 26,347 sectors listed with variants in 0.2 s; the dev PC's installed EDGEbuilder bake found through its `.xl` in its own archive, with its 3,501 entries. REDcode's smoke test passed on the same build, and the probe on 0.20.0's.",
      "source": "REDbridge's CLAUDE.md, #24 and #23; the comment on #23"
@@ -240,12 +341,23 @@ window.EDGE_PHASES["REDbridge"] = {
    "waitsOn": [
     "REDcode: using the copies, and a test for it"
    ],
-   "requests": [25],
+   "requests": [
+    25
+   ],
    "notes": "Foliage nodes still get one mesh box at their entry: their copies live in the foliage resource, which is not read. An occluder entry placed away from the origin is unverified (the game's are all at the origin). That the game hides by exactly the hide distances is unverified.",
    "links": [
-    { "label": "REDbridge #25", "url": "https://github.com/Edgemodders/REDbridge/issues/25" },
-    { "label": "REDcode's sector overlaps design", "url": "https://edgemodders.github.io/REDcode/design/sector-overlaps.html" },
-    { "label": "REDbridge 0.21.0 release", "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.21.0" }
+    {
+     "label": "REDbridge #25",
+     "url": "https://github.com/Edgemodders/REDbridge/issues/25"
+    },
+    {
+     "label": "REDcode's sector overlaps design",
+     "url": "https://edgemodders.github.io/REDcode/design/sector-overlaps.html"
+    },
+    {
+     "label": "REDbridge 0.21.0 release",
+     "url": "https://github.com/Edgemodders/REDbridge/releases/tag/v0.21.0"
+    }
    ],
    "updated": "2026-12-04",
    "tests": [
@@ -262,7 +374,11 @@ window.EDGE_PHASES["REDbridge"] = {
       "A REDbridge build (`npm run build` in `e:/Modding/Cyberpunk 2077/REDbridge`)"
      ],
      "steps": [
-      { "n": "1", "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `npm run probe -- \"<game folder>\"`", "expect": "It exits 0, with its #25 assertions (occluder copies with their own places, boundsFrom on every entry). The 11-case scratch check itself is not in the repo" }
+      {
+       "n": "1",
+       "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `npm run probe -- \"<game folder>\"`",
+       "expect": "It exits 0, with its #25 assertions (occluder copies with their own places, boundsFrom on every entry). The 11-case scratch check itself is not in the repo"
+      }
      ],
      "result": "Passed on 2026-11-26 on game 2.5: 11 checks; `exterior_-11_11_0_1` entry 899's two copies boxed to within 0.2 mm of their matrices; `exterior_-3_2_0_3`'s 117 occluders gave 300 copies, none boxed at the origin. EDGEweb's nightly run on 2026-11-27 ran the probe and REDcode's smoke test on main 14108ad: both exit 0. Passed again on 0.21.0's build.",
      "source": "REDbridge's CLAUDE.md, #25; the comments on #25"
@@ -287,8 +403,16 @@ window.EDGE_PHASES["REDbridge"] = {
      ],
      "before": "F5 with **Run REDcode**. Open `base\\worlds\\03_night_city\\_compiled\\default\\exterior_-6_4_0_2.streamingsector` from Game Assets.",
      "steps": [
-      { "n": "R6", "do": "Pick a proxy mesh (By mesh; a `…_mproxy.mesh`, or `plastic_fence_v1.mesh`)", "expect": "The line under the view ends \"· hidden closer than <n> m, farther than <n> m\"; its tooltip says what that means" },
-      { "n": "R7", "do": "**Streamed** on; fly close to the proxy, then away", "expect": "Close, the proxy goes; away, it comes back and the detail meshes near it go beyond their own far distance. Off: everything shows" }
+      {
+       "n": "R6",
+       "do": "Pick a proxy mesh (By mesh; a `…_mproxy.mesh`, or `plastic_fence_v1.mesh`)",
+       "expect": "The line under the view ends \"· hidden closer than <n> m, farther than <n> m\"; its tooltip says what that means"
+      },
+      {
+       "n": "R7",
+       "do": "**Streamed** on; fly close to the proxy, then away",
+       "expect": "Close, the proxy goes; away, it comes back and the detail meshes near it go beyond their own far distance. Off: everything shows"
+      }
      ],
      "result": "Passed with the owner on 2026-12-04 (R4 to R9). EDGEweb ran R6 by script on 2026-11-29 as expected (`diner_v1_toms_sign_mproxy.mesh`: hidden closer than 102 m, farther than 348 m); R7's look was the owner's.",
      "source": "REDcode docs/testing.md, \"A modder's report: copies, metres, proxies\""
@@ -306,10 +430,15 @@ window.EDGE_PHASES["REDbridge"] = {
    "waitsOn": [
     "The owner: the go for a REDbridge release"
    ],
-   "requests": [28],
+   "requests": [
+    28
+   ],
    "notes": "The overflow never came on the first conversion, only after several (7 to 10), so one try proves little either way; the repeated check is the proof. `DOTNET_DefaultStackSize` does not change a thread-pool thread's stack, so it cannot force the overflow: a first version of the check that relied on it was wrong and was corrected on #28. The stack is only reserved, so memory is used only as deep as a call goes.",
    "links": [
-    { "label": "REDbridge #28", "url": "https://github.com/Edgemodders/REDbridge/issues/28" }
+    {
+     "label": "REDbridge #28",
+     "url": "https://github.com/Edgemodders/REDbridge/issues/28"
+    }
    ],
    "updated": "2026-12-04",
    "tests": [
@@ -326,7 +455,11 @@ window.EDGE_PHASES["REDbridge"] = {
       "A REDbridge build of main (`npm run build` in `e:/Modding/Cyberpunk 2077/REDbridge`; output `src\\REDbridge\\bin\\Release\\net10.0\\REDbridge.exe`)"
      ],
      "steps": [
-      { "n": "1", "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `python -I tools/deep-json-check.py <REDbridge.exe> <out folder>`", "expect": "Exit 0: 20 of 20 conversions came back. A build without the fix fails with `Stack overflow.` read from the bridge's log" }
+      {
+       "n": "1",
+       "do": "In `e:/Modding/Cyberpunk 2077/REDbridge`, run `python -I tools/deep-json-check.py <REDbridge.exe> <out folder>`",
+       "expect": "Exit 0: 20 of 20 conversions came back. A build without the fix fails with `Stack overflow.` read from the bridge's log"
+      }
      ],
      "result": "Three runs each on the dev PC on 2026-12-04 by the REDnode session: 0.15.0 overflowed after 8, 10 and 7 conversions; the released 0.21.0 after 8, 9 and 10; main with the fix passed 20 of 20 three times. EDGEweb reran it independently the same day: main 39b2d4b passed 20 of 20 three times; 0.21.0 failed after 7, 8 and 9 conversions, always in round 4 or 5.",
      "source": "REDbridge `tools/deep-json-check.py`; results on #28 and in REDbridge's CLAUDE.md"
@@ -354,7 +487,11 @@ window.EDGE_PHASES["REDbridge"] = {
      ],
      "before": "After the release: F5 with **Run REDcode**, then **REDcode: Update REDbridge**. Before it: build main (`npm run build` in `e:/Modding/Cyberpunk 2077/REDbridge`), set `redcode.bridgePath` in the F5 window's settings to `src\\REDbridge\\bin\\Release\\net10.0\\REDbridge.exe` there, and run **Restart REDbridge**.",
      "steps": [
-      { "n": "RS3", "do": "Clear the marker and open a clip on `woman_base.rig`. The marker is a file ending `.reading` beside the graph's entry in REDcode's deformation graph cache; the Output channel names it when REDcode skips a graph (\"delete … to try again\"). With no marker there, just open the clip", "expect": "The graph is read and cached, and nothing stops. The first time, the body takes about 7 s longer, and the Output channel says the graph was read" }
+      {
+       "n": "RS3",
+       "do": "Clear the marker and open a clip on `woman_base.rig`. The marker is a file ending `.reading` beside the graph's entry in REDcode's deformation graph cache; the Output channel names it when REDcode skips a graph (\"delete … to try again\"). With no marker there, just open the clip",
+       "expect": "The graph is read and cached, and nothing stops. The first time, the body takes about 7 s longer, and the Output channel says the graph was read"
+      }
      ],
      "after": "Clear `redcode.bridgePath` if you set it for a build of main.",
      "report": "Whether the woman's body drew with its muscles, and anything the Output channel said about REDbridge stopping.",
@@ -362,6 +499,335 @@ window.EDGE_PHASES["REDbridge"] = {
      "source": "REDcode docs/testing.md, \"When REDbridge stops (RS1 to RS3)\""
     }
    ]
+  },
+  "#26": {
+   "summary": "The window.* calls (the game docked on a VS Code tab for REDcode) set per-monitor DPI on each call's thread, log a refused process-wide DPI call, and clip the window again when it changes size (window.reclip).",
+   "built": "Released in 0.22.0 (2026-11-30).",
+   "requests": [
+    26
+   ],
+   "notes": "Closed on 2026-12-24 after REDcode's Game view ran with the real game (RC50 and RC51, 2026-12-20).",
+   "tests": [
+    {
+     "name": "REDcode's Game view with the real game (RC50, RC51)",
+     "status": "passed",
+     "ranBy": "owner",
+     "where": "in the game and VS Code",
+     "what": "REDcode's Run Game in Tab over window.*, with this fix in, run by the owner on the dev PC on 2026-12-20"
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "#29": {
+   "summary": "Importing a .masklist whose layers have three or more sizes: WolvenKit's importer keeps only two sizes, so REDbridge scales the in-between layers up to the largest first.",
+   "built": "Released in 0.24.0 (2026-12-14).",
+   "requests": [
+    29
+   ],
+   "left": [
+    "EDGEmat or EDGEfab imports a mask with three or more layer sizes through 0.24.0 or later; #29 closes then"
+   ],
+   "waitsOn": [
+    "EDGEmat or EDGEfab"
+   ],
+   "tests": [
+    {
+     "name": "mask-check.py (#29)",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "in a terminal",
+     "time": "about 1 minute",
+     "cost": "nothing",
+     "what": "A masklist of three layer sizes imported and read back: every layer at the largest size, the scaled ones listed",
+     "needs": [
+      "REDbridge built in Release",
+      "Game 2.51 installed (read only)",
+      "A scratch output folder of the script's own: never the game folder"
+     ],
+     "steps": [
+      {
+       "n": 1,
+       "do": "In the REDbridge repo: python -I tools/mask-check.py src/REDbridge/bin/Release/net10.0/REDbridge.exe <a new scratch folder>",
+       "expect": "PASS on every line; the script refuses a folder it did not make"
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "SK": {
+   "summary": "sector.build bakes particle systems, effects, projected decals and occluders, and gives a baked light the game's hide distance (9 times its radius) and its light channels.",
+   "built": "Released in 0.25.0 (2026-12-22).",
+   "left": [
+    "The light retested in the game (RB5's second run, step 1): the first run did not see it; the channel fix is in 0.25.0"
+   ],
+   "refs": [
+    "RB5"
+   ],
+   "notes": "Seen in the game on 2026-12-15: a particle, an effect and a decal. An occluder draws nothing, so it cannot be seen.",
+   "tests": [
+    {
+     "name": "RB5 second run: REDbridge Scene Test 2 in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "RB5",
+     "time": "30 to 40 minutes for the whole run",
+     "cost": "nothing",
+     "what": "REDbridge's world building checked in the game, one place at a time; this phase's steps are listed",
+     "needs": [
+      "Game 2.51 with RED4ext, ArchiveXL and REDnode 0.106.1 or later",
+      "REDbridge Scene Test 2 in EDGEdeck's library (redbridge-scene-test-2), deployed with the game closed",
+      "A save near H10 (V's apartment)",
+      "The owner at the PC for a REDnode test session; REDbridge's session drives V through MCP"
+     ],
+     "before": "Deploy redbridge-scene-test-2 with the game closed, start the game, load a save near H10, and allow the REDnode test session REDbridge's session asks for.",
+     "steps": [
+      {
+       "n": 1,
+       "do": "In the hall outside V's apartment door, Claude pins the light. Look: is the hall lit red near V's door?",
+       "expect": "A red glow at eye height in the middle of the hall"
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "SC": {
+   "summary": "sector.build bakes collision: boxes, spheres and capsules of the game's physics materials, and a box fitted to a mesh or entity that asks for one.",
+   "built": "Released in 0.25.0 (2026-12-22).",
+   "tests": [
+    {
+     "name": "sector.build in the game: new objects, collision, copies and edits of the game's own things (hall outside V's apartment, test mod REDbridge Scene Test)",
+     "status": "partly run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "what": "The collision steps passed on 2026-12-15: V stood on a box of collision, and could not walk through a mesh with a fitted box"
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "SE": {
+   "summary": "sector.build changes the game's own world in place through ArchiveXL: an object moved, turned or scaled, given another mesh, look or record, or removed, each checked against its game sector first.",
+   "built": "Released in 0.25.0 (2026-12-22).",
+   "left": [
+    "Moves, scales and new resources seen in the game (RB5's second run, steps 2 and 3)"
+   ],
+   "refs": [
+    "RB5"
+   ],
+   "notes": "Removals of whole entries, single copies and collision actors were seen in the game in EDGEbuilder's R0 (2026-12-22).",
+   "tests": [
+    {
+     "name": "RB5 second run: REDbridge Scene Test 2 in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "RB5",
+     "time": "30 to 40 minutes for the whole run",
+     "cost": "nothing",
+     "what": "REDbridge's world building checked in the game, one place at a time; this phase's steps are listed",
+     "needs": [
+      "Game 2.51 with RED4ext, ArchiveXL and REDnode 0.106.1 or later",
+      "REDbridge Scene Test 2 in EDGEdeck's library (redbridge-scene-test-2), deployed with the game closed",
+      "A save near H10 (V's apartment)",
+      "The owner at the PC for a REDnode test session; REDbridge's session drives V through MCP"
+     ],
+     "before": "Deploy redbridge-scene-test-2 with the game closed, start the game, load a save near H10, and allow the REDnode test session REDbridge's session asks for.",
+     "steps": [
+      {
+       "n": 2,
+       "do": "Look at the grey bin by the fence and the CAUTION sign above it (both pinned).",
+       "expect": "The bin floats at chest height (moved up 1.5 m) and the sign is three times its old size"
+      },
+      {
+       "n": 3,
+       "do": "Look south along the hall, where the barrel and the rubbish bag stood (pinned).",
+       "expect": "A cargo crate where the bag was (its resource changed), and no barrel (removed)"
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "SP": {
+   "summary": "sector.build places copies of the game's own things: entities, lights, sound emitters, particles, effects, decals, occluders and meshes.",
+   "built": "Released in 0.25.0 (2026-12-22).",
+   "tests": [
+    {
+     "name": "sector.build in the game: new objects, collision, copies and edits of the game's own things (hall outside V's apartment, test mod REDbridge Scene Test)",
+     "status": "partly run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "what": "The copy steps passed on 2026-12-15: a cooked mesh's part, a destructible's copy and an entity, each where placed"
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "WB": {
+   "summary": "Reading the game's Wwise sound banks for EDGEwave: which sounds each event plays, through which containers, and which switch, state or game parameter picks among them.",
+   "built": "On main (7c73bc2), not released.",
+   "requests": [
+    33
+   ],
+   "left": [
+    "A release (gated on RB5's second run and the owner's go)",
+    "EDGEwave's use in its A4 step 3; #33 closes then"
+   ],
+   "waitsOn": [
+    "The next REDbridge release",
+    "EDGEwave"
+   ],
+   "notes": "Needs no game: a script covers it. For 17,625 events the sounds reached are exactly those the game's own sfx_container.opusinfo groups under them.",
+   "tests": [
+    {
+     "name": "Probe and cross-checks on the sound bank reader (sound.banks, sound.graph, sound.bankObjects)",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "in a terminal",
+     "time": "about 2 minutes",
+     "cost": "nothing",
+     "what": "REDbridge's probe exercises the method over its real protocol against the installed game, reading the game only",
+     "needs": [
+      "REDbridge built in Release (npm run build in the REDbridge repo)",
+      "Game 2.51 installed (read only)"
+     ],
+     "steps": [
+      {
+       "n": 1,
+       "do": "In the REDbridge repo: npm run probe -- \"E:\\SteamLibrary\\steamapps\\common\\Cyberpunk 2077\"",
+       "expect": "The lines sound.banks (204 banks), sound.graph ui_menu_value_up (media found, an unknown name listed) and the switch containers read, and done in about 100 s"
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "RC": {
+   "summary": "sector.build lays roads and cables: one of the game's bendable road pieces or cable tubes along a curve of world points, bent as the game bends its own, a road with collision boxes along it.",
+   "built": "On main (bf64a0a), not released.",
+   "left": [
+    "Seen in the game (RB5's second run, steps 4 and 5)"
+   ],
+   "refs": [
+    "RB5"
+   ],
+   "notes": "One of the game's own road pieces and cable pieces laid again through their points comes out with the game's frames (within 0.2 cm and 1 degree); the probe bakes a road and a cable.",
+   "tests": [
+    {
+     "name": "RB5 second run: REDbridge Scene Test 2 in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "RB5",
+     "time": "30 to 40 minutes for the whole run",
+     "cost": "nothing",
+     "what": "REDbridge's world building checked in the game, one place at a time; this phase's steps are listed",
+     "needs": [
+      "Game 2.51 with RED4ext, ArchiveXL and REDnode 0.106.1 or later",
+      "REDbridge Scene Test 2 in EDGEdeck's library (redbridge-scene-test-2), deployed with the game closed",
+      "A save near H10 (V's apartment)",
+      "The owner at the PC for a REDnode test session; REDbridge's session drives V through MCP"
+     ],
+     "before": "Deploy redbridge-scene-test-2 with the game closed, start the game, load a save near H10, and allow the REDnode test session REDbridge's session asks for.",
+     "steps": [
+      {
+       "n": 4,
+       "do": "Claude moves V to Dogtown's plaza at (-1937, -2764, 80). Look across the plaza.",
+       "expect": "An asphalt road 45 m long across it, along y = -2778, that V can stand on"
+      },
+      {
+       "n": 5,
+       "do": "Look up over the plaza, along y = -2786.",
+       "expect": "A cable hung between two points 87 m high, sagging to 84.5 m in the middle"
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "TL": {
+   "summary": "Traffic lanes: reading the game's lanes, and writing its traffic files with new lanes linked into the game's own, for EDGEmap and EDGEbuilder.",
+   "built": "On main (76312c7), not released.",
+   "left": [
+    "Seen in the game (RB5's second run, step 7)",
+    "EDGEdeck's merge of every mod's lanes at deploy (its request waits for this test)"
+   ],
+   "refs": [
+    "RB5"
+   ],
+   "notes": "With no new lanes the four traffic files come out byte for byte the game's. Whether the game's traffic finds lanes far from its own is unverified.",
+   "tests": [
+    {
+     "name": "RB5 second run: REDbridge Scene Test 2 in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "RB5",
+     "time": "30 to 40 minutes for the whole run",
+     "cost": "nothing",
+     "what": "REDbridge's world building checked in the game, one place at a time; this phase's steps are listed",
+     "needs": [
+      "Game 2.51 with RED4ext, ArchiveXL and REDnode 0.106.1 or later",
+      "REDbridge Scene Test 2 in EDGEdeck's library (redbridge-scene-test-2), deployed with the game closed",
+      "A save near H10 (V's apartment)",
+      "The owner at the PC for a REDnode test session; REDbridge's session drives V through MCP"
+     ],
+     "before": "Deploy redbridge-scene-test-2 with the game closed, start the game, load a save near H10, and allow the REDnode test session REDbridge's session asks for.",
+     "steps": [
+      {
+       "n": 7,
+       "do": "Claude moves V to the street below H10, looking north along lane #6774, and waits up to 3 minutes.",
+       "expect": "A northbound car swings about 3.5 m east and back, along the new lane"
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  "TS": {
+   "summary": "Terrain for EDGEmap and EDGEworld (#34): a ground shaped outside the game, baked so V and cars stand on it, then drawn and seen from far.",
+   "built": "Step 1, collision, on main (bd85af9), not released.",
+   "requests": [
+    34
+   ],
+   "left": [
+    "Step 1 seen in the game (RB5's second run, step 6)",
+    "Step 2: the surface meshes",
+    "Step 3: the far stand-in",
+    "Later: the ground under roads, and plants"
+   ],
+   "refs": [
+    "RB5"
+   ],
+   "notes": "One of the game's own terrain cells baked again from a PNG comes back within 1 mm.",
+   "tests": [
+    {
+     "name": "RB5 second run: REDbridge Scene Test 2 in the game",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "RB5",
+     "time": "30 to 40 minutes for the whole run",
+     "cost": "nothing",
+     "what": "REDbridge's world building checked in the game, one place at a time; this phase's steps are listed",
+     "needs": [
+      "Game 2.51 with RED4ext, ArchiveXL and REDnode 0.106.1 or later",
+      "REDbridge Scene Test 2 in EDGEdeck's library (redbridge-scene-test-2), deployed with the game closed",
+      "A save near H10 (V's apartment)",
+      "The owner at the PC for a REDnode test session; REDbridge's session drives V through MCP"
+     ],
+     "before": "Deploy redbridge-scene-test-2 with the game closed, start the game, load a save near H10, and allow the REDnode test session REDbridge's session asks for.",
+     "steps": [
+      {
+       "n": 6,
+       "do": "Walk V north from (-1923, -2752) into the pinned ramp (x -1935 to -1911, y -2750 to -2726).",
+       "expect": "V walks up into the air, rising about 6 m over 24 m: the terrain collision holds V though nothing is drawn"
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30"
   }
  }
 };

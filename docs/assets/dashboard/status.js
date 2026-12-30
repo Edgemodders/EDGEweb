@@ -4271,8 +4271,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#22",
-      "title": "window.* for REDcode's Game view: the game's window docked on a VS Code webview, off unless started with --windows; REDcode's asks from its 2026-11-23 test (an inset, the owner cleared while hung, the release key's Alt tap) built 2026-11-25; released in 0.20.0 on 2026-11-26",
-      "status": "built, tests pending"
+      "title": "window.* for REDcode's Game view: the game's window docked on a VS Code webview, off unless started with --windows; REDcode's asks from its 2026-11-23 test (an inset, the owner cleared while hung, the release key's Alt tap) built 2026-11-25; released in 0.20.0 on 2026-11-26 Closed on 2026-12-24 after REDcode's runs with the real game (RC50, RC51).",
+      "status": "done"
      },
      {
       "id": "#24",
@@ -4296,8 +4296,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#26",
-      "title": "window.*: per-monitor DPI on every window call's thread, a refused process-wide DPI call logged, window.reclip; released in 0.22.0 on 2026-11-30; not tried with the real game yet, which waits on REDcode's Game view moving to window.* (as #22)",
-      "status": "built, tests pending"
+      "title": "window.*: per-monitor DPI on every window call's thread, a refused process-wide DPI call logged, window.reclip; released in 0.22.0 on 2026-11-30; not tried with the real game yet, which waits on REDcode's Game view moving to window.* (as #22) Closed on 2026-12-24 after REDcode's runs with the real game (RC50, RC51).",
+      "status": "done"
      },
      {
       "id": "#29",
@@ -4316,8 +4316,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SC",
-      "title": "sector.build: collision objects (boxes, spheres, capsules, each with its size, place, turn and physics material, under one of the game's collision presets) and a collision box fitted to a mesh or entity, written as the game's plain collision node with the values 2.51's own collision holds. Built on main 2026-12-14 (99ef23f), checked by the probe, released in 0.25.0 (2026-12-22): whether 2.51 loads a plain collision node from a mod's sector is unverified (the game keeps its own only cooked). For EDGEbuilder's B5-4 and EDGEmap's ground.",
-      "status": "built, tests pending"
+      "title": "sector.build: collision objects (boxes, spheres, capsules, each with its size, place, turn and physics material, under one of the game's collision presets) and a collision box fitted to a mesh or entity, written as the game's plain collision node with the values 2.51's own collision holds. Built on main 2026-12-14 (99ef23f), checked by the probe, released in 0.25.0 (2026-12-22): whether 2.51 loads a plain collision node from a mod's sector is unverified (the game keeps its own only cooked). For EDGEbuilder's B5-4 and EDGEmap's ground. Seen in the game on 2026-12-15.",
+      "status": "done"
      },
      {
       "id": "SE",
@@ -4326,8 +4326,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "SP",
-      "title": "sector.build: copies of the game's own things (a copy object names a game entry; entities, lights, sound emitters, particles, effects, decals, occluders and meshes, cooked parts made plain), streaming at the original's distance. Built on main 2026-12-14 (e329054), checked by the probe (a copied light equal to the game's), released in 0.25.0 (2026-12-22). MCP tools for sector.build asked of REDcode (REDcode #53). Next proposed: doors with their behaviour, after an in-game probe",
-      "status": "built, tests pending"
+      "title": "sector.build: copies of the game's own things (a copy object names a game entry; entities, lights, sound emitters, particles, effects, decals, occluders and meshes, cooked parts made plain), streaming at the original's distance. Built on main 2026-12-14 (e329054), checked by the probe (a copied light equal to the game's), released in 0.25.0 (2026-12-22). MCP tools for sector.build asked of REDcode (REDcode #53). Next proposed: doors with their behaviour, after an in-game probe Seen in the game on 2026-12-15.",
+      "status": "done"
      },
      {
       "id": "WB",
@@ -4721,7 +4721,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-29 (RB5's second test mod built and in EDGEdeck's library, off; slot asked of EDGEweb)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (phase details for the phases with tests pending; #22, #26, SC and SP done)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
