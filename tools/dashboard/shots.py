@@ -8,6 +8,7 @@ A shot is missing when a wiki page's {% include shot.html %} has no src, or name
 docs/assets/shots/ yet, and when docs/platform.html still holds a placeholder div. Who takes it is a guess from
 the words of its description (the game: the owner; the editor or the desktop: a Claude session, by script);
 shots-where.json corrects a wrong guess: { "<page>|<caption>": "game" | "editor" }.
+shots-owner.json lists the shots nobody but the owner can take ("<page>|<caption>"): the dashboard's headline counts them.
 """
 import datetime
 import html
@@ -20,6 +21,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs"
 STATUS = DOCS / "assets" / "dashboard" / "status.js"
 WHERE = pathlib.Path(__file__).with_name("shots-where.json")
+OWNER = pathlib.Path(__file__).with_name("shots-owner.json")
 PAGE = pathlib.Path(__file__).with_name("shots-dossier.html")
 INBOX = r"E:\Modding\Cyberpunk 2077\EDGEweb\docs\assets\shots\inbox" + "\\"
 SITE = "https://edgemodders.ai/"
@@ -94,11 +96,13 @@ def find():
 
 
 def summary(shots, taken, today, url):
+    only = json.loads(OWNER.read_text(encoding="utf-8")) if OWNER.exists() else []
     tools = {}
     for s in shots:
         t = tools.setdefault(s["tool"], {"tool": s["tool"], "game": 0, "editor": 0})
         t[s["where"]] += 1
     return {"asOf": today, "dossier": url, "taken": taken, "missing": len(shots),
+            "owner": sum(1 for s in shots if s["key"] in only),
             "game": sum(1 for s in shots if s["where"] == "game"),
             "editor": sum(1 for s in shots if s["where"] == "editor"),
             "byTool": sorted(tools.values(), key=lambda t: -(t["game"] + t["editor"]))}
@@ -126,7 +130,7 @@ def main():
             out["shots"] = new
     out.setdefault("shots", new)
     STATUS.write_text(text[:start] + json.dumps(out, indent=1, ensure_ascii=False) + ";\n", encoding="utf-8", newline="\n")
-    print(f'{new["missing"]} missing ({new["game"]} in the game, {new["editor"]} in the editor), {taken} taken')
+    print(f'{new["missing"]} missing ({new["game"]} in the game, {new["editor"]} in the editor; {new["owner"]} only the owner can take), {taken} taken')
     if "--html" in args:
         target = pathlib.Path(args[args.index("--html") + 1])
         for s in shots:

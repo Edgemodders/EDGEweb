@@ -4,7 +4,7 @@ nav_title: When a mod doesn't work
 section: EDGEchat
 order: 5
 description: "/edge:check-mod looks at a mod's files, the logs, the running game and EDGEdeck at once, changes nothing, and lists what is wrong with a fix for each."
-reviewed: 2026-11-26
+reviewed: 2026-12-29
 ---
 
 # When a mod <span class="y">doesn't work</span>
@@ -37,7 +37,7 @@ The report ends with one table, the most serious problem first, and says which o
 
 > Checked and found fine: game paths (no capitals or spaces), the logs (no errors naming the mod), conflicts with other mods (none).
 
-{% include shot.html caption="The check-mod report" shows="Claude Code at the end of /edge:check-mod: a table of problems with where, why and the fix for each, and a line on what was checked and found fine." %}
+{% include shot.html caption="The check-mod report" src="/assets/shots/edgechat/check-mod-the-check-mod-report.png" alt="Claude Code at the end of /edge:check-mod. A table of four problems with where, why it matters and the fix: an old build, not in EDGEdeck, other changes waiting, and an edited file. Below it, what was checked and fine, what was not checked, and what to do first: pack again." shows="Claude Code at the end of /edge:check-mod: a table of problems with where, why and the fix for each, and a line on what was checked and found fine." %}
 
 The line after the table says what was checked and found fine, so you know what was covered. A guess is marked as a guess.
 
