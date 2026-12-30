@@ -11379,9 +11379,9 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Admin on this PC: spot review, hide and show a mod, close a report, block and unblock a repository, the log (R3e)",
-     "waits": "owner",
+     "waits": "script",
      "ref": "MD12",
-     "steps": "docs/testing.md, test 2",
+     "steps": "docs/testing.md, test 2 (a script can run it since 2026-12-30 with a throwaway admin: edgemods-test-account.mjs add --admin, the site started with EDGEMODS_ADMINS set to its email; EDGEmods 7a0eaa9)",
      "status": "not run",
      "ranBy": null,
      "note": "Written 2026-12-04 for the phase pages; automated tests pass. Needs a Google or email sign-in (a GitHub sign-in's email is not verified). The owner's, after test 1 (MD12; docs/testing.md, test 2)"
