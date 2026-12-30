@@ -41,7 +41,7 @@ It works the same the other way round: before you deploy in Vortex again, press 
 7. **Deploy in EDGEdeck.** Close the game if it's running, then press **Deploy**. To see first what it will place, and why, use **Show pending changes** in the **`...`** menu.
 8. **Play.** Press **Run game**. If something looks wrong, **Undo deploy** removes everything EDGEdeck placed and nothing else.
 
-{% include shot.html caption="Import from Vortex" shows="The Mods view straight after an import: Vortex's mods in the library, the frameworks pinned at the top, and the Deploy button counting the changes waiting." %}
+{% include shot.html src="/assets/shots/edgedeck/switch-from-vortex-import-from-vortex.png" caption="After an import from Vortex: the frameworks at the top, the mods below, and the changes waiting for a deploy in the status bar" alt="EDGEdeck's Mods view with six frameworks and five example mods, all ticked and marked not deployed yet, and Deploy (21 changes) in the status bar" shows="The Mods view after an import from Vortex: Vortex's mods in the library, the frameworks pinned at the top, and the changes waiting for a deploy in the status bar." %}
 
 | What you should see | |
 |---|---|
