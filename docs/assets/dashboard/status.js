@@ -12597,10 +12597,10 @@ window.EDGE_STATUS = {
     {
      "name": "Plays in a granted test session: fx_pack, then EDGEfx's app 0.2.3's play, stop and swap through REDnode (the split of fx_play)",
      "steps": 4,
-     "status": "not run",
+     "status": "partly run",
      "waits": "other",
      "ref": "FX34",
-     "note": "Built 2026-12-29 (cf35734) at the owner's yes (n1229-q1): EDGEfx's app 0.2.3 offers play, stop and swap as REDnode tools (hello read only); swap takes only edgefx_try.archive. Waits on EDGEdeck's next deploy (in its library as edgefx-app-for-rednode; the 0.2.2 Install App put in the game goes to EDGEdeck's backup folder), then EDGEweb's run in a granted test session. By script: unit tests (150) and npm run smoke:mcp (fx_pack). docs/testing.md, Plays in a granted test session"
+     "note": "Waits on REDnode. EDGEweb's run, 2026-12-29 23:04 (REDnode 0.106.3, app 0.2.3, a test session with all six boxes): fx_pack as expected, no ask; then test_call had no tool edgefx__swap, since REDnode keeps mods' own tools out of test sessions (its docs/mcp.md). Steps 1 (second half) to 3 not run; EDGEweb told REDnode's session. Not a fault in EDGEfx. Built 2026-12-29 (cf35734) at the owner's yes (n1229-q1): EDGEfx's app 0.2.3 offers play, stop and swap as REDnode tools (hello read only); swap takes only edgefx_try.archive. Waits on EDGEdeck's next deploy (in its library as edgefx-app-for-rednode; the 0.2.2 Install App put in the game goes to EDGEdeck's backup folder), then EDGEweb's run in a granted test session. By script: unit tests (150) and npm run smoke:mcp (fx_pack). docs/testing.md, Plays in a granted test session"
     },
     {
      "name": "Sound from an effect: the game's own sounds and the modder's own, the probe (before Add Sound)",
