@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmap"] = {
- "checkedBy": "REDnode maps session (Claude), 2026-12-05",
+ "checkedBy": "EDGEmap session, 2026-12-31 (T1 added; E1 to E4 as the REDnode maps session wrote them on 2026-12-05, not checked since)",
  "phases": {
   "E1": {
    "summary": "The map editor: a VS Code extension with its own icon in the activity bar. A map starts as an empty plane the size of the game's map; you load 3D models (GLB files) onto it, shown in the look of the game's map, and place markers such as fast travel points and shops.",
@@ -196,6 +196,56 @@ window.EDGE_PHASES["EDGEmap"] = {
     "E3's in-game test"
    ],
    "updated": "2026-12-05"
+  },
+  "T1": {
+   "summary": "The terrain editor: a ground of its own, shaped apart from any map. A grid of heights over an area you choose, which a map will later lay under its roads and buildings (T2) and the game will let V walk on (T3).",
+   "built": "Built on 2026-12-30 and mended on 2026-12-31 (da3957e), on main for EDGEmap 0.2.1; not released. New Terrain... in the Maps view's ... menu writes a .edgeterrain.json file and a 16-bit grey heights picture beside it and opens the terrain editor: Raise, Lower, Smooth and Flatten brushes with a size and a strength, a water level, and Import... of a grey heightmap or an SRTM tile over the whole terrain. Undo, redo and save are VS Code's.",
+   "left": [
+    "Steps 1, 3, 6 and 7 of its test run again on da3957e (the rest passed by EDGEweb's run on b982f6c)",
+    "Later, not in this phase's test: a part of an SRTM tile by latitude and longitude, a vertical scale, changing a terrain's area or spacing after it is made"
+   ],
+   "waitsOn": [
+    "EDGEweb's script, for the rerun"
+   ],
+   "notes": "No game and no owner settings: the whole test is a script's. A terrain is not yet drawn under a map or baked into the game: that is T2, and walkable ground is T3, which waits on REDbridge #34.",
+   "links": [
+    { "label": "The test in EDGEmap's repo", "url": "https://edgemodders.github.io/EDGEmap/testing.html" },
+    { "label": "Design: Terrain", "url": "https://edgemodders.github.io/EDGEmap/design.html" }
+   ],
+   "updated": "2026-12-31",
+   "tests": [
+    {
+     "name": "The terrain editor (T1, 0.2.1, on main)",
+     "where": "in the editor",
+     "status": "partly run",
+     "ranBy": "script",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "A new terrain is made, shaped with each brush, given water, saved, imported over and reverted, with undo at each step.",
+     "needs": [
+      "EDGEmap from main at da3957e or later (F5, Run EDGEmap, or a VSIX of it)",
+      "An empty scratch folder open in the window",
+      "For step 10, any grey PNG heightmap; for step 11 (optional), an SRTM .hgt tile"
+     ],
+     "before": "Open the scratch folder in the window with EDGEmap.",
+     "steps": [
+      { "n": 1, "do": "Maps view, ..., New Terrain...: name Hills, size 2000 x 1500, corner -12600, -600, spacing 4; keep it in the scratch folder.", "expect": "hills.edgeterrain.json and hills.heights.png are written (one .edgeterrain.json, with either save dialog), and a tab opens on a flat green plane with no water, Water unticked. The JSON says size 501 x 376, spacing 4, water null." },
+      { "n": 2, "do": "Move the pointer over the plane.", "expect": "A yellow ring of the brush's size follows it; bottom left reads x, y and height in world metres (x from -12600 to -10600, y from -600 to 900).", "done": true },
+      { "n": 3, "do": "Raise (pressed by default): drag the left button across the middle for a second.", "expect": "A ridge rises under the ring as you drag, clearly seen; the tab shows unsaved changes." },
+      { "n": 4, "do": "Ctrl+Z, then Ctrl+Y.", "expect": "The whole ridge goes at once, then comes back.", "done": true },
+      { "n": 5, "do": "Smooth over the ridge, Lower beside it, then Flatten starting on the ridge's top.", "expect": "Smooth rounds it, Lower digs a dip, Flatten brings what it passes to the height where the stroke began.", "done": true },
+      { "n": 6, "do": "Move Size to 200 m and Strength to 100, then one short Raise drag.", "expect": "The ring is wider, and one drag lifts far more." },
+      { "n": 7, "do": "Tick Water (a sheet at 0 m), type 20 in its box and press Enter; then Ctrl+Z, twice.", "expect": "The sheet stands at 0 m with ground at 0 m drawn plainly over it, no stripes, also when turned; then at 20 m, the ground below it sandy. The first undo puts it and the box back at 0, the second takes the water away and unticks the box." },
+      { "n": 8, "do": "Right drag, middle drag, the wheel, then Fit.", "expect": "Right drag turns the view, middle drag moves it, the wheel zooms; Fit shows the whole terrain.", "done": true },
+      { "n": 9, "do": "Ctrl+S, close the tab, open hills.edgeterrain.json again.", "expect": "It opens as saved; hills.heights.png shows grey hills on black; if a height went above 450 m, the JSON's range is wider.", "done": true },
+      { "n": 10, "do": "Import..., pick a grey PNG heightmap; answer 0, 300.", "expect": "The picture's shape covers the whole terrain, white at 300 m; one Ctrl+Z puts the ground back.", "done": true },
+      { "n": 11, "do": "Optional, with an SRTM tile (.hgt): Import..., pick it.", "expect": "The tile's heights in metres cover the whole terrain.", "done": true },
+      { "n": 12, "do": "Change something, then File: Revert File.", "expect": "The terrain is as last saved.", "done": true }
+     ],
+     "after": "Delete the scratch folder.",
+     "result": "EDGEweb's run on b982f6c (2026-12-31 00:12 to 00:17): steps 1 to 6 and 8 to 12 as expected, step 7 not (the box kept 20 after an undo). Mended at da3957e with the stripes of water and ground at one height, the doubled name with VS Code's simple dialog, and Raise and Lower made stronger; steps 1, 3, 6 and 7 to run again."
+    }
+   ]
   }
  }
 };

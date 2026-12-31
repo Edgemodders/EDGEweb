@@ -12226,7 +12226,7 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The terrain editor's 12-step test (T1, built 2026-12-30 at b982f6c; docs/testing.md): not run, a script's",
+      "what": "The terrain editor's 12-step test (T1; docs/testing.md): 11 of 12 as expected by EDGEweb's run on b982f6c, mended at da3957e; steps 1, 3, 6 and 7 again by script",
       "refs": []
      },
      {
@@ -12246,10 +12246,10 @@ window.EDGE_STATUS = {
     {
      "name": "The terrain editor (T1, 0.2.1, on main)",
      "steps": 12,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
      "ref": "",
-     "note": "docs/testing.md, The terrain editor. Built 2026-12-30 at b982f6c: New Terrain... (the Maps view's ... menu) and the terrain editor over *.edgeterrain.json and its 16-bit heights PNG; Raise, Lower, Smooth and Flatten with a size and strength, a water level, Import... of a grey heightmap or an SRTM tile laid over the whole terrain; a stroke is one undo step, save, revert and hot exit are VS Code's. The page looked at in headless Edge with a harness (the surface, the water, the toolbar, a changed part drawn back in place); not run in VS Code. No owner settings, no game: a script runs it in a scratch folder. Not yet: part of an SRTM tile by latitude and longitude, a vertical scale, changing the area or spacing after",
+     "note": "Left for EDGEweb's script: steps 1, 3, 6 and 7 again on da3957e (VSIX sha256 b2b4a9104119103354a907dfa6aa28bb8b7589566591ad066e1654a6b29f3500). EDGEweb's run on b982f6c (2026-12-31 00:12 to 00:17): steps 1 to 6 and 8 to 12 as expected, step 7 not (the water box kept 20 after an undo); also found water and ground fighting at 0 m on a new terrain, a doubled .edgeterrain.json with VS Code's simple dialog, and Raise too weak at Strength 30. All mended at da3957e (a new terrain has no water, the sheet drawn behind ground at its height, one extension, Raise and Lower 4x stronger). docs/testing.md, The terrain editor. Built 2026-12-30 at b982f6c: New Terrain... (the Maps view's ... menu) and the terrain editor over *.edgeterrain.json and its 16-bit heights PNG; Raise, Lower, Smooth and Flatten with a size and strength, a water level, Import... of a grey heightmap or an SRTM tile laid over the whole terrain; a stroke is one undo step, save, revert and hot exit are VS Code's. The page looked at in headless Edge with a harness (the surface, the water, the toolbar, a changed part drawn back in place); not run in VS Code. No owner settings, no game: a script runs it in a scratch folder. Not yet: part of an SRTM tile by latitude and longitude, a vertical scale, changing the area or spacing after",
      "waits": "script"
     },
     {
