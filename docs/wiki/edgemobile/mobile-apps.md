@@ -75,7 +75,7 @@ On your real phone, an app reaches your PC only through the private web address,
 
 **Night City Now** is the sample app that comes with EDGEmobile's guide for modders. It shows where V is (the district, in the game's language), Night City's time, the day and the rain. Each new district V enters puts a badge on its icon, which goes once you look. On a real phone, **Share a postcard** draws the place and the time on a picture and opens your phone's share sheet.
 
-{% include shot.html src="/assets/shots/edgemobile/mobile-apps-night-city-now.png" caption="Night City Now" shows="The sample app Night City Now open on the phone: the eyebrow '// NIGHT CITY NOW', a panel with 'WHERE V IS', the district in large red letters such as CITY CENTER, then the time in yellow, 'DAY 94' and 'DRY', and below the Share a postcard and Home buttons." %}
+{% include shot.html src="/assets/shots/edgemobile/mobile-apps-night-city-now.png" caption="Night City Now" alt="Night City Now open on the phone in the game: the district WATSON in large red letters, the time in yellow, DAY 95 and DRY, and below it the Home button" %}
 
 It isn't in EDGEmobile's zip. To try it, get it from EDGEmobile's repository, [`samples/night-city-now/`](https://github.com/Edgemodders/EDGEmobile/tree/main/samples/night-city-now):
 
