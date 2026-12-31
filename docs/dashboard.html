@@ -264,7 +264,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <details class="sec" data-sec="tests">
   <summary><h2><span class="id">04</span> Tests <span class="secfig" id="sf-tests"></span></h2></summary>
   <div class="rule"></div>
-  <p class="sub">Hand tests each tool lists, and the owner's spot tests. A round "by script" was run by a Claude session with real mouse and key events and nobody watching; the owner's spot tests are the look by hand. "Waits on" says who a test that is not passed waits for: the owner (with the ID of its row in Section 01), a script run, something else, or nothing.</p>
+  <p class="sub">Hand tests each tool lists, and the owner's spot tests. A round "by script" was run by a Claude session with real mouse and key events and nobody watching; the owner's spot tests are the look by hand. "Waits on" says who a test that is not passed waits for: the owner (with the ID of its row in Section 01), a script run, something else, or nothing. The tool's name on a test that is not passed opens its Current Tests page, at the test itself when the page has it.</p>
   <div class="filters" id="testFilters"></div>
   <div class="tw"><table class="d" id="testTable"></table></div>
 </details>
@@ -434,6 +434,11 @@ function draw() {
   // Only a claude.ai address is drawn as a link.
   var ctUrl = function (name) { var t = tools.filter(function (x) { return x.name === name; })[0], u = t && t.currentTests; return typeof u === "string" && u.indexOf("https://claude.ai/") === 0 ? u : ""; };
   var ctLink = function (name, text) { var u = ctUrl(name); return u ? "<a class='ct' href='" + esc(u) + "' target='_blank' rel='noopener' title='" + esc(name) + ": the tests its session asks of you right now (private: opens for the owner only)'>" + text + "</a>" : ""; };
+  // A test not passed links its tool's name to that page: to the test's own block (its ref is the block's id there) when the page asks for it now, else to the tool's part.
+  var ctTest = function (x) {
+    var u = ctUrl(x.tool); if (!u) return tlink(x.tool);
+    var t = tools.filter(function (y) { return y.name === x.tool; })[0], on = !!x.ref && ((t.currentTestCount || {}).refs || []).indexOf(x.ref) >= 0;
+    return "<a href='" + esc(on ? u.split("#")[0] + "#" + x.ref : u) + "' target='_blank' rel='noopener' title='" + (on ? "Open " + esc(x.ref) + " on " + esc(x.tool) + "&#39;s Current Tests page" : esc(x.tool) + "&#39;s Current Tests page. This test is not on it now: see Waits on and the note") + " (private: opens for the owner only)'>" + esc(x.tool) + "</a>"; };
   var ownerRow = function (o, kindName, what, btn) { var summed = !!o.ref && sumRefs.indexOf(o.ref) >= 0; return "<tr" + (o.ref ? " id='" + esc(o.ref) + "'" : "") + (o.done ? " class='done'" : "") + "><td class='m ref'>" + (o.ref ? (sumRefs.indexOf(o.ref) >= 0 ? "<a href='" + esc(OS.url) + "#" + esc(o.ref) + "' target='_blank' rel='noopener' title='Open " + esc(o.ref) + " in the Owner Summary (private: opens for the owner only)'>" + esc(o.ref) + "</a>" : esc(o.ref)) : "&ndash;") + "</td><td class='m'>" + tlink(o.tool) + (o.done ? "" : ctLink(o.tool, "tests")) + "</td><td>" + kindName + "</td><td>" + esc(what) + (o.done ? "<span class='donenote'>DONE " + esc(o.done) + "</span>" : "") + "</td><td class='num'" + (summed && sumTests[o.ref] ? " title='" + sumTests[o.ref] + (sumTests[o.ref] === 1 ? " test is" : " tests are") + " written out in the Owner Summary'" : "") + ">" + (summed ? (sumTests[o.ref] || 0) : "") + "</td><td class='num'" + (summed && sumSteps[o.ref] ? " title='" + sumSteps[o.ref] + (sumSteps[o.ref] === 1 ? " step is" : " steps are") + " written out in the Owner Summary, over all its tests'" : "") + ">" + (summed ? (sumSteps[o.ref] || 0) : "") + "</td><td class='m nw'>" + (o.since ? esc(o.since) : "&ndash;") + "</td><td class='act'>" + (btn || "") + "</td></tr>"; };
   // The backburner: items the owner has set aside for now. A row's button puts it there, and the Backburner section's button brings it back.
   // The list of refs is kept in this browser only (nothing here can write status.js), so a Claude session does not see it.
@@ -620,7 +625,7 @@ function draw() {
     table("testTable", ["Tool", "Kind", "Test", "Steps", "Status", "Waits on", "Run by", "Note"], rows.map(function (x) {
       var passed = kind(x.status) === "done", w = passed ? "" : x.kind === "Owner spot test" ? "owner" : (x.waits || "not sorted");
       var waitsOn = esc(w) + (x.ref && !passed ? " <a href='#" + esc(x.ref) + "'>" + esc(x.ref) + "</a>" : "");
-      return "<tr><td class='m'>" + tlink(x.tool) + "</td><td class='m'>" + x.kind + "</td><td>" + esc(x.name) + "</td><td class='num'>" + (x.steps || "") + "</td><td>" + word(x.status) + "</td><td class='m'>" + waitsOn + "</td><td class='m'>" + esc(x.ranBy || "") + "</td><td>" + esc(x.note || "") + "</td></tr>"; }), "No tests match.");
+      return "<tr><td class='m'>" + (passed ? tlink(x.tool) : ctTest(x)) + "</td><td class='m'>" + x.kind + "</td><td>" + esc(x.name) + "</td><td class='num'>" + (x.steps || "") + "</td><td>" + word(x.status) + "</td><td class='m'>" + waitsOn + "</td><td class='m'>" + esc(x.ranBy || "") + "</td><td>" + esc(x.note || "") + "</td></tr>"; }), "No tests match.");
   }
   $("testFilters").addEventListener("click", function (e) { var b = e.target.closest(".chip"); if (b) { testFilter = b.dataset.r; drawTests(); } });
   drawTests();
