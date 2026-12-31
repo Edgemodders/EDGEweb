@@ -20,6 +20,7 @@ How to keep it:
 - Wiki: the first pictures from the running game for EDGEfx and EDGEdirector: the game's fire and a blue copy at night, a scene's pins, an actor being moved, a scene in the rain, both apps in the Mod Manager, and REDnode's Mod Editor: https://edgemodders.ai/wiki/edgefx/first-effect.html
 - Wiki: EDGEfx's Pictures page shows what From Words... says before you have an OpenAI key: https://edgemodders.ai/wiki/edgefx/pictures.html
 - Wiki: EDGEkit's, EDGEmat's and REDcode's install pages show today's Marketplace pages, in the REDnode HUD theme: https://edgemodders.ai/wiki/edgekit/install-pack.html
+- Dev Diary: a new page with what the EDGE tools got done each day, in ten short bullets or fewer, linked from the dashboard: https://edgemodders.ai/diary.html
 - Dashboard: in the Tests section, the tool's name on a test that is not passed opens its Current Tests page, at the test itself when the page has it: https://edgemodders.ai/dashboard.html#tests
 - Dashboard: a bar chart at the top shows how many Current Tests each tool has open; its color shows how long the oldest has waited, a button sorts by number or by wait, pointing at a bar shows the details, and a click opens that tool's page: https://edgemodders.ai/dashboard.html
 - Dashboard: on the Release readiness page, a tool that is ready has a yellow Release button, which opens the owner's private page to save the go: https://edgemodders.ai/release.html

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dev Diary · EDGE dashboard</title>
+<meta name="description" content="What the EDGE tools got done, day by day: at most ten short bullets for each day.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/brand/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Rajdhani:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=4">
+<style>
+/* Dev Diary only. Tokens come from site.css. */
+.wrap { max-width: 1000px; }
+header.hero.short { padding-block: 44px 20px; }
+header.hero.short h1 { font-size: clamp(34px, 6.4vw, 64px); }
+details.day { background: var(--panel); border: 1px solid var(--line); margin-top: 12px; scroll-margin-top: 60px; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%); }
+details.day > summary { cursor: pointer; padding: 14px 18px; display: grid; grid-template-columns: 1ch auto 1fr auto; align-items: baseline; gap: 4px 14px; list-style: none; }
+details.day > summary::-webkit-details-marker { display: none; }
+details.day > summary::before { content: "+"; font-family: var(--mono); color: var(--cyan); width: 1ch; }
+details.day[open] > summary::before { content: "\2212"; }
+details.day > summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: -2px; }
+details.day h2 { margin: 0; font-size: 24px; }
+.sofar { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--yellow); }
+.count { font-family: var(--mono); font-size: 12px; color: var(--dim); grid-column: 4; white-space: nowrap; }
+.day ul { margin: 0; padding: 0 18px 16px 44px; max-width: none; list-style: square; }
+.day li { margin: 9px 0 0; font-size: 17px; line-height: 1.45; }
+.day li::marker { color: var(--cyan); }
+.tl { font-family: var(--display); font-weight: 600; font-size: 15px; color: var(--yellow); margin-right: 4px; }
+.foot { color: var(--dim); font-size: 16px; margin: 36px 0 0; max-width: 86ch; }
+@media (max-width: 640px) { details.day > summary { grid-template-columns: 1ch 1fr auto; } details.day h2 { font-size: 20px; } .sofar { grid-column: 2; grid-row: 2; } .count { grid-column: 3; grid-row: 1; } .day ul { padding-left: 34px; } }
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <span><a href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><b>EDGEMODDERS</b></a> / <a href="dashboard.html" style="color:inherit;text-decoration:none">DASHBOARD</a> / DEV DIARY</span>
+  <nav>
+    <a href="dashboard.html">Dashboard</a><a href="release.html">Releases</a><a href="platform.html">Platform</a><a href="wiki/">Wiki</a>
+  </nav>
+</div></div>
+
+<div class="wrap">
+
+<header class="hero short">
+  <div class="eyebrow">// The EDGE platform &middot; day by day</div>
+  <h1>Dev <span>Diary.</span></h1>
+  <p class="lede">What the EDGE tools got done each day, in ten bullets or fewer. Much of it is not released yet: the wiki says what each release can do.</p>
+</header>
+
+<div id="days"><noscript><p>This page needs JavaScript to show its days.</p></noscript></div>
+
+<p class="foot">EDGEmodders is a community project. Not affiliated with CD PROJEKT RED. Built with thanks to WolvenKit and the wider Cyberpunk 2077 modding community.</p>
+
+</div>
+
+<script>
+// diary.js is loaded with the time in its address, so this page never shows an old copy.
+(function () {
+  var box = document.getElementById("days"), OPEN = 7;  // the newest days start open, older ones folded
+  var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  function draw() {
+    var days = ((window.EDGE_DIARY || {}).days || []);
+    if (!days.length) { box.textContent = "The diary could not be read. Reload the page to try again."; return; }
+    days.forEach(function (d, i) {
+      var p = d.date.split("-").map(Number), day = new Date(p[0], p[1] - 1, p[2]);
+      var det = el("details", "day"), sum = el("summary"), ul = el("ul");
+      det.id = d.date; det.open = i < OPEN;
+      sum.appendChild(el("h2", "", day.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })));
+      if (d.soFar) sum.appendChild(el("span", "sofar", "so far"));
+      sum.appendChild(el("span", "count", d.bullets.length + (d.bullets.length === 1 ? " item" : " items")));
+      d.bullets.forEach(function (b) {
+        var li = el("li"), many = b.tools.length > 3;
+        li.appendChild(el("span", "tl", b.tools[0] === "EDGE" ? "Across the tools" : many ? b.tools.length + " tools" : b.tools.join(", ").replace("HongKong", "Hong Kong").replace("EDGEweb", "Website")));
+        if (many) li.firstChild.title = b.tools.join(", ").replace("HongKong", "Hong Kong");
+        li.appendChild(document.createTextNode(" " + b.text));
+        ul.appendChild(li); });
+      det.appendChild(sum); det.appendChild(ul); box.appendChild(det); });
+    // A link to one day (diary.html#2026-12-30) opens it and lands on it once the page is drawn.
+    var go = function () { var t = document.getElementById(location.hash.slice(1)); if (t && t.tagName === "DETAILS") { t.open = true; t.scrollIntoView(); } };
+    window.addEventListener("hashchange", go); go();
+  }
+  var s = document.createElement("script");
+  s.src = "assets/dashboard/diary.js?t=" + Date.now(); s.onload = draw; s.onerror = draw;
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>

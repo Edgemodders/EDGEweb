@@ -190,7 +190,7 @@ pre.how { background: #05060a; border: 1px solid var(--line); padding: 12px 14px
 <div class="bar"><div class="wrap">
   <span><a href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><b>EDGEMODDERS</b></a> / DASHBOARD</span>
   <nav>
-    <a href="#owner">Owner</a><a href="#plans">Plans</a><a href="#requests">Requests</a><a href="#tests">Tests</a><a href="#waiting">Waiting</a><a href="#tools">Tools</a><a href="#shots">Shots</a><a href="#agents">For agents</a><a href="release.html">Releases</a><a href="platform.html">Platform</a>
+    <a href="#owner">Owner</a><a href="#plans">Plans</a><a href="#requests">Requests</a><a href="#tests">Tests</a><a href="#waiting">Waiting</a><a href="#tools">Tools</a><a href="#shots">Shots</a><a href="#agents">For agents</a><a href="release.html">Releases</a><a href="diary.html">Diary</a><a href="platform.html">Platform</a>
   </nav>
 </div></div>
 
@@ -701,7 +701,8 @@ function draw() {
   ];
   $("outline").innerHTML = OUT.map(function (o) {
     return '<a class="orow" href="#' + o[0] + '"><span class="oid">' + o[1] + '</span><span class="on">' + o[2] + '</span><span class="om">' + o[3] + "</span></a>"; }).join("") +
-    '<a class="orow" href="release.html"><span class="oid">&rarr;</span><span class="on">Release readiness</span><span class="om">its own page &middot; ' + b(relCount("ready"), relCount("ready") > 0) + " ready for your go &middot; " + b(relCount("gated")) + " held by a gate &middot; " + b(relCount("building")) + " being built</span></a>";
+    '<a class="orow" href="release.html"><span class="oid">&rarr;</span><span class="on">Release readiness</span><span class="om">its own page &middot; ' + b(relCount("ready"), relCount("ready") > 0) + " ready for your go &middot; " + b(relCount("gated")) + " held by a gate &middot; " + b(relCount("building")) + " being built</span></a>" +
+    '<a class="orow" href="diary.html"><span class="oid">&rarr;</span><span class="on">Dev Diary</span><span class="om">its own page &middot; what got done, day by day</span></a>';
   OUT.forEach(function (o) { var f = $("sf-" + o[0]); if (f) f.innerHTML = o[3]; });
   }
   drawOutline();
