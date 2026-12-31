@@ -592,7 +592,7 @@ window.EDGE_PHASES["EDGEmods"] = {
      ],
      "after": "Delete `red4ext/plugins/REDnode/apps/edgemods` from the game if you do not want to keep the app.",
      "report": "The step that went otherwise, and REDnode's log lines for `edgemods`.",
-     "result": "Step 1 failed in EDGEweb's run on 2026-12-30 (app 0.1.0, REDnode 0.106.3): the window said the mod did not start while it ran, and the tabs read TAB 1 to 3. 0.1.1 (2939bc2) mended the tabs and showed the cause: the sign-in's secret name broke REDnode's rule. Mended in app 0.1.2 (8805a66), waiting for a deploy the owner allows; then from step 1 again. The app's libraries pass their tests against a stand-in site and Auth0 (`npm test --workspace rednode`).",
+     "result": "Step 1 failed in EDGEweb's run on 2026-12-30 (app 0.1.0, REDnode 0.106.3): the window said the mod did not start while it ran, and the tabs read TAB 1 to 3. 0.1.1 (2939bc2) mended the tabs and showed the cause: the sign-in's secret name broke REDnode's rule, mended in app 0.1.2 (8805a66). Step 1 passed by EDGEweb's run on 0.1.2 (2026-12-30, REDnode 0.107.0). Left for the owner: steps 2 to 4, the sign-in from the game, install and remove. The app's libraries pass their tests against a stand-in site and Auth0 (`npm test --workspace rednode`).",
      "source": "EDGEmods docs/testing.md, test 6"
     }
    ]
@@ -659,7 +659,7 @@ window.EDGE_PHASES["EDGEmods"] = {
      ],
      "after": "Delete `red4ext/plugins/REDnode/apps/edgemods` from the game if you do not want to keep the app.",
      "report": "The step that went otherwise, and REDnode's log lines for `edgemods`.",
-     "result": "Step 1 failed in EDGEweb's run on 2026-12-30 (app 0.1.0, REDnode 0.106.3): the window said the mod did not start while it ran, and the tabs read TAB 1 to 3. 0.1.1 (2939bc2) mended the tabs and showed the cause: the sign-in's secret name broke REDnode's rule. Mended in app 0.1.2 (8805a66), waiting for a deploy the owner allows; then from step 1 again. The app's libraries pass their tests against a stand-in site and Auth0 (`npm test --workspace rednode`).",
+     "result": "Step 1 failed in EDGEweb's run on 2026-12-30 (app 0.1.0, REDnode 0.106.3): the window said the mod did not start while it ran, and the tabs read TAB 1 to 3. 0.1.1 (2939bc2) mended the tabs and showed the cause: the sign-in's secret name broke REDnode's rule, mended in app 0.1.2 (8805a66). Step 1 passed by EDGEweb's run on 0.1.2 (2026-12-30, REDnode 0.107.0). Left for the owner: steps 2 to 4, the sign-in from the game, install and remove. The app's libraries pass their tests against a stand-in site and Auth0 (`npm test --workspace rednode`).",
      "source": "EDGEmods docs/testing.md, test 6"
     }
    ]
