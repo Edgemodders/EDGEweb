@@ -784,7 +784,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
     "Moving shots (https://edgemodders.github.io/EDGEdirector/moving-shots.html, agreed 2026-12-30): keys from the view are built as 0.0.91 with the game app 0.14.1 and passed by script in the editor (19 of 19, EDGEweb's runs of 2026-12-30); not run in the game. A shot along a set's path is built as 0.0.94 and passed by script in the editor (16 of 16, 2026-12-31). Shot from the Clip is built and passed by script in the editor with a clip REDcode made (0.0.96, 2026-12-31). So every part is built and passed in the editor. Left: Test N in the game (13 steps; its first four say whether the game app may go on moving the camera itself)"
    ],
    "waitsOn": [
-    "The owner: the word for the game app 0.14.2 test build in the EDGEdeck library; Test N can then run by script (DR32)"
+    "The owner: allowing EDGEweb's test session in the game, so that Test N runs by script (DR33); the game app 0.14.2 is in the game since 2026-12-31"
    ],
    "links": [
     {
