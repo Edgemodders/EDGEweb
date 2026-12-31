@@ -1,10 +1,10 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmat"] = {
- "checkedBy": "EDGEmat session, 2026-12-30",
+ "checkedBy": "EDGEmat session, 2026-12-31",
  "phases": {
   "M4": {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
-   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed but that one's three steps in the editor, which go to a script.",
+   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed but two steps of that one, about names, which go to a script.",
    "left": [
     "A new surface when no game surface fits (step T3): its core and a check project are built. The check in the game is next, then the UI and the MCP tool",
     "A REDnode service for Match a Picture (step T4). Not started",
@@ -35,18 +35,18 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "tests": [
     {
-     "name": "New material on a prop's part (NP1 to NP3)",
+     "name": "New material on a prop's part (NP1 to NP5)",
      "status": "partly run",
      "ranBy": "script",
      "where": "in the editor",
-     "time": "about 5 minutes",
+     "time": "about 3 minutes",
      "cost": "nothing",
      "what": "A material made from a picture goes on a prop's part and keeps the model's own bumps.",
      "needs": [
-      "EDGEmat main c17a81d or newer (`dist\\edgemat-main-c17a81d.vsix`)",
+      "EDGEmat main 9f0201c or newer (`dist\\edgemat-main-9f0201c.vsix`)",
       "REDcode",
       "A copy of the project EDGEmat_PropParts"
      ],
@@ -55,20 +55,33 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "NP1",
        "do": "On the **Desk**, right-click the part `a_battered_cyberpunk_vending_machine_wit_front` › **Back to the Model's Texture**, then right-click it again › **New Material Here...** › **From an image file** › **Choose an image...**, any picture. Leave **Bumps** as it is and add it to the project",
-       "expect": "A message that it is made, no message about the loaded archives. The part's line names the new material"
+       "expect": "A message that it is made, no message about the loaded archives. The part's line names the new material",
+       "done": true
       },
       {
        "n": "NP2",
        "do": "The same part again › **New Material Here...** with another picture and another name",
-       "expect": "As NP1. `source\\archive\\edgemat\\materials\\<the second name>` holds an `.xbm` whose name ends in `a_battered_cyberpunk_vending_machine_wit_n01`"
+       "expect": "As NP1. `source\\archive\\edgemat\\materials\\<the second name>` holds an `.xbm` whose name ends in `a_battered_cyberpunk_vending_machine_wit_n01`",
+       "done": true
       },
       {
        "n": "NP3",
        "do": "**View in 3D** on the mesh",
-       "expect": "The front in the second picture, repeated, with the model's own relief still on it"
+       "expect": "The front in the second picture, repeated, with the model's own relief still on it",
+       "done": true
+      },
+      {
+       "n": "NP4",
+       "do": "**New Material Here...** on the part once more: an image, **Add to Project**. On the same page **Choose an image...** again, with another picture",
+       "expect": "The line under the button says **its own bumps kept**, and counts the files in the folder it names. The **Name** box takes the second picture's name"
+      },
+      {
+       "n": "NP5",
+       "do": "Type the first material's name in **Name**, then **Add to Project**. Press **Keep Both**",
+       "expect": "A question first: the project has a material of that name, made from another picture, with **Keep Both** and **Replace**. After Keep Both, the new one is `<name>_2`, and the first one's folder is as it was"
       }
      ],
-     "result": "The check outside the editor passed on 2026-12-30.",
+     "result": "The check outside the editor passed on 2026-12-30, and NP1 to NP3 by EDGEweb's script on 2026-12-31. NP4 and NP5 are left.",
      "source": "EDGEmat docs/testing.md, \"New material on a prop's part\""
     }
    ]
@@ -95,7 +108,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#toward-the-games-look-m5-plan-agreed-2026-12-02"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "tests": [
     {
      "name": "Calibration pictures",
@@ -161,7 +174,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "M7": {
    "summary": "A person who does not code can install EDGEmat and recolor an item from the docs alone.",
@@ -184,7 +197,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "tests": [
     {
      "name": "Connect an Assistant's list (CA1 to CA6)",
@@ -305,7 +318,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/wardrobe-designer.html"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "tests": [
     {
      "name": "Wardrobe Designer: the owner's sitting (in game)",
