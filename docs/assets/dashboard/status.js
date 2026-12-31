@@ -11095,7 +11095,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmobile",
    "code": "MB",
-   "ownerSeq": 9,
+   "ownerSeq": 10,
    "group": "In development",
    "role": "A phone OS for the game as REDnode apps, in game and on the player's real phone; includes the Chooms! social app",
    "stage": "in development",
@@ -11237,11 +11237,12 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "The phone in V's hand, key and taps test (P takes the phone out, taps on its screen, Esc puts it away)",
-     "waits": "other",
+     "waits": "owner",
      "steps": 10,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Built 2026-12-30 (8b1b1cc, 059e518; EDGEmobile and EDGEphone 0.2.1, on REDnode #77 and #78 in 0.105.0); 10 new checks, 254 offline. Waits for its test zip (release/EDGEmobile-0.2.1-draft.zip) to go into EDGEdeck's library and be deployed, on the owner's word; then in the game, a woman V, about 10 minutes, 1 look step; before it, allow EDGEphone's solo mode in the Mod Manager. Unverified until then: taps reaching the apps inside the phone's screen, and the solo mode while V holds the phone. docs/design.md, \"The phone in V's hand, key and taps: test\""
+     "note": "Left for the owner: allowing EDGEphone's solo mode in REDnode's Mod Manager (one click); then EDGEweb runs the 10 steps by script (step 3's look, the tap landing where clicked, a picture settles). In the game since 2026-12-31 07:03 (EDGEmobile and EDGEphone 0.2.1 from main 059e518, through EDGEdeck, deployed by EDGEweb on the owner's yes; REDnode 0.107.1). Built 2026-12-30 (8b1b1cc, 059e518); 254 offline checks. Unverified until run: taps reaching the apps inside the phone's screen, the solo mode while V holds the phone, whether the game uses P. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
+     "ref": "MB10"
     },
     {
      "name": "The phone in V's hand test (V takes the phone out, EDGEphone's screen on it)",
@@ -11275,7 +11276,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager (step 17's permission); then EDGEweb runs steps 17 to 19 (the logos). First run 2026-12-30 by EDGEweb's session in the game on the owner's word that evening (Chooms! 0.2.0, REDagent 0.4.8, REDnode 0.107.0; handoff MB6-C3-r1; about $0.33): steps 2 to 14 and 16 passed (by EDGEweb's run). Step 15 failed (V's reply to Johnny reached the others when a comment came in between) and is fixed on main (188b9f7, 3 checks); it runs again once a build with the fix is deployed, on the owner's word. Step 1 (the waiting line at the main menu) EDGEweb looks at on the next start. Smaller things seen are in docs/design.md, C3 test. Current Tests #MB6"
+     "note": "Left for the owner: one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager (step 17's permission); then EDGEweb runs steps 17 to 19 (the logos). First run 2026-12-30 by EDGEweb's session in the game on the owner's word that evening (Chooms! 0.2.0, REDagent 0.4.8, REDnode 0.107.0; handoff MB6-C3-r1; about $0.33): steps 2 to 14 and 16 passed (by EDGEweb's run). Step 15 failed (V's reply to Johnny reached the others when a comment came in between) and is fixed (188b9f7, 3 checks): the fix is in the game since 2026-12-31 07:03 (Chooms! from main c96a5a3), and EDGEweb runs step 15 again at its next test session. Step 1 (the waiting line at the main menu) EDGEweb looks at on the next start. Smaller things seen are in docs/design.md, C3 test. Current Tests #MB6"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -11389,8 +11390,13 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "MB10",
+     "what": "Allow EDGEphone's solo mode in REDnode's Mod Manager (one click), so EDGEweb can run the phone in V's hand, key and taps test (P takes the phone out, taps on its screen). On the Current Tests page (#MB10)",
+     "since": "2026-12-31"
+    },
+    {
      "ref": "MB6",
-     "what": "C3 (Chooms! posts by themselves): left for you is one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager; then EDGEweb runs the logo steps. Later, your word to deploy a Chooms! build with the step 15 fix (V's replies to Johnny). On the Current Tests page (#MB6)",
+     "what": "C3 (Chooms! posts by themselves): left for you is one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager; then EDGEweb runs the logo steps. The step 15 fix is in the game since 2026-12-31. On the Current Tests page (#MB6)",
      "since": "2026-11-25"
     },
     {
@@ -11421,16 +11427,17 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-30 late (C3 run by EDGEweb: 2 to 14 and 16 passed, 15 failed and fixed on main, one click left for the owner; M4 steps 1 to 7 passed)",
+   "checkedBy": "EDGEmobile session, 2026-12-31 (EDGEmobile and EDGEphone 0.2.1 and Chooms! with the Johnny fix in the game; the key-and-taps test MB10, one click for the owner; wiki drafts written, not pushed)",
    "currentTestCount": {
-    "tests": 3,
-    "steps": 15,
+    "tests": 4,
+    "steps": 16,
     "refs": [
      "MB6",
      "MB7",
-     "MB9"
+     "MB9",
+     "MB10"
     ],
-    "counted": "2026-12-30"
+    "counted": "2026-12-31"
    }
   },
   {
