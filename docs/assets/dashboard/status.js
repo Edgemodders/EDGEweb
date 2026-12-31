@@ -11168,7 +11168,8 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmobile session, 2026-12-18 (the platform first, Chooms! later on GitHub only: the owner's choice, 2026-12-18; Chooms!'s C3 test (MB6), C4 (MB2), C5 and the non-Corpo check (MB4) no longer gate it)",
     "byRun": [
      "The phone in V's hand (all nine steps), EDGEweb's runs of 2026-12-28 and 29 on the 0.2.0 test build",
-     "M4 test steps 1 to 7 (MB9), EDGEweb's runs of 2026-12-29 and 30"
+     "M4 test steps 1 to 7 (MB9), EDGEweb's runs of 2026-12-29 and 30",
+     "C3 steps 2 to 14 and 16 (MB6, Chooms!), EDGEweb's run of 2026-12-30"
     ]
    },
    "handTests": [
@@ -11210,9 +11211,9 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "MB6",
      "steps": 19,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "EDGEweb runs the free steps in the game tonight (2026-12-30; 2, 10, 11, 13, 16, 18, 19, and 1 and 17 if the assistant and REDbridge are already allowed). Left for the owner, unless EDGEweb's rules let it run them: the paid steps 3 to 9, 12, 14 and 15 (agent.ask on the owner's Anthropic key, roughly $0.70 to $2 in all, mostly step 8; the $2 cap stops it), the grants in steps 1 and 17 if not given already, and the voice in the looks of 3, 4, 7 and 14 if judged taste. Updated with what EDGEweb ran. docs/design.md, C3 test; Current Tests #MB6"
+     "note": "Left for the owner: one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager (step 17's permission); then EDGEweb runs steps 17 to 19 (the logos). First run 2026-12-30 by EDGEweb's session in the game on the owner's word that evening (Chooms! 0.2.0, REDagent 0.4.8, REDnode 0.107.0; handoff MB6-C3-r1; about $0.33): steps 2 to 14 and 16 passed (by EDGEweb's run). Step 15 failed (V's reply to Johnny reached the others when a comment came in between) and is fixed on main (188b9f7, 3 checks); it runs again once a build with the fix is deployed, on the owner's word. Step 1 (the waiting line at the main menu) EDGEweb looks at on the next start. Smaller things seen are in docs/design.md, C3 test. Current Tests #MB6"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -11327,7 +11328,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "MB6",
-     "what": "C3, Chooms! posts by themselves: EDGEweb runs the free steps in the game tonight. Left for you: your go for the paid steps (3 to 9, 12, 14, 15; they spend up to the $2 cap from your Anthropic key), allowing Chooms! the assistant and REDbridge if not yet allowed, and the voice in the posts' looks. On the Current Tests page (#MB6)",
+     "what": "C3 (Chooms! posts by themselves): left for you is one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager; then EDGEweb runs the logo steps. Later, your word to deploy a Chooms! build with the step 15 fix (V's replies to Johnny). On the Current Tests page (#MB6)",
      "since": "2026-11-25"
     },
     {
@@ -11358,10 +11359,10 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-30 evening (each open test says what is left for the owner; EDGEweb runs C3's free steps tonight; M4's steps 1 to 7 passed by its runs)",
+   "checkedBy": "EDGEmobile session, 2026-12-30 late (C3 run by EDGEweb: 2 to 14 and 16 passed, 15 failed and fixed on main, one click left for the owner; M4 steps 1 to 7 passed)",
    "currentTestCount": {
     "tests": 3,
-    "steps": 33,
+    "steps": 15,
     "refs": [
      "MB6",
      "MB7",
