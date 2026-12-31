@@ -376,7 +376,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "summary": "From a 3D model to an object in the game: a prop, a project, a packed mod, and the Shadow Box to look at it in.",
    "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), Project: Pack (0.31.0), the Shadow Box (0.32.0), and Material picture and New material (0.33.0).",
    "left": [
-    "The four hand tests: FT33 and FT34 by EDGEweb's run, FT35 and FT36 partly the owner's",
+    "The owner's steps of two hand tests, in the game: FT35 and FT36",
     "Game materials, which waits for releases of EDGEfab and EDGEmat"
    ],
    "refs": [
@@ -415,7 +415,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "tests": [
     {
      "name": "Make a prop and Add to project: a model becomes a prop in a WolvenKit project (EDGEfactory 0.30.0)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "ref": "FT33",
@@ -466,12 +466,12 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "By script with a box, and with a model from Tripo and the real REDbridge into a scratch project. The owner has not run it yet.",
+     "result": "Passed by EDGEweb's run, 2026-12-30, on EDGEfactory 0.33.0 with the real REDcode and REDbridge: all 7 steps.",
      "source": "EDGEfactory docs/testing.md, \"Make a prop and Add to project (EDGEfactory 0.30.0)\""
     },
     {
      "name": "Project: Pack: WolvenKit projects packed into one mod (EDGEfactory 0.31.0)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "ref": "FT34",
@@ -521,12 +521,12 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "By script with a stand-in, and with REDcode's own packing code and the real REDbridge outside the editor. The owner has not run it yet.",
+     "result": "Passed by EDGEweb's run, 2026-12-30, on EDGEfactory 0.33.0 with the real REDcode and REDbridge: all 7 steps.",
      "source": "EDGEfactory docs/testing.md, \"Project: Pack (EDGEfactory 0.31.0)\""
     },
     {
      "name": "Shadow Box: a prop from the pipeline in the running game (EDGEfactory 0.32.0)",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "FT35",
@@ -572,12 +572,12 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "Left for the owner: steps 1 to 5, in the running game: the Shadow Box block writes edgefactory_preview.archive into the game, which only the owner does, and its first use opens an Allow window there. By script with a stand-in for the game, and packed with the real REDbridge. Not yet seen in the game.",
+     "result": "Left for the owner: steps 1 to 5, in the running game: the Shadow Box block writes edgefactory_preview.archive into the game, which only the owner does, and its first use opens an Allow window there. By script with a stand-in for the game, and packed with the real REDbridge. Not yet seen in the game. Step 6 passed by EDGEweb's run on 2026-12-30.",
      "source": "EDGEfactory docs/testing.md, \"Shadow Box (EDGEfactory 0.32.0)\""
     },
     {
      "name": "New material: a picture becomes a material on a prop (EDGEfactory 0.33.0)",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "FT36",
@@ -623,7 +623,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "Left for the owner: steps 1, 3 and 6 (1: about 5 cents for one picture; 3 and 6: the Shadow Box in the running game), with step 2 on the way to 3. By script with stand-ins, and with the real REDbridge on a prop of six parts. Not yet seen in the game.",
+     "result": "Left for the owner: steps 1, 3 and 6 (1: about 5 cents for one picture; 3 and 6: the Shadow Box in the running game), with step 2 on the way to 3. By script with stand-ins, and with the real REDbridge on a prop of six parts. Not yet seen in the game. Steps 2, 4 and 5 passed by EDGEweb's run on 2026-12-30.",
      "source": "EDGEfactory docs/testing.md, \"New material (EDGEfactory 0.33.0)\""
     }
    ]
