@@ -11426,7 +11426,7 @@ window.EDGE_STATUS = {
      "steps": 10,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: steps 2 to 5 and 7 to 10, with their own keyboard and mouse and the game in front (the key, the cursor, taps on the phone in V's hand, the look at step 3); about 10 minutes. On the owner's PC F6 is REDnode's Mod Manager key (their own setting), so EDGEphone gets none there: the owner picks the phone's key in the Mod Manager first. Steps 1 and 6's Esc passed by EDGEweb's run; on 0.2.2 (2026-12-31) EDGEweb's findings 2 and 3 are mended; finding 4 (Take out in the pause menu) and the key not told again after EDGEmobile restarts are mended on main (3374a3d), in EDGEdeck's library for the next deploy. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
+     "note": "Left for the owner: step 3's look again (do taps land where clicked?), with the new switch Show where taps land, once EDGEweb's next deploy brings 0.2.2 from 7b75740 (in EDGEdeck's library); about 5 minutes. The owner's run on 2026-12-31: steps 2 and 4 to 9 passed, step 10 went as written; step 1 and step 6's Esc passed by EDGEweb's run. Mended on main from the owner's findings: the page drawn only once the phone rests in the hold and cleared before it is put away; nothing of EDGEphone on the HUD unless drawn on the phone. Waiting on REDnode: an Immersive mode in place of solo (asked by EDGEweb) and, for the owner's wish, a way for a package to show and hide its own window (the key in On screen). docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
      "ref": "MB10"
     },
     {
@@ -11574,7 +11574,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "MB10",
-     "what": "Run steps 2 to 5 and 7 to 10 of the phone in V's hand, key and taps test, with your own keyboard and mouse (the key, F6 from 0.2.2 or P on 0.2.1, the cursor, taps on the phone's screen in V's hand); about 10 minutes. On the Current Tests page (#MB10)",
+     "what": "After EDGEweb's next deploy: step 3's look of the phone in V's hand, key and taps test again, with Show where taps land switched on in EDGEmobile's window (do the rings sit under the cursor?); about 5 minutes. On the Current Tests page (#MB10)",
      "since": "2026-12-31"
     },
     {
@@ -11605,10 +11605,10 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-31 late (C3 passed by EDGEweb's runs, all 19 steps: C3 done; 0.2.2 with the menu and key fixes in EDGEdeck's library; the wiki's apps as tested samples)",
+   "checkedBy": "EDGEmobile session, 2026-12-31 late (the owner's MB10 run: only step 3's look left; mends for the page lagging and blinking, and the tap marks, in 0.2.2 from 7b75740 in EDGEdeck's library; C3 done)",
    "currentTestCount": {
     "tests": 3,
-    "steps": 22,
+    "steps": 15,
     "refs": [
      "MB7",
      "MB9",
