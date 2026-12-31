@@ -417,9 +417,9 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built since 2026-12-31 and not run in the game. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. Nothing is released.",
    "left": [
-    "The test of walkable objects in the game, and the Blackwall at the edges",
+    "The Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -870,14 +870,14 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B4: walkable objects (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "not run",
+     "status": "passed",
      "ref": "ES20",
      "time": "about 20 minutes",
      "cost": "nothing",
      "what": "Whether V stands on ramps, stairs and platforms, solid or made of points, is stopped by a walkable object, and still passes through one that is not.",
      "needs": [
       "REDnode, and EDGEspace for REDnode 0.1.0 (in the dev PC's game)",
-      "The level Walkable Objects, put in through EDGEdeck before the game starts (it waits for the owner's yes)"
+      "The level Walkable Objects, in the game through EDGEdeck before the game starts"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. Do not save inside the level. If anything goes wrong, load your own save.",
      "steps": [
@@ -966,11 +966,9 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Press F10 and click **Leave**.",
        "expect": "V stands on the street of the start."
       }
-     ]
+     ],
+     "result": "Run by EDGEweb on 2026-12-31: every step as expected. The three spares of step 15 were not needed."
     }
-   ],
-   "waitsOn": [
-    "A yes from the owner to put the test level of walkable objects in the game"
    ]
   }
  }

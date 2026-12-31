@@ -12801,7 +12801,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: walkable objects are built and not tested in the game, and the Blackwall is not built. The bake, the app that takes V into a level, many objects and solid ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall is not built. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12812,7 +12812,8 @@ window.EDGE_STATUS = {
      "E5: the opening view, and light and points on a solid, passed by EDGEweb's run on 2026-12-31",
      "B1: the first visit to a level, passed by EDGEweb's runs on 2026-12-29",
      "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30",
-     "B3: solid objects, passed by EDGEweb's runs on 2026-12-31"
+     "B3: solid objects, passed by EDGEweb's runs on 2026-12-31",
+     "B4: walkable objects, passed by EDGEweb's run on 2026-12-31"
     ]
    },
    "handTests": [
@@ -12930,10 +12931,10 @@ window.EDGE_STATUS = {
     {
      "name": "B4: walkable objects (EDGEspace for REDnode 0.1.0, the level Walkable Objects)",
      "steps": 17,
-     "status": "not run",
-     "note": "Left for the owner: only the yes to put the test level in the game (through EDGEdeck, with the game closed); EDGEweb then runs the steps by script. EDGEspace docs/testing.md. 14 objects: ramps, stairs and platforms, as solids and as points, a crate that stops V and one that does not, a gate and a large ramp. Built on 2026-12-31 and checked outside the game: the shapes follow the game's own to the last byte, and PhysX, the physics engine the game uses, loads them and walks a figure over them",
-     "waits": "owner",
-     "ref": "ES20"
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. A level of 14 objects. Passed by EDGEweb's run on 2026-12-31 (game 2.51, REDnode 0.107.2), all steps; step 15, the spares, was not needed: V walks up ramps and stairs, solid or made of points, stands on platforms at the right height, is stopped by a walkable crate and climbs it, and passes through one that is not walkable",
+     "ref": "ES20",
+     "ranBy": "EDGEweb's run in the game, 2026-12-31"
     },
     {
      "name": "B3: solid objects (EDGEspace for REDnode 0.1.0, the level Solid Objects)",
@@ -12961,9 +12962,7 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [
-    "The owner's yes to put the test level of walkable objects in the game (ES20)"
-   ],
+   "waitingOn": [],
    "ownerActions": [
     {
      "ref": "ES1",
@@ -13079,8 +13078,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES20",
-     "what": "Say yes to putting the test level Walkable Objects in the game, through EDGEdeck, with the game closed. It is in EDGEdeck's library, switched off. EDGEweb then runs its 17 steps in the next test session you allow: does V stand on ramps, stairs and platforms, and get stopped by a crate?",
-     "since": "2026-12-31"
+     "what": "Walkable objects (B4): the test level went in the game on 2026-12-31, and the test passed the same day",
+     "since": "2026-12-31",
+     "done": "2026-12-31"
     }
    ],
    "risks": [
