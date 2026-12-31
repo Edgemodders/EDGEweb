@@ -4463,7 +4463,7 @@ window.EDGE_STATUS = {
      {
       "id": "#36",
       "status": "built, tests pending",
-      "title": "project.import with layout \"template\": a model over a template mesh takes its whole vertex layout (the particle mesh's stream 4 as zeros, its layout hash and render masks), for EDGEfx's 3D effects. Built on main on 2026-12-30 (719e366), checked by the probe against the game's particle mesh; seen in the game only through EDGEfx's FX35 step 9, once EDGEfx sends the option. Rides in 0.26.0"
+      "title": "project.import with layout \"template\": a model over a template mesh takes its whole vertex layout (the particle mesh's stream 4 as zeros, its layout hash and render masks), for EDGEfx's 3D effects. Built on main on 2026-12-30 (719e366). In the game (EDGEfx, 2026-12-30) a plain import drew too: the real cause was EDGEfx GLBs with no vertex colour, written as zeros; a model import now warns about that (9339633). Open until EDGEfx retests its 20-piece burst (about 03:00). Rides in 0.26.0"
      }
     ]
    },
@@ -4486,7 +4486,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; every hand test of the release's builds has passed; #36 rides in it checked offline, its in-game check is EDGEfx's; the owner's go is left)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; every hand test of the release's builds has passed; #36 rides in it, seen in the game by EDGEfx; the owner's go is left)"
    },
    "handTests": [
     {
@@ -4847,7 +4847,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (#36 built on main, checked offline)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (#36: the in-game finding and the vertex colour warning)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
