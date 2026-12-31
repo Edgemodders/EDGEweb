@@ -78,7 +78,7 @@ You need the UI Workbench switched on with its admin permission allowed, and a s
 6. Press **F10** again. In the markup, look for the `<text ...>` line that holds the quest's name: its words are the ones you see on the HUD. Change the words between `<text ...>` and `</text>`, and press **Save** (or Ctrl+S). The copy shows your words a moment later.
 7. Press **Stop**: the copy goes.
 
-{% include shot.html caption="To source: the quest tracker and its copy" shows="The right side of the HUD with the game's quest tracker and its copy beside it, the copy's quest name changed, and the Workbench's Edit tab in front showing the copied markup." %}
+{% include shot.html caption="To source: the quest tracker and its copy" src="/assets/shots/rednode/ui-tools-to-source-to-source-the-quest-tracker-and-its-copy.png" alt="The right side of the HUD: the game's quest tracker, and beside it a copy whose quest name reads Anyone can mod. The UI Workbench's Edit tab in front shows the copied markup with the changed name on line 21." shows="The right side of the HUD with the game's quest tracker and its copy beside it, the copy's quest name changed, and the Workbench's Edit tab in front showing the copied markup." %}
 
 ### Make it live
 
