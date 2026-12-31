@@ -85,6 +85,8 @@ Only one phone can wait for your answer at a time, and repeated tries from one a
 
 **Start the tunnel when the game starts, if a phone is paired**, a switch in EDGEmobile's window, does what it says. It is off by default. On, you don't need to open the window each session: the tunnel starts when the game does, and you open the window only to scan its QR code. With no paired phone, nothing starts.
 
+To be exact, it starts whenever EDGEmobile itself starts with a phone paired: normally with the game, but also when EDGEmobile starts later, such as when you switch it on in the Mod Manager. In one test, opening EDGEmobile's window while it was not running started it, and the tunnel with it; it ended a few seconds after the window was closed. Either way, the two conditions above still keep others out.
+
 ## Stopping the tunnel
 
 | What | Happens |
