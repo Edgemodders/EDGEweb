@@ -47,7 +47,7 @@ How a path is drawn while Edit is on:
 
 Paths show through walls, and only while Edit is on.
 
-{% include shot.html caption="A path over the game" shows="The game with Edit on: a path of five points drawn over a street, curving through them, a ring round the first point, short ticks showing each point's facing, one point picked in white with the gizmo on it, and the Selected Object panel on the Scene tab with Closed, Make a corner, Delete point, Speed, m/s and Fly along." %}
+{% include shot.html src="/assets/shots/edgebuilder/paths-a-path-over-the-game.webp" caption="A path over the game" shows="The game with Edit on: a path of five points drawn over a street, curving through them, a ring round the first point, short ticks showing each point's facing, one point picked in white with the gizmo on it, and the Selected Object panel on the Scene tab with Closed, Make a corner, Delete point, Speed, m/s and Fly along." %}
 
 ## Change a path
 
