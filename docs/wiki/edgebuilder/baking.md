@@ -3,8 +3,8 @@ title: Baking a scene into the world
 nav_title: Baking
 section: EDGEbuilder
 order: 8
-description: "Bake an EDGEbuilder scene into a mod: what baking is, what you need, the steps from scene to world, solid objects, people in a baked scene, draw distance (Seen from), changing and removing a bake, sharing it, bakes kept in the EDGE Library, and baking from the command line."
-reviewed: 2026-12-30
+description: "Bake an EDGEbuilder scene into a mod: what baking is, what you need, the steps from scene to world, solid objects, people in a baked scene, draw distance (Seen from), changing and removing a bake, sharing it, bakes kept in the EDGE Library, and baking and editing removals from the command line."
+reviewed: 2026-12-31
 ---
 
 # Baking a scene <span class="y">into the world</span>
@@ -25,7 +25,7 @@ How it works, in one line: the **Bake** tab writes your scene into a [REDcode](.
 | [Sharing a baked scene](#sharing-a-baked-scene) | Giving your mod to others |
 | [Try it](#try-it-solid-seen-from-and-taking-a-bake-out) | Solid, Seen from and taking a bake out |
 | [Bakes in the Library](#bakes-in-the-library) | One bake for several projects |
-| [Baking from the command line](#baking-from-the-command-line) | For scenes a program writes, with the game closed |
+| [Baking from the command line](#baking-from-the-command-line) | For scenes a program writes, with the game closed, and a scene's removals |
 
 New to baking? [Your first scene](first-scene.html#10-bake-it-into-the-world) walks through one bake, step by step.
 
@@ -34,7 +34,7 @@ New to baking? [Your first scene](first-scene.html#10-bake-it-into-the-world) wa
 | You need | Why | Where |
 |---|---|---|
 | [REDcode](../redcode/), with a project open in VS Code | The bake is written into the project, and REDcode packs it into a mod. Any project will do, even a new empty one. With projects open in several VS Code windows, a **Project** row on the Bake tab lets you follow the window you used last or keep to one project (0.13.2, REDcode 0.10.15 or later) | [REDcode projects](../redcode/projects.html) |
-| [REDbridge](../redbridge/) 0.12.1 or later; **0.16.0** or later for a scene that removes the game's doors | It writes the baked files | EDGEdeck's **Get REDbridge** or **Update REDbridge** |
+| [REDbridge](../redbridge/) 0.12.1 or later; **0.16.0** or later for a scene that removes the game's doors; **0.25.0** or later for a scene that removes one copy of many, or collision pieces taken along (0.14.2) | It writes the baked files | EDGEdeck's **Get REDbridge** or **Update REDbridge** |
 | [EDGEdeck](../edgedeck/) | REDcode's **Pack and Install** puts the mod in the game through it | [Install EDGEdeck](../edgedeck/install.html) |
 | ArchiveXL, deployed in the game | A framework mod. The game reads a baked scene through it, so without it the bake never shows. Everyone who plays your mod needs it too | EDGEdeck's [Get the frameworks](../edgedeck/frameworks.html#getting-the-frameworks), or [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/4198) |
 
@@ -75,6 +75,10 @@ The Bake tab lists what it found before you bake. A red check stops the bake. Th
 | A path is not baked | Note | Paths are data for other tools, which read them from the scene file. See [Paths](paths.html) (0.14.1) |
 | So many of the game's own objects are removed | Note | The bake writes the removals for ArchiveXL. See [Doors and other things you removed](#doors-you-removed) |
 | So many removals take several copies of a mesh at once | Note | The game placed those copies as one entry, and a removal takes the whole entry (0.14.1) |
+| So many removals take only some copies of an entry (1 of 2) | Note | The bake removes just the copies you chose with the **Copies** row; the game kept them in view until then (0.14.2). See [One copy of many](doors.html#one-copy-of-many) |
+| Taken along: so many parts at the same place, and so many collision pieces, which go only in the bake | Note | What the removals take along: lids, bins' contents, blockers, collision (0.14.2). See [What a removal takes along](doors.html#what-a-removal-takes-along) |
+| REDbridge would remove whole entries where one copy or one collision piece is asked | Stops the bake | One copy and collision pieces need REDbridge 0.25.0 or later (0.14.2). Update REDbridge, then **Refresh** |
+| This project has its own copy of a sector, which replaces the game's | Warning | ArchiveXL refuses the scene's removals in that sector. Remove them from the project's sector instead, or leave that sector out of the project |
 | Removed meshes: from far off the game may still draw them | Note | The game's far views are merged meshes of many objects, which a removal can't change (0.14.1) |
 | A removal was left out, not found after a game update | Warning | See [After a game update](doors.html#after-a-game-update) |
 | So many meshes will stop V, bullets and cars | Note | Those meshes will be solid |
@@ -133,6 +137,8 @@ For now the people stand friendly and idle. Walking, sitting and talking are for
 A scene that removes some of the game's own doors bakes them too: the bake writes instructions for ArchiveXL to leave those doors out of the world, with the stand-in copies the game shows of them from afar. A scene can do nothing but remove things; its bake is then one small `.archive.xl` file and no objects. The Bake tab and the list of bakes say both numbers, **0 added, 2 removed**. See [Removing the game's doors](doors.html#baking-the-removals), with a walkthrough.
 
 Meshes, decals and anything else you removed are baked the same way, without stand-ins: they have none. Before a bake, the Bake tab says when a removal takes several copies of a mesh at once, and that removed meshes may still show from far off. See [What a removal takes](doors.html#what-a-removal-takes).
+
+From 0.14.2, a removal also bakes what it takes along (a lid, a bin's contents, a player blocker, things standing on it, and the object's collision pieces, also those in coarser sectors), and can bake one copy of a mesh the game placed as several. Collision pieces and single copies go only in a bake, and need REDbridge 0.25.0 or later. Before the bake, EDGEbuilder finds each part again, as it does the removal. See [What a removal takes along](doors.html#what-a-removal-takes-along) and [One copy of many](doors.html#one-copy-of-many).
 
 A door the scene keeps open, closed or locked is **not** baked: the game's files cannot hold a door's state. See [Opening, closing and locking](doors.html#opening-closing-and-locking).
 
@@ -277,6 +283,26 @@ node edgebuilder/cli.mjs bake my_scene.scene.json --out build/my_scene --pack
 | `--pack` | With `--out`: also packs the bake, so the folder's `packed` part is a mod, ready for a mod manager such as EDGEdeck |
 | `--dry-run` | Does everything but write, and lists what a bake would write |
 | `--json` | Prints one report as JSON, for a program to read: what was left out and why, what is wrong, what was written |
+
+From 0.14.2, `bake` stops with an error when the scene removes one copy of many, or collision pieces, and REDbridge is older than 0.25.0 (an older one would remove whole entries). With `--project`, it warns when the project has its own copy of a sector the scene removes from, since ArchiveXL then refuses those removals.
+
+### Removals from the command line
+
+From 0.14.2, the command line can also edit a scene's removals of the game's own objects, by the same rules as the **Selected Node** panel: what lies at the object's place is taken along, and one copy of many can be chosen. It is made for [REDcode's sector view](../redcode/sectors.html), which names entries from its own view of the game's files, but anyone can run it.
+
+```
+node edgebuilder/cli.mjs removals list --scene my_scene.scene.json
+node edgebuilder/cli.mjs removals add  --scene my_scene.scene.json --sector <sector path> --entry 2614
+node edgebuilder/cli.mjs removals drop --scene my_scene.scene.json --sector <sector path> --entry 2614
+```
+
+| Command | Does |
+|---|---|
+| `removals list` | Lists the scene's removals, all or in one sector (`--sector`), and which kinds of the game's objects can be removed. Needs nothing else |
+| `removals add` | Removes an entry, with what lies at its place (a lid, a bin's contents, its collision pieces), as Selected Node does. `--alone` takes the entry by itself. `--copy <n>` removes one copy of many (counting from 0, so the panel's copy **1** is `--copy 0`), and joins an earlier removal of other copies. Makes the scene file when it isn't there. Needs REDbridge, and takes `--archive`, `--root`, `--bridge` and `--game` as `bake` does |
+| `removals drop` | Takes a removal out of the scene. `--copy <n>` takes out one copy and keeps the others |
+
+Add `--json` for one report a program can read. A kind EDGEbuilder doesn't remove, such as a stand-in or a collision piece on its own, is refused with the reason. If the same scene is open in EDGEbuilder in the game, the game's changes win at its next save, so close it there first. Every option and the report's fields: [`removals`](https://edgemodders.github.io/EDGEbuilder/generated-scenes.html#removals-2026-12-30-15-for-redcodes-sector-view), in EDGEbuilder's docs.
 
 A scene a program writes can say which program wrote it (`generator`), and carry the program's own data on each object (`meta`). EDGEbuilder keeps both when you open and save the scene in the game, copies `meta` to a duplicate, and never bakes them.
 

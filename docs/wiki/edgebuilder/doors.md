@@ -2,8 +2,8 @@
 title: Removing the game's doors
 section: EDGEbuilder
 order: 7.5
-description: "Pick the game's own doors, meshes and decals with EDGEbuilder, remove them from the world as part of a scene, bring them back, bake the removals into a mod so they stay gone, and open, close or lock a door: the World tab, Pick under the cursor, Show tooltip, Decals, pins and Look At, Remove from world, what a removal takes, stand-ins, door states, and walkthroughs."
-reviewed: 2026-12-30
+description: "Pick the game's own doors, meshes and decals with EDGEbuilder, remove them from the world as part of a scene, bring them back, bake the removals into a mod so they stay gone, and open, close or lock a door: the World tab, Pick under the cursor, Show tooltip, Decals, pins and Look At, Remove from world, what a removal takes along (a lid, a bin's contents, its collision), one copy of many, stand-ins, door states, and walkthroughs."
+reviewed: 2026-12-31
 ---
 
 # Removing the game's <span class="y">doors</span>
@@ -18,11 +18,11 @@ Everything else in EDGEbuilder adds things to the world. This page is about taki
 | [Pick under the cursor](#pick-under-the-cursor) | Any mesh the game placed, its details, Drop a copy, and Show tooltip |
 | [Decals](#decals) | Graffiti, posters, stains and road markings |
 | [Pins and Look At](#pins-and-look-at) | Finding what you picked again |
-| [Removing and bringing back](#removing-and-bringing-back) | Remove from world, Restore, Undo, and what a removal takes |
+| [Removing and bringing back](#removing-and-bringing-back) | Remove from world, Restore, Undo, what a removal takes along, and one copy of many |
 | [Stand-ins](#stand-ins) | The copy the game shows in a door's place |
 | [Opening, closing and locking](#opening-closing-and-locking) | A door kept open, closed or locked while your scene is open |
 | [Baking the removals](#baking-the-removals) | Making it last, without EDGEbuilder |
-| [Try it](#try-it-remove-vs-door) | Seven short walkthroughs, graffiti included |
+| [Try it](#try-it-remove-vs-door) | Nine short walkthroughs, graffiti, a crate with its lid and one trash can of two included |
 | [Good to know](#good-to-know) | Quests, saves, game updates, and what comes later |
 
 ## What you need
@@ -33,7 +33,8 @@ Everything else in EDGEbuilder adds things to the world. This page is about taki
 | **Open, close and lock doors** | EDGEbuilder 0.13.2 or later |
 | **Pick under the cursor and Show tooltip** | EDGEbuilder 0.14.0 or later |
 | **Decals, Add Pin and Look At** | EDGEbuilder 0.14.1 or later, with REDnode 0.81.0 or later (0.97.0 or later on game 2.51) |
-| **Bake removals into a mod** | Also [REDbridge](../redbridge/) **0.16.0** or later, a [REDcode](../redcode/) project open in VS Code, and ArchiveXL in the game. Get the newest REDbridge with **Get REDbridge** in EDGEdeck, or **Update REDbridge** in REDnode's Mod Manager |
+| **Take along what belongs to an object, and remove one copy of many** | EDGEbuilder 0.14.2 or later, with [REDbridge](../redbridge/) running: it reads the object's sector to find its parts |
+| **Bake removals into a mod** | Also [REDbridge](../redbridge/) **0.16.0** or later, a [REDcode](../redcode/) project open in VS Code, and ArchiveXL in the game. To bake one copy of many, or collision pieces taken along, REDbridge **0.25.0** or later. Get the newest REDbridge with **Get REDbridge** in EDGEdeck, or **Update REDbridge** in REDnode's Mod Manager |
 
 ## Three kinds of door
 
@@ -62,7 +63,9 @@ The **Selected Node** panel on the World tab says what you picked (before 0.14.0
 - where it is, and which part of the world's files placed it;
 - **Solid: Yes** or **No**, and for a mesh **Collision data: Yes** or **No** (0.14.0; see [Pick under the cursor](#pick-under-the-cursor)). When a mesh's file can't be read, it says so;
 - **warnings**: a door a quest uses (V's own apartment door is one), or a door in one of the game's quest areas;
-- **what a removal would take**, before you remove it (0.14.1): how many copies go with it, and that it may still show from far off. See [What a removal takes](#what-a-removal-takes).
+- **what a removal would take**, before you remove it (0.14.1): how many copies go with it, and that it may still show from far off. See [What a removal takes](#what-a-removal-takes);
+- **Copies**, for a mesh the game places as several copies in one entry: a button for each copy, to remove just one (0.14.2). See [One copy of many](#one-copy-of-many);
+- **Takes along**, a ticked list of what belongs to the object and goes with it: a lid, a bin's contents, things standing on it, its collision (0.14.2). See [What a removal takes along](#what-a-removal-takes-along).
 
 Under the details are the panel's buttons: **Remove from world**, a door's **Open**, **Close** and **Lock**, **Go to** (the camera flies to it), **Look At** and **Add Pin** (see [Pins and Look At](#pins-and-look-at)), and **Open in REDcode**, which opens its sector in REDcode (see [Sectors](sectors.html#open-in-redcode)).
 
@@ -144,7 +147,7 @@ The Scene tab counts what a scene does to the world: **"3 added, 2 removed"** me
 
 A removal follows the scene: it comes back after you load a save, when you open the scene, and when the scene is shown beside the one you edit. Switching EDGEbuilder off in REDnode's Mod Manager brings every door back until it runs again.
 
-Press **Remove from world** with a mesh, a decal or anything else picked, and it works the same way. A door is only the most common case.
+Press **Remove from world** with a mesh, a decal or anything else picked, and it works the same way. A door is only the most common case. From 0.14.2, a removal also takes along the parts that belong to the object, and can take one copy of a mesh the game placed as several. Both are below.
 
 ### What a removal takes
 
@@ -152,10 +155,53 @@ Before you remove one of the game's own objects, the **Selected Node** panel say
 
 | The panel says | Means |
 |---|---|
-| "Its entry places 2 copies of this mesh as one: Remove takes all 2." | The game placed several copies of the mesh as one entry, such as a row of trash cans. A removal takes the whole entry, so every copy goes |
+| "Its entry places 2 copies of this mesh as one: Remove takes all 2, or pick one copy below (that one goes only in a bake)." | The game placed several copies of the mesh as one entry, such as a row of trash cans. A removal takes the whole entry, so every copy goes, unless you choose one copy with the **Copies** row (0.14.2). See [One copy of many](#one-copy-of-many) |
 | "From far off the game may still draw it: far views are merged meshes of many objects, and a removal cannot change them." | Seen from a long way off, the game draws a merged copy of a whole area. A removed mesh can still show in that copy, though it is gone up close |
 
 A door shows neither line: its stand-in goes with it (see [Stand-ins](#stand-ins)). The Bake tab says both again before a bake.
+
+### What a removal takes along
+
+One thing you see in the game is often several things in the game's files: a crate and its lid, a bin and the sand and rubbish in it, an ad stand and the invisible blocker that stops V at it, and the crate's collision, kept apart from the crate. Remove only the crate, and the lid hangs in the air and V still bumps into nothing.
+
+So from 0.14.2, when you pick one of the game's objects, the **Selected Node** panel lists under **Takes along:** what belongs to it, each ticked:
+
+| A row says | Means |
+|---|---|
+| **(on it)** | A part lying on it, such as a crate's lid |
+| **(in it)** | A part inside it, such as the sand and rubbish in a bin |
+| **(same place)** | Something placed at the very same spot, such as a player blocker under an ad stand |
+| **(stands on it)** | A thing standing on it, such as bottles or a milk crate on a lid, two layers up. Only for props up to about 3 × 3 m, so removing a pavement doesn't take everything on it |
+| **collision, 1 piece (its collision)** | The invisible shape the game keeps apart for it, which stops V. **level 1**, **level 2** and so on mark pieces the game keeps in its coarser sectors (see [Sectors](sectors.html#finding-sectors)) |
+
+**Untick** a row to leave that part in the world. **Remove from world** then takes the object and every ticked row. The message says how many parts went with it.
+
+Reading the coarser sectors takes a while the first time in a place, up to about a minute. Until then the panel says **Reading its collision in coarser sectors (2 of 7)...** and the count goes up. Press Remove meanwhile and it waits for them, with the busy bar and **Stop**, so the removal takes those pieces too.
+
+| Part | Live, while your scene is open | In a bake |
+|---|---|---|
+| A lid, a bin's contents, a blocker, things standing on it | Hidden with the object, where the game can hide them | Removed |
+| Collision pieces | **Stay.** The panel says "only in a bake, V may still bump into it until then" | Removed: V walks through where the object stood |
+
+Collision pieces are looked for in the outdoor parts of the world. Inside buildings, the game's sectors are laid out another way, and EDGEbuilder doesn't look in coarser ones there yet.
+
+### One copy of many
+
+Some meshes are placed as several copies in one entry: a row of trash cans, a stack of soda cans. Before 0.14.2, a removal took them all. From 0.14.2, the **Selected Node** panel has a **Copies** row for such an entry:
+
+| Press | Means |
+|---|---|
+| **All 2** (the number of copies) | The whole entry, every copy. Pressed at first |
+| **1**, **2**, ... | Just that copy. The **Takes along** list changes to what belongs to that copy: the second bin's rubbish, not the first's |
+
+Choose a copy and press **Remove from world**. The message says the copy is in the scene's removals and stays in view until you bake: the game can't hide one copy live. Pick the entry again later and the removed copy's button is struck through. Choose another copy and remove it, and it joins the same removal: "the bake removes copies 1, 2". When every copy has been removed one by one, the removal becomes the whole entry.
+
+| | Live | In a bake |
+|---|---|---|
+| One copy | Stays in view | Removed, and the other copies stay |
+| The whole entry | Hidden for some kinds (soda cans); others, such as the row of trash cans, stay in view and the panel says so | Removed |
+
+A click can't pick one copy yet: pick the entry, then choose the copy with the buttons. A row of trash cans can't be clicked at all on game 2.51, so pick it in the [Sector drawer](sectors.html#the-sector-drawer). The row shows up to 16 copies.
 
 ### After a game update
 
@@ -193,6 +239,8 @@ A bake writes the scene's removals into your mod, as instructions for ArchiveXL 
 - A scene can **only** remove things. Its bake has no objects, just the instructions, in one small file (`<scene>.archive.xl`).
 - The **Bake** tab says how many of the game's objects the bake removes and that the mod needs ArchiveXL. After the bake, the bake's line says **"0 added, 2 removed (and their 2 stand-ins)"**, and the list of bakes shows **+0 −2**.
 - From 0.14.1, the Bake tab also says when a removal takes several copies of a mesh at once, and that removed meshes may still show from far off. See [What a removal takes](#what-a-removal-takes). It speaks of stand-ins only for doors and other entities.
+- From 0.14.2, it also says when a removal takes only some copies of an entry, such as "1 removal takes only some copies of an entry (1 of 2)", and what the removals take along: "Taken along: 2 parts at the same place (a lid, a player blocker) and 2 collision pieces, which go only in the bake".
+- One copy of many and collision pieces need REDbridge **0.25.0** or later. An older REDbridge would remove the whole entry instead, so the Bake tab shows an error naming 0.25.0 and doesn't bake. Update REDbridge, then **Refresh**.
 - A removal marked **not found** after a game update is left out, and the Bake tab warns you.
 - Finding the stand-ins reads part of the world's files. The first bake around a place can take half a minute; after that it's quick.
 - Once the bake is in the game, EDGEbuilder knows: opening that scene doesn't hide the doors a second time.
@@ -256,13 +304,32 @@ Find a wall with graffiti or a poster on it, with a scene open.
 5. Press **Remove from world**. The graffiti is gone, and the wall is still there. The Scene tab lists the removal.
 6. Press **Restore** next to it on the Scene tab: the graffiti is back. Press **Remove Pin**.
 
+## Try it: a crate with its lid
+
+Find a cargo crate with a lid in a street, with a scene open, Edit on, and [Pick under the cursor](#pick-under-the-cursor) on.
+
+1. Click the crate. A few seconds later, Selected Node lists under **Takes along:** the lid "(on it)" and "collision, 1 piece (its collision; only in a bake, V may still bump into it until then)", both ticked. Wait for any **Reading its collision in coarser sectors** line to go.
+2. Press **Remove from world**. The crate and its lid are gone. The message says its collision goes only in the bake.
+3. Switch Edit off and walk V into where the crate stood: V still stops there. That is the collision piece, which a bake removes.
+4. Press **Ctrl+Z**: the crate and its lid are back.
+
+## Try it: one trash can of two
+
+1. On the World tab, open **Sectors** and find an entry of a trash can placed twice, shown **×2** in the [Sector drawer](sectors.html#the-sector-drawer). Click it.
+2. Selected Node shows **Copies: All 2, 1, 2**, with All pressed, and what lies in the bins under Takes along.
+3. Press **1**, then **2**: the Takes along list changes to what is in that bin.
+4. With **2** pressed, untick anything you want to keep and press **Remove from world**. The message says copy 2 stays in view until you bake.
+5. Open the **Bake** tab: a line says "1 removal takes only some copies of an entry (1 of 2)". Bake it, and after Pack and Install and a restart, the second bin is gone and the first still stands.
+
 ## Good to know
 
 - **Quests.** Removing a door a quest opens, locks or walks you through can break that mission, or let V into places that aren't finished. EDGEbuilder warns you; it doesn't stop you.
 - **Saves.** A removal isn't written into your save. Without EDGEbuilder running and without a bake, the door is back.
 - **Door states are not baked.** A door stays open, closed or locked only while the scene is open in EDGEbuilder.
 - **Doors far from V.** The doors a click can pick are looked up around V, within 30 m. A click on a door far from V can pick what is behind it instead: walk V nearer, or pick the door in [Sectors](sectors.html).
-- **Copies placed as one, on game 2.51.** A mesh the game places as several copies in one entry, such as the row of trash cans, can't be picked with a click on game 2.51, and doesn't disappear live when you remove it. Pick it in the [Sector drawer](sectors.html#the-sector-drawer), and use **Add Pin** to see where it is. The removal is still kept in the scene, and the bake takes the whole entry.
+- **Copies placed as one, on game 2.51.** A mesh the game places as several copies in one entry, such as the row of trash cans, can't be picked with a click on game 2.51, and doesn't disappear live when you remove it. Pick it in the [Sector drawer](sectors.html#the-sector-drawer), and use **Add Pin** to see where it is. The removal is still kept in the scene, and the bake takes the whole entry, or only the copies you chose (see [One copy of many](#one-copy-of-many)).
+- **Collision stays until the bake.** A removed object's collision pieces are taken along only in a bake. Until then V can bump into the empty spot where it stood.
 - **Picking around the camera** rather than V: the [Sectors](sectors.html) part of the World tab finds what is around the camera. [Pick under the cursor](#pick-under-the-cursor) picks any mesh where you click, and **Drop a copy** copies it into your scene. See [EDGEbuilder's design](https://edgemodders.github.io/EDGEbuilder/world-objects.html) for what comes later.
+- **From outside the game.** EDGEbuilder's command line lists, adds and drops a scene's removals by the same rules as Selected Node, parts and copies included (0.14.2). It is made for REDcode's sector view. See [Baking from the command line](baking.html#removals-from-the-command-line).
 - **Other mods** that load your scene through REDnode see its objects but not yet its removals.
 - **Just want doors gone while you play?** [Remove Doors](remove-doors.html), a small app of its own, does that without scenes, REDbridge or a project.

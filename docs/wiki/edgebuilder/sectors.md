@@ -4,7 +4,7 @@ nav_title: Sectors
 section: EDGEbuilder
 order: 7.6
 description: "World > Sectors in EDGEbuilder: find the pieces the game's world is cut into, see everything one piece places, pick, fly to, pin, hide or remove an entry, and open a sector in REDcode's 3D view."
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 ---
 
 # <span class="y">Sectors</span>: what the game placed, piece by piece
@@ -67,7 +67,8 @@ Click a sector. A drawer opens to the left of the window with everything that se
 | Click it twice | Edit goes on and the camera flies to it. For an entry that places several copies (×3), it flies to the first copy (0.14.1) |
 | **Add Pin** in the panel | A pin at the entry, seen from far off and through walls: the way to see an entry that has no outline. See [Pins and Look At](doors.html#pins-and-look-at) |
 | Press its eye | It disappears from the game until you press the eye again or EDGEbuilder stops |
-| **Remove from world** in the panel | The entry is removed as part of the open scene, and the bake keeps it removed, exactly as with a [door](doors.html#removing-and-bringing-back). **Restore** on the Scene tab brings it back |
+| **Remove from world** in the panel | The entry is removed as part of the open scene, and the bake keeps it removed, exactly as with a [door](doors.html#removing-and-bringing-back). **Restore** on the Scene tab brings it back. From 0.14.2 it takes along what the panel lists under **Takes along** (see [What a removal takes along](doors.html#what-a-removal-takes-along)) |
+| **Copies** in the panel, for a ×2 or ×12 entry | Choose **All** or one copy before **Remove from world**. One copy is removed in a bake only (0.14.2). See [One copy of many](doors.html#one-copy-of-many) |
 
 An entry that places a working door is picked as that door, so it also has **Open**, **Close** and **Lock**.
 
@@ -109,8 +110,9 @@ The numbers above are game 2.5's. Game 2.51 numbered the entries again, so there
 ## Good to know
 
 - **Entries that draw nothing** (a spot for a person, a light channel, a sound area) have nothing to outline. The panel still describes them.
-- **Copies placed as one, on game 2.51.** An entry that places several copies of a mesh (×2, ×12) gets no outline on game 2.51, and doesn't disappear live when you remove it. Use **Add Pin** to see where it is. The panel says how many copies a removal takes.
+- **Copies placed as one, on game 2.51.** An entry that places several copies of a mesh (×2, ×12) gets no outline on game 2.51, and doesn't disappear live when you remove it. Use **Add Pin** to see where it is. The panel says how many copies a removal takes, and its **Copies** row lets you remove just one, in a bake (0.14.2).
+- **Levels and collision.** The game keeps some of an object's collision in coarser sectors, at levels 1 and up, not only beside the object at level 0. From 0.14.2, a removal looks in those too, for the outdoor parts of the world: the panel lists such pieces as "collision, 1 piece, level 1".
 - **Bakes have sectors too.** A thing picked from a bake, yours or another mod's, has its sector read from the mod that holds it, or from your REDcode project before it is packed. Selected Node names the sector, with the details its record gives, and the Sector drawer can open it (0.14.1).
-- **A project that replaces a sector.** If your REDcode project holds its own copy of a sector your scene removes from, ArchiveXL refuses those removals. The Bake tab warns you.
+- **A project that replaces a sector.** If your REDcode project holds its own copy of a sector your scene removes from, ArchiveXL refuses those removals. The Bake tab warns you, and so does the command line's `bake --project` (0.14.2).
 - **For other tools and assistants.** EDGEbuilder offers `select`, `focus` and `scenesEditing` through REDnode, so another tool or an AI assistant can pick an entry in the game or fly the camera to it. REDcode's sector view uses them for **Show in Game**.
 - **A 3D view of a sector** and previews of changes are planned. See [EDGEbuilder's design](https://edgemodders.github.io/EDGEbuilder/world-objects.html).

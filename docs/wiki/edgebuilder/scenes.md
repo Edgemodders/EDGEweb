@@ -3,7 +3,7 @@ title: Scenes and the Library
 section: EDGEbuilder
 order: 7
 description: "How EDGEbuilder keeps your work: previews and scenes, the three places a scene can be kept, the Scene tab, Bring V, the Library tab and its drawer with its filter, deleting a scene, the Objects drawer, and giving a scene to someone else."
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 ---
 
 # Scenes and the <span class="y">Library</span>
@@ -187,6 +187,8 @@ A picked Library bake has a **Delete** of its own, in its row of buttons. That o
 | Click the **trash icon** on a row | Deletes that object, after asking, wherever it and the camera are. In a scene that isn't open, that delete can't be undone |
 
 Use the drawer to find one object in a big scene, or to see what is where.
+
+A row's tooltip says where the object is. For a [path](paths.html), it says **A path** and the path's first point, and a click on the row selects the whole path, not one of its points (0.14.2).
 
 {% include shot.html src="/assets/shots/edgebuilder/scenes-objects.webp" caption="The Objects drawer" shows="The Objects drawer beside the EDGEbuilder panel, titled Objects: 200 Cargo Crates, its line saying 200 objects. Two clicks fly the camera to an object and select it, and the list of crates with a trash icon on each row." %}
 

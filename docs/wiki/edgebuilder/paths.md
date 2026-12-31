@@ -4,7 +4,7 @@ nav_title: Paths
 section: EDGEbuilder
 order: 6.5
 description: "Lay out a path in EDGEbuilder: a row of points in the world for a camera or another tool to follow. New path, P and Shift+P, smooth points and corners, closed paths, Fly along to try a camera move, and how other tools read a path."
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 ---
 
 # <span class="y">Paths</span> for cameras and other tools
@@ -59,10 +59,13 @@ Paths show through walls, and only while Edit is on.
 | Delete a point | Pick it and press **Delete**, or **Delete point** in Selected Object. The point before it is picked next |
 | Make a corner, or smooth again | Pick the point and press **C**, or **Make a corner** in Selected Object |
 | Close the path | Switch **Closed** on in Selected Object: the last point joins the first. Off lets go again |
-| Move or turn the whole path | Click the line between two points. The whole path is selected, with no point picked, and moves and turns as any object |
+| Move or turn the whole path | Click the line between two points, or the path's row in the Scene tab's list or the [Objects drawer](scenes.html#the-objects-drawer). The whole path is selected, with no point picked, and moves and turns as any object. Its gizmo stands at the middle of its points, and a turn goes round that middle |
+| Move the whole path to typed numbers | Select the whole path. The **X**, **Y** and **Z** fields in Selected Object show its first point. Type new numbers and press **Apply**: the whole path moves by the difference. A **Z** 1 m higher raises the path 1 m |
 | Copy the path | Select it and press **Ctrl+D**, or copy and paste it, as on [Arranging a scene](arranging.html) |
 
 Every change is one undo step: **Ctrl+Z** puts it back. Paths can be grouped like other objects.
+
+**Where a path is.** Selected Object says where a path starts, at its first point, and how many points it has. The tooltip of its row in the Objects drawer shows its first point too. A new path with no point yet has no gizmo. Before 0.14.2, the fields and the gizmo used the place the camera was when the path was made, and the row's tooltip said "undefined".
 
 **Smooth or corner.** At a smooth point the path curves through it without loops or overshoot. At a corner it turns sharply. Between two corners the path is a straight line.
 

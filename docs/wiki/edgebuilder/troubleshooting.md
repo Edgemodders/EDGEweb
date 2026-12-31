@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEbuilder
 order: 10
 description: "What to do when EDGEbuilder's pills are red, REDbridge is missing, a search or a drop fails, keys do nothing, the camera is stuck, previews are missing, a pick or a removal goes wrong, or a bake doesn't show, isn't solid or pops in."
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 ---
 
 # Troubleshooting <span class="y">EDGEbuilder</span>
@@ -33,7 +33,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 |---|---|
 | EDGEbuilder isn't in the launcher | A new package is listed only in the Mod Manager. Press **F10**, open the launcher, switch on **Mod Manager**, click **EDGEbuilder**, and switch it on and **Pin to launcher** on. See [Open it and allow its permissions](install.html#3-open-it-and-allow-its-permissions) |
 | EDGEbuilder isn't in the Mod Manager either | It isn't in the game folder. In EDGEdeck, check that EDGEbuilder is ticked and deployed. See [Install EDGEbuilder](install.html#2-install-edgebuilder) |
-| The Mod Manager says EDGEbuilder needs a newer REDnode | EDGEbuilder 0.14.1 needs REDnode 0.81.0 or later, and 0.97.0 or later on game 2.51. Update REDnode. See [What you need](install.html#what-you-need) |
+| The Mod Manager says EDGEbuilder needs a newer REDnode | EDGEbuilder 0.14.2 needs REDnode 0.81.0 or later, and 0.97.0 or later on game 2.51. Update REDnode. See [What you need](install.html#what-you-need) |
 | First pill: **No game** | REDnode isn't connected to a running game. Searching still works, dropping doesn't. Start the game with REDnode deployed |
 | First pill: **Load a save** | EDGEbuilder works in the world, not in the main menu. Load a save |
 | First pill: **Needs Codeware 1.14+** | Add Codeware to EDGEdeck, deploy, and start the game again. In REDnode's Mod Manager, EDGEbuilder's **Requires** line shows a tick when it's right |
@@ -114,6 +114,7 @@ The message line under the pills says why a drop failed:
 | "The scene file could not be read" | The file was damaged. EDGEbuilder set the damaged file aside, beside the scene, with `.unreadable-` and the time added to its name, and started the scene empty. Send us that file when you report it |
 | An object I don't remember placing is in the scene | A scene is kept between sessions, including drops from earlier ones. Select it on the Scene tab and press **Delete** |
 | My scene's previews came back after I took its bake out | That is on purpose: without a bake in the game, the open scene shows its objects as previews again, so you can keep editing. Press **Close** on the Scene tab to take them away. The scene stays saved |
+| A path's gizmo stands where the camera was, its X, Y and Z show the wrong place, or a new path draws a line across the screen | Update EDGEbuilder: from 0.14.2, the fields show the path's first point, the gizmo stands at the middle of its points, and a path with no point has no gizmo. See [Change a path](paths.html#change-a-path) |
 
 ## People
 
@@ -146,7 +147,11 @@ See [Importing a model](importing.html).
 | A click on a wall picks a road, or graffiti picks a road patch out of sight | Update EDGEbuilder: from 0.14.1, a long bent piece is picked only where the click hits it, and a decal only where the click lands inside its box |
 | A click on graffiti picks the wall | Switch **Decals** on, on the World tab. See [Decals](doors.html#decals) |
 | A bare spot near graffiti picks the graffiti, or dirt picks first | A decal is picked by its box, which is often bigger than its picture, and the nearest one wins. Switch **Decals** off to pick the wall |
-| A row of trash cans, or another mesh placed as copies, can't be clicked and doesn't go when removed | On game 2.51, such a mesh gets no outline and isn't hidden live. Pick it in the [Sector drawer](sectors.html#the-sector-drawer) and use **Add Pin** to see it. The bake takes the whole entry |
+| A row of trash cans, or another mesh placed as copies, can't be clicked and doesn't go when removed | On game 2.51, such a mesh gets no outline and isn't hidden live. Pick it in the [Sector drawer](sectors.html#the-sector-drawer) and use **Add Pin** to see it. The bake takes the whole entry, or one copy chosen with the **Copies** row (0.14.2). See [One copy of many](doors.html#one-copy-of-many) |
+| I removed one copy, and it is still there | One copy goes only in a bake: the game can't hide it live. Bake the scene, Pack and Install, and restart |
+| A removed crate is gone, but V still bumps into its place | Its collision piece is taken along only in a bake. Bake it. Before 0.14.2, a removal didn't take the collision at all, and a bake made with an older EDGEbuilder leaves it: pick the object again, check **Takes along**, and bake again. See [What a removal takes along](doors.html#what-a-removal-takes-along) |
+| After a removal, a lid or bottles hang in the air | Update EDGEbuilder: from 0.14.2, a removal takes along what lies on it, what stands on it and what is in it. Make sure those rows are ticked under **Takes along** |
+| Selected Node says "Reading its collision in coarser sectors..." for a long time | The first time in a place, reading the coarser sectors takes up to about a minute. Wait for it: Remove waits too, so the removal takes those pieces |
 | A removal on the Scene tab says **not found** | A game update changed that part of the world, and EDGEbuilder can't find the object by its id or by its file and place. It hides and bakes nothing in its place. Restore it, and pick and remove the object again if it is still there |
 | Selected Node stays on "Collision data: reading..." | Update EDGEbuilder: from 0.14.1 it says Yes, No, or that the file can't be read |
 | The World tab says the registry "knows no part of the world yet" | EDGEbuilder started after your save loaded, so REDnode didn't see that part of the world load. **Load the save again**, or fast travel, and pick the door again |
@@ -155,6 +160,7 @@ See [Importing a model](importing.html).
 | On game 2.51, a scene made on 2.5 removes the wrong thing (a piece of trash instead of a door) | Update EDGEbuilder to 0.14.1. Game 2.51 numbered the objects again, and 0.14.1 finds each removal again by its id, or its file and place. See [After a game update](doors.html#after-a-game-update) |
 | A removed door is back | Removals last while their scene is open in EDGEbuilder, or once baked. Open the scene, or bake it. Switching EDGEbuilder off brings every unbaked door back |
 | The Bake tab says REDbridge "cannot bake removals" | Update REDbridge to 0.16.0 or later: **Get REDbridge** in EDGEdeck, or **Update REDbridge** in REDnode's Mod Manager. Then **Refresh** |
+| The Bake tab says REDbridge "would remove whole entries where one copy or one collision piece is asked" | The scene removes one copy of many, or collision pieces, which need REDbridge 0.25.0 or later. Update REDbridge the same way, then **Refresh**. The command line's `bake` stops with the same error (`redbridge-old`) |
 | A picked floor or wall's drawer says "Its file is not known", with no 3D picture | Update EDGEbuilder: from 0.14.0, a merged mesh (`worldCookedStaticMeshNode`) gets its file from its sector, so it shows in 3D, with its collision data, and **Drop a copy** works |
 | A click on a bake's solid object picks what is behind it | Update EDGEbuilder: from 0.14.0, [Pick under the cursor](doors.html#pick-under-the-cursor) picks it |
 | A baked door is still there in the game | ArchiveXL must be in the game, and the project packed and installed after the bake. ArchiveXL's log (`red4ext\plugins\ArchiveXL`) says "All patches have been applied" for each part of the world it changed |

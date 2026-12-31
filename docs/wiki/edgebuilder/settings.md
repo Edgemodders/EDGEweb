@@ -4,7 +4,7 @@ nav_title: Settings and keys
 section: EDGEbuilder
 order: 9
 description: "A reference for EDGEbuilder: what is on each of its seven tabs, the wiki in the game, every setting, and every key and mouse control."
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 ---
 
 # Settings and <span class="y">keys</span>
@@ -128,7 +128,9 @@ Links to other sites, such as GitHub, don't open inside the drawer: use **Open i
 | **Pick under the cursor** | With Edit on: outlines what a click would pick, picks any mesh or door, and opens its details at the screen's left edge. Remembered | [Pick under the cursor](doors.html#pick-under-the-cursor) |
 | **Show tooltip** | With Edit on: a tooltip that follows the cursor, saying what is under it. Remembered | [Pick under the cursor](doors.html#pick-under-the-cursor) |
 | **Drop a copy** | In a picked object's drawer: drops a copy of it into the open scene | [Pick under the cursor](doors.html#pick-under-the-cursor) |
-| **Remove from world** | Removes the picked door or object from the world, kept in the open scene. Also **Delete**. The panel says first what the removal takes | [Removing and bringing back](doors.html#removing-and-bringing-back) |
+| **Copies** | For a mesh placed as several copies in one entry: **All** or one copy, for Remove. One copy goes only in a bake (0.14.2) | [One copy of many](doors.html#one-copy-of-many) |
+| **Takes along** | What belongs to the picked object and goes with it, ticked: a lid, a bin's contents, things standing on it, its collision. Untick to leave one (0.14.2) | [What a removal takes along](doors.html#what-a-removal-takes-along) |
+| **Remove from world** | Removes the picked door or object from the world, kept in the open scene, with what is ticked under Takes along. Also **Delete**. The panel says first what the removal takes | [Removing and bringing back](doors.html#removing-and-bringing-back) |
 | **Open**, **Close**, **Lock** or **Unlock** | Sets a picked working door, and the open scene keeps it that way | [Opening, closing and locking](doors.html#opening-closing-and-locking) |
 | **Restore** | Brings back a door the scene removes, or puts a kept door back as it was | |
 | **Go to** | Flies the camera to the picked door or object | |

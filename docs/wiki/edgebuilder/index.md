@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEbuilder
 order: 0
 description: "EDGEbuilder, a world builder that runs inside Cyberpunk 2077: place objects and people, arrange them into scenes, and bake scenes into the world. What it does, what it needs, and where to start."
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 ---
 
 # EDGE<span class="y">builder</span>
@@ -35,6 +35,7 @@ EDGEbuilder lets you do it where you can see it: in the game, with the real ligh
 | Keep your work | Save it as a named scene, and open it again later | [Scenes and the Library](scenes.html) |
 | Open up a doorway | Remove one of the game's own doors, see it at once, and bake the removal into your mod | [Removing the game's doors](doors.html) |
 | Clean up a wall | Remove graffiti, posters and stains the game painted on, live and in a bake | [Decals](doors.html#decals) |
+| Clear a spot | Remove a prop the game placed with everything that belongs to it (a lid, what is in it or on it, its collision), or one trash can out of a row | [What a removal takes along](doors.html#what-a-removal-takes-along) |
 | Hold a door open, or shut | Open, close or lock one of the game's doors, kept while your scene is open | [Opening, closing and locking](doors.html#opening-closing-and-locking) |
 | Find what the game placed | Pick any mesh under the cursor, see whether it is solid, and drop a copy of it into your scene. Or list the entries of a streaming sector, and pick, fly to, pin, hide or remove one, or open its sector in REDcode | [Pick under the cursor](doors.html#pick-under-the-cursor), [Sectors](sectors.html) |
 | Make it part of the game | Bake the scene into a mod | [Baking](baking.html) |
@@ -56,7 +57,7 @@ Two words you will meet on every page:
 - **A free camera that leaves V alone.** Fly anywhere to place objects from any angle. V stays where V stood.
 - **Arrange like a 3D program.** Select several objects, group them, duplicate, copy and paste, and undo the last 100 changes.
 - **Nothing is lost.** A scene is saved after every change, and opens again the next time you play.
-- **Take things away too.** Remove the game's own doors, painted-on ones included, and see the doorway open at once. Graffiti, posters, breakable pieces and bent walls go the same way. Restore or Undo brings them back.
+- **Take things away too.** Remove the game's own doors, painted-on ones included, and see the doorway open at once. Graffiti, posters, breakable pieces and bent walls go the same way. A removal takes along what belongs to the thing, a lid, a bin's contents, its collision, and can take one copy out of a row. Restore or Undo brings them back.
 - **Doors that do what your scene needs.** Keep a door open, closed or locked while your scene is open.
 - **See what a place is made of.** Pick anything the game placed with the mouse, see whether it is solid and has collision data, and drop a copy into your scene. Or list everything one piece of the world places, and pick, fly to, pin, hide or remove any of it.
 - **Paths for other tools.** Lay out a camera move in the world, point by point, and try it with Fly along. Other tools, EDGEdirector first, read it from your scene.
@@ -68,20 +69,20 @@ Two words you will meet on every page:
 | To | You need |
 |---|---|
 | Place and arrange objects | Cyberpunk 2077 version 2.5 or 2.51 on PC, [REDnode](../rednode/) 0.81.0 or later (0.97.0 or later on 2.51), Codeware and [REDbridge](../redbridge/) |
-| Bake a scene into a mod, or import a model | Also [REDcode](../redcode/) and [EDGEdeck](../edgedeck/), which run in VS Code (a free code editor), and ArchiveXL. Baking removed doors needs REDbridge 0.16.0 or later |
+| Bake a scene into a mod, or import a model | Also [REDcode](../redcode/) and [EDGEdeck](../edgedeck/), which run in VS Code (a free code editor), and ArchiveXL. Baking removed doors needs REDbridge 0.16.0 or later, and baking one copy of many or collision pieces 0.25.0 or later |
 
 [Install and set up](install.html) has the full list, with versions and links.
 
 ## Status
 
-**Released, as a public preview.** The latest is EDGEbuilder 0.14.1 (2026-12-30), for game 2.5 and 2.51, on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/36627) and [GitHub](https://github.com/Edgemodders/EDGEbuilder/releases). Everything on these pages passed its test in the game, unless a page says otherwise.
+**Released, as a public preview.** The latest is EDGEbuilder 0.14.2 (2026-12-31), for game 2.5 and 2.51, on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/36627) and [GitHub](https://github.com/Edgemodders/EDGEbuilder/releases). Everything on these pages passed its test in the game, unless a page says otherwise.
 
 | | |
 |---|---|
-| **Works today** | Meshes and entities from the game, your mods and your REDcode project. People (NPCs). The editor camera. Groups, copy and paste, undo. Named scenes, with an id other tools find them by, and Delete. Paths, with Fly along. Baking into a REDcode project, with solid meshes and a draw distance for each object. Bakes kept in the EDGE Library. Importing your own 3D model. Removing the game's own doors, meshes, decals and destruction nodes, live and baked, found again after a game update. Opening, closing and locking doors while a scene is open. World > Sectors, pins, Look At and Open in REDcode. Choosing between several open REDcode projects. Previews in 3D and the Explorer. Pick under the cursor, with Solid and Collision data, and Drop a copy. The wiki inside the game. A command line that checks and bakes a scene file with the game closed, and a JSON Schema for each scene format |
+| **Works today** | Meshes and entities from the game, your mods and your REDcode project. People (NPCs). The editor camera. Groups, copy and paste, undo. Named scenes, with an id other tools find them by, and Delete. Paths, with Fly along. Baking into a REDcode project, with solid meshes and a draw distance for each object. Bakes kept in the EDGE Library. Importing your own 3D model. Removing the game's own doors, meshes, decals and destruction nodes, live and baked, found again after a game update, with what belongs to them (a lid, a bin's contents, things standing on them, their collision) and one copy of many in a bake. Opening, closing and locking doors while a scene is open. World > Sectors, pins, Look At and Open in REDcode. Choosing between several open REDcode projects. Previews in 3D and the Explorer. Pick under the cursor, with Solid and Collision data, and Drop a copy. The wiki inside the game. A command line that checks and bakes a scene file with the game closed, and lists, adds and drops its removals, and a JSON Schema for each scene format |
 | **Not baked yet** | People and paths. People show while EDGEbuilder is running; paths are data for other tools. A bake leaves both out |
 | **A first probe** | Tools: another REDnode package can add a tool in a drawer of EDGEbuilder's. For tool makers; a Tools tab comes later |
-| **Coming next** | Places for quests (spots, trigger areas and map markers a quest can use), and removing any object the game placed. Then, for big scenes a program writes, the level of detail a baked object is drawn at, and collision boxes. Then lights and the rest of the game's kinds of object |
+| **Coming next** | Places for quests (spots, trigger areas and map markers a quest can use). Then, for big scenes a program writes, the level of detail a baked object is drawn at, and collision boxes. Then lights and the rest of the game's kinds of object |
 | **Planned, not started** | Importing a model again each time you save it (Watch). Placing lights, decals, effects and sounds. Favourites and prefabs. Working on a scene in REDcode with the game closed |
 
 EDGEbuilder is inspired by World Builder by keanuWheeze, a Cyber Engine Tweaks mod that showed a world editor can live inside the running game. EDGEbuilder is its own design and uses none of World Builder's code, files or data.
@@ -111,10 +112,10 @@ EDGEbuilder is an add-on that [REDnode](../rednode/) runs inside the game. REDno
 | [Arranging a scene](arranging.html) | Several objects at once, groups, duplicate, copy, cut and paste, undo and redo |
 | [Paths](paths.html) | Paths for a camera or another tool: New path, P and Shift+P, corners, Fly along, and how other tools read them |
 | [Scenes and the Library](scenes.html) | Previews and scenes, where scenes are kept, the Scene tab, Bring V, the Library tab, its drawer and filter, deleting a scene, the Objects drawer |
-| [Removing the game's doors](doors.html) | The World tab, picking a door, Pick under the cursor and Show tooltip, decals, pins and Look At, Remove from world, what a removal takes, Restore, stand-ins, baking the removals, and opening, closing and locking, with walkthroughs |
+| [Removing the game's doors](doors.html) | The World tab, picking a door, Pick under the cursor and Show tooltip, decals, pins and Look At, Remove from world, what a removal takes along, one copy of many, Restore, stand-ins, baking the removals, and opening, closing and locking, with walkthroughs |
 | [Sectors](sectors.html) | World > Sectors: finding the game's streaming sectors, the Sector drawer, picking, pinning, hiding and removing an entry, Open in REDcode |
 | [Remove Doors](remove-doors.html) | A small REDnode app of its own, beside EDGEbuilder: remove doors near V while you play, no REDbridge or project needed |
-| [Baking](baking.html) | Turning a scene into a mod: what you need, solid objects, draw distance, sharing, bakes in the Library, the command line |
+| [Baking](baking.html) | Turning a scene into a mod: what you need, solid objects, draw distance, sharing, bakes in the Library, the command line and its removals |
 | [Settings and keys](settings.html) | Every tab, setting, key and mouse control, and the wiki in the game. In the game, the About tab is a one-page quickstart |
 | [Troubleshooting](troubleshooting.html) | What to do when something goes wrong |
 
