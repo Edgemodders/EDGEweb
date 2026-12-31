@@ -12941,6 +12941,7 @@ window.EDGE_STATUS = {
     ],
     "gatesBy": "EDGEfx session (Claude), 2026-12-28",
     "byRun": [
+     "EDGEfx's app 0.2.3, play, stop and swap as assistants' tools in a granted test session (FX34): passed by EDGEweb's run in the game on 2026-12-30 (92bc695, REDnode 0.107.0)",
      "Search and Filter in the side bar views (filled funnel, the state line, folds by the owner's rule): passed by EDGEweb's run on 2026-12-28 (7dcf6df)",
      "The wiki's book in the side bar's header, put in by packaging: passed by EDGEweb's run on 2026-12-24 (EDGEkit 1.143.4)",
      "The filled magnifier while a search is on: passed by EDGEweb's run on 2026-12-28 (589e164)",
@@ -12959,10 +12960,10 @@ window.EDGE_STATUS = {
     {
      "name": "Plays in a granted test session: fx_pack, then EDGEfx's app 0.2.3's play, stop and swap through REDnode (the split of fx_play)",
      "steps": 4,
-     "status": "partly run",
-     "waits": "other",
+     "status": "passed",
+     "ranBy": "script",
      "ref": "FX34",
-     "note": "Waits on REDnode. EDGEweb's run, 2026-12-29 23:04 (REDnode 0.106.3, app 0.2.3, a test session with all six boxes): fx_pack as expected, no ask; then test_call had no tool edgefx__swap, since REDnode keeps mods' own tools out of test sessions (its docs/mcp.md). Steps 1 (second half) to 3 not run; EDGEweb told REDnode's session. Not a fault in EDGEfx. Built 2026-12-29 (cf35734) at the owner's yes (n1229-q1): EDGEfx's app 0.2.3 offers play, stop and swap as REDnode tools (hello read only); swap takes only edgefx_try.archive. Waits on EDGEdeck's next deploy (in its library as edgefx-app-for-rednode; the 0.2.2 Install App put in the game goes to EDGEdeck's backup folder), then EDGEweb's run in a granted test session. By script: unit tests (150) and npm run smoke:mcp (fx_pack). docs/testing.md, Plays in a granted test session"
+     "note": "Passed by EDGEweb's run, 2026-12-30 19:52 (92bc695, REDnode 0.107.0, app 0.2.3): steps 1 to 3, fx_pack with no ask, then edgefx__swap, edgefx__play (the blue fire 4 m ahead) and edgefx__stop in a granted test session, and another archive refused. Step 4 is REDnode's own rule (a mod's tool that is not read-only always asks), not EDGEfx's. Earlier: EDGEweb's run, 2026-12-29 23:04 (REDnode 0.106.3, app 0.2.3, a test session with all six boxes): fx_pack as expected, no ask; then test_call had no tool edgefx__swap, since REDnode keeps mods' own tools out of test sessions (its docs/mcp.md). Steps 1 (second half) to 3 not run; EDGEweb told REDnode's session. Not a fault in EDGEfx. Built 2026-12-29 (cf35734) at the owner's yes (n1229-q1): EDGEfx's app 0.2.3 offers play, stop and swap as REDnode tools (hello read only); swap takes only edgefx_try.archive. Waits on EDGEdeck's next deploy (in its library as edgefx-app-for-rednode; the 0.2.2 Install App put in the game goes to EDGEdeck's backup folder), then EDGEweb's run in a granted test session. By script: unit tests (150) and npm run smoke:mcp (fx_pack). docs/testing.md, Plays in a granted test session"
     },
     {
      "name": "Sound from an effect: the game's own sounds and the modder's own, the probe (before Add Sound)",
@@ -12970,7 +12971,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX33",
-     "note": "EDGEweb's run, 2026-12-30: test 2 step 5 passed by EDGEweb's run; step 6's game side as expected, the custom sound's event posted each time effect 4 began, at 4 m and 11.8 m (it shows as its slot, mod_sfx_low_occlusion). Left for the owner: hearing where it comes from, and step 7's distance. Test 2's chirp went into the game through EDGEdeck (edgefx-sound-probe-chirp, a REDmod), deployed by EDGEweb with the owner's yes on 2026-12-30 at 03:42, so test 2 starts with Run Game. EDGEweb's run in the game, 2026-12-29 (7dcf6df): each sound part posts its event at play, but Stop never posted the roar's stop event (EDGEfx's app ends an effect with Kill; BreakLoop would run on to it, a new app version for Add Sound). Left: the owner's ears (where the sounds come from, whether the roar ends) and test 2. EDGEweb's script, 2026-12-28 on a74091b: the four pages say what was built (the editor half). What they sound like in the game is the owner's. Built 2026-12-27 for the owner's ask: an effect that plays an EDGEwave sound or a sound file of the modder's own, from where it plays. Four effects in the Desk folder Sound probe (tools/build-sound.mjs in the probe's folder): game effects with sound parts added (effectTrackItemSound in events), one with the modder's own chirp made into a REDmod custom sound by EDGEwave's sound_custom. Not known: whether the sound plays from the effect's place, whether a looping one stops with it, whether a custom sound plays from an effect. docs/testing.md, Sound in an effect, the probe"
+     "note": "Left for the owner: test 1's four listening steps (where each sound comes from, whether the roar stops), and test 2's steps 6 and 7 (hearing the chirp from the sparks, quieter far away). EDGEweb's run, 2026-12-30: test 2 step 5 passed by EDGEweb's run; step 6's game side as expected, the custom sound's event posted each time effect 4 began, at 4 m and 11.8 m (it shows as its slot, mod_sfx_low_occlusion). Left for the owner: hearing where it comes from, and step 7's distance. Test 2's chirp went into the game through EDGEdeck (edgefx-sound-probe-chirp, a REDmod), deployed by EDGEweb with the owner's yes on 2026-12-30 at 03:42, so test 2 starts with Run Game. EDGEweb's run in the game, 2026-12-29 (7dcf6df): each sound part posts its event at play, but Stop never posted the roar's stop event (EDGEfx's app ends an effect with Kill; BreakLoop would run on to it, a new app version for Add Sound). Left: the owner's ears (where the sounds come from, whether the roar ends) and test 2. EDGEweb's script, 2026-12-28 on a74091b: the four pages say what was built (the editor half). What they sound like in the game is the owner's. Built 2026-12-27 for the owner's ask: an effect that plays an EDGEwave sound or a sound file of the modder's own, from where it plays. Four effects in the Desk folder Sound probe (tools/build-sound.mjs in the probe's folder): game effects with sound parts added (effectTrackItemSound in events), one with the modder's own chirp made into a REDmod custom sound by EDGEwave's sound_custom. Not known: whether the sound plays from the effect's place, whether a looping one stops with it, whether a custom sound plays from an effect. docs/testing.md, Sound in an effect, the probe"
     },
     {
      "name": "Connect an Assistant: a Connect row for each assistant found, seven of them (EDGEfx 0.1.1)",
@@ -12979,7 +12980,7 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "FX32",
      "ranBy": "script",
-     "note": "2026-12-30: steps 2, 3, 5, 7 and 8 skipped, not tried: the owner has none of Codex, Gemini CLI, Cursor, Windsurf and OpenCode (their words on REDcode's Current Tests page, relayed by EDGEweb). Left for the owner: steps 1, 4 and 6 (Claude Code and Claude Desktop). Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
+     "note": "Left for the owner: steps 1, 4 and 6, the list, Connect Claude Code and Connect Claude Desktop (4 and 6 write their real settings). 2026-12-30: steps 2, 3, 5, 7 and 8 skipped, not tried: the owner has none of Codex, Gemini CLI, Cursor, Windsurf and OpenCode (their words on REDcode's Current Tests page, relayed by EDGEweb). Left for the owner: steps 1, 4 and 6 (Claude Code and Claude Desktop). Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
     },
     {
      "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.4)",
@@ -13009,15 +13010,15 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX30",
-     "note": "Steps 1 to 6 passed by EDGEweb's runs in the game (step 1 again on f911039 with lib_sparks_welding_big_01's sparks_long_lifetime, 2026-12-29); step 7, with the owner's own Claude Code, is left. EDGEweb's run in the game on 589e164, 2026-12-28: test 2 (Play Live lit) passed; test 1 steps 2 to 6 as expected, step 1 unsure (sparks_main_cone is that small in the game: the step takes bigger sparks since f911039), step 7 the owner's. EDGEweb's nightly run on 589e164, 2026-12-28: the page half as expected, step 4's picture drawn ($0.11, the owner's yes), the Starts at boxes faded while Remove asks; Play Live not pressed (it asks at the desk), so the looks in the game, step 7 and test 2 stay open. EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
+     "note": "Left for the owner: step 7, fx_parts with their own Claude Code. Steps 1 to 6 passed by EDGEweb's runs in the game (step 1 again on f911039 with lib_sparks_welding_big_01's sparks_long_lifetime, 2026-12-29); step 7, with the owner's own Claude Code, is left. EDGEweb's run in the game on 589e164, 2026-12-28: test 2 (Play Live lit) passed; test 1 steps 2 to 6 as expected, step 1 unsure (sparks_main_cone is that small in the game: the step takes bigger sparks since f911039), step 7 the owner's. EDGEweb's nightly run on 589e164, 2026-12-28: the page half as expected, step 4's picture drawn ($0.11, the owner's yes), the Starts at boxes faded while Remove asks; Play Live not pressed (it asks at the desk), so the looks in the game, step 7 and test 2 stay open. EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
     },
     {
      "name": "Play Live, lit in any theme (EDGEfx 0.1.1)",
      "steps": 4,
-     "status": "not run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "ref": "FX30",
-     "note": "Seen in the docs' pictures on 2026-12-20: in the REDnode HUD theme a lit Play Live looked unlit. Now a ring past a gap (media/buttons.css), seen in the smoke test's picture. docs/testing.md, Play Live, lit in any theme"
+     "note": "Passed by EDGEweb's run in the game on 589e164, 2026-12-28: all four steps (in nextRelease.byRun since). Seen in the docs' pictures on 2026-12-20: in the REDnode HUD theme a lit Play Live looked unlit. Now a ring past a gap (media/buttons.css), seen in the smoke test's picture. docs/testing.md, Play Live, lit in any theme"
     },
     {
      "name": "Game Tab: the game in a tab beside the effect's page (EDGEfx 0.0.33)",
@@ -13113,7 +13114,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "waits": "owner",
      "ref": "FX17",
-     "note": "The owner's run, 2026-12-19, on 0.0.20: steps 1 to 4 work. Steps 5 to 7, in the game, are put off at the owner's word and hold nothing up: they need the gun or a save near the attack. For a Blackwall in another colour, as a mod. By script: npm run smoke, 66 of 66, puts a copy in place of the game's own, recolours four found effects into a project, and sees the tabs back after a reload. Not seen in the game: whether it plays the replaced ones"
+     "note": "Left for the owner: steps 5 to 7, in the game, put off at their word (they need the gun or a save near Songbird's attack). The owner's run, 2026-12-19, on 0.0.20: steps 1 to 4 work. Steps 5 to 7, in the game, are put off at the owner's word and hold nothing up: they need the gun or a save near the attack. For a Blackwall in another colour, as a mod. By script: npm run smoke, 66 of 66, puts a copy in place of the game's own, recolours four found effects into a project, and sees the tabs back after a reload. Not seen in the game: whether it plays the replaced ones"
     },
     {
      "name": "An effect's light takes its colour, and the Blackwall's colours (EDGEfx 0.0.19)",
@@ -13422,7 +13423,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX30",
-     "what": "In the F5 window with EDGEfx 0.1.1: Parts on your purple burst (7 steps, one draws a picture for about $0.11), then Play Live's ring in the REDnode HUD theme (4 steps); on the Current Tests page",
+     "what": "Ask your own Claude Code to add the sparks of a small explosion to your purple burst at 0.3 s and play it (fx_parts, Parts step 7, 1 step; EDGEweb's runs passed the other six and Play Live's ring; on the Current Tests page)",
      "since": "2026-12-20"
     },
     {
@@ -13457,7 +13458,7 @@ window.EDGE_STATUS = {
      "FX32",
      "FX33"
     ],
-    "counted": "2026-12-28"
+    "counted": "2026-12-30"
    }
   },
   {
