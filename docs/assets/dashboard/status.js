@@ -12475,7 +12475,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 17,
+   "ownerSeq": 18,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12635,6 +12635,14 @@ window.EDGE_STATUS = {
      "ref": "ES11"
     },
     {
+     "name": "B3: solid objects (EDGEspace for REDnode 0.1.0, the level Solid Objects)",
+     "steps": 15,
+     "status": "not run",
+     "note": "EDGEspace docs/testing.md. 23 objects: solids, points on solids, pictures, large and far ones, and eight crates that try other brightnesses and materials. Built on 2026-12-30 and checked outside the game on real game files. The material was not seen in the game before. It waits for a yes to put the level in the game",
+     "waits": "owner",
+     "ref": "ES18"
+    },
+    {
      "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
      "steps": 12,
      "status": "passed",
@@ -12653,7 +12661,8 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's next editor run: two small mends, 7 steps (ES17)"
+    "EDGEweb's next editor run: two small mends, 7 steps (ES17)",
+    "A yes from the owner to put the level of solid objects in the game (ES18)"
    ],
    "ownerActions": [
     {
@@ -12753,6 +12762,11 @@ window.EDGE_STATUS = {
     {
      "ref": "ES17",
      "what": "Two small mends in the editor (E4): EDGEweb runs its 7 steps, no game needed (Current Tests page, ES17). Nothing for you to do",
+     "since": "2026-12-30"
+    },
+    {
+     "ref": "ES18",
+     "what": "Solid objects (B3) are built, and a test level for them, Solid Objects, is in EDGEdeck's library, switched off. Say yes to put it in the game, through EDGEdeck with the game closed; then EDGEweb runs its 15 steps in the next test session you allow",
      "since": "2026-12-30"
     }
    ],

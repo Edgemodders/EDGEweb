@@ -371,13 +371,14 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30 and not run in the game. Nothing is released.",
    "left": [
-    "Solid objects, objects V can walk on, and the Blackwall at the edges",
+    "The test of solid objects in the game, objects V can walk on, and the Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "EDGEweb's next editor run (E4)"
+    "EDGEweb's next editor run (E4)",
+    "A yes from the owner to put the test level of solid objects in the game"
    ],
    "links": [
     {
@@ -731,6 +732,97 @@ window.EDGE_PHASES["EDGEspace"] = {
      "report": "What stands at each of the twelve places, at 400, 200 and 60 m. No box has to look right for the test to be of use.",
      "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3), all 7 steps. Boxes 2 and 3 stood whole at 400, 200 and 60 m: the setting UnRevealTime below 0 is the mend. Every other box far from V was lifted.",
      "source": "EDGEspace docs/testing.md, \"B2-FAR: what lifts far points, in the game\""
+    },
+    {
+     "name": "B3: solid objects (EDGEspace for REDnode 0.1.0)",
+     "where": "in the game",
+     "status": "not run",
+     "ref": "ES18",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "Whether solids show in their own colours and light, with and without points on them, near, large and 2 km away; and which of eight other looks suits best.",
+     "needs": [
+      "REDnode, and EDGEspace for REDnode 0.1.0 (in the dev PC's game)",
+      "The level Solid Objects, put in through EDGEdeck before the game starts (it waits for the owner's yes)"
+     ],
+     "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. Do not save inside the level. If anything goes wrong, load your own save.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10 and switch on **EDGEspace** in the launcher.",
+       "expect": "Its window lists `Solid Objects`."
+      },
+      {
+       "n": "2",
+       "do": "Click **Enter** beside `Solid Objects`.",
+       "expect": "V stands in the level within about 15 seconds."
+      },
+      {
+       "n": "3",
+       "do": "Look ahead, about 14 m.",
+       "expect": "Look: does a row of five stand there, from left to right a crate, a box, a ring, a pyramid with points on it and a box with points on it?"
+      },
+      {
+       "n": "4",
+       "do": "Look: is the box a solid with smooth colours, blue-green at its foot and purple at its top, neither black nor a white glare?",
+       "expect": "As the step says."
+      },
+      {
+       "n": "5",
+       "do": "Look: is the letter F on every side of the crate upright and the right way round?",
+       "expect": "As the step says."
+      },
+      {
+       "n": "6",
+       "do": "Look: are the sides on V's right brighter than the sides facing V, on all five, and is the light on the ring smooth?",
+       "expect": "As the step says."
+      },
+      {
+       "n": "7",
+       "do": "Walk round the crate, close by.",
+       "expect": "Look: is it closed, with no side missing or see-through?"
+      },
+      {
+       "n": "8",
+       "do": "Look at the pyramid and the box with points.",
+       "expect": "Look: are the points whole dots, with the solid showing between them?"
+      },
+      {
+       "n": "9",
+       "do": "Behind the row stand two more crates, one turned a quarter and one an eighth.",
+       "expect": "Look: are their bright sides on V's right too?"
+      },
+      {
+       "n": "10",
+       "do": "Look to the right, about 24 m off.",
+       "expect": "Look: does a plain box 3 m wide hide a smaller box of points behind it, until V walks round it?"
+      },
+      {
+       "n": "11",
+       "do": "Look ahead again.",
+       "expect": "Look: do a tower 24 m wide (left), a ring 30 m across with points on it (middle) and a pyramid 50 m wide with points on it (right) stand whole? And farther off, a tower at 700 m to the left and a pyramid 240 m wide, 2 km away, to the right?"
+      },
+      {
+       "n": "12",
+       "do": "Press F10 and run through the large ring.",
+       "expect": "Look: does everything stay whole and in place, with nothing flickering?"
+      },
+      {
+       "n": "13",
+       "do": "Go back to the arrival and turn left. Eight crates stand in a line, 16 m away, number 1 the farthest to the left. Write for each: does it show, are its colours those of the crate of step 3, and is it brighter or darker? Which one looks best?",
+       "expect": "Which of the eight looks best, in your words."
+      },
+      {
+       "n": "14",
+       "do": "Look: does the game run as smoothly here as in Many Objects? Write the frame rate if you can see it.",
+       "expect": "As the step says."
+      },
+      {
+       "n": "15",
+       "do": "Press F10 and click **Leave**.",
+       "expect": "V stands on the street of the start."
+      }
+     ]
     }
    ]
   }
