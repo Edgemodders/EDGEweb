@@ -4,7 +4,7 @@ nav_title: Overview
 section: REDbridge
 order: 0
 description: "REDbridge, the helper program that reads and writes Cyberpunk 2077's game files for the other EDGE tools: what it is, whether you need to do anything, whether it is safe, and its status."
-reviewed: 2026-12-22
+reviewed: 2026-12-30
 ---
 
 # RED<span class="y">bridge</span>
@@ -70,7 +70,7 @@ REDbridge needs Microsoft's free .NET 10 runtime. EDGEdeck and REDnode install i
 | **Runs on** | Windows, 64-bit, with the .NET 10 runtime |
 | **Game version** | 2.5 and 2.51. On a game kept at 2.31, see [Game 2.31](install.html#game-231) |
 | **Used by** | EDGEdeck, REDcode, REDnode, EDGEbuilder, EDGEmat, EDGEwave, EDGEquest and EDGEchat |
-| **In the game** | The baking it does for EDGEbuilder passed its tests in game 2.5: baked objects are in the world, solid, and drawn at the distance the scene sets. On 2.51, 0.25.0's particles, effects, decals, collision, copies and removals were seen working in the game; lights and changes to the game's own things are not yet seen there ([details](building.html#what-has-been-seen-in-the-game)) |
+| **In the game** | The baking it does for EDGEbuilder passed its tests in game 2.5: baked objects are in the world, solid, and drawn at the distance the scene sets. On 2.51, 0.25.0's particles, effects, decals, lights, collision, copies, removals, and moves, scales and new meshes of the game's own things were seen working in the game; a changed look or character is not yet seen there ([details](building.html#what-has-been-seen-in-the-game)) |
 | **On Linux** | Under Proton, the build with .NET inside (0.22.0 and later) runs in the game's prefix. A Linux program of its own is planned, not scheduled |
 
 What changed in each release is in the [changelog](https://github.com/Edgemodders/REDbridge/blob/main/CHANGELOG.md).

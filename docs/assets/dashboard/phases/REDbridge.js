@@ -832,6 +832,70 @@ window.EDGE_PHASES["REDbridge"] = {
     }
    ],
    "updated": "2026-12-30"
+  },
+  "#36": {
+   "summary": "A model imported over the game's particle mesh, for EDGEfx's 3D effects: `project.import`'s `layout: \"template\"` gives it the template's whole vertex layout, and every model import warns about a piece with no vertex colour.",
+   "built": "On main, not released: `layout: \"template\"` (719e366, f3ca0cc) and the vertex colour warning, `mesh.warnings` (9339633). Both ride in 0.26.0.",
+   "requests": [
+    36
+   ],
+   "left": [
+    "EDGEfx's retest of the 20-piece burst that crashed (about 03:00 on 2026-12-31), to say whether the layout matters there; #36 stays open until then"
+   ],
+   "notes": "The offline check (10 checks, plus 3 for the warning) and the probe pass against `base\\fx\\meshes\\fx_curved_plane.mesh`. In the game the real cause of EDGEfx's invisible pieces was its GLBs: with no COLOR_0 the import writes the colour stream as zeros, alpha 0, and a particle material draws that transparent. A plain import with a white vertex colour drew too, so the layout is not needed to draw.",
+   "tests": [
+    {
+     "name": "EDGEfx's FX35, steps 10 to 18, in the game",
+     "status": "partly run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "a few minutes a step, during EDGEweb's nightly test session",
+     "cost": "nothing",
+     "what": "One particle emitter per step, each with a different mesh, to see which draws. EDGEfx's test: its steps and results are EDGEfx's own; listed here as they bear on REDbridge",
+     "needs": [
+      "Game 2.51 with REDnode 0.107.0",
+      "EDGEfx's effects test files",
+      "REDbridge from main, 719e366 or later"
+     ],
+     "before": "EDGEweb's nightly test session with the game running; no deploy.",
+     "steps": [
+      {
+       "n": 10,
+       "do": "An emitter draws EDGEfx's piece imported with layout \"template\".",
+       "expect": "The piece shows (it did not: its GLB had no vertex colour)",
+       "done": true
+      },
+      {
+       "n": 13,
+       "do": "An emitter draws fx_curved_plane exported by REDbridge and imported back with layout \"template\".",
+       "expect": "It shows",
+       "done": true
+      },
+      {
+       "n": 15,
+       "do": "An emitter draws EDGEfx's triangle with a white vertex colour.",
+       "expect": "It shows",
+       "done": true
+      },
+      {
+       "n": 18,
+       "do": "An emitter draws the white triangle imported without layout \"template\".",
+       "expect": "It shows (it did: the layout is not needed to draw)",
+       "done": true
+      },
+      {
+       "n": 19,
+       "do": "EDGEfx's burst of 20 pieces that crashed before is run again.",
+       "expect": "No crash; EDGEfx says whether the layout matters for it",
+       "done": false
+      }
+     ]
+    }
+   ],
+   "updated": "2026-12-30",
+   "waitsOn": [
+    "EDGEfx's burst retest"
+   ]
   }
  }
 };

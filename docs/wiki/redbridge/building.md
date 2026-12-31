@@ -4,7 +4,7 @@ nav_title: Building into the world
 section: REDbridge
 order: 2
 description: "A short guide for tool makers and hand-written scenes: bake lights, effects, decals and solid objects into the game's world, copy the game's own things, and move or remove what the game placed, with REDbridge 0.25.0 and later."
-reviewed: 2026-12-22
+reviewed: 2026-12-30
 ---
 
 # Building into the <span class="y">world</span>
@@ -120,13 +120,14 @@ The assistant looks the entries up, writes the scene, and tells you what was wri
 
 ## What has been seen in the game
 
-On game 2.51, with REDbridge's own test on 2026-12-15 and EDGEbuilder's on 2026-12-22:
+On game 2.51, with REDbridge's own tests on 2026-12-15 and 2026-12-30 and EDGEbuilder's on 2026-12-22:
 
 | Seen working | Not yet seen in the game |
 |---|---|
-| Particles, effects, decals | Lights: a fix is in 0.25.0, not yet retested |
-| Invisible collision blocks, and meshes with a fitted collision box | Occluders (they draw nothing, so they cannot be judged by eye) |
-| Copies of a mesh, a destructible and an entity | Changes: moves, scales, new meshes, looks and characters |
+| Particles, effects, decals, and lights (0.25.0) | Occluders (they draw nothing, so they cannot be judged by eye) |
+| Invisible collision blocks, and meshes with a fitted collision box | Changes of a look (appearance) or a character (record) |
+| Copies of a mesh, a destructible and an entity | |
 | Removals: whole things, single copies, single collision shapes | |
+| Changes: a single copy moved, a mesh scaled, a mesh given another mesh | |
 
 The [changelog](https://github.com/Edgemodders/REDbridge/blob/main/CHANGELOG.md) says what changed in each release.
