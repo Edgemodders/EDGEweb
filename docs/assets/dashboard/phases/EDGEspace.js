@@ -417,9 +417,9 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31 and not run in the game. Nothing is released.",
    "left": [
-    "The Blackwall at the edges",
+    "The test of the Blackwall in the game, and the look it gets from it",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -968,7 +968,71 @@ window.EDGE_PHASES["EDGEspace"] = {
       }
      ],
      "result": "Run by EDGEweb on 2026-12-31: every step as expected. The three spares of step 15 were not needed."
+    },
+    {
+     "name": "B5: the Blackwall (EDGEspace for REDnode 0.1.0)",
+     "where": "in the game",
+     "status": "not run",
+     "ref": "ES21",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "Whether a wall of points shows at a level's edges, from 400 m and from close by, and which of four looks is best.",
+     "needs": [
+      "REDnode, and EDGEspace for REDnode 0.1.0 (in the dev PC's game)",
+      "The level Blackwall, put in through EDGEdeck before the game starts (it waits for the owner's yes)"
+     ],
+     "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. Do not save inside the level. If anything goes wrong, load your own save.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10 and switch on **EDGEspace** in the launcher.",
+       "expect": "Its window lists `Blackwall`."
+      },
+      {
+       "n": "2",
+       "do": "Click **Enter** beside `Blackwall`. Close the overlay with F10.",
+       "expect": "V stands in the level within about 15 seconds."
+      },
+      {
+       "n": "3",
+       "do": "Look ahead, at side 1, and take a picture.",
+       "expect": "Look: does a red wall stand on the ground there, whole, from corner to corner? Write how it looks."
+      },
+      {
+       "n": "4",
+       "do": "Turn right three times, a quarter each time, and do the same for sides 2, 3 and 4.",
+       "expect": "How each looks, in your words."
+      },
+      {
+       "n": "5",
+       "do": "Look: which side looks most like a Blackwall from here?",
+       "expect": "As the step says."
+      },
+      {
+       "n": "6",
+       "do": "Go to each side's middle, to the crate that stands 20 m before the wall, and take a picture that has the crate and the wall in it. The crate is 4 m tall.",
+       "expect": "Look: does the wall look good from close by too, about 11 times as tall as the crate? Write how the four differ."
+      },
+      {
+       "n": "7",
+       "do": "Walk through one of the walls, no more than 50 m, and look back. Nothing stops V, and the ground goes on.",
+       "expect": "Look: does the wall look the same from behind?"
+      },
+      {
+       "n": "8",
+       "do": "Look: does the game run as smoothly here as in Solid Objects? Write the frame rate if you can see it.",
+       "expect": "As the step says."
+      },
+      {
+       "n": "9",
+       "do": "Press F10 and click **Leave**.",
+       "expect": "V stands on the street of the start."
+      }
+     ]
     }
+   ],
+   "waitsOn": [
+    "A yes from the owner to put the test level of the Blackwall in the game"
    ]
   }
  }

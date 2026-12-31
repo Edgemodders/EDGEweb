@@ -12769,7 +12769,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 20,
+   "ownerSeq": 21,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12817,7 +12817,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: the Blackwall is not built. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall is built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12945,6 +12945,14 @@ window.EDGE_STATUS = {
      "ref": "ES11"
     },
     {
+     "name": "B5: the Blackwall (EDGEspace for REDnode 0.1.0, the level Blackwall)",
+     "steps": 9,
+     "status": "not run",
+     "note": "Left for the owner: the yes to put the test level in the game (through EDGEdeck, with the game closed), and which of the four looks is best; EDGEweb runs the steps by script. EDGEspace docs/testing.md. A ground 800 m a side with a wall of red points 45 m tall on each edge, each side with another look. Built on 2026-12-31 and checked outside the game: every point stands on an edge of the ground",
+     "waits": "owner",
+     "ref": "ES21"
+    },
+    {
      "name": "B4: walkable objects (EDGEspace for REDnode 0.1.0, the level Walkable Objects)",
      "steps": 17,
      "status": "passed",
@@ -12978,7 +12986,9 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [],
+   "waitingOn": [
+    "The owner's yes to put the test level of the Blackwall in the game (ES21)"
+   ],
    "ownerActions": [
     {
      "ref": "ES1",
@@ -13097,6 +13107,11 @@ window.EDGE_STATUS = {
      "what": "Walkable objects (B4): the test level went in the game on 2026-12-31, and the test passed the same day",
      "since": "2026-12-31",
      "done": "2026-12-31"
+    },
+    {
+     "ref": "ES21",
+     "what": "Say yes to putting the test level Blackwall in the game, through EDGEdeck, with the game closed. It is in EDGEdeck's library, switched off. EDGEweb then runs its 9 steps in the next test session you allow: four walls, each with another look. Which one looks best is yours to say, from its pictures",
+     "since": "2026-12-31"
     }
    ],
    "risks": [
