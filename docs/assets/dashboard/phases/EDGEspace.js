@@ -378,7 +378,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "The game being closed: the mended level Many Objects then goes in",
+    "EDGEweb's next test session in the game: the mended level Many Objects, in the game since 2026-12-30",
     "EDGEweb's next editor run (E4)"
    ],
    "links": [
@@ -607,7 +607,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "cost": "nothing",
      "what": "V goes into a level with 29 objects, and the look says whether each stands where the level has it, is as bright as it should be, and runs smoothly.",
      "needs": [
-      "The app, in the dev PC's game since 2026-12-29, and the mended level Many Objects, not in the game yet",
+      "The app and the mended level Many Objects, both in the dev PC's game since 2026-12-30",
       "REDnode 0.92.0 or later, Codeware and ArchiveXL"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. **Do not save inside the level.** If anything goes wrong, load that save. The app needs no permission switch.",
@@ -675,7 +675,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 5, whether the small ones are brighter or fainter than the large ones.",
-     "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected. Steps 6, 7, 9 and 10 not: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Mended the same day; the second run waits for the mended level to go into the game.",
+     "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected. Steps 6, 7, 9 and 10 not: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Mended the same day; the mended level is in the game, and the second run (steps 1, 2, 5 to 7 and 9 to 12) is next.",
      "source": "EDGEspace docs/testing.md, \"B2: a level of many objects, in the game\""
     },
     {
