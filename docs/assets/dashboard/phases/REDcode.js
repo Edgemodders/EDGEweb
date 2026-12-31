@@ -4,13 +4,13 @@ window.EDGE_PHASES["REDcode"] = {
  "phases": {
   "PT": {
    "summary": "A Perk Tree editor in REDcode. It shows the game's own perk trees as the game draws them and changes them. It also draws new perk screens, circuits included, that a mod opens in the game.",
-   "built": "Nothing yet. The game's files and scripts are studied: all 178 links in the game's trees have a circuit ready in the screen's file, so the circuits follow when a perk is moved.",
+   "built": "PT0's test mods are written and compile; they have not run in the game. The game's files and scripts are studied: all 178 links in the game's trees have a circuit ready in the screen's file, so the circuits follow when a perk is moved.",
    "left": [
     "PT0, three tests in the game with hand-made files.",
     "PT1 the trees shown, PT2 the trees changed, PT3 a new screen drawn, PT4 a new screen in the game, PT5 new perks in the game's own trees if saves survive them."
    ],
    "waitsOn": [
-    "The owner agreeing `docs/design/perk-trees.md` (RC64)."
+    "The owner's yes to putting the PT0 tests in the game (RC65)."
    ]
   },
   "ST": {
