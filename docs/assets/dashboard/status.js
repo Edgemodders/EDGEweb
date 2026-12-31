@@ -2536,7 +2536,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 135,
+   "commitsSinceTag": 138,
    "sessions": [
     "REDcode"
    ],
@@ -6173,7 +6173,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 54,
+   "commitsSinceTag": 56,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -6592,7 +6592,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 85,
+   "commitsSinceTag": 89,
    "sessions": [
     "EDGEmat"
    ],
@@ -10339,7 +10339,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.93",
+   "version": "0.0.97",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-31",
@@ -12177,7 +12177,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 43,
+   "commitsSinceTag": 46,
    "sessions": [],
    "checkedBy": "EDGEmap session, 2026-12-30, 19:30 (MP13 passed, all 14 steps; MP11 next; 2 tests, 4 steps left for the owner, MP12). Before, 2026-12-30, evening (MP13 partly run: EDGEweb's script passed 7 of its 14 steps on the released build and frameworks; the seven map clicks are the owner's, the only Hong Kong steps on the Current Tests page; hong-kong-roads-6 is in EDGEdeck's library switched off until MP13 is done). Before, EDGEmap session, 2026-12-30 (MP13 deployed at the owner's yes, the released Hong Kong zip on the official frameworks; ready, a script's but step 7). Before, EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
@@ -13848,7 +13848,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 2697,
+   "commitsSinceTag": 2715,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
