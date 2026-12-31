@@ -12746,8 +12746,8 @@ window.EDGE_STATUS = {
      "name": "B3: solid objects (EDGEspace for REDnode 0.1.0, the level Solid Objects)",
      "steps": 15,
      "status": "not run",
-     "note": "Left for the owner: only the yes to put the test level Solid Objects in the game (through EDGEdeck, with the game closed), and any look EDGEweb leaves in doubt. EDGEweb then runs the 15 steps by script. EDGEspace docs/testing.md. 23 objects: solids, points on solids, pictures, large and far ones, and eight crates that try other brightnesses and materials. Built on 2026-12-30 and checked outside the game on real game files. The material was not seen in the game before.",
-     "waits": "owner",
+     "note": "EDGEspace docs/testing.md. 23 objects: solids, points on solids, pictures, large and far ones, and eight crates that try other brightnesses and materials. Built on 2026-12-30 and checked outside the game on real game files. The material was not seen in the game before. The level is in the dev PC's game since 2026-12-31, on the owner's yes. EDGEweb runs the 15 steps in its next test session in the game, which the owner has to allow",
+     "waits": "script",
      "ref": "ES18"
     },
     {
@@ -12769,7 +12769,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "A yes from the owner to put the level of solid objects in the game (ES18)"
+    "EDGEweb's next test session in the game: solid objects, 15 steps (ES18)"
    ],
    "ownerActions": [
     {
@@ -12874,7 +12874,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES18",
-     "what": "Solid objects (B3) are built, and a test level for them, Solid Objects, is in EDGEdeck's library, switched off. Say yes to put it in the game, through EDGEdeck with the game closed; then EDGEweb runs its 15 steps in the next test session you allow",
+     "what": "Solid objects (B3): the test level Solid Objects is in the game since 2026-12-31, on your yes. EDGEweb runs its 15 steps in the next test session you allow (Current Tests page, ES18). Nothing else for you to do",
      "since": "2026-12-30"
     },
     {
@@ -12899,9 +12899,11 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 1,
+    "steps": 15,
+    "refs": [
+     "ES18"
+    ],
     "counted": "2026-12-31"
    }
   },
