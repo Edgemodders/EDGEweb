@@ -8559,14 +8559,15 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The pins raised (EDGEdeck 0.37.1 or later, the tools' releases with their header books), then a build-only run"
+      "what": "The pins raised (EDGEdeck 0.37.1, REDsave 0.3.0, EDGEanim 0.1.1; 2627cd5), then a build-only run: run 52903470005 passed, check-build with every pin",
+      "done": "2026-12-31"
      },
      {
       "what": "The owner's go for the release",
       "go": true
      }
     ],
-    "gatesBy": "EDGEkit session, 2026-12-29",
+    "gatesBy": "EDGEkit session, 2026-12-31",
     "byRun": [
      "EK8, the top header's books: 8.4 to 8.7 (EDGEweb's run, 2026-12-28 and 29, test build 6b5845e)",
      "EK9 9.2 and 9.4 to 9.7, the ring round a tour's button (EDGEweb's run, 2026-12-30, test build 316104e)"
@@ -8727,7 +8728,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-30 (EK9: EDGEweb's run did 9.2 and 9.4 to 9.7; left for the owner 9.1, 9.2 and 9.6 in their chat, 9.3), EDGEkit session, 2026-12-30 (Left for the owner on EK7, EK9; EDGEweb runs the script steps tonight), EDGEkit session, 2026-12-29 (EK9 added: the ring round a tour's button, the owner's test, installer downloaded), EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-31 (pins raised: EDGEdeck 0.37.1, REDsave 0.3.0, EDGEanim 0.1.1; build-only run 52903470005 passed), EDGEkit session, 2026-12-30 (EK9: EDGEweb's run did 9.2 and 9.4 to 9.7; left for the owner 9.1, 9.2 and 9.6 in their chat, 9.3), EDGEkit session, 2026-12-30 (Left for the owner on EK7, EK9; EDGEweb runs the script steps tonight), EDGEkit session, 2026-12-29 (EK9 added: the ring round a tour's button, the owner's test, installer downloaded), EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit",
    "currentTestCount": {
     "tests": 2,
