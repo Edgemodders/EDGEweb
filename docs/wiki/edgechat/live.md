@@ -31,7 +31,7 @@ Claude changes the project's material, packs the project again, and asks REDnode
 | The inventory preview is green too | REDnode puts V's clothes on again, so they show the new version |
 | Claude's report | That REDswap did the swap, and that nothing failed |
 
-{% include shot.html caption="Green after a swap" shows="V in the running game wearing the badge coat, now bright green, seconds after Claude swapped the new build in, with Claude Code's report of the swap beside it." %}
+{% include shot.html src="/assets/shots/edgechat/live-green-after-a-swap.png" caption="Green after a swap" alt="V outdoors in Dogtown in the NCPD badge coat: its sleeves and collar are now bright green, and the black police vest over it is as it was." shows="V in the running game wearing the badge coat, now bright green, after Claude swapped the new build in." %}
 
 **Things already in the world keep the old version** until the game loads them again. V's clothes are refreshed for you. An NPC wearing the same coat stays red until they appear again.
 
@@ -53,7 +53,7 @@ EDGEdeck notices. **Close the game**, then ask:
 
 Claude lists one file, your mod's archive, as **changed in the game folder**, and says the deploy will ask what to do with it. EDGEdeck won't overwrite or clean up that file until you choose. See [Changes made outside EDGEdeck](../edgedeck/deploying.html#changes-made-outside-edgedeck).
 
-{% include shot.html caption="Changed in the game folder" shows="Claude Code listing what an EDGEdeck deploy would change after a swap: one archive marked changed in the game folder, with the keep and restore choices explained." %}
+{% include shot.html src="/assets/shots/edgechat/live-changed-in-the-game-folder.png" caption="Changed in the game folder" alt="Claude Code's answer: a deploy would touch one file, red_badge_coat.archive of the mod Red Badge Coat, which something other than EDGEdeck changed in the game folder. It lists the choices: keep the changed file, restore EDGEdeck's copy, or don't deploy yet." shows="Claude Code listing what an EDGEdeck deploy would change after a swap: one archive marked changed in the game folder, with the keep and restore choices explained." %}
 
 ## Step 3: Bring EDGEdeck back in step
 
