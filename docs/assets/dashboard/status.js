@@ -4289,7 +4289,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RC68",
-     "what": "Left for the owner: a yes to add six test mods to EDGEdeck (EDGE Startup Test, EDGE Startup Test Team, EDGE Startup Test Swap, EDGE Startup Test Key, EDGE Theme Test, EDGE Ad Test), and the game closed for the deploys. EDGEweb can then run the steps; they come out after",
+     "what": "Left for the owner: a yes to add six test mods to EDGEdeck (EDGE Startup Test, EDGE Startup Test Team, EDGE Startup Test Swap, EDGE Startup Test Key, EDGE Theme Test, EDGE Ad Test) and to turn Fast Launch off while they run, as it empties the same start videos; and the game closed for the deploys. EDGEweb can then run the steps; they come out after, and Fast Launch goes back on",
      "since": "2026-12-31"
     }
    ],
