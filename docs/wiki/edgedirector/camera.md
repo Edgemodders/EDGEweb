@@ -111,7 +111,9 @@ A travelling shot's place and keys come from the path, so its place fields, Shot
 
 ### From a clip made in REDcode
 
-**Built on 2026-12-31 (0.0.96), partly tested:** in the editor, with a clip made in REDcode, a test by script passed 8 of its 9 steps on 0.0.95: the camera stood right at every key, and looked wrong between keys. That is mended in 0.0.96, which has not run yet. It has not run in the game.
+**Built on 2026-12-31 (0.0.96), tested in the editor only:** in the editor, with a clip made in REDcode, a test by script passed all of its steps: the camera stands and looks as REDcode's does, at the keys and between them (the look between keys was wrong at first and was mended). It has not run in the game.
+
+In the game a clip always plays from its beginning at normal speed. A shot made from a clip that plays only a part on its lane, or at another speed, is then out of step with it in the game; the shot's inspector says so. Play the clip whole and at normal speed for a shot made from it.
 
 A clip you made in [REDcode](../redcode/) can have a camera of its own, keyed on the clip's timeline there (its Action Camera, made with Key Camera). Put the clip on an actor's lane, select it, and press **Shot from the Clip**: a shot is made on the camera track over the clip's time, with the clip's camera placed around the actor, turned as the actor is turned.
 

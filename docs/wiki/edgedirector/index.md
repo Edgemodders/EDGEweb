@@ -91,7 +91,7 @@ Not built yet: packing a scene into a mod other players install, and V acting in
 
 ## Status
 
-**Version 0.0.96 with the game app 0.14.2, not released (2026-12-31).** The camera track is new in it; shots that move are its newest part and are not tested yet. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.97 with the game app 0.14.2, not released (2026-12-31).** The camera track is new in it; shots that move are its newest part and are not tested yet. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
@@ -112,7 +112,7 @@ Not built yet: packing a scene into a mod other players install, and V acting in
 | Camera: shots, cuts and glides | Yes (0.0.87, the game app 0.13.0) | In the editor and against a stand-in, by script (2026-12-30): every step passed. In the game, by script (2026-12-30): cuts, a glide, the view's return and V walking during a shot are right; the lens framed shots wider than the editor showed, which was mended in 0.0.89 and measured again: the two now frame a shot alike. |
 | Camera: a shot that moves between keys | Yes (0.0.91, the game app 0.14.1) | In the editor and against a stand-in, by script (2026-12-30): every step passed, two of them after a mend in 0.0.91. Not run in the game |
 | Camera: a shot that travels a path of the set | Yes (0.0.94) | In the editor and against a stand-in, by script (2026-12-31): every step passed, four of them after a mend in 0.0.94. Not run in the game |
-| Camera: a shot from a clip made in REDcode | Yes (0.0.96) | In the editor, by script (2026-12-31, on 0.0.95, with a clip made in REDcode): 8 of 9 steps passed; the look between keys is mended in 0.0.96, not run yet. Not run in the game |
+| Camera: a shot from a clip made in REDcode | Yes (0.0.96) | In the editor, by script (2026-12-31, with a clip made in REDcode): every step passed, the look between keys after a mend in 0.0.96. Not run in the game |
 | Packing a scene into a mod | No | |
 
 "By script" means a Claude session ran the test's steps with real mouse and key presses, in a VS Code window or in the game app's page in a browser; nobody watched. A "stand-in" runs the game app's own code with no game and prints each thing it would ask the game to do. In the game, "by script" means a Claude session pressed the app's buttons in the owner's running game and read the result from pictures and from the game; it cannot hear. What needs ears is still to come. The full record is on [EDGEdirector's Tests page](https://edgemodders.github.io/EDGEdirector/testing.html).
