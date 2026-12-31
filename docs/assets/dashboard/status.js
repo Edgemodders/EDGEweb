@@ -11406,9 +11406,9 @@ window.EDGE_STATUS = {
      "name": "The phone in V's hand, key and taps test (P takes the phone out, taps on its screen, Esc puts it away)",
      "waits": "owner",
      "steps": 10,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: allowing EDGEphone's solo mode in REDnode's Mod Manager (one click); then EDGEweb runs the 10 steps by script (step 3's look, the tap landing where clicked, a picture settles). In the game since 2026-12-31 07:03 (EDGEmobile and EDGEphone 0.2.1 from main 059e518, through EDGEdeck, deployed by EDGEweb on the owner's yes; REDnode 0.107.1). Built 2026-12-30 (8b1b1cc, 059e518); 254 offline checks. Unverified until run: taps reaching the apps inside the phone's screen, the solo mode while V holds the phone, whether the game uses P. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
+     "note": "Left for the owner: steps 2 to 5 and 7 to 10, with their own keyboard and mouse and the game in front (P, the cursor, taps on the phone in V's hand, the look at step 3; a scripted P reaches only the game, and EDGEphone takes the mouse only with the game in front); about 10 minutes. Step 1 and step 6's Esc passed by EDGEweb's run on 2026-12-31 (0.2.1, REDnode 0.107.2). Found: P is also the game's perks key (a press may do both; the owner to choose the default); three bugs fixed on main (d6a9f62), not yet in the game: the screen not reconnecting after EDGEmobile restarts, the bare screen on the HUD while the phone is put away, Take out with a menu open leaving V's hand empty. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
      "ref": "MB10"
     },
     {
@@ -11443,7 +11443,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager (step 17's permission); then EDGEweb runs steps 17 to 19 (the logos). Steps 1 to 16 passed by EDGEweb's runs: 2 to 14 and 16 on 2026-12-30 (Chooms! from dda1698, about $0.33); 15 on 2026-12-31 with its fix (188b9f7, in the game from c96a5a3; $0.083); 1 on 2026-12-31 at the game's start (REDnode 0.107.2). Smaller things seen, among them seed posts not filtered by the save's story (a spoiler of Judy's), are in docs/design.md, C3 test. Current Tests #MB6"
+     "note": "Left for the owner: a decision, not a run (asked in the EDGEmobile chat): the game has no logo for the Scavengers (\"14 of 15\"), so step 17 says 14 of 15, or the Scavengers (and perhaps Kang Tao, whose wide wordmark is unreadable at 32 px) get a drawn mark as Biotechnica and Petrochem have. Step 19 (still 14 of 15 after a restart) EDGEweb runs after the next restart. Passed by EDGEweb's runs: steps 1 to 16 (2026-12-30 and 31) and step 18 but for the Scavengers (2026-12-31); step 17 read 14 of 15. docs/design.md, C3 test"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -11558,12 +11558,12 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "MB10",
-     "what": "Allow EDGEphone's solo mode in REDnode's Mod Manager (one click), so EDGEweb can run the phone in V's hand, key and taps test (P takes the phone out, taps on its screen). On the Current Tests page (#MB10)",
+     "what": "Run steps 2 to 5 and 7 to 10 of the phone in V's hand, key and taps test, with your own keyboard and mouse (P, the cursor, taps on the phone's screen in V's hand); about 10 minutes. Also choose the key's default: P is the game's perks key too. On the Current Tests page (#MB10)",
      "since": "2026-12-31"
     },
     {
      "ref": "MB6",
-     "what": "C3 (Chooms! posts by themselves): left for you is one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager; then EDGEweb runs the logo steps. The step 15 fix is in the game since 2026-12-31. On the Current Tests page (#MB6)",
+     "what": "C3 (Chooms!): decide about the Scavengers' logo (the game has none: accept 14 of 15, or a drawn mark) and Kang Tao's (a wide wordmark, unreadable small). Asked in the EDGEmobile chat",
      "since": "2026-11-25"
     },
     {
@@ -11594,12 +11594,11 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-31 (C3 steps 1 to 16 passed by EDGEweb's runs; the wiki sections live; MB10 one click for the owner)",
+   "checkedBy": "EDGEmobile session, 2026-12-31 afternoon (MB10 first run by EDGEweb: step 1 and Esc passed, the rest needs the owner; three bugs fixed on main; C3 steps 1 to 16 and 18 passed, 17 read 14 of 15)",
    "currentTestCount": {
-    "tests": 4,
-    "steps": 16,
+    "tests": 3,
+    "steps": 22,
     "refs": [
-     "MB6",
      "MB7",
      "MB9",
      "MB10"
