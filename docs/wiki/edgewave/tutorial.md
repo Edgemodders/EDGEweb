@@ -4,7 +4,7 @@ nav_title: "Tutorial: your first sound mod"
 section: EDGEwave
 order: 2
 description: "Step by step, with no coding and no paid account: find the sound of V drawing a katana, make it sound like a radio, put it into a mod project, and hear it in the game."
-reviewed: 2026-11-22
+reviewed: 2026-12-31
 ---
 
 # Tutorial: your first <span class="y">sound mod</span>
@@ -48,7 +48,7 @@ Leave the project open. EDGEwave saves into the project REDcode has open.
 ## 2. Find the sound
 
 1. Click EDGEwave's icon in the activity bar, the strip of icons down the left edge of VS Code.
-2. Move the mouse over the **Game Assets** view and press the funnel icon in its title bar (**Filter the Game's Sounds**).
+2. Move the mouse over the **Game Assets** view and press the funnel icon in its title bar (**Filter...**).
 3. Type `katana equip` and press Enter.
 4. Under **Sound effects**, find `w_melee_katana_equip`. Move the mouse over it and press **▶** to hear it.
 5. Click the small arrow beside its name to unfold it.

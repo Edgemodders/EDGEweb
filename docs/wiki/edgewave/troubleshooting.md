@@ -3,8 +3,8 @@ title: Troubleshooting EDGEwave
 nav_title: Troubleshooting
 section: EDGEwave
 order: 10
-description: "What to do when EDGEwave shows no game sounds, a sound won't play, Add to Project lacks a row, you hear no change in the game, ElevenLabs refuses your key, or an assistant can't see EDGEwave."
-reviewed: 2026-12-18
+description: "What to do when EDGEwave shows no game sounds, a sound won't play, a search or filter finds nothing, Add to Project lacks a row, you hear no change in the game, ElevenLabs refuses your key, or an assistant can't see EDGEwave."
+reviewed: 2026-12-31
 ---
 
 # Troubleshooting <span class="y">EDGEwave</span>
@@ -15,6 +15,7 @@ Find what you see in the left column. If it isn't here, the [last section](#anyt
 |---|---|
 | [Setting up](#setting-up) | The icon, REDcode, empty views, the Library |
 | [Finding and hearing sounds](#finding-and-hearing-sounds) | Nothing plays, names missing, Play in the Game |
+| [Search, Filter and Sound Search](#search-filter-and-sound-search) | The first search's wait, an empty list, no hits, the sound banks |
 | [In the editor](#in-the-editor) | Dropped files, keys, missing buttons |
 | [Add to Project](#add-to-project) | A row is missing, a message stops you |
 | [In the game](#in-the-game) | You hear no change, or something else changed |
@@ -46,14 +47,33 @@ EDGEwave updates itself, and many problems are fixed in a newer version. If some
 |---|---|
 | **▶** plays nothing | It plays through Windows' default sound output: check that device and its volume. If EDGEwave can't play the sound, a message says why and offers the Hear tab |
 | "REDcode could not read ..." or "No sound ... in the game's sound effect index" | The game's sound list no longer has that recording, usually after a game update. Press **Refresh Game Assets**, find the sound again and open it from there. The reason is in EDGEwave's [log](#anything-else) |
-| The Hear tab opens but is silent | Press **Play** in the tab |
+| The Hear tab opens but is silent | Since EDGEwave 0.6.0, EDGEwave plays the sound itself when the window keeps the tab from starting it. If it is still silent, press **Play** in the tab |
 | An event shows as `event` and a number, marked **no name** | Neither of the game's lists names it. It still plays and opens |
 | My language is missing under **Voice lines** | The view lists only the languages whose voices are installed. Most players have English alone |
-| The filter stopped at 5,000 files | Add a word to narrow it |
+| A holocall or helmet line shows only its size | Update EDGEwave: since 0.6.0 a line's holocall, helmet and rewinded recordings show its words too. A very few still show only a size; why is not known |
 | **Play in the Game** says to start the game with REDnode | The game isn't running, or [REDnode](../rednode/install.html) is older than 0.43 or not installed. Start the game, load a save and try again. If the game is still loading, wait a moment |
 | **Play in the Game** worked, but I heard nothing | The game says nothing about an event it can't play right now. Try another event to check the link |
 | After trying many events in the game, all game sound is gone | Open the pause menu and go back. Some events change the game's own sound state |
-| A music cue won't play in VS Code | Music lives in the game's sound banks, so a cue plays only in the running game, through REDnode |
+| A music cue won't play in VS Code | Music lives in the game's sound banks. Until REDcode bundles a REDbridge that reads them, a cue plays only in the running game, through REDnode. See [The sound banks](finding.html#the-sound-banks) |
+
+## Search, Filter and Sound Search
+
+| You see | Do this |
+|---|---|
+| I can't find **Filter the Game's Sounds** | Since EDGEwave 0.6.0 it is **Filter...**, the funnel on the view's title bar, and it is no longer in the command palette. Game Assets also has **Search...**. See [Search and Filter](finding.html#search-and-filter) |
+| The first search shows "reading the game's voice lines and subtitles" | Normal. EDGEwave reads them once for each game version, in about 20 seconds. Later searches are quick, after a restart too |
+| "No ... matches the search" | Nothing in that group has any of your words. Try another word, or a part of the name |
+| "The filter ... hides ..." | The search found rows, but the filter's words are in none of their names. Press the **Clear** button once to clear the filter and keep the hits |
+| A word I typed in the filter doesn't find a line I know | The filter matches names and paths only. To find a line by what it says, use **Search...** or Sound Search |
+| "Type at least two letters to look through the files" | Type a longer word |
+| "A search stopped at 5,000 files" | A longer word, or a filter, shows the rest |
+| "The best 400 of ... hits" | Add a word, or a filter, to narrow them |
+| Only one Clear button shows, with a search and a filter on | Normal: one at a time. With a search and a filter on, it clears the filter first, then the search. **EDGEwave: Clear the Search** in the command palette clears the search alone |
+| A folder stays folded after I cleared the filter | You folded it while the filter was on, so it stays folded. Unfold it, or a new filter that finds something inside opens it |
+| Sound Search finds nothing for `speaker:jackie` | `speaker:` and `quest:` take the whole name. Add `*` for names that start so: `speaker:jackie*` |
+| "Not a field, so left out: ..." | That word with a colon isn't one of Sound Search's fields. **How to search** in the tab lists them |
+| A Sound Search event says "Play in the Game" and has no **Play** | It has no recording EDGEwave can play: music cues and most voice events live in the game's sound banks. Start the game with REDnode to hear it there |
+| EDGEwave's log says "Bank index: off for now" | Expected with the released tools: the REDbridge that comes with REDcode can't read the sound banks yet. Everything else works. See [The sound banks](finding.html#the-sound-banks) |
 
 ## In the editor
 
@@ -146,11 +166,14 @@ To take a sound mod out, see [Take it out again](into-the-game.html#take-it-out-
 |---|---|
 | Claude doesn't have EDGEwave's tools | Start a **new** Claude Code session after connecting. Check with `claude mcp list` |
 | "EDGEwave has not read the game's sound events yet" | Open VS Code with a REDcode project, click EDGEwave's icon and unfold **Sound effects** in Game Assets once. Then ask again |
+| "EDGEwave has not read the game's voice lines yet" from `sound_search` | Open VS Code with REDcode and EDGEwave, and search once in Game Assets or Sound Search. Then ask again |
+| A Connect row says `connected twice` | The EDGE plugin for Claude Code brings EDGEwave and an entry of your own does too, so every tool runs twice. Pick the row, press **Copy the Remove Command**, and run the lines in a terminal |
+| Claude Desktop doesn't show EDGEwave after **Connect Claude Desktop** | Quit Claude Desktop from its icon by the clock, not only its window, and start it again. The Connect row asks you to close Claude Desktop first: if it was open, close it and connect again. Your settings file as it was is kept beside it, ending in `.edgewave-backup` |
 | "No ElevenLabs API key is set" from the assistant | Set the key in REDcode's Keys view (or **EDGEwave: Set ElevenLabs API Key**). With a REDcode older than 0.10.16, connect again and answer **Yes, include my ElevenLabs key**. See [The ElevenLabs key](assistants.html#the-elevenlabs-key) |
 | "... REDbridge.exe is not installed" from the assistant | The server reads the key through REDbridge. In VS Code, run **REDcode: Install REDbridge** |
 | "The key store needs REDbridge 0.18.0 or later" | In VS Code, run **REDcode: Update REDbridge** |
 | "EDGEwave has no voice for ... yet" from `voice_speak_line` | Set the character's voice in VS Code: **EDGEwave: Character Voices...** |
-| "Claude Code's claude command isn't on the PATH" | Press **Copy the Command** and run it in a terminal where `claude` works |
+| "Claude Code's claude command isn't on the PATH" | Press **Copy the Command** and run it in a terminal where `claude` works. **Show Log** in the same message opens EDGEwave's log |
 | "the MCP server file is missing" | Reinstall EDGEwave from the Extensions view, then try again |
 
 ## Anything else

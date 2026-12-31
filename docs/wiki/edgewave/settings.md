@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEwave
 order: 9
 description: "Every EDGEwave setting with its default and when to change it, every command and button by where it is, the editor's buttons, the keys, and the REDcode setting EDGEwave depends on."
-reviewed: 2026-12-20
+reviewed: 2026-12-31
 ---
 
 # Settings and <span class="y">commands</span>
@@ -53,7 +53,9 @@ Press `Ctrl+Shift+P` and type `EDGEwave`.
 | **Create a Sound in the Project...** | A new, empty sound document in the project ([A new, empty sound](finding.html#a-new-empty-sound)). With no project open, it goes on the Desk |
 | **Create a Sound on the Desk...** | A new, empty sound on the [Desk](finding.html#the-desk) |
 | **Open Sound in EDGEwave...** | Opens a sound file from your PC in the editor |
-| **Filter the Game's Sounds** | Narrows Game Assets by words or a pattern ([Filter](finding.html#filter)) |
+| **Open Sound Search** | Opens the [Sound Search](finding.html#sound-search) tab, starting with Game Assets' search words if a search is on |
+| **Clear the Search** | Clears Game Assets' search and keeps its filter. Listed only while a search is on |
+| **Clear the Filter** | Clears a view's filter. Listed only while a filter is on |
 | **Refresh Game Assets** | Reads the game's sounds again, for example after a game update |
 | **Stop Sound** | Stops a sound started with **▶**, or one playing in the game |
 | **Open the Wiki** | Opens EDGEwave's front page of this wiki in a tab |
@@ -63,11 +65,13 @@ Press `Ctrl+Shift+P` and type `EDGEwave`.
 | **ElevenLabs Voices Made by EDGEwave...** | Lists the voice clones and saved voices EDGEwave made in your account, to delete them ([Voice clones](voices.html#voice-clones)) |
 | **Voice Lines...** | Reopens the Voice Lines tab of a quest voiced before ([Voice a quest](voice-lines.html#voice-a-quest)) |
 | **Voices for REDnode...** | Installs or updates EDGEwave Voice in the game and names its voices ([EDGEwave Voice](voice-lines.html#edgewave-voice-for-rednode)) |
-| **Connect an Assistant (MCP)...** | Connects Claude Code to EDGEwave's MCP server, or copies the command or a JSON entry for another client ([Assistants](assistants.html#connect-claude-code)) |
+| **Connect an Assistant (MCP)...** | Lists the assistants on your PC, such as Claude Code and Claude Desktop, each with whether it is connected, and connects the one you pick to EDGEwave's MCP server. Or copies a command or an entry to add yourself ([Connect an assistant](assistants.html#connect-an-assistant)) |
 | **Set the Library Folder...** | Picks your [EDGE Library](../library.html)'s folder, shared by every EDGE tool |
 | **Refresh from Library...** | Brings newer versions of the project's Library sounds into the project ([The Project view](finding.html#the-project-view)) |
 
-**On every view,** the **book** on the title bar opens the wiki page about that view. VS Code shows a view's buttons while you point at it.
+**On every view,** the **book** on the title bar opens the wiki page about that view, in a tab: in the editor's own browser where it has one, else in VS Code's Simple Browser. In EDGEkit, from its next release, a book in EDGEwave's side bar header opens EDGEwave's front page. VS Code shows a view's buttons while you point at it.
+
+**On every view,** **Filter...** (the funnel) narrows the rows, and Game Assets also has **Search...** (the magnifier). The icon is filled while it is on, a line above the rows says what is on, and one **Clear** button sits right of the funnel. See [Search and Filter](finding.html#search-and-filter).
 
 The commands below act on a row or a view. They are buttons or right-click entries there, and are not in the palette.
 
@@ -79,6 +83,8 @@ Up to EDGEwave 0.2.0 this was the Sounds view. See [The Desk](finding.html#the-d
 
 | Command | Where | Does |
 |---|---|---|
+| Filter... | Title bar (funnel) | Narrows the view to the sounds that match ([Filter](finding.html#filter)) |
+| Clear the Filter | Title bar, while a filter is on | Shows everything again |
 | Create a Sound on the Desk... | Title bar (**+**) | As above |
 | Open Sound in EDGEwave... | Title bar (folder) | As above |
 | Refresh | Title bar | Reads the lists again |
@@ -97,6 +103,8 @@ Up to EDGEwave 0.2.0 this was the Sounds view. See [The Desk](finding.html#the-d
 
 | Command | Where | Does |
 |---|---|---|
+| Filter... | Title bar (funnel) | Narrows Mixes and Project sounds to the rows that match |
+| Clear the Filter | Title bar, while a filter is on | Shows everything again |
 | Create a Sound in the Project... | Title bar (**+**) | As above |
 | Refresh from Library... | Title bar | As above |
 | Refresh | Title bar | Reads the lists again |
@@ -113,6 +121,8 @@ Up to EDGEwave 0.2.0 this was the Sounds view. See [The Desk](finding.html#the-d
 
 | Command | Where | Does |
 |---|---|---|
+| Filter... | Title bar (funnel) | Narrows the Library to the sounds that match, in their folders |
+| Clear the Filter | Title bar, while a filter is on | Shows everything again |
 | Reveal in File Explorer | Title bar (folder); a folder's row; right-click a sound | Opens the Library, the folder or the sound's folder in File Explorer |
 | Refresh the Library | Title bar | Reads the Library again |
 | Set the Library Folder... | Title bar (gear) | As above |
@@ -126,9 +136,11 @@ Up to EDGEwave 0.2.0 this was the Sounds view. See [The Desk](finding.html#the-d
 
 | Command | Where | Does |
 |---|---|---|
-| Filter the Game's Sounds | Title bar (funnel) | As above |
-| Clear the Filter | Title bar, while a filter is set | Shows everything again |
+| Search... | Title bar (magnifier) | Finds sound effects by name or tag, files by name, and voice lines by what they say ([Search](finding.html#search)) |
+| Filter... | Title bar (funnel) | Narrows what the view shows, the whole list or the search's hits ([Filter](finding.html#filter)) |
+| Clear the Filter, Clear the Search | Title bar, right of the funnel | One button at a time: it clears the filter first, then the search |
 | Refresh Game Assets | Title bar | As above |
+| Open Sound Search | The view's **...** menu | As above |
 | Play | A sound's row (**▶**) | Plays it at once, with no tab. Again stops it |
 | Add to the Open Sound | A sound's row (**+**), or right-click | A new track on the sound open in the editor |
 | Open in EDGEwave | A sound's row (a page with an arrow), or right-click | Opens it as its own sound document |
@@ -160,6 +172,8 @@ Other EDGE tools also reach EDGEwave directly. EDGEquest's sound pickers search 
 
 What each does: [Edit and mix](editing.html). **Add to Project...** has a page of its own: [Into the game](into-the-game.html).
 
+**The Sound Search tab** has the search box with **Search**, **Look in** (**All**, **Voice lines**, **Sound events**), **V** (**Female V**, **Male V**), **How to search**, buttons for the common speakers, quests and tags, **Previous** and **Next**, and in a hit's details **Play**, **Play in the Game**, **Open in EDGEwave**, **Copy Path** or **Copy Name**, and **Copy** beside a hash. See [Sound Search](finding.html#sound-search).
+
 ## Keys
 
 These work in the editor, once you have clicked the waveform.
@@ -181,4 +195,4 @@ EDGEwave sets no global keyboard shortcuts. To give a command one, use VS Code's
 
 ## Tools for assistants
 
-An AI assistant gets seven tools through EDGEwave's MCP server: `sound_events`, `sound_custom`, `voice_lines`, `voice_status`, `voice_voices`, `voice_speak_line` and `voice_take_wem`. They are listed on [Assistants](assistants.html#the-tools).
+An AI assistant gets eight tools through EDGEwave's MCP server: `sound_search`, `sound_events`, `sound_custom`, `voice_lines`, `voice_status`, `voice_voices`, `voice_speak_line` and `voice_take_wem`. They are listed on [Assistants](assistants.html#the-tools).

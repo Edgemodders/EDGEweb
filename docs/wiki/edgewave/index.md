@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEwave
 order: 0
 description: "EDGEwave, the EDGE platform's sound studio for Cyberpunk 2077: find a game sound, edit and mix it inside VS Code, put it into your mod, and make new sounds and voices with ElevenLabs."
-reviewed: 2026-12-20
+reviewed: 2026-12-31
 ---
 
 # EDGE<span class="y">wave</span>
@@ -38,7 +38,8 @@ EDGEwave puts those steps in one place, next to your mod project. It reads the s
 
 | You can | Where |
 |---|---|
-| **Find and hear any game sound**: sound effects, voice lines and music, with a filter by name | [Find and play sounds](finding.html) |
+| **Find and hear any game sound**: sound effects, voice lines and music, with Search and Filter. Find a voice line by what it says, who says it or its quest | [Find and play sounds](finding.html) |
+| **Search the game's voice lines and sound events** in one tab, with fields such as `speaker:judy`, `quest:q307` and `tag:melee`, and details with links | [Sound Search](finding.html#sound-search) |
 | **Edit a sound**: trim, cut, copy and paste, silence, fades, volume, mono or stereo, with undo | [Edit and mix](editing.html#the-edits) |
 | **Mix several sounds** on tracks, each with its own volume, position and speed | [Edit and mix](editing.html#tracks) |
 | **Add effects**, or pick a ready-made one: **Radio**, **Holocall**, **PA speaker**, **Muffled through a wall** | [Edit and mix](editing.html#effects-and-presets) |
@@ -50,7 +51,7 @@ EDGEwave puts those steps in one place, next to your mod project. It reads the s
 | **Give each game character a voice**, one of yours or one designed from a description, for every tool that speaks their lines | [Character voices](voices.html#character-voices) |
 | **Voice a quest's dialogue** written in [EDGEquest](../edgequest/), line by line, and make it real dialogue through your own Wwise | [Voices for quests and mods](voice-lines.html#voice-a-quest) |
 | **Let other REDnode mods speak** lines of text in the running game | [Voices for quests and mods](voice-lines.html#edgewave-voice-for-rednode) |
-| **Work through an AI assistant**: Claude can search sound events, make a new sound event, voice lines and speak a character's line | [Assistants](assistants.html) |
+| **Work through an AI assistant**: Claude and other assistants can search the game's voice lines and sound events, make a new sound event, voice lines and speak a character's line | [Assistants](assistants.html) |
 
 Your edits are never applied to the game's files. EDGEwave saves them as a list of steps in a small **sound document** (a `.edgewave` file) in your project. The document holds no audio, so it holds no game data and is safe to share. EDGEwave fetches the sound again from your own game when you open it.
 
@@ -70,6 +71,7 @@ That gives you two ways to change a sound: replace **one recording**, or replace
 | **Event** | The game's name for something to play, such as `w_melee_katana_equip`. Quests, scenes and scripts ask for events, never for files |
 | **Variation** | One of the recordings an event can play. The game picks one each time |
 | **Hash** | The number that stands for one recording, such as `746693166`. Events have one too |
+| **Sound bank** | A game file that says which sounds each event plays, and how it picks one |
 | **Sound document** | The `.edgewave` file EDGEwave keeps for a sound you opened: your edits and your mix, never the audio. These pages also call it a mix |
 | **Track** | One sound in a mix, on its own row (its **lane**) |
 | **Mix** | Several tracks played together. What goes into the game is the mix of the ticked tracks |
@@ -105,28 +107,30 @@ More terms are in the wiki's [glossary](../glossary.html).
 | Part | Role for EDGEwave |
 |---|---|
 | [REDcode](../redcode/) | Required, 0.10.3 or later. It owns the mod project, reads game sounds for EDGEwave, and packs and installs the mod. Since 0.10.16 its **Keys** keep your ElevenLabs key for every EDGE tool. Installing EDGEwave installs it |
-| [REDbridge](../redbridge/) | The small program that reads the game's files for REDcode, and writes a replaced sound effect in the game's format. REDcode installs it |
+| [REDbridge](../redbridge/) | The small program that reads the game's files for REDcode, and writes a replaced sound effect in the game's format. REDcode installs it. Reading the game's [sound banks](finding.html#the-sound-banks) needs a later REDbridge, once REDcode bundles it |
 | [REDnode](../rednode/) | Optional, in the game. It plays events in the running game for **Play in the Game**, runs packages that play your sounds, and runs EDGEwave Voice. Its [Sound Tools](../rednode/sound-tools.html) show which event the game plays when you do something |
 | [EDGEquest](../edgequest/) | Optional. Its sound pickers search and play sounds through EDGEwave, and it hands a quest's lines to EDGEwave to voice. See [Music and sound](../edgequest/music-sound.html) |
 | [The EDGE Library](../library.html) | Your own folder of work kept for good, shared by every EDGE tool. EDGEwave keeps sounds there |
-| Claude and other assistants | EDGEwave's MCP server lets an AI assistant search sound events, make a sound into a new event, voice lines and speak a character's line. See [Assistants](assistants.html) |
-| [EDGEkit](../edgekit/) | The EDGEkit app has EDGEwave built in. In VS Code, the EDGEkit extension pack installs it with the other EDGE tools |
+| Claude and other assistants | EDGEwave's MCP server lets an AI assistant search the game's voice lines and sound events, make a sound into a new event, voice lines and speak a character's line. **Connect an Assistant** sets up Claude Code, Claude Desktop and others. See [Assistants](assistants.html) |
+| [EDGEkit](../edgekit/) | The EDGEkit app has EDGEwave built in. From EDGEkit's next release, a book in EDGEwave's side bar header there opens this wiki. In VS Code, the EDGEkit extension pack installs it with the other EDGE tools |
 
 EDGEwave ships no game files. It makes no network calls of its own, except to ElevenLabs when you use a voice tool. It sends none of the game's audio there unless you confirm you have the right to.
 
 ## Status
 
-**A preview, released.** The latest is EDGEwave 0.5.0 (2026-12-20), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgewave), [Open VSX](https://open-vsx.org/extension/edgemodders/edgewave), [GitHub](https://github.com/Edgemodders/EDGEwave/releases) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493). The first release, 0.1.0, came out on 2026-10-20. 0.5.0 brings a book button that opens these wiki pages from each view and editor tab. 0.4.0 brought dialogue files for the game through your own Wwise, **Pick a game sound to replace**, new tracks on top, and a menu that says which line a voice tool sends. Windows only.
+**A preview, released.** The latest is EDGEwave 0.6.0 (2026-12-31), on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgewave), [GitHub](https://github.com/Edgemodders/EDGEwave/releases) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493). On [Open VSX](https://open-vsx.org/extension/edgemodders/edgewave), where editors such as VSCodium get it, 0.6.0 is not up yet: 0.5.0 is there until it is. The first release, 0.1.0, came out on 2026-10-20. 0.6.0 brings the [Sound Search](finding.html#sound-search) tab, Search that finds voice lines by what they say, Search and Filter in every view as in the other EDGE tools, and **Connect an Assistant** for more assistants. 0.5.0 brought a book button that opens these wiki pages from each view and editor tab. 0.4.0 brought dialogue files for the game through your own Wwise and **Pick a game sound to replace**. Windows only.
 
 | | |
 |---|---|
 | **Works, and heard in the game** | One game sound replaced (an override). A quest's line as real dialogue, made through Wwise, with a build of EDGEquest newer than 0.1.1. Everything an event plays replaced, and silenced, through REDmod. A new named sound played by a quest. A sound played by a REDnode package made in the game folder. An event played in the running game from VS Code. EDGEwave Voice for REDnode speaking lines |
-| **Works, tested in VS Code** | The editor, the mixer, effects and presets, Render WAV. Game Assets, the Desk, the Project and Library views. Generate Sound, Speak Line and Re-Voice, with a real ElevenLabs account. Character voices, designed ones too, and lines spoken with timings, also from REDcode's [Lip Sync editor](../redcode/lipsync.html#adding-a-line) (0.10.17 or later). The key in REDcode's Keys. Voice Lines with EDGEquest. The MCP server with Claude Code |
+| **Works, tested in VS Code** | The editor, the mixer, effects and presets, Render WAV. Game Assets, the Desk, the Project and Library views, with Search and Filter. Voice lines found by their words, and Sound Search. Generate Sound, Speak Line and Re-Voice, with a real ElevenLabs account. Character voices, designed ones too, and lines spoken with timings, also from REDcode's [Lip Sync editor](../redcode/lipsync.html#adding-a-line) (0.10.17 or later). The key in REDcode's Keys. Voice Lines with EDGEquest. The MCP server, connected to Claude Code and Claude Desktop |
 | **Built, not confirmed in the game** | A REDnode package made inside the project, installed while the game runs. An override packed as a REDmod. Swapping a sound mod into a running game: install and restart instead |
+| **Built, waiting on REDbridge** | What the game's [sound banks](finding.html#the-sound-banks) say: how an event chooses its sounds, and a music cue's tracks played in the editor. Tested in VS Code with a development build of REDbridge; off until REDcode bundles a REDbridge that reads sound banks |
+| **Not tried** | **Connect an Assistant** with Codex, Gemini CLI, Cursor, Windsurf and OpenCode: tested only with stand-in settings files, not with the real apps |
 | **Not there yet** | Replacing one of the game's own voice lines. A quest's voiced lines in the game with a released EDGEquest: its part is built and comes with its next release. **Translate**. Pitch without a change of speed |
-| **Coming next** | Not decided. Planned for later: a search over all of the game's audio, with subtitles and what plays each sound |
+| **Coming next** | Planned: items and radio stations in Sound Search, such as the sounds a katana plays and a station's tracks. Not built yet |
 
-The tests were run by hand on the developer's PC, on EDGEwave built from its source. An automated test checks the packaged extension. Each version's changes are in EDGEwave's [changelog](https://github.com/Edgemodders/EDGEwave/blob/main/CHANGELOG.md), and every test with its result is on its [Tests page](https://edgemodders.github.io/EDGEwave/testing.html).
+The tests were run on the developer's PC, by hand or by script, on EDGEwave built from its source. An automated test checks the packaged extension. Each version's changes are in EDGEwave's [changelog](https://github.com/Edgemodders/EDGEwave/blob/main/CHANGELOG.md), and every test with its result is on its [Tests page](https://edgemodders.github.io/EDGEwave/testing.html).
 
 ## In this section
 
@@ -134,7 +138,7 @@ The tests were run by hand on the developer's PC, on EDGEwave built from its sou
 |---|---|
 | [Install and set up](install.html) | What you need, installing the preview, the first start, where files go |
 | [Tutorial: your first sound mod](tutorial.html) | The katana's draw sound through a radio, from finding it to hearing it in the game |
-| [Find and play sounds](finding.html) | Game Assets, the filter, opening a sound, a new empty sound, the Desk, Project and Library views |
+| [Find and play sounds](finding.html) | Game Assets, Search and Filter, Sound Search, the sound banks, opening a sound, a new empty sound, the Desk, Project and Library views |
 | [Edit and mix](editing.html) | The editor window, the edits, tracks, effects and presets, Render WAV |
 | [Into the game](into-the-game.html) | Add to Project: the routes, which to pick, how to hear the result and how to take it out |
 | [Voice tools](voices.html) | Generate Sound, Speak Line and Re-Voice through ElevenLabs: the key, the cost, character voices, voice clones |
@@ -145,7 +149,7 @@ The tests were run by hand on the developer's PC, on EDGEwave built from its sou
 
 ## Credits
 
-EDGEwave builds on [WolvenKit](https://github.com/WolvenKit/WolvenKit), through REDbridge, and on the [Cyberpunk 2077 modding wiki](https://wiki.redmodding.org/)'s sound guides. Its planned search is inspired by [Cyberpunk 2077 SoundDB](https://gitlab.com/cp2077-sounddb/frontend) by Zhincore. It is written from scratch from SoundDB's public documentation, uses none of its code or data, and builds its index from your own game. EDGEwave is not affiliated with CD PROJEKT RED, ElevenLabs or Audiokinetic.
+EDGEwave builds on [WolvenKit](https://github.com/WolvenKit/WolvenKit), through REDbridge, and on the [Cyberpunk 2077 modding wiki](https://wiki.redmodding.org/)'s sound guides. Its Sound Search is inspired by [Cyberpunk 2077 SoundDB](https://gitlab.com/cp2077-sounddb/frontend) by Zhincore. It is written from scratch from SoundDB's public documentation, uses none of its code or data, and builds its index from your own game. EDGEwave is not affiliated with CD PROJEKT RED, ElevenLabs or Audiokinetic.
 
 ## Reference
 

@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEwave
 order: 1
 description: "What EDGEwave needs, installing it from the VS Code Marketplace or Open VSX, the first start, hearing your first game sound, and where EDGEwave keeps its files."
-reviewed: 2026-12-20
+reviewed: 2026-12-31
 ---
 
 # Install and set up <span class="y">EDGEwave</span>
@@ -58,13 +58,13 @@ code --install-extension edgemodders.edgewave
 
 | Way | When | How |
 |---|---|---|
-| **Open VSX** | Your editor is built on VS Code but uses Open VSX instead of Microsoft's Marketplace, such as VSCodium | Search for `EDGEwave` in the editor's Extensions view, or see [EDGEwave on Open VSX](https://open-vsx.org/extension/edgemodders/edgewave) |
+| **Open VSX** | Your editor is built on VS Code but uses Open VSX instead of Microsoft's Marketplace, such as VSCodium | Search for `EDGEwave` in the editor's Extensions view, or see [EDGEwave on Open VSX](https://open-vsx.org/extension/edgemodders/edgewave). It has 0.5.0 for now: 0.6.0 is not up there yet |
 | **The EDGEkit app** | You want one editor with the EDGE tools built in | The [EDGEkit app](../edgekit/install.html) comes with EDGEwave |
 | **A `.vsix` file** | No store access, or you want one exact version | Download `edgewave-<version>.vsix` from the [releases page](https://github.com/Edgemodders/EDGEwave/releases) or from [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35493). In the Extensions view, press the **`...`** menu at the top right, choose **Install from VSIX...** and pick the file. EDGEwave needs REDcode: if your editor doesn't fetch it, install [REDcode](../redcode/install.html) first |
 
 ## First start
 
-An EDGEwave icon appears in the activity bar, the strip of icons down the far left edge of VS Code. Click it. EDGEwave's sidebar has four views. Point at a view and press the **book** on its title bar to open its page of this wiki, in a tab beside your work:
+An EDGEwave icon appears in the activity bar, the strip of icons down the far left edge of VS Code. Click it. EDGEwave's sidebar has four views. Point at a view and press the **book** on its title bar to open its page of this wiki, in a tab beside your work. In the EDGEkit app, from its next release, a book on the side bar's top header opens this wiki's EDGEwave front page:
 
 | View | What it is |
 |---|---|
@@ -85,13 +85,13 @@ Game Assets reads the game through REDcode. If a group says "REDcode's REDbridge
 ## Try it: hear a game sound
 
 1. Open a REDcode project, or make one: press `Ctrl+Shift+P`, run **REDcode: New Project**, name it `my_sounds` and choose a folder outside the game folder.
-2. Click EDGEwave's icon. Move the mouse over the **Game Assets** view and press the funnel icon in its title bar (**Filter the Game's Sounds**).
+2. Click EDGEwave's icon. Move the mouse over the **Game Assets** view and press the funnel icon in its title bar (**Filter...**).
 3. Type `katana equip` and press Enter.
 4. Under **Sound effects**, move the mouse over `w_melee_katana_equip` and press the **▶** that appears on the row.
 
 | What you should see | |
 |---|---|
-| After step 3 | A short list of events under **Sound effects**, each with its number of variations |
+| After step 3 | A short list of events under **Sound effects**, each with its number of variations. The funnel is filled, and a line above the rows says `Filter: "katana equip"` |
 | After step 4 | You hear V draw a katana. No tab opens. The status bar, the strip at the bottom of VS Code, says `EDGEwave: playing w_melee_katana_equip`, with the recording's number. Press **▶** again to stop a long sound |
 
 Press **▶** a few more times: the event has several recordings, and EDGEwave picks one each time, as the game does. Nothing is changed by listening. To see every sound again, press **Clear the Filter** in the view's title bar.
@@ -118,6 +118,8 @@ A sound file from your PC gets its `.edgewave` document beside it. Rendering a `
 | What | Safe to delete? |
 |---|---|
 | `events.json`, the list of the game's sound event names that EDGEwave reads from your game | Yes: EDGEwave makes it again |
+| `voice-index.json`, the game's voice lines with their words, read for Search and Sound Search | Yes: EDGEwave makes it again at the next search, in about 20 seconds |
+| `bank-index.json`, what the game's [sound banks](finding.html#the-sound-banks) say, once REDbridge can read them | Yes: EDGEwave makes it again |
 | `mcp`, the program AI assistants use to reach EDGEwave ([Assistants](assistants.html)) | Yes: EDGEwave makes it again |
 | `desk`, the sounds on your [Desk](finding.html#the-desk) | No, unless you no longer want them |
 | `characters.json` and `lines`, your [character voices](voices.html#character-voices) and the lines spoken in them for other tools | Only if you no longer want them. Spoken again, the lines spend credits |

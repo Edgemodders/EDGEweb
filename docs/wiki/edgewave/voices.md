@@ -4,7 +4,7 @@ nav_title: Voice tools
 section: EDGEwave
 order: 6
 description: "Generate Sound, Speak Line and Re-Voice in EDGEwave, through ElevenLabs with your own key: what it costs and to whom, what is sent, where the key is kept, how to use each tool, character voices, and what to know about voice clones."
-reviewed: 2026-12-18
+reviewed: 2026-12-31
 ---
 
 # Voice <span class="y">tools</span>
@@ -111,7 +111,7 @@ You now have a sound of your own. **Move to Project...** on its Desk row puts it
 A line of text, spoken.
 
 1. Press **Speak Line...** and type what the line says.
-2. Choose **In one of your ElevenLabs voices**. Search the list by name, gender or accent, and press the play button beside a voice to hear its sample.
+2. Choose **In one of your ElevenLabs voices**. Narrow the list with the box **Filter by name, gender, accent…**, and press the play button beside a voice to hear its sample.
 3. Leave the model on the one offered, unless you know you want another.
 4. Press **Speak**.
 

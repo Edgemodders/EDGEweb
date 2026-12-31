@@ -3,19 +3,23 @@ title: Find and play sounds in EDGEwave
 nav_title: Find and play sounds
 section: EDGEwave
 order: 3
-description: "EDGEwave's Game Assets view lists the game's sound effects, voice lines and music. How to filter and hear them, open one in the editor, start a new empty sound, play an event in the running game, and what the Desk, Project and Library views show."
-reviewed: 2026-12-18
+description: "EDGEwave's Game Assets view lists the game's sound effects, voice lines and music. How to search and filter them, find a voice line by what it says, use the Sound Search tab, hear a sound, open one in the editor, start a new empty sound, play an event in the running game, and what the Desk, Project and Library views show."
+reviewed: 2026-12-31
 ---
 
 # Find and play <span class="y">sounds</span>
 
-Before you can change a sound you have to find it. EDGEwave's **Game Assets** view lists the game's sounds and nothing else, with a play button on every row. Its **Desk**, **Project** and **Library** views list your own work.
+Before you can change a sound you have to find it. EDGEwave's **Game Assets** view lists the game's sounds and nothing else, with a play button on every row. The **Sound Search** tab searches the game's voice lines and sound events in more depth. Its **Desk**, **Project** and **Library** views list your own work.
 
 | On this page | |
 |---|---|
 | [The three kinds of sound](#the-three-kinds-of-sound) | Sound effects, voice lines, music |
 | [Browse Game Assets](#browse-game-assets) | The groups, and what each row can do |
-| [Filter](#filter) | By words or a pattern, with a Try it |
+| [Search and Filter](#search-and-filter) | Two buttons, and how they work together |
+| [Search](#search) | Loose words: sound effects by name or tag, voice lines by what they say |
+| [Filter](#filter) | Exact words or a pattern, in every view, with a Try it |
+| [Sound Search](#sound-search) | One tab over the game's voice lines and sound events, with fields such as `speaker:` |
+| [The sound banks](#the-sound-banks) | What an event plays, and a music cue's tracks: once REDbridge can read them |
 | [Open a sound in the editor](#open-a-sound-in-the-editor) | A game sound, a voice line, a file from your PC |
 | [A new, empty sound](#a-new-empty-sound) | Start from nothing |
 | [The Hear tab](#the-hear-tab) | Every recording of an event |
@@ -28,10 +32,10 @@ Before you can change a sound you have to find it. EDGEwave's **Game Assets** vi
 | Group in Game Assets | What it holds | How it is arranged |
 |---|---|---|
 | **Sound effects** | Shots, doors, footsteps, interface clicks: every event that has recordings, about 20,000 | By **event**, the game's name for something to play. Under each event are its **variations**, the recordings the game picks from. An event the game's lists have no name for shows as `event` and a number, marked **no name** |
-| **Voice lines** | Every spoken line, one `.wem` file each. English alone has about 100,000 | **Base game** and **Phantom Liberty**, then each language whose voices you have installed, then the folders `vo` (normal speech), `vo_holocall`, `vo_helmet` and `vo_rewinded` |
-| **Music and streamed sounds** | About 4,800 long sounds, mostly music, named by number only, with their sizes | One list |
+| **Voice lines** | Every spoken line, one `.wem` file each. English alone has about 100,000. A line's row shows what it says | **Base game** and **Phantom Liberty**, then each language whose voices you have installed, then the folders `vo` (normal speech), `vo_holocall`, `vo_helmet` and `vo_rewinded` |
+| **Music and streamed sounds** | About 4,800 long sounds, mostly music, named by number, with their sizes. Once EDGEwave can read [the sound banks](#the-sound-banks), each also says which event plays it | One list |
 
-Music **cues**, the events that start and stop the game's music, are not in this view: they have no recording of their own to list. [EDGEquest](../edgequest/music-sound.html)'s pickers and [assistants](assistants.html) search them through EDGEwave.
+Music **cues**, the events that start and stop the game's music, are not in this view: they have no recording of their own to list. [Sound Search](#sound-search) finds them by name (`music:yes`), and [EDGEquest](../edgequest/music-sound.html)'s pickers and [assistants](assistants.html) search them through EDGEwave.
 
 ## Browse Game Assets
 
@@ -57,33 +61,170 @@ Move the mouse over a sound and buttons appear on its row. Right-click it for th
 
 **▶** plays through Windows' default sound output. If it can't play a sound, a message says why and offers the Hear tab.
 
+Point at a row and wait for its tooltip. An event's shows its number and its tags. A voice line's shows its file's path, what it says, who says it, the quest and the scene.
+
 {% include shot.html caption="Game Assets" src="/assets/shots/edgewave/tutorial-katana-event.png" alt="EDGEwave's side bar with the Desk and the Project view on top, the Library folded, and Game Assets below, filtered by katana equip: Sound effects with w_melee_katana_equip opened into Variation 1, 2 and 3 with their numbers, and the play, add and open buttons on the hovered row. The katana mix is open in the editor." shows="EDGEwave's sidebar with the Desk and Project views on top and Game Assets below it: Sound effects unfolded to an event with three variations, Voice lines and Music and streamed sounds folded, and the play, add and open buttons on the hovered row." %}
 
-## Filter
+## Search and Filter
 
-Press the funnel icon in the Game Assets title bar (**Filter the Game's Sounds**), or run **EDGEwave: Filter the Game's Sounds** from the command palette (`Ctrl+Shift+P`).
+Since EDGEwave 0.6.0, the views have two buttons on their title bars, as in every EDGE tool. VS Code shows a view's buttons while you point at it.
 
-| You type | It finds |
+| Button | What it does | Where |
+|---|---|---|
+| **Search...** (the magnifier) | Decides what is in the view. It takes loose words, any of which may match, and finds more than names: a sound effect's tags, what a voice line says. The best hits come first | Game Assets |
+| **Filter...** (the funnel) | Narrows whatever the view shows, the whole list or the search's hits. Only rows whose name or path has every word you typed stay, in their folders. It never adds a row | Every view: the Desk, Project, Library and Game Assets |
+
+Both stay on until you clear them. While one is on:
+
+| You see | |
 |---|---|
-| Words, such as `katana equip` | Names that contain every word |
-| A pattern with `*` (any text) and `?` (any one character), such as `*_q307_f_*` | Names that fit the pattern |
-| A number | The event with that hash |
+| A filled icon | The magnifier is filled while a search is on, the funnel while a filter is on |
+| A line above the rows | What is on, such as `Search: "katana" · Filter: "equip"`. It wraps in a narrow side bar |
+| A word in the view's header | `searched`, `filtered`, or both |
+| One **Clear** button, right of the funnel | With a filter on, it is **Clear the Filter**. With only a search on, **Clear the Search**. With both on, the first press clears the filter and keeps the hits, the second clears the search |
+| An empty group | It says which emptied it: "No ... matches the search" or "The filter ... hides ..." |
 
-The filter covers all three groups at once. A search of the files stops at the first 5,000 matches, and the view says so when it does. **Clear the Filter**, beside the funnel while a filter is set, shows everything again.
+**EDGEwave: Clear the Search** and **EDGEwave: Clear the Filter** are in the command palette (`Ctrl+Shift+P`) while they have something to clear. So you can clear the search alone and keep the filter. Search and Filter themselves are only buttons.
+
+Folders you had open before are open again after the Clear. A folder you fold by hand while a search or filter is on stays folded when you change the words or clear them. A new filter that finds something inside it opens it again.
+
+## Search
+
+Press the magnifier in the Game Assets title bar (**Search...**) and type a few words.
+
+| It looks in | Such as |
+|---|---|
+| A sound effect's name and its tags | `katana`, `melee`, `door`. The game tags its events, such as Melee or Katana |
+| File names | `judy`, `q307` |
+| What a voice line says, who says it and its quest | `breathe`, `choom` |
+| A number | An event's hash, or one of its recordings' |
+
+Any of the words may match, and a row with more of them comes first.
+
+| Group | What a search shows |
+|---|---|
+| **Sound effects** | The events that match, best first, in one list. With more than 400, the best 400 and a note |
+| **Voice lines** | The lines that match by their file name or by what they say, in their folders. The folders with the best lines come first, and a vo folder's lines come best first, in one list |
+| **Music and streamed sounds** | The files that match. Once EDGEwave can read [the sound banks](#the-sound-banks), also the files of an event whose name matches: `q307_coma` finds the tracks of the cue `mus_q307_coma_START` |
+
+The first search reads the game's voice lines and their subtitles, in English and in your game's subtitle language. A notice says "reading the game's voice lines and subtitles", for about 20 seconds. EDGEwave keeps what it read, and reads again only after a game update.
+
+A search of the files stops at 5,000 per word, and the group says so. A longer word, or a filter, shows the rest.
 
 ### Try it: Judy's lines
 
-1. Press the funnel, type `judy q307` and press Enter.
-2. Unfold **Voice lines**.
+1. In Game Assets, press the magnifier, type `judy q307` and press Enter.
+2. Unfold **Voice lines**, then the folders under it.
 3. Move the mouse over a line and press **▶**.
 
 | What you should see | |
 |---|---|
-| After step 1 | Each group shows the filter beside its name. **Sound effects** says nothing matches |
-| After step 2 | Judy's lines from the quest q307, each with its size and folder |
+| After step 1 | The first time, the notice about reading the voice lines. Then the line `Search: "judy q307"` above the rows |
+| After step 2 | **Phantom Liberty** first: Judy's q307 lines are there. Her lines from q307 come first, each with what she says beside its file name |
 | After step 3 | You hear the line |
 
 A voice line's file name ends in `_f_` or `_m_` and a long number. For V's own lines that is the female or the male voice.
+
+## Filter
+
+Press the funnel on a view's title bar (**Filter...**).
+
+| You type | It keeps |
+|---|---|
+| Words, such as `katana equip` | Rows whose name or path has every word, in any order |
+| A pattern with `*` (any text) and `?` (any one character), such as `*_q307_f_*` | Names that fit the pattern |
+| A number, in Game Assets | The event with that hash, or the event that has that recording |
+
+In Game Assets a filter covers all three groups at once, and its voice lines keep their folders (game, language, vo folder). With no search on, it looks for the files through REDbridge, so type at least two letters. The filter matches only names and paths: to find a line by what it says, use Search.
+
+On the Desk, Project and Library it keeps the matching sounds in their groups and folders. A word nothing has: "The filter ... hides every ... here".
+
+## Sound Search
+
+**Sound Search** is a tab for finding one line or one event among thousands. It searches the game's voice lines and sound events at once, with fields such as `speaker:judy`, and shows a hit's details beside the list. It is new in EDGEwave 0.6.0.
+
+To open it, press the **...** menu on Game Assets' title bar and choose **Open Sound Search**, or run **EDGEwave: Open Sound Search** from the command palette. With a search on in Game Assets, the tab starts with its words.
+
+| Part of the tab | What it does |
+|---|---|
+| The search box and **Search** | Type, then press Enter or **Search** |
+| **Look in** | **All**, **Voice lines** or **Sound events** |
+| **V** | **Female V** or **Male V**. V's lines show and play that V's words and recording |
+| **How to search** | The fields, with examples. Click it to unfold it |
+| **Speakers**, **Quests**, **Tags** | The most common ones among the hits, with counts. A click adds that term to the search |
+| The list | The hits, best first, 50 to a page. **Previous** and **Next** below it, with `51–100 of N` |
+| The details, on the right | The selected hit: see below |
+
+The arrow keys move through the list, and the details follow. Enter or a double-click plays the selected hit.
+
+### What to type
+
+| You type | It finds |
+|---|---|
+| Words, such as `judy q307` | Hits that match every word: the start of a word said, a speaker, a quest, part of a scene's name. For an event, part of its name, a tag or its hash |
+| `"a phrase"` | Lines that say it as typed |
+| `-word` | Leaves out what matches |
+| A name with its underscores, such as `q307_02_coma`, `judy_q307` or `victor_vector` | That scene, that speaker, or the file names |
+
+| Field | Example | Finds |
+|---|---|---|
+| `speaker:` | `speaker:judy` | Lines this speaker says. It takes the whole name: `speaker:v` is V alone. End with `*` for names that start so: `speaker:jackie*` |
+| `quest:` | `quest:q307` | Lines from this quest. The whole id, or `*` for its start |
+| `scene:` | `scene:q307_02` | Lines from scenes whose name has this |
+| `said:` | `said:"come back"` | Lines that say this |
+| `lang:` | `lang:en-us` | Lines in this language |
+| `group:` | `group:quest` | Lines of one group: `quest`, `open_world` (lines heard in the streets) or `media` |
+| `id:` | `id:<line id>` | One line, by its id |
+| `event:` | `event:katana` | Events whose name has this |
+| `tag:` | `tag:melee` | Events with this tag |
+| `hash:` | `hash:746693166` | The event with this number |
+| `music:` | `music:yes` | Music cues |
+| `kind:` | `kind:line`, `kind:event` | Only lines, or only events |
+| `sound:` | `sound:854154025` | The events that play this recording or file |
+
+A word with a colon that isn't a field is left out, and the tab says so: "Not a field, so left out: ...".
+
+### The details
+
+| For | It shows |
+|---|---|
+| A voice line | What is said; **Play**, **Open in EDGEwave**, **Copy Path**; the speaker, quest, scene, language, line id and file. A line of V's has both files, female and male, each with **Play**, and says "Female V hears: ..." or "Male V hears: ..." when the other V's words differ. Its holocall, helmet and rewinded recordings are listed too, each with **Play** |
+| A sound event | Its name; **Play**, **Open in EDGEwave**, **Copy Name**; its hash with **Copy**; its tags; each variation with **Play** and **Open** |
+| A music cue, or another event with no recording | **Play in the Game**: it plays in the running game, through [REDnode](#play-in-the-game). Once EDGEwave can read [the sound banks](#the-sound-banks), a cue also gets **Play** for its tracks in the editor |
+
+The speaker, quest, scene, line id, tags and a variation's number are links. A click searches for that: the scene's lines, the speaker's, the events with that tag, the events that play that recording.
+
+**Play** plays in [the Hear tab](#the-hear-tab).
+
+### Try it: a scene's lines
+
+1. Open Sound Search, type `judy q307` and press Enter.
+2. Press **Play** in the details.
+3. Click the scene's name in the details.
+
+| What you should see | |
+|---|---|
+| After step 1 | Judy's q307 lines first, the hits counted below the list, and Speakers and Quests buttons above it. The first hit's details on the right |
+| After step 2 | The line plays in the Hear tab |
+| After step 3 | The search becomes `scene:` and that scene's name: every line of the scene |
+
+[Assistants](assistants.html#the-tools) get the same search, as the tool `sound_search`.
+
+## The sound banks
+
+The game keeps what links an event to the sounds it plays in its **sound banks**. EDGEwave 0.6.0 can read them, through REDbridge, and then shows more:
+
+| Where | With the sound banks |
+|---|---|
+| Sound Search's details | How an event chooses among its sounds, such as "Plays one of 4 sounds, chosen by a switch or state", or "chosen at random or in sequence" |
+| A music cue in Sound Search | Its tracks, **File 1**, **File 2** and so on, each with **Play** and **Open**. **Play** plays them in the Hear tab, in the editor, with no game |
+| `sound:` with a file's number | The events that play that file. A click on a file's number searches it |
+| Game Assets' **Music and streamed sounds** | Each file says which event plays it, and its tooltip lists them all |
+| Game Assets' Search | Finds a music file by the name of an event that plays it |
+
+**Not yet with the released tools.** This needs a REDbridge that can read sound banks. The REDbridge that comes with REDcode today can't. It comes with a later REDbridge release, once REDcode bundles it. Until then these parts are off, the rest of EDGEwave works as before, and EDGEwave's log says once that the bank index is off and why. It was tested in VS Code with a development build of REDbridge.
+
+The first time it can, EDGEwave reads the banks once for each game version, with a notice "reading the game's sound banks", for a few seconds.
 
 ## Open a sound in the editor
 
@@ -92,7 +233,8 @@ Opening a sound makes a **sound document** for it, a `.edgewave` file in your pr
 | You have | Do this |
 |---|---|
 | A game sound effect | In Game Assets, press **Open in EDGEwave** on a variation |
-| A game voice line | In Game Assets, unfold **Voice lines**, find the line (the filter helps) and press **Open in EDGEwave**. The editor marks it as a voice line, which the [voice tools](voices.html) use |
+| A game voice line | In Game Assets, unfold **Voice lines**, find the line (Search finds it by what it says) and press **Open in EDGEwave**. The editor marks it as a voice line, which the [voice tools](voices.html) use |
+| A hit in Sound Search | Press **Open in EDGEwave** in its details, or **Open** beside one of an event's variations |
 | A sound playing in REDcode | REDcode's sound list (**REDcode: Browse Game Sounds**) and its audio player both have an **Open in EDGEwave** button. See [The game's sound effects](../redcode/viewers.html#the-games-sound-effects) |
 | A sound file on your PC | In the **Desk** view's title bar, press the folder icon (**Open Sound in EDGEwave...**) and pick the file. Or right-click a sound file in VS Code's Explorer or REDcode's Project view and choose **Open Sound in EDGEwave...**. It takes `.wav`, `.ogg`, `.mp3`, `.flac`, `.opus` and `.wem` |
 
@@ -118,13 +260,21 @@ Fill it by dropping your own sound files on it, with **Add Sound**, or with a [v
 
 ## The Hear tab
 
-Clicking a sound's row opens a tab titled **Hear: ...** beside the editor. It plays one recording, and has a **Play** button for each recording of an event, plus **Play a random one**. Use it to compare an event's variations.
+Clicking a sound's row opens a tab titled **Hear: ...** beside the editor. It plays one recording, and has a **Play** button for each recording of an event, plus **Play a random one**. Use it to compare an event's variations. **Play** in Sound Search opens it too.
+
+| It shows | |
+|---|---|
+| For a voice line | What the line says, and who says it where (speaker, quest and scene), above the **Play** button. A line's holocall, helmet and rewinded recordings show its words too |
+| For a music cue from Sound Search | Its tracks, each with **Play**, and **Play a random one**. Only once EDGEwave can read [the sound banks](#the-sound-banks) |
+| While a sound plays | Its **Play** button is marked, and only while the sound really plays |
+
+Some windows don't let the tab start a sound by itself. Then EDGEwave plays the sound for it, as the row's **▶** does, and the tab still marks **Play**.
 
 The Hear tab plays the raw recordings. In the game, the same event can sound different: the game adds its own effects and distance.
 
 ## Play in the Game
 
-To hear an event as the game plays it, right-click it in Game Assets and choose **Play in the Game**.
+To hear an event as the game plays it, right-click it in Game Assets and choose **Play in the Game**. In Sound Search, an event with no recording, such as a music cue, has the same button in its details.
 
 | You need | |
 |---|---|
@@ -144,8 +294,8 @@ Two things to know. The game says nothing about a name it doesn't know: you just
 
 Often you know the sound from playing, not its name. Two ways to get from one to the other:
 
-- **Guess and filter.** Event names are built from plain words, such as `w_melee_katana_equip` for a weapon or `dev_vending_machine_can_falls` for a vending machine. Try the thing's name in the filter and listen with **▶**.
-- **Trace it in the game.** REDnode's [Sound Tracer](../rednode/sound-tools.html#sound-tracer) lists every event the game plays, as it plays it. Do the thing in the game, read the name, and filter for it here.
+- **Guess and search.** Event names are built from plain words, such as `w_melee_katana_equip` for a weapon or `dev_vending_machine_can_falls` for a vending machine, and many events have tags such as Melee or Katana. Try the thing's name in Search and listen with **▶**. For a line of dialogue, search for words you heard.
+- **Trace it in the game.** REDnode's [Sound Tracer](../rednode/sound-tools.html#sound-tracer) lists every event the game plays, as it plays it. Do the thing in the game, read the name, and search for it here.
 
 One action can play several events at once. A can dropping from a vending machine is several sounds layered together, so changing one of them changes only part of what you hear.
 
@@ -162,6 +312,8 @@ Since EDGEwave 0.3.0, three views above Game Assets list your own work. Up to 0.
 | [**Library**](#the-library-view) | Your [EDGE Library](../library.html)'s folders, with the sounds in them |
 
 A **▶** on a mix's row plays its render at once, with no tab. A mix you haven't rendered yet shows it greyed: **Render it first**.
+
+Each of the three has **Filter...** (the funnel) on its title bar since EDGEwave 0.6.0. It keeps the sounds whose name or path has every word you type, in their groups or folders. See [Filter](#filter).
 
 ### The Desk
 
@@ -195,6 +347,7 @@ A copy always stands alone: any sound file it used from another folder is copied
 
 | Button | Where | Does |
 |---|---|---|
+| **Filter...** | Title bar | Narrows the lists to the rows that match. See [Filter](#filter) |
 | **+** | Title bar | **Create a Sound in the Project...** |
 | **Refresh from Library...** | Title bar | Lists the project's Library sounds that have a newer version there, and copies in the ones you tick. A change you made to the project's copy is lost then, and the list says so |
 | Refresh | Title bar | Reads the lists again |
