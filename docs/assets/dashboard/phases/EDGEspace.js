@@ -217,7 +217,55 @@ window.EDGE_PHASES["EDGEspace"] = {
      "report": "Pass or fail by step number, and what you saw where it differed.",
      "result": "Passed by EDGEweb's run by script in EDGEkit on 2026-12-28 (commits 1fe8942 and bc00836): every step as expected. The owner said yes to the looks of steps 3 and 6. Nobody has run it by hand.",
      "source": "EDGEspace docs/testing.md, \"E1\""
+    },
+    {
+     "name": "E5: the opening view, and light and points on a solid (0.1.0)",
+     "where": "in the editor",
+     "status": "not run",
+     "ref": "ES19",
+     "time": "about 5 minutes",
+     "cost": "nothing",
+     "what": "Whether a level opens near its arrival, and whether a solid has its light from above and whole points on it.",
+     "needs": [
+      "VS Code with the EDGEspace repo open, `npm install` and `npm run build` done"
+     ],
+     "before": "Pull the repo, run `npm install` and `npm run build`, and press F5 (**Run EDGEspace**). No game and no project are needed.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the Desk view, click **New Level** and make `Close Up`.",
+       "expect": "Look: is the arrival's yellow arrow in the middle, with the sun over the horizon? The strip at the bottom says `view 75 m`."
+      },
+      {
+       "n": "2",
+       "do": "In the Models view, click **Add a Model File...** and pick `box.glb` from the repo's `test/fixtures/models`. Click `box.glb` in the list once. Do not zoom.",
+       "expect": "Look: can the box, 2 m wide, be made out near the arrow?"
+      },
+      {
+       "n": "3",
+       "do": "In Properties, set **Shown as** to `Points and solid`. Click in the view and press F.",
+       "expect": "Look: are the points whole round dots on every side in view, with the solid between them?"
+      },
+      {
+       "n": "4",
+       "do": "Set **Shown as** to `Solid`, and turn the view so that a side away from the sun shows.",
+       "expect": "Look: is the box's top brighter than that side?"
+      },
+      {
+       "n": "5",
+       "do": "Click **Frame all**.",
+       "expect": "Look: does the whole ground show, with its red walls?"
+      },
+      {
+       "n": "6",
+       "do": "Save, close the tab and open `Close Up` from the Desk again.",
+       "expect": "The view is the one you left, the whole ground."
+      }
+     ]
     }
+   ],
+   "waitsOn": [
+    "EDGEweb's next editor run (E5)"
    ]
   },
   "E2": {

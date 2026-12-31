@@ -12508,7 +12508,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 18,
+   "ownerSeq": 19,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12658,6 +12658,14 @@ window.EDGE_STATUS = {
      "ref": "ES17"
     },
     {
+     "name": "E5: the opening view, and light and points on a solid (0.1.0)",
+     "steps": 6,
+     "status": "not run",
+     "note": "EDGEspace docs/testing.md. A level nobody has looked at opens with what stands in it and its arrival in view, no nearer than 75 m, not the whole ground (EDGEweb's finding in E4, and its call for the owner). Points on a solid are whole dots, and the even light comes from above. Built on 2026-12-30; the page was drawn by script the same day",
+     "waits": "script",
+     "ref": "ES19"
+    },
+    {
      "name": "Our own lights from far away (Jack-in spike 0.10.18)",
      "steps": 2,
      "status": "passed",
@@ -12699,6 +12707,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
+    "EDGEweb's next editor run: the opening view, 6 steps (ES19)",
     "A yes from the owner to put the level of solid objects in the game (ES18)"
    ],
    "ownerActions": [
@@ -12806,6 +12815,11 @@ window.EDGE_STATUS = {
      "ref": "ES18",
      "what": "Solid objects (B3) are built, and a test level for them, Solid Objects, is in EDGEdeck's library, switched off. Say yes to put it in the game, through EDGEdeck with the game closed; then EDGEweb runs its 15 steps in the next test session you allow",
      "since": "2026-12-30"
+    },
+    {
+     "ref": "ES19",
+     "what": "The editor's opening view, and light and points on a solid (E5): EDGEweb runs its 6 steps, no game needed (Current Tests page, ES19). Nothing for you to do",
+     "since": "2026-12-30"
     }
    ],
    "risks": [
@@ -12823,9 +12837,11 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 1,
+    "steps": 6,
+    "refs": [
+     "ES19"
+    ],
     "counted": "2026-12-30"
    }
   },
