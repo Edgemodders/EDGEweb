@@ -54,7 +54,7 @@ EDGEphone's window then shows the screen alone, with no red frame, and the windo
 
 V plays the animation of taking out a phone. The phone is in V's right hand under a second in, and EDGEphone's screen appears on it. Putting it away plays the animation back into the pocket, about three and a half seconds, and the screen goes with the phone.
 
-**The key.** EDGEphone's key is **F6** unless you change it. Change, remove or reset it in the Mod Manager, in EDGEphone's details; EDGEmobile's window says which key it is, or why there is none (for example, another app already has F6). The key does nothing while **Show the phone** is **On screen**, and, like any key a REDnode app hears, it isn't heard while the overlay is open (**F10**), in a menu, or at the main menu.
+**The key.** EDGEphone's key is **F6** unless you change it. Change, remove or reset it in the Mod Manager, in EDGEphone's details under **Keys EDGEphone listens for while you play**, the row **Take out or put away the phone in V's hand** (not **Key ... Set a key** above it, which is REDnode's key for opening EDGEphone's window); EDGEmobile's window says which key it is, or why there is none (for example, another app already has F6). The key does nothing while **Show the phone** is **On screen**, and, like any key a REDnode app hears, it isn't heard while the overlay is open (**F10**), in a menu, or at the main menu.
 
 The status line under the buttons says what EDGEphone did last, such as "V takes the phone out", "the phone is away", or "load a save first: V is not in the world".
 
