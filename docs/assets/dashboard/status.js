@@ -6451,13 +6451,13 @@ window.EDGE_STATUS = {
      },
      {
       "id": "A4",
-      "title": "Index: search all of the game's audio (plan agreed 2026-12-22; done 2026-12-30: 1 voice lines with their subtitles, 2 the Sound Search tab and sound_search, 3 the sound banks, each test passed; the banks work for modders once REDcode bundles a REDbridge with #33)",
+      "title": "Index: search all of the game's audio (plan agreed 2026-12-22; done 2026-12-30: 1 voice lines with their subtitles, 2 the Sound Search tab and sound_search, 3 the sound banks, each test passed; the banks work for modders once REDcode bundles a REDbridge with #33) (released in 0.6.0)",
       "status": "done"
      },
      {
       "id": "A5",
-      "title": "Voices and objects",
-      "status": "planned"
+      "title": "Voices and objects: subtitles, scenes and V's gender came with A4; left, objects (an item's sounds) and radios (a station's tracks), from the game's audio metadata (plan agreed 2026-12-31, spike done)",
+      "status": "in progress"
      },
      {
       "id": "A6",
@@ -6467,55 +6467,12 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.6.0",
-    "needs": [
-     "A4 step 1, voice lines by their words (passed 2026-12-25)",
-     "A4 step 2, Sound Search and sound_search (all but step 7's playing as expected by EDGEweb's run 2026-12-28; the looks Yes)",
-     "Search and Filter in the views, with the owner's rules of 2026-12-25 to 28 (passed by EDGEweb's run 2026-12-28)",
-     "Connect an Assistant on the EDGE tools' pattern, with the five apps (script steps passed by EDGEweb's run 2026-12-28)",
-     "In EDGEkit, the book in EDGEwave's top side bar header (only in the copy for EDGEkit, Open VSX)",
-     "The filled magnifier in Game Assets (passed by EDGEweb's run 2026-12-28)",
-     "warmUp() and prepareEvent() in the API, for EDGEdirector's preview (#19, built 2026-12-29)",
-     "A4 step 3, the sound banks (built 2026-12-30): works once REDcode bundles a REDbridge with #33; off until then"
-    ],
-    "state": "ready",
-    "gates": [
-     {
-      "what": "Unit tests on main (133, 2026-12-30, with A4 step 3's)",
-      "done": "2026-12-30"
-     },
-     {
-      "what": "The smoke test whole on main, on a quiet PC: passed on 936ecf3 by EDGEweb's nightly run",
-      "done": "2026-12-30"
-     },
-     {
-      "what": "EDGEweb's runs of the script steps on main: Search and Filter, Sound Search, Connect an Assistant",
-      "done": "2026-12-28"
-     },
-     {
-      "what": "The owner's steps: EW15 (Connect Claude Code and Claude Desktop) passed 2026-12-30; EW16 done 2026-12-29",
-      "done": "2026-12-30"
-     },
-     {
-      "what": "EDGEweb's run of the sound banks (A4 step 3): all 7 steps passed 2026-12-30 on b0a61c9 (step 7: off with REDcode's bundled REDbridge, as meant)",
-      "done": "2026-12-30"
-     },
-     {
-      "what": "The owner's go; then the packaged test on the 0.6.0 .vsix in the release (its pre-check on main 3bca47a passed by EDGEweb's run 2026-12-31, REDcode 0.10.20 from a file)",
-      "go": true
-     }
-    ],
-    "byRun": [
-     "Search and Filter in the views, passed by EDGEweb's run on 2026-12-28 (EDGEwave main c5df6a3)",
-     "Connect an Assistant, steps 1 to 3, 5 and 6, passed by EDGEweb's run on 2026-12-28 (EDGEwave main c5df6a3)",
-     "Sound Search, every step but the three looks (the owner's Yes), passed by EDGEweb's runs on 2026-12-28 and 29 (EDGEwave main c5df6a3, 1072e84)",
-     "The filled magnifier in Game Assets, passed by EDGEweb's run on 2026-12-28 (EDGEwave main 1cc3c89)",
-     "warmUp and prepareEvent (#19), passed by EDGEweb's runs on 2026-12-29 and 30 (EDGEwave main 1072e84, 936ecf3)",
-     "The book in the top side bar header (EDGEkit only): passed by EDGEweb's run 2026-12-24 and 2026-12-28",
-     "The sound banks (A4 step 3), all 7 steps, passed by EDGEweb's run on 2026-12-30 (EDGEwave main b0a61c9; step 7 with REDbridge 0.25.0)",
-     "The packaged test as a pre-check, passed by EDGEweb's run on 2026-12-31 (EDGEwave main 3bca47a, REDcode 0.10.20 from its release .vsix)"
-    ],
-    "gatesBy": "EDGEwave, 2026-12-31"
+    "version": "0.6.1",
+    "state": "nothing gathered",
+    "needs": [],
+    "gates": [],
+    "byRun": [],
+    "gatesBy": "EDGEwave, 2026-12-31 (0.6.0 released the same day; its Open VSX upload waits on EW17)"
    },
    "handTests": [
     {
@@ -6767,10 +6724,15 @@ window.EDGE_STATUS = {
      "what": "Sound Search's step 7 (on the Current Tests page; EDGEwave main 2b4175d or later through F5, the game running under REDnode): Game Assets > ... > Open Sound Search, search music:yes q307, pick a START cue, Play in the Game: is it heard? Its three looks were answered Yes on 2026-12-28. Done: its looks the owner's Yes (2026-12-28); step 7 passed by EDGEweb's run in the game (2026-12-29: the game posted the cue's event).",
      "since": "2026-12-28",
      "done": "2026-12-29"
+    },
+    {
+     "ref": "EW17",
+     "what": "Open VSX refused EDGEwave 0.6.0: \"You must log in with Eclipse and sign the publisher agreement before publishing any extension\" (new on Open VSX). Only you can do it, with the account that owns the org's OVSX_PAT: log in at https://open-vsx.org with Eclipse and sign the agreement (https://github.com/eclipse/openvsx/wiki/Publishing-Extensions). Then tell EDGEwave's session, which runs Publish with Open VSX only = 0.6.0. Until then EDGEkit, which gets extensions from Open VSX, has EDGEwave 0.5.0. Other tools publishing to Open VSX will likely hit the same",
+     "since": "2026-12-31"
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2026-12-31 (packaged pre-check passed by EDGEweb's run; 0.6.0 waits only on the owner's go). Earlier: EDGEwave session, 2026-12-30 evening (the sound banks passed by EDGEweb's run; 0.6.0 waits only on the packaged test and the owner's go). Earlier: EDGEwave session, 2026-12-30 (A4 step 3 built on b0a61c9; REDcode #69 done, ad2a763). Earlier: EDGEwave session, 2026-12-30 (EW15 is Claude Code and Claude Desktop; the other five apps skipped, not tried). Earlier: EDGEwave session, 2026-12-30 (the smoke test passed whole on 936ecf3 by EDGEweb's run; #19 passed). Earlier: EDGEwave session, 2026-12-29 (Sound Search passed, step 7 by EDGEweb's run in the game; EW16 done; Current Tests: 1 test, 2 steps). Earlier: EDGEwave session, 2026-12-29 (#19 round 2 recorded: step 1 passed by EDGEweb's run). Earlier: EDGEwave session, 2026-12-29 (#19 prepareEvent built on 0eb4428). Earlier: EDGEwave session, 2026-12-29 (#19 warmUp built on 4b80945, its test for EDGEweb's script). Earlier: EDGEwave session, 2026-12-28 night (the filled magnifier passed by EDGEweb's run, 1cc3c89). Earlier: EDGEwave session, 2026-12-28 night (#17 and #18 written; nextRelease's gates and byRun; the filled magnifier on 1cc3c89; handoff.js de5cd5d on the Current Tests page). Earlier: EDGEwave session, 2026-12-28 (Sound Search's looks answered Yes; EW16 is step 7 alone; the Current Tests page counted: 2 tests, 3 steps; Hand to EDGEweb on the page). Earlier: EDGEwave session, 2026-12-28 (EDGEweb's run on c5df6a3 recorded: Search and Filter passed, Connect's script steps passed, Sound Search waits on the owner's looks and step 7 (EW16); five side findings fixed on 2b4175d). Earlier: EDGEwave session, 2026-12-27 (Connect an Assistant's final round on c5df6a3: five apps, step 5 by script allowed by the owner, step 7 the owner's under EW15). Earlier: EDGEwave session, 2026-12-26 (Connect an Assistant on the pattern, 8a9fd63; its test: steps 1 to 3 and 5 by script, step 4 the owner's, EW15). Earlier: EDGEwave session, 2026-12-25 (EW14 answered \"Yes\": A4 step 1 passed; the filled funnel and folded-stays-folded built on f06fdf9, two Search and Filter steps to run). Earlier: EDGEwave session, 2026-12-24 (the nightly run's last results recorded: A4 step 1 round 2 as expected, its Look as EW14; Sound Search round 1, its fixes on 5a1f392). Earlier: EDGEwave session, 2026-12-24 (A4 step 2 built, c140704: Sound Search and sound_search; its hand test added). Earlier: EDGEwave session, 2026-12-24 (EDGEweb's nightly run recorded: Search and Filter passed, all 9 steps; A4 step 1 partly run, steps 3 and 4 fixed on 11c1bfa; EDGEkit's header book only in the copy for EDGEkit, 267e3f1). Earlier: EDGEwave session, 2026-12-23 (one Clear button with one icon, c3f064a; Clear Recent's icon changed; the Current Tests page updated). Earlier: EDGEwave session, 2026-12-22 (EDGEwave's Current Tests page made: A4 step 1 and Search and Filter, for the owner while the nightly run is paused). Earlier: EDGEwave session, 2026-12-22 (A4's plan agreed with the owner; step 1 built; REDbridge #33 filed; the two rules in CLAUDE.md at the owner's yes). Earlier: EDGEwave session, 2026-12-22 (the top header's wiki book built for EDGEkit). Earlier: EDGEwave session, 2026-12-21 (open folders kept across a filter or search, EDGEfx's finding; the smoke passed). Earlier: EDGEwave session, 2026-12-21 (EDGEweb's run of Search and Filter recorded, two findings fixed on 07556d0; the smoke passed whole there). Earlier: EDGEwave session, 2026-12-21 (Search and Filter built at the owner's word relayed by EDGEweb, main 671d164). Earlier: EDGEwave session, 2026-12-20 (0.5.0 released with its Nexus page, run 50634701446; EW12 done, EW13 added). Earlier: EDGEwave session, 2026-12-20 (the smoke test passed whole, so 0.5.0 waits on the packaged test and the owner's go). Earlier: EDGEwave session, 2026-12-20 (#16's hand test passed by EDGEweb's script; button states and the Desk's menu built). Earlier: EDGEwave session, 2026-12-18 (#16, #17 and #18 built at the owner's go; EW12: the owner's yes to the rewrite, the draft to approve). Earlier: (0.4.0 released at the owner's go, run 50416091744: the packaged test and the smoke passed on it first; #5, #10 and #13 closed; Nexus waits on EW12). Earlier: EDGEwave session, 2026-12-17 (the packaged test passed 2026-12-08, so 0.4.0 waits only on the owner's go; the Nexus hold is over, but the Nexus texts name ElevenLabs and need a rewrite, EW12. Earlier, 2026-12-08: the owner's yes to EW11, relayed by EDGEweb: the packaged test runs in tonight's nightly run, EDGEweb, on main as it is then; its gate stays open until it passes. Earlier the same day: release gates: 0.4.0 is gated on the packaged test, which waited on the owner's yes, EW11; then the owner's go; Nexus after the hold, ER2. Earlier the same day: Desk, Project and Library step 17 as expected by script, EDGEweb on 4fdcde3, so the test is passed again. Earlier, 2026-12-07: the Project view convention: Reveal in File Explorer on named sounds, fbaa0fd; step 17 added. Earlier, 2026-12-06:the smoke passed on 551494a, EDGEweb, after a fix to its own sideways drag; Voice Lines' .wem line counts the panel's lines and the quest's, 551494a, as expected by script; #15 closed, the Nexus descriptions shortened, f41a177; #5, #10 and #13 close with the next release, the owner's word. Earlier, 2026-12-05: the owner closed EW9: A3 step 14 passed in the game, so PK is done; every EDGEwave owner item is done. The owner closed EW8: V2 step 17 passed, a voiced line heard in the game with its subtitle, so V2 is done. The owner closed EW4 and EW10: #13's hand test passed, every step, so #13 is done; V1 step 12 passed. The owner's Re-Voice finding fixed on main 9c3546f: a Line menu naming the line sent, new tracks on top. The owner closed EW3: the vscode: handler names their own VS Code. Earlier, 2026-12-04:EDGEquest's voice-over map writer built, 776324f, so V2 step 17 is the owner's, EW8, the same run as EDGEquest's test 10. Earlier: the owner closed EW1, EW2, EW5, EW6 and EW7: Pick a game sound to replace built, e64e68a; requests REDcode #45, EDGEdeck #17, EDGEmat #21 filed; the clone from game lines back behind the rights question, 06cc8c2; the four game-line clones deleted; A kept. Open: EW3 (only the check, which names the owner's VS Code again) and EW4. The smoke passed on f353c55 with its new step (EDGEweb); A3 step 14's editor part as expected, its in-game part and #13 step 8 for the owner)",
+   "checkedBy": "EDGEwave session, 2026-12-31 (0.6.0 released: Marketplace, GitHub, Nexus; Open VSX refused until the publisher agreement, EW17; A5 in progress). Earlier: EDGEwave session, 2026-12-31 (packaged pre-check passed by EDGEweb's run; 0.6.0 waits only on the owner's go). Earlier: EDGEwave session, 2026-12-30 evening (the sound banks passed by EDGEweb's run; 0.6.0 waits only on the packaged test and the owner's go)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,
