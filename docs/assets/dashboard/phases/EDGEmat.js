@@ -312,7 +312,7 @@ window.EDGE_PHASES["EDGEmat"] = {
    "tests": [
     {
      "name": "Wardrobe Designer: the owner's sitting (in game)",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "EM8",
@@ -329,7 +329,8 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "WS1",
        "do": "**F10** › **REDNODE** tab › **Mod Manager** › **Wardrobe Designer** › **Restart** (it loads the fixed window). Open the inventory (**I**). If the window is not there, press **F11**",
-       "expect": "The whole window is on the screen, with no scroll bar of its own. No empty picture boxes. The log fills it down to the bottom edge, more than four lines of it"
+       "expect": "The whole window is on the screen, with no scroll bar of its own. No empty picture boxes. The log fills it down to the bottom edge, more than four lines of it",
+       "done": true
       },
       {
        "n": "WS2",
@@ -339,7 +340,7 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "WS3",
        "do": "In **Clothing** pick the hat, press **Reshape**, then click the left picture, then **Back**",
-       "expect": "Two pictures of the hat, light and in its own colors (they may show before you press Reshape). The click shows one larger in the same window, with **Back**, which brings the main view again"
+       "expect": "Two pictures of the hat, light and in its own colors (they may show before you press Reshape). The click shows one larger in the same window, with **Back**, which brings the main view again, the log whole at its bottom"
       },
       {
        "n": "WS4",
@@ -378,7 +379,7 @@ window.EDGE_PHASES["EDGEmat"] = {
       }
      ],
      "report": "Pass or fail for each step, on the Current Tests page or in chat; then Claude reads the log.",
-     "result": "By EDGEweb's script on 2026-12-30: the see-through part and following V's clothes passed; the log was cut off, fixed the same evening. Reshape itself passed on 2026-11-16.",
+     "result": "By EDGEweb's script on 2026-12-30: the see-through part and following V's clothes passed; the log was cut off, fixed and seen right the same evening. Reshape itself passed on 2026-11-16.",
      "source": "EDGEmat docs/testing.md, \"Wardrobe Designer: the owner's sitting\""
     },
     {
