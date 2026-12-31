@@ -13,7 +13,7 @@ reviewed: 2026-12-31
 
 In this tutorial you build **Street Log**: a notebook for the street. You write a note on the phone, in the game or on your real phone, and Street Log keeps it on your PC with Night City's time and day. A note written on one screen appears on the other at once, and notes you jot on your real phone put a badge on the app in the game until you read them there. At the end you zip it up for other players.
 
-It takes about an hour. You'll use most of what a mobile app can do: the manifest, the phone's styles, `/mobile.js`, a package with a `mobile` service, reading the game, news, a badge and both themes. The code follows EDGEmobile's [guide for modders](https://edgemodders.github.io/EDGEmobile/mobile-apps.html) and its sample app; Street Log itself has not been run as a test of its own yet. If a step doesn't do what it says, [tell us](https://github.com/Edgemodders/EDGEmobile/issues).
+It takes about an hour. You'll use most of what a mobile app can do: the manifest, the phone's styles, `/mobile.js`, a package with a `mobile` service, reading the game, news, a badge and both themes. The code follows EDGEmobile's [guide for modders](https://edgemodders.github.io/EDGEmobile/mobile-apps.html) and its sample app. Street Log is in EDGEmobile's repo, tested by its offline checks: finished in [samples/street-log](https://github.com/Edgemodders/EDGEmobile/tree/main/samples/street-log), and as it stands after each of steps 2 to 9 in [samples/street-log-steps](https://github.com/Edgemodders/EDGEmobile/tree/main/samples/street-log-steps). It has not been run in the game yet. If a step doesn't do what it says, [tell us](https://github.com/Edgemodders/EDGEmobile/issues).
 
 | Step | |
 |---|---|
@@ -407,7 +407,7 @@ import { add, list, looked } from './mod.mjs';
       return true;
 ```
 
-In `app.js`, tell the package when the app is seen in the game, in `load()` after `draw`:
+In `app.js`, tell the package when the app is seen in the game, in `load()` after `$('note').textContent = '';`:
 
 ```js
     if (mobile.screen === 'game') mobile.call('looked').catch(() => {});

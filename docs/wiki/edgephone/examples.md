@@ -11,7 +11,7 @@ reviewed: 2026-12-31
 
 **EDGEphone is not released yet.** It comes with EDGEmobile, and this page describes what is built on EDGEmobile's `main`, for review before the first release.
 
-Short patterns, one per part of the library. Each follows EDGEmobile's [guide for modders](https://edgemodders.github.io/EDGEmobile/mobile-apps.html) and its sample app, Night City Now; the snippets themselves have not been run as tests of their own. If you haven't made an app yet, start with the [Quickstarts](quickstarts.html).
+Short patterns, one per part of the library. Each follows EDGEmobile's [guide for modders](https://edgemodders.github.io/EDGEmobile/mobile-apps.html) and its sample app, Night City Now; the snippets themselves have not been run as tests of their own (the Quickstarts' and the Tutorial's apps have: [samples/](https://github.com/Edgemodders/EDGEmobile/tree/main/samples)). If you haven't made an app yet, start with the [Quickstarts](quickstarts.html).
 
 | Example | |
 |---|---|

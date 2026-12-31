@@ -11,7 +11,7 @@ reviewed: 2026-12-31
 
 **EDGEphone is not released yet.** It comes with EDGEmobile, and this page describes what is built on EDGEmobile's `main`, for review before the first release.
 
-Three short starts, each building on the last. By the end you have an app on the phone that talks to a REDnode package and shows Night City's time. The code follows EDGEmobile's [guide for modders](https://edgemodders.github.io/EDGEmobile/mobile-apps.html) and its sample app; these exact files have not been run as a test of their own.
+Three short starts, each building on the last. By the end you have an app on the phone that talks to a REDnode package and shows Night City's time. The code follows EDGEmobile's [guide for modders](https://edgemodders.github.io/EDGEmobile/mobile-apps.html) and its sample app. Each start's finished files are in EDGEmobile's repo, tested by its offline checks: [samples/hello](https://github.com/Edgemodders/EDGEmobile/tree/main/samples/hello), [samples/ping](https://github.com/Edgemodders/EDGEmobile/tree/main/samples/ping) and [samples/ping-clock](https://github.com/Edgemodders/EDGEmobile/tree/main/samples/ping-clock) (Ping with Night City's time; it keeps the id `ping`, so it installs into `apps/ping/` and `mobile-apps/ping/`). They have not been run in the game yet.
 
 | Quickstart | You make | Takes |
 |---|---|---|
@@ -161,7 +161,7 @@ A package can have a service file and no Node mod (`main`). See REDnode's [Mod s
 
 ### 2. The app
 
-Make `red4ext/plugins/REDnode/mobile-apps/ping/`. Copy `index.html` and `icon.svg` from Hello, and change in `index.html` the title, the panel's text, and the script's name to `ping.js`. Give the page a button and a line for the answer, in place of the `<p id="where">`:
+Make `red4ext/plugins/REDnode/mobile-apps/ping/`. Copy `index.html` and `icon.svg` from Hello, and change in `index.html` the title, the small heading above the panel and the panel's title to Ping, and the script's name to `ping.js` (the whole page is in [samples/ping](https://github.com/Edgemodders/EDGEmobile/tree/main/samples/ping/mobile/index.html)). Give the page a button and a line for the answer, in place of the `<p id="where">`:
 
 ```html
     <button type="button" id="ping" class="nc-btn nc-btn--primary">Ping the PC</button>
@@ -200,7 +200,7 @@ document.getElementById('home').addEventListener('click', () => mobile.home());
 
 1. Press **F10**, open the **Mod Manager**, find **Ping** and switch it on.
 2. On the phone, open **Ping** and press **Ping the PC**. It answers "Pong number 1, on the game screen".
-3. Switch the package off and press again: the call fails, and the app shows the reason, which says the package is off. EDGEmobile words it as "Ping needs its REDnode package switched on in the Mod Manager." when it recognises REDnode's answer; otherwise REDnode's own words come through. Either way, catch the error and show it, as `ping.js` does.
+3. Switch the package off and press again: the call fails, and the app shows the reason: "Ping needs its REDnode package switched on in the Mod Manager." (EDGEmobile's words for REDnode's "Ping is off"). Catch the error and show it, as `ping.js` does.
 
 The app and the package share the id `ping` here, which is tidy but not required: `package` in the manifest is what links them.
 
@@ -246,11 +246,12 @@ const timer = setInterval(async () => {
 timer.unref?.();
 ```
 
-Name it in `rednode-app.json`, beside the service:
+Name it in `rednode-app.json`, beside the service, and ask for REDnode 0.47.2, which `game.state().world` needs:
 
 ```json
   "main": "mod.mjs",
   "service": "service.mjs",
+  "requires": { "rednode": ">=0.47.2", "edgemobile": ">=0.2.0" }
 ```
 
 The service file runs in the same Node mod, so it can import from it. In `service.mjs`, add the import and a case:
@@ -272,7 +273,8 @@ Add a line for the time to the app's page, `<p id="clock">--:--</p>`, and to `pi
 function showClock(c) {
   document.getElementById('clock').textContent = c.inWorld ? `${c.time}, day ${c.day}` : 'Load a save';
 }
-mobile.ready.then(async () => showClock(await mobile.call('clock')));
+mobile.ready.then(async () => showClock(await mobile.call('clock')))
+  .catch((err) => (document.getElementById('clock').textContent = err.message));
 mobile.on('clock', showClock);
 ```
 
