@@ -74,7 +74,7 @@ A glide that starts from V's own view passes through V's body on its way out: fo
 
 ## A shot that moves
 
-**Built on 2026-12-30 (0.0.91 with the game app 0.14.1), partly tested:** in the editor and against a stand-in for the game, a test by script passed 15 of its 17 steps on 0.0.90; the two that missed (the first key landed on the shot's own place; the stand-in's steps were slow) are mended in 0.0.91, which has not run yet. It has not run in the game, and how smooth the move is there is not known.
+**Built on 2026-12-30 (0.0.91 with the game app 0.14.1), tested in the editor only:** in the editor and against a stand-in for the game, a test by script passed all of its 19 steps (two missed at first and were mended in 0.0.91: the first key landed on the shot's own place, and the stand-in's steps were slow). It has not run in the game, and how smooth the move is there is not known.
 
 A shot can move while it is held. The shot's own place is its first key; add later ones:
 
