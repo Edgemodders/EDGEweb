@@ -627,6 +627,89 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "source": "EDGEfactory docs/testing.md, \"New material (EDGEfactory 0.33.0)\""
     }
    ]
+  },
+  "F5": {
+   "summary": "An assistant such as Claude Code builds, runs and picks in a pipeline, from what the creator asks for.",
+   "built": "On main, not released: an assistant reads, makes and changes pipelines on the canvas (EDGEfactory 0.34.0). Making blocks and Connect an Assistant were built before.",
+   "left": [
+    "The owner's hand test, FT38",
+    "An assistant runs a pipeline, looks at the pictures and picks"
+   ],
+   "refs": [
+    "FT37",
+    "FT38"
+   ],
+   "links": [
+    {
+     "label": "How it works",
+     "url": "https://edgemodders.github.io/EDGEfactory/assistants.html"
+    },
+    {
+     "label": "The plan",
+     "url": "https://edgemodders.github.io/EDGEfactory/build-plan.html"
+    },
+    {
+     "label": "The tests",
+     "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
+    }
+   ],
+   "updated": "2026-12-31",
+   "tests": [
+    {
+     "name": "An assistant lays out a pipeline: Claude Code builds one from a sentence and changes it (EDGEfactory 0.34.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in VS Code",
+     "ref": "FT38",
+     "time": "10 minutes",
+     "cost": "free",
+     "what": "Claude Code lays out a pipeline on the canvas from one sentence, reads it back and changes it, and one Ctrl+Z takes it away.",
+     "needs": [
+      "Claude Code"
+     ],
+     "before": "close the test window and press F5 again (**Run EDGEfactory**). Leave that window open through step 6. Use a new Claude Code session, outside that window or in it.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the Blocks view's **...** menu press **Connect an Assistant (MCP)...**, then **Connect Claude Code**, though it says **connected** already. Then start a new Claude Code session",
+       "expect": "A message says EDGEfactory is connected. This gives Claude Code the new tools"
+      },
+      {
+       "n": "2",
+       "do": "Ask it: \"Make me an EDGEfactory pipeline called drum that turns a description of a rusty oil drum into a prop in my project.\" Allow the EDGEfactory tools if it asks",
+       "expect": "A canvas **drum** opens in the test window with every block in view, wired from the words to **Add to project**. None is red. Nothing runs, and no price is asked. Claude Code says what is left for you, such as your project's folder"
+      },
+      {
+       "n": "3",
+       "do": "**Look:** is it laid out so that you can follow it from left to right?",
+       "expect": "Yes or no"
+      },
+      {
+       "n": "4",
+       "do": "Click the canvas and press Ctrl+Z once, then Ctrl+Y once",
+       "expect": "All the blocks go at once, and all come back"
+      },
+      {
+       "n": "5",
+       "do": "Change the words in **Text** yourself. Ask: \"What does drum say in its Text now, and what is still missing in it?\"",
+       "expect": "It says your new words, and what is still missing"
+      },
+      {
+       "n": "6",
+       "do": "Ask: \"Put an Upscale between the picture and the views in drum.\"",
+       "expect": "An **Upscale** comes between the two, the blocks after it move to the right, and the wires go through it"
+      },
+      {
+       "n": "7",
+       "do": "Close the test window, and any other with EDGEfactory in it. Ask: \"What is in drum?\"",
+       "expect": "It says EDGEfactory is not open, and to open VS Code"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script, with the script in the assistant's place. Not yet with a real assistant.",
+     "source": "EDGEfactory docs/testing.md, \"An assistant lays out a pipeline (EDGEfactory 0.34.0)\""
+    }
+   ]
   }
  }
 };
