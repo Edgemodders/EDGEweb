@@ -4,14 +4,14 @@ nav_title: Building into the world
 section: REDbridge
 order: 2
 description: "A short guide for tool makers and hand-written scenes: bake lights, effects, decals and solid objects into the game's world, copy the game's own things, and move or remove what the game placed, with REDbridge 0.25.0 and later."
-reviewed: 2026-12-30
+reviewed: 2026-12-31
 ---
 
 # Building into the <span class="y">world</span>
 
 **Who this is for:** you want to change what stands in Night City without a visual editor: by hand, from a tool of your own, or through an AI assistant. If you use [EDGEbuilder](../edgebuilder/), it does all of this for you when you [bake a scene](../edgebuilder/baking.html), and you can skip this page.
 
-Everything here is one REDbridge request, `sector.build`, available from REDbridge 0.25.0. It writes into a REDcode project, never into the game: the game changes once you pack the project and install the mod. The [README](https://github.com/Edgemodders/REDbridge#scene-kinds) has every option; this page shows the common cases.
+Everything here is one REDbridge request, `sector.build`, available from REDbridge 0.25.0 (roads, cables and ground from 0.26.0). It writes into a REDcode project, never into the game: the game changes once you pack the project and install the mod. The [README](https://github.com/Edgemodders/REDbridge#scene-kinds) has every option; this page shows the common cases.
 
 | On this page | |
 |---|---|
@@ -97,6 +97,12 @@ These go beside the scene, not in it. A scene may have no objects at all.
 - **Safe across game updates:** each change and removal is checked against the game's sector before anything is written, and one that does not match comes back refused with the reason. In the game, ArchiveXL applies them only while the sector is the one they were made for, so a game update that changes the sector turns them off rather than hitting the wrong thing.
 - Every player who installs your mod gets these changes.
 
+## 4. Roads, cables and ground (0.26.0)
+
+- A **road** or a **cable** names one of the game's bendable pieces (a road piece, or a cable tube) and the points it runs through. REDbridge cuts the curve into whole pieces and bends each as the game bends its own. A road gets invisible collision along it, so V stands on it and cars drive on it.
+- A **ground** (`terrain`) comes from a greyscale height picture: where it starts, how far apart its pixels are, and the heights black and white stand for. Its collision is what V walks on. Its `surface` is what is seen: the game's own ground material, with its layers (sandy soil, grass, asphalt, gravel, rock and more) painted by a picture each.
+- **Traffic lanes** are a request of their own, `traffic.build`: new lanes for cars or people, joined to the game's own. They replace the game's whole traffic, so only one mod's lanes work at a time for now.
+
 ## Finding the game's things
 
 Copies, changes and removals name a thing by its **sector** and its **index** in that sector. Two REDbridge requests find them:
@@ -129,5 +135,6 @@ On game 2.51, with REDbridge's own tests on 2026-12-15 and 2026-12-30 and EDGEbu
 | Copies of a mesh, a destructible and an entity | |
 | Removals: whole things, single copies, single collision shapes | |
 | Changes: a single copy moved, a mesh scaled, a mesh given another mesh | |
+| Roads, cables, traffic lanes and ground V walks on (0.26.0) | The ground's surface, what is seen (0.26.0) |
 
 The [changelog](https://github.com/Edgemodders/REDbridge/blob/main/CHANGELOG.md) says what changed in each release.

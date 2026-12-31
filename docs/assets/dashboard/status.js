@@ -4449,7 +4449,7 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
-   "version": "0.25.0",
+   "version": "0.26.0",
    "lastTag": "v0.25.0",
    "lastTagDate": "2026-12-22",
    "lastCommit": "2026-12-31",
@@ -4614,7 +4614,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "TS",
-      "title": "Terrain for EDGEmap and EDGEworld (#34): step 1, collision, seen in the game (RB5); step 2, the surface (a mesh per cell on the game's terrain layout and material, its textures and layer mask), built on main on 2026-12-31 (0c4a1d8), checked offline, not yet seen in the game; step 3, the far stand-in, after that look",
+      "title": "Terrain for EDGEmap and EDGEworld (#34): step 1, collision, seen in the game (RB5); step 2, the surface (a mesh per cell on the game's terrain layout and material, its textures and layer mask), released in 0.26.0 on 2026-12-31, checked offline, not yet seen in the game; step 3, the far stand-in, after that look",
       "status": "built, tests pending"
      },
      {
@@ -4630,25 +4630,11 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.26.0",
-    "needs": [
-     "The owner's go for a release run"
-    ],
-    "state": "ready",
-    "gates": [
-     {
-      "what": "The road, cables, traffic lanes, terrain collision and the edits seen in the game (RB5, passed on 2026-12-30 over two runs)",
-      "refs": [
-       "RB5"
-      ],
-      "done": "2026-12-30"
-     },
-     {
-      "what": "The owner's go for the release run",
-      "go": true
-     }
-    ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-31 (every hand test of the release's builds has passed; #36 seen in the game by EDGEfx; terrain step 2, the surface, rides in it checked offline and not yet seen in the game, marked so in its notes; the owner's go is left)"
+    "version": null,
+    "needs": [],
+    "state": "nothing gathered",
+    "gates": [],
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-31 (0.26.0 released at the owner's yes; nothing new on main yet for players)"
    },
    "handTests": [
     {
@@ -4928,8 +4914,9 @@ window.EDGE_STATUS = {
     },
     {
      "who": "EDGEwave",
-     "what": "Use sound.graph in A4 step 3 once a REDbridge release carries it, raising its minimum; #33 closes then",
-     "ref": "REDbridge #33"
+     "what": "Use sound.graph in A4 step 3 (passed in the game on 2026-12-30 on a build from main; shipped in 0.26.0; closed)",
+     "ref": "REDbridge #33",
+     "done": "2026-12-31"
     },
     {
      "who": "EDGEmat or EDGEfab",
@@ -5009,7 +4996,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-31 (#33 and #36 closed; terrain step 2 built on main)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-31 (0.26.0 released, run 53054217207; wiki brought to 0.26.0)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
