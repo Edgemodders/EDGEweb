@@ -149,11 +149,21 @@ window.EDGE_STATUS = {
   "asOf": "2026-12-31",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
   "taken": 473,
-  "missing": 12,
-  "owner": 5,
-  "game": 7,
-  "editor": 5,
+  "missing": 41,
+  "owner": 18,
+  "game": 33,
+  "editor": 8,
   "byTool": [
+   {
+    "tool": "EDGEphone",
+    "game": 12,
+    "editor": 3
+   },
+   {
+    "tool": "EDGEmobile",
+    "game": 14,
+    "editor": 0
+   },
    {
     "tool": "REDnode",
     "game": 3,

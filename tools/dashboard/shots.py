@@ -7,7 +7,7 @@
 A shot is missing when a wiki page's {% include shot.html %} has no src, or names a file that is not in
 docs/assets/shots/ yet, and when docs/platform.html still holds a placeholder div. Who takes it is a guess from
 the words of its description (the game: the owner; the editor or the desktop: a Claude session, by script);
-shots-where.json corrects a wrong guess: { "<page>|<caption>": "game" | "editor" }.
+shots-where.json corrects a wrong guess: { "<page>|<caption>": "game" | "editor" }. A real phone counts as "game": the owner's.
 shots-owner.json lists the shots nobody but the owner can take ("<page>|<caption>"): the dashboard's headline counts them.
 """
 import datetime
@@ -30,7 +30,8 @@ NAMES = {"redagent": "REDagent", "rednode": "REDnode", "redcode": "REDcode", "re
          "edgedeck": "EDGEdeck", "edgebuilder": "EDGEbuilder", "edgewave": "EDGEwave", "edgemat": "EDGEmat",
          "edgefab": "EDGEfab", "edgequest": "EDGEquest", "edgehack": "EDGEhack", "edgedirector": "EDGEdirector",
          "edgekit": "EDGEkit", "edgechat": "EDGEchat", "edgemods": "EDGEmods", "redsave": "REDsave",
-         "edgemap": "EDGEmap", "edgefx": "EDGEfx", "edgeanim": "EDGEanim", "edgespace": "EDGEspace", "edgeguide": "EDGEguide"}
+         "edgemap": "EDGEmap", "edgefx": "EDGEfx", "edgeanim": "EDGEanim", "edgespace": "EDGEspace", "edgeguide": "EDGEguide",
+         "edgemobile": "EDGEmobile", "edgephone": "EDGEphone"}
 
 # Words that say the picture is of the running game (or of a window that only exists over it).
 GAME = re.compile(

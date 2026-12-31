@@ -36,7 +36,7 @@ An app that needs nothing from the game, such as a calculator, has no package. A
 A mobile app comes as a zip laid out like the game folder, as other mods are. Install it the usual way:
 
 1. Add the zip to [EDGEdeck](../edgedeck/adding-mods.html) and deploy, or install it with Vortex, or extract it into the game folder.
-2. If it has a package, open REDnode's **Mod Manager** (**F10**, the launcher) and switch the package on. Allow any permission it asks for only if you trust it with that: see [Permissions](../rednode/mod-manager.html).
+2. If it has a package, open REDnode's **Mod Manager** (**F10**, the launcher) and switch the package on. Allow any permission it asks for only if you trust it with that: see [Permissions](../rednode/mod-manager.html#permissions).
 3. Look at the phone: the app's icon is there. EDGEmobile notices a new app folder within a second, even while the game runs, so there is no need to restart anything.
 
 If an app's icon doesn't show, its folder may be in the wrong place or its files may be broken: see [Troubleshooting](troubleshooting.html#mobile-apps).

@@ -9,5 +9,9 @@
  "wiki/rednode/save-manager.md|Save here": "game",
  "wiki/edgemap/editor.md|The editor on a loaded city": "editor",
  "wiki/rednode/ui-tools-export.md|An exported zip": "game",
- "wiki/edgeanim/vs-eyes.md|The Action Camera": "editor"
+ "wiki/edgeanim/vs-eyes.md|The Action Camera": "editor",
+ "wiki/edgemobile/installing-on-phone.md|The offer to install, on a real phone": "game",
+ "wiki/edgemobile/installing-on-phone.md|The installed icon": "game",
+ "wiki/edgemobile/installing-on-phone.md|Scan, on the icon": "game",
+ "wiki/edgephone/tutorial.md|Step 10: Street Log as a mod in EDGEdeck": "editor"
 }
