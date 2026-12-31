@@ -33,7 +33,7 @@ Once an assistant is connected, ask in plain words:
 
 > Save my current setup as a loadout called "photo mode".
 
-{% include shot.html caption="An assistant managing mods" shows="Claude Code in a terminal answering &quot;which of my mods conflict?&quot; using EDGEdeck's tools, and the Mods view updating on its own." %}
+{% include shot.html caption="An assistant managing mods" src="/assets/shots/edgedeck/assistants-an-assistant-managing-mods.png" alt="Claude Code in a terminal, asked which mods conflict and to put the green badge coat above the blue one. It names two conflicts, says that green is now above blue and wins, and asks whether to deploy. Below it, EDGEdeck's Mods view with four mods, Badge Coat, Green above Badge Coat, Blue." shows="Claude Code in a terminal answering &quot;which of my mods conflict?&quot; using EDGEdeck's tools, and the Mods view in its new order." %}
 
 ## What an assistant can and can't do
 

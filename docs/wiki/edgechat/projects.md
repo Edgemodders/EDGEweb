@@ -33,7 +33,7 @@ The command only runs when you type it. Claude never starts it by itself.
 
 Claude writes only what it found in the project or has checked. You can ask it to add more, such as your plans for the mod. It tells you which of those additions it could not check.
 
-{% include shot.html caption="A CLAUDE.md for a mod" shows="VS Code with the CLAUDE.md that /edge:init-project wrote for the red_badge_coat project open: its layout, where it deploys and how to test a change." %}
+{% include shot.html caption="A CLAUDE.md for a mod" src="/assets/shots/edgechat/projects-a-claude-md-for-a-mod.png" alt="The editor with the red_badge_coat project in the Explorer and its CLAUDE.md open: what the mod is, a Layout table with where each folder deploys to, how the recolor is made, Build and test in three steps, and Rules." shows="VS Code with the CLAUDE.md that /edge:init-project wrote for the red_badge_coat project open: its layout, where it deploys and how to test a change." %}
 
 ### What the file looks like
 
