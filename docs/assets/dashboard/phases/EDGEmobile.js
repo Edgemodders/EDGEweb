@@ -52,7 +52,8 @@ window.EDGE_PHASES["EDGEmobile"] = {
       {
        "n": "2",
        "do": "Open Night City Now.",
-       "expect": "V's district, the game's time, the day and the rain; no Share button in the game."
+       "expect": "V's district, the game's time, the day and the rain; no Share button in the game.",
+       "done": true
       },
       {
        "n": "3",
@@ -62,22 +63,26 @@ window.EDGE_PHASES["EDGEmobile"] = {
       {
        "n": "4",
        "do": "Drag to the right along the bar.",
-       "expect": "Night City Now again, as it was."
+       "expect": "Night City Now again, as it was.",
+       "done": true
       },
       {
        "n": "5",
        "do": "Click the bar. Then open Chooms!.",
-       "expect": "Home; then Chooms! exactly as it was left (the same post at the top), with no loading screen."
+       "expect": "Home; then Chooms! exactly as it was left (the same post at the top), with no loading screen.",
+       "done": true
       },
       {
        "n": "6",
        "do": "In Chooms!, press Esc.",
-       "expect": "Home (if Esc closes the overlay instead, the game keeps Esc: note it)."
+       "expect": "Home (if Esc closes the overlay instead, the game keeps Esc: note it).",
+       "done": true
       },
       {
        "n": "7",
        "do": "Drive V into another district, then look at the home screen.",
-       "expect": "A badge 1 on Night City Now's icon. Open it: the new district, and the badge is gone."
+       "expect": "A badge 1 on Night City Now's icon. Open it: the new district, and the badge is gone.",
+       "done": true
       },
       {
        "n": "8",
@@ -100,7 +105,7 @@ window.EDGE_PHASES["EDGEmobile"] = {
        "expect": "Chooms! works as before."
       }
      ],
-     "result": "Step 1 passed by EDGEweb's run in the game on 2026-12-29. Steps 2 to 7 wait for clicks by script inside EDGEphone's screen (REDnode, after 0.106.0) or for you; 8 to 11 need your phone.",
+     "result": "Steps 1 to 7 passed by EDGEweb's runs in the game (step 1 on 2026-12-29, 2 to 7 on 2026-12-30 on REDnode 0.107.0). Step 3's look, how the switch feels, is yours; steps 8 to 11 need your phone.",
      "report": "Pass or Fail on each step of the Current Tests page (#MB9), with a note for anything odd; for the three looks, yes or no.",
      "source": "EDGEmobile docs/design.md, \"M4 test\""
     }
