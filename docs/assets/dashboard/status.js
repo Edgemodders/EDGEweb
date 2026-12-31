@@ -8583,7 +8583,7 @@ window.EDGE_STATUS = {
      "ranBy": "owner",
      "waits": "owner",
      "ref": "EK7",
-     "note": "The .deb of run 49664811444 (linux branch, 66390a8; artifact kept to 2027-01-14). GitHub's Ubuntu 22.04 runner installed, started and uninstalled it by script. 7.1 passed on the laptop on 2026-12-15 (installed, 1.143.3); it found that the edgekit command stops when NODE_OPTIONS is set, fixed on the linux branch (659513a). 7.2 to 7.9 left. Steps 7.1 to 7.9 in EDGEkit's design, \"The owner's test, part 1\""
+     "note": "Left for the owner: 7.2 to 7.9 on the Linux laptop (start, folder, GitHub sign-in, the built-in extensions, Claude Code, the HUD theme, uninstall), with the .deb of run 49664811444 only. (was:) The .deb of run 49664811444 (linux branch, 66390a8; artifact kept to 2027-01-14). GitHub's Ubuntu 22.04 runner installed, started and uninstalled it by script. 7.1 passed on the laptop on 2026-12-15 (installed, 1.143.3); it found that the edgekit command stops when NODE_OPTIONS is set, fixed on the linux branch (659513a). 7.2 to 7.9 left. Steps 7.1 to 7.9 in EDGEkit's design, \"The owner's test, part 1\""
     },
     {
      "name": "The tools' top header: a book in an EDGE tool's own side bar header opens its wiki front page (product.json's extensionEnabledApiProposals and the patch for its own view containers; design, \"The tools' top header\")",
@@ -8597,9 +8597,9 @@ window.EDGE_STATUS = {
      "name": "Pointing at a button: in EDGEguide's tours, a ring round the button with the step's note beside it (edgekit.pointAt; design, \"Pointing at a button\")",
      "steps": "9.1 to 9.7",
      "status": "not run",
-     "waits": "owner",
+     "waits": "script",
      "ref": "EK9",
-     "note": "By script on 2026-12-27, 12 of 12, in a scratch copy of build-only run 52062966828's app with EDGEguide 0.0.12 (tours through tools/call.mjs). The owner's run asks in their own Claude Code chat, and its look (9.3) is a matter of taste. Installer downloaded to E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828"
+     "note": "Left for the owner: 9.1, installing the test build over the current one (E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828); 9.3, the look (is the ring easy to see, the note out of the way); and asking the two questions in their own Claude Code chat, to see Claude choose a step with a button. Tonight (2026-12-30) EDGEweb runs by script: 9.2 and 9.4 to 9.7 with a scripted MCP client (EDGEguide's tools/call.mjs and the tours in the EDGEkit session's scratchpad, pointat-test\\tours) in a scratch copy of the same build's app (the EDGEkit-app artifact of run 52062966828, kept to 2027-01-03). (was:) By script on 2026-12-27, 12 of 12, in a scratch copy of build-only run 52062966828's app with EDGEguide 0.0.12 (tours through tools/call.mjs). The owner's run asks in their own Claude Code chat, and its look (9.3) is a matter of taste. Installer downloaded to E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828"
     }
    ],
    "ownerSpotTests": [],
@@ -8670,7 +8670,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EK9",
-     "what": "Run EDGEkit's test 9 on this PC: install the test build of run 52062966828 (E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828) over the current one, with EDGEguide 0.0.12 set up, ask your Claude Code chat two how-to questions about EDGEdeck and check the ring round the button (steps 9.1 to 9.7 on the Current Tests page)",
+     "what": "Left for the owner from EDGEkit's test 9: install the test build of run 52062966828 (E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828) over the current one (9.1), ask your Claude Code chat \"How do I deploy my mods in EDGEdeck?\" and \"How do I save my mods as a loadout in EDGEdeck?\", and judge the ring's look (9.3). EDGEweb runs 9.2 and 9.4 to 9.7 by script",
      "since": "2026-12-29"
     }
    ],
@@ -8681,7 +8681,7 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-29 (EK9 added: the ring round a tour's button, the owner's test, installer downloaded), EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2026-12-30 (Left for the owner on EK7, EK9; EDGEweb runs the script steps tonight), EDGEkit session, 2026-12-29 (EK9 added: the ring round a tour's button, the owner's test, installer downloaded), EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit",
    "currentTestCount": {
     "tests": 2,
@@ -12002,8 +12002,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 1",
      "status": "partly run",
      "ranBy": "script",
-     "note": "2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. Needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG4)",
-     "waits": "owner",
+     "note": "Left for the owner: 1.1 and the report: asking in their own Claude Code chat, Claude Code asking before ui_run, and which path Claude took (ui_run or EDGEchat's edgedeck_deploy). Tonight (2026-12-30) EDGEweb runs by script: 1.2 and 1.3 with a scripted MCP client: ui_run edgedeck.deploy on a made-up library and game folder, the Mods view showing the mods deployed, and the answer after it finishes. EDGEdeck refuses to deploy while the game runs, whatever folder it deploys to, so only with the game closed. (was:) 2026-11-27, by EDGEweb's session at the owner's go, in EDGEkit 1.143.2: sign-in, the Mods view and the ask before ui_run worked (No ran nothing, Yes started Deploy); the Deploy stopped at EDGEdeck's own \"Quit the game first\" with the game running, so a Deploy that completes is left. Needs a signed-in Claude Code: the owner's, or the owner's yes to EDGEweb on its results page (EG4)",
+     "waits": "script",
      "ref": "EG4"
     },
     {
@@ -12039,8 +12039,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 4",
      "status": "partly run",
      "ranBy": "session",
-     "note": "2026-12-18, 0.0.7, by the EDGEkit session's script: the name box opens with no question, Deploy asks first and Cancel runs nothing. Left: Claude naming the button in its own step (4.1, 4.4), in a chat (EG5)",
-     "waits": "owner",
+     "note": "Left for the owner: the same questions typed into their own Claude Code chat panel (Claude making each tour unprompted and pressing nothing by itself). Tonight (2026-12-30) EDGEweb runs by script: the window halves of 4.1, 4.4, 5.1, 5.2, 5.4 and 5.5 again on 0.0.12 with a scripted MCP client in two windows of a scratch EDGEkit, as the EDGEkit session's script did on 0.0.7 (19 of 19). (was:) 2026-12-18, 0.0.7, by the EDGEkit session's script: the name box opens with no question, Deploy asks first and Cancel runs nothing. Left: Claude naming the button in its own step (4.1, 4.4), in a chat (EG5)",
+     "waits": "script",
      "ref": "EG5"
     },
     {
@@ -12048,8 +12048,8 @@ window.EDGE_STATUS = {
      "steps": "EDGEguide docs/testing.md, test 5",
      "status": "partly run",
      "ranBy": "session",
-     "note": "Built 2026-12-18. The parts checked by script that day in two windows of a scratch EDGEkit, with a real Claude started by the script; a question typed into the chat panel is left. The windows' half of 5.1 to 5.5 passed by script that day. Left: the same typed into a chat (EG5)",
-     "waits": "owner",
+     "note": "Left for the owner: the same questions typed into their own Claude Code chat panel (Claude making each tour unprompted and pressing nothing by itself). Tonight (2026-12-30) EDGEweb runs by script: the window halves of 4.1, 4.4, 5.1, 5.2, 5.4 and 5.5 again on 0.0.12 with a scripted MCP client in two windows of a scratch EDGEkit, as the EDGEkit session's script did on 0.0.7 (19 of 19). (was:) Built 2026-12-18. The parts checked by script that day in two windows of a scratch EDGEkit, with a real Claude started by the script; a question typed into the chat panel is left. The windows' half of 5.1 to 5.5 passed by script that day. Left: the same typed into a chat (EG5)",
+     "waits": "script",
      "ref": "EG5"
     }
    ],
@@ -12082,12 +12082,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EG4",
-     "what": "Run EDGEguide's test 1, a Deploy through EDGEguide that completes (steps 1.1 to 1.3, after setup S1 to S3), with the game closed: it deploys to EDGEdeck's game folder. EDGEguide docs/testing.md. Holds G1. The owner runs it (their reply n1218-q2, 2026-12-20: no test runs on their Claude Code or sign-in)",
+     "what": "Left for the owner from EDGEguide's test 1: in your own Claude Code chat ask \"Use EDGEguide to deploy my mods in EDGEdeck\" (1.1: Claude Code asks before ui_run), and say whether Claude used ui_run or EDGEchat's edgedeck_deploy. EDGEweb runs the Deploy itself (1.2, 1.3) by script on a made-up game folder",
      "since": "2026-12-05"
     },
     {
      "ref": "EG5",
-     "what": "Ask EDGEguide 0.0.10 five questions in the chat panel, with two windows open (4.1, 4.4, 5.1, 5.2, 5.4, 5.5). Everything else in tests 2 to 5 passed by script on 2026-12-18. EDGEguide docs/testing.md. Holds G3's built tours. The owner runs them (their reply n1218-q2, 2026-12-20: no test runs on their Claude Code or sign-in)",
+     "what": "Left for the owner from EDGEguide's tests 4 and 5: type the questions of 5.1, 5.2 and 4.4 into your own Claude Code chat panel with two windows open, then 5.5 (reload) and 5.4 (close one); Claude should make each tour itself and press nothing. EDGEweb runs the window halves by script",
      "since": "2026-12-05"
     }
    ],
@@ -12095,7 +12095,7 @@ window.EDGE_STATUS = {
     "Built from the EDGEkit session (no session of its own)",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-27 (0.0.12: the ring round the button in EDGEkit, 12 of 12 by script in EDGEkit's build-only run 52062966828), EDGEkit session (EDGEguide), 2026-12-27 (0.0.11: starting contracts for every tool built into EDGEkit, checked by script against EDGEkit 1.143.4's copies; the owner asked through EDGEchat to continue the roadmap), EDGEkit session (EDGEguide), 2026-12-21 (0.0.10: the cyan focus ring, 25 of 25 by script), EDGEkit session (EDGEguide), 2026-12-21 (the owner's reply n1218-q2 recorded: EG4 and EG5 are the owner's own runs), EDGEkit session (EDGEguide), 2026-12-20 (0.0.9: Connect an Assistant (MCP)... in the menu, the owner's yes; 24 of 24 by script), EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-30 (Left for the owner on EG4, EG5; EDGEweb runs the script steps tonight), EDGEkit session (EDGEguide), 2026-12-27 (0.0.12: the ring round the button in EDGEkit, 12 of 12 by script in EDGEkit's build-only run 52062966828), EDGEkit session (EDGEguide), 2026-12-27 (0.0.11: starting contracts for every tool built into EDGEkit, checked by script against EDGEkit 1.143.4's copies; the owner asked through EDGEchat to continue the roadmap), EDGEkit session (EDGEguide), 2026-12-21 (0.0.10: the cyan focus ring, 25 of 25 by script), EDGEkit session (EDGEguide), 2026-12-21 (the owner's reply n1218-q2 recorded: EG4 and EG5 are the owner's own runs), EDGEkit session (EDGEguide), 2026-12-20 (0.0.9: Connect an Assistant (MCP)... in the menu, the owner's yes; 24 of 24 by script), EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide",
    "currentTestCount": {
     "tests": 2,
