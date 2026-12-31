@@ -10172,10 +10172,10 @@ window.EDGE_STATUS = {
     {
      "name": "ND See in Game, what a script can run (the game's pictures of steps 1, 2 and 4 to 8, with archives built beforehand and REDnode's own tools; step 10, the game closed)",
      "steps": 8,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script (EDGEweb), in a test session the owner allowed in the game; step 10 in VS Code with the game closed",
      "waits": "script",
-     "note": "Asked of EDGEweb 2026-12-30, with four archives built by the EDGEnpc session and the box's arguments for each step. It shows whether the game draws the design right and whether the camera places and lamp levels fit; the tab itself is NP4, the owner's. docs/testing.md, ND: See in Game, part B."
+     "note": "Steps 1, 2 and 4 to 8 as expected in the game by EDGEweb's runs, 2026-12-30 (REDnode 0.107.0), after the lamp was turned down and the face view brought closer between them (2378881). Left for the script: step 10, with the game closed, and a short test of eyebrows that were sometimes too thick. The tab itself is NP4, the owner's. docs/testing.md, ND: See in Game, runs 2 to 4."
     },
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",

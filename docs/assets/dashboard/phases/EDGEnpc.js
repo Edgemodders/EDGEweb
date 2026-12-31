@@ -260,7 +260,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
   },
   "ND": {
    "summary": "See the whole design, face, hair and clothes, as the running game draws it, with the view going to the part being changed.",
-   "built": "On main, not released: the design built as an NPC and shown in the Shadow Box, and the views. Checked offline, not yet seen in the game.",
+   "built": "On main, not released: the design built as an NPC and shown in the Shadow Box, and the views. Seen in the game by script 2026-12-30: the designs are right. Not yet used from the Character tab in the game.",
    "left": [
     "The test in the game (NP4)",
     "Live editing on a stand-in"
@@ -347,7 +347,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
     },
     {
      "name": "ND See in Game, what a script can run (the game's pictures of steps 1, 2 and 4 to 8, with archives built beforehand and REDnode's own tools; step 10, the game closed)",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
      "where": "in the game",
      "time": "about 10 minutes",
@@ -400,7 +400,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "\"Start the game with REDnode and load a save to use the Shadow Box.\", at once, with nothing built"
       }
      ],
-     "result": "Not run yet: asked of EDGEweb 2026-12-30.",
+     "result": "Steps 1, 2 and 4 to 8 as expected by EDGEweb's runs, 2026-12-30. Left: step 10, and why the eyebrows were sometimes too thick.",
      "source": "EDGEnpc docs/testing.md, \"ND: See in Game\""
     }
    ]
