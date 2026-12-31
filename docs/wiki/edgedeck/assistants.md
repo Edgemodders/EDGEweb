@@ -60,7 +60,7 @@ Assistants reach EDGEdeck through **MCP**, the standard way AI assistants use to
 | **Claude Code with EDGEchat**, the easy way, and what the EDGEkit app sets up | Nothing more. [EDGEchat](../edgechat/), the EDGE plugin for Claude Code, already connects EDGEdeck along with the other EDGE tools. See [Install EDGEchat](../edgechat/install.html) and [Connect Claude Code](../connect-claude-code.html) |
 | **Agents built into VS Code** (VS Code 1.101 or later) | Nothing. They see EDGEdeck's tools as soon as EDGEdeck is installed |
 | **Claude Code without EDGEchat** | Run **Connect an Assistant (MCP)...** and pick **Connect Claude Code**. See [The Connect list](#the-connect-list) below |
-| **Codex** | The same command, **Connect Codex**. Not yet tried by the developer |
+| **Codex** | The same command, **Connect Codex**. Not tried by the developer, who has no Codex |
 | **Another assistant that speaks MCP** | The same command can copy a settings entry for it |
 | **No VS Code at all** | EDGEdeck's tools are also on npm: `claude mcp add edgedeck -- npx -y @edgemodders/edgedeck-mcp` adds them to Claude Code. They use the same library as the extension |
 
