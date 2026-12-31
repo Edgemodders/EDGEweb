@@ -11396,7 +11396,7 @@ window.EDGE_STATUS = {
     "byRun": [
      "The phone in V's hand (all nine steps), EDGEweb's runs of 2026-12-28 and 29 on the 0.2.0 test build",
      "M4 test steps 1 to 7 (MB9), EDGEweb's runs of 2026-12-29 and 30",
-     "C3 steps 2 to 16 (MB6, Chooms!), EDGEweb's runs of 2026-12-30 and 31"
+     "C3 steps 1 to 16 (MB6, Chooms!), EDGEweb's runs of 2026-12-30 and 31"
     ]
    },
    "handTests": [
@@ -11441,7 +11441,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager (step 17's permission); then EDGEweb runs steps 17 to 19 (the logos). EDGEweb reads step 1 (the waiting line at the main menu) at the next game start. Passed by EDGEweb's runs: steps 2 to 14 and 16 on 2026-12-30 (Chooms! from dda1698, about $0.33), and step 15 on 2026-12-31 with its fix (188b9f7, in the game since 07:03 from c96a5a3; $0.083). Smaller things seen, among them seed posts not filtered by the save's story (a spoiler of Judy's), are in docs/design.md, C3 test. Current Tests #MB6"
+     "note": "Left for the owner: one click, allowing Chooms! to use REDbridge in REDnode's Mod Manager (step 17's permission); then EDGEweb runs steps 17 to 19 (the logos). Steps 1 to 16 passed by EDGEweb's runs: 2 to 14 and 16 on 2026-12-30 (Chooms! from dda1698, about $0.33); 15 on 2026-12-31 with its fix (188b9f7, in the game from c96a5a3; $0.083); 1 on 2026-12-31 at the game's start (REDnode 0.107.2). Smaller things seen, among them seed posts not filtered by the save's story (a spoiler of Judy's), are in docs/design.md, C3 test. Current Tests #MB6"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -11592,7 +11592,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-31 (C3 step 15 passed with the fix; 0.2.1 in the game, MB10 one click for the owner)",
+   "checkedBy": "EDGEmobile session, 2026-12-31 (C3 steps 1 to 16 passed by EDGEweb's runs; the wiki sections live; MB10 one click for the owner)",
    "currentTestCount": {
     "tests": 4,
     "steps": 16,
