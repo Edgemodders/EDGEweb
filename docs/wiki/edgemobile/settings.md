@@ -65,7 +65,7 @@ With **In V's hand** chosen, more appears:
 
 | Part | Does |
 |---|---|
-| A line about the key | "Key: P takes the phone out and puts it away (change it in the Mod Manager, EDGEphone)", or why there is no key |
+| A line about the key | "Key: F6 takes the phone out and puts it away (change it in the Mod Manager, EDGEphone)", or why there is no key |
 | **Take out the phone**, **Put it away** | The same as the key |
 | A status line | What EDGEphone did last, such as "V takes the phone out" or "load a save first: V is not in the world" |
 | **The screen's place on the phone** (folded) | Sliders that move EDGEphone's screen on the phone in V's hand, if it doesn't sit right: **Out from the phone (X)**, **Along its width (Y)**, **Along its height (Z)** in millimetres, **Turn (yaw)**, **Tilt (pitch)** and **Roll** in degrees, **Width** and **Height** in millimetres. The line of numbers under them is the place in the phone's own frame. Kept until you change it |
@@ -78,7 +78,7 @@ With **In V's hand** chosen, more appears:
 | Switch **EDGEmobile** on | Its row | Starts the server. Needed for both screens |
 | Switch **EDGEphone** on | Its row | The phone in the game. It needs EDGEmobile on |
 | **Pin to HUD** for EDGEphone | EDGEphone's details | Keeps the phone on screen while you play, with the overlay closed. See [Using the phone in the game](../edgephone/using.html#keep-it-on-screen-while-you-play) |
-| **Key** for EDGEphone: **Take out or put away the phone in V's hand** | EDGEphone's details, its keys | **P** by default. Change, remove or reset it there. Only with **In V's hand** chosen |
+| **Key** for EDGEphone: **Take out or put away the phone in V's hand** | EDGEphone's details, its keys | **F6** by default. Change, remove or reset it there. Only with **In V's hand** chosen |
 | **Solo mode** permission for EDGEphone | EDGEphone's details, **Permissions** | Lets you tap the screen of the phone in V's hand. While V holds the phone, EDGEphone shows only its own windows. Off, the phone in V's hand is to look at only |
 
 ## Where it is all kept

@@ -16,7 +16,7 @@ EDGEphone is the phone in the game. It runs [EDGEmobile](../edgemobile/)'s OS, t
 | | On screen | In V's hand |
 |---|---|---|
 | Looks like | A phone in the game's own UI red, drawn over the game at the side of your screen | A phone V takes out and holds, with EDGEphone's screen on it |
-| You use it | With the mouse, while REDnode's overlay is open (**F10**) | With a key (**P**) to take it out and put it away, and a cursor to tap its screen |
+| You use it | With the mouse, while REDnode's overlay is open (**F10**) | With a key (**F6**) to take it out and put it away, and a cursor to tap its screen |
 | Page | [Using the phone in the game](using.html) | [The phone in V's hand](in-vs-hand.html) |
 
 {% include shot.html src="/assets/shots/edgephone/index-both-ways.png" caption="EDGEphone, on screen and in V's hand" alt="Two pictures of the game: on the left, EDGEphone as a red phone on the screen; on the right, first person, V holding a phone with the same home screen on its display." shows="Two pictures of the game side by side: on the left, EDGEphone's red phone at the right of the screen showing the home screen; on the right, first person, V holding a phone in the right hand with EDGEphone's home screen drawn on its display." %}
@@ -61,7 +61,7 @@ You need to know a little HTML and JavaScript. For the package side, REDnode's [
 | The phone on screen: the red frame, dragging it by its edges, Pin to HUD, clicks and typing on its screen | Yes | Passed in the game (October and November 2026) |
 | The home bar, apps kept open, Esc | Yes (0.2.0) | Passed in the game by a scripted run (2026-12-30) |
 | The phone in V's hand, taken out from EDGEmobile's window, its screen on the phone, the screen's place | Yes (0.2.0) | Passed by scripted runs in the game (2026-12-28 and 29), with a woman V |
-| The key **P**, tapping the screen in V's hand, Esc to put it away | Yes (0.2.1, 2026-12-30) | Checked outside the game; **not run in the game yet** |
+| The key **F6**, tapping the screen in V's hand, Esc to put it away | Yes (0.2.1, 2026-12-30; F6 since 0.2.2) | Checked outside the game; **not run in the game yet** |
 | A man V | No | V's animations are for a woman V so far |
 | Mobile apps: the manifest, the frame, `/mobile.js`, the bridge to a package | Yes | The parts from 0.1.0 passed in the game and on Android (2026-11-10). `dial`, `message`, `open` and the `visible` event (0.2.0) passed checks outside the game in a browser; `open` and `visible` also as part of the in-game run. `share` passed on Android with another app (2026-11-21) |
 

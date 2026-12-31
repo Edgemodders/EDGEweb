@@ -3,7 +3,7 @@ title: The phone in V's hand
 nav_title: The phone in V's hand
 section: EDGEphone
 order: 2
-description: "V takes out a phone with EDGEphone's screen on it: choosing In V's hand, taking it out and putting it away from EDGEmobile's window or with the key P, tapping its screen with solo mode, Esc, what V can't do while holding it, the screen's place on the phone, and what is not tested yet."
+description: "V takes out a phone with EDGEphone's screen on it: choosing In V's hand, taking it out and putting it away from EDGEmobile's window or with the key F6, tapping its screen with solo mode, Esc, what V can't do while holding it, the screen's place on the phone, and what is not tested yet."
 reviewed: 2026-12-31
 ---
 
@@ -19,7 +19,7 @@ Instead of a phone at the side of your screen, V can take out a phone and hold i
 |---|---|
 | [Status](#status) | What passed, what waits for its test |
 | [Set it up](#set-it-up) | Once |
-| [Take it out and put it away](#take-it-out-and-put-it-away) | The key P, or the window's buttons |
+| [Take it out and put it away](#take-it-out-and-put-it-away) | The key F6, or the window's buttons |
 | [Tapping its screen](#tapping-its-screen) | Solo mode, the cursor, Esc |
 | [While V holds the phone](#while-v-holds-the-phone) | No weapons, no looking round |
 | [The screen's place on the phone](#the-screens-place-on-the-phone) | The sliders |
@@ -30,9 +30,9 @@ Instead of a phone at the side of your screen, V can take out a phone and hold i
 | Part | Tested |
 |---|---|
 | Taking the phone out and putting it away from EDGEmobile's window, the screen drawn on it and moving with the hand, the clock running on it, no weapons and no mouse look while held, a load while held, back to On screen | **Passed** by scripted runs in the game on 2026-12-28 and 29 (game 2.51, a woman V) |
-| The key **P**, the cursor and taps on the screen, Esc on the home screen to put it away, the window's line about solo mode | Built on 2026-12-30 (0.2.1). Checked outside the game; **not run in the game yet** |
+| The key **F6** (P in 0.2.1), the cursor and taps on the screen, Esc on the home screen to put it away, the window's line about solo mode | Built on 2026-12-30 (0.2.1). Checked outside the game; **not run in the game yet** |
 
-Unknown until that test: whether taps on the phone reach the apps inside its screen; whether the game itself uses **P**; and whether solo mode, which hides other apps' windows while V holds the phone, gets in your way.
+Unknown until that test: whether taps on the phone reach the apps inside its screen; whether another mod already has **F6** (the game's own input files name no F6; P, the first default, was the game's perks key); and whether solo mode, which hides other apps' windows while V holds the phone, gets in your way.
 
 ## Set it up
 
@@ -49,12 +49,12 @@ EDGEphone's window then shows the screen alone, with no red frame, and the windo
 
 | With | Take it out | Put it away |
 |---|---|---|
-| **The key** (0.2.1, not tested in the game yet) | Press **P**, with the overlay closed and a save loaded | Press **P** again, or Esc on the phone's home screen |
+| **The key** (0.2.2, not tested in the game yet) | Press **F6**, with the overlay closed and a save loaded | Press **F6** again, or Esc on the phone's home screen |
 | **EDGEmobile's window** | **Take out the phone** | **Put it away** |
 
 V plays the animation of taking out a phone. The phone is in V's right hand under a second in, and EDGEphone's screen appears on it. Putting it away plays the animation back into the pocket, about three and a half seconds, and the screen goes with the phone.
 
-**The key.** EDGEphone's key is **P** unless you change it. Change, remove or reset it in the Mod Manager, in EDGEphone's details; EDGEmobile's window says which key it is, or why there is none (for example, another app already has P). The key does nothing while **Show the phone** is **On screen**, and, like any key a REDnode app hears, it isn't heard while the overlay is open (**F10**), in a menu, or at the main menu.
+**The key.** EDGEphone's key is **F6** unless you change it. Change, remove or reset it in the Mod Manager, in EDGEphone's details; EDGEmobile's window says which key it is, or why there is none (for example, another app already has F6). The key does nothing while **Show the phone** is **On screen**, and, like any key a REDnode app hears, it isn't heard while the overlay is open (**F10**), in a menu, or at the main menu.
 
 The status line under the buttons says what EDGEphone did last, such as "V takes the phone out", "the phone is away", or "load a save first: V is not in the world".
 
@@ -68,7 +68,7 @@ Built in 0.2.1; **not run in the game yet**. With solo mode allowed:
 
 | If | Then |
 |---|---|
-| You press **F10** twice, or click away from the phone | REDnode gives the mouse back to you. The phone stays out without a cursor, to look at; **P** puts it away |
+| You press **F10** twice, or click away from the phone | REDnode gives the mouse back to you. The phone stays out without a cursor, to look at; **F6** puts it away |
 | Solo mode isn't allowed | The phone comes out with no cursor, and EDGEmobile's window says "V holds the phone, to look at only: allow EDGEphone solo mode in the Mod Manager to tap its screen" |
 | You load a save or open a game menu | REDnode gives the mouse back by itself |
 

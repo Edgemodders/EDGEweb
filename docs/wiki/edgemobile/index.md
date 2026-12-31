@@ -95,7 +95,7 @@ What builds on it:
 | Home screen pages with dots, for more than 15 apps | Yes (0.2.0) | Checked outside the game only, in a browser |
 | The installed app: the full-size Android icon, **Scan the code** on the icon, **Not now** kept two weeks, the iPhone hint | Yes (2026-12-21) | Checked outside the game in a browser. The test on Android is ready and not run yet. The older parts (installing, **Scan the code** inside the app, "Can't reach your game") passed on Android in October |
 | The phone in V's hand: taking it out and putting it away from EDGEmobile's window, its screen on the phone | Yes (0.2.0) | Passed by scripted runs in the game (2026-12-28 and 29), with a woman V |
-| The key **P** and tapping the screen in V's hand | Yes (0.2.1, 2026-12-30) | Not run in the game yet |
+| The key **F6** and tapping the screen in V's hand | Yes (0.2.1, 2026-12-30; F6 since 0.2.2) | Not run in the game yet |
 | iPhones | | **Not tested.** Nobody has tried EDGEmobile on an iPhone. How Safari treats the installed app is unknown |
 
 "A scripted run" means a Claude session pressed the buttons in the developer's running game and judged the result from pictures. The full record is in EDGEmobile's [design document](https://edgemodders.github.io/EDGEmobile/design.html), under each phase's test.

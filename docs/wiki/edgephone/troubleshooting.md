@@ -3,7 +3,7 @@ title: Troubleshooting EDGEphone
 nav_title: Troubleshooting
 section: EDGEphone
 order: 7
-description: "What to do when EDGEphone says it needs EDGEmobile, doesn't take clicks, the phone in V's hand doesn't come out or shows no screen, the key P does nothing, and, for modders, when an app's icon is missing, its page is blank, a call fails, news doesn't arrive or a change doesn't show."
+description: "What to do when EDGEphone says it needs EDGEmobile, doesn't take clicks, the phone in V's hand doesn't come out or shows no screen, the key F6 does nothing, and, for modders, when an app's icon is missing, its page is blank, a call fails, news doesn't arrive or a change doesn't show."
 reviewed: 2026-12-31
 ---
 
@@ -16,7 +16,7 @@ Find what you see in the left column. For connecting a real phone, see [EDGEmobi
 | Where are you stuck? | |
 |---|---|
 | [The phone on screen](#the-phone-on-screen) | It doesn't show, doesn't take clicks, says it needs EDGEmobile |
-| [The phone in V's hand](#the-phone-in-vs-hand) | It doesn't come out, no screen, no cursor, P does nothing |
+| [The phone in V's hand](#the-phone-in-vs-hand) | It doesn't come out, no screen, no cursor, F6 does nothing |
 | [Building apps](#building-apps) | Icons, blank pages, failed calls, news, changes that don't show |
 | [Anything else](#anything-else) | Logs, and where to ask |
 
@@ -43,11 +43,11 @@ Find what you see in the left column. For connecting a real phone, see [EDGEmobi
 | The status line says "V did not take the phone out: …" | The animation couldn't start. Check that `archive/pc/mod/EDGEphone.archive` is in the game folder: the game loads archives only when it starts, so restart the game after installing. If it is there, send the line with an [issue](https://github.com/Edgemodders/EDGEmobile/issues) |
 | V takes the phone out but no screen shows on it | EDGEphone's window must be open: open EDGEphone and switch on its **Pin to HUD**. Also check EDGEphone is switched on |
 | The screen is turned, flipped, too big or beside the phone's display | Open **The screen's place on the phone** in EDGEmobile's window and move the sliders, or press **Back to the measured place**. See [The screen's place](in-vs-hand.html#the-screens-place-on-the-phone) |
-| **P** does nothing | The key works only with **Show the phone** set to **In V's hand**, the overlay closed, a save loaded and no menu open. Check the key in EDGEmobile's window: it says which key it is, or why there is none (for example, another app has P). Change it in the Mod Manager, EDGEphone. Not run in the game yet |
+| **F6** does nothing | The key works only with **Show the phone** set to **In V's hand**, the overlay closed, a save loaded and no menu open. Check the key in EDGEmobile's window: it says which key it is, or why there is none (for example, another app has F6). Change it in the Mod Manager, EDGEphone. Not run in the game yet |
 | No cursor once the phone is out | Allow EDGEphone's **solo mode** in the Mod Manager (EDGEphone, **Permissions**). EDGEmobile's window says so too. Not run in the game yet |
 | Taps on the phone's screen don't reach an app | Not tested in the game yet. Try tapping the home screen's icons first, and please [report](https://github.com/Edgemodders/EDGEmobile/issues) what happens |
 | Other apps' windows vanish while V holds the phone | That is solo mode, which comes with the cursor. They come back when the phone is put away |
-| The cursor went, but the phone is still out | You pressed **F10** or clicked away, which gives the mouse back. Press **P** to put the phone away |
+| The cursor went, but the phone is still out | You pressed **F10** or clicked away, which gives the mouse back. Press **F6** to put the phone away |
 | A man V | Not supported yet: V's animations are made for a woman V. Use **On screen** |
 | V can't draw a weapon or turn the view | Normal while V holds the phone. Put it away |
 

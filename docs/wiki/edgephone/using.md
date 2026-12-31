@@ -77,7 +77,7 @@ More on the home bar, apps kept open and themes on [The OS](../edgemobile/os.htm
 
 REDnode can give any app a key of its own, which shows the app with the cursor and hides it again. Give EDGEphone one to bring the phone up quickly: in the Mod Manager, EDGEphone's **Key**, or **Key binding…** in the window's menu. See REDnode's [App keys](../rednode/overlay.html#app-keys).
 
-This is REDnode's own feature, separate from EDGEphone's key **P**, which takes out the phone in V's hand.
+This is REDnode's own feature, separate from EDGEphone's key **F6**, which takes out the phone in V's hand.
 
 ## When EDGEmobile is off
 
