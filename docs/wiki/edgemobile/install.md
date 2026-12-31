@@ -30,7 +30,7 @@ In the game:
 | You need | Notes |
 |---|---|
 | Cyberpunk 2077 on Windows | Its tests ran on game 2.51. The tunnel program EDGEmobile fetches is Cloudflare's Windows build; under Proton on Linux it is untested |
-| [REDnode](../rednode/install.html) | EDGEmobile asks for REDnode 0.47.2 or later, and EDGEphone for 0.104.0 or later. Use the latest REDnode: the phone in V's hand, its key and its taps use REDnode features from late 2026 |
+| [REDnode](../rednode/install.html) | EDGEmobile asks for REDnode 0.47.2 or later, and EDGEphone for 0.105.1 or later (the phone in V's hand, its key and its taps need it) |
 
 On your PC and your phone:
 

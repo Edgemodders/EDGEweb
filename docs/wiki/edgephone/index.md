@@ -54,7 +54,7 @@ You need to know a little HTML and JavaScript. For the package side, REDnode's [
 
 ## Status
 
-**0.2.1, with EDGEmobile 0.2.1, not released (2026-12-30).** EDGEphone asks for REDnode 0.104.0 or later and EDGEmobile 0.2.1 or later.
+**0.2.1, with EDGEmobile 0.2.1, not released (2026-12-30).** EDGEphone asks for REDnode 0.105.1 or later and EDGEmobile 0.2.1 or later.
 
 | Part | Built | Tested |
 |---|---|---|

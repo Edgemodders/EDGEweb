@@ -28,7 +28,7 @@ Find what you see in the left column. For connecting a real phone, see [EDGEmobi
 | "Starting…" for a long time | EDGEphone waits for EDGEmobile's answer. If EDGEmobile's window shows a red line such as "The web server could not start on port …", see [EDGEmobile's troubleshooting](../edgemobile/troubleshooting.html#starting-the-tunnel) |
 | The phone disappears when you close the overlay | Normal for REDnode windows. Switch on **Pin to HUD** for EDGEphone in the Mod Manager. See [Keep it on screen](using.html#keep-it-on-screen-while-you-play) |
 | The pinned phone doesn't take clicks while you play | Normal: while you play, the game has the mouse. Press **F10**, use the phone, press **F10** again |
-| Clicks on the phone's screen do nothing at all | Update REDnode. Clicks into the phone's screen need REDnode 0.50.0 or later, and EDGEphone asks for 0.104.0 or later |
+| Clicks on the phone's screen do nothing at all | Update REDnode: EDGEphone asks for 0.105.1 or later |
 | Dragging on the screen doesn't move the phone | Normal: drag it by the red frame, any of its four edges |
 | The screen shows no district or time, "No signal from Night City" | The game is at the main menu or loading. Load a save |
 | No dock in the game | Normal: the dock opens a real phone's own apps |
