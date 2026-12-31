@@ -13548,6 +13548,11 @@ window.EDGE_STATUS = {
      "done": "2026-12-29"
     },
     {
+     "ref": "FX35",
+     "what": "Say whether EDGEweb may run the 3D effects probe's next steps (20, then 21) at the end of a game session: each may crash the game, which ends the session for every tool. Nothing to run yourself",
+     "since": "2026-12-31"
+    },
+    {
      "ref": "FX33",
      "what": "In the game: play the four effects in the Desk folder Sound probe and listen where their sounds come from (4 steps); then start the game with Run Game and hear your own chirp from an effect (2 steps; the chirp is in the game since EDGEdeck's deploy of 2026-12-30; on the Current Tests page)",
      "since": "2026-12-27"
