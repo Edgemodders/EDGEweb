@@ -111,11 +111,11 @@ A travelling shot's place and keys come from the path, so its place fields, Shot
 
 ### From a clip made in REDcode
 
-**Built on 2026-12-31 (0.0.95), not tested yet:** its rules pass their automated tests and the page was looked at in a browser with a made-up camera. It has not run in the editor or the game, and has not read a clip REDcode itself wrote.
+**Built on 2026-12-31 (0.0.96), partly tested:** in the editor, with a clip made in REDcode, a test by script passed 8 of its 9 steps on 0.0.95: the camera stood right at every key, and looked wrong between keys. That is mended in 0.0.96, which has not run yet. It has not run in the game.
 
-A clip you made in [REDcode](../redcode/) can have a camera of its own, keyed on the clip's timeline there (its Shot camera). Put the clip on an actor's lane, select it, and press **Shot from the Clip**: a shot is made on the camera track over the clip's time, with the clip's camera placed around the actor, turned as the actor is turned.
+A clip you made in [REDcode](../redcode/) can have a camera of its own, keyed on the clip's timeline there (its Action Camera, made with Key Camera). Put the clip on an actor's lane, select it, and press **Shot from the Clip**: a shot is made on the camera track over the clip's time, with the clip's camera placed around the actor, turned as the actor is turned.
 
-The shot is the scene's own from then on: change it as any other. It does not follow later changes to the clip's camera in REDcode; press the button again to make it anew. When the clip or its actor has moved since the shot was made, the shot's inspector says they no longer line up.
+The shot follows the clip's camera as REDcode moves it, so its place and its keys are not made in the scene; a diamond marks each of the clip's own keys. To change it, change the camera in REDcode and press the button again, which makes the shot anew (it does not follow REDcode by itself). Or press **Key It by Hand** in the shot's inspector: the shot keeps a key at each of the clip's own, and is yours to change as any other; between keys it then looks a little differently than REDcode's camera does. When the clip or its actor has moved since the shot was made, the shot's inspector says they no longer line up.
 
 ## What it does not do yet
 
