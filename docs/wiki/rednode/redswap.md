@@ -47,7 +47,7 @@ You rarely use REDswap directly. You make the change in [REDcode](../redcode/) o
 
 Mod makers can also swap from their own package or script: see [For mod makers](#for-mod-makers).
 
-{% include shot.html caption="A swap from Claude Code" shows="Claude Code asking to swap an archive, its question before the swap, and the jacket on V in its new colour" %}
+{% include shot.html src="/assets/shots/rednode/redswap-a-swap-from-claude-code.png" caption="A swap from Claude Code" shows="Claude Code asking before it swaps an archive into the running game, and beside it the badge coat on V in its new green after a swap" %}
 
 ## Try it: your first swap
 
