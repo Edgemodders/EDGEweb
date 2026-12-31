@@ -376,7 +376,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "summary": "From a 3D model to an object in the game: a prop, a project, a packed mod, and the Shadow Box to look at it in.",
    "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), Project: Pack (0.31.0), the Shadow Box (0.32.0), and Material picture and New material (0.33.0).",
    "left": [
-    "The four hand tests",
+    "The four hand tests: FT33 and FT34 by EDGEweb's run, FT35 and FT36 partly the owner's",
     "Game materials, which waits for releases of EDGEfab and EDGEmat"
    ],
    "refs": [
@@ -416,7 +416,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
     {
      "name": "Make a prop and Add to project: a model becomes a prop in a WolvenKit project (EDGEfactory 0.30.0)",
      "status": "not run",
-     "ranBy": "owner",
+     "ranBy": "script",
      "where": "in the editor",
      "ref": "FT33",
      "time": "10 minutes",
@@ -472,7 +472,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
     {
      "name": "Project: Pack: WolvenKit projects packed into one mod (EDGEfactory 0.31.0)",
      "status": "not run",
-     "ranBy": "owner",
+     "ranBy": "script",
      "where": "in the editor",
      "ref": "FT34",
      "time": "10 minutes",
@@ -536,9 +536,9 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "needs": [
       "The game with REDnode and the Shadow Box, and a save",
       "REDcode, with the game's folder set",
-      "The pipeline of Make a prop and Add to project"
+      "Any model as a GLB, and a WolvenKit project that may change"
      ],
-     "before": "close the test window and press F5 again (**Run EDGEfactory** is enough). Start the game with REDnode and load a save, somewhere quiet. The Shadow Box (0.1.11) is in your game already. Take the pipeline from **Make a prop and Add to project**, with its prop in a project. Each run of the block writes one file into the game, `edgefactory_preview.archive` in `archive\\pc\\mod`.",
+     "before": "close the test window and press F5 again (**Run EDGEfactory** is enough). Start the game with REDnode and load a save, somewhere quiet. The Shadow Box (0.1.11) is in your game already. Lay out a pipeline: **Model file** into **EDGEfab: Make a prop**, that into **Add to project**, and a **Project** into it too. Choose any model (EDGEfab keeps those it made in `%LOCALAPPDATA%\\EDGEfab\\desk`, each an `original.glb` under its prop's `source\\raw`) and a WolvenKit project that may change. REDcode must be on. Each run of the block writes one file into the game, `edgefactory_preview.archive` in `archive\\pc\\mod`.",
      "steps": [
       {
        "n": "1",
@@ -572,7 +572,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "By script with a stand-in for the game, and packed with the real REDbridge. Not yet seen in the game.",
+     "result": "Left for the owner: steps 1 to 5, in the running game: the Shadow Box block writes edgefactory_preview.archive into the game, which only the owner does, and its first use opens an Allow window there. By script with a stand-in for the game, and packed with the real REDbridge. Not yet seen in the game.",
      "source": "EDGEfactory docs/testing.md, \"Shadow Box (EDGEfactory 0.32.0)\""
     },
     {
@@ -623,7 +623,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "By script with stand-ins, and with the real REDbridge on a prop of six parts. Not yet seen in the game.",
+     "result": "Left for the owner: steps 1, 3 and 6 (1: about 5 cents for one picture; 3 and 6: the Shadow Box in the running game), with step 2 on the way to 3. By script with stand-ins, and with the real REDbridge on a prop of six parts. Not yet seen in the game.",
      "source": "EDGEfactory docs/testing.md, \"New material (EDGEfactory 0.33.0)\""
     }
    ]
