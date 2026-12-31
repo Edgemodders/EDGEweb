@@ -4,7 +4,7 @@ window.EDGE_PHASES["EDGEmat"] = {
  "phases": {
   "M4": {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
-   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed but two steps of that one, about names, which go to a script.",
+   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed but one step of that one, about Replace, which goes to a script.",
    "left": [
     "A new surface when no game surface fits (step T3): its core and a check project are built. Its check in the game waits on the owner (EM23), then the UI and the MCP tool",
     "Match a Picture as a REDnode service for other apps (step T4): built, and passed outside the game. Its run in the game waits on the owner, in the same sitting (EM23)",
@@ -39,7 +39,7 @@ window.EDGE_PHASES["EDGEmat"] = {
    "updated": "2026-12-31",
    "tests": [
     {
-     "name": "New material on a prop's part (NP1 to NP5)",
+     "name": "New material on a prop's part (NP1 to NP6)",
      "status": "partly run",
      "ranBy": "script",
      "where": "in the editor",
@@ -47,7 +47,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "cost": "nothing",
      "what": "A material made from a picture goes on a prop's part and keeps the model's own bumps.",
      "needs": [
-      "EDGEmat main 9f0201c or newer (`dist\\edgemat-main-9f0201c.vsix`)",
+      "EDGEmat main 953cafe or newer (`dist\\edgemat-main-953cafe.vsix`)",
       "REDcode",
       "A copy of the project EDGEmat_PropParts"
      ],
@@ -74,15 +74,22 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "NP4",
        "do": "**New Material Here...** on the part once more: an image, **Add to Project**. On the same page **Choose an image...** again, with another picture",
-       "expect": "The line under the button says **its own bumps kept**, and counts the files in the folder it names. The **Name** box takes the second picture's name"
+       "expect": "The line under the button says **its own bumps kept**, and how many files it wrote in the folder it names. The **Name** box takes the second picture's name",
+       "done": true
       },
       {
        "n": "NP5",
        "do": "Type the first material's name in **Name**, then **Add to Project**. Press **Keep Both**",
-       "expect": "A question first: the project has a material of that name, made from another picture, with **Keep Both** and **Replace**. After Keep Both, the new one is `<name>_2`, and the first one's folder is as it was"
+       "expect": "A question first: the project has a material of that name, made from another picture, with **Keep Both** and **Replace**. After Keep Both, the new one is `<name>_2`, and the first one's folder is as it was",
+       "done": true
+      },
+      {
+       "n": "NP6",
+       "do": "Put one material on two parts: **New Material Here...** on the part `..._wit_front` with a picture and **Repeat** 4, then on the part `..._wit_middle` with the same picture and name, **Repeat** 2. Then on `..._wit_front` again: a third picture, the same name, **Add to Project** › **Replace**",
+       "expect": "A message that the material is saved and put on 1 mesh material, \"and changed 1 other part that wears it\". In the material's folder both parts' own maps (`<name>_x4_..._n01.xbm`, `<name>_x2_..._n01.xbm`) and both color textures (`<name>_x4_d01.xbm`, `<name>_x2_d01.xbm`) are new: in **View in 3D** both parts show the third picture, the middle one still at its own repeat, with no trace of the first in its relief"
       }
      ],
-     "result": "The check outside the editor passed on 2026-12-30, and NP1 to NP3 by EDGEweb's script on 2026-12-31. NP4 and NP5 are left.",
+     "result": "The check outside the editor passed on 2026-12-30, and NP1 to NP5 by EDGEweb's script on 2026-12-31. NP6 is left: Replace, with one material on two parts.",
      "source": "EDGEmat docs/testing.md, \"New material on a prop's part\""
     },
     {
