@@ -5013,7 +5013,7 @@ window.EDGE_STATUS = {
      "steps": null,
      "status": "not run",
      "ranBy": null,
-     "note": "Since 0.33.0; on a PC where EDGEdeck held Nexus links with 0.32.0 or older. That first half (the log saying the old forwarder was replaced) needs a PC still on 0.32.0 or older; none is known, so it holds up nothing. Left: the nxm entry's command and a Mod manager download with no console window, checked during test 47 where EDGEdeck handles download links (ED9). On the PC EDGEdeck's session works on, Vortex holds nxm links (read 2026-12-05). Not by script: the owner's own registry and Nexus account",
+     "note": "Left for the owner: one Mod manager download on nexusmods.com with EDGEdeck handling download links, to see that no console window opens (with test 47, ED9). Since 0.33.0; on a PC where EDGEdeck held Nexus links with 0.32.0 or older. That first half (the log saying the old forwarder was replaced) needs a PC still on 0.32.0 or older; none is known, so it holds up nothing. Left: the nxm entry's command and a Mod manager download with no console window, checked during test 47 where EDGEdeck handles download links (ED9). On the PC EDGEdeck's session works on, Vortex holds nxm links (read 2026-12-05). Not by script: the owner's own registry and Nexus account",
      "waits": "owner",
      "ref": "ED9"
     },
@@ -8827,7 +8827,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "partly run",
      "ranBy": "script",
-     "note": "The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). The scratch config was made again 2026-12-14 (it had been cleared): edge 0.2.6 installed, the test update now 0.2.7-test. Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.6 release",
+     "note": "Left for the owner: steps 1 and 2, signing in to Claude Code once in the scratch window; EDGEweb then runs steps 3 to 6 by script. The CLI update passed (again 2026-11-27, Claude Code 2.1.332, scratch config); the VS Code half stopped at the scratch config's sign-in (EDGEweb's nightly run, 2026-11-27). The scratch config was made again 2026-12-14 (it had been cleared): edge 0.2.6 installed, the test update now 0.2.7-test. Steps 1 and 2 are the owner's, signing in under the scratch config (EC4); steps 3 to 6 then run by script (EDGEweb). Holds up the 0.2.6 release",
      "waits": "owner",
      "ref": "EC4"
     },
@@ -8872,7 +8872,7 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Plugin 0.2.7 from main in VS Code, no game needed. Step 3 is a Look: does the icon show in the chat as a picture? Holds up the 0.2.7 release",
+     "note": "Left for the owner: all 4 steps, in their own Claude Code chat, no game (update the plugin to 0.2.7 from main, /edge:setup, ask for a new map with an icon; step 3: does the icon show in the chat?). Plugin 0.2.7 from main in VS Code. Step 3 is a Look: does the icon show in the chat as a picture? Holds up the 0.2.7 release",
      "waits": "owner",
      "ref": "EC6"
     }
@@ -13628,7 +13628,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Needs VATS's scripts deployed again first (r6/scripts/VATS not in the game since the folder's restore after 2026-12-20). Owner item (VA1). First run 2026-11-14 showed crossed headers; the fix has been in the game since 2026-11-14, so the retest only needs running",
+     "note": "Left for the owner: the yes to deploy VATS's scripts again, then the 9 steps with a controller in hand (its right trigger). r6/scripts/VATS is not in the game since the folder's restore after 2026-12-20. First run 2026-11-14 showed crossed headers; the fix has been in the game since 2026-11-14, so the retest only needs running",
      "waits": "owner",
      "ref": "VA1"
     },
@@ -13637,7 +13637,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": null,
-     "note": "Needs VATS's scripts deployed again first (r6/scripts/VATS not in the game since the folder's restore after 2026-12-20). Owner item (VA1). Already in the game (PartLine.reds and Panel.reds match the repo, compiled with no errors on 2026-12-04); steps in REDnode docs/vats.md, \"V15 test\"",
+     "note": "Left for the owner: the same yes and sitting as V13 (VA1): 9 steps with a controller in hand. PartLine.reds and Panel.reds compiled with no errors on 2026-12-04; steps in REDnode docs/vats.md, \"V15 test\"",
      "waits": "owner",
      "ref": "VA1"
     },
