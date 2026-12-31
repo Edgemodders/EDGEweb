@@ -400,7 +400,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "\"Start the game with REDnode and load a save to use the Shadow Box.\", at once, with nothing built"
       }
      ],
-     "result": "Steps 1, 2 and 4 to 8 as expected by EDGEweb's runs, 2026-12-30. Left: step 10, and why the eyebrows were sometimes too thick.",
+     "result": "Steps 1, 2 and 4 to 8 as expected by EDGEweb's runs, 2026-12-30. Left: step 10, with the game closed.",
      "source": "EDGEnpc docs/testing.md, \"ND: See in Game\""
     }
    ]
