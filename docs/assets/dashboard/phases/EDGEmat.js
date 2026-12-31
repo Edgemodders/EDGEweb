@@ -6,12 +6,13 @@ window.EDGE_PHASES["EDGEmat"] = {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
    "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed but two steps of that one, about names, which go to a script.",
    "left": [
-    "A new surface when no game surface fits (step T3): its core and a check project are built. The check in the game is next, then the UI and the MCP tool",
-    "Match a Picture as a REDnode service for other apps (step T4): built, and passed outside the game. Its run in the game is next, and needs the owner",
+    "A new surface when no game surface fits (step T3): its core and a check project are built. Its check in the game waits on the owner (EM23), then the UI and the MCP tool",
+    "Match a Picture as a REDnode service for other apps (step T4): built, and passed outside the game. Its run in the game waits on the owner, in the same sitting (EM23)",
     "The phase's own test: a Blender model with a generated and a game material, in two looks, in the game, once in the UI and once by asking Claude"
    ],
    "waitsOn": [
-    "REDcode's release with its #57, so part actions reach modders"
+    "REDcode's release with its #57, so part actions reach modders",
+    "The owner, for one sitting in the game (EM23)"
    ],
    "requests": [
     4,
@@ -83,6 +84,67 @@ window.EDGE_PHASES["EDGEmat"] = {
      ],
      "result": "The check outside the editor passed on 2026-12-30, and NP1 to NP3 by EDGEweb's script on 2026-12-31. NP4 and NP5 are left.",
      "source": "EDGEmat docs/testing.md, \"New material on a prop's part\""
+    },
+    {
+     "name": "A new surface and the Match service, one sitting",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the game",
+     "ref": "EM23",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "Does the game draw a surface made from a picture (T3), and does Match a Picture run as a REDnode service (T4)? A script runs steps 4 to 6.",
+     "needs": [
+      "The owner's yes to the Shadow Box putting `EDGEmat_SurfaceCheck.archive` into the running game, and to one development folder in REDnode; both come out afterwards",
+      "REDnode with its Shadow Box",
+      "A test session for the script"
+     ],
+     "before": "The game running with REDnode and a save loaded. Nothing goes through EDGEdeck and nothing is deployed.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Owner: Press **F10**, open the launcher's settings (the gear at the right of the Theme row) and switch on **Developer mode**. Under **Development folders** paste `E:\\Modding\\Cyberpunk 2077\\EDGEmat\\packages` and press **Enter**",
+       "expect": "The Mod Manager lists **EDGEmat Match** and **EDGEmat Match check**, both marked **DEV**"
+      },
+      {
+       "n": "2",
+       "do": "Owner: In the Mod Manager open **EDGEmat Match** and allow its one permission, REDbridge",
+       "expect": "It asks for nothing else. **EDGEmat Match check** asks for no permission"
+      },
+      {
+       "n": "3",
+       "do": "Owner: When the test session window opens, tick only **Tools and assistants call mods**, then press **Allow**",
+       "expect": "The launcher's **TEST** line shows the minutes left"
+      },
+      {
+       "n": "4",
+       "do": "Script: `test_call` with the tool `edgemat-match-check__run`",
+       "expect": "`ok: true`: two colors, two layers, files written into `Projects\\EDGEmat_ServiceCheck`, and the wrong path refused. The Mod log has a line `EDGEmat Match check: ok`"
+      },
+      {
+       "n": "5",
+       "do": "Script: Shadow Box `show` with the three panels, A at x −1.05, B at 0, C at +1.05, the archive in `files`, one lamp straight overhead; then pictures",
+       "expect": "B like A: the same browns, the L the same way round, the same number of boards. C red with a sharper highlight. No panel white or black"
+      },
+      {
+       "n": "6",
+       "do": "Script: Close the Shadow Box and end the test session",
+       "expect": "The game is back as it was"
+      },
+      {
+       "n": "7",
+       "do": "Owner: In the launcher's settings, under **Development folders**, press **Remove** beside the folder",
+       "expect": "Both packages are gone from the Mod Manager"
+      },
+      {
+       "n": "8",
+       "do": "Owner: Close the game and say so",
+       "expect": "With the owner's yes, Claude deletes that one archive from the game's `archive\\pc\\mod`"
+      }
+     ],
+     "report": "That steps 1 to 3 are done, then that the game is closed.",
+     "result": "Both passed outside the game, 2026-12-30 and 2026-12-31. Neither holds 0.6.0.",
+     "source": "EDGEmat docs/testing.md, \"A new surface and the Match service, one sitting\""
     }
    ]
   },
