@@ -3,8 +3,8 @@ title: The EDGEhack editor
 nav_title: The editor
 section: EDGEhack
 order: 4
-description: "Every part of a quickhack's page in EDGEhack: the buttons at the top, texts, feature lines, icons of your own, numbers, cooldown, added and built effects, Get it, and the files a save writes."
-reviewed: 2026-12-17
+description: "Every part of a quickhack's page in EDGEhack: the buttons at the top, texts, feature lines, icons of your own, numbers, cooldown, added and built effects, Get it, Visuals, and the files a save writes."
+reviewed: 2026-12-31
 ---
 
 # The EDGEhack <span class="y">editor</span>
@@ -197,11 +197,33 @@ Some tiers are not sold by any vendor in the game: they come from loot or a ques
 
 The Console line is missing while a quickhack is on the Desk. Its internal ids take the project's name, so the line exists only once it is in a project.
 
+## Visuals
+
+From EDGEhack 0.1.7. **Visuals** plays an effect you made in [EDGEfx](../edgefx/) on the enemy when your quickhack lands: a blue fire on Overheat, sparks on a short circuit. EDGEhack only names the effect. The `.effect` file is EDGEfx's, in your project's archive folder, and EDGEhack never moves or deletes it.
+
+1. In EDGEfx, make the effect and put it in the same project (**Add to Project** from EDGEfx's Desk).
+2. In the quickhack's **Visuals** section, pick it in the **On land** dropdown. The dropdown lists every effect in the project, by name and game path.
+3. Set the choices that appear beside it, then save.
+
+| Choice | What it does |
+|---|---|
+| **Where** | **On the target, following them** (on their chest, so it moves with them), or **At the spot it landed** (where they stood, about 1 m up) |
+| **How long** | **Its own length**, or **As long as the hack's main effect lasts** on that tier: your duration if you set one, else the game's. An effect that loops plays for about 30 seconds when set to its own length |
+| **At death** | **Ends after** a number of seconds, 1 by default (more for a burn that should smoulder a while), or **Plays on** to its own end |
+| **Tiers** | The tier it starts from. Below it, the quickhack plays nothing |
+
+**Open** opens the effect in EDGEfx. **Play** plays it in front of V in the running game through EDGEfx, without the quickhack; **Stop** beside it ends it again. Without EDGEfx, **Open** opens the file in REDcode and **Play** is hidden. In EDGEfx's own Project view, **Play When a Quickhack Lands...** on an effect does the same as picking it here.
+
+The effect plays in the game after **Pack and Play**, through your mod's REDnode package, the same package that runs [scripts](scripts.html). If the quickhack has an On land script, it runs first, then the effect plays. Players of a mod with a visual need **REDnode 0.105.1 or later**, as for a script. Try Live does not play it.
+
+{% include shot.html caption="The Visuals section" shows="A quickhack's Visuals section with Blue Fire picked: Where, How long, At death and Tiers beside it, with Open, Play and Stop" %}
+
 ## The rest of the page
 
 | Section | What it is |
 |---|---|
 | **Scripts** | Optional logic of the quickhack's own. See [Scripts](scripts.html) |
+| **Visuals** | An EDGEfx effect played when it lands. See [Visuals](#visuals) above |
 | **What the game has for this tier** | Read-only: the selected tier as the game has it, with every effect in plain words and a link to each record. Click a link to open the record in REDcode |
 
 ## What a save writes
@@ -215,6 +237,7 @@ Your document stores the number you typed. From it, each save writes the mod's f
 | Texts | The project's text file, with an ArchiveXL `.xl` file beside it. In a project with a quest made by EDGEquest, a text file of EDGEhack's own, so the quest's stay as EDGEquest made them | Names, descriptions and wheel texts of your own |
 | Icons | Under `source\archive` | Pictures of your own |
 | A redscript file | `source\resources\r6\scripts\EDGEhack\NewQuickhacks.reds` | New quickhacks only: lets enemies be targeted by them. The same file in every EDGEhack mod |
+| The mod's REDnode package | `source\resources\red4ext\plugins\REDnode\apps\<mod>\` | Only when a quickhack has a script or a visual: `main.mjs`, which runs them in the game, and its manifest |
 
 The TweakXL file stores each number as a difference from the game's number, because that is how the game adds up a quickhack's cost. You only ever edit the document. That is also why your numbers survive a game patch: EDGEhack works the difference out again from the game's new value when you [save after a patch](troubleshooting.html#after-a-game-patch).
 

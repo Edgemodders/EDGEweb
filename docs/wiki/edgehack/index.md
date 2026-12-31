@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEhack
 order: 0
 description: "EDGEhack, a quickhack editor for Cyberpunk 2077 in VS Code: what it is, what it can do, the words you'll meet, what it needs from the other EDGE tools, and where it stands."
-reviewed: 2026-12-17
+reviewed: 2026-12-31
 ---
 
 # EDGE<span class="y">hack</span>
@@ -47,9 +47,11 @@ EDGEhack reads all of that from your own game and shows it as one page. You chan
 | **Use icons of your own**: upload pictures, or have OpenAI draw them from your words (needs your own paid OpenAI key) | [The editor](editor.html#icons) |
 | **Add lines to the tooltip** that tell players what your quickhack does | [The editor](editor.html#feature-lines) |
 | **Give it logic of its own** with a script. Optional, and Claude can write it for you | [Scripts](scripts.html) |
+| **Give it a look of its own**: an effect you made in EDGEfx plays on the enemy when it lands | [The editor](editor.html#visuals) |
+| **Find a quickhack by what it does** ("fire", "blind"), and filter every view by name | [The Desk and the Library](desk-library.html#search-and-filter) |
 | **See a change in the running game** in seconds, with Try Live | [Try Live and Pack and Play](try-live.html) |
 | **Work outside a project** on the Desk, and keep quickhacks for good in the EDGE Library | [The Desk and the Library](desk-library.html) |
-| **Ask an assistant** to do any of this: Claude Code today | [Assistants](assistants.html) |
+| **Ask an assistant** to do any of this: Claude Code, Claude Desktop and others | [Assistants](assistants.html) |
 
 Quickhacks used on devices (cameras, turrets) and on vehicles can be read but not changed yet.
 
@@ -105,11 +107,11 @@ EDGEhack ships no game data. It reads the quickhacks from your own game each tim
 
 ## Status
 
-**A preview, released.** The latest is EDGEhack 0.1.5 (2026-12-17), for game 2.5 and 2.51, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgehack), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/37293), [Open VSX](https://open-vsx.org/extension/edgemodders/edgehack) and [GitHub](https://github.com/Edgemodders/EDGEhack/releases). Windows only. New in 0.1.5: the [Project view](desk-library.html#the-project-group), with your open project's quickhacks and their files, and a book button that opens this wiki from every view and editor tab. It needs REDcode 0.10.16 or later.
+**A preview, released.** The latest is EDGEhack 0.1.7 (2026-12-31), for game 2.5 and 2.51, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgehack), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/37293) and [GitHub](https://github.com/Edgemodders/EDGEhack/releases); [Open VSX](https://open-vsx.org/extension/edgemodders/edgehack) still has 0.1.5 for now. Windows only. New in 0.1.7: [Visuals](editor.html#visuals), an effect made in EDGEfx played on the enemy when your quickhack lands; [Search and Filter](desk-library.html#search-and-filter) in every view; and [Connect an Assistant](assistants.html#connect-claude-code) for Claude Code, Claude Desktop and other assistants. It needs REDcode 0.10.16 or later. A mod with a visual needs REDnode 0.105.1 or later in the player's game.
 
 | | |
 |---|---|
-| **Works, and seen in the game** | Changing a game quickhack. New quickhacks. Added and built effects. Selling and crafting (Get it). Uploaded and generated icons. Feature lines. Scripts. Try Live. [REDagent](../redagent/), the assistant inside the game, making a quickhack while you play |
+| **Works, and seen in the game** | Changing a game quickhack. New quickhacks. Added and built effects. Selling and crafting (Get it). Uploaded and generated icons. Feature lines. Scripts. Visuals. Try Live. [REDagent](../redagent/), the assistant inside the game, making a quickhack while you play |
 | **Works, tested in VS Code** | Reading quickhacks, the Desk and the EDGE Library, which don't change the game. Claude Code finding, making, changing and packing quickhacks. Its Try Live tool has not been tested with Claude Code yet |
 | **Not there yet** | Changing device and vehicle quickhacks. On a new quickhack: spreading to nearby enemies, and separate numbers against bosses. Names and icons in Try Live (they need Pack and Play) |
 
@@ -122,11 +124,11 @@ Each version's changes are in EDGEhack's [changelog](https://github.com/Edgemodd
 | [Install and set up](install.html) | What you need, installing it, its three views, updating and uninstalling |
 | [Change a game quickhack](edit-quickhack.html) | A five-minute walk-through: make Overheat cheaper |
 | [Your first quickhack](first-quickhack.html) | A walk-through: a new quickhack from Overheat, with more RAM and a poison, played in the game |
-| [The editor](editor.html) | Every part of a quickhack's page: texts, feature lines, numbers, icons, added effects, Get it |
+| [The editor](editor.html) | Every part of a quickhack's page: texts, feature lines, numbers, icons, added effects, Get it, Visuals |
 | [Scripts](scripts.html) | Optional: a quickhack's own logic, in a few lines of JavaScript |
 | [Try Live and Pack and Play](try-live.html) | The two ways to see your quickhack in the game |
-| [The Desk and the Library](desk-library.html) | Work in progress, and quickhacks you keep for good |
-| [Assistants](assistants.html) | Claude Code making and changing quickhacks with you |
+| [The Desk and the Library](desk-library.html) | Work in progress, quickhacks you keep for good, and searching and filtering the views |
+| [Assistants](assistants.html) | Claude Code and other assistants making and changing quickhacks with you |
 | [Settings and commands](settings.html) | Every setting, command and button, and where things are kept |
 | [Troubleshooting](troubleshooting.html) | What you see, and what to do |
 

@@ -4,7 +4,7 @@ nav_title: Scripts
 section: EDGEhack
 order: 5
 description: "Optional logic for a quickhack, in a few lines of JavaScript that REDnode runs in the game: a scan check that decides per person whether it is usable, and a function that runs when it lands."
-reviewed: 2026-12-04
+reviewed: 2026-12-31
 ---
 
 # <span class="y">Scripts</span>
@@ -41,6 +41,8 @@ A script works on a new quickhack and on a change to a game quickhack.
 | The mod's package switched on in the game | The first time, open REDnode's launcher (`F10`), find **`<your mod's name>` quickhacks** in the [Mod Manager](../rednode/mod-manager.html) and switch it on |
 
 Players of your mod need the same: REDnode installed, and the package switched on. Say so on your mod's page.
+
+The same package plays a quickhack's [Visuals](editor.html#visuals), from EDGEhack 0.1.7: when a quickhack has both, its On land function runs first, then the effect plays. If either fails, the other still runs, and the mod's log says what went wrong.
 
 ## Add one
 

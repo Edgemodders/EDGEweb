@@ -3,8 +3,8 @@ title: The EDGEhack Desk and the Library
 nav_title: The Desk and the Library
 section: EDGEhack
 order: 7
-description: "EDGEhack's Desk for quickhacks in progress outside a project, the Project view, and the EDGE Library for quickhacks you keep: Add to Project, Add to Library, the Library view and Refresh from Library."
-reviewed: 2026-12-17
+description: "EDGEhack's Desk for quickhacks in progress outside a project, the Project view, Search and Filter, and the EDGE Library for quickhacks you keep: Add to Project, Add to Library, the Library view and Refresh from Library."
+reviewed: 2026-12-31
 ---
 
 # The Desk and the <span class="y">Library</span>
@@ -28,6 +28,7 @@ Neither has mod files. A quickhack gets its mod files when you add it to a proje
 |---|---|
 | [The Desk](#the-desk) | Work with no project open |
 | [The Project view](#the-project-group) | The open project's quickhacks and their files, and removing one |
+| [Search and Filter](#search-and-filter) | Finding a quickhack in any view |
 | [Add to Library](#add-to-library) | Keeping a quickhack |
 | [The Library view](#the-library-view) | Using a kept quickhack |
 | [Refresh from Library](#refresh-from-library) | Taking a newer version into a project |
@@ -37,7 +38,7 @@ Neither has mod files. A quickhack gets its mod files when you add it to a proje
 
 A quickhack lands on the Desk in two ways:
 
-- Press the **+** in the Desk view's title bar (**Clone and Modify on the Desk...**), pick one of the game's quickhacks, and name the new one.
+- Press the **+** in the Desk view's title bar (**Clone Quickhack**), pick one of the game's quickhacks, and name the new one.
 - With no project open in REDcode, press **Edit...** or **Clone and Modify...** on a game quickhack's page.
 
 You edit a Desk quickhack like any other, and **Try Live** works on it. Where a project quickhack has **Pack and Play**, its page has **Add to Project**.
@@ -58,7 +59,7 @@ Hover a Desk quickhack for its buttons, or right-click it for the same actions b
 
 The **Project** view, between the Desk and the Library, lists the quickhacks in the project open in REDcode. Each is marked `new, from Overheat` or `changes Overheat`. Click one to open it in the editor. (Before 0.1.5 this was a group at the bottom of the Desk view.)
 
-Open a quickhack's row to see the files EDGEhack wrote for it: its TweakXL file and its own icons. **Shared files** lists what the project's quickhacks use together: the texts, the script new quickhacks need, and the files for scripts of your own. A click opens a file in VS Code.
+Open a quickhack's row to see the files EDGEhack wrote for it: its TweakXL file and its own icons, and the EDGEfx effect it plays when it lands, if it has [Visuals](editor.html#visuals) (a click opens the effect in EDGEfx). **Shared files** lists what the project's quickhacks use together: the texts, the script new quickhacks need, and the files for scripts of your own. A click opens a file in VS Code.
 
 The view reads the project's own folder, `source\raw\edgehack`, so a quickhack put there by hand or by another tool shows too. It says when no project is open, or when the project has no quickhack.
 
@@ -70,6 +71,17 @@ The view reads the project's own folder, `source\raw\edgehack`, so a quickhack p
 | **Reveal in File Explorer**, **Copy Path** (right-click) | On every row: shows the file in its folder, or copies where it is |
 
 Removing a quickhack from the project does not take it out of the game. Press **Pack and Play** again afterwards, or uninstall the mod.
+
+## Search and Filter
+
+From EDGEhack 0.1.7, as in every EDGE tool. **Filter...** (the funnel) is on all four views; **Search...** (the magnifier) is on the Quickhacks view only.
+
+| | What it keeps | Where |
+|---|---|---|
+| **Search...** | Quickhacks whose names, texts or effects have each of your words at the start of a word, and what they do: "fire" finds the hacks that burn, "blind" the ones that blind, though neither word is in their names | Quickhacks |
+| **Filter...** | Rows with every word you typed, as typed, in their name or path. On the Quickhacks view it narrows a quickhack to the tiers it keeps: "lvl4" shows only its Lvl4 tiers | Every view |
+
+While one is on, its button is filled, and the line above the rows says what it keeps and how many. One clear button beside them clears the filter first, then the search. A folder or quickhack you fold while filtering stays folded until a new filter finds something inside it; the ones you opened before are open again after you clear it. The command palette has **EDGEhack: Search...** and, while a view is filtered, **EDGEhack: Clear the Filter**.
 
 ## Add to Library
 

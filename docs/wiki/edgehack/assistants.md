@@ -3,8 +3,8 @@ title: EDGEhack with assistants
 nav_title: Assistants
 section: EDGEhack
 order: 8
-description: "Ask Claude Code to find, make and change quickhacks with EDGEhack: what an assistant can do, which assistants work today, how to connect one, and what it asks before changing anything."
-reviewed: 2026-12-17
+description: "Ask Claude Code or another assistant to find, make and change quickhacks with EDGEhack: what an assistant can do, which assistants work today, how to connect one, and what it asks before changing anything."
+reviewed: 2026-12-31
 ---
 
 # EDGEhack with <span class="y">assistants</span>
@@ -17,7 +17,7 @@ It works through EDGEhack's **MCP server**. MCP is the standard that lets an AI 
 |---|---|
 | [Which assistant](#which-assistant) | What works today, and what is coming |
 | [What an assistant can do](#what-an-assistant-can-do) | Eight tools, and which ask first |
-| [Connect Claude Code](#connect-claude-code) | From VS Code, or with one command |
+| [Connect Claude Code](#connect-claude-code) | From VS Code, or with one command; other assistants too |
 | [What the server needs](#what-the-server-needs) | |
 | [REDagent in the game](#redagent-in-the-game) | Making quickhacks while you play |
 | [Try it](#try-it) | |
@@ -27,6 +27,8 @@ It works through EDGEhack's **MCP server**. MCP is the standard that lets an AI 
 | Assistant | Today |
 |---|---|
 | **Claude Code**, Anthropic's assistant for your desktop | Works. You connect EDGEhack yourself, below |
+| **Claude Desktop** | Works from EDGEhack 0.1.7: its own **Connect** row, below |
+| **Codex**, **Gemini CLI**, **Cursor**, **Windsurf**, **OpenCode** | Their **Connect** rows from EDGEhack 0.1.7, below. Not tried with EDGEhack by its developer |
 | **[EDGEchat](../edgechat/)**, the EDGE plugin for Claude Code | Includes EDGEhack from EDGEchat 0.2.1 (EDGEhack 0.1.3). With EDGEchat, don't connect EDGEhack as below, or every tool shows twice. Its writing tools ask you first, in every permission mode |
 | **Agents inside VS Code** (VS Code 1.101 or later) | See EDGEhack's tools with no connecting. Not tested by EDGEhack's developer |
 | **Another MCP client** | Can run the server: see [Without VS Code](#without-vs-code) |
@@ -42,7 +44,7 @@ New to Claude Code? Start with [Connect Claude Code](../connect-claude-code.html
 | `hack_describe` | Describes a game quickhack's tiers in plain words, or says what one of yours changes | No |
 | `hack_effects` | Lists the effects that can be added: status effects, other quickhacks' effects, and what EDGEhack can build | No |
 | `hack_new` | Makes a new quickhack from one of the game's, starts a change to a game quickhack, or adds a Desk or Library quickhack to the project | Yes |
-| `hack_edit` | Changes a quickhack as the editor's page does: costs, texts, icons, cooldown, effects, Get it, feature lines. It writes the mod files | Yes |
+| `hack_edit` | Changes a quickhack as the editor's page does: costs, texts, icons, cooldown, effects, Get it, feature lines, and from 0.1.7 its [Visuals](editor.html#visuals). It writes the mod files | Yes |
 | `hack_script` | Writes a quickhack's [script](scripts.html): its scan check or its on-land function | Yes |
 | `hack_pack` | Packs the project. It does not install the mod. Install it with **Pack and Play** in VS Code, or ask Claude to install the project with [EDGEdeck](../edgedeck/) if you use EDGEchat | Yes |
 | `hack_try` | [Try Live](try-live.html) in the running game, and Stop. Ask "Try Static Bloom live and give me its Rare tier", then "Stop trying it". The first time, the game asks you to allow EDGEhack (press `F10` if you don't see it) | Yes |
@@ -56,7 +58,7 @@ New to Claude Code? Start with [Connect Claude Code](../connect-claude-code.html
 ## Connect Claude Code
 
 1. In VS Code, open EDGEhack's **Desk** view, click the **`...`** in its title bar, and choose **Connect an Assistant (MCP)...**. The command palette has it too, as **EDGEhack: Connect an Assistant (MCP)...**.
-2. Choose **Connect Claude Code**.
+2. Choose **Connect Claude Code**. (From EDGEhack 0.1.7 the list has a **Connect** row for each assistant it finds on your PC: see the table below.)
 3. Start a **new** Claude Code session in your project's folder.
 4. Type `/mcp` in Claude Code.
 
@@ -69,13 +71,18 @@ The connection is made once, for every later Claude Code session. A session that
 
 **Which project it works on.** The server works on the project in the folder where you started Claude Code. To work on another, give its folder in your request. With no project, new quickhacks go on EDGEhack's [Desk](desk-library.html).
 
-The other choices in step 2:
+Each **Connect** row says how EDGEhack reaches that assistant now: **connected**, **connected in this folder only**, or **connected by the EDGE plugin**. With [EDGEchat](../edgechat/)'s plugin, EDGEhack adds nothing beside it, since a second registration would run every tool twice. If both are there, the row says **connected twice (EDGE plugin and own entry)** and offers the line that removes EDGEhack's own entry, to run yourself. EDGEhack never removes it for you.
 
-| Choice | For |
-|---|---|
-| **Copy the Claude Code command** | Running the same registration yourself, in a terminal where Claude Code works |
-| **Copy a JSON entry** | Another MCP client's settings file |
-| **Reveal the server file** | Any client that can run a file with Node 20 or later |
+The rows in step 2, from EDGEhack 0.1.7:
+
+| Row | Shows when | What it does |
+|---|---|---|
+| **Connect Claude Code** | Claude Code is on the PC | Registers EDGEhack with Claude Code's own command, for every session |
+| **Connect Codex** | Codex is on the PC | The same, with Codex's own command |
+| **Connect Claude Desktop**, **Gemini CLI**, **Cursor**, **Windsurf**, **OpenCode** | That app's settings folder is on the PC | Writes EDGEhack's entry into the app's own settings file, after keeping a copy of the file beside it. Every other entry stays. A file it can't read as plain JSON is left alone, with the entry to copy |
+| **Copy the ... command** or **Copy the ... entry** | With each assistant found | The same registration, to run or paste yourself |
+| **Copy a JSON entry** | Always | Another MCP client's settings file |
+| **Reveal the server file** | Always | Any client that can run a file with Node 20 or later |
 
 ### Without VS Code
 
