@@ -11940,7 +11940,7 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Lets Claude Code show a modder the EDGE tools in the editor: open views, select items, point at buttons",
    "stage": "early build",
-   "version": "0.0.12",
+   "version": "0.0.13",
    "lastTag": null,
    "lastTagDate": null,
    "lastCommit": "2026-12-31",
@@ -11957,7 +11957,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "G1",
-      "title": "Skeleton (built 2026-11-26: server on 41822, sign-in, ui_state, ui_open, ui_run; from 0.0.7, 2026-12-18, a server in each editor window with its own port and key, no sign-in; from 0.0.11, 2026-12-27, starting contracts for all eleven tools built into EDGEkit, not only EDGEdeck, REDcode and EDGEwave; 15 unit tests pass)",
+      "title": "Skeleton (built 2026-11-26: server on 41822, sign-in, ui_state, ui_open, ui_run; from 0.0.7, 2026-12-18, a server in each editor window with its own port and key, no sign-in; from 0.0.11, 2026-12-27, starting contracts for all eleven tools built into EDGEkit, not only EDGEdeck, REDcode and EDGEwave; 0.0.13, 2026-12-31: ui_run says when the command finished (EDGEweb's suggestion); 17 unit tests pass)",
       "status": "built, tests pending"
      },
      {
@@ -12118,7 +12118,7 @@ window.EDGE_STATUS = {
     "Built from the EDGEkit session (no session of its own)",
     "With EDGEchat, Claude Code also has edgedeck_deploy, so a plain \"deploy\" may skip EDGEguide; which path Claude takes is for G2, with EDGEchat"
    ],
-   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-31 (EG4: the Deploy passed by EDGEweb's run; left for the owner 1.1 and 1.3 in their chat), EDGEkit session (EDGEguide), 2026-12-30 (EG5's window halves by EDGEweb's run; left for the owner the questions in their chat), EDGEkit session (EDGEguide), 2026-12-30 (Left for the owner on EG4, EG5; EDGEweb runs the script steps tonight), EDGEkit session (EDGEguide), 2026-12-27 (0.0.12: the ring round the button in EDGEkit, 12 of 12 by script in EDGEkit's build-only run 52062966828), EDGEkit session (EDGEguide), 2026-12-27 (0.0.11: starting contracts for every tool built into EDGEkit, checked by script against EDGEkit 1.143.4's copies; the owner asked through EDGEchat to continue the roadmap), EDGEkit session (EDGEguide), 2026-12-21 (0.0.10: the cyan focus ring, 25 of 25 by script), EDGEkit session (EDGEguide), 2026-12-21 (the owner's reply n1218-q2 recorded: EG4 and EG5 are the owner's own runs), EDGEkit session (EDGEguide), 2026-12-20 (0.0.9: Connect an Assistant (MCP)... in the menu, the owner's yes; 24 of 24 by script), EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
+   "checkedBy": "EDGEkit session (EDGEguide), 2026-12-31 (0.0.13: ui_run says when the command finished), EDGEkit session (EDGEguide), 2026-12-31 (EG4: the Deploy passed by EDGEweb's run; left for the owner 1.1 and 1.3 in their chat), EDGEkit session (EDGEguide), 2026-12-30 (EG5's window halves by EDGEweb's run; left for the owner the questions in their chat), EDGEkit session (EDGEguide), 2026-12-30 (Left for the owner on EG4, EG5; EDGEweb runs the script steps tonight), EDGEkit session (EDGEguide), 2026-12-27 (0.0.12: the ring round the button in EDGEkit, 12 of 12 by script in EDGEkit's build-only run 52062966828), EDGEkit session (EDGEguide), 2026-12-27 (0.0.11: starting contracts for every tool built into EDGEkit, checked by script against EDGEkit 1.143.4's copies; the owner asked through EDGEchat to continue the roadmap), EDGEkit session (EDGEguide), 2026-12-21 (0.0.10: the cyan focus ring, 25 of 25 by script), EDGEkit session (EDGEguide), 2026-12-21 (the owner's reply n1218-q2 recorded: EG4 and EG5 are the owner's own runs), EDGEkit session (EDGEguide), 2026-12-20 (0.0.9: Connect an Assistant (MCP)... in the menu, the owner's yes; 24 of 24 by script), EDGEkit session (EDGEguide), 2026-12-19 (0.0.8: EDGEfx's button states in the Steps panel; 22 of 22 by script), EDGEkit session (EDGEguide), 2026-12-18 (0.0.7: a server in each window; tests 2 and 3 passed by script), EDGEkit session (EDGEguide), 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide",
    "currentTestCount": {
     "tests": 2,
