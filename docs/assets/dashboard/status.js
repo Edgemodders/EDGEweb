@@ -4462,8 +4462,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#36",
-      "status": "planned",
-      "title": "project.import over a particle mesh keeps the template's vertex layout (layout: \"template\": stream 4 with DestructionIndices and MultilayerPaint as zeros, the layout hash, the render masks), for EDGEfx's 3D effects: an imported mesh draws nothing in a particle emitter today. Accepted 2026-12-30; its order is the owner's"
+      "status": "built, tests pending",
+      "title": "project.import with layout \"template\": a model over a template mesh takes its whole vertex layout (the particle mesh's stream 4 as zeros, its layout hash and render masks), for EDGEfx's 3D effects. Built on main on 2026-12-30 (719e366), checked by the probe against the game's particle mesh; seen in the game only through EDGEfx's FX35 step 9, once EDGEfx sends the option. Rides in 0.26.0"
      }
     ]
    },
@@ -4486,7 +4486,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; every test of the release's builds has passed; the owner's go is left)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; every hand test of the release's builds has passed; #36 rides in it checked offline, its in-game check is EDGEfx's; the owner's go is left)"
    },
    "handTests": [
     {
@@ -4847,7 +4847,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (#36 accepted, planned)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (#36 built on main, checked offline)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
