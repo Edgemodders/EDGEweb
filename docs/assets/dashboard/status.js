@@ -12544,11 +12544,17 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The bake: a level can be made into game files and the app that takes V into one is built, and both ran in the game on 2026-12-29; their first test passed; many objects are built and not tested in the game, solid and walkable ones are not built, and there is no release plan"
+     "The rest of a level: solid objects are built and not tested in the game, walkable ones and the Blackwall are not built. The bake, the app that takes V into a level, and many objects have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
-    "gatesBy": "EDGEspace session (Claude), 2026-12-25"
+    "gatesBy": "EDGEspace session (Claude), 2026-12-25",
+    "byRun": [
+     "E1 to E3: the editor, the Desk, Project view and Library, and Bake Level, passed by EDGEweb's runs on 2026-12-28",
+     "E4: Show What to Know, and models side by side, passed by EDGEweb's run on 2026-12-30",
+     "B1: the first visit to a level, passed by EDGEweb's runs on 2026-12-29",
+     "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30"
+    ]
    },
    "handTests": [
     {
@@ -12634,10 +12640,9 @@ window.EDGE_STATUS = {
     {
      "name": "E4: Show What to Know, and models side by side (0.1.0)",
      "steps": 7,
-     "status": "not run",
-     "ranBy": "script",
-     "note": "EDGEspace docs/testing.md. What a bake said can be read again at any time, and a model added where another stands goes beside it. Built on 2026-12-30; both ran inside a scratch VS Code the same day",
-     "waits": "script",
+     "status": "passed",
+     "ranBy": "EDGEweb's run by script in EDGEkit, 2026-12-30",
+     "note": "EDGEspace docs/testing.md. What a bake said can be read again at any time, and a model added where another stands goes beside it. All 7 steps as expected (0.1.0, beside the real REDcode, REDbridge 0.25.0). One finding, not a fault: a new level opens in so wide a view that small models cannot be seen before zooming in",
      "ref": "ES17"
     },
     {
@@ -12682,7 +12687,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's next editor run: two small mends, 7 steps (ES17)",
     "A yes from the owner to put the level of solid objects in the game (ES18)"
    ],
    "ownerActions": [
@@ -12783,7 +12787,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES17",
      "what": "Two small mends in the editor (E4): EDGEweb runs its 7 steps, no game needed (Current Tests page, ES17). Nothing for you to do",
-     "since": "2026-12-30"
+     "since": "2026-12-30",
+     "done": "2026-12-30"
     },
     {
      "ref": "ES18",
@@ -12806,11 +12811,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 7,
-    "refs": [
-     "ES17"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2026-12-30"
    }
   },

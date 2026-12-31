@@ -377,7 +377,6 @@ window.EDGE_PHASES["EDGEspace"] = {
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "EDGEweb's next editor run (E4)",
     "A yes from the owner to put the test level of solid objects in the game"
    ],
    "links": [
@@ -457,7 +456,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "E4: Show What to Know, and models side by side (0.1.0)",
      "where": "in the editor",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "ES17",
      "time": "about 10 minutes",
@@ -507,7 +506,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "Remove the test level from the project and the Desk.",
      "report": "Pass or fail by step number.",
-     "result": "Not run yet.",
+     "result": "Run by EDGEweb on 2026-12-30 by script in EDGEkit, all 7 steps as expected.",
      "source": "EDGEspace docs/testing.md, \"E4: Show What to Know, and models side by side\""
     },
     {
