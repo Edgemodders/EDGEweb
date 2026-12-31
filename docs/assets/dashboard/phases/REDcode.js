@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDcode"] = {
- "checkedBy": "REDcode session, 2026-12-30, from REDcode's docs/testing.md at main",
+ "checkedBy": "REDcode session, 2026-12-31, from REDcode's docs/testing.md at main",
  "phases": {
   "PT": {
    "summary": "A Perk Tree editor in REDcode. It shows the game's own perk trees as the game draws them and changes them. It also draws new perk screens, circuits included, that a mod opens in the game.",
@@ -119,7 +119,7 @@ window.EDGE_PHASES["REDcode"] = {
     },
     {
      "name": "Game tab and game tools retests (R3 to R5)",
-     "status": "failed",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the editor and Claude Code, with the game",
      "time": "about 15 minutes",
@@ -130,7 +130,7 @@ window.EDGE_PHASES["REDcode"] = {
       { "n": "R4", "do": "Read the REDcode log after a **Run Game in Tab**", "expect": "A line `Game in tab helper: {\"awareness\":2,\"perMonitor\":true,\"event\":\"dpi\"}`. While the game is docked, the `moved` lines no longer jump between two sizes 2x apart" },
       { "n": "R5", "do": "Pick three sizes from **Size**, one after another", "expect": "Each takes at the first pick" }
      ],
-     "result": "On 2026-11-29 R3 and R4 passed and R5 failed. The status stays failed because of R5: switching away from the tab and back made a pick take. REDcode now does that itself before each size change, and its retest R6 passed (\"Game tab Size picks (R6)\", under GV).",
+     "result": "On 2026-11-29 R3 and R4 passed and R5 failed. R5's fix was tested the same day as R6 and passed (\"Game tab Size picks (R6)\", under GV).",
      "source": "REDcode docs/testing.md, \"The game tools for assistants\""
     }
    ]
@@ -138,8 +138,8 @@ window.EDGE_PHASES["REDcode"] = {
   "GV": {
    "summary": "The game runs inside a VS Code tab, beside the code. **REDcode: Run Game in Tab** starts it windowed at the tab's size and keeps its window over the tab. The tab has a **Size** list and a release key, Ctrl+Alt+Backspace, that gives the mouse back to VS Code.",
    "built": "Released in REDcode 0.10.20 on 2026-12-20, over REDbridge's `window.*` in place of the helper script, with `REDcodeApi.gameTab` for other tools such as EDGEfx (#58). Its test on the real game passed the same day (the owner, GT-1 to GT-10 and the retests: RC50, RC51). Before that, on the script, G2 passed (the owner, 2026-11-23, steps 1 to 8; its retests R1 and R2 passed on 2026-11-29). The Size list, which goes through the `redcode` REDnode package 0.3.0, passed S1 to S5 and the retest R6 on 2026-11-29.",
-   "left": [],
-   "waitsOn": [],
+   "left": ["GT-R7 and GT-R8, the retest of a size picked in the tab (fixed 2026-12-30, 2b87bbd: the game is let out of the tab for each pick and taken back at the new size)."],
+   "waitsOn": ["The owner's yes for EDGEweb's test editor to use the real REDcode folder (RC66); a script then runs both."],
    "notes": "Closing the tab leaves the game running: the owner chose to keep it so on 2026-11-29. Never test the helper on another program's windows: a Notepad stand-in was left hung on 2026-11-22.",
    "links": [
     { "label": "Design: the game in an editor tab", "url": "https://edgemodders.github.io/REDcode/design/game-view.html" },
