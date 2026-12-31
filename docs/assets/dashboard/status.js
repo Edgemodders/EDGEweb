@@ -12182,8 +12182,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "T1",
-      "title": "Terrain editor (planned with the owner on 2026-12-26): New Terrain... and its own editor tab over a terrain file (<name>.edgeterrain.json and a 16-bit heights PNG), imported from a heightmap or SRTM data first, shaped with brushes (raise, lower, smooth, flatten), a water level; each terrain holds its own grid spacing (a new one at 4 m) over its chosen area. Needs nothing outside EDGEmap. Built 2026-12-30 at b982f6c (src/terrainEditor.ts, src/webview/terrain.ts); its 12-step hand test is a script's",
-      "status": "built, tests pending"
+      "title": "Terrain editor (planned with the owner on 2026-12-26): New Terrain... and its own editor tab over a terrain file (<name>.edgeterrain.json and a 16-bit heights PNG), imported from a heightmap or SRTM data first, shaped with brushes (raise, lower, smooth, flatten), a water level; each terrain holds its own grid spacing (a new one at 4 m) over its chosen area. Needs nothing outside EDGEmap. Built 2026-12-30 at b982f6c (src/terrainEditor.ts, src/webview/terrain.ts), mended at da3957e; its 12-step test passed by EDGEweb's runs on 2026-12-31. On main for 0.2.1, not released",
+      "status": "done"
      },
      {
       "id": "T2",
@@ -12227,8 +12227,9 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The terrain editor's 12-step test (T1; docs/testing.md): 11 of 12 as expected by EDGEweb's run on b982f6c, mended at da3957e; steps 1, 3, 6 and 7 again by script",
-      "refs": []
+      "what": "The terrain editor's 12-step test (T1; docs/testing.md): all 12 passed by EDGEweb's runs (2, 4, 5, 8 to 12 on b982f6c; 1, 3, 6, 7 on da3957e, 2026-12-31)",
+      "refs": [],
+      "done": "2026-12-31"
      },
      {
       "what": "The wiki book's 5-step test (docs/testing.md): all 5 steps as expected by EDGEweb's script on the night of 2026-12-24",
@@ -12247,11 +12248,11 @@ window.EDGE_STATUS = {
     {
      "name": "The terrain editor (T1, 0.2.1, on main)",
      "steps": 12,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "",
-     "note": "Left for EDGEweb's script: steps 1, 3, 6 and 7 again on da3957e (VSIX sha256 b2b4a9104119103354a907dfa6aa28bb8b7589566591ad066e1654a6b29f3500). EDGEweb's run on b982f6c (2026-12-31 00:12 to 00:17): steps 1 to 6 and 8 to 12 as expected, step 7 not (the water box kept 20 after an undo); also found water and ground fighting at 0 m on a new terrain, a doubled .edgeterrain.json with VS Code's simple dialog, and Raise too weak at Strength 30. All mended at da3957e (a new terrain has no water, the sheet drawn behind ground at its height, one extension, Raise and Lower 4x stronger). docs/testing.md, The terrain editor. Built 2026-12-30 at b982f6c: New Terrain... (the Maps view's ... menu) and the terrain editor over *.edgeterrain.json and its 16-bit heights PNG; Raise, Lower, Smooth and Flatten with a size and strength, a water level, Import... of a grey heightmap or an SRTM tile laid over the whole terrain; a stroke is one undo step, save, revert and hot exit are VS Code's. The page looked at in headless Edge with a harness (the surface, the water, the toolbar, a changed part drawn back in place); not run in VS Code. No owner settings, no game: a script runs it in a scratch folder. Not yet: part of an SRTM tile by latitude and longitude, a vertical scale, changing the area or spacing after",
-     "waits": "script"
+     "note": "Passed: all 12 steps by EDGEweb's runs. Rerun on da3957e (2026-12-31 00:31, VSIX sha256 b2b4a910..., pictures looked at): steps 1, 3 (16.5 m from a one-second drag over 200 m), 6 (218 m) and 7 as expected; step 7's words changed: at the tick no sheet shows over ground at 0 m, since ground wins at its own level, which EDGEweb counted right. For later: dabs spaced by distance, so a fast drag paints evenly. EDGEweb's run on b982f6c (2026-12-31 00:12 to 00:17): steps 1 to 6 and 8 to 12 as expected, step 7 not (the water box kept 20 after an undo); also found water and ground fighting at 0 m on a new terrain, a doubled .edgeterrain.json with VS Code's simple dialog, and Raise too weak at Strength 30. All mended at da3957e (a new terrain has no water, the sheet drawn behind ground at its height, one extension, Raise and Lower 4x stronger). docs/testing.md, The terrain editor. Built 2026-12-30 at b982f6c: New Terrain... (the Maps view's ... menu) and the terrain editor over *.edgeterrain.json and its 16-bit heights PNG; Raise, Lower, Smooth and Flatten with a size and strength, a water level, Import... of a grey heightmap or an SRTM tile laid over the whole terrain; a stroke is one undo step, save, revert and hot exit are VS Code's. The page looked at in headless Edge with a harness (the surface, the water, the toolbar, a changed part drawn back in place); not run in VS Code. No owner settings, no game: a script runs it in a scratch folder. Not yet: part of an SRTM tile by latitude and longitude, a vertical scale, changing the area or spacing after",
+     "waits": "nothing"
     },
     {
      "name": "The Hong Kong mod on the frameworks' releases (HongKong 0.0.1)",
