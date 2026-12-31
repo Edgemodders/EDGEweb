@@ -12207,8 +12207,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "T1",
-      "title": "Terrain editor (planned with the owner on 2026-12-26): New Terrain... and its own editor tab over a terrain file (<name>.edgeterrain.json and a 16-bit heights PNG), imported from a heightmap or SRTM data first, shaped with brushes (raise, lower, smooth, flatten), a water level; each terrain holds its own grid spacing (a new one at 4 m) over its chosen area. Needs nothing outside EDGEmap",
-      "status": "planned"
+      "title": "Terrain editor (planned with the owner on 2026-12-26): New Terrain... and its own editor tab over a terrain file (<name>.edgeterrain.json and a 16-bit heights PNG), imported from a heightmap or SRTM data first, shaped with brushes (raise, lower, smooth, flatten), a water level; each terrain holds its own grid spacing (a new one at 4 m) over its chosen area. Needs nothing outside EDGEmap. Built 2026-12-30 at b982f6c (src/terrainEditor.ts, src/webview/terrain.ts); its 12-step hand test is a script's",
+      "status": "built, tests pending"
      },
      {
       "id": "T2",
@@ -12265,6 +12265,15 @@ window.EDGE_STATUS = {
     "gatesBy": "EDGEmap session, 2026-12-20"
    },
    "handTests": [
+    {
+     "name": "The terrain editor (T1, 0.2.1, on main)",
+     "steps": 12,
+     "status": "not run",
+     "ranBy": "script",
+     "ref": "",
+     "note": "docs/testing.md, The terrain editor. Built 2026-12-30 at b982f6c: New Terrain... (the Maps view's ... menu) and the terrain editor over *.edgeterrain.json and its 16-bit heights PNG; Raise, Lower, Smooth and Flatten with a size and strength, a water level, Import... of a grey heightmap or an SRTM tile laid over the whole terrain; a stroke is one undo step, save, revert and hot exit are VS Code's. The page looked at in headless Edge with a harness (the surface, the water, the toolbar, a changed part drawn back in place); not run in VS Code. No owner settings, no game: a script runs it in a scratch folder. Not yet: part of an SRTM tile by latitude and longitude, a vertical scale, changing the area or spacing after",
+     "waits": "script"
+    },
     {
      "name": "The Hong Kong mod on the frameworks' releases (HongKong 0.0.1)",
      "steps": 14,
