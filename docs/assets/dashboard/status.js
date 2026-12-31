@@ -4958,7 +4958,8 @@ window.EDGE_STATUS = {
      }
     ],
     "gatesBy": "EDGEdeck session, 2026-12-30",
-    "byRun": [     "73: REDbridge ends after 5 idle minutes and starts again; \"1 file\", passed by EDGEweb's run on 2026-12-31 (main 0f1dc66)",
+    "byRun": [
+     "73: REDbridge ends after 5 idle minutes and starts again; \"1 file\", passed by EDGEweb's run on 2026-12-31 (main 0f1dc66)",
 
      "72: a changed file of a mod that is off (keep leaves it, take out removes it, Pending says it changed), passed by EDGEweb's run on 2026-12-30 (main e3c9cb4)",
      "69: EDGEanim's install and update through installRelease, passed by EDGEweb's run on 2026-12-29 (7ccf482 with EDGEanim ec948d7)"
