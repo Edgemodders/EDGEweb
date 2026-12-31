@@ -4474,7 +4474,7 @@ window.EDGE_STATUS = {
      {
       "id": "#36",
       "status": "done",
-      "title": "project.import with layout \"template\" (the template's whole vertex layout) and a warning for a submesh with no vertex colour, for EDGEfx's 3D effects. On main (719e366, 9339633). In the game (2026-12-30) the real cause of invisible pieces was GLBs with no COLOR_0; a 20-emitter effect crashed whatever the import, which is the effect's. Closed 2026-12-31 at EDGEfx's word. Ships in 0.26.0"
+      "title": "project.import with layout \"template\" (the template's whole vertex layout) and a warning for a submesh with no vertex colour, for EDGEfx's 3D effects. On main (719e366, 9339633). In the game (2026-12-30) the real cause of invisible pieces was GLBs with no COLOR_0; a 20-emitter effect with 20 different imported meshes crashed with or without the layout, cause not known yet (emitters or meshes). Closed 2026-12-31 at EDGEfx's word. Ships in 0.26.0"
      }
     ]
    },

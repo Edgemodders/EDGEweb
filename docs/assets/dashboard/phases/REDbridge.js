@@ -840,7 +840,7 @@ window.EDGE_PHASES["REDbridge"] = {
     36
    ],
    "left": [],
-   "notes": "The offline check (10 checks, plus 3 for the warning) and the probe pass against `base\\fx\\meshes\\fx_curved_plane.mesh`. In the game the real cause of EDGEfx's invisible pieces was its GLBs: with no COLOR_0 the import writes the colour stream as zeros, alpha 0, and a particle material draws that transparent. A plain import with a white vertex colour drew too, so the layout is not needed to draw. The burst retest (step 17) crashed with the same fault even with coloured pieces and the layout, while one-emitter effects with the same meshes played: the crash follows the number of emitters in one effect, EDGEfx's to narrow down. #36 closed on 2026-12-31 at EDGEfx's word.",
+   "notes": "The offline check (10 checks, plus 3 for the warning) and the probe pass against `base\\fx\\meshes\\fx_curved_plane.mesh`. In the game the real cause of EDGEfx's invisible pieces was its GLBs: with no COLOR_0 the import writes the colour stream as zeros, alpha 0, and a particle material draws that transparent. A plain import with a white vertex colour drew too, so the layout is not needed to draw. The burst retest (step 17) crashed with the same fault even with coloured pieces and the layout, while one-emitter effects with the same meshes played: the cause is not known yet: the number of emitters or of different meshes, which EDGEfx's next run (20 emitters on one mesh) tells apart. #36 closed on 2026-12-31 at EDGEfx's word.",
    "tests": [
     {
      "name": "EDGEfx's FX35, steps 10 to 19, in the game",
@@ -884,7 +884,7 @@ window.EDGE_PHASES["REDbridge"] = {
       {
        "n": 19,
        "do": "EDGEfx's effect of 20 emitters that crashed before is run again, with coloured pieces and the layout.",
-       "expect": "It crashed again (the effect's limit, not the import's); one-emitter effects with the same meshes played",
+       "expect": "It crashed again with or without the layout; one-emitter effects with the same meshes played; the cause is not known yet",
        "done": true
       }
      ]
