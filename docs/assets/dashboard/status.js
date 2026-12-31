@@ -6304,8 +6304,8 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
-      "what": "Unit tests on main (129, 2026-12-29)",
-      "done": "2026-12-29"
+      "what": "Unit tests on main (133, 2026-12-30, with A4 step 3's)",
+      "done": "2026-12-30"
      },
      {
       "what": "The smoke test whole on main, on a quiet PC: passed on 936ecf3 by EDGEweb's nightly run",
@@ -6320,6 +6320,9 @@ window.EDGE_STATUS = {
       "done": "2026-12-30"
      },
      {
+      "what": "EDGEweb's run of the sound banks (A4 step 3, 7 steps) on main b0a61c9's .vsix with REDbridge's own build, tonight (2026-12-30); step 7 checks it stays off with REDcode's bundled REDbridge"
+     },
+     {
       "what": "The packaged test on the release's .vsix, and the owner's go",
       "go": true
      }
@@ -6332,7 +6335,7 @@ window.EDGE_STATUS = {
      "warmUp and prepareEvent (#19), passed by EDGEweb's runs on 2026-12-29 and 30 (EDGEwave main 1072e84, 936ecf3)",
      "The book in the top side bar header (EDGEkit only): passed by EDGEweb's run 2026-12-24 and 2026-12-28"
     ],
-    "gatesBy": "EDGEwave, 2026-12-28"
+    "gatesBy": "EDGEwave, 2026-12-30"
    },
    "handTests": [
     {
