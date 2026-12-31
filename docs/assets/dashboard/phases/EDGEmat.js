@@ -287,7 +287,7 @@ window.EDGE_PHASES["EDGEmat"] = {
    "summary": "A player changes the shape of what V wears by words, in the game: a wider brim on a hat, for example.",
    "built": "Reshape works in the game for garments on one bone, such as hats. It keeps the game's own materials. The fixes from the test of 2026-11-16 are built into the app. Wardrobe Designer is not released yet.",
    "left": [
-    "The two tests below, then the install test on the release zip",
+    "The sitting below, then the install test on the release zip",
     "Three screenshots for the Nexus page",
     "The fit for garments that move with many bones, such as boots and jackets"
    ],
@@ -311,170 +311,75 @@ window.EDGE_PHASES["EDGEmat"] = {
    "updated": "2026-12-30",
    "tests": [
     {
-     "name": "Wardrobe Designer: window fixes (in game)",
+     "name": "Wardrobe Designer: the owner's sitting (in game)",
      "status": "not run",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "EM8",
-     "cost": "one GPT Image change (a few tens of US cents) and one Make it (about 60 Tripo credits)",
-     "what": "The faults found in the Reshape test are gone.",
+     "time": "about 2 minutes, then about 7 for the paid steps",
+     "cost": "steps 1 to 7 nothing; step 8 a few tens of US cents; step 9 about 60 Tripo credits",
+     "what": "The window's faults are gone, and a hat is reshaped, put on V and taken off again.",
      "needs": [
       "REDnode 0.68.0 or later",
       "OpenAI and Tripo keys in REDnode",
-      "V with a hat or helmet",
-      "Equipment-EX for steps 2 and 3"
+      "V with a hat"
      ],
-     "before": "Load a save with a hat on V. The app runs from the EDGEmat folder, with every fix in it. **Steps 6 and 8 spend money**: the picture change, then Make it.",
+     "before": "Load a save with a hat on V. The app runs from the EDGEmat folder, with every fix in it. **Steps 8 and 9 spend money.**",
      "steps": [
       {
-       "n": "1",
-       "do": "**F10** › **REDNODE** tab › **Mod Manager** › **Wardrobe Designer** › **Restart**. Open the inventory (**I**)",
-       "expect": "The window opens at the left, all of it on the screen: its title bar with a refresh icon and a key icon at the right, **Clothing**, **How should it look?**, **Restyle**, **Restore**, **Patterns: GPT Image** in one row, the **Reshape** part, and the log down to the window's bottom edge"
+       "n": "WS1",
+       "do": "**F10** › **REDNODE** tab › **Mod Manager** › **Wardrobe Designer** › **Restart** (it loads the fixed window). Open the inventory (**I**). If the window is not there, press **F11**",
+       "expect": "The whole window is on the screen, with no scroll bar of its own. No empty picture boxes. The log fills it down to the bottom edge, more than four lines of it"
       },
       {
-       "n": "2",
-       "do": "Look at the window over Equipment-EX's outfit panel (drag the window over it if they do not overlap)",
-       "expect": "Nothing of the panel shows through the window's lower part. If something still shows faintly through the whole window, say where"
+       "n": "WS2",
+       "do": "Press the round arrow in the window's title bar, then **Refresh the list** under **Clothing**",
+       "expect": "Each time the log says \"V (... body) wears N item(s)\" at once"
       },
       {
-       "n": "3",
-       "do": "Take a piece off in Equipment-EX's wardrobe (or the inventory), then wait about 5 s without pressing anything",
-       "expect": "The log says \"V's clothes changed: reading what V wears again\", and **Clothing** loses that piece. Put it back on: it comes back within about 5 s"
+       "n": "WS3",
+       "do": "In **Clothing** pick the hat, press **Reshape**, then click the left picture, then **Back**",
+       "expect": "Two pictures of the hat, light and in its own colors (they may show before you press Reshape). The click shows one larger in the same window, with **Back**, which brings the main view again"
       },
       {
-       "n": "4",
-       "do": "Press the refresh icon in the title bar",
-       "expect": "The log says \"V (... body) wears N item(s)\" at once"
+       "n": "WS4",
+       "do": "In **Clothing** pick the pants (**Legs ...**), press **Reshape**",
+       "expect": "The pants drawn from four sides. The line says they can be changed in pictures but not made yet; **Make it** cannot be pressed"
       },
       {
-       "n": "5",
-       "do": "Pick the hat in **Clothing**, press **Reshape**, then click the left picture",
-       "expect": "The pictures are light, the hat in its own colors. The window shows the picture larger, \"As it is. Front and left side above...\", with **Back**; the title bar has no icons. Press **Back**: the main view again, as it was"
+       "n": "WS5",
+       "do": "Press the key in the title bar, then **Continue**",
+       "expect": "**your keys**, both **Ready**, then the main view, in the same place"
       },
       {
-       "n": "6",
-       "do": "Type `make the brim twice as wide` in **Change its shape**, press **Change**, and watch the window while it works. Then click the right picture",
-       "expect": "While it works: a bar under the status line slides back and forth, and its label counts up each second, \"Working: 12 s so far; this step usually takes about half a minute\". It goes when the change is done, and the typed words stay in their box. Then the window shows the changed picture larger, \"Changed: \"make the brim twice as wide\"\". Click it: the main view again"
+       "n": "WS6",
+       "do": "Close the window with its **✕**. Take the hat off V in the inventory, press **F11**, wait about 5 s",
+       "expect": "Only this one window comes back, and the hat goes from **Clothing** by itself"
       },
       {
-       "n": "7",
-       "do": "Press the key icon in the title bar, then **Continue**",
-       "expect": "**your keys**, then the main view again, in the same place"
+       "n": "WS7",
+       "do": "Close it with its **✕** again and load a save. Then open **Wardrobe Designer** from REDnode's launcher",
+       "expect": "It stays closed after the load; from the launcher it opens on the main view"
       },
       {
-       "n": "8",
-       "do": "With the brim change from step 6 on the right picture, press **Make it** twice. When it says \"Made and put on V\", look at V in the inventory's preview, then press **Back** (the one in the Reshape row)",
-       "expect": "While Make it works, the bar fills with Tripo's percentage (the number at its right), twice: making the model, then bringing it to the game's size; the label keeps counting, past 4 minutes in all. After **Make it**: V wears the wide brim, and the status says \"Back takes this change off V again\". After **Back**: \"Taking \"make the brim twice as wide\" off V...\", then \"taken off V in N s\"; V and the preview wear the hat as it was before Make it, the right picture is the hat as it is, and the hat's **Clothing** entry has no * (unless it was restyled before)"
+       "n": "WS8",
+       "do": "With the hat on V: pick it in **Clothing**, press **Reshape**, type `make the crown much taller` in **Change its shape**, press **Change** (a few tens of US cents). Click the right picture when it is done, then **Back**",
+       "expect": "A bar under the top line slides, and its label counts the seconds. Then the right picture shows the taller crown, also when larger"
       },
       {
-       "n": "9",
-       "do": "Press the app's own key (F11) twice: once to hide the app, once to show it",
-       "expect": "Only the main window comes back, no other window"
+       "n": "WS9",
+       "do": "Press **Make it** twice (about 60 Tripo credits, 4 to 5 minutes). Look at V, then press the **Back** beside **Make it**",
+       "expect": "The bar fills with a percentage, twice. V wears the hat with the tall crown. After **Back** V wears the hat as it was before Make it"
       },
       {
-       "n": "10",
-       "do": "Close the window with the **✕** at the right of its title bar. In the inventory, take the hat off V (or put another jacket on). Press **F11** to show the window again, then wait about 5 s without pressing anything",
-       "expect": "The window shows again, and within about 5 s the log says \"V's clothes changed: reading what V wears again\" and **Clothing** follows: the hat gone (or the new jacket listed)"
-      },
-      {
-       "n": "11",
-       "do": "Press **Refresh the list**, the button under **Clothing**",
-       "expect": "The log says \"V (... body) wears N item(s)\" at once"
-      },
-      {
-       "n": "12",
-       "do": "Tell Claude; Claude reads the log",
-       "expect": "Nothing to look for"
+       "n": "WS10",
+       "do": "Only if you want the game's own hat back, since it drops the reshape and the red leather you gave it: press **Restore**",
+       "expect": "V wears the game's hat, and its entry in **Clothing** has no *"
       }
      ],
-     "report": "Pass or fail for each step, then Claude reads the log.",
-     "source": "EDGEmat docs/testing.md, \"Wardrobe Designer: window fixes\""
-    },
-    {
-     "name": "Wardrobe Designer: Reshape and keys (in game)",
-     "status": "partly run",
-     "ranBy": "owner",
-     "where": "in the game",
-     "ref": "EM2",
-     "cost": "nothing for the steps that are left",
-     "what": "A garment reshaped by words, put on V, and taken off again.",
-     "needs": [
-      "The same game session as the window fixes test"
-     ],
-     "before": "Run it after the window fixes test. Steps 9, 10 and 12 are left; step 7 of the window fixes test covers step 11.",
-     "steps": [
-      {
-       "n": "1",
-       "do": "With the game closed, make sure `EDGEmat_ReshapeCheck.archive` and `EDGEmat_GlowCheck.archive` are not in `<game>\\archive\\pc\\mod` (their hats would win over the app's). Start the game, load a save, **F10** › **REDNODE** tab › **Mod Manager** › Wardrobe Designer: allow its new permission (your Tripo key), then **Restart**",
-       "expect": "While the app is not allowed a key yet, its window opens on **Wardrobe Designer: your keys** (in the window's usual place at the left): OpenAI and Tripo, each **Ready** or **Needed**, with **Set...** on a needed one and **Continue without them** at the bottom",
-       "done": true
-      },
-      {
-       "n": "2",
-       "do": "Only if the window opened on **your keys**: on each **Needed** line press **Set...**: REDnode's Key request window asks; **Allow** (the keys are saved already). If both keys were allowed before (as after this step once), there are no Needed lines: the window opens on the main view, so check the main view and go on to step 3",
-       "expect": "The line turns **Ready**. When both are, the window changes to the main view by itself, in the same place: **Patterns: GPT Image**, the refresh and key icons in the title bar, and a **Reshape** part with **Change its shape** and **Reshape**, **Change**, **Back**, **Make it**",
-       "done": true
-      },
-      {
-       "n": "3",
-       "do": "Wait for \"V (... body) wears N item(s)\" in the app's log (the scrolling list at the bottom of the window, under the Reshape buttons), followed by one line per item. The line's end depends on Equipment-EX's outfit: **outfit off** (or Equipment-EX not installed), nothing more, and the items are the base slots'; **outfit on**, \"in Equipment-EX's outfit (the base slots it hides left out)\", and the items are the outfit's only (take one off in Equipment-EX's wardrobe, and within a few seconds its entry goes). Either way: the **Clothing** dropdown, under the status line, has one entry for each piece V visibly wears, named by its slot (**Head: ...**, **Outer torso: ...**). Put on the **Cowboy hat with hardened-leather band** (REDnode's Console: `addItem(\"Items.Hat_02_basic_01\")` if it is gone; through Equipment-EX with the outfit on, else in the inventory), open the inventory (**I**), **F10** until the window takes input, open **Clothing** and pick the hat. If it has a *, press **Restore** first",
-       "expect": "The dropdown's entries match the log's item lines. The hat's entry appears within a few seconds of putting it on; the log lists the hat's materials",
-       "done": true
-      },
-      {
-       "n": "4",
-       "do": "Press **Reshape**",
-       "expect": "In a few seconds: \"Cowboy hat with hardened-leather band, as it is ... Make it puts it on V (about 60 Tripo credits)\". Both pictures show the hat from four sides (front and left above, back and right below), on a dark background like the window's",
-       "done": true
-      },
-      {
-       "n": "5",
-       "do": "Type `make the brim twice as wide` in **Change its shape**, press **Change**",
-       "expect": "About half a minute; the line says \"changed: \"make the brim twice as wide\"\" and the right picture shows the wider brim, one brim only. Click it: the window shows it larger, with **Back**; press **Back**",
-       "done": true
-      },
-      {
-       "n": "6",
-       "do": "Press **Make it**",
-       "expect": "It turns red: \"Sure? About 60 Tripo credits\", and the status line says to press again. Wait 10 s without pressing: it goes back to **Make it**",
-       "done": true
-      },
-      {
-       "n": "7",
-       "do": "Press **Make it** twice",
-       "expect": "The status counts Tripo's progress (\"making the model: 40%...\", then \"bringing it to the game's size\"), then \"Fitting it on V\", \"Packing and swapping it in\", \"Made and put on V in ...\". About 4 to 5 minutes. V and the inventory's preview wear the wide-brimmed hat; **Head** has a *",
-       "done": true
-      },
-      {
-       "n": "8",
-       "do": "Close the inventory, photo mode: front, side, back. Screenshots",
-       "expect": "The hat as in the Reshape check: one wide brim, on the head, the badge in front",
-       "done": true
-      },
-      {
-       "n": "9",
-       "do": "Inventory, **Head**, **Restore**",
-       "expect": "The game's hat again"
-      },
-      {
-       "n": "10",
-       "do": "In **Clothing**, pick the pants (**Legs ...: ...**), then press **Reshape**",
-       "expect": "The pants drawn; the line says it can be changed in pictures but not made yet (\"it moves with 31 bones...\"); **Make it** stays off"
-      },
-      {
-       "n": "11",
-       "do": "Press the key icon in the title bar",
-       "expect": "The window changes to **your keys**, both **Ready**, and **Continue** goes back to the main view, in the same place"
-      },
-      {
-       "n": "12",
-       "do": "Close the window with its close button, then load a save (the app reads V again after a load)",
-       "expect": "It stays closed. Open it again from REDnode's launcher (**Wardrobe Designer**): it shows the main view. Then tell Claude, who reads the log"
-      }
-     ],
-     "report": "Pass or fail for steps 9, 10 and 12.",
-     "result": "Steps 1 to 8 were run on 2026-11-16. The faults they found were fixed on 2026-11-27.",
-     "source": "EDGEmat docs/testing.md, \"Wardrobe Designer Reshape and keys\""
+     "report": "Pass or fail for each step, on the Current Tests page or in chat; then Claude reads the log.",
+     "result": "By EDGEweb's script on 2026-12-30: the see-through part and following V's clothes passed; the log was cut off, fixed the same evening. Reshape itself passed on 2026-11-16.",
+     "source": "EDGEmat docs/testing.md, \"Wardrobe Designer: the owner's sitting\""
     },
     {
      "name": "Wardrobe Designer: install from the release zip",
@@ -483,9 +388,9 @@ window.EDGE_PHASES["EDGEmat"] = {
      "where": "in the game",
      "what": "The release zip works as a player gets it.",
      "needs": [
-      "The release zip of Wardrobe Designer 0.1.0, made after the two tests above pass"
+      "The release zip of Wardrobe Designer 0.1.0, made after the sitting above passes"
      ],
-     "before": "Not ready to run until the two tests above pass.",
+     "before": "Not ready to run until the sitting above passes.",
      "steps": [
       {
        "n": "1",
