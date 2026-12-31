@@ -4,7 +4,7 @@ nav_title: Switch from Vortex
 section: EDGEdeck
 order: 8
 description: "Move your Cyberpunk 2077 mods from Vortex to EDGEdeck without losing anything: import, purge in Vortex, deploy in EDGEdeck, and how to go back."
-reviewed: 2026-12-10
+reviewed: 2026-12-30
 ---
 
 # Switch from Vortex to <span class="y">EDGEdeck</span>
@@ -45,7 +45,7 @@ It works the same the other way round: before you deploy in Vortex again, press 
 
 | What you should see | |
 |---|---|
-| After the import | Your Vortex mods in the list, all switched on (since 0.35.0; before, only the ones Vortex had deployed) and saying `not deployed yet`. When two versions of one mod come in, the newest is on |
+| After the import | Your Vortex mods in the list, all switched on (since 0.35.0; before, only the ones Vortex had deployed) and saying `not deployed yet`. When two versions of one mod come in, the newest is on. The Set up group drops **Import from Vortex**, and **Get the frameworks** once they came in, at once (since 0.37.1; before, they stayed until a Refresh) |
 | Before the purge | The status bar ends in `Vortex manages the game`, and Deploy refuses |
 | After the purge and the deploy | Each ticked mod says `deployed` |
 
@@ -55,6 +55,7 @@ It works the same the other way round: before you deploy in Vortex again, press 
 - **Searching the import list** matches the mod's name, the download's own file name, the version and the Nexus id.
 - **Mods already imported** aren't listed again, so you can import a few at a time.
 - **Vortex's folder.** If Vortex keeps its mods somewhere unusual and EDGEdeck can't find them, it asks for the folder. Vortex shows it under **Settings**, **Mods**, **Mod Staging Folder**.
+- **A large Vortex folder** no longer holds up VS Code while EDGEdeck starts: since 0.37.1 EDGEdeck counts Vortex's mods in the background. Before, a PC with about 1,500 Vortex mods waited 13 seconds.
 - **Collections** from Vortex are skipped. Their mods come across as ordinary mods.
 - **Updates.** Imported mods keep their link to Nexus, so [update checks](nexus.html#updates) work for them once you sign in. Each file from a Nexus page becomes a mod of its own, as for files downloaded from Nexus.
 - **Download links.** Vortex takes back the Nexus **Mod manager download** links every time it starts. If you keep both installed, EDGEdeck's **Handle Nexus download links** step comes back so you can reclaim them. See [Download links](nexus.html#download-links).

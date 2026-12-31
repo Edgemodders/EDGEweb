@@ -4,7 +4,7 @@ nav_title: Adding and removing mods
 section: EDGEdeck
 order: 4
 description: "Add mods to EDGEdeck from zip, 7z and rar files, single mod files, folders, Nexus Mods and Vortex; pick a FOMOD installer's options; keep several versions; remove a mod; and how EDGEdeck decides where each file goes."
-reviewed: 2026-12-10
+reviewed: 2026-12-30
 ---
 
 # Adding and removing <span class="y">mods</span>
@@ -79,7 +79,7 @@ Some mods come with an installer, called a FOMOD: a few pages of options, such a
 
 | | |
 |---|---|
-| **What you get** | One mod with only the files your choices need, and a `fomod` tag after its kinds. Type `fomod` in the EDGEdeck page's search box to list these mods |
+| **What you get** | One mod with only the files your choices need, and a `fomod` tag after its kinds. Type `fomod` in the EDGEdeck page's Filter box to list these mods |
 | **To change your options** | Add the same file again, or press **Mod manager download** again on Nexus. The installer opens with your current choices ticked. Installing goes over the same mod, so you don't get a second one |
 | **Updates** | EDGEdeck remembers your choices. An update whose installer still fits them installs without asking, in [Update all](nexus.html#update-all) too |
 | **`options to review`** | An update changed its installer, so your choices no longer fit. The old version stays in use. Click the status, or run **Review FOMOD options** from the command palette, to pick again. The new version takes over when you press **Install** |

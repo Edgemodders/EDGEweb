@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEdeck
 order: 14
 description: "Every EDGEdeck setting with its default and when to change it, every EDGEdeck command, and the buttons that exist only on the EDGEdeck page."
-reviewed: 2026-12-13
+reviewed: 2026-12-30
 ---
 
 # Settings and <span class="y">commands</span>
@@ -13,7 +13,7 @@ A reference page. Most people never change a setting: EDGEdeck finds what it nee
 
 | On this page | |
 |---|---|
-| [Settings](#settings) | All nine |
+| [Settings](#settings) | All ten |
 | [Commands](#commands) | [Everyday](#everyday), [a single mod](#a-single-mod), [Nexus Mods](#nexus-mods), [setup and maintenance](#setup-and-maintenance) |
 | [Buttons on the EDGEdeck page only](#buttons-on-the-edgedeck-page-only) | Not in the command palette |
 
@@ -27,14 +27,14 @@ Open the editor's settings (`Ctrl+,`) and type `edgedeck` in the search box.
 |---|---|---|---|
 | `edgedeck.gamePath` | empty | The Cyberpunk 2077 folder (the one with `bin`, `archive` and `r6`). Empty means find it through Steam, GOG or Epic on every start | The game is somewhere those launchers can't see. **Pick the game folder...** sets it for you |
 | `edgedeck.launch` | `auto` | How **Run game** starts the game: `auto` (through Steam for a Steam install, else the game's program file), `steam` (always through Steam) or `exe` (always `bin\x64\Cyberpunk2077.exe`). Every way adds `-modded`, which REDmod mods need | Run game starts the game the wrong way for your setup |
-| `edgedeck.libraryPath` | empty | Where your mods are kept: every mod in the list, on or off. Empty means `%USERPROFILE%\EDGEdeck` | Don't change it by hand: that only points EDGEdeck at another folder. Use **Move library...**, which moves the mods and sets this for you |
+| `edgedeck.libraryPath` | empty | Where your mods are kept: every mod in the list, on or off. Empty means `%USERPROFILE%\EDGEdeck`. Since 0.37.1 the [command line and assistant server](assistants.html#the-command-line) read it too when started without `--library`, and `edgedeck.gamePath` without `--game` | Don't change it by hand: that only points EDGEdeck at another folder. Use **Move library...**, which moves the mods and sets this for you |
 | `edgedeck.bridgePath` | empty | Path to `REDbridge.exe` or its folder. Empty means the copy **Get REDbridge** fetched, else a REDbridge checkout next to EDGEdeck's, else REDbridge on your PATH | You build REDbridge yourself |
 | `edgedeck.dotnetRoot` | empty | Where REDbridge, and only REDbridge, looks for .NET. Empty means the .NET 10 that Get REDbridge installed for your Windows user, else whatever the PC has | Rarely. See the warning below |
 | `edgedeck.nexusCheckUpdatesOnStart` | on | Asks Nexus once a day whether your mods have newer files. Needs a Nexus sign-in | You don't want daily update checks |
 | `edgedeck.checkRequirements` | on | Asks Nexus what a mod needs after it comes in from Nexus, and about the mods that are on once a day. No sign-in needed. See [Requirements](nexus.html#requirements) | You don't want to be asked. **Check requirements** still works |
 | `edgedeck.nexusClientId` | empty | An id from Nexus for signing in through the browser. EDGEdeck has none, so this sign-in isn't available | Only when told to in EDGEdeck's release notes |
 | `edgedeck.nexusApplication` | empty | The application name for Nexus's older browser sign-in, used when there's no client id | Only when told to in EDGEdeck's release notes |
-| `edgedeck.vortexStagingPath` | empty | Where Vortex keeps its Cyberpunk mods, for **Import from Vortex**. Empty means EDGEdeck looks in the usual places and asks when it finds none | Vortex keeps its mods somewhere unusual. Import sets it for you when it asks |
+| `edgedeck.vortexStagingPath` | empty | Where Vortex keeps its Cyberpunk mods, for **Import from Vortex**. Empty means EDGEdeck looks in the usual places and asks when it finds none. Since 0.37.1 a folder set here is used even while it is empty | Vortex keeps its mods somewhere unusual. Import sets it for you when it asks |
 
 > **Never set `DOTNET_ROOT` for your whole Windows account.** Every .NET program then looks only there, and it breaks other tools, Vortex among them. If REDbridge needs a different .NET, use `edgedeck.dotnetRoot`, which applies to REDbridge alone.
 
@@ -52,13 +52,18 @@ Commands that act on one mod aren't in the command palette. They are on the mod'
 | Add mod | Adds a mod from a zip, 7z or rar, a single mod file such as an `.archive`, or a folder |
 | Deploy | Makes the game folder match your list. Waits until the game is closed |
 | Run game | Deploys any waiting changes, then starts the game with `-modded`. Leaves a running game alone |
-| Update all | Gets the newest file for every mod with an update waiting, after one question. Reads **Update shown** on the EDGEdeck page while a search or filter narrows the list |
+| Update all | Gets the newest file for every mod that is on with an update waiting, after one question. Since 0.37.1 mods that are off are left out. Reads **Update shown** on the EDGEdeck page while the Filter narrows the list, and then updates exactly the rows showing |
 | Undo deploy | Removes everything EDGEdeck deployed. Waits until the game is closed |
+| Take Out Files Not from EDGEdeck | Since 0.37.1. Moves files in the game that EDGEdeck didn't put there into the library's `taken-out` folder, after you tick which. Nothing is deleted. See [Files not from EDGEdeck](deploying.html#files-not-from-edgedeck) |
 | Show pending changes | Lists what the next deploy will do, and why |
 | Show conflicts | Opens the Conflicts page |
-| Refresh | Reads the library and the game folder again |
+| Refresh | Reads the library and the game folder again. In the Mods view's `...` menu since 0.37.1 |
 | Hide mods that are off, Show all mods | The eye in the Mods view's title bar. Shows only the mods that are on, or all of them again |
-| Open the Wiki | Opens EDGEdeck's front page of this wiki in an editor tab. The book button in the Mods view's title bar, and on EDGEdeck's own tabs, opens the page about that view or tab instead; those two have no entry in the command palette |
+| Filter... | Since 0.37.1. The funnel in the Mods view's title bar: narrows the list as you type, by words in a mod's name or a file's path. See [The Filter](mods-view.html#the-filter) |
+| Clear the Filter | Beside the funnel while a filter is on, and in the command palette then. Shows the whole list again |
+| EDGEdeck Wiki | The book in the Mods view's title bar. Opens EDGEdeck's front page of this wiki in an editor tab. Called **EDGEdeck: Open the Wiki** before 0.37.1 |
+| Open the Mods View in the Wiki | In the Mods view's `...` menu. Opens the Mods view's page of this wiki. Not in the command palette |
+| Open This Page in the Wiki | The book in the editor's title bar on EDGEdeck's own tabs. Opens the page about that tab. Not in the command palette |
 
 ### A single mod
 
@@ -107,14 +112,14 @@ Commands that act on one mod aren't in the command palette. They are on the mod'
 | Review FOMOD options | Opens the installer for an update waiting with `options to review` |
 | Add from REDcode project | Adds a project's packed output as a mod |
 | Add to REDcode project (for an `.archive` file) | Puts the contents of any `.archive` file into the open REDcode project, without adding it to the library. On an archive's right-click menu in the editor's Explorer, or run it and pick the file. In the command palette only while a project is open |
-| Switch loadout... | Makes another loadout active. Deploy afterwards |
+| Switch loadout... | Makes another loadout active. Deploy afterwards. In the Mods view's `...` menu (a title bar button before 0.37.1) |
 | Save as new loadout... | Saves the mods as they are now as a new loadout. The active one stays active |
 | Export the active loadout... | Writes the active loadout to a file, to share or keep |
 | Import a loadout... | Adds a loadout file as a new loadout |
 | Reveal Library in File Explorer | Opens the library in File Explorer |
 | Move library... | Moves the library to a folder you pick and sets `edgedeck.libraryPath`. Won't start while the game runs |
 | Show log | Opens EDGEdeck's log |
-| Connect an assistant (MCP)... | Copies the command or settings entry that connects Claude Code or another assistant. See [Assistants](assistants.html#connect-an-assistant) |
+| Connect an Assistant (MCP)... | Also at the end of the Mods view's `...` menu. Since 0.37.1 a **Connect** row for Claude Code and for Codex when they're on your PC, each saying whether EDGEdeck is connected already, then the command to copy, a JSON entry for any other assistant, and the server file. See [The Connect list](assistants.html#the-connect-list) |
 | Suggest the HUD theme | Offers REDnode HUD, the colour theme EDGEdeck's pages are drawn for. EDGEdeck offers it once by itself |
 
 ## Buttons on the EDGEdeck page only
@@ -123,6 +128,7 @@ These have no command. Find them on the [EDGEdeck page](mods-view.html#the-edged
 
 | Button | Where | Does |
 |---|---|---|
+| **Clear the Filter** beside the Filter box | The EDGEdeck page | Clears the page's words and chip together. The command of the same name clears the Mods view's Filter, not the page's |
 | **+ Section**, and the buttons on a section's header | The EDGEdeck page | Make, rename, move, fold, delete and empty [sections](mods-view.html#sections) |
 | **Section** | A mod's Actions | Puts the mod in a section |
 | **Check for an update**, **Update** | A mod's Actions | Asks Nexus about that mod alone, and gets the update |

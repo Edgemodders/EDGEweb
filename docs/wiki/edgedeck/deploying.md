@@ -2,8 +2,8 @@
 title: Deploying and undo
 section: EDGEdeck
 order: 5
-description: "What EDGEdeck's Deploy does, why the game must be closed, Run game, deploying one mod, hardlinks and copies, files changed outside EDGEdeck, mods you installed by hand, deploy reports and Undo deploy."
-reviewed: 2026-11-23
+description: "What EDGEdeck's Deploy does, why the game must be closed, one deploy at a time, Run game, deploying one mod, hardlinks and copies, files changed outside EDGEdeck, files not from EDGEdeck, deploy reports and Undo deploy."
+reviewed: 2026-12-30
 ---
 
 # Deploying and <span class="y">undo</span>
@@ -12,12 +12,12 @@ reviewed: 2026-11-23
 
 | On this page | |
 |---|---|
-| [Turn on, then deploy](#turn-on-then-deploy) | The routine, and why the game must be closed |
+| [Turn on, then deploy](#turn-on-then-deploy) | The routine, why the game must be closed, one deploy at a time |
 | [Check before you deploy](#check-before-you-deploy) | See every file a deploy will touch |
 | [Start the game](#start-the-game) | Run game |
 | [Deploying one mod](#deploying-one-mod) | Without the rest of your waiting changes |
 | [Undo deploy](#undo-deploy) | Take everything out again |
-| [Changes made outside EDGEdeck](#changes-made-outside-edgedeck) | Steam verify, game updates, [mods you installed by hand](#mods-you-installed-by-hand) |
+| [Changes made outside EDGEdeck](#changes-made-outside-edgedeck) | Steam verify, game updates, [files not from EDGEdeck](#files-not-from-edgedeck), [mods you installed by hand](#mods-you-installed-by-hand) |
 | [What deploy does](#what-deploy-does) | Hardlinks, load order, REDmod, the manifest |
 
 ## Turn on, then deploy
@@ -26,7 +26,9 @@ reviewed: 2026-11-23
 2. **Close the game.**
 3. Press **Deploy**: in the Mods view's title bar, on the EDGEdeck page's toolbar, or by clicking the status bar.
 
-**What you should see:** a short message such as "Deployed: 3 files for 1 mod. 12 mods in the game now." It also says how many conflicts there are, if any. Each mod's status changes to `deployed`, and the status bar ends in `deployed`.
+**What you should see:** a progress notification as soon as you click, saying what Deploy is doing: looking for changed files, stopping REDbridge, the number of files, preparing REDmod mods. The file count moves while it works. Then a short message such as "Deployed: 3 files for 1 mod. 12 mods in the game now." It also says how many conflicts there are, if any, and names any [files in the game not from EDGEdeck](#files-not-from-edgedeck), with **Take out...**. Each mod's status changes to `deployed`, and the status bar ends in `deployed`.
+
+Before 0.37.1, nothing showed for some seconds on a large library. Since 0.37.1 a deploy of thousands of files is also several times faster: 3,000 files took 7 s before and under 2 s now, in the developer's measurements.
 
 **View** on that message opens a report of every file the deploy added, replaced or removed, mod by mod.
 
@@ -36,7 +38,15 @@ reviewed: 2026-11-23
 
 Cyberpunk 2077 keeps mod files open while it runs, and Windows won't let anything replace or delete an open file. So if the game is running when you press **Deploy** or **Undo deploy**, EDGEdeck says "Cyberpunk 2077 is running" and waits. Quit the game, then press **The game is closed now**.
 
-Rarely, another program holds a file in the game folder open. Then the deploy stops at that file, and the message names it. Close what has it open and deploy again: what the deploy already finished is kept, and the rest is still waiting.
+Rarely, another program holds a file in the game folder open. Then the deploy stops at that file, and the message names it. Close what has it open and deploy again: what the deploy already finished is kept, and the rest is still waiting. Since 0.37.1 the files it put in before it stopped are on its record, so Undo deploy and the next deploy take them out like any other. Before, they were treated as files placed by hand.
+
+### One deploy at a time
+
+Since 0.37.1, only one deploy or Undo deploy runs in a game folder at a time. That holds whoever starts it: the Mods view, the EDGEdeck page, the command line, an [assistant](assistants.html), or EDGEdeck with another library. A second one stops before it asks anything, and says who is deploying and since when, for example:
+
+`Another deploy is under way in this game folder (EDGEdeck in VS Code, since 14:02:11). Try again when it has finished.`
+
+Wait for the first one to finish, then try again. If the program that was deploying has closed or crashed, or the first deploy started more than an hour ago, the next deploy takes over by itself. Before 0.37.1, two deploys at once could lose one's record of the files it put in, so EDGEdeck later called its own files "not from EDGEdeck". This passed the developer's runs.
 
 ### Deploy reports
 
@@ -66,6 +76,7 @@ On the EDGEdeck page, click a mod's status to see the same list for that mod onl
 - It adds `-modded`, a launch option that tells the game to load mods in CD PROJEKT RED's REDmod format. Most mods aren't REDmod mods and load without it. If you start the game another way and use REDmod mods, add `-modded` to the game's launch options yourself.
 - A game from Steam starts through Steam. Any other starts from `bin\x64\Cyberpunk2077.exe`. The setting `edgedeck.launch` can force one way: see [Settings](settings.html#settings).
 - If the game is already running, it's left alone.
+- Since 0.37.1, while the game folder holds [files not from EDGEdeck](#files-not-from-edgedeck), it asks before starting.
 
 ## Deploying one mod
 
@@ -122,11 +133,28 @@ Two cases need no question. If a deployed file has gone missing, deploy puts it 
 
 ### Files in the way
 
-If a file that EDGEdeck needs to place is already in the game folder and isn't EDGEdeck's, deploy moves it into the library's `backup` folder first. **Undo deploy** puts it back.
+If a file that EDGEdeck needs to place is already in the game folder and isn't EDGEdeck's, deploy moves it into the library's `backup` folder first. **Undo deploy** puts it back. Since 0.37.1 this works also when the library is on another drive (before, that deploy stopped with an error), and a second file in the way at the same path no longer overwrites the first one's backup.
+
+**A hand copy stays out when its mod goes off.** Say you had copied a mod into the game by hand, then added it to EDGEdeck and deployed: your copy went into `backup`. Since 0.37.1, when you later turn that mod off and deploy, your old copy stays in `backup` instead of coming back into the game, so off means off. The deploy message says so. This holds only in the folders mods use, such as `archive\pc\mod`, `r6\scripts` or `red4ext`: a file of the game's own still goes back. **Undo deploy** still puts everything back. This passed the developer's test.
+
+### Files not from EDGEdeck
+
+Since 0.37.1, EDGEdeck tells you about files in the game's mod folders that it didn't put there: copied in by hand, or by another tool. The game loads them whatever EDGEdeck's list says, so a mod you turned off can still be in the game.
+
+| What EDGEdeck finds | Where it says so |
+|---|---|
+| Files of a mod in your library: a mod that is off but still in the game, or older files left in a mod's folder | The mod's status says `3 files in game not from EDGEdeck`, in yellow, in the Mods view, on the EDGEdeck page and in its detail panel, with a button to take them out. On the page, the **Not from EDGEdeck** chip lists those mods |
+| Folders, archives and REDnode apps that no mod in your library has | A line on the [EDGEdeck page](mods-view.html#the-edgedeck-page-part-by-part), above the loadouts. Open it to list them |
+
+The deploy message names them too, with **Take out...**. And **Run game** asks before starting while any are there: **Take out...**, or **Start anyway**, which remembers that set and asks again only when it changes.
+
+**Taking out** moves the files out of the game into the library's `taken-out` folder, in a folder named after the time. Nothing is deleted. With several mods or folders, **Take out...** shows a list where you tick which ones go; mods that are off start ticked. The same is in the command palette as **EDGEdeck: Take Out Files Not from EDGEdeck**. To put something back, move it from `taken-out` into the game folder yourself.
+
+Log files and data that mods write while the game runs aren't counted. This passed the developer's test on a test game folder; taking files out of a real game hasn't been tried yet.
 
 ### Mods you installed by hand
 
-Mods you dropped into the game folder yourself, before EDGEdeck or beside it, stay where they are. EDGEdeck doesn't list them, doesn't change them and doesn't remove them: its list shows only the mods in its library.
+Mods you dropped into the game folder yourself, before EDGEdeck or beside it, aren't in EDGEdeck's list: it shows only the mods in its library. Since 0.37.1 EDGEdeck points them out (see [Files not from EDGEdeck](#files-not-from-edgedeck)). It doesn't move them on its own: only **Take out**, or a deploy of a library mod with the same files (below), does.
 
 To have EDGEdeck manage such a mod, add its original download with **Add mod** and deploy. Where the mod's files are already in the game, deploy moves your hand-placed copies into the `backup` folder and puts its own in their place, as described under [Files in the way](#files-in-the-way).
 

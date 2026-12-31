@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEdeck
 order: 0
 description: "EDGEdeck, the EDGE platform's mod manager for Cyberpunk 2077: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-12-13
+reviewed: 2026-12-30
 ---
 
 # EDGE<span class="y">deck</span>
@@ -51,16 +51,18 @@ EDGEdeck is the part of EDGE that puts mods into the game. It works on its own, 
 |---|---|
 | [REDbridge](../redbridge/) | Reads inside mod archives, so EDGEdeck can show conflicts between them. EDGEdeck downloads and updates it for you |
 | [REDcode](../redcode/) | A REDcode project can become an EDGEdeck mod, and EDGEdeck mods can feed files back into a project |
-| [EDGEchat](../edgechat/) and other assistants | EDGEchat connects Claude Code to EDGEdeck, so an AI assistant can manage your mods |
+| [EDGEchat](../edgechat/) and other assistants | EDGEchat connects Claude Code to EDGEdeck, so an AI assistant can manage your mods. Without it, EDGEdeck's own **Connect an Assistant (MCP)...** connects Claude Code or Codex: see [Assistants](assistants.html#connect-an-assistant) |
 
 ## Status
 
-**Released.** The latest is EDGEdeck 0.37.0 (2026-12-13), for Windows only, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgedeck), [Open VSX](https://open-vsx.org/extension/edgemodders/edgedeck) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35420). It updates itself. It is young: its developer uses it daily on two PCs, so expect rough edges and [report them](https://github.com/Edgemodders/EDGEdeck/issues).
+**Released.** The latest is EDGEdeck 0.37.1 (2026-12-30), for Windows only, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgedeck), [Open VSX](https://open-vsx.org/extension/edgemodders/edgedeck) and [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35420). It updates itself. It is young: its developer uses it daily on two PCs, so expect rough edges and [report them](https://github.com/Edgemodders/EDGEdeck/issues).
 
 | | |
 |---|---|
 | **In daily use** | The library, deploy, undo, conflicts, loadouts |
 | **Passed the developer's tests, little use beyond them** | Nexus downloads and updates, Get the frameworks, REDmod deploys |
+| **New in 0.37.1** | A [Filter](mods-view.html#the-filter) in the Mods view's title bar, and the EDGEdeck page's box is a Filter too: both stay on until you clear them. [Files in the game not from EDGEdeck](deploying.html#files-not-from-edgedeck) are shown, with **Take out...** to move them into the library (tried on a test game folder only). **Get the frameworks** offers the [official release in place of your own build](frameworks.html#your-own-framework-builds). **Connect an Assistant (MCP)...** has a [row for each assistant](assistants.html#connect-an-assistant) on your PC (tried with Claude Code; Codex not yet). The update notice and **Update all** count only mods that are on. Turning a mod off keeps a [hand copy it had replaced](deploying.html#files-in-the-way) in the library. Deploy shows its progress as soon as you click. Each of these passed the developer's test |
+| **Fixed in 0.37.1** | [One deploy or Undo deploy at a time](deploying.html#one-deploy-at-a-time) per game folder, so two at once no longer lose one's record, and the Set up steps update at once after **Import from Vortex** (both passed the developer's runs). A deploy of thousands of files is several times faster (3,000 files: 7 s before, under 2 s now, in the developer's measurements). Also fixed, without a recorded test of their own: a deploy stopped partway records what it put in; a file in the way is moved aside also when the library is on another drive; VS Code no longer stalls at start with a large Vortex mods folder; `edgedeck add` reads the version from the file name |
 | **New in 0.37.0** | A book button in the [Mods view's title bar](mods-view.html#the-title-bar) and on EDGEdeck's own tabs opens that part of this wiki in an editor tab, and **EDGEdeck: Open the Wiki** opens this page (passed the developer's test) |
 | **Fixed in 0.37.0** | On the EDGEdeck page, a mod's own Deploy button no longer draws as a solid yellow square. An open REDcode project whose `packed` folder is empty is told to pack in REDcode first (both passed the developer's test) |
 | **New in 0.36.0** | A mod's [Needs list](nexus.html#requirements) shows the version in your library that meets each requirement, a requirement's name opens that mod's page, and a From column links to Nexus (passed the developer's test). For mod makers, the [EDGEdeck page](mods-view.html#the-edgedeck-page-part-by-part) marks the open REDcode project's row, or offers to add the project (passed the developer's test) |

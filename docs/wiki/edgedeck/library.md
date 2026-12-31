@@ -4,7 +4,7 @@ nav_title: Library and disk space
 section: EDGEdeck
 order: 10
 description: "Where EDGEdeck keeps your mods, how to move the library to the game's drive, what uses disk space and what is safe to delete."
-reviewed: 2026-12-10
+reviewed: 2026-12-30
 ---
 
 # Library and <span class="y">disk space</span>
@@ -30,7 +30,8 @@ You never need to open these, but it's safe to look:
 | `library/<mod>/` | One folder per mod version, laid out exactly as it goes into the game, with a `mod.json` beside the files: name, version, kinds, where it came from, Nexus data |
 | `library.json` | The order of your mods (first wins), your sections, the active loadout and the game folder |
 | `downloads/` | The original downloads, kept so a mod can be added again. Safe to delete |
-| `backup/` | Files a deploy moved out of the way. **Undo deploy** puts them back |
+| `backup/` | Files a deploy moved out of the way. **Undo deploy** puts them back. Since 0.37.1 a hand copy of a mod stays here when you turn that mod off: see [Files in the way](deploying.html#files-in-the-way) |
+| `taken-out/` | Files not from EDGEdeck that you took out of the game, one folder per time. Since 0.37.1. See [Files not from EDGEdeck](deploying.html#files-not-from-edgedeck) |
 | `loadouts/` | Your [loadouts](loadouts.html) |
 | `deploys/` | A report of each of the last 30 deploys: every file added, replaced or removed |
 
@@ -68,6 +69,7 @@ EDGEdeck shows sizes everywhere: next to every mod, folder and file in the Mods 
 | **Deployed files** in the game | No extra space with hardlinks (library on the game's drive). A second copy otherwise | Use **Undo deploy**, never delete them by hand |
 | **Kept downloads** | Yes | Yes. The footer link opens the folder |
 | **Deploy backups** | Yes, usually little | Only if you'll never need **Undo deploy** to restore them |
+| **Taken-out files** in `taken-out/` | Yes | Yes: EDGEdeck never reads them again. Keep them while you might want one back in the game |
 | **Old versions** of mods | Yes | Switch to the version you want, then remove the others. See [Versions](adding-mods.html#versions) |
 
 **Largest first** on the EDGEdeck page (or a click on the **Size** heading) lists every mod by size, which is the quickest way to find what's using the most space.

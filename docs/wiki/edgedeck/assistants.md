@@ -4,7 +4,7 @@ nav_title: Assistants and command line
 section: EDGEdeck
 order: 13
 description: "Let Claude or another AI assistant manage your mods through EDGEdeck: what you can ask, what it can and can't do, how to connect it with EDGEchat or by hand, and the edgedeck command line."
-reviewed: 2026-12-10
+reviewed: 2026-12-30
 ---
 
 # Assistants and the <span class="y">command line</span>
@@ -45,7 +45,7 @@ Once an assistant is connected, ask in plain words:
 | Turn mods on or off, move them in the order, rename, remove | Make or change sections |
 | Say what the next deploy will change | Start the game |
 | Deploy everything or one mod, and undo a deploy | Move the library |
-| List files changed in the game folder | |
+| List files changed in the game folder, and files in the game not from EDGEdeck (since 0.37.1) | Take files not from EDGEdeck out of the game |
 | Save, switch and list loadouts | |
 | List and import Vortex's mods | |
 
@@ -59,20 +59,47 @@ Assistants reach EDGEdeck through **MCP**, the standard way AI assistants use to
 |---|---|
 | **Claude Code with EDGEchat**, the easy way, and what the EDGEkit app sets up | Nothing more. [EDGEchat](../edgechat/), the EDGE plugin for Claude Code, already connects EDGEdeck along with the other EDGE tools. See [Install EDGEchat](../edgechat/install.html) and [Connect Claude Code](../connect-claude-code.html) |
 | **Agents built into VS Code** (VS Code 1.101 or later) | Nothing. They see EDGEdeck's tools as soon as EDGEdeck is installed |
-| **Claude Code without EDGEchat** | Press `Ctrl+Shift+P`, run **EDGEdeck: Connect an assistant (MCP)...**, choose **Copy the Claude Code command**, and paste it into a terminal once |
+| **Claude Code without EDGEchat** | Run **Connect an Assistant (MCP)...** and pick **Connect Claude Code**. See [The Connect list](#the-connect-list) below |
+| **Codex** | The same command, **Connect Codex**. Not yet tried by the developer |
 | **Another assistant that speaks MCP** | The same command can copy a settings entry for it |
 | **No VS Code at all** | EDGEdeck's tools are also on npm: `claude mcp add edgedeck -- npx -y @edgemodders/edgedeck-mcp` adds them to Claude Code. They use the same library as the extension |
 
-> **Connect it one way only.** If you have EDGEchat, don't also add EDGEdeck by hand: Claude would then see every EDGEdeck tool twice. If that has happened, run `/edge:setup` in Claude Code. It finds the copy you added by hand and explains how to remove it.
+> **Connect it one way only.** If you have EDGEchat, don't also add EDGEdeck by hand: Claude would then see every EDGEdeck tool twice. If that has happened, the Connect list says **connected twice** (see below), and `/edge:setup` in Claude Code finds the copy you added by hand and explains how to remove it.
 
-**Check that it worked:** ask "Which of my mods are on?". The assistant should answer with the mods from your list.
+**Check that it worked:** start a new session and ask "Which of my mods are on?". The assistant should answer with the mods from your list.
 
-The routes outside VS Code need [Node.js](https://nodejs.org/) 20 or newer. If a copied command fails because `node` or `npx` isn't found, install it.
+### The Connect list
+
+**Connect an Assistant (MCP)...** is in the Mods view's **`...`** menu, and in the command palette (`Ctrl+Shift+P`) as **EDGEdeck: Connect an Assistant (MCP)...**. Since 0.37.1 it shows the same choices as every EDGE tool with assistant tools:
+
+| Row | What it does |
+|---|---|
+| **Connect Claude Code**, **Connect Codex** | One row for each of the two that EDGEdeck finds on your PC, saying how EDGEdeck reaches it now (table below). Picking it runs that assistant's own `mcp add` command for you, after removing an older EDGEdeck entry of yours. The next session has the tools |
+| **Copy the ... command** | The same command, to paste in a terminal yourself. Not for an assistant the EDGE plugin already connects |
+| **Copy a JSON entry** | For any other assistant that speaks MCP: an entry for its settings file |
+| **Reveal the server file** | Shows the server file in File Explorer |
+
+What a Connect row can say:
+
+| It says | Meaning |
+|---|---|
+| connected | EDGEdeck's tools are there in every project |
+| connected in this folder only | Your entry applies to the open folder alone. Connect adds it for every project |
+| connected by the EDGE plugin | [EDGEchat](../edgechat/) brings EDGEdeck's tools already. Connect adds nothing, since a second entry would run every tool twice |
+| connected twice | The EDGE plugin brings the tools and an entry of your own is there too. The row offers the line that removes your entry, to run yourself. EDGEdeck never removes anything itself |
+| its ... command is not on the PATH | EDGEdeck found the assistant's settings folder, but not its command on the PATH. It also looks where the assistant's installer puts the command, and runs it from there |
+
+Since 0.37.1 the server is copied to `%LOCALAPPDATA%\EDGEdeck\server`, and refreshed each time EDGEdeck starts. So updating EDGEdeck no longer leaves an assistant pointing at a folder that is gone. Without [Node.js](https://nodejs.org/) 20 or newer, the entry runs the server with the editor's own program.
+
+Connect Claude Code, its server files and its copied command passed the developer's test. The **connected twice** line passed the developer's runs.
+
+The routes outside VS Code (`npx` and the npm package) need Node.js 20 or newer. If a copied command fails because `node` or `npx` isn't found, install it.
 
 ## Safety
 
 - **Deploy, undo and remove ask first.** Those change the game folder or delete from your library, so they're marked as needing your say. Claude Code asks you before every one of them, in every permission mode, auto mode included.
 - **The game must be closed.** Deploy and undo refuse while the game is running, as the buttons do.
+- **One deploy at a time.** Since 0.37.1, a deploy or undo started while another runs in the same game folder, from VS Code, the command line or an assistant, is refused and says who is deploying. See [One deploy at a time](deploying.html#one-deploy-at-a-time).
 - **What you see stays true.** The Mods view reloads by itself when an assistant changes your library or deploys.
 - **Same rules as you.** An assistant goes through EDGEdeck, so it can only remove files EDGEdeck placed, and everything it deploys can be undone.
 
@@ -89,9 +116,9 @@ Add `--json` to any command for output a script can read.
 
 | Command | Does |
 |---|---|
-| `list [--size]` | What's in the library, with sizes and status. `--size` sorts by size |
+| `list [--size]` | What's in the library, with sizes and status, and files in the game not from EDGEdeck. `--size` sorts by size |
 | `mod <id>` | One mod in full: files, sizes, source, Nexus data, conflicts |
-| `add <file or folder> [--name N] [--option FOLDER]` | Add a mod from a zip, 7z or rar, a single mod file or a folder. `--option` picks one of a download's option folders. A mod with a FOMOD installer installs with its saved choices when they still fit; otherwise it lists its options, and `--fomod-choices` gives them (an assistant does this for you) |
+| `add <file or folder> [--name N] [--option FOLDER]` | Add a mod from a zip, 7z or rar, a single mod file or a folder. `--option` picks one of a download's option folders. The version comes from the file or folder name, as in the extension (`REDnode-0.98.1` is 0.98.1; since 0.37.1). A mod with a FOMOD installer installs with its saved choices when they still fit; otherwise it lists its options, and `--fomod-choices` gives them (an assistant does this for you) |
 | `install-project <.cpmodproj> [--follow \| --keep-both]` | Add a REDcode or WolvenKit project's packed output, or refresh it, and turn it on. Beside a mod of the same name, `--follow` makes that mod follow this project and `--keep-both` adds the project as another version of it |
 | `on <id>`, `off <id>` | Turn a mod on or off |
 | `up <id>`, `down <id>` | Move it in the order (first wins conflicts) |
@@ -107,4 +134,4 @@ Add `--json` to any command for output a script can read.
 | `vortex list`, `vortex import` | See and import Vortex's mods |
 | `mcp` | Start the server that assistants connect to |
 
-`--library <folder>` and `--game <folder>` override the folders. Without `--game`, the command line uses the game folder the library remembers, or finds the game the way the extension does.
+`--library <folder>` and `--game <folder>` override the folders. Since 0.37.1, without `--library` the command line and the assistant server use the library set in EDGEdeck's **Library path** setting in VS Code (`edgedeck.libraryPath`), so an assistant sees a library you moved; with that setting empty, `%USERPROFILE%\EDGEdeck`. Without `--game`, they use the **Game path** setting, else the game folder the library remembers, or find the game the way the extension does.

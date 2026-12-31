@@ -3,7 +3,7 @@ title: Loadouts
 section: EDGEdeck
 order: 11
 description: "EDGEdeck loadouts: named sets of which mods are on. Save one, switch between them, edit one without touching the game, and share one with a friend."
-reviewed: 2026-11-13
+reviewed: 2026-12-30
 ---
 
 # <span class="y">Loadouts</span>
@@ -36,7 +36,7 @@ Each loadout remembers its own choices, so switching away and back loses nothing
 Make a loadout for testing, so your usual set stays as it is.
 
 1. In the Mods view's **`...`** menu, choose **Save as new loadout...** and name it `testing`. This saves the mods as they are now. Default is still the active one.
-2. Press **Switch loadout...** in the Mods view's title bar and pick `testing`.
+2. Choose **Switch loadout...** in the same **`...`** menu and pick `testing`.
 3. Untick a few mods.
 4. Close the game and press **Deploy**.
 5. To go back: **Switch loadout...**, pick **Default**, and **Deploy**.
@@ -51,7 +51,7 @@ Make a loadout for testing, so your usual set stays as it is.
 
 | To | Do this |
 |---|---|
-| Switch to another loadout | **Switch loadout...**, in the Mods view's title bar. Its mods go on, the others go off. Deploy afterwards |
+| Switch to another loadout | **Switch loadout...**, in the Mods view's **`...`** menu (a title bar button before 0.37.1). Its mods go on, the others go off. Deploy afterwards |
 | Save the mods as they are now under a new name | **Save as new loadout...**, in the **`...`** menu. The active loadout stays active |
 | Make a new loadout | The **+** button beside the Loadout dropdown on the EDGEdeck page: a copy of the one shown, or one with every mod off |
 | Look at or edit a loadout without using it | Pick it in the Loadout dropdown on the EDGEdeck page. A banner says the page now edits that loadout. Ticking mods there changes that loadout only: the game and the Mods view keep the active one. The Status column still describes the game |

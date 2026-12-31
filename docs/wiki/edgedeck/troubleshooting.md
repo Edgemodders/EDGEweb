@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEdeck
 order: 15
 description: "What to do when EDGEdeck can't find the game, a deploy stops, Vortex is in the way, Nexus downloads or updates fail, a mod doesn't show in the game, or the game won't start."
-reviewed: 2026-12-10
+reviewed: 2026-12-30
 ---
 
 # Troubleshooting <span class="y">EDGEdeck</span>
@@ -30,6 +30,7 @@ EDGEdeck updates itself, and many problems are fixed in a newer version. If some
 | **No mods yet**, and no Set up group | Normal for an empty list. The set-up steps are the buttons under the text, and **Get the frameworks...** is in the **`...`** menu. See [The Set up steps](install.html#the-set-up-steps) |
 | `EDGEdeck: game not found` in the status bar | EDGEdeck couldn't find Cyberpunk 2077 through Steam, GOG or Epic. Click the status bar, or **Find the game folder**, and pick the folder that contains `bin`, `archive` and `r6`. If the game *is* in a Steam library the [log](#anything-else) lists, please [report it](https://github.com/Edgemodders/EDGEdeck/issues) with those lines. `Cyberpunk 2077, version unknown` (0.34.4 and later) means the folder is right but the game's version couldn't be read: deploys still work |
 | <a id="no-conflicts-inside-archives"></a>No conflicts inside archives | Those need REDbridge. Look at the EDGEdeck page's footer. A **green dot** and a REDbridge version: it's running, and you may simply have no such conflicts. A **Get REDbridge** button: press it. It also installs the .NET 10 runtime REDbridge needs, for your Windows user |
+| VS Code stalls for many seconds while EDGEdeck starts, and you have a large Vortex mods folder | Update EDGEdeck. Since 0.37.1 it counts Vortex's mods in the background |
 | Deploy copies files instead of using hardlinks | Your library is on a different drive from the game. Use **Move library...**, or the **Move the library to the game's drive** step, then deploy once. See [Moving the library](library.html#moving-the-library) |
 
 ## Adding mods
@@ -41,7 +42,7 @@ EDGEdeck updates itself, and many problems are fixed in a newer version. If some
 | A `.rar` file won't add | EDGEdeck opens zip and 7z on its own, but a rar needs [7-Zip](https://7-zip.org) or WinRAR installed. Install one, or pack the files again as a zip |
 | "Nothing in ... looks like a Cyberpunk mod file" | The download holds no file EDGEdeck knows a place for. Check that it is a Cyberpunk 2077 mod, and that you picked the download itself, not a readme |
 | "... files EDGEdeck did not know where to put were left out" | The mod was added without those files. The [log](#anything-else) names them. Often they are readmes or pictures and don't matter. Before 0.34.4, files in folders under `r6` such as `r6\storages\...\DEFAULT.json` were left out too, and the mod could miss its settings: update EDGEdeck, then remove the mod and add it again. Its download is kept, so Nexus doesn't download it twice |
-| Mods I installed by hand aren't in the list | The list shows only mods in EDGEdeck's library. Add their original downloads with **Add mod**. See [Mods you installed by hand](deploying.html#mods-you-installed-by-hand) |
+| Mods I installed by hand aren't in the list | The list shows only mods in EDGEdeck's library. Add their original downloads with **Add mod**. See [Mods you installed by hand](deploying.html#mods-you-installed-by-hand). Since 0.37.1 the EDGEdeck page lists their folders as not from EDGEdeck |
 | The list is empty, but I had mods | EDGEdeck may be looking at another library folder. Check the setting `edgedeck.libraryPath`: see [Moving the library](library.html#moving-the-library) |
 
 ## Deploying
@@ -53,6 +54,8 @@ EDGEdeck updates itself, and many problems are fixed in a newer version. If some
 | "Vortex manages the game", or "Vortex manages this game folder" | Vortex has mods deployed, and two managers can't deploy into one folder. Purge in Vortex (**Mods**, **Purge**), then deploy in EDGEdeck. See [Switch from Vortex](switch-from-vortex.html) |
 | A mod says `changed in game folder` or `changed, deploy again` | Something outside EDGEdeck changed or replaced its files, usually a Steam **Verify integrity of game files** or a game update. Deploy. EDGEdeck asks about each changed file whether to keep the change or put the mod's file back. See [Changes made outside EDGEdeck](deploying.html#changes-made-outside-edgedeck) |
 | "A deploy is already under way", or a similar short notice | You pressed a button twice. The first press is still working: wait for it |
+| "Another deploy is under way in this game folder (..., since ...)" | Another deploy or Undo deploy is running in the same game folder: from another VS Code window, the command line, an assistant or another library. The message says which and since when. Wait for it to finish, then try again. If the program that held it has closed or crashed, the next deploy takes over by itself. See [One deploy at a time](deploying.html#one-deploy-at-a-time) |
+| A mod says `3 files in game not from EDGEdeck` in yellow, or the EDGEdeck page lists things not from EDGEdeck | The game folder holds files EDGEdeck didn't put there: copied by hand, by another tool, or left from a mod's older version. The game loads them whatever your list says, so a mod that is off may still be in the game. Press the mod's status, or **Take out...** on the page, to move them into the library's `taken-out` folder. Nothing is deleted. See [Files not from EDGEdeck](deploying.html#files-not-from-edgedeck) |
 | I don't know what my last deploy changed | Press **View** on the deploy message. Earlier reports, the newest 30, are in the `deploys` folder of your library. For what the *next* deploy will do, use **Show pending changes**. See [Deploy reports](deploying.html#deploy-reports) |
 
 ## Nexus Mods
@@ -92,9 +95,9 @@ EDGEdeck updates itself, and many problems are fixed in a newer version. If some
 
 | You see | Do this |
 |---|---|
-| Claude Code can't see EDGEdeck's tools | With EDGEchat: run `/edge:setup`, which checks each connection and says what to do. See [EDGEchat's troubleshooting](../edgechat/troubleshooting.html). Without it: see [Connect an assistant](assistants.html#connect-an-assistant) |
-| Every EDGEdeck tool shows twice | EDGEdeck is connected twice, by EDGEchat and by hand. Run `/edge:setup`: it names the copy added by hand and explains how to remove it |
-| The assistant sees no mods, but you have some | It opened another library. In EDGEchat's settings, fill in **EDGEdeck library** with your library folder, then restart Claude Code. See [EDGEchat's settings](../edgechat/install.html#step-3-fill-in-the-settings) |
+| Claude Code can't see EDGEdeck's tools | With EDGEchat: run `/edge:setup`, which checks each connection and says what to do. See [EDGEchat's troubleshooting](../edgechat/troubleshooting.html). Without it: run **Connect an Assistant (MCP)...**, which says whether Claude Code is connected. See [Connect an assistant](assistants.html#connect-an-assistant) |
+| Every EDGEdeck tool shows twice | EDGEdeck is connected twice, by EDGEchat and by hand. **Connect an Assistant (MCP)...** says `connected twice` and offers the line that removes your own entry; `/edge:setup` names it too |
+| The assistant sees no mods, but you have some | It opened another library. In EDGEchat's settings, fill in **EDGEdeck library** with your library folder, then restart Claude Code. See [EDGEchat's settings](../edgechat/install.html#step-3-fill-in-the-settings). Since 0.37.1, a server started without a library folder uses EDGEdeck's **Library path** setting from VS Code |
 | "node" or "npx" isn't found | Install [Node.js](https://nodejs.org/) 20 or newer |
 
 ## Anything else

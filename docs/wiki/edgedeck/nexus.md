@@ -4,7 +4,7 @@ nav_title: Nexus Mods
 section: EDGEdeck
 order: 7
 description: "Sign EDGEdeck in to Nexus Mods with a personal API key, send Mod manager download to EDGEdeck, watch and cancel downloads, check for updates, update everything at once, and keep several files from one page."
-reviewed: 2026-12-24
+reviewed: 2026-12-30
 ---
 
 # Nexus <span class="y">Mods</span>
@@ -120,6 +120,7 @@ Good to know:
 
 - **The old version stays** in the library, switched off, so you can [switch back](#switching-versions). Remove it when you're sure.
 - **To check now**, press **Nexus: check for updates** in the Mods view's title bar (**Check updates** on the EDGEdeck page). Its message names the mods with an update and offers **Update all**.
+- **Mods that are off** (since 0.37.1): the update notice counts only mods that are on, and says how many that are off have an update too. Updating a mod that is off changes nothing in the game, which read as if the update had failed. A mod that is off still shows its update on the EDGEdeck page and in its detail panel, with its own **Update** button. This passed the developer's test.
 - **To check one mod**, use **Check for an update** in its Actions on the EDGEdeck page. **Update** appears beside it while an update waits. In the Mods view, right-click the mod, or hover its row, for **Check for updates** and **Update**, which checks first and then updates. A mod with an update waiting has a green icon there.
 - **To see only the mods with updates**, pick the **Update available** chip on the EDGEdeck page.
 - **To turn the daily check off**, untick the setting `edgedeck.nexusCheckUpdatesOnStart`.
@@ -127,17 +128,17 @@ Good to know:
 
 ## Update all
 
-**Update all** gets the newest file for every mod with an update waiting, after one question that lists them.
+**Update all** gets the newest file for every mod that is on with an update waiting, after one question that lists them. Since 0.37.1 it leaves out mods that are off: update one of those with its own **Update** button.
 
 | Where | |
 |---|---|
-| The EDGEdeck page's toolbar | Greyed out while nothing waits, with a count when something does |
-| The Frameworks group's header in the Mods view | While any mod has an update |
+| The EDGEdeck page's toolbar | Greyed out while nothing waits, with a count of the mods that are on when something does |
+| The Frameworks group's header in the Mods view | While any mod that is on has an update |
 | The Mods view's **`...`** menu | Always |
 
 - **Frameworks** come from their authors' GitHub releases, so they download without a click, even on a free account.
 - **Other mods** come from Nexus. Premium members get them straight away. For free members, EDGEdeck opens each file's download page: press the button on each.
-- **With a search typed or a filter chip picked** on the EDGEdeck page, the button reads **Update shown** and updates only the mods left showing.
+- **With the Filter's words typed or a chip picked** on the EDGEdeck page, the button reads **Update shown** and updates exactly the mods left showing, off ones included.
 - **A cancelled download** is skipped, and the others go on.
 - **Mods with a [FOMOD installer](adding-mods.html#mods-with-an-installer-fomod)** update with the choices you made before. Update all never opens an installer: an update whose installer changed waits as `options to review`.
 - **At the end**, one summary offers **Deploy**. The older versions stay in the library, switched off.

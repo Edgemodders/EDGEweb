@@ -4,7 +4,7 @@ nav_title: Frameworks and patches
 section: EDGEdeck
 order: 3
 description: "What frameworks such as RED4ext, CET, redscript, ArchiveXL and TweakXL are, how EDGEdeck gets and updates them, and what to do after a Cyberpunk 2077 update."
-reviewed: 2026-12-24
+reviewed: 2026-12-30
 ---
 
 # Frameworks and <span class="y">game patches</span>
@@ -12,7 +12,7 @@ reviewed: 2026-12-24
 | On this page | |
 |---|---|
 | [What frameworks are](#what-frameworks-are) | And which ones there are |
-| [Getting the frameworks](#getting-the-frameworks) | Six of them in one go |
+| [Getting the frameworks](#getting-the-frameworks) | Six of them in one go, and [your own builds](#your-own-framework-builds) |
 | [The Frameworks group](#the-frameworks-group) | What its header tells you |
 | [After a game update](#after-a-game-update) | The steps, with and without a Nexus account |
 | [After a Steam verify](#steam-verify) | |
@@ -60,6 +60,18 @@ The files come from each author's release page on GitHub. They are the same file
 
 Frameworks other than those six, such as Audioware, input_loader or mod_settings, you add from their Nexus pages like any mod. See [Adding and removing mods](adding-mods.html).
 
+### Your own framework builds
+
+Some modders build a framework themselves, for example to run it on a new game version before its author's release is out. EDGEdeck counts such a build as your own when it is on, has no version, and didn't come from Nexus.
+
+Since 0.37.1, once the official release is out, **Get the frameworks** offers it in place of your build. The row says your own build is on and which version is out, and it is ticked. Press **OK** and EDGEdeck:
+
+- adds the release under the framework's real name, with its version;
+- turns it on where your build was;
+- keeps your build in the library, switched off, so you can go back to it.
+
+From then on, update checks follow the framework again. Deploy to put the release in the game. This passed the developer's test with their own builds of Codeware, ArchiveXL and TweakXL.
+
 ## The Frameworks group
 
 The group's header counts the frameworks and shows the game's version, for example:
@@ -89,11 +101,11 @@ If a framework has no newer version yet, its author hasn't caught up with the pa
 | | Signed in to Nexus | Not signed in |
 |---|---|---|
 | The warning on the Frameworks header | Yes | Yes |
-| EDGEdeck checks by itself which frameworks have newer files, and names them | Yes, once for each new game version | No. A message offers **Sign in** instead |
+| EDGEdeck checks by itself which frameworks have newer files, and names them | Yes, once for each new game version. Since 0.37.1 it counts only the frameworks that are on | No. A message offers **Sign in** instead |
 | **Update the frameworks** for the six | Yes | Yes. It asks GitHub, not Nexus |
 | Updates for other frameworks, such as Audioware or mod_settings | From their `update ... available` status, or **Update all** | Check their Nexus pages yourself |
 
-So you can bring the six back up to date after a patch with no Nexus account. Signing in adds the automatic check and covers the other frameworks. **Update all** updates every mod with an update waiting, frameworks included: see [Update all](nexus.html#update-all).
+So you can bring the six back up to date after a patch with no Nexus account. Signing in adds the automatic check and covers the other frameworks. **Update all** updates every mod that is on with an update waiting, frameworks included: see [Update all](nexus.html#update-all).
 
 ## Steam verify
 
