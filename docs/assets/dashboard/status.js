@@ -12641,7 +12641,7 @@ window.EDGE_STATUS = {
      "name": "B3: solid objects (EDGEspace for REDnode 0.1.0, the level Solid Objects)",
      "steps": 15,
      "status": "not run",
-     "note": "EDGEspace docs/testing.md. 23 objects: solids, points on solids, pictures, large and far ones, and eight crates that try other brightnesses and materials. Built on 2026-12-30 and checked outside the game on real game files. The material was not seen in the game before. It waits for a yes to put the level in the game",
+     "note": "Left for the owner: only the yes to put the test level Solid Objects in the game (through EDGEdeck, with the game closed), and any look EDGEweb leaves in doubt. EDGEweb then runs the 15 steps by script. EDGEspace docs/testing.md. 23 objects: solids, points on solids, pictures, large and far ones, and eight crates that try other brightnesses and materials. Built on 2026-12-30 and checked outside the game on real game files. The material was not seen in the game before.",
      "waits": "owner",
      "ref": "ES18"
     },
