@@ -12168,11 +12168,11 @@ window.EDGE_STATUS = {
     {
      "name": "The Hong Kong mod on the frameworks' releases (HongKong 0.0.1)",
      "steps": 14,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "ref": "MP13",
-     "note": "Run by EDGEweb's script on 2026-12-30 (17:57 to 18:03, the released 0.0.1 and the official frameworks; handoff MP13-MP13-r1): steps 1, 2, 6, 7, 10, 11 and 14 as expected. Steps 3, 4, 5, 8, 9, 12 and 13 are clicks on the map screen, left for the owner (about 2 minutes, on the Current Tests page): the game's menu cursor follows the real mouse, not game_input's moves. HongKong docs/testing.md, The built mod in the game, run again: the owner's yes of 2026-12-26 to running the mod on the released frameworks before publishing (\"put its steps on the Current Tests page\"). The released 0.0.1 zip on game 2.51 with RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0 and REDnode 0.97.0 or later; until now it ran only on the owner's earlier 2.51 builds. On the Current Tests page under Hong Kong (#MP13). Needs the mod and the official frameworks deployed through EDGEdeck, best after the owner's switch to the official frameworks (EDGEdeck's test 58, ED13). The game folder is whole again since 2026-12-25 (ED16, EDGEdeck d9c1f08). Looked at by EDGEweb's session on 2026-12-28, read only (HongKong ddb6ca2): steps 2 to 4 looked right, but the build in the game is an older one, not the released zip, and TweakXL 1.12.2 is below the official 1.13.0 (RED4ext 1.32.3, Codeware 1.23.0 and ArchiveXL 1.29.4, newer releases, suit). The named versions are the lowest that suit. Deployed on 2026-12-30 at 03:42 at the owner's yes, by EDGEweb's session: the released zip as EDGEdeck mod hong-kong-0-0-1-released-mp13 (the GitHub asset's bytes), the test-3 build off, and the official frameworks (TweakXL 1.13.2 in place of the owner's fork build, ArchiveXL 1.29.6, Codeware 1.23.1, RED4ext 1.32.3, redscript 0.5.32). Ready; the game not started with it yet. A script with real mouse and keyboard input can take every step but 7 (5, 9, 12 and 13 only with real clicks; 10 if it can drive the main menu); step 7, the walk, is the owner's (HongKong docs/testing.md)",
-     "waits": "owner"
+     "note": "Passed on 2026-12-30, all 14 steps on the released 0.0.1 and the frameworks' official releases (RED4ext 1.32.3, Codeware 1.23.1, TweakXL 1.13.2, ArchiveXL 1.29.6, redscript 0.5.32, REDnode 0.106.3): the owner did steps 3, 4, 5, 8, 9, 12 and 13 at about 19:05 (\"All the hong kong tests pass\"; the Mod log bears out 9, weather given back, and 13, in the world again in 239 ms), after EDGEweb's script ran the other seven (HongKong b9b3b44). Before: run by EDGEweb's script on 2026-12-30 (17:57 to 18:03, the released 0.0.1 and the official frameworks; handoff MP13-MP13-r1): steps 1, 2, 6, 7, 10, 11 and 14 as expected. Steps 3, 4, 5, 8, 9, 12 and 13 are clicks on the map screen, left for the owner (about 2 minutes, on the Current Tests page): the game's menu cursor follows the real mouse, not game_input's moves. HongKong docs/testing.md, The built mod in the game, run again: the owner's yes of 2026-12-26 to running the mod on the released frameworks before publishing (\"put its steps on the Current Tests page\"). The released 0.0.1 zip on game 2.51 with RED4ext 1.32.0, Codeware 1.22.0, TweakXL 1.13.0, ArchiveXL 1.29.0 and REDnode 0.97.0 or later; until now it ran only on the owner's earlier 2.51 builds. On the Current Tests page under Hong Kong (#MP13). Needs the mod and the official frameworks deployed through EDGEdeck, best after the owner's switch to the official frameworks (EDGEdeck's test 58, ED13). The game folder is whole again since 2026-12-25 (ED16, EDGEdeck d9c1f08). Looked at by EDGEweb's session on 2026-12-28, read only (HongKong ddb6ca2): steps 2 to 4 looked right, but the build in the game is an older one, not the released zip, and TweakXL 1.12.2 is below the official 1.13.0 (RED4ext 1.32.3, Codeware 1.23.0 and ArchiveXL 1.29.4, newer releases, suit). The named versions are the lowest that suit. Deployed on 2026-12-30 at 03:42 at the owner's yes, by EDGEweb's session: the released zip as EDGEdeck mod hong-kong-0-0-1-released-mp13 (the GitHub asset's bytes), the test-3 build off, and the official frameworks (TweakXL 1.13.2 in place of the owner's fork build, ArchiveXL 1.29.6, Codeware 1.23.1, RED4ext 1.32.3, redscript 0.5.32). Ready; the game not started with it yet. A script with real mouse and keyboard input can take every step but 7 (5, 9, 12 and 13 only with real clicks; 10 if it can drive the main menu); step 7, the walk, is the owner's (HongKong docs/testing.md)",
+     "waits": "nothing"
     },
     {
      "name": "Connect an Assistant, a row for each assistant found (0.2.1, on main)",
@@ -12316,7 +12316,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "REDbridge #34 (terrain, step 11 of its NCWE review) for T3, walkable ground; filed 2026-12-26 at the owner's word, one ground kind with EDGEworld's W4; collision built on its main 2026-12-28 (bd85af9), surface meshes and its in-game test to come",
-    "The owner's seven click steps of the Hong Kong mod's run on the frameworks' releases (MP13: the other seven passed by EDGEweb's script on 2026-12-30) before publishing the two Nexus pages (MP11)"
+    "The owner publishing the two Nexus pages (MP11), now that the Hong Kong mod passed on the frameworks' releases (MP13, 2026-12-30)"
    ],
    "ownerActions": [
     {
@@ -12380,7 +12380,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MP11",
-     "what": "Publish the two Nexus pages, EDGEmap (41085) and Hong Kong (41086), after MP13: the owner runs the Hong Kong mod on the frameworks' releases first (the owner, 2026-12-26). Both pages have their first files and page text since 2026-12-13",
+     "what": "Publish the two Nexus pages, EDGEmap (41085) and Hong Kong (41086): next, since the Hong Kong mod passed on the frameworks' releases (MP13) on 2026-12-30. Both pages have their first files and page text since 2026-12-13. Before publishing, the Hong Kong page's text should stop saying the city takes Night City's weather (that run held it sunny); the EDGEmap session corrects it and pushes it at your yes",
      "since": "2026-12-13"
     },
     {
@@ -12391,7 +12391,8 @@ window.EDGE_STATUS = {
     {
      "ref": "MP13",
      "what": "Do the seven click steps left of the Hong Kong mod's game test on the frameworks' releases (steps 3, 4, 5, 8, 9, 12 and 13, about 2 minutes; Current Tests page, #MP13), before publishing the Nexus pages (MP11). EDGEweb's script ran the other seven on 2026-12-30, all as expected",
-     "since": "2026-12-26"
+     "since": "2026-12-26",
+     "done": "2026-12-30"
     }
    ],
    "risks": [
@@ -12401,11 +12402,10 @@ window.EDGE_STATUS = {
    ],
    "currentTests": "https://claude.ai/artifact/7JxcG3bnRrNRd5ZJrsZ1Lg#edgemap",
    "currentTestCount": {
-    "tests": 3,
-    "steps": 11,
+    "tests": 2,
+    "steps": 4,
     "refs": [
-     "MP12",
-     "MP13"
+     "MP12"
     ],
     "counted": "2026-12-30"
    }
