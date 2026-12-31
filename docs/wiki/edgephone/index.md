@@ -19,7 +19,7 @@ EDGEphone is the phone in the game. It runs [EDGEmobile](../edgemobile/)'s OS, t
 | You use it | With the mouse, while REDnode's overlay is open (**F10**) | With a key (**P**) to take it out and put it away, and a cursor to tap its screen |
 | Page | [Using the phone in the game](using.html) | [The phone in V's hand](in-vs-hand.html) |
 
-{% include shot.html src="/assets/shots/edgephone/index-both-ways.png" caption="EDGEphone, on screen and in V's hand" shows="Two pictures of the game side by side: on the left, EDGEphone's red phone at the right of the screen showing the home screen; on the right, first person, V holding a phone in the right hand with EDGEphone's home screen drawn on its display." %}
+{% include shot.html src="/assets/shots/edgephone/index-both-ways.png" caption="EDGEphone, on screen and in V's hand" alt="Two pictures of the game: on the left, EDGEphone as a red phone on the screen; on the right, first person, V holding a phone with the same home screen on its display." shows="Two pictures of the game side by side: on the left, EDGEphone's red phone at the right of the screen showing the home screen; on the right, first person, V holding a phone in the right hand with EDGEphone's home screen drawn on its display." %}
 
 EDGEphone is also where this wiki teaches **building mobile apps**: small web apps that run on EDGEphone and on every player's real phone, with a REDnode package behind them when they need the game.
 

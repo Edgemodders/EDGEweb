@@ -32,7 +32,7 @@ The phone appears at the right of the screen. **Show the phone** in EDGEmobile's
 
 ## The phone
 
-{% include shot.html src="/assets/shots/edgephone/using-on-screen.png" caption="EDGEphone on screen" shows="The game with REDnode's overlay open and EDGEphone at the right of the screen: a phone in solid red (the game's own UI red) with cut corners at the top right and bottom left, a small speaker slot at the top, and EDGEmobile's home screen inside showing the district, the clock, the date and app icons." %}
+{% include shot.html src="/assets/shots/edgephone/using-on-screen.png" caption="EDGEphone on screen, dragged to the left by its frame" alt="Night City with REDnode's overlay open. At the left stands EDGEphone, a red phone with cut corners, showing the home screen: the district Watson, the clock, the date, and the icons of Chooms!, Night City Now and Settings." shows="The game with REDnode's overlay open and EDGEphone at the right of the screen: a phone in solid red (the game's own UI red) with cut corners at the top right and bottom left, a small speaker slot at the top, and EDGEmobile's home screen inside showing the district, the clock, the date and app icons." %}
 
 | Part | What it is |
 |---|---|

@@ -71,7 +71,7 @@ Nothing of the game's own is changed.
 4. Open **EDGEphone**. The red phone appears at the right of the screen, with the home screen inside. At the main menu its clock is dimmed and it says "No signal from Night City"; load a save and the clock, the date and the district come in.
 5. Open **EDGEmobile**. Its window, **EDGEmobile // Connect a phone**, is where you connect a real phone and choose how the phone in the game shows.
 
-{% include shot.html src="/assets/shots/edgemobile/install-mod-manager.png" caption="EDGEmobile and EDGEphone in REDnode's Mod Manager" shows="The game with REDnode's Mod Manager open: EDGEmobile and EDGEphone listed one under the other, both switched on, with EDGEphone selected and its details on the right showing its requirements (REDnode and EDGEmobile) and its permission, solo mode." %}
+{% include shot.html src="/assets/shots/edgemobile/install-mod-manager.png" caption="EDGEmobile and EDGEphone in REDnode's Mod Manager" alt="REDnode's Mod Manager with EDGEmobile and EDGEphone running, one under the other. EDGEphone is picked: its key P, what it requires (REDnode and EDGEmobile, both installed), and solo mode, Allowed." shows="The game with REDnode's Mod Manager open: EDGEmobile and EDGEphone listed one under the other, both switched on, with EDGEphone selected and its details on the right showing its requirements (REDnode and EDGEmobile) and its permission, solo mode." %}
 
 To keep the phone on screen while you play, use **Pin to HUD** on EDGEphone in the Mod Manager: see [Using the phone in the game](../edgephone/using.html).
 

@@ -13,7 +13,7 @@ reviewed: 2026-12-31
 
 Instead of a phone at the side of your screen, V can take out a phone and hold it, in first person, with EDGEphone's screen drawn on its display. V's animations come in EDGEmobile's zip (`EDGEphone.archive`).
 
-{% include shot.html src="/assets/shots/edgephone/in-vs-hand-held.png" caption="The phone in V's hand" shows="First person in the game, outdoors: V's right hand holding a phone, with EDGEmobile's home screen (district, clock, date, app icons) drawn on the phone's display, filling it edge to edge." %}
+{% include shot.html src="/assets/shots/edgephone/in-vs-hand-held.png" caption="The phone in V's hand" alt="First person, looking down: V's right hand holds a phone, and EDGEphone's home screen fills its display, with the district, the clock, the date and three app icons." shows="First person in the game, outdoors: V's right hand holding a phone, with EDGEmobile's home screen (district, clock, date, app icons) drawn on the phone's display, filling it edge to edge." %}
 
 | On this page | |
 |---|---|
@@ -43,7 +43,7 @@ Unknown until that test: whether taps on the phone reach the apps inside its scr
 
 EDGEphone's window then shows the screen alone, with no red frame, and the window shows more controls for the phone.
 
-{% include shot.html src="/assets/shots/edgephone/in-vs-hand-window.png" caption="The phone in the game, In V's hand" shows="EDGEmobile's window in the game, the panel 'The phone in the game' with Show the phone set to In V's hand, the line 'Key: P takes the phone out and puts it away (change it in the Mod Manager, EDGEphone).', the Take out the phone and Put it away buttons, a status line, and the folded 'The screen's place on the phone'." %}
+{% include shot.html src="/assets/shots/edgephone/in-vs-hand-window.png" caption="The phone in the game, In V's hand" alt="The panel The phone in the game: Show the phone is set to In V's hand, the key is P, with the buttons Take out the phone and Put it away, and the line that V holds the phone." shows="EDGEmobile's window in the game, the panel 'The phone in the game' with Show the phone set to In V's hand, the line 'Key: P takes the phone out and puts it away (change it in the Mod Manager, EDGEphone).', the Take out the phone and Put it away buttons, a status line, and the folded 'The screen's place on the phone'." %}
 
 ## Take it out and put it away
 
