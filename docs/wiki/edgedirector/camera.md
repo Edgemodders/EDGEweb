@@ -39,7 +39,7 @@ With **Through the Camera** off, each shot is drawn in the preview as a small ca
 
 **Through the Camera**, beside **Frame** in the preview, shows the scene as the camera track has it: the view is the shot under the playhead, and it cuts or glides as the scene plays. Where no shot is, it shows V's own view, from the scene's [viewpoint](preview.html#the-viewpoint).
 
-With it on and a shot's clip selected, **moving the view changes that shot**, when the playhead is inside it. Moving the view at any other time goes back when you let go. Click the button again for the free view, which is where you left it.
+With it on and a shot's clip selected, **moving the view changes that shot** when the playhead is at the clip's start. Later in the clip the view stays where you put it and the shot does not change: press **Shot from View** to make it the shot's own place, or **Key from View** to [make the shot move](#a-shot-that-moves); moving the playhead puts the camera's view back. Outside the selected shot a moved view goes back when you let go. Click the button again for the free view, which is where you left it.
 
 ## A shot's numbers
 
@@ -74,7 +74,7 @@ A glide that starts from V's own view passes through V's body on its way out: fo
 
 ## A shot that moves
 
-**Built on 2026-12-30 (0.0.90 with the game app 0.14.0), not tested yet:** its rules pass their automated tests and the page was looked at in a browser. It has not run in the editor or in the game, and how smooth the move is in the game is not known.
+**Built on 2026-12-30 (0.0.91 with the game app 0.14.1), partly tested:** in the editor and against a stand-in for the game, a test by script passed 15 of its 17 steps on 0.0.90; the two that missed (the first key landed on the shot's own place; the stand-in's steps were slow) are mended in 0.0.91, which has not run yet. It has not run in the game, and how smooth the move is there is not known.
 
 A shot can move while it is held. The shot's own place is its first key; add later ones:
 
@@ -90,7 +90,7 @@ The camera travels from the shot's place to each key in turn, turning and changi
 | **Remove Key 2** | Takes the key out |
 | **Ease** | **Smooth** (slow out and slow in) or **Linear** (an even speed) |
 
-Between keys a moved view goes back when you let go: a change is always made at a key. A shot that aims at an actor keeps the actor in the middle all the way; only its place and lens are keyed. A key past the clip's end is never reached, and the inspector says so.
+A change is always made at a key: between keys a moved view changes nothing until you press Key from View, and goes back when the playhead moves. A shot that aims at an actor keeps the actor in the middle all the way; only its place and lens are keyed. A key past the clip's end is never reached, and the inspector says so.
 
 In the game the game app moves the camera itself, a step at a time. Pause holds it where it is.
 
