@@ -96,7 +96,7 @@ In the game the game app moves the camera itself, a step at a time. Pause holds 
 
 ### Along a path
 
-**Built on 2026-12-31 (0.0.94), partly tested:** in the editor and against a stand-in for the game, with a set written by hand, a test by script passed 11 of its 15 steps on 0.0.93; the four faults it found are mended in 0.0.94, which has not run yet. It has not run in the game, and has not been tried with a path EDGEbuilder itself saved.
+**Built on 2026-12-31 (0.0.94), tested in the editor only:** in the editor and against a stand-in for the game, with a set written by hand, a test by script passed all of its 16 steps (four faults found on the way were mended). It has not run in the game, and has not been tried with a path EDGEbuilder itself saved.
 
 On a scene that plays on a [set](sets.html) whose EDGEbuilder scene has paths, a shot can travel one. Select the shot and choose the path under **Travels**. The camera travels it over the clip's length.
 
@@ -109,11 +109,19 @@ On a scene that plays on a [set](sets.html) whose EDGEbuilder scene has paths, a
 
 A travelling shot's place and keys come from the path, so its place fields, Shot from View and Key from View are not shown. It follows the path when the set changes: the scene then shows as unsaved, as it does when a set's people move. If the path is taken out of the set, the shot keeps the travel it had and the inspector says so.
 
+### From a clip made in REDcode
+
+**Built on 2026-12-31 (0.0.95), not tested yet:** its rules pass their automated tests and the page was looked at in a browser with a made-up camera. It has not run in the editor or the game, and has not read a clip REDcode itself wrote.
+
+A clip you made in [REDcode](../redcode/) can have a camera of its own, keyed on the clip's timeline there (its Shot camera). Put the clip on an actor's lane, select it, and press **Shot from the Clip**: a shot is made on the camera track over the clip's time, with the clip's camera placed around the actor, turned as the actor is turned.
+
+The shot is the scene's own from then on: change it as any other. It does not follow later changes to the clip's camera in REDcode; press the button again to make it anew. When the clip or its actor has moved since the shot was made, the shot's inspector says they no longer line up.
+
 ## What it does not do yet
 
 | Thing | State |
 |---|---|
-| A camera keyed in REDcode on a clip of your own, taken into a scene with the clip | Planned |
+| A camera that follows an actor who moves | Not planned: actors play in place in the game |
 | A V with a head in a shot | Waits on V acting in a scene |
 | Holding V still during a shot | Not built |
 | A shot at a pin | Not built |
