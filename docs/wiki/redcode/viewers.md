@@ -180,7 +180,7 @@ Good to know:
 3. When the game's window appears, it goes into the tab by itself, with no title bar.
 4. Click the game to play. Press `Ctrl+Alt+Backspace` to give the mouse and keyboard back to VS Code.
 
-{% include shot.html caption="The game in a tab" shows="VS Code with a project's file open on the left and the Cyberpunk 2077 tab on the right showing the game's main menu, with the line at the tab's bottom: Click the game to play, the Size list, Undock and the release key." %}
+{% include shot.html src="/assets/shots/redcode/viewers-the-game-in-a-tab.png" caption="The game in a tab" alt="A project's neon sign open in 3D on the left. On the right the Cyberpunk 2077 tab with V on a street in Little China, and under the game the line: Click the game to play, a Size list at 1280x720, Undock, and ctrl+alt+backspace returns to VS Code." shows="VS Code with a project's file open on the left and the Cyberpunk 2077 tab on the right showing the game, with the line at the tab's bottom: Click the game to play, the Size list, Undock and the release key." %}
 
 The line at the bottom of the tab:
 

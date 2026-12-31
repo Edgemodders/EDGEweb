@@ -192,7 +192,7 @@ The tab is REDcode's own **Run Game in Tab**, so it needs REDcode 0.10.20 or lat
 
 If the game already runs, **Game Tab** puts its window in the tab. A game that already runs comes in front of VS Code by itself. Only one VS Code window's tab can hold the game: in a second window, the tab says so and starts nothing. The tab's own settings are REDcode's: see the [REDcode section](../redcode/).
 
-{% include shot.html caption="An effect in the Game Tab" shows="VS Code with an effect's page on the left and the game running in a tab on the right, the effect playing in front of V." %}
+{% include shot.html src="/assets/shots/edgefx/play-an-effect-in-the-game-tab.png" caption="An effect in the Game Tab" alt="The page of the game's effect lib_fire_medium on the left, with Play Live, Stop, Game Tab, its timeline and its first part. On the right the Cyberpunk 2077 tab: the fire burns on a street a few metres in front of V."  shows="VS Code with an effect's page on the left and the game running in a tab on the right, the effect playing in front of V." %}
 
 **With an older REDcode** there is no button. Set the game's own **Video** settings to **Windowed**, and put its window beside VS Code. **Play Live** works the same.
 
