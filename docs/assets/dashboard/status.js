@@ -10853,7 +10853,7 @@ window.EDGE_STATUS = {
     },
     {
      "id": "N",
-     "feature": "Moving shots in the game: a camera moved by the game app along a shot's keys; is it smooth (the trial, N1 to N4), a push in, Pause, a seek, a glide into a moving shot (10 steps). Not ready: it needs the game app 0.14.0 in the game, which waits on the owner's word for the EDGEdeck library",
+     "feature": "Moving shots in the game: a camera moved by the game app along a shot's keys; is it smooth (the trial, N1 to N4), a push in, Pause, a seek, a glide into a moving shot (10 steps). Not ready: it needs the game app 0.14.1 in the game, which waits on the owner's word for the EDGEdeck library",
      "status": "not run",
      "since": "2026-12-30",
      "ref": "DR32"
@@ -10899,7 +10899,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "DR32",
-     "what": "Left for the owner: one word, yes or no: may the game app 0.14.0 test build go into your EDGEdeck library and be deployed (it replaces 0.13.0)? Moving shots with keys are built (0.0.90 with the game app 0.14.0). Nothing else of it needs you: Test N, moving shots in the game (10 steps; its first four are the trial that says whether the camera moves smoothly enough), can then run by EDGEweb's script, with how a move looks shown to you in pictures",
+     "what": "Left for the owner: one word, yes or no: may the game app 0.14.1 test build go into your EDGEdeck library and be deployed (it replaces 0.13.0)? Moving shots with keys are built (0.0.91 with the game app 0.14.1). Nothing else of it needs you: Test N, moving shots in the game (10 steps; its first four are the trial that says whether the camera moves smoothly enough), can then run by EDGEweb's script, with how a move looks shown to you in pictures",
      "since": "2026-12-30"
     },
     {
