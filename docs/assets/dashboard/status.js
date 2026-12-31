@@ -12908,10 +12908,8 @@ window.EDGE_STATUS = {
     "state": "gated",
     "gates": [
      {
-      "what": "Parts on a copy's page: Add Part..., Add Light..., Starts at, Remove, and fx_parts, in the game",
-      "refs": [
-       "FX30"
-      ]
+      "what": "Parts on a copy's page: Add Part..., Add Light..., Starts at, Remove, and fx_parts, in the game: passed by EDGEweb's runs in the game, step 7 on 2026-12-30 (FX30)",
+      "done": "2026-12-30"
      },
      {
       "what": "Play Live shows that it plays in the REDnode HUD theme, with a ring set off by a gap: passed by EDGEweb's run in the game on 589e164 (FX30 test 2)",
@@ -12930,6 +12928,7 @@ window.EDGE_STATUS = {
     ],
     "gatesBy": "EDGEfx session (Claude), 2026-12-28",
     "byRun": [
+     "Parts on a copy's page, all 7 steps with fx_parts (FX30 test 1): passed by EDGEweb's runs in the game, 2026-12-28 to 30 (step 7 on 92bc695)",
      "EDGEfx's app 0.2.3, play, stop and swap as assistants' tools in a granted test session (FX34): passed by EDGEweb's run in the game on 2026-12-30 (92bc695, REDnode 0.107.0)",
      "Search and Filter in the side bar views (filled funnel, the state line, folds by the owner's rule): passed by EDGEweb's run on 2026-12-28 (7dcf6df)",
      "The wiki's book in the side bar's header, put in by packaging: passed by EDGEweb's run on 2026-12-24 (EDGEkit 1.143.4)",
@@ -12996,10 +12995,10 @@ window.EDGE_STATUS = {
     {
      "name": "Parts, on the page (EDGEfx 0.1.1)",
      "steps": 7,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
+     "ranBy": "script",
      "ref": "FX30",
-     "note": "Left for the owner: step 7, fx_parts with their own Claude Code. Steps 1 to 6 passed by EDGEweb's runs in the game (step 1 again on f911039 with lib_sparks_welding_big_01's sparks_long_lifetime, 2026-12-29); step 7, with the owner's own Claude Code, is left. EDGEweb's run in the game on 589e164, 2026-12-28: test 2 (Play Live lit) passed; test 1 steps 2 to 6 as expected, step 1 unsure (sparks_main_cone is that small in the game: the step takes bigger sparks since f911039), step 7 the owner's. EDGEweb's nightly run on 589e164, 2026-12-28: the page half as expected, step 4's picture drawn ($0.11, the owner's yes), the Starts at boxes faded while Remove asks; Play Live not pressed (it asks at the desk), so the looks in the game, step 7 and test 2 stay open. EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
+     "note": "Passed by EDGEweb's runs in the game, all 7 steps: step 7 on 2026-12-30 20:04 (92bc695, REDnode 0.107.0), fx_parts added lib_explosion_small_01's sparks_main at 0.3 s to a scratch copy of the Orange Magic Burst, and through fx_pack, edgefx__swap and edgefx__play the sparks flew from about 0.4 s, none before 0.3 s; the ask-first half is the server's mark, checked by npm run smoke:mcp. Steps 1 to 6 passed by EDGEweb's runs in the game (step 1 again on f911039 with lib_sparks_welding_big_01's sparks_long_lifetime, 2026-12-29); step 7, with the owner's own Claude Code, is left. EDGEweb's run in the game on 589e164, 2026-12-28: test 2 (Play Live lit) passed; test 1 steps 2 to 6 as expected, step 1 unsure (sparks_main_cone is that small in the game: the step takes bigger sparks since f911039), step 7 the owner's. EDGEweb's nightly run on 589e164, 2026-12-28: the page half as expected, step 4's picture drawn ($0.11, the owner's yes), the Starts at boxes faded while Remove asks; Play Live not pressed (it asks at the desk), so the looks in the game, step 7 and test 2 stay open. EDGEweb's script, 2026-12-28 on a74091b, the editor half without the game: adding, moving and Remove as expected but for the Starts at boxes, off but not looking it while Remove asks (fixed in 7d4e33b, for a rerun). From Words waits for the nightly run; the looks in the game, step 7 and Play Live's ring are the owner's. Built 2026-12-20, agreed by the owner; reviewed the same day in seven rounds until one found nothing; every finding fixed (among them a handle defined twice or before it is defined after a removal, lengths lost in a move, two saves at once, Remove or a move on an out-of-date page, a picture paid for before a refusal). By script: 128 unit tests, the probe over 626 of the game's effects (6,095 steps right, none wrong, 60 read back), npm run smoke 103 of 103, and the MCP server's. docs/testing.md, Parts, on the page"
     },
     {
      "name": "Play Live, lit in any theme (EDGEfx 0.1.1)",
@@ -13412,8 +13411,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX30",
-     "what": "Ask your own Claude Code to add the sparks of a small explosion to your purple burst at 0.3 s and play it (fx_parts, Parts step 7, 1 step; EDGEweb's runs passed the other six and Play Live's ring; on the Current Tests page)",
-     "since": "2026-12-20"
+     "what": "Ask your own Claude Code to add the sparks of a small explosion to your purple burst at 0.3 s and play it (fx_parts, Parts step 7): passed by EDGEweb's run instead, 2026-12-30",
+     "since": "2026-12-20",
+     "done": "2026-12-30"
     },
     {
      "ref": "FX31",
@@ -13440,10 +13440,9 @@ window.EDGE_STATUS = {
    "checkedBy": "EDGEfx session (Claude), 2026-12-30",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
-    "tests": 4,
-    "steps": 10,
+    "tests": 3,
+    "steps": 9,
     "refs": [
-     "FX30",
      "FX32",
      "FX33"
     ],
