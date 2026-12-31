@@ -11,7 +11,7 @@ window.EDGE_PHASES["EDGEmat"] = {
     "The phase's own test: a Blender model with a generated and a game material, in two looks, in the game, once in the UI and once by asking Claude"
    ],
    "waitsOn": [
-    "The owner, for the sign test (EM22)",
+    "EDGEweb's script, for the sign test",
     "REDcode's release with its #57, so part actions reach modders"
    ],
    "requests": [
@@ -40,9 +40,8 @@ window.EDGE_PHASES["EDGEmat"] = {
     {
      "name": "Match a Picture reads a sign (MS1 to MS4)",
      "status": "not run",
-     "ranBy": "owner",
+     "ranBy": "script",
      "where": "in the editor",
-     "ref": "EM22",
      "time": "about 3 minutes",
      "cost": "nothing",
      "what": "A picture with lettering becomes a layered material on which the letters can be read.",
@@ -72,7 +71,7 @@ window.EDGE_PHASES["EDGEmat"] = {
        "expect": "**Look:** the picture on the left, the result on the right. Can you read `CITY` and the Chinese characters on the right as well as on the left?"
       }
      ],
-     "report": "Pass or fail for each step, on the Current Tests page or in chat.",
+     "report": "Pass or fail for each step, and the comparison picture.",
      "source": "EDGEmat docs/testing.md, \"Match a Picture reads a sign\""
     }
    ]

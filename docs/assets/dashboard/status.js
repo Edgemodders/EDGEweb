@@ -6681,7 +6681,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.6.0",
     "needs": [
-     "REDcode's release with #57, Connect an Assistant's CA4 (EM21) and Match a Picture reads a sign (EM22) by the owner, and the owner's go; every other test has passed",
+     "REDcode's release with #57, Connect an Assistant's CA4 by the owner (EM21), Match a Picture reads a sign by a script, and the owner's go; every other test has passed",
      "Separately, Wardrobe Designer 0.1.0, its own release: fixes built, Reshape and keys rerun, install test, three Nexus screenshots"
     ],
     "state": "gated",
@@ -6742,10 +6742,8 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "Match a Picture reads a sign (MS1 to MS4)",
-      "refs": [
-       "EM22"
-      ]
+      "what": "Match a Picture reads a sign (MS1 to MS4, EDGEweb's script)",
+      "refs": []
      },
      {
       "what": "REDcode's release with #57 (part actions in its 3D view, built on its main)",
@@ -6777,15 +6775,14 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "partly run",
      "ranBy": "EDGEmat session, by script",
-     "note": "CA1 to CA3 as expected 2026-12-26, and CA5 and CA6 (the five apps, the key question) 2026-12-27, with a scratch home folder (9ec1c08); CA4 is the owner's, since it reads and writes their real assistant settings. 2026-12-30: CA4 is five steps, for Claude Code and Claude Desktop; Codex, Gemini CLI, Cursor, Windsurf and OpenCode are skipped, not tried (the owner has none of them)"
+     "note": "Left for the owner: CA4, steps 1 to 4 and 6 (Claude Code and Claude Desktop), since it reads and writes their real assistant settings. CA1 to CA3 as expected 2026-12-26, and CA5 and CA6 (the five apps, the key question) 2026-12-27, with a scratch home folder (9ec1c08); CA4 is the owner's, since it reads and writes their real assistant settings. 2026-12-30: CA4 is five steps, for Claude Code and Claude Desktop; Codex, Gemini CLI, Cursor, Windsurf and OpenCode are skipped, not tried (the owner has none of them)"
     },
     {
      "name": "Match a Picture reads a sign (MS1 to MS4)",
-     "waits": "owner",
-     "ref": "EM22",
+     "waits": "script",
      "steps": 4,
      "status": "not run",
-     "note": "Thin lettering, asked for by the owner. As expected through the core on 2026-12-30"
+     "note": "Nothing left for the owner: EDGEweb's script runs all four steps (free, no game). VSIX edgemat-main-2c8572f. As expected through the core on 2026-12-30"
     },
     {
      "name": "An edit during a save",
@@ -6998,7 +6995,7 @@ window.EDGE_STATUS = {
      "steps": 6,
      "status": "not run",
      "ranBy": null,
-     "note": "Added 2026-12-07 (7dd8dcd), M5 step 1: the owner's shot list, six in-game pictures (a white cowboy hat, the Sunny Ammo sneakers, the punk jeans; inventory preview and photo mode), for EDGEweb's Screenshot Dossier app. Not a release gate."
+     "note": "Left for the owner: all six pictures, theirs to take in the game. Added 2026-12-07 (7dd8dcd), M5 step 1: the owner's shot list, six in-game pictures (a white cowboy hat, the Sunny Ammo sneakers, the punk jeans; inventory preview and photo mode), for EDGEweb's Screenshot Dossier app. Not a release gate."
     },
     {
      "name": "The Project view",
@@ -7023,12 +7020,12 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Wardrobe Designer: window fixes (in game)",
-     "waits": "owner",
+     "waits": "script",
      "ref": "EM8",
      "steps": 12,
      "status": "not run",
      "ranBy": null,
-     "note": "Built 2026-11-27 (owner's ask): the Reshape test's other faults (window size, following V's clothes every 4 s, the larger picture in the window, the see-through lower part), Back taking a made change off V, and a progress bar while it works (owner's ask). 2026-11-28: the list follows V's clothes again after the window is closed and shown with F11, and a Refresh the list button (owner's finding, steps 10 and 11); built into the app The owner's, in the game, all 12 steps (EM8). Holds up Wardrobe Designer 0.1.0. No script can run it (the game's inventory, GPT Image and Tripo)."
+     "note": "Left for the owner: step 8 (Make it, about 60 Tripo credits; it also rewrites the app's archive in the game), and step 6 (one GPT Image change, a few tens of US cents) unless a script runs it. Steps 1 to 5, 7 and 9 to 11 are free and a script can run them in a throwaway test session; Claude reads the log for 12. Built 2026-11-27 (owner's ask): the Reshape test's other faults (window size, following V's clothes every 4 s, the larger picture in the window, the see-through lower part), Back taking a made change off V, and a progress bar while it works (owner's ask). 2026-11-28: the list follows V's clothes again after the window is closed and shown with F11, and a Refresh the list button (owner's finding, steps 10 and 11); built into the app  Holds up Wardrobe Designer 0.1.0."
     },
     {
      "name": "Wardrobe Designer: the Clothing dropdown (in game)",
@@ -7151,12 +7148,12 @@ window.EDGE_STATUS = {
     },
     {
      "name": "Wardrobe Designer: Reshape and keys (in game)",
-     "waits": "owner",
+     "waits": "script",
      "ref": "EM2",
      "steps": 12,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Steps 1 to 8 run 2026-11-16; 9 to 12 open; its faults fixed 2026-11-27 (test Wardrobe Designer: window fixes); reruns after it The owner's, in the game: steps 9, 10 and 12 left, in the same sitting as EM8, whose step 7 covers step 11 (EM2). Holds up Wardrobe Designer 0.1.0. No script can run it."
+     "note": "Left for the owner: step 9 (Restore), since it takes their own change off the hat and rewrites the app's archive in the game. Steps 10 to 12 are free and a script can run them. Steps 1 to 8 run 2026-11-16; 9 to 12 open; its faults fixed 2026-11-27 (test Wardrobe Designer: window fixes); reruns after it  Holds up Wardrobe Designer 0.1.0."
     },
     {
      "name": "Reshape with the game's materials (in game)",
@@ -7221,11 +7218,6 @@ window.EDGE_STATUS = {
      "ref": "EM21",
      "what": "Connect an Assistant on your own PC (CA4, five short steps in the F5 window, no game): Claude Code is connected by the EDGE plugin; connect Claude Desktop, then ask it for EDGEmat's tools",
      "since": "2026-12-26"
-    },
-    {
-     "ref": "EM22",
-     "what": "Match a Picture reads a sign (MS, four short steps in the same F5 window, no game): build a dumpster's body from a picture with lettering, and say whether the letters read",
-     "since": "2026-12-30"
     },
     {
      "ref": "EM20",
@@ -7293,7 +7285,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EM8",
-     "what": "Run the in-game test \"Wardrobe Designer: window fixes\" (docs/testing.md; a hat on V, one GPT Image change and one Make it)",
+     "what": "Wardrobe Designer: window fixes, in the game with a hat on V: step 8 (Make it, about 60 Tripo credits, then Back), and step 6 before it (one GPT Image change, a few tens of US cents) unless a script has run it. The free steps go to a script. When you like: you said it can wait",
      "since": "2026-11-27"
     },
     {
@@ -7304,7 +7296,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EM2",
-     "what": "Wardrobe Designer's Reshape and keys, steps 9, 10 and 12, in the same game sitting as EM8 (EM8's step 7 covers step 11). The screen-resolution and picture-click questions are answered by EM8's steps 1 and 5; tell its session only if either fails",
+     "what": "Wardrobe Designer's Reshape and keys, step 9 (Restore on the hat you changed), in the same game sitting as EM8. Steps 10 to 12 go to a script",
      "since": "2026-11-16"
     },
     {
@@ -7342,13 +7334,12 @@ window.EDGE_STATUS = {
     "The Marketplace token lasts to about February 2027, and the next renewal may need Entra ID publishing",
     "The 3D view is close but not the game's light: no bloom round a glow, exposure not yet matched to in-game pictures (M5 steps 1 and 3)"
    ],
-   "checkedBy": "EDGEmat session, 2026-12-30 (EM22 added, a sign's lettering; T3's core and check project built, its game check next); EDGEmat session, 2026-12-30 (Match a Picture reads thin lettering, b2a13a5; EM21 shortened); EDGEmat session, 2026-12-30 (An edit during a save passed by EDGEweb's run; dark reds named red, 8fbaf77); EDGEmat session, 2026-12-30 (nightly check: two test rows added, shipped REDcode requests taken off, phase pages written); EDGEmat session, 2026-12-29 (a setup page's list of colors keeps its place, e1e5afa); EDGEmat session, 2026-12-28 (two renders at once passed by EDGEweb's run in REDcode's 3D view); EDGEmat session, 2026-12-28 (two renders at once no longer share a temp file, 08f2a1e); EDGEmat session, 2026-12-28 (#35 passed by EDGEweb's run; the setup page keeps its place after a save, 947edb3); EDGEmat session, 2026-12-28 (#35 and #36 fixed and closed, the filled magnifier, main 5d1f452); EDGEmat session, 2026-12-27 (Connect an Assistant's five more apps built, 9ec1c08; EM21's steps follow), EDGEmat session, 2026-12-26 (Connect an Assistant's list built, 50c7b03; EM21 asked), EDGEmat session, 2026-12-26 (SF, WB6 and MP12 passed by script), EDGEmat session, 2026-12-26 (Find is now Game Items, the state line; EM10 closed, EM12 checked), EDGEmat session, 2026-12-25 (#32: Match a picture takes the caller's regions, for EDGEfab; checked by script), EDGEmat session, 2026-12-25 (#31: a flat part stays flat), EDGEmat session, 2026-12-25 (the filled funnel, folds kept under a filter), EDGEmat session, 2026-12-24 (the nightly run recorded, SF9 fixed), EDGEmat session, 2026-12-24 (#30 built, the nightly run answered), EDGEmat session, 2026-12-23 (one Clear button), EDGEmat session, 2026-12-23 (EM20 passed, the owner), EDGEmat session, 2026-12-23 (View in Shadow Box on surfaces and meshes, EM20), EDGEmat session, 2026-12-23 (EM19 passed, the owner; View in Shadow Box built, EM20), EDGEmat session, 2026-12-23 (EM19: Match a Picture for the owner), EDGEmat session, 2026-12-23 (Looks in the game passed, the owner), EDGEmat session, 2026-12-22 (EM18 passed, the owner; the test archives taken out of the game), EDGEmat session, 2026-12-22 (metal and bumps passed in the game, 1415ef8), EDGEmat session, 2026-12-22 (Match a picture seen in the game, words for one color, wiki books in the integrated browser, 95af0de), EDGEmat session, 2026-12-22 (shine check passed in the Shadow Box, 067e3ad), EDGEmat session, 2026-12-22 (swatches fixed, e2601fa; Match a picture T2 built, 88c9c6c), EDGEmat session, 2026-12-22 (color check passed in the Shadow Box, 9e0adeb), EDGEmat session, 2026-12-22 (Match a picture agreed, T1 built, 70b15b5; test Match a Picture added), EDGEmat session, 2026-12-22 (the book in the side bar's top header, 204cd73; WB6 waits on an EDGEkit build), EDGEmat session, 2026-12-21 (actions on a part in the 3D view built on REDcode #57, ea5a2ab), EDGEmat session, 2026-12-21 (folders keep their state through a filter, SF9 added), EDGEmat session, 2026-12-21 (the Looks editor passed: LK1 on 9b5efca), EDGEmat session, 2026-12-21 (the reruns: Search and Filter passed, the Looks editor merged into main 9b5efca), EDGEmat session, 2026-12-21 (EDGEweb's run of SF and LK: faults fixed on main f64fbe2 and looks bd5ad79), EDGEmat session, 2026-12-20 (Search and Filter built on main 065a895, SF1 to SF8 for the script), EDGEmat session, 2026-12-20 (0.5.0 released at the owner's go, run 50635901205; the wiki at 0.5.0; EM18 the install test), EDGEmat session, 2026-12-20 (DB3 passed by the owner: 0.5.0 waits on the go alone), EDGEmat session, 2026-12-20 (the Looks editor built on the branch looks, 765ffb4, after 0.5.0), EDGEmat session, 2026-12-20 (the rerun on 801c5d3: New Color and Compose a Material passed; DB3 is the owner's, EM17), EDGEmat session, 2026-12-20 (EDGEweb's run of the four tests: buttons passed, two faults fixed on main 801c5d3), EDGEmat session, 2026-12-19 (the shared button states, and Connect an Assistant in the Desk's menu, main 1d1c218), EDGEmat session, 2026-12-19 (for EDGEfab's game materials: a new color with a surface, Compose on the part itself, built on main d079454), EDGEmat session, 2026-12-19 (EM16 done: the owner's install of 0.4.0 and Connect an assistant), EDGEmat session, 2026-12-18 (0.4.0 released at the owner's go, run 50414695200; HV4 passed with the hair shading gap noted, REDcode #56; next merged into main; EM16 the install test), EDGEmat session, 2026-12-18 (HV4 beside the game: the gap is REDcode's hair shading, REDcode #56; HV4 waits on it), EDGEmat session, 2026-12-18 (the hair rule settled in the game, fixed on main ea0133b; HV4 ready), EDGEmat session, 2026-12-18 (in the game with the owner: New colors and Composed wear passed, EM15 done; the hair check ran, its rule not settled, a second check next), EDGEmat session, 2026-12-18 (Linux first stage built on next, #27; test EDGEmat on Linux), EDGEmat session, 2026-12-18 (Compose a material built on next: two hand tests; EM15 covers both in-game looks), EDGEmat session, 2026-12-18 (after-0.4.0 work on the branch next: #29 fixes and New colors built; three hand tests and EM15 added; M6 in progress), EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)",
+   "checkedBy": "EDGEmat session, 2026-12-30 evening (each open test says what is left for the owner; the sign test goes to a script); EDGEmat session, 2026-12-30 (EM22 added, a sign's lettering; T3's core and check project built, its game check next); EDGEmat session, 2026-12-30 (Match a Picture reads thin lettering, b2a13a5; EM21 shortened); EDGEmat session, 2026-12-30 (An edit during a save passed by EDGEweb's run; dark reds named red, 8fbaf77); EDGEmat session, 2026-12-30 (nightly check: two test rows added, shipped REDcode requests taken off, phase pages written); EDGEmat session, 2026-12-29 (a setup page's list of colors keeps its place, e1e5afa); EDGEmat session, 2026-12-28 (two renders at once passed by EDGEweb's run in REDcode's 3D view); EDGEmat session, 2026-12-28 (two renders at once no longer share a temp file, 08f2a1e); EDGEmat session, 2026-12-28 (#35 passed by EDGEweb's run; the setup page keeps its place after a save, 947edb3); EDGEmat session, 2026-12-28 (#35 and #36 fixed and closed, the filled magnifier, main 5d1f452); EDGEmat session, 2026-12-27 (Connect an Assistant's five more apps built, 9ec1c08; EM21's steps follow), EDGEmat session, 2026-12-26 (Connect an Assistant's list built, 50c7b03; EM21 asked), EDGEmat session, 2026-12-26 (SF, WB6 and MP12 passed by script), EDGEmat session, 2026-12-26 (Find is now Game Items, the state line; EM10 closed, EM12 checked), EDGEmat session, 2026-12-25 (#32: Match a picture takes the caller's regions, for EDGEfab; checked by script), EDGEmat session, 2026-12-25 (#31: a flat part stays flat), EDGEmat session, 2026-12-25 (the filled funnel, folds kept under a filter), EDGEmat session, 2026-12-24 (the nightly run recorded, SF9 fixed), EDGEmat session, 2026-12-24 (#30 built, the nightly run answered), EDGEmat session, 2026-12-23 (one Clear button), EDGEmat session, 2026-12-23 (EM20 passed, the owner), EDGEmat session, 2026-12-23 (View in Shadow Box on surfaces and meshes, EM20), EDGEmat session, 2026-12-23 (EM19 passed, the owner; View in Shadow Box built, EM20), EDGEmat session, 2026-12-23 (EM19: Match a Picture for the owner), EDGEmat session, 2026-12-23 (Looks in the game passed, the owner), EDGEmat session, 2026-12-22 (EM18 passed, the owner; the test archives taken out of the game), EDGEmat session, 2026-12-22 (metal and bumps passed in the game, 1415ef8), EDGEmat session, 2026-12-22 (Match a picture seen in the game, words for one color, wiki books in the integrated browser, 95af0de), EDGEmat session, 2026-12-22 (shine check passed in the Shadow Box, 067e3ad), EDGEmat session, 2026-12-22 (swatches fixed, e2601fa; Match a picture T2 built, 88c9c6c), EDGEmat session, 2026-12-22 (color check passed in the Shadow Box, 9e0adeb), EDGEmat session, 2026-12-22 (Match a picture agreed, T1 built, 70b15b5; test Match a Picture added), EDGEmat session, 2026-12-22 (the book in the side bar's top header, 204cd73; WB6 waits on an EDGEkit build), EDGEmat session, 2026-12-21 (actions on a part in the 3D view built on REDcode #57, ea5a2ab), EDGEmat session, 2026-12-21 (folders keep their state through a filter, SF9 added), EDGEmat session, 2026-12-21 (the Looks editor passed: LK1 on 9b5efca), EDGEmat session, 2026-12-21 (the reruns: Search and Filter passed, the Looks editor merged into main 9b5efca), EDGEmat session, 2026-12-21 (EDGEweb's run of SF and LK: faults fixed on main f64fbe2 and looks bd5ad79), EDGEmat session, 2026-12-20 (Search and Filter built on main 065a895, SF1 to SF8 for the script), EDGEmat session, 2026-12-20 (0.5.0 released at the owner's go, run 50635901205; the wiki at 0.5.0; EM18 the install test), EDGEmat session, 2026-12-20 (DB3 passed by the owner: 0.5.0 waits on the go alone), EDGEmat session, 2026-12-20 (the Looks editor built on the branch looks, 765ffb4, after 0.5.0), EDGEmat session, 2026-12-20 (the rerun on 801c5d3: New Color and Compose a Material passed; DB3 is the owner's, EM17), EDGEmat session, 2026-12-20 (EDGEweb's run of the four tests: buttons passed, two faults fixed on main 801c5d3), EDGEmat session, 2026-12-19 (the shared button states, and Connect an Assistant in the Desk's menu, main 1d1c218), EDGEmat session, 2026-12-19 (for EDGEfab's game materials: a new color with a surface, Compose on the part itself, built on main d079454), EDGEmat session, 2026-12-19 (EM16 done: the owner's install of 0.4.0 and Connect an assistant), EDGEmat session, 2026-12-18 (0.4.0 released at the owner's go, run 50414695200; HV4 passed with the hair shading gap noted, REDcode #56; next merged into main; EM16 the install test), EDGEmat session, 2026-12-18 (HV4 beside the game: the gap is REDcode's hair shading, REDcode #56; HV4 waits on it), EDGEmat session, 2026-12-18 (the hair rule settled in the game, fixed on main ea0133b; HV4 ready), EDGEmat session, 2026-12-18 (in the game with the owner: New colors and Composed wear passed, EM15 done; the hair check ran, its rule not settled, a second check next), EDGEmat session, 2026-12-18 (Linux first stage built on next, #27; test EDGEmat on Linux), EDGEmat session, 2026-12-18 (Compose a material built on next: two hand tests; EM15 covers both in-game looks), EDGEmat session, 2026-12-18 (after-0.4.0 work on the branch next: #29 fixes and New colors built; three hand tests and EM15 added; M6 in progress), EDGEmat session, 2026-12-17 (CC3 and DC4 passed, the owner in REDcode's chat; only the hair and the go are left for 0.4.0), EDGEmat session, 2026-12-17 (the menu on a plain part passed by script; CC3's pictures on the results page), EDGEmat session, 2026-12-16 (EV4 passed; the menu on a plain part and #28 built, 0f4fabf; Linux after 0.4.0), EDGEmat session, 2026-12-16 (EDGEweb's rerun of the eyes and hair; HV4 held for the hair check in the game), EDGEmat session, 2026-12-15 (the owner's looks: SK4 passed, EV4 and HV4 failed and fixed in a7c9ee2), EDGEmat session, 2026-12-15 (the owner lifted the 2.51 hold; 0.4.0 waits on EM13 and the go), EDGEmat session, 2026-12-14 (the Current Tests page made, currentTests set; anchors: #edgemat, #EM13, one per test), EDGEmat session, 2026-12-13 (Layers on a prop's part passed: the owner's yes on step 5, EM11 done), EDGEmat session, 2026-12-12 (skin SK2 passed on EDGEweb's rerun; EDGEfab's grey car explained, not EDGEmat's), EDGEmat session, 2026-12-12 (EDGEweb's runs recorded: Wiki buttons passed, skin SK2 failed and fixed in 093232b, eyes EV1 to EV3 as expected; SK4 and EV4 into EM13), EDGEmat session, 2026-12-11 (eyes built, b9514c8: M5 step 4's special materials all built; its test for a script), EDGEmat session, 2026-12-11 (skin tones built, 0393600; #26 wiki buttons built and closed, dc0b0d1; both tests for a script), EDGEmat session, 2026-12-11 (HV2 again as expected on REDcode 37e5956; REDbridge #29 filed from EDGEfab's finding, 157b058), EDGEmat session, 2026-12-11 (REDcode #50 answered: fixed on its side, nothing for EDGEmat, d81d3a1), EDGEmat session, 2026-12-11 (Hair in the 3D view partly run by EDGEweb, HV4 into EM13; REDcode #50 filed, 4631efb), EDGEmat session, 2026-12-11 (#25 layerPart keep built and closed, ee488e4, for EDGEfab's FMd; layer check step 9 passed), EDGEmat session, 2026-12-10 (hair in View in 3D built, 5642c8f, its hand test for a script; #24 annotations built and closed), EDGEmat session, 2026-12-10 (the owner: the 2.51 hold holds for EDGEmat, 1e5fc71), EDGEmat session, 2026-12-10 (the Nexus account fixed: its gate met, b956940; EM10 is the go and the 2.51 question), EDGEmat session, 2026-12-09 (CC3 and DC4 linked to REDcode's side-by-side steps GS1 to GS7, 52b22de), EDGEmat session, 2026-12-09 (the owner's yes on CC1's pictures recorded, a3a4fed; CC3 waits on a side-by-side once the game runs on 2.51; EM14 for CC1 in the editor, not a gate), EDGEmat session, 2026-12-09 (Mesh decals in the 3D view partly run by EDGEweb; decal view check step 5, 6b07002; the owner's three looks as EM13)",
    "currentTestCount": {
-    "tests": 2,
-    "steps": 9,
+    "tests": 1,
+    "steps": 5,
     "refs": [
-     "EM21",
-     "EM22"
+     "EM21"
     ],
     "counted": "2026-12-30"
    }
