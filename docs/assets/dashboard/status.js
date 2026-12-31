@@ -2520,7 +2520,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "RN61",
-     "what": "Decide where two new requests go in REDnode's order: #74 (EDGEbuilder: hide, outline and pick an instanced mesh live, whole or one copy; the static reading is started and a plan proposed: one diagnostic build and a run, then three small steps, docs/world.md 'Instanced meshes (#74)') and #80 (EDGEnpc: the character creator on a stand-in, not started, needs a static reading first)",
+     "what": "Decide where three new requests go in REDnode's order: #74 (EDGEbuilder: hide, outline and pick an instanced mesh live, whole or one copy; the static reading is started and a plan proposed: one diagnostic build and a run, then three small steps, docs/world.md 'Instanced meshes (#74)') and #80 (EDGEnpc: the character creator on a stand-in, not started, needs a static reading first); and #82 (EDGEdirector: a spawned entity moved along timed keys on the game's thread, for a scene's moving camera; not urgent, outside EDGEdirector's first release; the shape fits the plugin, answered on the issue)",
      "since": "2026-12-30"
     },
     {
