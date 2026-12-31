@@ -39,7 +39,7 @@ Get it from REDcode's [releases page on GitHub](https://github.com/Edgemodders/R
 
 ## The window
 
-{% include shot.html caption="EDGEanim" src="/assets/shots/redcode/animation-tools-window.png" alt="The EDGEanim window over the game: the project line, Character with the Trauma Team medic picked and Spawn and Remove, Make a clip with the words, the model, the length and Generate with its price, and Custom animations with two clips." shows="The EDGEanim window over the game, with the Trauma Team medic spawned in front of V: the project line, Character, Make a clip with words typed in, and Custom animations listing two clips." %}
+{% include shot.html caption="EDGEanim" shows="The EDGEanim window over the game, with the Trauma Team medic spawned in front of V: the project line, Character, Make a clip with words typed in, and Custom animations listing two clips." %}
 
 | Part | What it does |
 |---|---|
@@ -69,7 +69,7 @@ About $0.50 on your Uthana account.
 6. Under **Custom animations**, your clip is listed with your words. Press **Stop**, then **Play** to see it again.
 7. Press **Remove** when you're done.
 
-{% include shot.html caption="A medic waving" src="/assets/shots/redcode/animation-tools-medic-waves.png" alt="The Trauma Team medic standing in front of V on a plaza, his right hand raised in a wave, with the EDGEanim window at the side." shows="In the game, the Trauma Team medic in front of V playing a made wave, with the EDGEanim window beside him." %}
+{% include shot.html caption="A medic waving" shows="In the game, the Trauma Team medic in front of V playing a made wave, with the EDGEanim window beside him." %}
 
 ## Try it: an animation for V
 
