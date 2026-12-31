@@ -11328,8 +11328,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "C3",
-      "title": "Chooms!: people, corporations and gangs post by themselves through REDagent, and gangs remember fights with V (content reviewed by the owner and code built 2026-11-25, Chooms! 0.2.0; Johnny Silverhand added 2026-11-29: comments only V sees, from the relic point, his cards reviewed by the owner; the gangs' and corporations' logos read from the player's game added 2026-12-02; 185 offline checks; the owner's test in the game next)",
-      "status": "built, tests pending"
+      "title": "Chooms!: people, corporations and gangs post by themselves through REDagent, and gangs remember fights with V (content reviewed by the owner and code built 2026-11-25, Chooms! 0.2.0; Johnny Silverhand added 2026-11-29: comments only V sees, from the relic point, his cards reviewed by the owner; the gangs' and corporations' logos read from the player's game added 2026-12-02; 185 offline checks; passed by EDGEweb's runs, all 19 steps, 2026-12-31)",
+      "status": "done"
      },
      {
       "id": "C4",
@@ -11406,7 +11406,7 @@ window.EDGE_STATUS = {
     "byRun": [
      "The phone in V's hand (all nine steps), EDGEweb's runs of 2026-12-28 and 29 on the 0.2.0 test build",
      "M4 test steps 1 to 7 (MB9), EDGEweb's runs of 2026-12-29 and 30",
-     "C3 steps 1 to 16 (MB6, Chooms!), EDGEweb's runs of 2026-12-30 and 31"
+     "C3, all 19 steps (Chooms!), EDGEweb's runs of 2026-12-30 and 31"
     ]
    },
    "handTests": [
@@ -11416,7 +11416,7 @@ window.EDGE_STATUS = {
      "steps": 10,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: steps 2 to 5 and 7 to 10, with their own keyboard and mouse and the game in front (the key, the cursor, taps on the phone in V's hand, the look at step 3); about 10 minutes. The key is F6 from 0.2.2 (the owner's choice, 2026-12-31: P was the game's perks key), in EDGEdeck's library for EDGEweb's next deploy with the fixes for EDGEweb's findings 2 to 4; on 0.2.1, now in the game, it is P. Step 1 and step 6's Esc passed by EDGEweb's run on 2026-12-31. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
+     "note": "Left for the owner: steps 2 to 5 and 7 to 10, with their own keyboard and mouse and the game in front (the key, the cursor, taps on the phone in V's hand, the look at step 3); about 10 minutes. On the owner's PC F6 is REDnode's Mod Manager key (their own setting), so EDGEphone gets none there: the owner picks the phone's key in the Mod Manager first. Steps 1 and 6's Esc passed by EDGEweb's run; on 0.2.2 (2026-12-31) EDGEweb's findings 2 and 3 are mended; finding 4 (Take out in the pause menu) and the key not told again after EDGEmobile restarts are mended on main (3374a3d), in EDGEdeck's library for the next deploy. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
      "ref": "MB10"
     },
     {
@@ -11446,12 +11446,10 @@ window.EDGE_STATUS = {
     },
     {
      "name": "C3 test (Chooms! posts by themselves)",
-     "waits": "script",
-     "ref": "MB6",
      "steps": 19,
-     "status": "partly run",
-     "ranBy": "owner",
-     "note": "EDGEweb runs steps 17 to 19 again after its next deploy, on Chooms! from c74cd4e (in EDGEdeck's library): the owner chose drawn marks for the Scavengers (the game has no logo) and Kang Tao (its wordmark unreadable small), built 2026-12-31, and accounts with a bundled picture are no longer read or counted, so 17 and 19 read 13 of 13. Passed by EDGEweb's runs: steps 1 to 16 (2026-12-30 and 31), 18 but for the Scavengers and 19 (2026-12-31, on the build before the marks). docs/design.md, C3 test"
+     "status": "passed",
+     "ranBy": "EDGEweb's run",
+     "note": "Passed by EDGEweb's runs in the game, on the owner's word of 2026-12-30 to finish what does not need them: steps 2 to 14 and 16 on 2026-12-30 (about $0.33); step 15 failed (Johnny's replies), was fixed (188b9f7) and passed on 2026-12-31 ($0.083); step 1 on 2026-12-31; steps 17 to 19 on 2026-12-31 on the drawn marks build (c74cd4e: the Scavengers and Kang Tao, the owner's choice), 13 of 13. Smaller things seen are in docs/design.md, C3 test"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -11597,7 +11595,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-31 evening (the owner's choices: F6 for the phone, drawn marks for the Scavengers and Kang Tao, the tutorial apps as folders; 0.2.2 and the marks build in EDGEdeck's library for EDGEweb's next deploy)",
+   "checkedBy": "EDGEmobile session, 2026-12-31 late (C3 passed by EDGEweb's runs, all 19 steps: C3 done; 0.2.2 with the menu and key fixes in EDGEdeck's library; the wiki's apps as tested samples)",
    "currentTestCount": {
     "tests": 3,
     "steps": 22,
