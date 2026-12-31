@@ -781,10 +781,11 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "The other tracks of a scene: weather, sound and camera. A weather clip changes the game's weather for its length; a sound clip plays a file of your own or one of the game's sounds; a camera clip is a shot the game's view cuts or glides to.",
    "built": "D6a Weather built on 2026-11-18 and D6b Audio on 2026-11-26; in 0.0.38 with the game app 0.7.3 today, on main; both passed in the game by EDGEweb's runs of 2026-12-28 and 29 (Tests H and I; the sound measured, not heard). D6c Camera: its plan in detail (https://edgemodders.github.io/EDGEdirector/d6c-camera.html) was agreed by the owner on 2026-12-30, and shots, cuts and glides were built the same day as 0.0.87 with the game app 0.13.0: a camera track, Shot from View, Through the Camera, and in the game two cameras that take turns. Passed by EDGEweb's runs that day: 23 of 23 steps in the editor and against the stand-in, and Test M in the owner's game, 14 of 14 (the lens was read two ways at first and is mended in 0.0.89: it is the angle over the picture's height, and the editor and the game frame a shot alike for two lenses).",
    "left": [
-    "Moving shots (a camera along keys, a set's path, or a REDcode clip's camera): the plan was written on 2026-12-30 (https://edgemodders.github.io/EDGEdirector/moving-shots.html), then the build"
+    "Moving shots (https://edgemodders.github.io/EDGEdirector/moving-shots.html, agreed 2026-12-30): keys from the view are built as 0.0.90 with the game app 0.14.0, not run in the editor or the game. Left: its round by script (17 steps), Test N in the game (10 steps; its first four say whether the game app may go on moving the camera itself), then a camera along a set's path and Shot from the Clip"
    ],
    "waitsOn": [
-    "The owner: the answers to the plan's six questions, MS1 to MS6 (DR31)"
+    "A script: the Moving shots round in the editor",
+    "The owner: the word for the game app 0.14.0 test build in the EDGEdeck library, then Test N (DR32)"
    ],
    "links": [
     {

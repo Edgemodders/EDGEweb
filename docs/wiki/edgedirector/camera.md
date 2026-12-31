@@ -20,6 +20,7 @@ A scene can take the game's view. Each clip on the **camera track** is a **shot*
 | [Make a shot](#make-a-shot) | |
 | [Through the Camera](#through-the-camera) | |
 | [A shot's numbers](#a-shots-numbers) | |
+| [A shot that moves](#a-shot-that-moves) | |
 | [In the game](#in-the-game) | |
 | [What it does not do yet](#what-it-does-not-do-yet) | |
 
@@ -71,11 +72,33 @@ Shots need the game app 0.13.0 or later. If V is ever left without a view, switc
 
 A glide that starts from V's own view passes through V's body on its way out: for about half a second V's clothes fill the bottom of the picture. The inspector says so on such a shot.
 
+## A shot that moves
+
+**Built on 2026-12-30 (0.0.90 with the game app 0.14.0), not tested yet:** its rules pass their automated tests and the page was looked at in a browser. It has not run in the editor or in the game, and how smooth the move is in the game is not known.
+
+A shot can move while it is held. The shot's own place is its first key; add later ones:
+
+1. Select the shot's clip and switch **Through the Camera** on.
+2. Put the playhead later in the shot, move the view to where the camera should be by then, and press **Key from View**.
+
+The camera travels from the shot's place to each key in turn, turning and changing its lens on the way, and holds the last key. Each key is a small diamond on the clip, and with Through the Camera off the preview draws the camera's way as a line with a small camera shape at each key.
+
+| In the inspector | What |
+|---|---|
+| **Key 2 at (s)**, **Key 2 lens (°)** | A key's time in the shot, and its lens |
+| **Go to Key 2** | Puts the playhead on the key. Moving the view there, with Through the Camera on, changes the key's place and look |
+| **Remove Key 2** | Takes the key out |
+| **Ease** | **Smooth** (slow out and slow in) or **Linear** (an even speed) |
+
+Between keys a moved view goes back when you let go: a change is always made at a key. A shot that aims at an actor keeps the actor in the middle all the way; only its place and lens are keyed. A key past the clip's end is never reached, and the inspector says so.
+
+In the game the game app moves the camera itself, a step at a time. Pause holds it where it is.
+
 ## What it does not do yet
 
 | Thing | State |
 |---|---|
-| A camera that moves while a shot is held, along keys or a path | Planned as its own part, after the shots are tested in the game |
+| A camera that travels a path drawn in EDGEbuilder, and a camera keyed in REDcode on a clip of your own | Planned, after moving shots are tested in the game |
 | A V with a head in a shot | Waits on V acting in a scene |
 | Holding V still during a shot | Not built |
 | A shot at a pin | Not built |
