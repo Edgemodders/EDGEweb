@@ -56,7 +56,7 @@ For anything that is part of the city. EDGEbuilder's camera flies free while V s
 | 3. Swap | REDcode or EDGEmat | Press **Pack and Play** |
 | 4. Look | REDcode | Press **Show in Game** again. The camera flies back, and your change is there |
 
-{% include shot.html src="/assets/shots/redcode/live-editing-sign.png" caption="A recolored sign, live" shows="A neon sign in Night City seen from EDGEbuilder's camera, its frame in a new colour, with REDcode's sector view beside it showing the same sign picked." %}
+{% include shot.html src="/assets/shots/redcode/live-editing-sign.png" caption="A recolored sign, live" alt="Above, a neon KARAOKE sign high over Little China seen from EDGEbuilder's camera in the game, its flat board now ochre, with EDGEbuilder's window naming it as entry 3600. Below, REDcode's 3D view of the same part of the city with the same sign, #3600, picked in blue." shows="A neon sign in Night City seen from EDGEbuilder's camera, its board in a new colour, and under it REDcode's sector view with the same sign picked." %}
 
 **Try it.** Open `exterior_-6_4_0_2.streamingsector` in REDcode and find `neon_24_open_arrow_a.mesh`, a glowing arrow high over Little China. Change the colour of its flat frame a few times with the loop. This is how the loop was first tested, on game 2.51: four changes to that sign in about eight minutes, with V almost 4 km away and no restart.
 
