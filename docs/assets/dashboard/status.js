@@ -13007,7 +13007,7 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "FX32",
      "ranBy": "script",
-     "note": "Left for the owner: steps 1, 4 and 6, the list, Connect Claude Code and Connect Claude Desktop (4 and 6 write their real settings). 2026-12-30: steps 2, 3, 5, 7 and 8 skipped, not tried: the owner has none of Codex, Gemini CLI, Cursor, Windsurf and OpenCode (their words on REDcode's Current Tests page, relayed by EDGEweb). Left for the owner: steps 1, 4 and 6 (Claude Code and Claude Desktop). Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
+     "note": "Left for the owner: steps 4 and 6, Connect Claude Code and Connect Claude Desktop (they write their real settings). Step 1, the list, passed by EDGEweb's run on 0.1.1, 2026-12-30 (rows also for the assistants they do not use, whose commands or folders are still on the PC). 2026-12-30: steps 2, 3, 5, 7 and 8 skipped, not tried: the owner has none of Codex, Gemini CLI, Cursor, Windsurf and OpenCode (their words on REDcode's Current Tests page, relayed by EDGEweb). Left for the owner: steps 1, 4 and 6 (Claude Code and Claude Desktop). Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
     },
     {
      "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.4)",
@@ -13467,7 +13467,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX32",
-     "what": "In the F5 window: Connect an Assistant, then Connect Claude Code and Claude Desktop, and ask Claude Desktop to find blue sparks (3 steps; they write your real settings, Claude Desktop's after a backup; on the Current Tests page)",
+     "what": "In the F5 window: Connect an Assistant, then Connect Claude Code and Claude Desktop, and ask Claude Desktop to find blue sparks (2 steps; they write your real settings, Claude Desktop's after a backup; on the Current Tests page)",
      "since": "2026-12-27"
     }
    ],
@@ -13480,7 +13480,7 @@ window.EDGE_STATUS = {
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
     "tests": 3,
-    "steps": 9,
+    "steps": 8,
     "refs": [
      "FX32",
      "FX33"
