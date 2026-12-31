@@ -7,7 +7,7 @@ window.EDGE_PHASES["EDGEmat"] = {
    "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed but two steps of that one, about names, which go to a script.",
    "left": [
     "A new surface when no game surface fits (step T3): its core and a check project are built. The check in the game is next, then the UI and the MCP tool",
-    "A REDnode service for Match a Picture (step T4). Not started",
+    "Match a Picture as a REDnode service for other apps (step T4): built, and passed outside the game. Its run in the game is next, and needs the owner",
     "The phase's own test: a Blender model with a generated and a game material, in two looks, in the game, once in the UI and once by asking Claude"
    ],
    "waitsOn": [
