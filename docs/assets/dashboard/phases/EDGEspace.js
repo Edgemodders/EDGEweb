@@ -417,13 +417,13 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30 and not run in the game. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30; their first run in the game on 2026-12-31 showed them black, and they are mended. Nothing is released.",
    "left": [
     "The test of solid objects in the game, objects V can walk on, and the Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "EDGEweb's next test session in the game: solid objects, 15 steps"
+    "A yes from the owner to put the mended test level of solid objects in the game"
    ],
    "links": [
     {
@@ -781,14 +781,14 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B3: solid objects (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "not run",
+     "status": "failed",
      "ref": "ES18",
      "time": "about 20 minutes",
      "cost": "nothing",
-     "what": "Whether solids show in their own colours and light, with and without points on them, near, large and 2 km away; and which of eight other looks suits best.",
+     "what": "Whether solids show in their own colours and light, with and without points on them, near, large and 2 km away; and which of five other brightnesses suits best.",
      "needs": [
       "REDnode, and EDGEspace for REDnode 0.1.0 (in the dev PC's game)",
-      "The level Solid Objects (in the dev PC's game since 2026-12-31)"
+      "The mended level Solid Objects, put in through EDGEdeck before the game starts (it waits for the owner's yes)"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. Do not save inside the level. If anything goes wrong, load your own save.",
      "steps": [
@@ -854,8 +854,8 @@ window.EDGE_PHASES["EDGEspace"] = {
       },
       {
        "n": "13",
-       "do": "Go back to the arrival and turn left. Eight crates stand in a line, 16 m away, number 1 the farthest to the left. Write for each: does it show, are its colours those of the crate of step 3, and is it brighter or darker? Which one looks best?",
-       "expect": "Which of the eight looks best, in your words."
+       "do": "Go back to the arrival and turn left. Five crates stand in a line, 16 m away, number 1 the farthest to the left, each brighter than the one before.",
+       "expect": "Look: which one looks best beside the points and the ground's lines, and is it better than the crate of step 3?"
       },
       {
        "n": "14",
@@ -867,7 +867,8 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Press F10 and click **Leave**.",
        "expect": "V stands on the street of the start."
       }
-     ]
+     ],
+     "result": "Run by EDGEweb on 2026-12-31: 11 of 15 steps as expected. Steps 4, 5, 6 and 9 failed, because the solids were black. Mended the same day; the second run needs steps 1, 2, 4, 5, 6, 8, 9, 11, 13 and 15, and a look at a crate whose picture repeats."
     }
    ]
   }
