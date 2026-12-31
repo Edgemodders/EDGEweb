@@ -11174,7 +11174,7 @@ window.EDGE_STATUS = {
      "steps": 11,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "(MB9) Steps 1 to 7 passed by EDGEweb's runs in the game (step 1 on 2026-12-29; 2 to 7 on 2026-12-30 on REDnode 0.107.0, whose tools reach inside EDGEphone's screen; handoff MB9-M4-r1). Left for the owner: step 3's look (how the switch feels, a matter of taste) and steps 8 to 11 on the Android phone; about 10 minutes. Seen by the way, unverified: Night City Now's page kept REDnode's \"is off\" after its package was switched on, until opened again. Test builds through EDGEdeck: EDGEmobile and EDGEphone 0.2.0 from b2007fe (2026-12-30), Chooms! and Night City Now from dda1698. docs/design.md, M4 test; on the Current Tests page (#MB9)"
+     "note": "Left for the owner: step 3's look in the game (does switching apps along the bar feel right? a matter of taste), and steps 8 to 11 on the real Android phone (Night City Now with Share a postcard, the postcard's look, the swipe along the bar and its look, Chooms! on the phone); about 10 minutes. Steps 1 to 7 passed by EDGEweb's runs (2026-12-29 and 30, REDnode 0.107.0; handoff MB9-M4-r1). Seen by the way, unverified: Night City Now's page kept REDnode's \"is off\" after its package came on. docs/design.md, M4 test; Current Tests #MB9"
     },
     {
      "name": "M5 test (installing the app on the phone)",
@@ -11183,7 +11183,7 @@ window.EDGE_STATUS = {
      "steps": 9,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB7) On the owner's Android phone, with the game running and EDGEmobile's tunnel started; about 10 minutes; 2 look steps; all 9 left. Ready since 2026-12-23 (EDGEmobile and EDGEphone 0.1.0 then; 0.2.0 since the deploy of 2026-12-28, as good for this test) (the loader is on the web, live at mobile.edgemodders.ai from 711f6b5). Built 2026-12-21; tests/loader.mjs, 18 checks in headless Chrome, passed (203 offline in all). docs/design.md, M5 test; on the Current Tests page (#MB7)"
+     "note": "Left for the owner: all 9 steps, on the real Android phone (removing the old app, scanning, Not now, installing, the icon's look, Scan on the icon, the offline screen, airplane mode), with the game running and EDGEmobile's tunnel started; about 10 minutes, 2 looks. Nothing in it can run without the phone. The loader is live at mobile.edgemodders.ai since 711f6b5 (2026-12-21); 18 checks in headless Chrome passed. docs/design.md, M5 test; Current Tests #MB7"
     },
     {
      "name": "C3 test (Chooms! posts by themselves)",
@@ -11192,7 +11192,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "not run",
      "ranBy": "owner",
-     "note": "(MB6) The owner's, in the game; all 19 steps left; no longer held by game 2.51 (the owner's framework builds and REDnode 0.92.0 in the game, 2026-12-11; REDnode session: the #61 fight events load on 2.51 but no fight has run yet, so step 12 is their first check; REDbridge from a REDnode app works through the shared bridge, kernel.bridge() itself not yet called, for steps 17 to 19); it holds up C3 and so C4 and Chooms!'s release, not EDGEmobile and EDGEphone's (released first, the owner's choice of 2026-12-18). docs/design.md, C3 test; REDnode 0.73.1 and REDagent 0.4.6 released and in the game on the PC (2026-11-25), and Chooms! requires 0.73.1; the latest Chooms! (the fights code, the in-game dropdowns, the corporation and gang profile pictures) deployed to the PC 2026-11-28; steps 13 to 16 for Johnny Silverhand added 2026-11-29 (a save past Playing for Time needed); steps 17 to 19 for the gangs' and corporations' logos read from the game through REDbridge added 2026-12-02 (REDbridge and the bridge permission needed). Johnny, the logos and the latest dossier pictures deployed to the PC 2026-12-02. Deployed again for the test on 2026-12-12 at the owner's ask (main bdb156f: EDGEmobile and EDGEphone 0.1.0, Chooms! 0.2.0, beside REDnode 0.92.0 and REDagent 0.4.7). Stands as written with REDnode 0.102.1 in the game: nothing in REDnode's changelog since 0.84.0 touches what Chooms! calls. Deployed again on 2026-12-23 at the owner's word (main 34b3715, with the dossier pictures of 2026-12-22) after the game folder's repair; REDagent in REDnode's own folder, REDbridge not installed (step 17 gets it)"
+     "note": "EDGEweb runs the free steps in the game tonight (2026-12-30; 2, 10, 11, 13, 16, 18, 19, and 1 and 17 if the assistant and REDbridge are already allowed). Left for the owner, unless EDGEweb's rules let it run them: the paid steps 3 to 9, 12, 14 and 15 (agent.ask on the owner's Anthropic key, roughly $0.70 to $2 in all, mostly step 8; the $2 cap stops it), the grants in steps 1 and 17 if not given already, and the voice in the looks of 3, 4, 7 and 14 if judged taste. Updated with what EDGEweb ran. docs/design.md, C3 test; Current Tests #MB6"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -11307,17 +11307,17 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "MB6",
-     "what": "Run the C3 test in the game: Chooms! posts by themselves (docs/design.md, C3 test; 19 steps, written out on the C3 phase page; step 12, fights, can go with REDnode's fight events test; about 30 minutes; it spends from your Anthropic key, up to the $2 cap)",
+     "what": "C3, Chooms! posts by themselves: EDGEweb runs the free steps in the game tonight. Left for you: your go for the paid steps (3 to 9, 12, 14, 15; they spend up to the $2 cap from your Anthropic key), allowing Chooms! the assistant and REDbridge if not yet allowed, and the voice in the posts' looks. On the Current Tests page (#MB6)",
      "since": "2026-11-25"
     },
     {
      "ref": "MB9",
-     "what": "Finish the M4 test: step 3's look in the game (does switching apps along the bar feel right?) and steps 8 to 11 on your Android phone (Night City Now, Share a postcard, the swipe, Chooms!); about 10 minutes, 3 looks. Steps 1 to 7 passed by EDGEweb's runs. On the Current Tests page (#MB9)",
+     "what": "Left for you in the M4 test: step 3's look in the game, and steps 8 to 11 on your Android phone; about 10 minutes. Steps 1 to 7 passed by EDGEweb's runs. On the Current Tests page (#MB9)",
      "since": "2026-12-28"
     },
     {
      "ref": "MB7",
-     "what": "Run the M5 test on your Android phone: installing EDGEmobile's app (docs/design.md, M5 test; 9 steps, 2 of them looks; about 10 minutes, with the game running and the tunnel started). On the Current Tests page",
+     "what": "Left for you: the M5 test on your Android phone, all 9 steps (installing EDGEmobile's app; about 10 minutes, with the game running and the tunnel started). On the Current Tests page (#MB7)",
      "since": "2026-12-23"
     },
     {
@@ -11338,7 +11338,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-30 (M4's steps 2 to 7 passed by EDGEweb's run; the key and taps 0.2.1 in EDGEdeck's library, waiting for the deploy)",
+   "checkedBy": "EDGEmobile session, 2026-12-30 evening (each open test says what is left for the owner; EDGEweb runs C3's free steps tonight; M4's steps 1 to 7 passed by its runs)",
    "currentTestCount": {
     "tests": 3,
     "steps": 33,
