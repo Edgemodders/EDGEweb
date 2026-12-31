@@ -12252,6 +12252,10 @@ window.EDGE_STATUS = {
       ]
      },
      {
+      "what": "The terrain editor's 12-step test (T1, built 2026-12-30 at b982f6c; docs/testing.md): not run, a script's",
+      "refs": []
+     },
+     {
       "what": "The wiki book's 5-step test (docs/testing.md): all 5 steps as expected by EDGEweb's script on the night of 2026-12-24",
       "refs": [],
       "done": "2026-12-25"
