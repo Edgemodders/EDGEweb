@@ -50,7 +50,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "summary": "EDGEnpc as a tool of its own: its own repository, and four side bar views, Desk, Project, Library and Game Assets, with Filter in each and Search on the game's clothes.",
    "built": "On main, not released. All 12 steps of the views' test have passed.",
    "left": [
-    "NP2, connecting EDGEnpc to Claude Code, which is the owner's"
+    "Left for the owner: connecting EDGEnpc to Claude Code (NP2)"
    ],
    "refs": [
     "NP2"
@@ -159,7 +159,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "summary": "Clothes from mods: see what a clothing mod holds, piece by piece, then put its clothes on a character. From CyberTrim by ratstick, with the author's permission.",
    "built": "The first of three parts, on main, not released: Game Assets lists a clothing mod's pieces, slots, colors, sizes and the bodies they fit. The mod is only read.",
    "left": [
-    "Try it on published clothing mods with refits (NP3)",
+    "Left for the owner: their own look at a published clothing mod (NP3)",
     "Clothes from several mods in the Wardrobe, and an NPC that takes along only what it wears (agreed 2026-12-29, after the owner's tests)",
     "Trimming a mod, asked of EDGEdeck as its #22"
    ],
@@ -186,7 +186,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "cost": "nothing",
      "what": "A clothing mod added to Game Assets lists its pieces, colors and refits, and the mod itself is not changed.",
      "needs": [
-      "EDGEnpc main ca72919 or newer",
+      "EDGEnpc main 9db422c or newer",
       "REDcode with its game path set",
       "For step 10, a clothing mod with refits"
      ],
@@ -252,7 +252,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "**Look:** are the pieces, the colors and the bodies what the mod's page says?"
       }
      ],
-     "result": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30. Step 10: two published mods read the same as CyberTrim shows them, 2026-12-30; the owner's look is left.",
+     "result": "Left for the owner: step 10, their own look at one of the two mods they downloaded; both read the same as CyberTrim shows them, 2026-12-30. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30.",
      "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\"",
      "ref": "NP3"
     }
@@ -262,7 +262,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "summary": "See the whole design, face, hair and clothes, as the running game draws it, with the view going to the part being changed.",
    "built": "On main, not released: the design built as an NPC and shown in the Shadow Box, and the views. Seen in the game by script 2026-12-30: the designs are right. Not yet used from the Character tab in the game.",
    "left": [
-    "The test in the game (NP4)",
+    "Left for the owner: the test from the Character tab, in the game (NP4)",
     "Live editing on a stand-in"
    ],
    "waitsOn": [
@@ -290,7 +290,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "cost": "nothing",
      "what": "The game draws the whole design, and the view goes to what is changed.",
      "needs": [
-      "EDGEnpc main a359c16 or later",
+      "EDGEnpc main 2378881 or later",
       "REDnode and the Shadow Box in the game",
       "The EDGEnpc session, which runs it with you"
      ],
