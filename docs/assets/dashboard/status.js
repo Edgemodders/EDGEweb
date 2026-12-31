@@ -12790,7 +12790,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: solid objects are built, and mended after two runs in the game, walkable ones and the Blackwall are not built. The bake, the app that takes V into a level, and many objects have passed in the game. There is no release plan"
+     "The rest of a level: walkable objects and the Blackwall are not built. The bake, the app that takes V into a level, many objects and solid ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12800,7 +12800,8 @@ window.EDGE_STATUS = {
      "E4: Show What to Know, and models side by side, passed by EDGEweb's run on 2026-12-30",
      "E5: the opening view, and light and points on a solid, passed by EDGEweb's run on 2026-12-31",
      "B1: the first visit to a level, passed by EDGEweb's runs on 2026-12-29",
-     "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30"
+     "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30",
+     "B3: solid objects, passed by EDGEweb's runs on 2026-12-31"
     ]
    },
    "handTests": [
@@ -12918,11 +12919,10 @@ window.EDGE_STATUS = {
     {
      "name": "B3: solid objects (EDGEspace for REDnode 0.1.0, the level Solid Objects)",
      "steps": 15,
-     "status": "failed",
-     "note": "Left for the owner: only the yes to put the third test level in the game (through EDGEdeck, with the game closed); EDGEweb then runs the 11 steps that are left by script. EDGEspace docs/testing.md. Run by EDGEweb twice on 2026-12-31. Right in both: shapes, places, turns, closed on every side, points whole, near and far, 94 to 103 frames a second. Not right: the solids were black, in run 1 by their material and in run 2 by its brightness, which gives no light at 0. A crate a little brighter in run 2 looked right on every side, close to the editor's colours; every solid has that brightness now",
-     "waits": "owner",
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. A level of 20 objects: solids, points on solids, pictures, large and far ones. Passed by EDGEweb's runs on 2026-12-31. In the first two the solids were black, by their material and then by its brightness; in the third (REDnode 0.107.2) every one showed its own colours and light, close to the editor's, up to a pyramid 2 km away",
      "ref": "ES18",
-     "ranBy": "EDGEweb's two runs in the game, 2026-12-31"
+     "ranBy": "EDGEweb's three runs in the game, 2026-12-31"
     },
     {
      "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
@@ -12942,9 +12942,7 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [
-    "The owner's yes to the third test level of solid objects taking the second one's place in the game (ES18)"
-   ],
+   "waitingOn": [],
    "ownerActions": [
     {
      "ref": "ES1",
@@ -13048,8 +13046,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES18",
-     "what": "Say yes to the third test level Solid Objects taking the second one's place in the game, through EDGEdeck, with the game closed. EDGEweb then runs the 11 steps that are left of B3: do solid objects show their own colours and light now? (In two runs they were black; a crate in the second one showed the brightness that works, and all have it now)",
-     "since": "2026-12-30"
+     "what": "Solid objects (B3): the third test level is in the game since 2026-12-31, on your yes to EDGEweb, and the test passed the same day",
+     "since": "2026-12-30",
+     "done": "2026-12-31"
     },
     {
      "ref": "ES19",
