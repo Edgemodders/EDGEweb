@@ -12897,8 +12897,8 @@ window.EDGE_STATUS = {
      "name": "B3: solid objects (EDGEspace for REDnode 0.1.0, the level Solid Objects)",
      "steps": 15,
      "status": "failed",
-     "note": "Left for the owner: only the yes to put the mended test level in the game (through EDGEdeck, with the game closed); EDGEweb then runs the 11 steps that are left by script. EDGEspace docs/testing.md. Run by EDGEweb on 2026-12-31: 11 of 15 steps as expected (shapes, places, turns, closed on every side, points whole, near and far, 94 to 103 frames a second). Steps 4, 5, 6 and 9 not, for one reason: the solids' material stays black in a level's darkness. Mended the same day with another of the game's materials, which showed every side in its own colour in the same run; its brightness is worked out from the pictures and not seen in the game yet",
-     "waits": "owner",
+     "note": "EDGEspace docs/testing.md. Run by EDGEweb on 2026-12-31: 11 of 15 steps as expected (shapes, places, turns, closed on every side, points whole, near and far, 94 to 103 frames a second). Steps 4, 5, 6 and 9 not, for one reason: the solids' material stays black in a level's darkness. Mended the same day with another of the game's materials, which showed every side in its own colour in the same run; its brightness is worked out from the pictures and not seen in the game yet. The mended level is in the dev PC's game since 2026-12-31, on the owner's yes: run 2, the 11 steps that are left, is next",
+     "waits": "script",
      "ref": "ES18",
      "ranBy": "EDGEweb's run in the game, 2026-12-31"
     },
@@ -12921,7 +12921,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's yes to the mended test level of solid objects taking the first one's place in the game (ES18)"
+    "EDGEweb's next test session in the game: the mended level of solid objects, 11 steps (ES18)"
    ],
    "ownerActions": [
     {
@@ -13026,7 +13026,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES18",
-     "what": "Say yes to the mended test level Solid Objects taking the first one's place in the game, through EDGEdeck, with the game closed. EDGEweb then runs what is left of B3, 11 steps: do solid objects show their own colours and light now? (In the first run they were black)",
+     "what": "The mended level of solid objects (B3, second run): in the game since 2026-12-31, on your yes. EDGEweb runs the 11 steps that are left in the next test session you allow (Current Tests page, ES18). Nothing else for you to do",
      "since": "2026-12-30"
     },
     {
@@ -13051,9 +13051,11 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 1,
+    "steps": 11,
+    "refs": [
+     "ES18"
+    ],
     "counted": "2026-12-31"
    }
   },

@@ -423,7 +423,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "A yes from the owner to put the mended test level of solid objects in the game"
+    "EDGEweb's next test session in the game: the mended level of solid objects, 11 steps"
    ],
    "links": [
     {
@@ -788,7 +788,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "what": "Whether solids show in their own colours and light, with and without points on them, near, large and 2 km away; and which of five other brightnesses suits best.",
      "needs": [
       "REDnode, and EDGEspace for REDnode 0.1.0 (in the dev PC's game)",
-      "The mended level Solid Objects, put in through EDGEdeck before the game starts (it waits for the owner's yes)"
+      "The mended level Solid Objects (in the dev PC's game since 2026-12-31)"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. Do not save inside the level. If anything goes wrong, load your own save.",
      "steps": [
