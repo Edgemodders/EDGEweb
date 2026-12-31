@@ -12747,7 +12747,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 19,
+   "ownerSeq": 20,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12795,7 +12795,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: walkable objects and the Blackwall are not built. The bake, the app that takes V into a level, many objects and solid ones have passed in the game. There is no release plan"
+     "The rest of a level: walkable objects are built and not tested in the game, and the Blackwall is not built. The bake, the app that takes V into a level, many objects and solid ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12922,6 +12922,14 @@ window.EDGE_STATUS = {
      "ref": "ES11"
     },
     {
+     "name": "B4: walkable objects (EDGEspace for REDnode 0.1.0, the level Walkable Objects)",
+     "steps": 17,
+     "status": "not run",
+     "note": "Left for the owner: only the yes to put the test level in the game (through EDGEdeck, with the game closed); EDGEweb then runs the steps by script. EDGEspace docs/testing.md. 14 objects: ramps, stairs and platforms, as solids and as points, a crate that stops V and one that does not, a gate and a large ramp. Built on 2026-12-31 and checked outside the game: the shapes follow the game's own to the last byte, and PhysX, the physics engine the game uses, loads them and walks a figure over them",
+     "waits": "owner",
+     "ref": "ES20"
+    },
+    {
      "name": "B3: solid objects (EDGEspace for REDnode 0.1.0, the level Solid Objects)",
      "steps": 15,
      "status": "passed",
@@ -12947,7 +12955,9 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [],
+   "waitingOn": [
+    "The owner's yes to put the test level of walkable objects in the game (ES20)"
+   ],
    "ownerActions": [
     {
      "ref": "ES1",
@@ -13060,6 +13070,11 @@ window.EDGE_STATUS = {
      "what": "The editor's opening view, and light and points on a solid (E5): EDGEweb runs its 6 steps, no game needed (Current Tests page, ES19). Nothing for you to do",
      "since": "2026-12-30",
      "done": "2026-12-31"
+    },
+    {
+     "ref": "ES20",
+     "what": "Say yes to putting the test level Walkable Objects in the game, through EDGEdeck, with the game closed. It is in EDGEdeck's library, switched off. EDGEweb then runs its 17 steps in the next test session you allow: does V stand on ramps, stairs and platforms, and get stopped by a crate?",
+     "since": "2026-12-31"
     }
    ],
    "risks": [

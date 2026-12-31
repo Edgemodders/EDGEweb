@@ -417,9 +417,9 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built since 2026-12-31 and not run in the game. Nothing is released.",
    "left": [
-    "Objects V can walk on, and the Blackwall at the edges",
+    "The test of walkable objects in the game, and the Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -432,7 +432,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "url": "https://edgemodders.github.io/EDGEspace/design.html"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "tests": [
     {
      "name": "E3: Bake Level (0.1.0)",
@@ -866,7 +866,111 @@ window.EDGE_PHASES["EDGEspace"] = {
       }
      ],
      "result": "Run by EDGEweb three times on 2026-12-31. In the first two the solids were black, by their material and then by its brightness. In the third every step was as expected."
+    },
+    {
+     "name": "B4: walkable objects (EDGEspace for REDnode 0.1.0)",
+     "where": "in the game",
+     "status": "not run",
+     "ref": "ES20",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "Whether V stands on ramps, stairs and platforms, solid or made of points, is stopped by a walkable object, and still passes through one that is not.",
+     "needs": [
+      "REDnode, and EDGEspace for REDnode 0.1.0 (in the dev PC's game)",
+      "The level Walkable Objects, put in through EDGEdeck before the game starts (it waits for the owner's yes)"
+     ],
+     "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. Do not save inside the level. If anything goes wrong, load your own save.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10 and switch on **EDGEspace** in the launcher.",
+       "expect": "Its window lists `Walkable Objects`."
+      },
+      {
+       "n": "2",
+       "do": "Click **Enter** beside `Walkable Objects`. Close the overlay with F10.",
+       "expect": "V stands in the level within about 15 seconds."
+      },
+      {
+       "n": "3",
+       "do": "Look ahead.",
+       "expect": "Look: do three ways up stand side by side about 12 m away, each to a platform 2 m high: a ramp (left), stairs (middle) and a ramp of points (right)?"
+      },
+      {
+       "n": "4",
+       "do": "Walk up the left ramp onto its platform, and stand still there for 10 seconds.",
+       "expect": "Look: does V walk up without a jump, and stand on the platform, neither sunk into it nor floating?"
+      },
+      {
+       "n": "5",
+       "do": "Walk on over the platform's far edge.",
+       "expect": "V drops 2 m and lands on the ground."
+      },
+      {
+       "n": "6",
+       "do": "Walk up the stairs in the middle, without jumping, onto their platform.",
+       "expect": "Look: does V go up without getting stuck?"
+      },
+      {
+       "n": "7",
+       "do": "Walk up the ramp of points on the right, onto its platform.",
+       "expect": "Look: do the points hold V, as the left ramp did?"
+      },
+      {
+       "n": "8",
+       "do": "Two crates stand farther right. Walk into the left one.",
+       "expect": "It stops V."
+      },
+      {
+       "n": "9",
+       "do": "Jump or climb onto that crate.",
+       "expect": "V stands on it."
+      },
+      {
+       "n": "10",
+       "do": "Walk into the right crate.",
+       "expect": "V passes through it."
+      },
+      {
+       "n": "11",
+       "do": "A ramp turned an eighth stands to the left of the first. Walk to its low end, the one nearest the arrival, and up it.",
+       "expect": "V goes up."
+      },
+      {
+       "n": "12",
+       "do": "Walk through the middle of the great ring ahead.",
+       "expect": "Nothing stops V."
+      },
+      {
+       "n": "13",
+       "do": "Walk into the ring's body, 8 m right of its middle.",
+       "expect": "V is stopped by it or climbs on it, and does not pass through."
+      },
+      {
+       "n": "14",
+       "do": "The great ramp stands ahead to the right, 20 m wide and 10 m high at its far end. Run up it, crouch, slide and jump on it, then come back down. **Do not go over its far edge**: the fall is 10 m.",
+       "expect": "Look: does V stay on it the whole time?"
+      },
+      {
+       "n": "15",
+       "do": "Only if step 4, 6, 8 or 14 failed: three spares stand to the left of the turned ramp, two ramps and a crate. Walk up each ramp and into the crate.",
+       "expect": "Write for each whether it holds V."
+      },
+      {
+       "n": "16",
+       "do": "Look: does the game run as smoothly here as in Solid Objects? Write the frame rate if you can see it.",
+       "expect": "As the step says."
+      },
+      {
+       "n": "17",
+       "do": "Press F10 and click **Leave**.",
+       "expect": "V stands on the street of the start."
+      }
+     ]
     }
+   ],
+   "waitsOn": [
+    "A yes from the owner to put the test level of walkable objects in the game"
    ]
   }
  }
