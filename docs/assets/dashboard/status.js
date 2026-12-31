@@ -4463,8 +4463,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "TS",
-      "title": "Terrain (step 11, REDbridge #34, for EDGEmap's T3 and EDGEworld's W4; the owner put it next on 2026-12-28). Step 1, collision, built on main 2026-12-28 (bd85af9): a terrain object (a greyscale height PNG with origin, spacing and range) becomes the game's own terrain collision cells; a game cell baked again comes back within 1 mm; not yet tried in the game. Next: the surface meshes, then the far stand-in, later roads and plants Step 1 seen in the game on 2026-12-30: V walked up a ramp of it.",
-      "status": "in progress"
+      "title": "Terrain for EDGEmap and EDGEworld (#34): step 1, collision, seen in the game (RB5); step 2, the surface (a mesh per cell on the game's terrain layout and material, its textures and layer mask), built on main on 2026-12-31 (0c4a1d8), checked offline, not yet seen in the game; step 3, the far stand-in, after that look",
+      "status": "built, tests pending"
      },
      {
       "id": "WC",
@@ -4473,8 +4473,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#36",
-      "status": "built, tests pending",
-      "title": "project.import with layout \"template\": a model over a template mesh takes its whole vertex layout (the particle mesh's stream 4 as zeros, its layout hash and render masks), for EDGEfx's 3D effects. Built on main on 2026-12-30 (719e366). In the game (EDGEfx, 2026-12-30) a plain import drew too: the real cause was EDGEfx GLBs with no vertex colour, written as zeros; a model import now warns about that (9339633). Open until EDGEfx retests its 20-piece burst (about 03:00). Rides in 0.26.0"
+      "status": "done",
+      "title": "project.import with layout \"template\" (the template's whole vertex layout) and a warning for a submesh with no vertex colour, for EDGEfx's 3D effects. On main (719e366, 9339633). In the game (2026-12-30) the real cause of invisible pieces was GLBs with no COLOR_0; a 20-emitter effect crashed whatever the import, which is the effect's. Closed 2026-12-31 at EDGEfx's word. Ships in 0.26.0"
      }
     ]
    },
@@ -4497,7 +4497,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; every hand test of the release's builds has passed; #36 rides in it, seen in the game by EDGEfx; the owner's go is left)"
+    "gatesBy": "REDbridge session (GPL borders), 2026-12-31 (every hand test of the release's builds has passed; #36 seen in the game by EDGEfx; terrain step 2, the surface, rides in it checked offline and not yet seen in the game, marked so in its notes; the owner's go is left)"
    },
    "handTests": [
     {
@@ -4858,7 +4858,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (#36: the in-game finding and the vertex colour warning)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-31 (#33 and #36 closed; terrain step 2 built on main)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,

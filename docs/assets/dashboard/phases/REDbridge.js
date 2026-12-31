@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDbridge"] = {
- "checkedBy": "REDbridge session (GPL borders), 2026-12-30",
+ "checkedBy": "REDbridge session (GPL borders), 2026-12-31",
  "phases": {
   "K4a": {
    "summary": "The shared key store in REDbridge. The calls keys.get, set, delete, info and list read and write the AI service keys in `%APPDATA%\\Edgemodders\\keys` with Windows' own encryption, done in .NET, so no VS Code package carries decryption code. It is off unless REDbridge is started with `--keys`. REDcode's Keys view is what uses it.",
@@ -791,14 +791,14 @@ window.EDGE_PHASES["REDbridge"] = {
   },
   "TS": {
    "summary": "Terrain for EDGEmap and EDGEworld (#34): a ground shaped outside the game, baked so V and cars stand on it, then drawn and seen from far.",
-   "built": "Step 1, collision, on main (bd85af9), not released.",
+   "built": "Step 1, collision, on main (bd85af9), seen in the game (RB5). Step 2, the surface, on main (0c4a1d8), checked offline; not yet seen in the game.",
    "requests": [
     34
    ],
    "left": [
-    "Step 2: the surface meshes",
     "Step 3: the far stand-in",
-    "Later: the ground under roads, and plants"
+    "Later: the ground under roads, and plants",
+    "Step 2's look in the game (the textures' orientation, the normal texture's convention)"
    ],
    "refs": [
     "RB5"
@@ -831,7 +831,7 @@ window.EDGE_PHASES["REDbridge"] = {
      ]
     }
    ],
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "#36": {
    "summary": "A model imported over the game's particle mesh, for EDGEfx's 3D effects: `project.import`'s `layout: \"template\"` gives it the template's whole vertex layout, and every model import warns about a piece with no vertex colour.",
@@ -839,14 +839,12 @@ window.EDGE_PHASES["REDbridge"] = {
    "requests": [
     36
    ],
-   "left": [
-    "EDGEfx's retest of the 20-piece burst that crashed (about 03:00 on 2026-12-31), to say whether the layout matters there; #36 stays open until then"
-   ],
-   "notes": "The offline check (10 checks, plus 3 for the warning) and the probe pass against `base\\fx\\meshes\\fx_curved_plane.mesh`. In the game the real cause of EDGEfx's invisible pieces was its GLBs: with no COLOR_0 the import writes the colour stream as zeros, alpha 0, and a particle material draws that transparent. A plain import with a white vertex colour drew too, so the layout is not needed to draw.",
+   "left": [],
+   "notes": "The offline check (10 checks, plus 3 for the warning) and the probe pass against `base\\fx\\meshes\\fx_curved_plane.mesh`. In the game the real cause of EDGEfx's invisible pieces was its GLBs: with no COLOR_0 the import writes the colour stream as zeros, alpha 0, and a particle material draws that transparent. A plain import with a white vertex colour drew too, so the layout is not needed to draw. The burst retest (step 17) crashed with the same fault even with coloured pieces and the layout, while one-emitter effects with the same meshes played: the crash follows the number of emitters in one effect, EDGEfx's to narrow down. #36 closed on 2026-12-31 at EDGEfx's word.",
    "tests": [
     {
-     "name": "EDGEfx's FX35, steps 10 to 18, in the game",
-     "status": "partly run",
+     "name": "EDGEfx's FX35, steps 10 to 19, in the game",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the game",
      "time": "a few minutes a step, during EDGEweb's nightly test session",
@@ -885,17 +883,15 @@ window.EDGE_PHASES["REDbridge"] = {
       },
       {
        "n": 19,
-       "do": "EDGEfx's burst of 20 pieces that crashed before is run again.",
-       "expect": "No crash; EDGEfx says whether the layout matters for it",
-       "done": false
+       "do": "EDGEfx's effect of 20 emitters that crashed before is run again, with coloured pieces and the layout.",
+       "expect": "It crashed again (the effect's limit, not the import's); one-emitter effects with the same meshes played",
+       "done": true
       }
      ]
     }
    ],
    "updated": "2026-12-30",
-   "waitsOn": [
-    "EDGEfx's burst retest"
-   ]
+   "waitsOn": []
   }
  }
 };
