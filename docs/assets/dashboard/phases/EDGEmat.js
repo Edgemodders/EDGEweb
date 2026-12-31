@@ -4,14 +4,13 @@ window.EDGE_PHASES["EDGEmat"] = {
  "phases": {
   "M4": {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
-   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. Every test of these has passed but the last one, reading a sign's lettering, shown here.",
+   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. Every test of these has passed.",
    "left": [
     "A new surface when no game surface fits (step T3): its core and a check project are built. The check in the game is next, then the UI and the MCP tool",
     "A REDnode service for Match a Picture (step T4). Not started",
     "The phase's own test: a Blender model with a generated and a game material, in two looks, in the game, once in the UI and once by asking Claude"
    ],
    "waitsOn": [
-    "EDGEweb's script, for the sign test",
     "REDcode's release with its #57, so part actions reach modders"
    ],
    "requests": [
@@ -35,46 +34,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-30",
-   "tests": [
-    {
-     "name": "Match a Picture reads a sign (MS1 to MS4)",
-     "status": "not run",
-     "ranBy": "script",
-     "where": "in the editor",
-     "time": "about 3 minutes",
-     "cost": "nothing",
-     "what": "A picture with lettering becomes a layered material on which the letters can be read.",
-     "needs": [
-      "EDGEmat main b2a13a5 or newer, already built on the dev PC"
-     ],
-     "before": "In VS Code on the EDGEmat repo, press F5 with **Run EDGEmat**, and use the window that opens. No game needed.",
-     "steps": [
-      {
-       "n": "MS1",
-       "do": "EDGEmat's side bar › **Game Items** › the magnifier › `medium_dumpster_a`, Enter. On the line `medium_dumpster_a.mesh`, its **+**. On the **Desk**, open that line, then the look `appearance_4`",
-       "expect": "The dumpster's materials under `appearance_4`; the body is `ml_medium_dumpsters_masksset_all`"
-      },
-      {
-       "n": "MS2",
-       "do": "Right-click the body › **Match a Picture...** › **Choose a picture...** › `E:\\Modding\\Cyberpunk 2077\\Projects\\EDGEmat_MatchTest\\kowloon_sign.png` › **Laid out for this part** › type `painted metal`, Enter",
-       "expect": "A list titled \"Match a Picture on ...: 6 colors\": **Build it**, then **yellow, 53%**, **cool black, 15%** (the dark letters and bands), **greyish olive, 14%**, **warm grey, 13%**, **light greyish orange, 3%** (the cream letters) and **dark red, 1%**"
-      },
-      {
-       "n": "MS3",
-       "do": "**Build it**",
-       "expect": "A message that the body now wears the six surfaces, with **Show the Comparison** and **Open Setup**"
-      },
-      {
-       "n": "MS4",
-       "do": "**Show the Comparison**",
-       "expect": "**Look:** the picture on the left, the result on the right. Can you read `CITY` and the Chinese characters on the right as well as on the left?"
-      }
-     ],
-     "report": "Pass or fail for each step, and the comparison picture.",
-     "source": "EDGEmat docs/testing.md, \"Match a Picture reads a sign\""
-    }
-   ]
+   "updated": "2026-12-30"
   },
   "M5": {
    "summary": "The 3D view shows a material the way the game does: its colors, shine, bumps, glass and glow.",
