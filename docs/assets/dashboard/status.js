@@ -12629,10 +12629,9 @@ window.EDGE_STATUS = {
     {
      "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
      "steps": 12,
-     "status": "failed",
-     "ranBy": "EDGEweb's run in the game, 2026-12-30",
-     "note": "EDGEspace docs/testing.md. A level of 28 objects, small and large, turned, raised and far away, 1.4 million points in 6 chunks. Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected, 97 frames a second. Steps 6, 7, 9 and 10 not, all from one fault: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Mended the same day (commit bcc4674). The mended level, with a box 2 km away added, is in the dev PC's game since 2026-12-30, on the owner's yes: run 2, the 9 steps that are left, is next",
-     "waits": "script",
+     "status": "passed",
+     "ranBy": "EDGEweb's runs in the game, 2026-12-30",
+     "note": "EDGEspace docs/testing.md. A level of 29 objects, small and large, turned, raised and far away, 1.7 million points in 7 chunks. Passed by EDGEweb's two runs on 2026-12-30. In the first, points past about 130 m from V rose and stretched; mended the same day (test B2-FAR, commit bcc4674). In the second (REDnode 0.107.0) everything stood whole, up to a box 2 km away, at 98 frames a second",
      "ref": "ES16"
     },
     {
@@ -12646,7 +12645,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's next test session in the game: the mended level of many objects, 9 steps (ES16)",
     "EDGEweb's next editor run: two small mends, 7 steps (ES17)"
    ],
    "ownerActions": [
@@ -12741,7 +12739,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES16",
      "what": "The mended level of many objects (B2, second run): in the game since 2026-12-30, on your yes. EDGEweb runs the 9 steps that are left in the next test session you allow (Current Tests page, ES16). Nothing else for you to do",
-     "since": "2026-12-30"
+     "since": "2026-12-30",
+     "done": "2026-12-30"
     },
     {
      "ref": "ES17",
@@ -12764,10 +12763,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 2,
-    "steps": 16,
+    "tests": 1,
+    "steps": 7,
     "refs": [
-     "ES16",
      "ES17"
     ],
     "counted": "2026-12-30"

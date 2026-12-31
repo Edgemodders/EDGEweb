@@ -371,14 +371,12 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Nothing is released.",
    "left": [
-    "The second run of the level with many objects: points far from V are mended since 2026-12-30, and not seen in the game yet",
     "Solid objects, objects V can walk on, and the Blackwall at the edges",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "waitsOn": [
-    "EDGEweb's next test session in the game: the mended level Many Objects, in the game since 2026-12-30",
     "EDGEweb's next editor run (E4)"
    ],
    "links": [
@@ -600,7 +598,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B2: a level of many objects (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "failed",
+     "status": "passed",
      "ranBy": "script",
      "ref": "ES16",
      "time": "about 10 minutes",
@@ -675,7 +673,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      ],
      "after": "V is on the street again. Nothing else to put back.",
      "report": "Pass or fail by step number. A failed look is a result too: say what it looked like instead. For step 5, whether the small ones are brighter or fainter than the large ones.",
-     "result": "Run by EDGEweb on 2026-12-30 (REDnode 0.106.3): steps 1 to 4, 8, 11 and 12 as expected. Steps 6, 7, 9 and 10 not: points past about 130 m from V rise and stretch into columns, and each object turns right as V comes near. Step 5 unsure: the small boxes are brighter, since the level gives them more points. Mended the same day; the mended level is in the game, and the second run (steps 1, 2, 5 to 7 and 9 to 12) is next.",
+     "result": "Run by EDGEweb on 2026-12-30, all 12 steps passed in two runs. In the first (REDnode 0.106.3) points past about 130 m from V rose and stretched. That was mended the same day, and in the second (REDnode 0.107.0) everything stood whole, up to a box 2 km away, at 98 frames a second.",
      "source": "EDGEspace docs/testing.md, \"B2: a level of many objects, in the game\""
     },
     {
