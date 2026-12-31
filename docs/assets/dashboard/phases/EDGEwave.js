@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEwave"] = {
- "checkedBy": "EDGEwave session, 2026-12-28 (#17 and #18 written, from EDGEwave's docs/testing.md at main 452260c)",
+ "checkedBy": "EDGEwave session, 2026-12-30 (A4 written, done; from EDGEwave's docs/testing.md at main). Earlier: EDGEwave session, 2026-12-28 (#17 and #18 written, from EDGEwave's docs/testing.md at main 452260c)",
  "phases": {
   "#13": {
    "summary": "Other tools (REDcode's Lip Sync tab, an assistant) ask EDGEwave to speak one line for a character with ElevenLabs, and get the WAV back with the time of every letter, so a face can move its mouth to it. EDGEwave keeps one list of character voices and asks once per tool before it spends your credits.",
@@ -280,6 +280,98 @@ window.EDGE_PHASES["EDGEwave"] = {
       }
      ],
      "result": "Step 1 passes in every unit test run since 2026-12-18. Step 2 waits on EDGEkit's Linux test."
+    }
+   ]
+  },
+  "A4": {
+   "summary": "Search all of the game's audio from the editor: voice lines by what they say, sound events by name and tags, and which recordings each event plays, built from the player's own game (nothing from SoundDB).",
+   "built": "On main, not released (0.6.0). Step 1 (2026-12-22): voice lines with their subtitles in Game Assets' Search. Step 2 (2026-12-24): the Sound Search tab and MCP sound_search. Step 3 (2026-12-30): the game's sound banks through REDbridge's sound.graph: an event's sounds and how it chooses, a music cue's tracks played in the editor, sound:<id>, Game Assets' Music rows named.",
+   "left": [],
+   "waitsOn": [
+    "For modders to get step 3: a REDbridge release with #33, bundled by REDcode. Until then the bank index is off and says so once; EDGEwave's release does not wait on it."
+   ],
+   "links": [
+    {
+     "label": "Design: The index",
+     "url": "https://edgemodders.github.io/EDGEwave/design.html"
+    },
+    {
+     "label": "Tests",
+     "url": "https://github.com/Edgemodders/EDGEwave/blob/main/docs/testing.md"
+    }
+   ],
+   "updated": "2026-12-30",
+   "tests": [
+    {
+     "name": "A4 step 1: voice lines by their words",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "in the editor",
+     "what": "Game Assets' Search finds voice lines by what they say. Passed 2026-12-25 (EDGEweb's runs; step 3's look Yes by the owner)."
+    },
+    {
+     "name": "Sound Search",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "in the editor",
+     "what": "The Sound Search tab with field terms, pages and details. Passed by EDGEweb's runs 2026-12-28 and 29; the looks Yes by the owner; step 7 in the game 2026-12-29."
+    },
+    {
+     "name": "The sound banks (A4 step 3)",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "10 minutes",
+     "cost": "nothing",
+     "what": "Which recordings each event plays and how it chooses, read from the game's banks. Passed by EDGEweb's run 2026-12-30 (b0a61c9).",
+     "needs": [
+      "A REDcode project open",
+      "redcode.bridgePath set to a REDbridge built from its main (step 7 without it)"
+     ],
+     "steps": [
+      {
+       "n": 1,
+       "do": "Open Sound Search, search mus_q307_coma_START",
+       "expect": "The first time a notice, reading the game's sound banks; details: Plays one of 4 sounds, chosen by a switch or state; Play, Play in the Game, Open in EDGEwave; File 1 to 4 each with Play and Open",
+       "done": true
+      },
+      {
+       "n": 2,
+       "do": "Play",
+       "expect": "The Hear tab plays the cue's four tracks in the editor, with no game",
+       "done": true
+      },
+      {
+       "n": 3,
+       "do": "Click a file's id",
+       "expect": "The search becomes sound:<id>: the events that play that file",
+       "done": true
+      },
+      {
+       "n": 4,
+       "do": "Search w_melee_katana_equip",
+       "expect": "Plays one of 3 sounds, chosen at random or in sequence",
+       "done": true
+      },
+      {
+       "n": 5,
+       "do": "Game Assets: open Music",
+       "expect": "Each file names the event that plays it; the tooltip lists them",
+       "done": true
+      },
+      {
+       "n": 6,
+       "do": "Game Assets: Search... q307_coma",
+       "expect": "Music holds the cue's files",
+       "done": true
+      },
+      {
+       "n": 7,
+       "do": "With REDcode's own REDbridge 0.25.0: the same searches",
+       "expect": "As before step 3; the output says once that the bank index is off and why",
+       "done": true
+      }
+     ]
     }
    ]
   }

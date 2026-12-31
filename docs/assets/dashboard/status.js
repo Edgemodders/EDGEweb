@@ -6284,8 +6284,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "A4",
-      "title": "Index: search all of the game's audio (plan agreed 2026-12-22: 1 voice lines with their subtitles, passed; 2 the Sound Search tab and sound_search, passed; 3 the sound banks, built 2026-12-30, works with a REDbridge that has #33, to test)",
-      "status": "built, tests pending"
+      "title": "Index: search all of the game's audio (plan agreed 2026-12-22; done 2026-12-30: 1 voice lines with their subtitles, 2 the Sound Search tab and sound_search, 3 the sound banks, each test passed; the banks work for modders once REDcode bundles a REDbridge with #33)",
+      "status": "done"
      },
      {
       "id": "A5",
