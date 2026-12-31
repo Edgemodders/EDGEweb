@@ -4436,6 +4436,11 @@ window.EDGE_STATUS = {
       "id": "WC",
       "status": "planned",
       "title": "window.capture (REDbridge #35, for EDGEfactory's Game block): live JPEG pictures of the game's window as notifications, behind --windows; accepted 2026-12-28 with its shape, queued after terrain's first step"
+     },
+     {
+      "id": "#36",
+      "status": "planned",
+      "title": "project.import over a particle mesh keeps the template's vertex layout (layout: \"template\": stream 4 with DestructionIndices and MultilayerPaint as zeros, the layout hash, the render masks), for EDGEfx's 3D effects: an imported mesh draws nothing in a particle emitter today. Accepted 2026-12-30; its order is the owner's"
      }
     ]
    },
@@ -4819,7 +4824,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (RB5 passed; RC and TL done; the next release ready for the owner's go; EDGEdeck #23 filed)",
+   "checkedBy": "REDbridge session (GPL borders), 2026-12-30 (#36 accepted, planned)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
