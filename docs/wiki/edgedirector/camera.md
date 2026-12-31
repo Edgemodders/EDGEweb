@@ -94,11 +94,26 @@ A change is always made at a key: between keys a moved view changes nothing unti
 
 In the game the game app moves the camera itself, a step at a time. Pause holds it where it is.
 
+### Along a path
+
+**Built on 2026-12-31 (0.0.93), not tested yet:** its rules pass their automated tests and the page was looked at in a browser with a made-up set. It has not run in the editor or the game, and has not been tried with a path EDGEbuilder itself saved.
+
+On a scene that plays on a [set](sets.html) whose EDGEbuilder scene has paths, a shot can travel one. Select the shot and choose the path under **Travels**. The camera travels it over the clip's length.
+
+| In the inspector | What |
+|---|---|
+| **Travels** | The path, or **No path** for a shot that stands still or is keyed by hand |
+| **From (%)**, **To (%)** | The part of the path travelled. To below From travels it backwards |
+| **Ease** | **Smooth** or **Linear**, over the whole travel |
+| **Looks** | **As the path's points face**: the way EDGEbuilder's camera faced when each point was set, blended between points; or **Along the path**. A shot that aims at an actor looks at the actor instead |
+
+A travelling shot's place and keys come from the path, so its place fields, Shot from View and Key from View are not shown. It follows the path when the set changes: the scene then shows as unsaved, as it does when a set's people move. If the path is taken out of the set, the shot keeps the travel it had and the inspector says so.
+
 ## What it does not do yet
 
 | Thing | State |
 |---|---|
-| A camera that travels a path drawn in EDGEbuilder, and a camera keyed in REDcode on a clip of your own | Planned, after moving shots are tested in the game |
+| A camera keyed in REDcode on a clip of your own, taken into a scene with the clip | Planned |
 | A V with a head in a shot | Waits on V acting in a scene |
 | Holding V still during a shot | Not built |
 | A shot at a pin | Not built |
