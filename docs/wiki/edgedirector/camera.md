@@ -74,7 +74,7 @@ A glide that starts from V's own view passes through V's body on its way out: fo
 
 ## A shot that moves
 
-**Built on 2026-12-30 (0.0.91 with the game app 0.14.1), tested in the editor only:** in the editor and against a stand-in for the game, a test by script passed all of its 19 steps (two missed at first and were mended in 0.0.91: the first key landed on the shot's own place, and the stand-in's steps were slow). It has not run in the game, and how smooth the move is there is not known.
+**Built on 2026-12-30 (0.0.91 with the game app 0.14.1), tested in the editor only:** in the editor and against a stand-in for the game, a test by script passed all of its 19 steps (two missed at first and were mended in 0.0.91: the first key landed on the shot's own place, and the stand-in's steps were slow). In the game, by script on 2026-12-31, it works: the camera travels, holds at Pause, and starts at the right place from the middle of a shot. **The move is not perfectly smooth there yet** (see below).
 
 A shot can move while it is held. The shot's own place is its first key; add later ones:
 
@@ -93,6 +93,8 @@ The camera travels from the shot's place to each key in turn, turning and changi
 A change is always made at a key: between keys a moved view changes nothing until you press Key from View, and goes back when the playhead moves. A shot that aims at an actor keeps the actor in the middle all the way; only its place and lens are keyed. A key past the clip's end is never reached, and the inspector says so.
 
 In the game the game app moves the camera itself, a step at a time. Pause holds it where it is.
+
+**How smooth it is in the game:** measured on 2026-12-31, the camera took about 50 steps a second while the game drew about 60 frames, and once or twice in a move it stood still for 3 to 6 frames. So a moving shot can show small hitches in the game that the preview does not have. Cuts and glides are not affected. A way to move the camera with every frame is asked of REDnode.
 
 ### Along a path
 
