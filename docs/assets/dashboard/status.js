@@ -10149,13 +10149,21 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "ND See in Game, in the game (the whole design as an NPC in the Shadow Box, the view brought to what is changed, a man, the game closed)",
-     "steps": 10,
+     "name": "ND See in Game, from the Character tab (See in Game, the view brought to what is changed, the mouse's view kept, a man, Esc noticed)",
+     "steps": 9,
      "status": "not run",
      "ranBy": "the owner, in the game and VS Code, with the EDGEnpc session",
      "waits": "owner",
      "ref": "NP4",
-     "note": "docs/testing.md, ND: See in Game, part B. Part A offline by Claude passed 2026-12-28, 25 checks. It puts edgenpc_preview.archive in the game's mod folder through REDnode while the game runs; nothing is deployed beforehand."
+     "note": "Left for the owner: NP4, steps 1 to 9, in the Character tab with the game running, since the tab reaches the game through REDnode's editor channel, which asks for the owner's Allow (F10). Load a throwaway save. 1: See in Game. 2: step Nose once. 3: zoom with the mouse, step Nose again. 4: See in Game. 5: change Hairstyle, then Nails, then open Legs and Feet in the Wardrobe. 6: other trousers, See in Game. 7: Whole body. 8: Male, See in Game, Face. 9: Esc in the game, then Face. What to see at each is on the Current Tests page. It puts edgenpc_preview.archive in the game's mod folder through REDnode. docs/testing.md, ND: See in Game, part B; part A passed 2026-12-28, 25 checks."
+    },
+    {
+     "name": "ND See in Game, what a script can run (the game's pictures of steps 1, 2 and 4 to 8, with archives built beforehand and REDnode's own tools; step 10, the game closed)",
+     "steps": 8,
+     "status": "not run",
+     "ranBy": "script (EDGEweb), in a test session the owner allowed in the game; step 10 in VS Code with the game closed",
+     "waits": "script",
+     "note": "Asked of EDGEweb 2026-12-30, with four archives built by the EDGEnpc session and the box's arguments for each step. It shows whether the game draws the design right and whether the camera places and lamp levels fit; the tab itself is NP4, the owner's. docs/testing.md, ND: See in Game, part B."
     },
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
@@ -10163,7 +10171,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "owner",
-     "note": "Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10: two published mods with refits read by the EDGEnpc session, 2026-12-30, the same pieces, slots, bodies and sizes as CyberTrim shows; the owner's look at them in VS Code is left. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. docs/testing.md, NMa.",
+     "note": "Left for the owner: NP3, NMa's step 10, their own look at a real mod in VS Code, no game. F5 in the EDGEnpc folder after npm run build, Run EDGEnpc (scratch Desk); Game Assets, Clothes from mods, Add a clothing mod, A download, one of the two zips in Downloads; open it and its pieces; compare the pieces, colors and bodies with the mod's page. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10: two published mods with refits read by the EDGEnpc session, 2026-12-30, the same pieces, slots, bodies and sizes as CyberTrim shows; the owner's look at them in VS Code is left. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. docs/testing.md, NMa.",
      "ref": "NP3"
     },
     {
@@ -10245,7 +10253,7 @@ window.EDGE_STATUS = {
      "ranBy": "Part A offline by Claude (4 unit tests, a scratch home); part B the owner, in VS Code through F5",
      "waits": "owner",
      "ref": "NP2",
-     "note": "docs/testing.md, Connect an Assistant. Built 2026-12-26 at 5868509 from EDGEfx main 6c70e5e. Part B writes the owner's real Claude Code settings."
+     "note": "Left for the owner: NP2, part B's 3 steps, since they write their real Claude Code settings. F5 in the EDGEnpc folder after npm run build, Run EDGEnpc (not the scratch one). 1: the Desk's ... menu, Connect an Assistant (MCP). 2: Connect Claude Code. 3: in a new Claude Code session, ask it to list your EDGEnpc characters. Codex is skipped, not tried. docs/testing.md, Connect an Assistant. Built 2026-12-26 at 5868509 from EDGEfx main 6c70e5e. Part B writes the owner's real Claude Code settings."
     }
    ],
    "ownerSpotTests": [],
@@ -10261,17 +10269,17 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "NP2",
-     "what": "Connect EDGEnpc to Claude Code (the Current Tests page, NP2, 3 steps in VS Code through F5): Connect an Assistant lists each assistant found with its state, Connect Claude Code connects it, a new Claude Code session lists your characters through npc_list. It writes your real Claude Code settings, so it's yours",
+     "what": "Left for the owner: Connect EDGEnpc to Claude Code (the Current Tests page, NP2, 3 steps in VS Code through F5): Connect an Assistant lists each assistant found with its state, Connect Claude Code connects it, a new Claude Code session lists your characters through npc_list. It writes your real Claude Code settings, so it's yours",
      "since": "2026-12-26"
     },
     {
      "ref": "NP3",
-     "what": "Clothes from mods on a mod you know (the Current Tests page, NP3: NMa's step 10, 1 step in VS Code through F5): add one of the two clothing mods you downloaded to Game Assets, and say whether its pieces, colors and bodies are what the mod's page says. The EDGEnpc session has read both, and they match what CyberTrim shows",
+     "what": "Left for the owner: Clothes from mods on a mod you know (the Current Tests page, NP3: NMa's step 10, 1 step in VS Code through F5): add one of the two clothing mods you downloaded to Game Assets, and say whether its pieces, colors and bodies are what the mod's page says. The EDGEnpc session has read both, and they match what CyberTrim shows",
      "since": "2026-12-29"
     },
     {
      "ref": "NP4",
-     "what": "See in Game with a whole design (the Current Tests page, NP4, 10 steps, about 20 minutes with the EDGEnpc session): the game running with REDnode and a throwaway save loaded; press F10 and Allow when REDnode asks; say whether the design looks right and the view goes to what is changed",
+     "what": "Left for the owner: See in Game from the Character tab (the Current Tests page, NP4, 9 steps, about 20 minutes with the EDGEnpc session): the game running with REDnode and a throwaway save loaded; press F10 and Allow when REDnode asks; say whether the design looks right and the view goes to what is changed. A script takes the game's own pictures and the step with the game closed",
      "since": "2026-12-28"
     }
    ],
@@ -10281,7 +10289,7 @@ window.EDGE_STATUS = {
    "currentTests": "https://claude.ai/artifact/1PWsMbPy5gmsvbqJMBZ1qC#edgenpc",
    "currentTestCount": {
     "tests": 3,
-    "steps": 14,
+    "steps": 13,
     "refs": [
      "NP2",
      "NP4",

@@ -281,7 +281,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
    "updated": "2026-12-30",
    "tests": [
     {
-     "name": "ND See in Game, in the game (the whole design as an NPC in the Shadow Box, the view brought to what is changed, a man, the game closed)",
+     "name": "ND See in Game, from the Character tab (See in Game, the view brought to what is changed, the mouse's view kept, a man, Esc noticed)",
      "status": "not run",
      "ranBy": "owner",
      "where": "in the game",
@@ -340,6 +340,59 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "n": 9,
        "do": "Esc in the game, then **Face**",
        "expect": "The tab says the character isn't in the Shadow Box any more"
+      }
+     ],
+     "result": "Left for the owner: these 9 steps, not run yet. Part A, offline by Claude, passed 2026-12-28 (25 checks).",
+     "source": "EDGEnpc docs/testing.md, \"ND: See in Game\""
+    },
+    {
+     "name": "ND See in Game, what a script can run (the game's pictures of steps 1, 2 and 4 to 8, with archives built beforehand and REDnode's own tools; step 10, the game closed)",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "The game draws the design right, and the camera places and lamp levels fit each part.",
+     "needs": [
+      "The four archives the EDGEnpc session built 2026-12-30",
+      "A test session the owner allowed in the game"
+     ],
+     "before": "A throwaway save loaded. Each archive is swapped in with REDnode's `archives_reload`, then shown with the Shadow Box's `show`, `look` and `light`.",
+     "steps": [
+      {
+       "n": 1,
+       "do": "The first design, whole body",
+       "expect": "The whole design from the front, face, hair and clothes as chosen, standing in an idle, breathing and blinking"
+      },
+      {
+       "n": 2,
+       "do": "The view and lamp for the face",
+       "expect": "The face fills most of the picture and is not washed out by the lamp"
+      },
+      {
+       "n": 4,
+       "do": "The design with another nose, the view left as it is",
+       "expect": "The new nose, from the same view"
+      },
+      {
+       "n": 5,
+       "do": "The views for the head, hands, legs and feet",
+       "expect": "Each part is in the middle of the picture"
+      },
+      {
+       "n": 6,
+       "do": "The design with other trousers",
+       "expect": "The new trousers; the face the same"
+      },
+      {
+       "n": 7,
+       "do": "Whole body again",
+       "expect": "The lamp as bright as in step 1"
+      },
+      {
+       "n": 8,
+       "do": "The man's design, whole, then his face",
+       "expect": "The man in the woman's place; his face is in the middle of the picture"
       },
       {
        "n": 10,
@@ -347,7 +400,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "\"Start the game with REDnode and load a save to use the Shadow Box.\", at once, with nothing built"
       }
      ],
-     "result": "Part A, offline by Claude, passed 2026-12-28 (25 checks). These steps have not been run.",
+     "result": "Not run yet: asked of EDGEweb 2026-12-30.",
      "source": "EDGEnpc docs/testing.md, \"ND: See in Game\""
     }
    ]
