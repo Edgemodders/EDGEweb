@@ -11578,14 +11578,14 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "The owner's part of the deploy: DNS, the production Auth0 tenant, the S3 bucket, the secrets",
+      "what": "The owner's part of the deploy: a download on edgemods.ai at the free speed, and opening the site to everyone at launch (DNS, the production Auth0 tenant, the S3 bucket and the secrets done 2026-12-19)",
       "refs": [
        "MD4"
       ],
       "go": true
      },
      {
-      "what": "R3h: the first install on the server from docs/deploy.md, with free-speed downloads through nginx, the release check and the blocklist check tested there, and the App set to edgemods.ai"
+      "what": "R3h: the first install on the server from docs/deploy.md (done 2026-12-18 and 19, with the release check and the blocklist check passing on edgemods.ai); left: a free-speed download through nginx (MD4), and the GitHub App set to edgemods.ai once it exists (MD13)"
      }
     ],
     "gatesBy": "EDGEmods session, 2026-12-08 (the website's first release; the VS Code extension and the in-game app have their own releases, so their hand tests, MD7 and MD9, are not its gates)",
