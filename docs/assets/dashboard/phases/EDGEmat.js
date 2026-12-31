@@ -4,7 +4,7 @@ window.EDGE_PHASES["EDGEmat"] = {
  "phases": {
   "M4": {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
-   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. Every test of these has passed.",
+   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed but that one's three steps in the editor, which go to a script.",
    "left": [
     "A new surface when no game surface fits (step T3): its core and a check project are built. The check in the game is next, then the UI and the MCP tool",
     "A REDnode service for Match a Picture (step T4). Not started",
@@ -22,7 +22,8 @@ window.EDGE_PHASES["EDGEmat"] = {
     31,
     32,
     33,
-    36
+    36,
+    37
    ],
    "links": [
     {
@@ -34,7 +35,43 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-30"
+   "updated": "2026-12-30",
+   "tests": [
+    {
+     "name": "New material on a prop's part (NP1 to NP3)",
+     "status": "partly run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "about 5 minutes",
+     "cost": "nothing",
+     "what": "A material made from a picture goes on a prop's part and keeps the model's own bumps.",
+     "needs": [
+      "EDGEmat main c17a81d or newer (`dist\\edgemat-main-c17a81d.vsix`)",
+      "REDcode",
+      "A copy of the project EDGEmat_PropParts"
+     ],
+     "before": "Open the copy in VS Code. In REDcode's **Project** view, right-click `vending_parts.mesh` and choose **Open in EDGEmat**. The game is not needed.",
+     "steps": [
+      {
+       "n": "NP1",
+       "do": "On the **Desk**, right-click the part `a_battered_cyberpunk_vending_machine_wit_front` › **Back to the Model's Texture**, then right-click it again › **New Material Here...** › **From an image file** › **Choose an image...**, any picture. Leave **Bumps** as it is and add it to the project",
+       "expect": "A message that it is made, no message about the loaded archives. The part's line names the new material"
+      },
+      {
+       "n": "NP2",
+       "do": "The same part again › **New Material Here...** with another picture and another name",
+       "expect": "As NP1. `source\\archive\\edgemat\\materials\\<the second name>` holds an `.xbm` whose name ends in `a_battered_cyberpunk_vending_machine_wit_n01`"
+      },
+      {
+       "n": "NP3",
+       "do": "**View in 3D** on the mesh",
+       "expect": "The front in the second picture, repeated, with the model's own relief still on it"
+      }
+     ],
+     "result": "The check outside the editor passed on 2026-12-30.",
+     "source": "EDGEmat docs/testing.md, \"New material on a prop's part\""
+    }
+   ]
   },
   "M5": {
    "summary": "The 3D view shows a material the way the game does: its colors, shine, bumps, glass and glow.",
