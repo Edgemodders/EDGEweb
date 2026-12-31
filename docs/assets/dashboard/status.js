@@ -12608,6 +12608,7 @@ window.EDGE_STATUS = {
     "byRun": [
      "E1 to E3: the editor, the Desk, Project view and Library, and Bake Level, passed by EDGEweb's runs on 2026-12-28",
      "E4: Show What to Know, and models side by side, passed by EDGEweb's run on 2026-12-30",
+     "E5: the opening view, and light and points on a solid, passed by EDGEweb's run on 2026-12-31",
      "B1: the first visit to a level, passed by EDGEweb's runs on 2026-12-29",
      "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30"
     ]
@@ -12704,10 +12705,10 @@ window.EDGE_STATUS = {
     {
      "name": "E5: the opening view, and light and points on a solid (0.1.0)",
      "steps": 6,
-     "status": "not run",
-     "note": "EDGEspace docs/testing.md. A level nobody has looked at opens with what stands in it and its arrival in view, no nearer than 75 m, not the whole ground (EDGEweb's finding in E4, and its call for the owner). Points on a solid are whole dots, and the even light comes from above. Built on 2026-12-30; the page was drawn by script the same day",
-     "waits": "script",
-     "ref": "ES19"
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. A level nobody has looked at opens with what stands in it and its arrival in view, no nearer than 75 m, not the whole ground (EDGEweb's finding in E4, and its call for the owner). Points on a solid are whole dots, and the even light comes from above. All 6 steps as expected (0.1.0, 134a66f)",
+     "ref": "ES19",
+     "ranBy": "EDGEweb's run by script, 2026-12-31"
     },
     {
      "name": "Our own lights from far away (Jack-in spike 0.10.18)",
@@ -12751,7 +12752,6 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "EDGEweb's next editor run: the opening view, 6 steps (ES19)",
     "A yes from the owner to put the level of solid objects in the game (ES18)"
    ],
    "ownerActions": [
@@ -12863,7 +12863,8 @@ window.EDGE_STATUS = {
     {
      "ref": "ES19",
      "what": "The editor's opening view, and light and points on a solid (E5): EDGEweb runs its 6 steps, no game needed (Current Tests page, ES19). Nothing for you to do",
-     "since": "2026-12-30"
+     "since": "2026-12-30",
+     "done": "2026-12-31"
     }
    ],
    "risks": [
@@ -12881,12 +12882,10 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 6,
-    "refs": [
-     "ES19"
-    ],
-    "counted": "2026-12-30"
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
+    "counted": "2026-12-31"
    }
   },
   {

@@ -221,7 +221,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "E5: the opening view, and light and points on a solid (0.1.0)",
      "where": "in the editor",
-     "status": "not run",
+     "status": "passed",
      "ref": "ES19",
      "time": "about 5 minutes",
      "cost": "nothing",
@@ -261,11 +261,9 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Save, close the tab and open `Close Up` from the Desk again.",
        "expect": "The view is the one you left, the whole ground."
       }
-     ]
+     ],
+     "result": "Run by EDGEweb on 2026-12-31 by script, all 6 steps as expected."
     }
-   ],
-   "waitsOn": [
-    "EDGEweb's next editor run (E5)"
    ]
   },
   "E2": {
