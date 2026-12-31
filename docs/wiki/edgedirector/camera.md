@@ -96,7 +96,7 @@ In the game the game app moves the camera itself, a step at a time. Pause holds 
 
 ### Along a path
 
-**Built on 2026-12-31 (0.0.93), not tested yet:** its rules pass their automated tests and the page was looked at in a browser with a made-up set. It has not run in the editor or the game, and has not been tried with a path EDGEbuilder itself saved.
+**Built on 2026-12-31 (0.0.94), partly tested:** in the editor and against a stand-in for the game, with a set written by hand, a test by script passed 11 of its 15 steps on 0.0.93; the four faults it found are mended in 0.0.94, which has not run yet. It has not run in the game, and has not been tried with a path EDGEbuilder itself saved.
 
 On a scene that plays on a [set](sets.html) whose EDGEbuilder scene has paths, a shot can travel one. Select the shot and choose the path under **Travels**. The camera travels it over the clip's length.
 
@@ -105,7 +105,7 @@ On a scene that plays on a [set](sets.html) whose EDGEbuilder scene has paths, a
 | **Travels** | The path, or **No path** for a shot that stands still or is keyed by hand |
 | **From (%)**, **To (%)** | The part of the path travelled. To below From travels it backwards |
 | **Ease** | **Smooth** or **Linear**, over the whole travel |
-| **Looks** | **As the path's points face**: the way EDGEbuilder's camera faced when each point was set, blended between points; or **Along the path**. A shot that aims at an actor looks at the actor instead |
+| **Looks** | **As the path's points face**: the way EDGEbuilder's camera faced when each point was set, turning evenly from one such point to the next (a point with no facing is passed over); or **Along the path**. A shot that aims at an actor looks at the actor instead |
 
 A travelling shot's place and keys come from the path, so its place fields, Shot from View and Key from View are not shown. It follows the path when the set changes: the scene then shows as unsaved, as it does when a set's people move. If the path is taken out of the set, the shot keeps the travel it had and the inspector says so.
 
