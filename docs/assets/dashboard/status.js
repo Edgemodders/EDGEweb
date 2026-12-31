@@ -10116,12 +10116,12 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-30",
+   "lastCommit": "2026-12-31",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEnpc"
    ],
-   "checkedBy": "EDGEnpc session (Claude), 2026-12-30",
+   "checkedBy": "EDGEnpc session (Claude), 2026-12-31",
    "plan": {
     "name": "The Character Designer as its own tool",
     "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks, bodies and accessories on the doll come here, as proposals)",
@@ -10199,7 +10199,8 @@ window.EDGE_STATUS = {
      "The Character tab, Body and Face, the Wardrobe, Add to Project and Add to Library: CDa to CDd part B on EDGEnpc's build, 36 steps",
      "The Wardrobe's pointed-at buttons and the page staying put on a pick: CDc steps 12 and 13",
      "The four views, Search and Filter: Views, 12 steps",
-     "Clothes from mods: NMa, steps 1 to 9"
+     "Clothes from mods: NMa, steps 1 to 9",
+     "See in Game: the game's pictures and the message with the game closed: ND part B's script half, 8 steps"
     ]
    },
    "handTests": [
@@ -10215,10 +10216,10 @@ window.EDGE_STATUS = {
     {
      "name": "ND See in Game, what a script can run (the game's pictures of steps 1, 2 and 4 to 8, with archives built beforehand and REDnode's own tools; step 10, the game closed)",
      "steps": 8,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in a test session the owner allowed in the game; step 10 in VS Code with the game closed",
-     "waits": "script",
-     "note": "Steps 1, 2 and 4 to 8 as expected in the game by EDGEweb's runs, 2026-12-30 (REDnode 0.107.0), after the lamp was turned down and the face view brought closer between them (2378881). Left for the script: step 10, with the game closed. The tab itself is NP4, the owner's. docs/testing.md, ND: See in Game, runs 2 to 5."
+     "waits": "nothing",
+     "note": "Passed by EDGEweb's runs: steps 1, 2 and 4 to 8 in the game, 2026-12-30 (REDnode 0.107.0), after the lamp was turned down and the face view brought closer (2378881); step 10 with the game closed, 2026-12-31, on 20a4348. The tab itself is NP4, the owner's. docs/testing.md, ND: See in Game, runs 2 to 6."
     },
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
@@ -10226,7 +10227,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "owner",
-     "note": "Left for the owner: NP3, NMa's step 10, their own look at a real mod in VS Code, no game. F5 in the EDGEnpc folder after npm run build, Run EDGEnpc (scratch Desk); Game Assets, Clothes from mods, Add a clothing mod, A download, one of the two zips in Downloads; open it and its pieces; compare the pieces, colors and bodies with the mod's page. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10: two published mods with refits read by the EDGEnpc session, 2026-12-30, the same pieces, slots, bodies and sizes as CyberTrim shows; the owner's look at them in VS Code is left. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. docs/testing.md, NMa.",
+     "note": "Left for the owner: NP3, NMa's step 10, their own look at a real mod in VS Code, no game. F5 in the EDGEnpc folder after npm run build, Run EDGEnpc (scratch Desk); Game Assets, Clothes from mods, Add a clothing mod, A download, one of the two zips in Downloads; open it and its pieces; compare the pieces, colors and bodies with the mod's page. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10: two published mods with refits read by the EDGEnpc session, 2026-12-30, the same pieces, slots, bodies and sizes as CyberTrim shows; the owner's look at them in VS Code is left. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. Step 2 again, and both downloaded mods added in VS Code, as expected by EDGEweb's run, 2026-12-31, on 20a4348. docs/testing.md, NMa.",
      "ref": "NP3"
     },
     {

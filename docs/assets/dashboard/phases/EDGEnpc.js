@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEnpc"] = {
- "checkedBy": "EDGEnpc session, 2026-12-30",
+ "checkedBy": "EDGEnpc session, 2026-12-31",
  "phases": {
   "CDc": {
    "summary": "The Wardrobe on the Character tab: every clothing item in the game, by slot, with the game's own picture and name. A click puts an item on the character.",
@@ -176,7 +176,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "url": "https://edgemodders.github.io/EDGEnpc/testing.html#nma-read-a-clothing-mod"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "tests": [
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
@@ -252,7 +252,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "**Look:** are the pieces, the colors and the bodies what the mod's page says?"
       }
      ],
-     "result": "Left for the owner: step 10, their own look at one of the two mods they downloaded; both read the same as CyberTrim shows them, 2026-12-30. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30.",
+     "result": "Left for the owner: step 10, their own look at one of the two mods they downloaded; both read the same as CyberTrim shows them, 2026-12-30. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30. Step 2 again, and both mods added in VS Code, as expected, 2026-12-31, on 20a4348.",
      "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\"",
      "ref": "NP3"
     }
@@ -278,7 +278,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "url": "https://edgemodders.github.io/EDGEnpc/testing.html#nd-see-in-game"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "tests": [
     {
      "name": "ND See in Game, from the Character tab (See in Game, the view brought to what is changed, the mouse's view kept, a man, Esc noticed)",
@@ -347,7 +347,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
     },
     {
      "name": "ND See in Game, what a script can run (the game's pictures of steps 1, 2 and 4 to 8, with archives built beforehand and REDnode's own tools; step 10, the game closed)",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the game",
      "time": "about 10 minutes",
@@ -400,7 +400,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "\"Start the game with REDnode and load a save to use the Shadow Box.\", at once, with nothing built"
       }
      ],
-     "result": "Steps 1, 2 and 4 to 8 as expected by EDGEweb's runs, 2026-12-30. Left: step 10, with the game closed.",
+     "result": "Passed by EDGEweb's runs: steps 1, 2 and 4 to 8 in the game, 2026-12-30; step 10 with the game closed, 2026-12-31.",
      "source": "EDGEnpc docs/testing.md, \"ND: See in Game\""
     }
    ]
