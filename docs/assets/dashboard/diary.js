@@ -6,9 +6,15 @@ window.EDGE_DIARY = {
       "soFar": true,
       "bullets": [
         { "tools": ["EDGEfab"], "text": "A watch and a ring made in EDGEfab now show on V's own hand in first person, on both bodies. A mended test mod did it after six rounds in the game." },
-        { "tools": ["EDGEdirector"], "text": "The newest build of its game app passed in the game: clicking a clip in the strip cuts to the right shot, and scenes start without a stall." },
-        { "tools": ["EDGEdb"], "text": "Built: the website's explorer, map and heatmap inside VS Code, where every game file opens in its own tool. Its test comes next." },
-        { "tools": ["EDGEmods"], "text": "An assistant can prepare and publish a modder's own repositories, asking twice before it does. Built, its test is still open." }
+        { "tools": ["EDGEdirector"], "text": "V can be an actor in a scene: 7,610 of the game's animations fit V. It passed all its steps in the editor, and its game half comes next. The app before it passed in the game: clicking a clip in the strip cuts to the right shot." },
+        { "tools": ["REDcode"], "text": "Other tools can now work inside REDcode's 3D view of the city: move their things with handles, show their own buttons and lists, and let an assistant point at a place. All 25 steps passed." },
+        { "tools": ["REDcode", "EDGEwave", "EDGEmat", "EDGEquest", "EDGEfx"], "text": "Right-click a game file in REDcode, and Open In lists the EDGE tools that can open it. Passed in all five tools." },
+        { "tools": ["EDGEfab"], "text": "Keep as Painted: give a part one of the game's materials, and keep a label or another detail on it as it was painted. It passed in the editor." },
+        { "tools": ["EDGEdb"], "text": "The website's explorer, map and heatmap now open inside VS Code, and every game file opens in its own tool. The steps a script can do passed." },
+        { "tools": ["EDGEmods"], "text": "An assistant can prepare and publish a modder's own repositories, asking twice before it does. A new Project view shows the mod you have open in REDcode. Its first steps passed, and publishing is still to be tested." },
+        { "tools": ["EDGEwave"], "text": "Sound Search finds sounds by the game's own things and radio stations. All 7 steps passed." },
+        { "tools": ["EDGEdeck", "EDGEmat", "EDGEquest", "EDGEfx"], "text": "One button in REDcode now stops the game readers of these four tools too. Each tool also closes its own when it is not used. That frees memory." },
+        { "tools": ["EDGEmobile"], "text": "EDGEmobile joined the home page and the platform page, marked as not released yet." }
       ]
     },
     {
