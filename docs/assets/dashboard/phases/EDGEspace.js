@@ -39,8 +39,53 @@ window.EDGE_PHASES["EDGEspace"] = {
      "url": "https://edgemodders.github.io/EDGEspace/design.html"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2027-01-01",
    "tests": [
+    {
+     "name": "E7: the Blackwall's two styles (0.1.0)",
+     "where": "in the editor",
+     "status": "not run",
+     "ref": "ES24",
+     "time": "about 5 minutes",
+     "cost": "nothing",
+     "what": "A level's Blackwall is set to columns or to rows of dots, and the editor shows what the game will.",
+     "needs": [
+      "VS Code with the EDGEspace repo open, `npm install` and `npm run build` done"
+     ],
+     "before": "Get the repo https://github.com/Edgemodders/EDGEspace (clone it, or pull if you have it). In its folder run `npm install`, then `npm run build`. Open the folder in VS Code and press F5 (**Run EDGEspace**): a second VS Code window opens, and every step happens there. The test models are in the repo's `test/fixtures/models`. Use the REDnode HUD colour theme if you take pictures.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the Desk view, click **New Level** and make `Two Walls`. In the Level view, click **Boundary**.",
+       "expect": "Its row says `Blackwall, columns`, and Properties has **Its look** on `Columns of uneven height`."
+      },
+      {
+       "n": "2",
+       "do": "Scroll out, then go near one edge, so the wall fills the view.",
+       "expect": "Look: is it red, in columns of squares of uneven height, with a line along its foot and its top?"
+      },
+      {
+       "n": "3",
+       "do": "Set **Its look** to `Rows of dots`.",
+       "expect": "The wall changes at once, the row in the Level view says `Blackwall, dots`, and the status strip counts twice as many points: 300,000 in place of 150,000."
+      },
+      {
+       "n": "4",
+       "do": "Press Ctrl+Z, then Ctrl+Y. Save, close the tab and open the level.",
+       "expect": "Columns again, then dots again, and dots after it opens."
+      },
+      {
+       "n": "5",
+       "do": "Set **At the ground's edges** to `Nothing`, then back to `Blackwall`.",
+       "expect": "The wall goes, **Its look** goes from Properties, and the status strip says 0 points. Then the dots are there again."
+      },
+      {
+       "n": "6",
+       "do": "Switch **Cyberspace look** off.",
+       "expect": "Look: does the wall still show red?"
+      }
+     ]
+    },
     {
      "name": "E1: the level editor (0.1.0)",
      "where": "in the editor",
@@ -493,8 +538,69 @@ window.EDGE_PHASES["EDGEspace"] = {
      "url": "https://edgemodders.github.io/EDGEspace/design.html"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
+    {
+     "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1)",
+     "where": "in the game",
+     "status": "not run",
+     "ref": "ES25",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "Whether small glyphs along the wall change by themselves and settle again, which of three ways looks best, and whether a point can carry a picture.",
+     "needs": [
+      "REDnode, and EDGEspace for REDnode 0.1.1 (in the dev PC's game)",
+      "The level Glyph Wall (built, not in the game yet)"
+     ],
+     "before": "Load a save, V on a street in Night City, out of any vehicle and out of combat.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10, open **EDGEspace**, and click **Enter** beside `Glyph Wall`.",
+       "expect": "V stands in the level within about 15 seconds."
+      },
+      {
+       "n": "2",
+       "do": "Look at side 1, ahead, from the arrival. Take a picture.",
+       "expect": "Look: does it read as a wall from 400 m?"
+      },
+      {
+       "n": "3",
+       "do": "Go to 15 m before side 1. Take three pictures, half a second apart.",
+       "expect": "Look: do single glyphs change, each at its own time, and then stay for a moment? Write if all change at once, if none does, or if what shows is no glyph at all."
+      },
+      {
+       "n": "4",
+       "do": "The same at side 2, on V's right.",
+       "expect": "Look: does the sky show between the strokes of a glyph, or does each stand on a black pane?"
+      },
+      {
+       "n": "5",
+       "do": "The same at side 3, behind.",
+       "expect": "As at side 1, with glyphs everywhere."
+      },
+      {
+       "n": "6",
+       "do": "At side 4, on V's left, take a picture from 5 m.",
+       "expect": "Look: does each point show an F, or is it a plain square? Write which way up it is."
+      },
+      {
+       "n": "7",
+       "do": "Look: which of sides 1 to 3 looks best, near and from 400 m?",
+       "expect": "Too bright, too dark, too fast, too slow?"
+      },
+      {
+       "n": "8",
+       "do": "Walk into each side.",
+       "expect": "V is stopped there."
+      },
+      {
+       "n": "9",
+       "do": "Click **Leave**.",
+       "expect": "V stands on the street."
+      }
+     ]
+    },
     {
      "name": "E3: Bake Level (0.1.0)",
      "where": "in the editor",
@@ -1121,13 +1227,13 @@ window.EDGE_PHASES["EDGEspace"] = {
       },
       {
        "n": "3",
-       "do": "Close the overlay with F10 and press the quick save key (F5).",
-       "expect": "The game does not save. Write what it says."
+       "do": "Only when step 2's line about saves is there: close the overlay with F10 and press the quick save key (F5).",
+       "expect": "The game does not save. Write what it says. Without that line, leave the key alone: the step has failed."
       },
       {
        "n": "4",
        "do": "Open the game's menu.",
-       "expect": "**Save Game** makes no save either. Write what it shows."
+       "expect": "**Save Game** makes no save either. Write what it shows. Never pick a save that is there already."
       },
       {
        "n": "5",
@@ -1172,18 +1278,18 @@ window.EDGE_PHASES["EDGEspace"] = {
       },
       {
        "n": "12",
-       "do": "Load your own save of the start, with V still in the level.",
-       "expect": "V stands on the street. Press the quick save key: the game saves."
+       "do": "Load your own save of the start, with V still in the level. Make a new save with **Save Game**.",
+       "expect": "V stands on the street, and the new save is there."
       },
       {
        "n": "13",
-       "do": "Enter the level again, then click **Leave**.",
-       "expect": "V stands on the street. Press the quick save key: the game saves."
+       "do": "Enter the level again, then click **Leave**. Make a new save with **Save Game**.",
+       "expect": "V stands on the street, and the new save is there."
       },
       {
        "n": "14",
-       "do": "Enter the level once more and end the game there.",
-       "expect": "Start it again and load your own save. The quick save key works."
+       "do": "Enter the level once more and end the game there. Start it again and load your own save. Make a new save with **Save Game**.",
+       "expect": "The new save is there."
       }
      ],
      "result": "Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31. Steps 3, 4 and 11 to 14 are open."

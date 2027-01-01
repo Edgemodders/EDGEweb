@@ -13222,7 +13222,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 23,
+   "ownerSeq": 25,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -13262,7 +13262,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "B1",
-      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; V visited a first level in the game on 2026-12-29 (hand test B1): passed, all 13 steps. The rest of a level, in the order the owner agreed to on 2026-12-29: many objects, solid ones and walkable ones (all passed in the game), and the Blackwall (it shows and stops V; its look is not picked)",
+      "title": "The bake and the in-game half: Add to Project making game files, entering and leaving a level through a chair or an ice bath, markers setting quest facts, a level's map as an EDGEmap map. The first piece (one level with its floor, sky, sun and one object as points) has a plan the owner agreed to on 2026-12-26 (docs/design.md), in four steps: B1.1 (the points), B1.2 (the floor, sky, sun and darkness), B1.3 (the piece of world, and the Bake Level button) and B1.4 (the app pack: the levels, Enter and Leave) are built and checked outside the game on real game files; V visited a first level in the game on 2026-12-29 (hand test B1): passed, all 13 steps. The rest of a level, in the order the owner agreed to on 2026-12-29: many objects, solid ones and walkable ones (all passed in the game), and the Blackwall (it shows and stops V, in the two looks the owner picked on 2027-01-01; one whose glyphs scramble is built for a test)",
       "status": "in progress"
      }
     ]
@@ -13270,7 +13270,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: the Blackwall shows and stops V in the game, its look is not picked; the app's hold on saves is built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall shows and stops V in the game, in two looks to choose from; a third, whose glyphs scramble, is built and not seen in the game. The app's hold on saves is built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -13287,6 +13287,22 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "E7: the Blackwall's two styles in the editor (EDGEspace 0.1.0)",
+     "steps": 6,
+     "status": "not run",
+     "waits": "script",
+     "note": "EDGEspace docs/testing.md. Built on 2027-01-01: the author picks columns or rows of dots, the editor draws the points the game gets, and counts them. No game needed. Checked so far by unit tests and the editor's page outside VS Code",
+     "ref": "ES24"
+    },
+    {
+     "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1, the level Glyph Wall)",
+     "steps": 9,
+     "status": "not run",
+     "waits": "owner",
+     "note": "EDGEspace docs/testing.md. Built on 2027-01-01, the owner's wish of that day. Three walls of small glyphs that change by themselves, each tried another way, and one of points with a picture on each. Its files were read back as they should be; nobody has seen it in the game. The level has to go in the game first, with the game closed",
+     "ref": "ES25"
+    },
     {
      "name": "The cyberspace spike in the game",
      "steps": 11,
@@ -13410,8 +13426,8 @@ window.EDGE_STATUS = {
      "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's third build)",
      "steps": 14,
      "status": "partly run",
-     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level; the app 0.1.1 is in the game for them. Left for the owner: the yes to quick saves in the owner's game, and the pick of the look",
-     "waits": "owner",
+     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level; the app 0.1.1 is in the game for them. Left for the owner: the yes to quick saves in the owner's game, and the pick of the look. The owner's answers of 2027-01-01, through EDGEweb: sides 3 and 4 stay, as two styles; and yes to steps 3, 4 and 11 to 14, with new saves only, so 12 to 14 make a new save with Save Game and never press the quick save key",
+     "waits": "script",
      "ref": "ES22"
     },
     {
@@ -13457,7 +13473,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's pick of the Blackwall's look, and the yes to quick saves in the owner's game for the rest of B6 (ES22)"
+    "The owner's yes to putting the test level Glyph Wall in the game (ES25)"
    ],
    "ownerActions": [
     {
@@ -13586,14 +13602,25 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES22",
-     "what": "Two things. Pick the Blackwall's look from EDGEweb's pictures of 2026-12-31 (four sides, each with another). And say yes to EDGEweb making quick saves in your game, for the six steps left of B6: no saves while V is in a level. The app 0.1.1 and the level are in the game",
-     "since": "2026-12-31"
+     "what": "The Blackwall's look and the yes to the save test (B6): answered on 2027-01-01. Two looks stay, columns (side 3) and rows of dots (side 4), and EDGEweb runs the last six steps with new saves only",
+     "since": "2026-12-31",
+     "done": "2027-01-01"
     },
     {
      "ref": "ES23",
      "what": "Nothing needed: test E6, the editor's view goes to an added model too small to see (4 steps, no game). EDGEweb can run it by script, or run it yourself from the Current Tests page",
      "since": "2026-12-31",
      "done": "2026-12-31"
+    },
+    {
+     "ref": "ES24",
+     "what": "Nothing needed: test E7, the Blackwall's two styles in the editor (6 steps, no game). EDGEweb can run it by script, or run it yourself from the Current Tests page",
+     "since": "2027-01-01"
+    },
+    {
+     "ref": "ES25",
+     "what": "Say yes to putting the test level Glyph Wall in the game, through EDGEdeck, with the game closed (nothing is taken out). It shows walls of small glyphs that should scramble and settle by themselves, as you asked for. EDGEweb then runs its 9 steps in a test session you allow",
+     "since": "2027-01-01"
     }
    ],
    "risks": [
@@ -13611,10 +13638,12 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
-    "counted": "2026-12-31"
+    "tests": 1,
+    "steps": 6,
+    "refs": [
+     "ES24"
+    ],
+    "counted": "2027-01-01"
    }
   },
   {
