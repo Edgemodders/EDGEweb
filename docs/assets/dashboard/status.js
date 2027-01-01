@@ -14865,7 +14865,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdb",
    "code": "GD",
-   "ownerSeq": 9,
+   "ownerSeq": 10,
    "group": "In development",
    "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
    "stage": "in development",
@@ -14877,7 +14877,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEmods session, 2027-01-01 (DB3 done by the server session with the owner's yes: recovery-v1 loaded, the service and nginx, every check passed, live at edgemods.ai/edgedb/ behind the sign-in; GD5 done; GD7 the owner's first look, GD8 the start-up preparation at EDGEdb 0f78e32 and nginx's longer wait, for the server with the owner's word), EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2027-01-01 later (DB4 built at EDGEdb 64cc4e4 with the owner's go: the extension edgemodders.edgedb, 9 automated tests against the real API on the sample database; hand test 1 for EDGEweb's script, test 2 the owner's (GD10); GD8 and GD9 done; releases to the Marketplace and Open VSX, no Nexus page), EDGEmods session, 2027-01-01 (DB3 done by the server session with the owner's yes: recovery-v1 loaded, the service and nginx, every check passed, live at edgemods.ai/edgedb/ behind the sign-in; GD5 done; GD7 the owner's first look, GD8 the start-up preparation at EDGEdb 0f78e32 and nginx's longer wait, for the server with the owner's word), EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
     "source": "docs/design.md (draft 0.2, 2026-12-24; DB1 started with the owner's go, the later slices are proposed)",
@@ -14904,12 +14904,12 @@ window.EDGE_STATUS = {
      },
      {
       "id": "DB4",
-      "title": "The extension, with Search and Filter",
-      "status": "planned"
+      "title": "The extension (edgemodders.edgedb): signing in through EDGEmods, Search and Filter, a file's tab, its brand and release workflow",
+      "status": "built, tests pending"
      },
      {
       "id": "DB5",
-      "title": "The graph and heatmap in VS Code, and the MCP tools",
+      "title": "The web version's visualizations in VS Code tabs, and the MCP tools",
       "status": "planned"
      }
     ]
@@ -14917,18 +14917,36 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The API (DB1), the sign-in gate (DB2) and the pages are built, and EDGEdb is on edgemods.ai since 2027-01-01 (DB3, behind the EDGEmods sign-in); the extension is not built. There is no release plan. The site with the database stays private to the owner and the database admin while it is built and tested (the owner, 2026-12-24 and 2026-12-26)"
+     "The API (DB1), the sign-in gate (DB2) and the pages are built, and EDGEdb is on edgemods.ai since 2027-01-01 (DB3, behind the EDGEmods sign-in); the extension's first slice (DB4) is built, its hand tests not run, and it goes to the Marketplace and Open VSX, no Nexus page (the owner, 2027-01-01). There is no release plan yet. The site with the database stays private to the owner and the database admin while it is built and tested (the owner, 2026-12-24 and 2026-12-26)"
     ],
     "state": "no release planned",
     "gates": [],
     "gatesBy": "EDGEweb session (Claude), 2026-12-24"
    },
-   "handTests": [],
+   "handTests": [
+    {
+     "name": "The EDGEdb extension against a PC's own API: Search and Filter by every tool's rules, a file's tab in words, kept across a reload (DB4)",
+     "waits": "script",
+     "steps": "docs/testing.md, test 1",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Left for the owner: nothing. Left for EDGEweb's script: all nine steps, in a scratch profile with the VSIX of EDGEdb 64cc4e4 (npm ci, npm run package -w extension) and edgedb.url pointed at a PC's own EDGEdb API run with EDGEDB_LOCAL_ADMIN=1 (the full copy in Docker, edgedb-real, database edgedb_recovery). Built 2027-01-01: 9 automated tests against the real API on the sample database; the webviews checked in headless Chrome with stand-in messages"
+    },
+    {
+     "name": "The EDGEdb extension signed in on edgemods.ai through the EDGEmods extension: VS Code asks once, then the live database (DB4)",
+     "waits": "owner",
+     "ref": "GD10",
+     "steps": "docs/testing.md, test 2",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Left for the owner: all three steps, with their own account (EDGEdb is open to admins and its allow list): search from EDGEdb with the EDGEmods extension signed in to edgemods.ai, allow VS Code's question once, open a file, and a look at the words. Left for EDGEweb's script: nothing (a real account)"
+    }
+   ],
    "ownerSpotTests": [],
    "waitingOn": [
     "The owner's first look at EDGEdb on edgemods.ai, signed in (GD7)",
-    "The owner's go for the EDGEdb extension, DB4 then DB5, as designed on 2027-01-01 (docs/design.md, \"The extension\"; GD9)",
-    "Signing in from VS Code is tried with the EDGEdb extension (DB4)"
+    "EDGEweb's scripted run of the extension's hand test 1, then the owner's test 2 (GD10)",
+    "The owner's go for DB5 once DB4's tests pass"
    ],
    "ownerActions": [
     {
@@ -14975,6 +14993,12 @@ window.EDGE_STATUS = {
     {
      "ref": "GD9",
      "what": "Say go for the EDGEdb extension as designed (docs/design.md, \"The extension\"): DB4 first (the scaffold and brand, signing in through EDGEmods, Search and Filter, a file's tab, the release workflow written but not run), then DB5 (the web version's pages in editor tabs, the MCP server); or say what to change. Also: a Nexus page as well as the Marketplace and Open VSX, or not at first",
+     "since": "2027-01-01",
+     "done": "2027-01-01"
+    },
+    {
+     "ref": "GD10",
+     "what": "Try the EDGEdb extension signed in (docs/testing.md, test 2): install its VSIX beside the EDGEmods extension signed in to edgemods.ai, search from EDGEdb's side bar, allow VS Code's question once, open a file, and say whether the words are plain enough",
      "since": "2027-01-01"
     },
     {
