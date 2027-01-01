@@ -9197,7 +9197,7 @@ window.EDGE_STATUS = {
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit",
    "currentTestCount": {
     "tests": 3,
-    "steps": 23,
+    "steps": 19,
     "refs": [
      "EK10",
      "EK9",
@@ -12806,12 +12806,12 @@ window.EDGE_STATUS = {
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgeguide",
    "currentTestCount": {
     "tests": 2,
-    "steps": 8,
+    "steps": 10,
     "refs": [
      "EG4",
      "EG5"
     ],
-    "counted": "2026-12-31"
+    "counted": "2027-01-01"
    }
   },
   {
