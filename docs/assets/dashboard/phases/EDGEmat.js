@@ -36,7 +36,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "New material on a prop's part (NP1 to NP6)",
@@ -95,7 +95,7 @@ window.EDGE_PHASES["EDGEmat"] = {
     },
     {
      "name": "A new surface and the Match service, one sitting",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "EM23",
@@ -103,7 +103,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "cost": "nothing",
      "what": "Does the game draw a surface made from a picture (T3), and does Match a Picture run as a REDnode service (T4)? A script runs steps 4 to 6.",
      "needs": [
-      "The owner's yes to the Shadow Box putting `EDGEmat_SurfaceCheck.archive` into the running game, and to one development folder in REDnode; both come out afterwards",
+      "The Shadow Box puts `EDGEmat_SurfaceCheck.archive` into the running game, and REDnode gets one development folder (the owner's yes, 2026-12-31); both come out afterwards",
       "REDnode with its Shadow Box",
       "A test session for the script"
      ],
@@ -111,18 +111,18 @@ window.EDGE_PHASES["EDGEmat"] = {
      "steps": [
       {
        "n": "1",
-       "do": "Owner: Press **F10**, open the launcher's settings (the gear at the right of the Theme row) and switch on **Developer mode**. Under **Development folders** paste `E:\\Modding\\Cyberpunk 2077\\EDGEmat\\packages` and press **Enter**",
+       "do": "Owner: Press **F10** and open the launcher's settings (the gear at the right of the Theme row). Switch on **Developer mode**. Under **Development folders** paste `E:\\Modding\\Cyberpunk 2077\\EDGEmat\\packages` and press **Enter**",
        "expect": "The Mod Manager lists **EDGEmat Match** and **EDGEmat Match check**, both marked **DEV**"
       },
       {
        "n": "2",
        "do": "Owner: In the Mod Manager open **EDGEmat Match** and allow its one permission, REDbridge",
-       "expect": "It asks for nothing else. **EDGEmat Match check** asks for no permission"
+       "expect": "It asks for nothing else, and **EDGEmat Match check** asks for no permission"
       },
       {
        "n": "3",
-       "do": "Owner: When the test session window opens, tick only **Tools and assistants call mods**, then press **Allow**",
-       "expect": "The launcher's **TEST** line shows the minutes left"
+       "do": "Owner: Tell EDGEweb you are ready. When the test session window opens, tick only **Tools and assistants call mods**, then press **Allow**",
+       "expect": "The launcher's **TEST** line shows the minutes left. Then the script works for a few minutes: three floor panels show in the Shadow Box and go away again"
       },
       {
        "n": "4",
@@ -141,13 +141,13 @@ window.EDGE_PHASES["EDGEmat"] = {
       },
       {
        "n": "7",
-       "do": "Owner: In the launcher's settings, under **Development folders**, press **Remove** beside the folder",
+       "do": "Owner: When the script says it is done: in the launcher's settings, under **Development folders**, press **Remove** beside the folder",
        "expect": "Both packages are gone from the Mod Manager"
       },
       {
        "n": "8",
-       "do": "Owner: Close the game and say so",
-       "expect": "With the owner's yes, Claude deletes that one archive from the game's `archive\\pc\\mod`"
+       "do": "Owner: Close the game and say so in chat",
+       "expect": "Claude deletes that one archive from the game's `archive\\pc\\mod` and says it is gone"
       }
      ],
      "report": "That steps 1 to 3 are done, then that the game is closed.",
@@ -178,7 +178,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#toward-the-games-look-m5-plan-agreed-2026-12-02"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "Calibration pictures",
@@ -244,13 +244,14 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "M7": {
    "summary": "A person who does not code can install EDGEmat and recolor an item from the docs alone.",
-   "built": "Done early: the VS Code Marketplace, Open VSX, Nexus and npm, the wiki, and an MCP server that comes with the extension. On main for 0.6.0: Connect an Assistant finds seven assistants. A first Linux build is made but has not run on Linux.",
+   "built": "Done early: the VS Code Marketplace, Open VSX, Nexus and npm, the wiki, and an MCP server that comes with the extension. On main for 0.6.0: Connect an Assistant finds seven assistants, and a REDbridge that is not used ends, which frees about 1 GB (#38). A first Linux build is made but has not run on Linux.",
    "left": [
-    "CA4, the last test before 0.6.0",
+    "CA4, the owner's last test before 0.6.0",
+    "Three steps of An unused REDbridge ends, for a script",
     "The Linux test",
     "The phase's own test: someone who does not code recolors an item from the docs alone, in the UI and by asking an assistant"
    ],
@@ -259,7 +260,9 @@ window.EDGE_PHASES["EDGEmat"] = {
     "EDGEkit's Linux test on the owner's laptop (EDGEkit #11), for EDGEmat #27"
    ],
    "requests": [
-    27
+    27,
+    38,
+    39
    ],
    "links": [
     {
@@ -267,7 +270,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/design.html#phases"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "Connect an Assistant's list (CA1 to CA6)",
@@ -287,32 +290,65 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "CA4.1",
        "do": "EDGEmat's side bar › point at the **Desk** header › **...** › **Connect an Assistant (MCP)...**",
-       "expect": "**Connect** lines at the top. **Connect Claude Code** has **connected by the EDGE plugin (plugin:edge:edgemat)** beside it, and **Connect Claude Desktop** has nothing. Lines for other apps may be there too: leave those"
+       "expect": "**Connect** lines at the top. **Connect Claude Code** has **connected by the EDGE plugin (plugin:edge:edgemat)** beside it. **Connect Claude Desktop** has nothing beside it. There may be lines for other apps too: leave those."
       },
       {
        "n": "CA4.2",
-       "do": "Pick **Connect Claude Code**",
-       "expect": "A message says the EDGE plugin already connects EDGEmat to Claude Code, and that nothing was added"
+       "do": "Pick **Connect Claude Code**.",
+       "expect": "A message says the EDGE plugin already connects EDGEmat to Claude Code, and that nothing was added."
       },
       {
        "n": "CA4.3",
-       "do": "Open the list again and pick **Connect Claude Desktop**",
-       "expect": "\"EDGEmat is connected to Claude Desktop: its entry is in ...\", with the name of the copy of the file as it was, and how to start the app again"
+       "do": "Open the list again and pick **Connect Claude Desktop**.",
+       "expect": "A message that EDGEmat is connected to it, with the name of the copy it kept of the settings file, and how to start the app again."
       },
       {
        "n": "CA4.4",
-       "do": "Do what the message says to start Claude Desktop again, then ask it: \"Which EDGEmat tools do you have?\"",
-       "expect": "It names EDGEmat's tools, such as `mat_find` and `mat_describe`"
+       "do": "Start Claude Desktop again the way the message says, then ask it: `Which EDGEmat tools do you have?`",
+       "expect": "It names EDGEmat's tools, such as `mat_find` and `mat_describe`."
       },
       {
        "n": "CA4.6",
-       "do": "Open the list once more",
-       "expect": "**Connect Claude Desktop** has **connected** beside it"
+       "do": "Open the list once more.",
+       "expect": "**Connect Claude Desktop** has **connected** beside it. Claude Code is as in step 1."
       }
      ],
      "report": "Pass or fail for each step, on the Current Tests page or in chat.",
      "result": "CA1 to CA3 (2026-12-26), and CA5 and CA6 (2026-12-27), went as expected by script with a scratch home folder. CA4 is left, shown here. Codex, Gemini CLI, Cursor, Windsurf and OpenCode are skipped, not tried: the owner has none of them.",
      "source": "EDGEmat docs/testing.md, \"Connect an assistant\", CA4"
+    },
+    {
+     "name": "An unused REDbridge ends (UR1 to UR3)",
+     "status": "partly run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "about 5 minutes",
+     "cost": "nothing",
+     "what": "EDGEmat's own REDbridge ends when REDcode's Stop REDbridge asks, and starts again by itself.",
+     "needs": [
+      "`dist\\edgemat-main-9b27200.vsix`",
+      "A test copy of VS Code without REDcode, with its own %LOCALAPPDATA%"
+     ],
+     "before": "Make the folder `REDcode` in that %LOCALAPPDATA% before VS Code starts, set `edgemat.gamePath` and `edgemat.bridgePath`, and open any folder.",
+     "steps": [
+      {
+       "n": "UR1",
+       "do": "Open EDGEmat's side bar and wait until **Game Materials** is built",
+       "expect": "The output **EDGEmat** says **Starting REDbridge from ...** once, and the editor has one `REDbridge.exe`"
+      },
+      {
+       "n": "UR2",
+       "do": "Ten seconds later make the folder `free\\ur-1` in that `REDcode` folder, then write `free-request.json` there: `{ \"id\": \"ur-1\", \"at\": \"<now>\", \"pid\": 1 }`",
+       "expect": "Within a second `free\\ur-1\\<process id>.json` says `\"tool\":\"EDGEmat\"`, the open folder's name in `where`, and `\"result\":\"freed\"`. That `REDbridge.exe` is gone"
+      },
+      {
+       "n": "UR3",
+       "do": "In **Game Items** search `medium_dumpster_a` and open a setup of it",
+       "expect": "It opens as always, a few seconds later. The output says **Starting REDbridge again.**"
+      }
+     ],
+     "result": "The check outside the editor passed on 2027-01-01, with the real REDbridge. The steps in the editor are left.",
+     "source": "EDGEmat docs/testing.md, \"An unused REDbridge ends\""
     },
     {
      "name": "EDGEmat on Linux",
@@ -388,7 +424,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "url": "https://edgemodders.github.io/EDGEmat/wardrobe-designer.html"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "Wardrobe Designer: the owner's sitting (in game)",
