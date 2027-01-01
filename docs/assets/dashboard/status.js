@@ -10884,9 +10884,10 @@ window.EDGE_STATUS = {
     {
      "name": "The game app 0.14.3's four mends",
      "steps": 4,
-     "status": "not run",
-     "note": "0.0.98 with the game app 0.14.3 (2026-12-31), from Test N's list: steps 20 to 23 of Moving shots in docs/testing.md, for a script against the stand-in. A press on a clip's bar in the app's strip goes to that moment; a scene that is playing no longer shows that it cannot play, and Start Again works for it; a set's paths are not handed to the game; the state file is written again a moment later when a reader had it open. Unit tested only. Not in the game: the game has the game app 0.14.2",
-     "waits": "script"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Passed by EDGEweb's run against the stand-in (2026-12-31, 21:43): all four as expected; a write that met a held file was in the file under 190 ms later.0.0.98 with the game app 0.14.3 (2026-12-31), from Test N's list: steps 20 to 23 of Moving shots in docs/testing.md, for a script against the stand-in. A press on a clip's bar in the app's strip goes to that moment; a scene that is playing no longer shows that it cannot play, and Start Again works for it; a set's paths are not handed to the game; the state file is written again a moment later when a reader had it open. Not in the game yet: the game has the game app 0.14.2",
+     "waits": "nothing"
     },
     {
      "name": "Moving shots",
