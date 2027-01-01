@@ -73,7 +73,7 @@ window.EDGE_PHASES["EDGEdb"] = {
       {
        "n": "2",
        "do": "Sign in, then **Database** in the top row",
-       "expect": "EDGEdb's first page, with EDGEmods' header (Browse, New, Reviews, ... **Database** lit, your account at the right)"
+       "expect": "EDGEdb's first page, with the same header as every edgemods.ai page (**Database** lit, your account menu at the right), and under it the green **Database** bar, as Reviews has"
       },
       {
        "n": "3",
@@ -110,7 +110,7 @@ window.EDGE_PHASES["EDGEdb"] = {
    "summary": "The extension for VS Code and EDGEkit (`edgemodders.edgedb`): Search and Filter in the side bar by every tool's rules, a file's tab in words, signing in through the EDGEmods extension, its brand and its release workflow (Marketplace and Open VSX).",
    "built": "Built 2027-01-01 at EDGEdb 64cc4e4 with the owner's go; 9 automated tests against the real API on the sample database. Not released.",
    "left": [
-    "Test 1, EDGEweb's script, below",
+    "Test 1 passed by EDGEweb's run; its six findings for the next round (EDGEdb's docs/testing.md)",
     "Test 2, the owner's, signed in on edgemods.ai (GD10), below",
     "The first release, with the owner's go"
    ],
@@ -132,8 +132,9 @@ window.EDGE_PHASES["EDGEdb"] = {
    "tests": [
     {
      "name": "The EDGEdb extension against a PC's own API: Search and Filter by every tool's rules, a file's tab in words, kept across a reload (DB4)",
-     "status": "not run",
-     "ranBy": null,
+     "status": "passed",
+     "ranBy": "script",
+     "result": "Passed by EDGEweb's run, all 9 steps (2026-12-31 on the PC's clock), with the VSIX of 64cc4e4 against the full copy. Step 3 filters on combat since. Six findings, none a fail, are in EDGEdb's docs/testing.md for DB4's next round.",
      "where": "in a scratch VS Code profile on the dev PC",
      "time": "about 10 minutes",
      "cost": "nothing",
@@ -156,8 +157,8 @@ window.EDGE_PHASES["EDGEdb"] = {
       },
       {
        "n": "3",
-       "do": "**Filter...**, type `mesh`",
-       "expect": "The rows narrow as you type; the line `Search: \"katana\" · Filter: \"mesh\"`; \"Filter: n of the N found\"; the funnel filled, the one Clear now **Clear the Filter**; both boxes lit"
+       "do": "**Filter...**, type `combat`",
+       "expect": "The rows narrow as you type; the line `Search: \"katana\" · Filter: \"combat\"`; \"Filter: n of the N found\"; the funnel filled, the one Clear now **Clear the Filter**; both boxes lit"
       },
       {
        "n": "4",

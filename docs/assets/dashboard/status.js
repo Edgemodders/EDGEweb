@@ -14963,11 +14963,11 @@ window.EDGE_STATUS = {
    "handTests": [
     {
      "name": "The EDGEdb extension against a PC's own API: Search and Filter by every tool's rules, a file's tab in words, kept across a reload (DB4)",
-     "waits": "script",
+     "waits": "nothing",
      "steps": "docs/testing.md, test 1",
-     "status": "not run",
-     "ranBy": null,
-     "note": "Left for the owner: nothing. Left for EDGEweb's script: all nine steps, in a scratch profile with the VSIX of EDGEdb 64cc4e4 (npm ci, npm run package -w extension) and edgedb.url pointed at a PC's own EDGEdb API run with EDGEDB_LOCAL_ADMIN=1 (the full copy in Docker, edgedb-real, database edgedb_recovery). Built 2027-01-01: 9 automated tests against the real API on the sample database; the webviews checked in headless Chrome with stand-in messages"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Passed by EDGEweb's run, all 9 steps (2026-12-31 on the PC's clock): the VSIX of EDGEdb 64cc4e4 in a scratch EDGEkit profile in the HUD theme, against a PC's own API on the full copy. Step 3 filters on combat since (mesh left none of katana's rows). Six findings, none a fail, are in EDGEdb's docs/testing.md for DB4's next round; one (a × in each box beside the title's Clear) is the owner's call. Left for the owner: nothing. Left for EDGEweb's script: nothing"
     },
     {
      "name": "The EDGEdb extension signed in on edgemods.ai through the EDGEmods extension: VS Code asks once, then the live database (DB4)",
