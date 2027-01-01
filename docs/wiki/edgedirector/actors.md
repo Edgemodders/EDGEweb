@@ -4,7 +4,7 @@ nav_title: Actors and animations
 section: EDGEdirector
 order: 4
 description: "Choosing who acts on a track from the game's characters or V, the Animations view with its search and filters, putting an animation on a track, why an animation must fit the actor's rig, and animations made in REDcode."
-reviewed: 2026-12-29
+reviewed: 2027-01-01
 ---
 
 # Actors and <span class="y">animations</span>
@@ -39,8 +39,9 @@ V in a scene:
 
 | Where | What happens |
 |---|---|
-| The preview | V shows as the game's base body for V's rig, without a head: your V's own head and looks cannot be read from the game's files |
-| The game | **V does not play in the game yet.** V's track is left out, and EDGEdirector says so before it plays. REDnode tried it in the game on 2026-11-23: V can be put into the game's own player poses, but the animations of the game's other people do not play on V, whose skeleton is another one. So V will need animations made for V's own skeleton; how EDGEdirector offers that is not designed yet |
+| V's animations | V has a skeleton of V's own, one for each body, and the animations of the game's other people do not play on it in the game. So V's track takes only animations made for V's skeleton: the game's own (with **Fits the actor** on, the Animations view lists them) and clips made for V in REDcode. Another person's animation on V's track is marked red, and says why |
+| The preview | V shows as the game's base body, without a head: your V's own head and looks cannot be read from the game's files. (Untested: how a clip for V's skeleton looks on that body) |
+| The game (0.0.100 with the game app 0.15.0 and REDnode 0.81.0 or later; **built on 2027-01-01, not tested in the editor or in the game yet**) | Your own V plays V's clips. V is free until V's first clip starts, is held from there to the end of V's last clip (no walking, no weapon; you can still look round), and is given back after; **Stop** gives V back at once. You see it through V's own eyes unless a [camera shot](camera.html) is on, and a shot shows V without a head. In a scene with a place of its own V is moved to V's mark when the play starts. V's clips are for one body: with the other V in your save, V's track is left out and the game app says so. V does not speak lines yet |
 
 ## Animations
 

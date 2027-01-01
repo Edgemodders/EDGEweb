@@ -1364,6 +1364,32 @@ window.EDGE_PHASES["EDGEdirector"] = {
      "source": "EDGEdirector docs/testing.md, \"The owner's tests\", Test L"
     }
    ]
+  },
+  "VA": {
+   "summary": "V can be one of a scene's actors in the game: your own V plays clips made for V's skeleton, in time with the others. V is free until V's first clip, held from there to the end of V's last (no walking, no weapon; looking round works), and given back after, at Stop, and when anything fails.",
+   "built": "The plan was agreed by the owner on 2027-01-01 and parts VA1 to VA4 were built that day as EDGEdirector 0.0.100 with the game app 0.15.0 (which asks for REDnode 0.81.0). V's track takes animations on V's own skeleton and marks an NPC's animation as not fitting; the cue sheet carries V; the game app checks V's body, takes V at V's first clip, jumps V from clip to clip and gives V back. Unit tested. Not run in the editor, against the stand-in, or in the game.",
+   "left": [
+    "The round by script in the editor (14 steps), with the Look on V's body playing a clip made for V's skeleton in the preview, which nobody has seen yet",
+    "Test O in the game (13 steps), once the game app 0.15.0 is there (DR35)",
+    "V speaking a line, V walking to a mark, V seen with a head from a shot"
+   ],
+   "waitsOn": [],
+   "notes": "Unverified until Test O: whether a T pose or a jolt shows when V is taken, what V does in a gap between V's clips, how a join looks through V's eyes, whether V lands on the ground at a mark.",
+   "links": [
+    {
+     "label": "The plan",
+     "url": "https://edgemodders.github.io/EDGEdirector/v-as-an-actor.html"
+    },
+    {
+     "label": "The test record",
+     "url": "https://edgemodders.github.io/EDGEdirector/testing.html#v-as-an-actor"
+    }
+   ],
+   "refs": [
+    "DR35"
+   ],
+   "updated": "2027-01-01",
+   "tests": []
   }
  }
 };
