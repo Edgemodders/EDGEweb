@@ -216,7 +216,7 @@ From EDGEhack 0.1.7. **Visuals** plays an effect you made in [EDGEfx](../edgefx/
 
 The effect plays in the game after **Pack and Play**, through your mod's REDnode package, the same package that runs [scripts](scripts.html). If the quickhack has an On land script, it runs first, then the effect plays. Players of a mod with a visual need **REDnode 0.105.1 or later**, as for a script. Try Live does not play it.
 
-{% include shot.html caption="The Visuals section" shows="A quickhack's Visuals section with Blue Fire picked: Where, How long, At death and Tiers beside it, with Open, Play and Stop" %}
+{% include shot.html src="/assets/shots/edgehack/editor-the-visuals-section.png" caption="The Visuals section" shows="A quickhack's Visuals section with Blue Fire picked: Where, How long, At death and Tiers beside it, with Open, Play and Stop" %}
 
 ## The rest of the page
 
