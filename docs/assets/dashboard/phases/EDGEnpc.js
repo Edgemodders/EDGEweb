@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEnpc"] = {
- "checkedBy": "EDGEnpc session, 2026-12-31",
+ "checkedBy": "EDGEnpc session, 2027-01-01",
  "phases": {
   "CDc": {
    "summary": "The Wardrobe on the Character tab: every clothing item in the game, by slot, with the game's own picture and name. A click puts an item on the character.",
@@ -163,9 +163,6 @@ window.EDGE_PHASES["EDGEnpc"] = {
     "Clothes from several mods in the Wardrobe, and an NPC that takes along only what it wears (agreed 2026-12-29, after the owner's tests)",
     "Trimming a mod, asked of EDGEdeck as its #22"
    ],
-   "waitsOn": [
-    "A few clothing mods with refits, from the owner"
-   ],
    "links": [
     {
      "label": "The plan",
@@ -176,7 +173,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "url": "https://edgemodders.github.io/EDGEnpc/testing.html#nma-read-a-clothing-mod"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "NMa Read a clothing mod (Clothes from mods in Game Assets: a mod's pieces, colors and refits, a separate refit added, Filter and Search over them, off the list)",
@@ -186,7 +183,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "cost": "nothing",
      "what": "A clothing mod added to Game Assets lists its pieces, colors and refits, and the mod itself is not changed.",
      "needs": [
-      "EDGEnpc main 9db422c or newer",
+      "EDGEnpc main b23435f or newer",
       "REDcode with its game path set",
       "For step 10, a clothing mod with refits"
      ],
@@ -201,7 +198,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
       {
        "n": 2,
        "do": "Open **Check Clothes**, then **Check Boots**",
-       "expect": "cmod hat (Head), cmod lost (Face), cmod bag (Outer Torso), Check Boots (Feet, 3 colors); under Check Boots its three colors with their records, \"Fits base_body\" and \"Fits ebb\"",
+       "expect": "cmod hat (Head), cmod lost (Face), check bag (Outer Torso), Check Boots (Feet, 3 colors); under Check Boots its three colors with their records, \"Fits base_body\" and \"Fits ebb\"",
        "done": true
       },
       {
@@ -213,7 +210,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
       {
        "n": 4,
        "do": "Right-click **Check Clothes**, **Add Its Refits...**, **A folder**, pick **Check Refit**",
-       "expect": "Still one mod in the list; Check Boots has \"Fits solo\" too",
+       "expect": "\"Check Clothes now fits solo too\"; still one mod in the list; Check Boots has \"Fits solo\" too",
        "done": true
       },
       {
@@ -237,7 +234,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
       {
        "n": 8,
        "do": "The + on **Clothes from mods**, **A download**, pick **Check Clothes.zip**",
-       "expect": "A second mod in the list, with the same 4 pieces",
+       "expect": "A second mod in the list, with the same 4 pieces; one row says \"folder in\", the other \".zip in\"",
        "done": true
       },
       {
@@ -252,7 +249,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "**Look:** are the pieces, the colors and the bodies what the mod's page says?"
       }
      ],
-     "result": "Left for the owner: step 10, their own look at one of the two mods they downloaded; both read the same as CyberTrim shows them, 2026-12-30. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30. Step 2 again, and both mods added in VS Code, as expected, 2026-12-31, on 20a4348.",
+     "result": "Left for the owner: step 10, their own look at one of the two mods they downloaded; both read the same as CyberTrim shows them, 2026-12-30. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30. Step 2 again, and both mods added in VS Code, as expected, 2026-12-31, on 20a4348. The reader changed after that (b23435f): a script's run again is asked for.",
      "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\"",
      "ref": "NP3"
     }
@@ -278,7 +275,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
      "url": "https://edgemodders.github.io/EDGEnpc/testing.html#nd-see-in-game"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "ND See in Game, from the Character tab (See in Game, the view brought to what is changed, the mouse's view kept, a man, Esc noticed)",
@@ -342,7 +339,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "The tab says the character isn't in the Shadow Box any more"
       }
      ],
-     "result": "Left for the owner: these 9 steps, not run yet. Part A, offline by Claude, passed 2026-12-28 (25 checks).",
+     "result": "Left for the owner: these 9 steps, not run yet. Part A, offline by Claude, passed 2026-12-31 (29 checks).",
      "source": "EDGEnpc docs/testing.md, \"ND: See in Game\""
     },
     {

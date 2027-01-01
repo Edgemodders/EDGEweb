@@ -10532,10 +10532,10 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEnpc"
    ],
-   "checkedBy": "EDGEnpc session (Claude), 2026-12-31",
+   "checkedBy": "EDGEnpc session (Claude), 2027-01-01",
    "plan": {
     "name": "The Character Designer as its own tool",
-    "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks, bodies and accessories on the doll come here, as proposals)",
+    "source": "docs/plan.md (2026-12-25: the owner made the Character Designer a tool of its own, and decided 'EDGEfab deals with things, EDGEnpc deals with persons': NPC looks and bodies come here, as proposals; accessories on the body are EDGEfab's again since 2026-12-31, EDGEnpc #1)",
     "phases": [
      {
       "id": "CDa",
@@ -10591,11 +10591,6 @@ window.EDGE_STATUS = {
       "id": "NB",
       "title": "Bodies (from EDGEfab's FB): new body shapes on the game's skeleton",
       "status": "planned"
-     },
-     {
-      "id": "NC",
-      "title": "Accessories and gadgets on the doll (EDGEfab's FWc, its placing half)",
-      "status": "planned"
      }
     ]
    },
@@ -10622,7 +10617,7 @@ window.EDGE_STATUS = {
      "ranBy": "the owner, in the game and VS Code, with the EDGEnpc session",
      "waits": "owner",
      "ref": "NP4",
-     "note": "Left for the owner: NP4, steps 1 to 9, in the Character tab with the game running, since the tab reaches the game through REDnode's editor channel, which asks for the owner's Allow (F10). Load a throwaway save. 1: See in Game. 2: step Nose once. 3: zoom with the mouse, step Nose again. 4: See in Game. 5: change Hairstyle, then Nails, then open Legs and Feet in the Wardrobe. 6: other trousers, See in Game. 7: Whole body. 8: Male, See in Game, Face. 9: Esc in the game, then Face. What to see at each is on the Current Tests page. It puts edgenpc_preview.archive in the game's mod folder through REDnode. docs/testing.md, ND: See in Game, part B; part A passed 2026-12-28, 25 checks."
+     "note": "Left for the owner: NP4, steps 1 to 9, in the Character tab with the game running, since the tab reaches the game through REDnode's editor channel, which asks for the owner's Allow (F10). Load a throwaway save. 1: See in Game. 2: step Nose once. 3: zoom with the mouse, step Nose again. 4: See in Game. 5: change Hairstyle, then Nails, then open Legs and Feet in the Wardrobe. 6: other trousers, See in Game. 7: Whole body. 8: Male, See in Game, Face. 9: Esc in the game, then Face. What to see at each is on the Current Tests page. It puts edgenpc_preview.archive in the game's mod folder through REDnode. docs/testing.md, ND: See in Game, part B; part A passed, 29 checks, 2026-12-31."
     },
     {
      "name": "ND See in Game, what a script can run (the game's pictures of steps 1, 2 and 4 to 8, with archives built beforehand and REDnode's own tools; step 10, the game closed)",
@@ -10638,7 +10633,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb) or the owner, in VS Code from the EDGEnpc checkout with 'Run EDGEnpc (scratch Desk)'; no game",
      "waits": "owner",
-     "note": "Left for the owner: NP3, NMa's step 10, their own look at a real mod in VS Code, no game. F5 in the EDGEnpc folder after npm run build, Run EDGEnpc (scratch Desk); Game Assets, Clothes from mods, Add a clothing mod, A download, one of the two zips in Downloads; open it and its pieces; compare the pieces, colors and bodies with the mod's page. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10: two published mods with refits read by the EDGEnpc session, 2026-12-30, the same pieces, slots, bodies and sizes as CyberTrim shows; the owner's look at them in VS Code is left. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. Step 2 again, and both downloaded mods added in VS Code, as expected by EDGEweb's run, 2026-12-31, on 20a4348. docs/testing.md, NMa.",
+     "note": "Left for the owner: NP3, NMa's step 10, their own look at a real mod in VS Code, no game. F5 in the EDGEnpc folder after npm run build, Run EDGEnpc (scratch Desk); Game Assets, Clothes from mods, Add a clothing mod, A download, one of the two zips in Downloads; open it and its pieces; compare the pieces, colors and bodies with the mod's page. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919. Step 10: two published mods with refits read by the EDGEnpc session, 2026-12-30, the same pieces, slots, bodies and sizes as CyberTrim shows; the owner's look at them in VS Code is left. Steps 1, 2, 4 and 8 passed again by EDGEweb's run, 2026-12-30, on d4df72e, with the three small changes made after the first run. Step 2 again, and both downloaded mods added in VS Code, as expected by EDGEweb's run, 2026-12-31, on 20a4348. docs/testing.md, NMa. The reader was changed after that (b23435f, 2026-12-31): steps 1 to 9 and the two mods are worth a script's run again on it.",
      "ref": "NP3"
     },
     {
@@ -10762,7 +10757,7 @@ window.EDGE_STATUS = {
      "NP4",
      "NP3"
     ],
-    "counted": "2026-12-30"
+    "counted": "2027-01-01"
    }
   },
   {
