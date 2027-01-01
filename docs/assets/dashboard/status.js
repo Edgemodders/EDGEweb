@@ -14850,7 +14850,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdb",
    "code": "GD",
-   "ownerSeq": 8,
+   "ownerSeq": 9,
    "group": "In development",
    "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
    "stage": "in development",
@@ -14912,7 +14912,7 @@ window.EDGE_STATUS = {
    "ownerSpotTests": [],
    "waitingOn": [
     "The owner's first look at EDGEdb on edgemods.ai, signed in (GD7)",
-    "The start-up preparation (EDGEdb 0f78e32) and nginx's longer wait on the server, with the owner's word (GD8)",
+    "The owner's go for the EDGEdb extension, DB4 then DB5, as designed on 2027-01-01 (docs/design.md, \"The extension\"; GD9)",
     "Signing in from VS Code is tried with the EDGEdb extension (DB4)"
    ],
    "ownerActions": [
@@ -14954,6 +14954,12 @@ window.EDGE_STATUS = {
     {
      "ref": "GD8",
      "what": "Tell the Lost Realms Server Monitor session to update EDGEdb to 0f78e32 or later (a pull, a new release folder, a restart) and to copy the new deploy/nginx/edgedb.locations.conf (nginx waits 130 s instead of 30) and reload nginx. The first database map after a restart took 26.5 s there, near nginx's 30 s; with this the map and every family view are ready a minute or two after a start",
+     "since": "2027-01-01",
+     "done": "2027-01-01"
+    },
+    {
+     "ref": "GD9",
+     "what": "Say go for the EDGEdb extension as designed (docs/design.md, \"The extension\"): DB4 first (the scaffold and brand, signing in through EDGEmods, Search and Filter, a file's tab, the release workflow written but not run), then DB5 (the web version's pages in editor tabs, the MCP server); or say what to change. Also: a Nexus page as well as the Marketplace and Open VSX, or not at first",
      "since": "2027-01-01"
     },
     {
