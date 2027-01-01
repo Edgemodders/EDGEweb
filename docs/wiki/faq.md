@@ -3,7 +3,7 @@ title: FAQ
 section: Start here
 order: 3
 description: "Short answers about EDGE: where to start, what it costs, whether it is safe for your game and your saves, which game versions it works with, how to uninstall, and where to ask."
-reviewed: 2026-12-20
+reviewed: 2027-01-01
 ---
 
 # <span class="y">FAQ</span>
@@ -84,6 +84,7 @@ Each tool makes its own promise. These are the promises as the tools' pages stat
 | **EDGEdeck** | It records every file it puts in the game folder. **Undo deploy** removes exactly those files. It never deletes a file it didn't put there | [Deploying and undo](edgedeck/deploying.html) |
 | **REDnode** | Mods and apps run in their own processes, outside the game. If one crashes, the game keeps running. A mod gets extra powers only after you allow each one | [Permissions](rednode/mod-manager.html#permissions) |
 | **REDbridge** | It runs only on your PC, only while a tool needs it, and opens no network port | [Is it safe?](redbridge/#is-it-safe) |
+| **EDGEmobile** (not released yet) | Your phone reaches the game through a private web address, and a phone gets in only with both the QR code's one-time key and your **Allow** at the PC. A paired phone can use only EDGEmobile and its mobile apps, never REDnode's own tools, its MCP server or your files. **Disconnect** drops a phone at any time | [Privacy and security](edgemobile/security.html) |
 
 Two things to know. REDagent can use tools that other EDGE software gives it, and those can change other things, such as a material in your own mod project; each of those changes asks you first. With EDGEchat there is [one exception](edgechat/safety.html#the-one-exception-in-the-game-folder) in the game folder: a REDnode package you are building.
 
@@ -121,6 +122,7 @@ Take your mods out of the game first, then remove the tools. Each tool's page ha
 | REDnode, REDagent, EDGEbuilder | [REDnode](rednode/install.html#removing-rednode), [REDagent](redagent/install.html#removing), [EDGEbuilder](edgebuilder/install.html#uninstalling) |
 | REDbridge | [Removing it](redbridge/install.html#removing-it) |
 | EDGEchat | [Uninstalling](edgechat/settings.html#uninstalling) |
+| EDGEmobile and EDGEphone (not released yet) | [Removing](edgemobile/install.html#removing): one zip holds both |
 
 ## Compatibility
 
@@ -169,6 +171,7 @@ EDGE is built to work alongside them, not replace them.
 | REDagent, and Claude Code with EDGEchat | Yes, to talk to Claude |
 | Downloads: the tools, REDbridge, the frameworks, mods from Nexus Mods, updates | Once each, or when you ask |
 | EDGEmat's materials from words, EDGEhack's drawn icons, EDGEwave's voice tools, animations from words in REDcode and EDGEanim | Only when you press the button, and only to the service you chose |
+| EDGEmobile (not released yet), to connect your real phone | Yes, on the PC and the phone, while its tunnel runs. The tunnel gives your PC a private web address your phone can reach; only a phone with the QR code's one-time key, that you allow at the PC, gets in. The phone in the game alone needs no internet |
 | Everything else | No. It runs on your PC |
 
 ## The community
