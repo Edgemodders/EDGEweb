@@ -1,28 +1,22 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmap"] = {
- "checkedBy": "EDGEmap session, 2026-12-31 (T1 added; E1 to E4 as the REDnode maps session wrote them on 2026-12-05, not checked since)",
+ "checkedBy": "EDGEmap session, 2027-01-01 (E1 to E4 brought up to date: released in 0.2.0, their tests passed; T1 added 2026-12-31)",
  "phases": {
   "E1": {
    "summary": "The map editor: a VS Code extension with its own icon in the activity bar. A map starts as an empty plane the size of the game's map; you load 3D models (GLB files) onto it, shown in the look of the game's map, and place markers such as fast travel points and shops.",
-   "built": "Built on 2026-12-04 in EDGEmap 0.1.0, on main. Not released: there is nothing to install yet, so the test runs from the repo with F5.",
-   "left": [
-    "The owner's hand test, steps 1 to 9, 16 and 17 (the same test continues in E2 with steps 10 to 15)",
-    "Fixes from that test"
-   ],
-   "waitsOn": [
-    "The owner's hand test"
-   ],
-   "notes": "The extension has run inside VS Code only by script (EDGEweb's session, night of 2026-12-04, every step as expected). The owner's test is the first by a person.",
+   "built": "Done. Built on 2026-12-04 in EDGEmap 0.1.0; released in EDGEmap 0.2.0 on 2026-12-13 (VS Code Marketplace, Open VSX, GitHub, Nexus). Later changes on main for 0.2.1: Filter and Search in the side bar, the EDGE button states, Fit in a tilted view, Connect an Assistant.",
+   "left": [],
+   "notes": "The owner's hand test passed on 2026-12-12 (all 17 steps, on a new map in Documents), after EDGEweb's script run of 2026-12-04.",
    "links": [
     { "label": "The tests in EDGEmap's repo", "url": "https://edgemodders.github.io/EDGEmap/testing.html" },
     { "label": "Design", "url": "https://edgemodders.github.io/EDGEmap/design.html" }
    ],
-   "updated": "2026-12-05",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "The map editor, markers, districts and gangs (E1 and E2, 0.1.0)",
      "where": "in the editor",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "time": "about 30 minutes with E2's steps",
      "cost": "nothing",
@@ -48,32 +42,26 @@ window.EDGE_PHASES["EDGEmap"] = {
      ],
      "after": "Close the second VS Code window. The test map can be deleted.",
      "report": "Pass or fail by step number, what you saw where it differed, and for step 3 whether the look is close enough to the game's map.",
-     "result": "Not run by the owner. Run by script on the night of 2026-12-04 by EDGEweb's session (a scratch clone of main in VS Code on a scratch profile, real mouse events): every step as expected. Seen: a dragged marker takes the height of what is under the pointer where it is dropped (0 where there is no model), and a reopened map starts in the default tilted view.",
+     "result": "Passed: the owner, 2026-12-12, all 17 steps. Before it, run by script on the night of 2026-12-04 by EDGEweb's session (a scratch clone of main in VS Code on a scratch profile, real mouse events): every step as expected. Seen: a dragged marker takes the height of what is under the pointer where it is dropped (0 where there is no model), and a reopened map starts in the default tilted view.",
      "source": "EDGEmap docs/testing.md, \"The map editor, markers, districts and gangs (E1 and E2, EDGEmap 0.1.0)\""
     }
    ]
   },
   "E2": {
    "summary": "Districts and gangs in the map editor: a district is an outline drawn on the map from above, with a name, a colour and an icon, and each district lists the gangs found in it.",
-   "built": "Built on 2026-12-04 in EDGEmap 0.1.0, on main, with E1. Not released.",
-   "left": [
-    "The owner's hand test, steps 10 to 15 of the editor's test",
-    "Fixes from that test"
-   ],
-   "waitsOn": [
-    "The owner's hand test"
-   ],
+   "built": "Done. Built on 2026-12-04 in EDGEmap 0.1.0 with E1; released in EDGEmap 0.2.0 on 2026-12-13. The add-a-gang box was mended on 2026-12-13 after the owner's run.",
+   "left": [],
    "notes": "A district's colour is for the editor only: the game draws district outlines in its own colour. A map can have at most six districts in the game, since each borrows one of Night City's six main districts.",
    "links": [
     { "label": "The tests in EDGEmap's repo", "url": "https://edgemodders.github.io/EDGEmap/testing.html" },
     { "label": "Design", "url": "https://edgemodders.github.io/EDGEmap/design.html" }
    ],
-   "updated": "2026-12-05",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "The map editor, markers, districts and gangs (E1 and E2, 0.1.0)",
      "where": "in the editor",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "time": "about 10 minutes, inside E1's test",
      "cost": "nothing",
@@ -93,34 +81,28 @@ window.EDGE_PHASES["EDGEmap"] = {
      ],
      "after": "Go on with steps 16 and 17 on E1's page.",
      "report": "Pass or fail by step number, and what you saw where it differed.",
-     "result": "Not run by the owner. Run by script on the night of 2026-12-04 by EDGEweb's session, with the rest of the editor's test: steps 10 to 15 as expected.",
+     "result": "Passed: the owner, 2026-12-12, with the rest of the editor's test. Before it, steps 10 to 15 as expected by EDGEweb's script on the night of 2026-12-04.",
      "source": "EDGEmap docs/testing.md, \"The map editor, markers, districts and gangs (E1 and E2, EDGEmap 0.1.0)\""
     }
    ]
   },
   "E3": {
    "summary": "Add to Project: one button turns the map into the files of a mod project. After the project is packed and deployed, the map has its own screen in the game, with its markers, districts and gangs.",
-   "built": "Built on 2026-12-04 in EDGEmap 0.2.0, on main. Not released. The same bake was run from a command line on the Hong Kong map: 9 mesh files, 935,390 triangles, in about 50 seconds. Nothing of it has been in the game.",
+   "built": "Done. Built on 2026-12-04; released in EDGEmap 0.2.0 on 2026-12-13. In the game through the Hong Kong mod (0.0.1, released 2026-12-13), whose 14-step game test passed on the frameworks' official 2.51 releases on 2026-12-30 (MP13). On main for 0.2.1: Add to Project clears a map's folders only when they hold nothing but its own files.",
    "left": [
-    "The owner's hand test in the editor (9 steps)",
-    "The owner's hand test in the game (14 steps), after the session deploys the test project with the owner's OK",
-    "Fixes from both"
+    "A second Add to Project writes every file again, not only what changed (not planned yet)"
    ],
-   "waitsOn": [
-    "The owner's hand tests",
-    "The owner's OK to deploy the packed test project through EDGEdeck, with the game closed"
-   ],
-   "notes": "Only one map mod can be installed at a time for now: each baked map replaces the game's menu list. Several maps in one project are fine. In the game a baked map needs redscript, Codeware and TweakXL. The Hong Kong models are real map data (OpenStreetMap, SRTM) and are for testing only, not for release.",
+   "notes": "Only one map mod can be installed at a time for now: each baked map replaces the game's menu list (E4). Several maps in one project are fine. In the game a baked map needs redscript, Codeware and TweakXL. The Hong Kong models are real map data (OpenStreetMap under the ODbL, SRTM): released with the credit and share-alike terms at the owner's word of 2026-12-10.",
    "links": [
     { "label": "The tests in EDGEmap's repo", "url": "https://edgemodders.github.io/EDGEmap/testing.html" },
     { "label": "Design: Add to Project (E3)", "url": "https://edgemodders.github.io/EDGEmap/design.html" }
    ],
-   "updated": "2026-12-05",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "Add to Project in the editor (E3, 0.2.0)",
      "where": "in the editor",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "time": "about 15 minutes",
      "cost": "nothing",
@@ -145,7 +127,7 @@ window.EDGE_PHASES["EDGEmap"] = {
      ],
      "after": "Close the second window. Tell the session you gave icons: the packed build for the game test was made before them, so it must be packed again for the icons to show in the game.",
      "report": "Pass or fail by step number, the message's words where they differed, and what the icon sheet looked like at step 7.",
-     "result": "Not run by the owner. Run by script on the night of 2026-12-04 by EDGEweb's session (VS Code on a scratch profile, a scratch project, REDbridge 0.22.0, the game not started): all 9 steps as expected, the bake in 44 s, and the icon sheet at step 7 drawn right, its first check. One bake on REDbridge 0.21.0 finished too, without icons. Seen: the map file stores icons as full paths, and no progress note was caught for the scripts.",
+     "result": "Passed: the owner, 2026-12-12, all 9 steps (the project Documents\\EDGEmap_Tests). Before it, run by script on the night of 2026-12-04 by EDGEweb's session (VS Code on a scratch profile, a scratch project, REDbridge 0.22.0, the game not started): all 9 steps as expected, the bake in 44 s, and the icon sheet at step 7 drawn right, its first check. One bake on REDbridge 0.21.0 finished too, without icons. Seen: the map file stores icons as full paths, and no progress note was caught for the scripts.",
      "source": "EDGEmap docs/testing.md, \"Add to Project in the editor (E3, EDGEmap 0.2.0)\""
     },
     {
@@ -162,7 +144,7 @@ window.EDGE_PHASES["EDGEmap"] = {
       "The packed test project `E:\\Modding\\Cyberpunk 2077\\Projects\\HongKongEDGEmap\\packed`, added to EDGEdeck and deployed by the session",
       "In EDGEdeck: Maps test (`maps-test-2`) off, the Hong Kong map (`hong-kong-map-17`) on and under the new mod"
      ],
-     "before": "**Not deployed yet.** Close the game and tell the session to go: it adds the packed project to EDGEdeck above `hong-kong-map-17`, turns `maps-test-2` off (its MAPS panel sits in the same place) and deploys. `hong-kong-map-17` stays on: it holds the ground in Hong Kong, and the road test needs it. Nothing of this build has been in the game, so a script error at the start is possible: if the game shows a script compile error, quit and report it.",
+     "before": "Dropped (see the result); written as it was for the plain test project. Close the game and tell the session to go: it adds the packed project to EDGEdeck above `hong-kong-map-17`, turns `maps-test-2` off (its MAPS panel sits in the same place) and deploys. `hong-kong-map-17` stays on: it holds the ground in Hong Kong, and the road test needs it. Nothing of this build has been in the game, so a script error at the start is possible: if the game shows a script compile error, quit and report it.",
      "steps": [
       { "n": "1", "do": "Start the game, load a save in Night City, open the hub (Tab)", "expect": "The map cell says **MAPS**" },
       { "n": "2", "do": "Hover MAPS", "expect": "A panel: **NIGHT CITY** above the cell, **HONG KONG** below it" },
@@ -181,21 +163,18 @@ window.EDGE_PHASES["EDGEmap"] = {
      ],
      "after": "Nothing to put back if it passed. To go back to the earlier setup, tell the session: it turns the new mod off and `maps-test-2` on again, and deploys.",
      "report": "Pass or fail by step number, and what you saw where it differed. For step 4, how the city's shading compares with the earlier Hong Kong map.",
-     "result": "Not run. The scripts compile with redscript-cli and the game's own compiler, alone and beside the Hong Kong map's, the Maps test's and REDnode's scripts (2026-12-04).",
+     "result": "Dropped by the owner on 2026-12-12 in favour of the Hong Kong mod's 14-step game test (the same baked map, built as players get it), which passed on 2026-12-13 and again on the frameworks' official 2.51 releases on 2026-12-30 (MP13). Kept in EDGEmap's docs for a later run on a plain test project. The scripts compile with redscript-cli and the game's own compiler (2026-12-04).",
      "source": "EDGEmap docs/testing.md, \"The baked map in the game (E3, EDGEmap 0.2.0)\""
     }
    ]
   },
   "E4": {
    "summary": "The Maps list: the hub's map button becomes MAPS and lists Night City and every installed map.",
-   "built": "The script half is built with E3 in EDGEmap 0.2.0 (the framework's game script), and is tested by E3's in-game test, steps 1 to 3 and 12.",
+   "built": "The script half is built with E3 and released in EDGEmap 0.2.0: the hub's MAP cell becomes MAPS with a button per installed map, seen in the game through the Hong Kong mod (its game test passed, 2026-12-13 and 2026-12-30).",
    "left": [
     "Several map mods installed together: each replaces the game's menu list and carries the framework's script today. It needs a spike in the game (one shared menu entry and screen, the framework as its own mod)"
    ],
-   "waitsOn": [
-    "E3's in-game test"
-   ],
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   "T1": {
    "summary": "The terrain editor: a ground of its own, shaped apart from any map. A grid of heights over an area you choose, which a map will later lay under its roads and buildings (T2) and the game will let V walk on (T3).",
