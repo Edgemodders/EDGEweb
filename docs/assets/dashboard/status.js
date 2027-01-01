@@ -6830,7 +6830,7 @@ window.EDGE_STATUS = {
    },
    "nextRelease": {
     "version": "0.7.0",
-    "state": "gated",
+    "state": "ready",
     "needs": [
      "A5: objects and radios in Sound Search (passed by EDGEweb's run 2027-01-01)",
      "#20: Open In... a game .wem (passed by EDGEweb's run 2027-01-01)",
@@ -6846,7 +6846,8 @@ window.EDGE_STATUS = {
       "done": "2027-01-01"
      },
      {
-      "what": "The smoke test whole on main, on a quiet PC"
+      "what": "The smoke test whole on main: passed on ba21ef4, 2027-01-01",
+      "done": "2027-01-01"
      },
      {
       "what": "The packaged test on the release's .vsix, and the owner's go",
@@ -7133,7 +7134,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2027-01-01 (#20 passed by EDGEweb's run; 0.7.0 waits on the smoke test and the owner's go; 0.6.0's Open VSX on EW17). Earlier: EDGEwave session, 2027-01-01 (A5 done by EDGEweb's run; #20 built, its test waits on the script; 0.6.0's Open VSX waits on EW17)",
+   "checkedBy": "EDGEwave session, 2027-01-01 (smoke passed on ba21ef4; 0.7.0 ready, waits on the owner's go; 0.6.0's Open VSX on EW17). Earlier: EDGEwave session, 2027-01-01 (#20 passed by EDGEweb's run; 0.7.0 waits on the smoke test and the owner's go; 0.6.0's Open VSX on EW17)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,
