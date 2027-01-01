@@ -63,7 +63,7 @@ The game app spawns two cameras with the cast and removes them with it. At each 
 | V in the picture | The game shows V's first person body, with no head. The inspector says so, under **In the game**, on a shot that has V's starting place in its frame. Frame V out, or keep the shot for V's hands or back |
 | A glide | The preview shows a straight move; the game's own blend may look different |
 | Play from the middle, a jump along the strip, Loop | The shot under the new moment goes on as a cut |
-| Pause | The shot stays on |
+| Pause (not shown from the game app 0.14.4) | The shot stays on |
 | A scene with only shots | It plays: a scene needs nobody to have a camera |
 
 Shots need the game app 0.13.0 or later. If V is ever left without a view, switch the game app off in REDnode's Mod Manager: the game gives the view back by itself.
@@ -92,7 +92,7 @@ The camera travels from the shot's place to each key in turn, turning and changi
 
 A change is always made at a key: between keys a moved view changes nothing until you press Key from View, and goes back when the playhead moves. A shot that aims at an actor keeps the actor in the middle all the way; only its place and lens are keyed. A key past the clip's end is never reached, and the inspector says so.
 
-In the game the game app moves the camera itself, a step at a time. Pause holds it where it is.
+In the game the game app moves the camera itself, a step at a time.
 
 **How smooth it is in the game:** measured twice on 2026-12-31, the camera took about 50 steps a second in one run and about 30 to 35 in another, while the game drew about 60 frames, and once or twice in a move it stood still for 3 to 6 frames. So a moving shot can show small hitches in the game that the preview does not have. Cuts and glides are not affected. A way to move the camera with every frame is asked of REDnode.
 

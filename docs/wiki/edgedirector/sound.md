@@ -75,7 +75,7 @@ The game app plays a scene's sounds with its actors and its weather.
 | A sound file's clip starts | The file plays from the clip's start point, with its volume and fade in |
 | Its clip ends | The sound fades out, or stops |
 | A game sound's clip starts and ends | The sound is started, on V, and stopped |
-| **Pause** | The sounds stop. **Resume** starts each again from where the scene stands |
+| **Pause** (not shown from the game app 0.14.4) | The sounds stop. **Resume** starts each again from where the scene stands |
 | The playhead is dragged | The sounds start again from there |
 | **Stop** | Every sound fades out |
 

@@ -61,7 +61,7 @@ When you save a scene in VS Code, the window shows the change within a few secon
 | Button | Does |
 |---|---|
 | **Play** | Plays the scene from the playhead's moment. The line reads what it is doing: writing the animations, spawning the people, starting the cast, playing |
-| **Pause** | Holds the scene: everybody stands still mid-movement and the playhead stops. The button reads **Resume**, which goes on from there. Untested in the game |
+| **Pause** | Not shown from the game app 0.14.4. The game cannot yet hold a person in the middle of a clip and let them go on from there: in the game's tests Pause left the actors moving and Resume did not pick them up. It comes back when that works |
 | **Stop** | Removes the people and the set, takes the chosen actor's pin away, and gives the weather back. The scene's own pins stay drawn until you go back to Scenes |
 | **Start Again** | Sends the cast back to their first clips. Nobody is removed or spawned again, so it is quick |
 | **Loop** | The scene starts again by itself at its end |

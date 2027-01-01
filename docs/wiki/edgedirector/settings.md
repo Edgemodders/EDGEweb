@@ -96,7 +96,7 @@ They work while the timeline has the focus, not while you type in a field.
 |---|---|
 | Scenes | A scene's row opens it; **Refresh** |
 | The header | **Scenes** (back to the list), **The Scene Is Here**, **In Front of V** |
-| The transport | **Play**, **Pause** (then **Resume**), **Stop**, **Start Again**, **Loop**; drag the playhead on the strip's ruler; drag the bar under the strip to size it |
+| The transport | **Play**, **Stop**, **Start Again**, **Loop** (**Pause** is not shown from the game app 0.14.4, until the game can hold an actor mid-clip); drag the playhead on the strip's ruler; drag the bar under the strip to size it |
 | The strip | An actor's name chooses them |
 | Adjust | **Move to V**, **Left**, **Right**, **Forward**, **Back**, **Turn -15**, **Turn +15** |
 | Pins | The name box and **Drop a Pin Here** (or Enter); for each pin **Go There**, the actor **Here**, **Scene Here**, **Drop Again**, **Remove** |
