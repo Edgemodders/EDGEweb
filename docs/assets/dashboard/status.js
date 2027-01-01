@@ -11891,7 +11891,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 20,
+   "ownerSeq": 21,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -12098,9 +12098,10 @@ window.EDGE_STATUS = {
       "done": "2026-12-30"
      },
      {
-      "what": "The EDGEmods GitHub App made, then hand test 7, Add a mod (the only way a mod joins EDGEmods since 2026-12-07)",
+      "what": "The EDGEmods GitHub App made (done 2027-01-01, MD13), then hand test 7, Add a mod (the only way a mod joins EDGEmods since 2026-12-07; MD21)",
       "refs": [
-       "MD13"
+       "MD13",
+       "MD21"
       ]
      },
      {
@@ -12267,11 +12268,11 @@ window.EDGE_STATUS = {
     {
      "name": "Add a mod on the website: connect GitHub, pick a repository, fill in a draft, upload the card and a zip, write the page, Publish, then Edit the page (PW1 to PW5)",
      "waits": "owner",
-     "ref": "MD13",
+     "ref": "MD21",
      "steps": "docs/testing.md, test 7",
      "status": "not run",
      "ranBy": null,
-     "note": "Left for the owner: make the EDGEmods GitHub App first (docs/github-app-setup.md, steps 1 to 3, and its lines in .env), then all of test 7 with a test repository of theirs. Left for EDGEweb's script: nothing until the App exists (connecting GitHub is the owner's account). Built 2026-12-07; tested against stand-ins for GitHub and Auth0 (packages/server/test/publish.test.mjs). Needs the EDGEmods GitHub App first (MD13; docs/github-app-setup.md)"
+     "note": "Left for the owner: make the EDGEmods GitHub App first (docs/github-app-setup.md, steps 1 to 3, and its lines in .env), then all of test 7 with a test repository of theirs. Left for EDGEweb's script: nothing until the App exists (connecting GitHub is the owner's account). Built 2026-12-07; tested against stand-ins for GitHub and Auth0 (packages/server/test/publish.test.mjs). Needs the EDGEmods GitHub App first (MD13; docs/github-app-setup.md) On 2027-01-01 the EDGEmods GitHub App was made (MD13 done): it can run on edgemods.ai now (MD21)."
     },
     {
      "name": "The EDGEmods MCP server reads scores and reviews from a local site: mods_search with sort rated, mods_info's score line, mods_reviews (RV5)",
@@ -12311,20 +12312,20 @@ window.EDGE_STATUS = {
     {
      "name": "Publish a mod from VS Code: a folder not on GitHub goes there with VS Code's Publish to GitHub, then the Publish tab and Publish (VP1 to VP3)",
      "waits": "owner",
-     "ref": "MD13",
+     "ref": "MD21",
      "steps": "docs/testing.md, test 11",
      "status": "not run",
      "ranBy": null,
-     "note": "Left for the owner: the EDGEmods GitHub App first (as test 7, MD13), then all of test 11: a folder not on GitHub goes there with VS Code's Publish to GitHub under their account, then the Publish tab and Publish. Left for EDGEweb's script: nothing until the App exists. Built 2026-12-26 at c41184c (the owner's go and choice that day). Tested against stand-ins for GitHub and Auth0: packages/server 212 (publish-api 8), extension 73; by script the extension's client against the server's real code (card, a 300 KB zip and a page picture as multipart, Publish's commit and release, a second start refused) and the Publish tab in headless Chrome (12 checks). Needs the EDGEmods GitHub App first (MD13), as test 7 does"
+     "note": "Left for the owner: the EDGEmods GitHub App first (as test 7, MD13), then all of test 11: a folder not on GitHub goes there with VS Code's Publish to GitHub under their account, then the Publish tab and Publish. Left for EDGEweb's script: nothing until the App exists. Built 2026-12-26 at c41184c (the owner's go and choice that day). Tested against stand-ins for GitHub and Auth0: packages/server 212 (publish-api 8), extension 73; by script the extension's client against the server's real code (card, a 300 KB zip and a page picture as multipart, Publish's commit and release, a second start refused) and the Publish tab in headless Chrome (12 checks). Needs the EDGEmods GitHub App first (MD13), as test 7 does On 2027-01-01 the EDGEmods GitHub App was made (MD13 done): it can run on edgemods.ai now (MD21)."
     },
     {
      "name": "An assistant publishes your repositories: mods_publish_status, _prepare and _confirm with your sign-in, VS Code asking twice (Publishing through an assistant)",
      "waits": "owner",
-     "ref": "MD13",
+     "ref": "MD21",
      "steps": "docs/testing.md, test 13",
      "status": "not run",
      "ranBy": null,
-     "note": "Left for the owner: the EDGEmods GitHub App first (MD13), then all of test 13: an assistant prepares a test repository of yours, you press Cancel then Prepare, then Publish, and say whether the two questions were plain enough. Left for EDGEweb's script: nothing (it publishes under the owner's account). Built 2027-01-01 at b8eef27 (the owner: point an assistant at my repos and it publishes them under my sign-in with their edgemods.json): the MCP server asks the extension through a broker on 127.0.0.1 and never holds a token; VS Code asks before anything is prepared and sent, and again before Publish. Extension tests 88"
+     "note": "Left for the owner: the EDGEmods GitHub App first (MD13), then all of test 13: an assistant prepares a test repository of yours, you press Cancel then Prepare, then Publish, and say whether the two questions were plain enough. Left for EDGEweb's script: nothing (it publishes under the owner's account). Built 2027-01-01 at b8eef27 (the owner: point an assistant at my repos and it publishes them under my sign-in with their edgemods.json): the MCP server asks the extension through a broker on 127.0.0.1 and never holds a token; VS Code asks before anything is prepared and sent, and again before Publish. Extension tests 88 On 2027-01-01 the EDGEmods GitHub App was made (MD13 done): it can run on edgemods.ai now (MD21)."
     },
     {
      "name": "Upkeep without a release: Edit the page changes the details, card and pictures in one commit with no new version; an assistant does the same with mods_page_read and mods_page_edit",
@@ -12378,6 +12379,11 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerActions": [
+    {
+     "ref": "MD21",
+     "what": "Run the publishing tests on edgemods.ai now that the EDGEmods GitHub App exists (docs/testing.md, tests 7, 11 and 13): Add a mod on the website with a test repository of yours, Publish a mod from VS Code with a small test folder, then let an assistant publish a test repository. Each makes public repositories or releases under your GitHub account",
+     "since": "2027-01-01"
+    },
     {
      "ref": "MD1",
      "what": "Review and agree design draft 0.2 and the edgemods.json format",
@@ -15198,7 +15204,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdb",
    "code": "GD",
-   "ownerSeq": 10,
+   "ownerSeq": 11,
    "group": "In development",
    "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
    "stage": "in development",
@@ -15210,7 +15216,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEmods session, 2027-01-01 latest (the owner: open to everyone signed in, live by the server session with the owner's yes: EDGEMODS_EDGEDB_ACCESS=signed-in; the pages wear EDGEmods' header at EDGEdb 444382e; Database in the website's main row at EDGEmods 18c9415), EDGEmods session, 2027-01-01 later (DB4 built at EDGEdb 64cc4e4 with the owner's go: the extension edgemodders.edgedb, 9 automated tests against the real API on the sample database; hand test 1 for EDGEweb's script, test 2 the owner's (GD10); GD8 and GD9 done; releases to the Marketplace and Open VSX, no Nexus page), EDGEmods session, 2027-01-01 (DB3 done by the server session with the owner's yes: recovery-v1 loaded, the service and nginx, every check passed, live at edgemods.ai/edgedb/ behind the sign-in; GD5 done; GD7 the owner's first look, GD8 the start-up preparation at EDGEdb 0f78e32 and nginx's longer wait, for the server with the owner's word), EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2027-01-01 (EDGEweb's run of tests 3 to 5 recorded: test 4 passed, tests 3 and 5 partly run; its findings changed at 798095c; GD11 added), EDGEmods session, 2027-01-01 latest (the owner: open to everyone signed in, live by the server session with the owner's yes: EDGEMODS_EDGEDB_ACCESS=signed-in; the pages wear EDGEmods' header at EDGEdb 444382e; Database in the website's main row at EDGEmods 18c9415), EDGEmods session, 2027-01-01 later (DB4 built at EDGEdb 64cc4e4 with the owner's go: the extension edgemodders.edgedb, 9 automated tests against the real API on the sample database; hand test 1 for EDGEweb's script, test 2 the owner's (GD10); GD8 and GD9 done; releases to the Marketplace and Open VSX, no Nexus page), EDGEmods session, 2027-01-01 (DB3 done by the server session with the owner's yes: recovery-v1 loaded, the service and nginx, every check passed, live at edgemods.ai/edgedb/ behind the sign-in; GD5 done; GD7 the owner's first look, GD8 the start-up preparation at EDGEdb 0f78e32 and nginx's longer wait, for the server with the owner's word), EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
     "source": "docs/design.md (draft 0.2, 2026-12-24; DB1 started with the owner's go, the later slices are proposed)",
@@ -15283,25 +15289,26 @@ window.EDGE_STATUS = {
      "name": "A game file in its tool from the EDGEdb extension: the side bar's right-click, a file's tab (its path as a link, Open in ..., Open In...), a record through REDcode, and the words without REDcode (DB6a)",
      "waits": "script",
      "steps": "docs/testing.md, test 3",
-     "status": "not run",
-     "ranBy": null,
-     "note": "Left for the owner: nothing. Left for EDGEweb's script: all ten steps, on the dev PC, in a scratch profile in the HUD theme with the extension's build from EDGEdb main (7a9a15c or later), REDcode with its game folder, EDGEmat, EDGEwave and EDGEanim (not EDGEfab), and edgedb.url at a PC's own EDGEdb API on the full copy. Built 2027-01-01 with the owner's go: 15 core tests, the webviews checked in headless Chrome with stand-in messages. The tools' own declarations are asked in REDcode#70 and six issues (DB6b); until then EDGEdb calls each tool's command as it is today"
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "Left for the owner: nothing. Left for EDGEweb's script: steps 4, 5 and 9 again, on EDGEdb 798095c or later, in the same profile as the run. EDGEweb's run on 2027-01-01 (d0ada39; step 10 on 9dd9a07): steps 1 to 3, 6, 7, 8 and 10 as expected; step 5 went otherwise (REDcode's CR2W editor only brought the 3D view's tab forward) and step 9 (the record came through a list of one, \"Open Record\"). Changed at 798095c, the expectation and the code: the CR2W choice is left out beside REDcode's own 3D, animation and sector views (step 4 lists two tools, step 5 presses Tree), and a record opens at once unless another tool claims records. Step 10 says EDGEmat off too. The run also found embedded copies listed as extra rows of one path, whose pages said the file was not in the game: folded in the search since (the file's own key first); on edgemods.ai once the server session deploys it with the owner's yes"
     },
     {
      "name": "The website's pages in a VS Code tab (explorer, map, heatmap, docs), their game paths as links to the tools, links kept in the tab (DB5, first half)",
-     "waits": "script",
+     "waits": "nothing",
      "steps": "docs/testing.md, test 4",
-     "status": "not run",
-     "ranBy": null,
-     "note": "Left for the owner: nothing. Left for EDGEweb's script: all ten steps, in test 3's profile, with the extension's build from EDGEdb main (d0ada39 or later). Built 2027-01-01 with the owner's go: 19 core tests; the bridge checked in headless Chrome against a PC's own API on the full copy (the file's page drawn, five paths marked as links, a #/ link kept in the page, Graph handed to the extension). The MCP server, DB5's second half, is next; how its separate process gets a pass is the owner's open point"
+     "status": "passed",
+     "ranBy": "script",
+     "note": "Passed by EDGEweb's script on 2027-01-01 on d0ada39, all ten steps. Three small points changed at 798095c: step 6's button reads Explorer ↗ (the team member's page), so the step says so; a page opened in the tab starts at its top (the docs had opened at the explorer's scroll); Key JSON opens read-only (it was an Untitled file that asked about saving)"
     },
     {
      "name": "An assistant asks EDGEdb: the MCP server through the extension's broker (search, a file, paths, open in its tool), Connect an Assistant, and 'open VS Code' without it (DB5, second half)",
-     "waits": "script",
+     "waits": "owner",
      "steps": "docs/testing.md, test 5",
-     "status": "not run",
-     "ranBy": null,
-     "note": "Left for the owner: nothing. Left for EDGEweb's script: all seven steps, in test 3's profile with the extension's build from EDGEdb main (9dd9a07 or later), VS Code started with EDGEDB_CONNECT_HOME on a scratch home, and a scratch Claude Code session with the server added for that session only (never Connect Claude Code on the real settings). Built 2027-01-01 with the owner's go: the server asks the extension through a broker on 127.0.0.1 (a token new at each start), so the pass never leaves VS Code; 28 extension tests, 9 new (the broker's guards, every tool against the sample database, straight and through a broker)"
+     "status": "partly run",
+     "ranBy": "script",
+     "note": "Left for the owner: an assistant's own use of steps 4 to 6 (a Claude Code chat with EDGEdb's server, on the owner's sign-in) and step 7's sign-in (GD11). Left for EDGEweb's script: nothing. EDGEweb's run on 2027-01-01 on 9dd9a07, with EDGEDB_BROKER_DIR at a scratch folder: steps 1 to 3 as expected; steps 4 to 6 asked of dist/mcp.js over stdio with no assistant: edgedb_file named both textures and metal_base_proxy.mt, edgedb_paths one step, edgedb_open opened the mesh in REDcode's 3D view, and the same through the broker without --url; step 7's last part (VS Code closed) as expected. edgedb_paths by the texture's name had answered \"Several files are named...\" with one path many times: the embedded copies, folded at 798095c",
+     "ref": "GD11"
     }
    ],
    "ownerSpotTests": [],
@@ -15311,6 +15318,11 @@ window.EDGE_STATUS = {
     "The owner's go for DB5 once DB4's tests pass"
    ],
    "ownerActions": [
+    {
+     "ref": "GD11",
+     "what": "Ask an assistant through EDGEdb (docs/testing.md, test 5, steps 4 to 7): in Claude Code with EDGEdb connected, ask what prx8.mesh uses, how it links to its texture, and to open it; then sign out of EDGEmods in VS Code and ask again, to see the sign-in asked once. EDGEweb's run checked the server itself on 2027-01-01",
+     "since": "2027-01-01"
+    },
     {
      "ref": "GD1",
      "what": "Say go for EDGEdb's first slice, the API rebuilt and hardened on a PC with sample data (docs/design.md, Slices), or say what to change",

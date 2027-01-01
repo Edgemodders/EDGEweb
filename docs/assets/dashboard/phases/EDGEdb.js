@@ -233,8 +233,11 @@ window.EDGE_PHASES["EDGEdb"] = {
    "summary": "The web version's visualizations (graph, heatmap, explorer) in VS Code tabs, with every game path in them a link to its tool (the owner's example: a file's Known names opening REDcode's 3D view), and MCP tools so an assistant can ask EDGEdb.",
    "built": "First half built 2027-01-01 with the owner's go: the explorer, map, heatmap and docs in one VS Code tab, the same files as the website's, through a bridge that passes their calls to the extension (the pass never enters the page) and keeps their links in the tab; every plain game path is a link to its tool. 19 core tests; checked in headless Chrome against a PC's API on the full copy.",
    "left": [
-    "Test 4, EDGEweb's script, below",
-    "Test 5, EDGEweb's script: the MCP server, built 2027-01-01 (9dd9a07) with the owner's go: five tools, Connect an Assistant, and a broker on 127.0.0.1 through which the server asks the extension, so the pass never leaves VS Code"
+    "Test 4 passed by EDGEweb's script on 2027-01-01, below",
+    "Test 5, partly run by EDGEweb's script on 2027-01-01 (steps 1 to 3, steps 4 to 6 over stdio without an assistant, step 7's last part): an assistant's own use and step 7's sign-in are the owner's (GD11). The MCP server, built 2027-01-01 (9dd9a07) with the owner's go: five tools, Connect an Assistant, and a broker on 127.0.0.1 through which the server asks the extension, so the pass never leaves VS Code"
+   ],
+   "refs": [
+    "GD11"
    ],
    "links": [
     {
@@ -246,8 +249,9 @@ window.EDGE_PHASES["EDGEdb"] = {
    "tests": [
     {
      "name": "The website's pages in a VS Code tab (explorer, map, heatmap, docs), their game paths as links to the tools, links kept in the tab (DB5, first half)",
-     "status": "not run",
-     "ranBy": null,
+     "status": "passed",
+     "ranBy": "script",
+     "result": "Passed by EDGEweb's script on 2027-01-01 on d0ada39, all ten steps. Three small points changed since (798095c): step 6's button reads Explorer ↗ on the map, so the step says so; a page opened in the tab now starts at its top (the docs had opened at the explorer's scroll); Key JSON opens read-only (it was an Untitled file that asked about saving).",
      "where": "in a scratch VS Code profile on the dev PC",
      "time": "about 15 minutes",
      "cost": "nothing",
@@ -261,10 +265,10 @@ window.EDGE_PHASES["EDGEdb"] = {
       { "n": "3", "do": "In **Known names**, right-click a path", "expect": "**Open in Its Tool** and **Open In...**" },
       { "n": "4", "do": "**Files** in the Database bar, search `judy` in the page's search box", "expect": "The results in the same tab" },
       { "n": "5", "do": "**Graph** in the Database bar", "expect": "The same tab, now **EDGEdb Map**, drawing the families" },
-      { "n": "6", "do": "Click a family, then **Open in Explorer** on a file in its panel", "expect": "The Explorer at that file's page, in the same tab" },
-      { "n": "7", "do": "On a file's page, **Key JSON**", "expect": "The answer as JSON in an editor beside the tab" },
+      { "n": "6", "do": "Click a family, then **Explorer ↗** on a file in its panel", "expect": "The Explorer at that file's page, in the same tab" },
+      { "n": "7", "do": "On a file's page, **Key JSON**", "expect": "The answer as JSON in a read-only editor beside the tab; closing it asks nothing" },
       { "n": "8", "do": "The view's **...** menu, **Open the Heatmap**, then click a table", "expect": "The heatmap, then that table's page in the Explorer" },
-      { "n": "9", "do": "**Open the Docs**, a word in its search, Enter", "expect": "The Explorer's search with that word" },
+      { "n": "9", "do": "**Open the Docs**, a word in its search, Enter", "expect": "The docs at their top, then the Explorer's search with that word" },
       { "n": "10", "do": "The footer's **EDGEMODDERS.AI**", "expect": "VS Code asks to open https://edgemodders.ai in the browser" }
      ],
      "report": "The step that went otherwise, with a picture in the HUD theme, and the EDGEdb output channel's lines.",
@@ -276,7 +280,7 @@ window.EDGE_PHASES["EDGEdb"] = {
    "summary": "A game file opens in the EDGE tool made for it, else in REDcode: a .mesh in REDcode's 3D view, a material setup in EDGEmat, a sound or voice line in EDGEwave, an animation in EDGEanim, an effect in EDGEfx, a quest or scene in EDGEquest, anything else in REDcode's CR2W editor. The tools say what they open in their own package.json (REDcode's edgemodders.opens contract).",
    "built": "DB6a built 2027-01-01 with the owner's go: a file's tab has its game path as a link, Open in ... and Open In...; a right-click on a file opens its tools; a record goes to REDcode's Open In...; a missing tool is offered as a link. 15 core tests. DB6b's requests filed the same day: REDcode#70 (the contract's files entries), EDGEmat#39, EDGEwave#20, EDGEfx#3, EDGEquest#15, EDGEfab#16, EDGEhack#8.",
    "left": [
-    "Test 3, EDGEweb's script, below",
+    "Test 3, partly run by EDGEweb's script on 2027-01-01: steps 4, 5 and 9 to run again after their change (798095c), below",
     "The tools' own declarations (DB6b), each tool's to do; EDGEdb works without them",
     "DB6c: Open in VS Code from edgemods.ai, and an MCP tool that hands the opening to VS Code"
    ],
@@ -294,8 +298,9 @@ window.EDGE_PHASES["EDGEdb"] = {
    "tests": [
     {
      "name": "A game file in its tool from the EDGEdb extension: the side bar's right-click, a file's tab (its path as a link, Open in ..., Open In...), a record through REDcode, and the words without REDcode (DB6a)",
-     "status": "not run",
-     "ranBy": null,
+     "status": "partly run",
+     "ranBy": "script",
+     "result": "Partly run by EDGEweb's script on 2027-01-01 (d0ada39; step 10 on 9dd9a07): steps 1 to 3, 6, 7, 8 and 10 as expected. Step 5 went otherwise (REDcode's CR2W editor only brought the 3D view's tab forward) and step 9 (the record came through a list of one); both changed at 798095c, with step 4: the CR2W choice is left out beside REDcode's own views, and a record opens at once unless a tool claims records. Step 10 says EDGEmat off too. Also found: embedded copies listed as extra rows of one path, folded in the search since. Steps 4, 5 and 9 to run again.",
      "where": "in a scratch VS Code profile on the dev PC",
      "time": "about 15 minutes",
      "cost": "nothing",
@@ -308,13 +313,13 @@ window.EDGE_PHASES["EDGEdb"] = {
       { "n": "1", "do": "**Search...** for `prx8`, then right-click the row `prx8.mesh`", "expect": "A menu with **Open in Its Tool** and **Open In...** only" },
       { "n": "2", "do": "**Open in Its Tool**", "expect": "REDcode's 3D view of `prx8.mesh` opens in a tab" },
       { "n": "3", "do": "Click the row", "expect": "The file's tab, with its game path in cyan under the name, then **Open in REDcode (3D view)** and **Open In...**" },
-      { "n": "4", "do": "**Open In...**", "expect": "REDcode (3D view), EDGEmat, REDcode (CR2W editor), then **Get EDGEfab...**" },
-      { "n": "5", "do": "Pick **Open in REDcode (CR2W editor)**", "expect": "The file in REDcode's CR2W editor, read-only" },
+      { "n": "4", "do": "**Open In...**", "expect": "REDcode (3D view), EDGEmat, then **Get EDGEfab...**; no REDcode (CR2W editor), since the 3D view is that editor's tab" },
+      { "n": "5", "do": "In REDcode's 3D view, press **Tree**", "expect": "The file's tree, read-only" },
       { "n": "6", "do": "Click the game path under the name", "expect": "REDcode's 3D view again" },
       { "n": "7", "do": "In **Uses**, right-click a `.mi` or `.mt` file, then **Open in Its Tool**", "expect": "REDcode's CR2W editor on that file" },
       { "n": "8", "do": "**Search...** `judy_q`, right-click a `.wem` row, **Open in Its Tool**", "expect": "EDGEwave opens the sound" },
-      { "n": "9", "do": "**Search...** `Preset_Katana`, click the row under **TweakDB records**", "expect": "REDcode opens the record, or its **Open In...** when a tool claims it" },
-      { "n": "10", "do": "Disable REDcode, reload, open `prx8.mesh`'s tab", "expect": "\"Opening game files needs REDcode...\" with **Get REDcode**, which opens REDcode's page" }
+      { "n": "9", "do": "**Search...** `Preset_Katana`, click the row under **TweakDB records**", "expect": "REDcode's record page at once, with no list first (Open In... only when another tool claims records)" },
+      { "n": "10", "do": "Disable REDcode and EDGEmat, reload, open `prx8.mesh`'s tab", "expect": "\"Opening game files needs REDcode...\" with **Get REDcode**, which opens REDcode's page" }
      ],
      "report": "The step that went otherwise, with a picture in the HUD theme, and the EDGEdb output channel's lines.",
      "source": "EDGEdb docs/testing.md, test 3"
