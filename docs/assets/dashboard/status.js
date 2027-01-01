@@ -12737,7 +12737,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: the Blackwall, solid and with larger points since its first test, and the app's hold on saves are built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall shows and stops V in the game, its look is not picked; the app's hold on saves is built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12875,8 +12875,8 @@ window.EDGE_STATUS = {
     {
      "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's third build)",
      "steps": 14,
-     "status": "not run",
-     "note": "Left for the owner: the yes to put both builds in the game (through EDGEdeck, with the game closed); EDGEweb runs the steps by script. EDGEspace docs/testing.md. Built on 2026-12-31 and checked outside the game: the solid stands on all four edges, the columns have no gaps, and the app locks saving at Enter, after a load inside a level, and lets go at Leave. The look is the owner's to pick from the pictures",
+     "status": "partly run",
+     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level, which need the app 0.1.1 in the game. Left for the owner: the yes to that, and the pick of the look",
      "waits": "owner",
      "ref": "ES22"
     },
@@ -12923,7 +12923,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's yes to put the app pack 0.1.1 and the solid Blackwall in the game (ES22)"
+    "The owner's pick of the Blackwall's look, and the yes to put the app pack 0.1.1 in the game (ES22)"
    ],
    "ownerActions": [
     {
@@ -13052,7 +13052,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES22",
-     "what": "Say yes to putting two test builds in the game, through EDGEdeck, with the game closed: EDGEspace for REDnode 0.1.1, which holds saves back while V is in a level, in place of 0.1.0; and the third build of the level Blackwall, solid and with larger points, in place of the first. Both are in EDGEdeck's library, switched off. EDGEweb then runs the 14 steps, and you pick the wall's look from its pictures",
+     "what": "Two things. Pick the Blackwall's look from EDGEweb's pictures of 2026-12-31 (four sides, each with another). And say yes to putting EDGEspace for REDnode 0.1.1 (no saves while V is in a level) and the level Blackwall, third build, in the game through EDGEdeck with the game closed, and to EDGEweb making quick saves in your game for the six steps that are left",
      "since": "2026-12-31"
     },
     {

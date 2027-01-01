@@ -454,8 +454,8 @@ window.EDGE_PHASES["EDGEspace"] = {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
    "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31, and since that evening it stops V and the app holds saves back while V is in a level. These have not passed in the game. Nothing is released.",
    "left": [
-    "The test of the solid Blackwall with larger points, and of no saves in a level",
-    "The Blackwall's look, picked from that test's pictures, and the same wall in the editor",
+    "The test of no saves in a level (six steps of B6)",
+    "The Blackwall's look, picked by the owner, and the same wall in the editor",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -1070,7 +1070,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1)",
      "where": "in the game",
-     "status": "not run",
+     "status": "partly run",
      "ref": "ES22",
      "time": "about 30 minutes",
      "cost": "nothing",
@@ -1152,7 +1152,8 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Enter the level once more and end the game there.",
        "expect": "Start it again and load your own save. The quick save key works."
       }
-     ]
+     ],
+     "result": "Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31. Steps 3, 4 and 11 to 14 are open."
     }
    ],
    "waitsOn": [
