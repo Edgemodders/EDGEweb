@@ -13406,8 +13406,8 @@ window.EDGE_STATUS = {
      "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1, the level Glyph Wall)",
      "steps": 9,
      "status": "not run",
-     "waits": "owner",
-     "note": "EDGEspace docs/testing.md. Built on 2027-01-01, the owner's wish of that day. Three walls of small glyphs that change by themselves, each tried another way, and one of points with a picture on each. Its files were read back as they should be; nobody has seen it in the game. The level has to go in the game first, with the game closed",
+     "waits": "script",
+     "note": "EDGEspace docs/testing.md. Built on 2027-01-01, the owner's wish of that day. Three walls of small glyphs that change by themselves, each tried another way, and one of points with a picture on each. Its files were read back as they should be; nobody has seen it in the game. The level is in the dev PC's game since 2027-01-01, on the owner's yes; EDGEweb runs the steps in the next test session the owner allows",
      "ref": "ES25"
     },
     {
@@ -13579,9 +13579,7 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [
-    "The owner's yes to putting the test level Glyph Wall in the game (ES25)"
-   ],
+   "waitingOn": [],
    "ownerActions": [
     {
      "ref": "ES1",
@@ -13727,8 +13725,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES25",
-     "what": "Say yes to putting the test level Glyph Wall in the game, through EDGEdeck, with the game closed (nothing is taken out). It shows walls of small glyphs that should scramble and settle by themselves, as you asked for. EDGEweb then runs its 9 steps in a test session you allow",
-     "since": "2027-01-01"
+     "what": "The test level Glyph Wall, walls of small glyphs that should scramble and settle by themselves: in the game since 2027-01-01, on your yes. EDGEweb runs its 9 steps in the next test session you allow",
+     "since": "2027-01-01",
+     "done": "2027-01-01"
     }
    ],
    "risks": [
@@ -13746,9 +13745,11 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 1,
+    "steps": 9,
+    "refs": [
+     "ES25"
+    ],
     "counted": "2027-01-01"
    }
   },

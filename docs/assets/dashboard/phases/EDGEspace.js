@@ -552,7 +552,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "what": "Whether small glyphs along the wall change by themselves and settle again, which of three ways looks best, and whether a point can carry a picture.",
      "needs": [
       "REDnode, and EDGEspace for REDnode 0.1.1 (in the dev PC's game)",
-      "The level Glyph Wall (built, not in the game yet)"
+      "The level Glyph Wall (in the dev PC's game since 2027-01-01)"
      ],
      "before": "Load a save, V on a street in Night City, out of any vehicle and out of combat.",
      "steps": [
