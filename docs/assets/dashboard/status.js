@@ -14990,6 +14990,11 @@ window.EDGE_STATUS = {
       "id": "DB5",
       "title": "The web version's visualizations in VS Code tabs, and the MCP tools",
       "status": "planned"
+     },
+     {
+      "id": "DB6",
+      "title": "Open a game file in its tool: REDcode's CR2W editor or 3D view, EDGEmat, EDGEwave, EDGEanim, EDGEfx, EDGEquest",
+      "status": "built, tests pending"
      }
     ]
    },
@@ -15019,6 +15024,14 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Left for the owner: all three steps, with their own account (EDGEdb is open to everyone signed in to edgemods.ai since 2027-01-01): search from EDGEdb with the EDGEmods extension signed in to edgemods.ai, allow VS Code's question once, open a file, and a look at the words. Left for EDGEweb's script: nothing (a real account)"
+    },
+    {
+     "name": "A game file in its tool from the EDGEdb extension: the side bar's right-click, a file's tab (its path as a link, Open in ..., Open In...), a record through REDcode, and the words without REDcode (DB6a)",
+     "waits": "script",
+     "steps": "docs/testing.md, test 3",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Left for the owner: nothing. Left for EDGEweb's script: all ten steps, on the dev PC, in a scratch profile in the HUD theme with the extension's build from EDGEdb main (7a9a15c or later), REDcode with its game folder, EDGEmat, EDGEwave and EDGEanim (not EDGEfab), and edgedb.url at a PC's own EDGEdb API on the full copy. Built 2027-01-01 with the owner's go: 15 core tests, the webviews checked in headless Chrome with stand-in messages. The tools' own declarations are asked in REDcode#70 and six issues (DB6b); until then EDGEdb calls each tool's command as it is today"
     }
    ],
    "ownerSpotTests": [],

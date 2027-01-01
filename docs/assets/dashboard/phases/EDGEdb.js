@@ -230,12 +230,61 @@ window.EDGE_PHASES["EDGEdb"] = {
    ]
   },
   "DB5": {
-   "summary": "The web version's visualizations (graph, heatmap, explorer) in VS Code tabs, and MCP tools so an assistant can ask EDGEdb.",
-   "built": "Not started. Waits for DB4's tests and the owner's go.",
+   "summary": "The web version's visualizations (graph, heatmap, explorer) in VS Code tabs, with every game path in them a link to its tool (the owner's example: a file's Known names opening REDcode's 3D view), and MCP tools so an assistant can ask EDGEdb.",
+   "built": "Not started. The owner's go on 2027-01-01, after DB6a.",
    "left": [
-    "The owner's go, after DB4's tests"
+    "Building it: the pages in tabs through the bridge, then the links, then the MCP server (its pass is an open point)"
    ],
    "updated": "2027-01-01"
+  },
+  "DB6": {
+   "summary": "A game file opens in the EDGE tool made for it, else in REDcode: a .mesh in REDcode's 3D view, a material setup in EDGEmat, a sound or voice line in EDGEwave, an animation in EDGEanim, an effect in EDGEfx, a quest or scene in EDGEquest, anything else in REDcode's CR2W editor. The tools say what they open in their own package.json (REDcode's edgemodders.opens contract).",
+   "built": "DB6a built 2027-01-01 with the owner's go: a file's tab has its game path as a link, Open in ... and Open In...; a right-click on a file opens its tools; a record goes to REDcode's Open In...; a missing tool is offered as a link. 15 core tests. DB6b's requests filed the same day: REDcode#70 (the contract's files entries), EDGEmat#39, EDGEwave#20, EDGEfx#3, EDGEquest#15, EDGEfab#16, EDGEhack#8.",
+   "left": [
+    "Test 3, EDGEweb's script, below",
+    "The tools' own declarations (DB6b), each tool's to do; EDGEdb works without them",
+    "DB6c: Open in VS Code from edgemods.ai, and an MCP tool that hands the opening to VS Code"
+   ],
+   "links": [
+    {
+     "label": "Open in a tool",
+     "url": "https://edgemodders.github.io/EDGEdb/open-in-tools.html"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEdb/testing.html#3-a-game-file-in-its-tool"
+    }
+   ],
+   "updated": "2027-01-01",
+   "tests": [
+    {
+     "name": "A game file in its tool from the EDGEdb extension: the side bar's right-click, a file's tab (its path as a link, Open in ..., Open In...), a record through REDcode, and the words without REDcode (DB6a)",
+     "status": "not run",
+     "ranBy": null,
+     "where": "in a scratch VS Code profile on the dev PC",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "A file opening in REDcode or the EDGE tool made for it, from the side bar and from a file's tab.",
+     "needs": [
+      "As test 1: a scratch profile in the HUD theme, the extension's build from EDGEdb main, edgedb.url at a PC's own EDGEdb API on the full copy",
+      "In the same profile: REDcode with its game folder set, EDGEmat, EDGEwave and EDGEanim; not EDGEfab"
+     ],
+     "steps": [
+      { "n": "1", "do": "**Search...** for `prx8`, then right-click the row `prx8.mesh`", "expect": "A menu with **Open in Its Tool** and **Open In...** only" },
+      { "n": "2", "do": "**Open in Its Tool**", "expect": "REDcode's 3D view of `prx8.mesh` opens in a tab" },
+      { "n": "3", "do": "Click the row", "expect": "The file's tab, with its game path in cyan under the name, then **Open in REDcode (3D view)** and **Open In...**" },
+      { "n": "4", "do": "**Open In...**", "expect": "REDcode (3D view), EDGEmat, REDcode (CR2W editor), then **Get EDGEfab...**" },
+      { "n": "5", "do": "Pick **Open in REDcode (CR2W editor)**", "expect": "The file in REDcode's CR2W editor, read-only" },
+      { "n": "6", "do": "Click the game path under the name", "expect": "REDcode's 3D view again" },
+      { "n": "7", "do": "In **Uses**, right-click a `.mi` or `.mt` file, then **Open in Its Tool**", "expect": "REDcode's CR2W editor on that file" },
+      { "n": "8", "do": "**Search...** `judy`, **Filter...** `sound`, right-click a `.wem` row, **Open in Its Tool**", "expect": "EDGEwave opens the sound" },
+      { "n": "9", "do": "**Search...** `Preset_Katana`, click the row under **TweakDB records**", "expect": "REDcode opens the record, or its **Open In...** when a tool claims it" },
+      { "n": "10", "do": "Disable REDcode, reload, open `prx8.mesh`'s tab", "expect": "\"Opening game files needs REDcode...\" with **Get REDcode**, which opens REDcode's page" }
+     ],
+     "report": "The step that went otherwise, with a picture in the HUD theme, and the EDGEdb output channel's lines.",
+     "source": "EDGEdb docs/testing.md, test 3"
+    }
+   ]
   }
  }
 };
