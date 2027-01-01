@@ -7,7 +7,7 @@ window.EDGE_PHASES["REDcode"] = {
    "built": "All stages, PT0 to PT5, are on REDcode's main (6e90b2d), not released. **Open Perk Trees** shows the game's trees (PT1), changes them in a project (PT2), draws a screen of one's own (PT3), and Apply brings such screens (PT4) and new perks (PT5) into the game. Every test in VS Code passed. PT0's test mods passed in the game on 2026-12-31: a save keeps a new perk by its name, and a save made without the mod loses it for good.",
    "left": [
     "The game tests of PT2 (PG), PT4 (PO) and PT5 (PR), below.",
-    "The release. PT2 may go out: PG-1 to PG-8 passed in the game on 2027-01-01. **New Screen...** stays hidden in a release until PO-1 to PO-13 pass, and **New Perk** until PR-1 to PR-12 pass."
+    "The release. PT2 may go out: PG-1 to PG-9 passed in the game on 2027-01-01. **New Screen...** stays hidden in a release until PO-1 to PO-13 pass, and **New Perk** until PR-1 to PR-12 pass."
    ],
    "waitsOn": [
     "The owner's yes to new saves for the game tests, and a deploy of each test mod."
@@ -30,7 +30,7 @@ window.EDGE_PHASES["REDcode"] = {
    "tests": [
     {
      "name": "Perk Trees (PT2) PG-1 to PG-9: a changed tree in the game, and a save from before it",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the game",
      "time": "about 30 minutes, with two starts after the first",
