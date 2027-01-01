@@ -9761,7 +9761,7 @@ window.EDGE_STATUS = {
      "status": "partly run",
      "ranBy": "script (EDGEweb), in the game",
      "waits": "script",
-     "note": "FW's phase test. V wears all five things, on both bodies, in first and third person (EDGEweb, runs 1 to 6). Left: 1 (the pictures, after a restart), V walking, and 8, a new save the owner has to allow. The mended build is in EDGEdeck's library, edgefab-worn-things-test-2, not deployed yet. testing.md, \"FW3: Worn in the game\""
+     "note": "FW's phase test. V wears all five things, on both bodies, in first and third person (EDGEweb, runs 1 to 6). Left: 1 (the pictures, after a restart), V walking, and 8, one new save, allowed by the owner 2027-01-01. The mended build is in EDGEdeck's library, edgefab-worn-things-test-2, not deployed yet. testing.md, \"FW3: Worn in the game\""
     },
     {
      "name": "FSd A building into the city: Place in the City..., Take Out of the City...",
