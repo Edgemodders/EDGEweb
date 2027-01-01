@@ -2251,9 +2251,9 @@ window.EDGE_STATUS = {
     {
      "name": "An archive swap leaves alone what V wears that uses none of its files (EDGEweb: EDGEfab's items vanished after a workspot swap)",
      "steps": 1,
-     "status": "not run",
+     "status": "partly run",
      "waits": "other",
-     "note": "Found 2027-01-01 by EDGEweb on 0.107.4; mended on main (6da77d0) in 0.107.5, staged as rednode-32 for EDGEweb's next start. Then EDGEweb repeats the workspot swap with EDGEfab's watch, ring and pouch on: they should stay, the log saying they were left alone. docs/world.md, 'A swap reset what V wears'. EDGEweb narrowed it (2027-01-01): one reset never does it, the whole refresh does; 0.107.5 resets one after another and archives_reload takes preview: false to tell the preview's part"
+     "note": "Run on 0.107.5 (2027-01-01, EDGEweb): a swap of an archive nobody wears left all 8 worn items alone (passed); a swap of the worn items' own archive kept them in the inventory but lost the ring in first person (preview: false too), and refreshed all 8 (V's own files matched: mended on main, 92a8216, next build). Open: swap or reset losing the first-person version; EDGEweb asked for the two reads. docs/world.md, 'A swap reset what V wears'"
     },
     {
      "name": "V given back in under a second after stopWorkspot (#84, EDGEdirector's Test O)",
