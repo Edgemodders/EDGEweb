@@ -1203,7 +1203,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1)",
      "where": "in the game",
-     "status": "partly run",
+     "status": "passed",
      "ref": "ES22",
      "time": "about 30 minutes",
      "cost": "nothing",
@@ -1218,62 +1218,52 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "1",
        "do": "Press F10 and switch on **EDGEspace** in the launcher.",
-       "expect": "Its window lists `Blackwall`.",
-       "done": true
+       "expect": "Its window lists `Blackwall`."
       },
       {
        "n": "2",
        "do": "Click **Enter** beside `Blackwall`.",
-       "expect": "V stands in the level within about 15 seconds, and the window says `The game does not save while V is here. Leave first.`",
-       "done": true
+       "expect": "V stands in the level within about 15 seconds, and the window says `The game does not save while V is here. Leave first.`"
       },
       {
        "n": "3",
        "do": "Only when step 2's line about saves is there: close the overlay with F10 and press the quick save key (F5).",
-       "expect": "The game does not save. Write what it says. Without that line, leave the key alone: the step has failed.",
-       "done": true
+       "expect": "The game does not save. Write what it says. Without that line, leave the key alone: the step has failed."
       },
       {
        "n": "4",
        "do": "Open the game's menu.",
-       "expect": "**Save Game** makes no save either. Write what it shows. Never pick a save that is there already.",
-       "done": true
+       "expect": "**Save Game** makes no save either. Write what it shows. Never pick a save that is there already."
       },
       {
        "n": "5",
        "do": "From the arrival, 400 m from each side, take a picture of all four.",
-       "expect": "Look: which of them read as a wall from here, whole from corner to corner?",
-       "done": true
+       "expect": "Look: which of them read as a wall from here, whole from corner to corner?"
       },
       {
        "n": "6",
        "do": "Go 50 m before each side's crate and take a picture with the crate and the wall in it.",
-       "expect": "Look: which side looks most like a Blackwall from here? Write how they differ, and whether the red stays red.",
-       "done": true
+       "expect": "Look: which side looks most like a Blackwall from here? Write how they differ, and whether the red stays red."
       },
       {
        "n": "7",
        "do": "Walk V to the middle of side 1, past the crate and on into the red points.",
-       "expect": "V is stopped there. Sprint, dash and jump at it: V stays inside.",
-       "done": true
+       "expect": "V is stopped there. Sprint, dash and jump at it: V stays inside."
       },
       {
        "n": "8",
        "do": "Do the same at the middle of the other three sides, and in one corner. Take a picture of each side from right before it.",
-       "expect": "Look: do the points still look good from there?",
-       "done": true
+       "expect": "Look: do the points still look good from there?"
       },
       {
        "n": "9",
        "do": "Climb a crate and jump from it at the wall.",
-       "expect": "V stays inside.",
-       "done": true
+       "expect": "V stays inside."
       },
       {
        "n": "10",
        "do": "Look where V is stopped.",
-       "expect": "Look: is V stopped at the points themselves, neither well before them nor behind them?",
-       "done": true
+       "expect": "Look: is V stopped at the points themselves, neither well before them nor behind them?"
       },
       {
        "n": "11",
@@ -1296,7 +1286,8 @@ window.EDGE_PHASES["EDGEspace"] = {
        "expect": "The new save is there."
       }
      ],
-     "result": "Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31. Steps 3, 4 and 11 to 14 are open."
+     "result": "Passed by EDGEweb's runs on 2026-12-31 and 2027-01-01, all 14 steps.",
+     "ranBy": "script"
     }
    ],
    "waitsOn": [
