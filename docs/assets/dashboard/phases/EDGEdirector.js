@@ -1370,7 +1370,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "built": "The plan was agreed by the owner on 2027-01-01 and parts VA1 to VA4 were built that day as EDGEdirector 0.0.100 with the game app 0.15.0 (which asks for REDnode 0.81.0). V's track takes animations on V's own skeleton and marks an NPC's animation as not fitting; the cue sheet carries V; the game app checks V's body, takes V at V's first clip, jumps V from clip to clip and gives V back. Unit tested. Not run in the editor, against the stand-in, or in the game.",
    "left": [
     "The round by script in the editor (14 steps), with the Look on V's body playing a clip made for V's skeleton in the preview, which nobody has seen yet",
-    "Test O in the game (13 steps), once the game app 0.15.0 is there (DR35)",
+    "Test O in the game (13 steps, DR36): the game app 0.15.0 is in the game since 2027-01-01, and EDGEweb's script runs it that day",
     "V speaking a line, V walking to a mark, V seen with a head from a shot"
    ],
    "waitsOn": [],
@@ -1386,7 +1386,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
     }
    ],
    "refs": [
-    "DR35"
+    "DR36"
    ],
    "updated": "2027-01-01",
    "tests": []
