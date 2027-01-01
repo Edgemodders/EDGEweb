@@ -83,6 +83,8 @@ Pick what you came for. Each of these is a walkthrough that ends with something 
 |---|---|---|
 | Recolor a piece of clothing | [Tutorial: recolor a jacket](edgemat/tutorial-recolor.html) | EDGEkit, or VS Code with EDGEmat |
 | Change a quickhack, or make one | [Change a game quickhack](edgehack/edit-quickhack.html), then [Your first quickhack](edgehack/first-quickhack.html) | EDGEkit, or VS Code with EDGEhack |
+| Move a perk, and give it more to do | [Perk Trees: quickstart](perk-trees/quickstart.html) | EDGEkit, or VS Code with REDcode |
+| Give the game's menus and HUD other colors | [Theme Editor: quickstart](theme-editor/quickstart.html) | EDGEkit, or VS Code with REDcode |
 | Change a game sound | [Tutorial: your first sound mod](edgewave/tutorial.html) | EDGEkit, or VS Code with EDGEwave |
 | Write a small quest | [Your first quest](edgequest/first-quest.html) | EDGEkit, or VS Code with EDGEquest |
 | Rename an item, by hand | [Your first mod with REDcode](redcode/first-mod.html) | EDGEkit, or VS Code with REDcode |

@@ -31,6 +31,10 @@ A Cyberpunk 2077 mod is mostly game files that have been changed. Those files li
 - **make new files**: a texture from an image, an atlas, a material and more;
 - **make animations from words** with Uthana, an AI service, on your own key, or from a GLB made in Blender, and **edit them**: pin a sliding foot, turn a bone, give a hand one of the game's own poses, loop or freeze it, put a phone in V's hand and say where V looks, or reshape it in Blender;
 - **put two people in one animation**, holding each other, film it with the Action Camera, and write it for the game as files your mod plays with one call (animations have a section of their own, [EDGEanim](../edgeanim/));
+- **change the perk trees**, or make a perk screen of your own, in [Perk Trees](../perk-trees/);
+- **make ads for the city's billboards**, with moves, effects and video, in the [Ad Editor](../ad-editor/);
+- **change what plays when the game starts**, and the main menu, in the [Startup Editor](../startup-editor/);
+- **change the colors, fonts and background of the menus and HUD** in the [Theme Editor](../theme-editor/);
 - **play the game in an editor tab**, beside your files;
 - **keep your AI service keys** in one place, for every EDGE tool, in VS Code and in the game;
 - **look things up** in TweakDB, the game's database of items and stats, and start a tweak from any record;
@@ -50,6 +54,10 @@ A Cyberpunk 2077 mod is mostly game files that have been changed. Those files li
 | Change a price or a stat | [TweakDB and tweaks](tweakdb.html) |
 | Replace a sound | [Replacing a sound](viewers.html#replacing-a-sound) |
 | Make or change an animation, put two people in one move, or play a clip in the game | [EDGEanim](../edgeanim/), which has a section of its own: REDcode's animation view is its editor. Start with [Try it](../edgeanim/try-it.html) |
+| Move a perk, or make one | [Perk Trees](../perk-trees/), which has a section of its own, as the next three do. Start with its [Quickstart](../perk-trees/quickstart.html) |
+| Put an ad of your own on a billboard | [Ad Editor](../ad-editor/quickstart.html) |
+| Skip the logos at the start, or give the main menu your own video | [Startup Editor](../startup-editor/quickstart.html) |
+| Give the menus and the HUD other colors | [Theme Editor](../theme-editor/quickstart.html) |
 | Play the game beside your files | [The game in a tab](viewers.html#the-game-in-a-tab) |
 | See how a character's lines are lip synced | [The Lip Sync editor](lipsync.html) |
 | Change many things in a piece of the world at once | [The sector view](sectors.html): its Properties tab and sector scripts |

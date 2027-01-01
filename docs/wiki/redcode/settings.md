@@ -220,6 +220,15 @@ The **Make** panel, in the animation view's **Clip** tab, does all three with bu
 |---|---|---|
 | Open Lip Sync | Two speech bubbles | Asks for a character and opens the [Lip Sync editor](lipsync.html) on their lip synced lines. The audio player's **Lip Sync** button and the animation view's **Open in Lip Sync** open it at one line |
 
+### Editors with a section of their own
+
+| Command | Does |
+|---|---|
+| Open Perk Trees | The game's perk trees, and perk screens of your own. Also in the TweakDB view's **`...`** menu. See [Perk Trees](../perk-trees/) |
+| Open Ad Editor | The city's billboard ads, and ads of your own. See [Ad Editor](../ad-editor/) |
+| Open Startup Editor | What plays when the game starts, and the main menu. See [Startup Editor](../startup-editor/) |
+| Open Theme Editor | The colors, fonts and background of the menus and the HUD. See [Theme Editor](../theme-editor/) |
+
 ### Editing
 
 | Command | Icon | Does |
