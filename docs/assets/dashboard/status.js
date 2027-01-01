@@ -6138,7 +6138,7 @@ window.EDGE_STATUS = {
      "steps": 5,
      "status": "not run",
      "waits": "other",
-     "note": "Built 2027-01-01 (6b56c43): ten baked cardboard piles in the Badlands, one lodLevelScales value each; answers L-1 (docs/detail.md). The mod folder: I:\\ClaudeTemp\\claude\\s\\556825606206\\scratchpad\\lod-probe-1\\mod (a temp folder; node scripts/lod-probe.mjs <new folder> makes it again). Not in EDGEdeck's library, not deployed; a script can run every step (pictures from 14 and 30 m, then walking in). docs/testing.md, \"B4-4 Level-of-detail probe, round 1\""
+     "note": "Built 2027-01-01 (6b56c43): ten baked cardboard piles in the Badlands, one lodLevelScales value each; answers L-1 (docs/detail.md). The mod folder: I:\\ClaudeTemp\\claude\\s\\556825606206\\scratchpad\\lod-probe-1\\mod (a temp folder; node scripts/lod-probe.mjs <new folder> makes it again). In the game since EDGEweb's deploy of 2027-01-01 18:14; a script can run every step (pictures from 14 and 30 m, then walking in) in EDGEweb's next test session. docs/testing.md, \"B4-4 Level-of-detail probe, round 1\""
     },
     {
      "name": "A fitted collision box's Solid line (Unreleased, in game)",
