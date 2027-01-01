@@ -13254,10 +13254,10 @@ window.EDGE_STATUS = {
     {
      "name": "Shatter: a shape broken into burning pieces, in Create and fx_shatter (EDGEfx 0.1.1, the first slice of 3D effects)",
      "steps": 10,
-     "status": "not run",
+     "status": "partly run",
      "waits": "script",
      "ref": "FX36",
-     "note": "Built 2026-12-31 (8585203 to 893620f) at the owner's yes, on the probe's terms (FX35): a white vertex colour in each piece's GLB, at most 15 emitters to a particle system, the fire's settings. By script: 160 unit tests; the core matches the probe's step 23 that played; end to end on a scratch Desk through the released REDbridge (20 pieces, 15+5, Try in Game carries the 20 meshes); npm run smoke:mcp (fx_shatter, a falling cube of 12, fx_pack carries the meshes). Waits on EDGEweb's run in the game: the looks of burst, fall (collision, not tried before), drift, 80 pieces, a GLB, Add to Project, fx_shatter. docs/testing.md, Shatter"
+     "note": "EDGEweb's run, 2026-12-31 19:45 (893620f, REDnode 0.107.4): steps 1 to 9 passed by EDGEweb's run, no crash; 80 pieces at no cost seen. Notes: a fall's pieces kept turning on the ground (mended in 9654012: the spin fades by 30% of their life; step 4 again asked); the plane stood edge-on to V (whether an effect turns with V is not known; a second play facing another way tells). Left, for EDGEweb's script: step 10 (fx_shatter through the server, then fx_pack, edgefx__swap and edgefx__play), step 4 again on 9654012. Built 2026-12-31 (8585203 to 893620f) at the owner's yes, on the probe's terms (FX35): a white vertex colour in each piece's GLB, at most 15 emitters to a particle system, the fire's settings. By script: 160 unit tests; the core matches the probe's step 23 that played; end to end on a scratch Desk through the released REDbridge (20 pieces, 15+5, Try in Game carries the 20 meshes); npm run smoke:mcp (fx_shatter, a falling cube of 12, fx_pack carries the meshes). Waits on EDGEweb's run in the game: the looks of burst, fall (collision, not tried before), drift, 80 pieces, a GLB, Add to Project, fx_shatter. docs/testing.md, Shatter"
     },
     {
      "name": "3D effects, the probe: a sphere broken into its triangles, each a mesh particle carrying fire (burst, one fire across it, fall and land, 80 pieces)",
