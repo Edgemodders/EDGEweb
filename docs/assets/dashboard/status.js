@@ -13628,6 +13628,12 @@ window.EDGE_STATUS = {
       "done": "2026-12-31"
      },
      {
+      "what": "The assistants' REDbridge ended when not used (EDGEfx #2), with a real assistant",
+      "refs": [
+       "FX37"
+      ]
+     },
+     {
       "what": "The owner's go",
       "go": true
      }
@@ -14175,7 +14181,7 @@ window.EDGE_STATUS = {
      "FX32",
      "FX33"
     ],
-    "counted": "2026-12-30"
+    "counted": "2027-01-01"
    }
   },
   {
