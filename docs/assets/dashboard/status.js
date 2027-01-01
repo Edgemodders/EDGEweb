@@ -12231,8 +12231,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD13",
-     "what": "Make the EDGEmods GitHub App in one step since 2027-01-01: signed in on edgemods.ai, Admin › GitHub App › Make it under Edgemodders, then Create GitHub App on GitHub's page; the site keeps its keys (docs/github-app-setup.md, the one-step way), and the server session restarts the site with your yes. For this PC's hand tests, the same on the PC's site makes EDGEmods Dev. Then hand test 7 (Add a mod), 11 (Publish from VS Code) and 13 (an assistant publishes your repositories), each with a test repository of yours",
-     "since": "2026-12-07"
+     "what": "Make the EDGEmods GitHub App in one step since 2027-01-01: signed in on edgemods.ai, Admin › GitHub App › Make it under Edgemodders, then Create GitHub App on GitHub's page; the site keeps its keys (docs/github-app-setup.md, the one-step way), and the server session restarts the site with your yes. For this PC's hand tests, the same on the PC's site makes EDGEmods Dev. Then hand test 7 (Add a mod), 11 (Publish from VS Code) and 13 (an assistant publishes your repositories), each with a test repository of yours. Done 2027-01-01: the owner made the App EDGEmods (slug edgemods, id 6494818, under Edgemodders) from edgemods.ai's admin page; the server session restarted the site with their yes, and Add a mod is on there. The webhook stays closed in nginx until the owner approves opening it to GitHub's ranges (releases show at the hourly index meanwhile). The hand tests remain, with the PC's own EDGEmods Dev App for the PC's site",
+     "since": "2026-12-07",
+     "done": "2027-01-01"
     },
     {
      "ref": "MD14",
