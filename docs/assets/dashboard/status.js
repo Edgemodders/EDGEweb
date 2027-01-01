@@ -8732,6 +8732,11 @@ window.EDGE_STATUS = {
       "id": "R1",
       "title": "Remote control: the agent with its tray icon, the gatekeeper and pairing, built, reviewed for security and fixed (2026-12-19), and run through two real Cloudflare tunnels for a minute (2026-12-20, the owner's OK; 29 of 29 by script). Left: the connecting page on remote.edgemodders.ai, the owner's hand test from another device, EDGEkit's installer",
       "status": "in progress"
+     },
+     {
+      "id": "R3",
+      "title": "Open my EDGEkit (#10, EDGEmods' S3): edgekit-remote://open asks at the PC, then opens EDGEkit in this PC's browser; EDGEkit Remote in EDGEkit's installer, this PC only in its first release (the owner, 2027-01-01). Built on the remote branch, run 53090771852: tray tests 11 of 11 and 22 of 22, the browser 14 of 14, the gatekeeper 67 of 67. It ships in the release after 1.143.5",
+      "status": "built, tests pending"
      }
     ]
    },
@@ -8845,6 +8850,14 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "EK9",
      "note": "Left for the owner: 9.1, installing the test build over the current one (E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828); 9.2 and 9.6, the two questions asked in their own Claude Code chat; 9.3, the look. EDGEweb's run, 2026-12-30 (EDGEkit 1.143.4 at 316104e in a scratch copy, EDGEguide 0.0.12, a scripted MCP client): 9.2 and 9.4 to 9.7 as expected. The ring stays still on this PC because Windows' animations are off (EDGEkit follows the system's reduced motion), as built. (was:) By script on 2026-12-27, 12 of 12, in a scratch copy of build-only run 52062966828's app with EDGEguide 0.0.12 (tours through tools/call.mjs). The owner's run asks in their own Claude Code chat, and its look (9.3) is a matter of taste. Installer downloaded to E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828"
+    },
+    {
+     "name": "Open my EDGEkit (R3): edgekit-remote://open asks at the PC, and after Allow EDGEkit opens in this PC's browser; EDGEkit Remote in the Start menu, this PC only",
+     "steps": "10.1 to 10.7",
+     "status": "not run",
+     "waits": "owner",
+     "ref": "EK10",
+     "note": "Left for the owner: 10.1 to 10.7, the install over the current test build (E:\\Modding\\EDGEkit-build\\remote\\installer-53090771852), the link by Windows+R, Deny and Allow, the look in the browser (10.5), Turn off, and 10.7 on EDGEmods' test page once it has the button. Their own install and real settings, so the owner's. By script on 2027-01-01 against that build's server: the tray (test builds) 11 of 11 this PC only and 22 of 22 with tunnels, the browser 14 of 14; the installer's own steps need an install"
     }
    ],
    "ownerSpotTests": [],
@@ -8917,6 +8930,11 @@ window.EDGE_STATUS = {
      "ref": "EK9",
      "what": "Left for the owner from EDGEkit's test 9: install the test build of run 52062966828 (E:\\Modding\\EDGEkit-build\\k5\\installer-52062966828) over the current one (9.1), ask your Claude Code chat \"How do I deploy my mods in EDGEdeck?\" (9.2) and \"How do I save my mods as a loadout in EDGEdeck?\" (9.6), and judge the ring's look (9.3). The rest passed by EDGEweb's run, 2026-12-30",
      "since": "2026-12-29"
+    },
+    {
+     "ref": "EK10",
+     "what": "Run EDGEkit's test 10 on this PC: install the test build with EDGEkit Remote (E:\\Modding\\EDGEkit-build\\remote\\installer-53090771852) over the current one, open edgekit-remote://open with Windows+R, Deny then Allow, look at EDGEkit in the browser, Turn off, and Open my EDGEkit on EDGEmods' test page once it has the button (steps 10.1 to 10.7 on the Current Tests page)",
+     "since": "2027-01-01"
     }
    ],
    "risks": [
@@ -8926,16 +8944,17 @@ window.EDGE_STATUS = {
     "Upstream moves about weekly (1.147.0 on 2026-11-18); EDGEkit is on Code - OSS 1.143.1 since 2026-11-19 (EDGEkit 1.143.2 and 1.143.3, 2026-11-26 and 2026-12-13, on the same base)",
     "EDGEkit 1.143.3 shipped with no installer hand test (only the built-in pins and EDGEmap changed; check-build passed with every pin)"
    ],
-   "checkedBy": "EDGEkit session, 2026-12-31 (pins raised: EDGEdeck 0.37.1, REDsave 0.3.0, EDGEanim 0.1.1; build-only run 52903470005 passed), EDGEkit session, 2026-12-30 (EK9: EDGEweb's run did 9.2 and 9.4 to 9.7; left for the owner 9.1, 9.2 and 9.6 in their chat, 9.3), EDGEkit session, 2026-12-30 (Left for the owner on EK7, EK9; EDGEweb runs the script steps tonight), EDGEkit session, 2026-12-29 (EK9 added: the ring round a tour's button, the owner's test, installer downloaded), EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
+   "checkedBy": "EDGEkit session, 2027-01-01 (R3 Open my EDGEkit built on the remote branch, EDGEkit Remote in the installer, EK10 for the owner; the owner's yes: the release after 1.143.5, this PC only), EDGEkit session, 2026-12-31 (pins raised: EDGEdeck 0.37.1, REDsave 0.3.0, EDGEanim 0.1.1; build-only run 52903470005 passed), EDGEkit session, 2026-12-30 (EK9: EDGEweb's run did 9.2 and 9.4 to 9.7; left for the owner 9.1, 9.2 and 9.6 in their chat, 9.3), EDGEkit session, 2026-12-30 (Left for the owner on EK7, EK9; EDGEweb runs the script steps tonight), EDGEkit session, 2026-12-29 (EK9 added: the ring round a tour's button, the owner's test, installer downloaded), EDGEkit session, 2026-12-29 (EK8 passed by EDGEweb's run and taken off the Current Tests page), EDGEkit session, 2026-12-28 (EK8 8.4 to 8.6 passed by EDGEweb's script; next release gated), EDGEkit session, 2026-12-27 (edgekit.pointAt for EDGEguide's tours, 12 of 12 by script; build-only runs keep the app folder for tests), EDGEkit session, 2026-12-22 (EK8 partly run: the book shows in EDGEfx's top header on the desktop), EDGEkit session, 2026-12-22 (EK8: the tools' top header, built and ready for the owner), EDGEkit session, 2026-12-20 (1.143.4 released: EDGEanim and EDGEfx built in, pack 0.9.0), EDGEkit session, 2026-12-20 (R1 through a real tunnel), EDGEkit session, 2026-12-19 (EK5 decided, R0 built, R1 under way), EDGEkit session, 2026-12-15 (Linux L1 and L2 built, EK7 for the owner), EDGEkit session, 2026-12-14",
    "currentTests": "https://claude.ai/artifact/L6Woth414z8L8X8AcLBwDd#edgekit",
    "currentTestCount": {
-    "tests": 2,
-    "steps": 16,
+    "tests": 3,
+    "steps": 23,
     "refs": [
+     "EK10",
      "EK9",
      "EK7"
     ],
-    "counted": "2026-12-29"
+    "counted": "2027-01-01"
    }
   },
   {
