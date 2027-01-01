@@ -454,8 +454,8 @@ window.EDGE_PHASES["EDGEspace"] = {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
    "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31, and since that evening it stops V and the app holds saves back while V is in a level. These have not passed in the game. Nothing is released.",
    "left": [
-    "The Blackwall's look, from its test in the game",
-    "The test of the solid Blackwall and of no saves in a level",
+    "The test of the solid Blackwall with larger points, and of no saves in a level",
+    "The Blackwall's look, picked from that test's pictures, and the same wall in the editor",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -1008,7 +1008,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "B5: the Blackwall (EDGEspace for REDnode 0.1.0)",
      "where": "in the game",
-     "status": "not run",
+     "status": "passed",
      "ref": "ES21",
      "time": "about 10 minutes",
      "cost": "nothing",
@@ -1064,19 +1064,20 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Press F10 and click **Leave**.",
        "expect": "V stands on the street of the start."
       }
-     ]
+     ],
+     "result": "Run by EDGEweb on 2026-12-31, all 9 steps. Columns look best; from 400 m no side reads as a wall, since the points are too small."
     },
     {
-     "name": "B6: the Blackwall stops V, and no saves in a level (EDGEspace for REDnode 0.1.1)",
+     "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1)",
      "where": "in the game",
      "status": "not run",
      "ref": "ES22",
-     "time": "about 25 minutes",
+     "time": "about 30 minutes",
      "cost": "nothing",
-     "what": "Whether the wall of points stops V on every side, and whether the game makes no save of any kind while V is in a level and saves again afterwards.",
+     "what": "Whether the wall of points shows from 400 m now and which look is best, whether it stops V on every side, and whether the game makes no save of any kind while V is in a level and saves again afterwards.",
      "needs": [
       "REDnode",
-      "EDGEspace for REDnode 0.1.1 and the second build of the level Blackwall, put in through EDGEdeck before the game starts (they wait for the owner's yes)",
+      "EDGEspace for REDnode 0.1.1 and the third build of the level Blackwall, put in through EDGEdeck before the game starts (they wait for the owner's yes)",
       "Autosaves on in the game's settings"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle and out of combat, and make a new save there. Note the time. If anything goes wrong, load that save.",
@@ -1103,42 +1104,52 @@ window.EDGE_PHASES["EDGEspace"] = {
       },
       {
        "n": "5",
-       "do": "Walk V to the middle of side 1, ahead of the arrival, past the crate and on into the red points.",
-       "expect": "V is stopped there. Sprint, dash and jump at it: V stays inside."
+       "do": "From the arrival, 400 m from each side, take a picture of all four.",
+       "expect": "Look: which of them read as a wall from here, whole from corner to corner?"
       },
       {
        "n": "6",
-       "do": "Do the same at the middle of the other three sides, and in one corner.",
-       "expect": "As the step says."
+       "do": "Go 50 m before each side's crate and take a picture with the crate and the wall in it.",
+       "expect": "Look: which side looks most like a Blackwall from here? Write how they differ, and whether the red stays red."
       },
       {
        "n": "7",
+       "do": "Walk V to the middle of side 1, past the crate and on into the red points.",
+       "expect": "V is stopped there. Sprint, dash and jump at it: V stays inside."
+      },
+      {
+       "n": "8",
+       "do": "Do the same at the middle of the other three sides, and in one corner. Take a picture of each side from right before it.",
+       "expect": "Look: do the points still look good from there?"
+      },
+      {
+       "n": "9",
        "do": "Climb a crate and jump from it at the wall.",
        "expect": "V stays inside."
       },
       {
-       "n": "8",
-       "do": "Look: is V stopped at the points themselves, neither well before them nor behind them?",
-       "expect": "As the step says."
+       "n": "10",
+       "do": "Look where V is stopped.",
+       "expect": "Look: is V stopped at the points themselves, neither well before them nor behind them?"
       },
       {
-       "n": "9",
+       "n": "11",
        "do": "Stay in the level until 15 minutes after step 2.",
        "expect": "Open **Load Game**: no save is newer than step 2, no autosave either."
       },
       {
-       "n": "10",
+       "n": "12",
        "do": "Load your own save of the start, with V still in the level.",
        "expect": "V stands on the street. Press the quick save key: the game saves."
       },
       {
-       "n": "11",
+       "n": "13",
        "do": "Enter the level again, then click **Leave**.",
        "expect": "V stands on the street. Press the quick save key: the game saves."
       },
       {
-       "n": "12",
-       "do": "Enter the level once more and close the game from its menu.",
+       "n": "14",
+       "do": "Enter the level once more and end the game there.",
        "expect": "Start it again and load your own save. The quick save key works."
       }
      ]

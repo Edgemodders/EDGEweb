@@ -12729,7 +12729,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: the Blackwall, which stops V, and the app's hold on saves are built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall, solid and with larger points since its first test, and the app's hold on saves are built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12865,20 +12865,20 @@ window.EDGE_STATUS = {
      "ref": "ES11"
     },
     {
-     "name": "B6: the Blackwall stops V, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's second build)",
-     "steps": 12,
+     "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's third build)",
+     "steps": 14,
      "status": "not run",
-     "note": "Left for the owner: the yes to put both builds in the game (through EDGEdeck, with the game closed); EDGEweb runs the steps by script. EDGEspace docs/testing.md. Built on 2026-12-31 and checked outside the game: the solid stands on all four edges, and the app locks saving at Enter, after a load inside a level, and lets go at Leave",
+     "note": "Left for the owner: the yes to put both builds in the game (through EDGEdeck, with the game closed); EDGEweb runs the steps by script. EDGEspace docs/testing.md. Built on 2026-12-31 and checked outside the game: the solid stands on all four edges, the columns have no gaps, and the app locks saving at Enter, after a load inside a level, and lets go at Leave. The look is the owner's to pick from the pictures",
      "waits": "owner",
      "ref": "ES22"
     },
     {
      "name": "B5: the Blackwall (EDGEspace for REDnode 0.1.0, the level Blackwall)",
      "steps": 9,
-     "status": "not run",
-     "note": "In the game since 2026-12-31 (EDGEweb's deploy); EDGEweb runs the steps by script. Which of the four looks is best is the owner's to say, from its pictures. EDGEspace docs/testing.md. A ground 800 m a side with a wall of red points 45 m tall on each edge, each side with another look",
-     "waits": "script",
-     "ref": "ES21"
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. All 9 steps run (game 2.51, REDnode 0.107.4); its result is what it was to find out. Columns of uneven height look best, at 70 m; from 400 m no side reads as a wall, since the points are too small. The next level has larger ones (B6)",
+     "ref": "ES21",
+     "ranBy": "EDGEweb's run in the game, 2026-12-31"
     },
     {
      "name": "B4: walkable objects (EDGEspace for REDnode 0.1.0, the level Walkable Objects)",
@@ -13038,12 +13038,13 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES21",
-     "what": "Pick the Blackwall's look, from EDGEweb's pictures of the test level Blackwall: each of its four sides has another. EDGEweb put the level in the game on 2026-12-31 and runs its 9 steps",
-     "since": "2026-12-31"
+     "what": "The Blackwall's first looks (B5): run by EDGEweb on 2026-12-31. Columns look best, and all points were too small to see from 400 m. The look is picked from the next test's pictures (ES22)",
+     "since": "2026-12-31",
+     "done": "2026-12-31"
     },
     {
      "ref": "ES22",
-     "what": "Say yes to putting two test builds in the game, through EDGEdeck, with the game closed: EDGEspace for REDnode 0.1.1, which holds saves back while V is in a level, in place of 0.1.0; and the second build of the level Blackwall, whose walls stop V, in place of the first. Both are in EDGEdeck's library, switched off. EDGEweb then runs the 12 steps",
+     "what": "Say yes to putting two test builds in the game, through EDGEdeck, with the game closed: EDGEspace for REDnode 0.1.1, which holds saves back while V is in a level, in place of 0.1.0; and the third build of the level Blackwall, solid and with larger points, in place of the first. Both are in EDGEdeck's library, switched off. EDGEweb then runs the 14 steps, and you pick the wall's look from its pictures",
      "since": "2026-12-31"
     },
     {
@@ -13067,10 +13068,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 2,
-    "steps": 13,
+    "tests": 1,
+    "steps": 4,
     "refs": [
-     "ES21",
      "ES23"
     ],
     "counted": "2026-12-31"
