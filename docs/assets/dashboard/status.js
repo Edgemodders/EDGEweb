@@ -13797,10 +13797,8 @@ window.EDGE_STATUS = {
       "done": "2026-12-31"
      },
      {
-      "what": "The assistants' REDbridge ended when not used (EDGEfx #2), with a real assistant",
-      "refs": [
-       "FX37"
-      ]
+      "what": "The assistants' REDbridge ended when not used (EDGEfx #2), with a real assistant: passed by EDGEweb's runs on 2027-01-01 (FX37)",
+      "done": "2027-01-01"
      },
      {
       "what": "A game effect opened from REDcode's Open In... and EDGEdb (EDGEfx #3): passed by EDGEweb's script on 2027-01-01 (FX38)",
@@ -13813,6 +13811,7 @@ window.EDGE_STATUS = {
     ],
     "gatesBy": "EDGEfx session (Claude), 2026-12-28",
     "byRun": [
+     "The assistants' REDbridge ended when not used, at Stop REDbridge and after 15 idle minutes (FX37): passed by EDGEweb's runs, 2027-01-01 (49ae071)",
      "A game effect opened from REDcode's Open In... and EDGEdb (FX38): passed by EDGEweb's script, 2027-01-01 (7a0a167)",
      "Shatter, a shape broken into burning pieces, in Create and fx_shatter (FX36): passed by EDGEweb's runs in the game, 2026-12-31 (893620f and 9654012)",
      "Parts on a copy's page, all 7 steps with fx_parts (FX30 test 1): passed by EDGEweb's runs in the game, 2026-12-28 to 30 (step 7 on 92bc695)",
@@ -13835,10 +13834,10 @@ window.EDGE_STATUS = {
     {
      "name": "The assistants' REDbridge, ended when not used: at REDcode's Stop REDbridge and after 15 idle minutes (EDGEfx #2)",
      "steps": 4,
-     "status": "partly run",
-     "waits": "script",
+     "status": "passed",
+     "ranBy": "script",
      "ref": "FX37",
-     "note": "Steps 1 to 3 passed by EDGEweb's script, 2027-01-01 on 49ae071 (freed at Stop REDbridge, busy within 5 s of a call, started again at the next call in 6.2 s); step 4, 15 idle minutes, being watched. Built 2027-01-01 (49ae071), for REDcode's ask (EDGEfx #2, closed). By script: unit tests against a stand-in REDbridge; npm run smoke:mcp. Waits on EDGEweb's run with a real assistant and REDcode's Stop REDbridge; no game needed. docs/testing.md, The assistants' REDbridge, ended when not used"
+     "note": "Passed by EDGEweb's runs, all four steps, 2027-01-01 on 49ae071: step 4, after 15 idle minutes the server ended its REDbridge (about 1.2 GB) by itself and stayed up. Steps 1 to 3 passed by EDGEweb's script, 2027-01-01 on 49ae071 (freed at Stop REDbridge, busy within 5 s of a call, started again at the next call in 6.2 s); step 4, 15 idle minutes, being watched. Built 2027-01-01 (49ae071), for REDcode's ask (EDGEfx #2, closed). By script: unit tests against a stand-in REDbridge; npm run smoke:mcp. Waits on EDGEweb's run with a real assistant and REDcode's Stop REDbridge; no game needed. docs/testing.md, The assistants' REDbridge, ended when not used"
     },
     {
      "name": "Shatter: a shape broken into burning pieces, in Create and fx_shatter (EDGEfx 0.1.1, the first slice of 3D effects)",
