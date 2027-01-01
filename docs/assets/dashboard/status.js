@@ -11710,7 +11710,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmods",
    "code": "MD",
-   "ownerSeq": 18,
+   "ownerSeq": 19,
    "group": "In development",
    "role": "The EDGE mod registry: mods in their authors' own git repos, a website, a VS Code extension with an MCP server, and an in-game browser for REDnode mods",
    "stage": "early build",
@@ -12141,6 +12141,15 @@ window.EDGE_STATUS = {
      "note": "Left for the owner: the EDGEmods GitHub App first (MD13), then all of test 13: an assistant prepares a test repository of yours, you press Cancel then Prepare, then Publish, and say whether the two questions were plain enough. Left for EDGEweb's script: nothing (it publishes under the owner's account). Built 2027-01-01 at b8eef27 (the owner: point an assistant at my repos and it publishes them under my sign-in with their edgemods.json): the MCP server asks the extension through a broker on 127.0.0.1 and never holds a token; VS Code asks before anything is prepared and sent, and again before Publish. Extension tests 88"
     },
     {
+     "name": "Upkeep without a release: Edit the page changes the details, card and pictures in one commit with no new version; an assistant does the same with mods_page_read and mods_page_edit",
+     "waits": "owner",
+     "ref": "MD19",
+     "steps": "docs/testing.md, test 14",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Left for the owner: all eight steps, on a test mod of theirs on EDGEmods (test 7 or 13 makes one); steps 1 to 4 on the website (the laptop works), 5 to 7 with the extension built from main. Left for EDGEweb's script: nothing (it commits to the owner's repository). Built 2027-01-01 at acd8eb3 (the owner: a commit to edgemods.json or the page is upkeep, not a release): the face (name, summary, type, tags, links, card) from the latest commit; server 233, indexer 12, extension 92 tests"
+    },
+    {
      "name": "Connect an Assistant: each assistant this PC has, Claude Code and Codex through their commands, the five apps by an entry in their own settings file (R4d)",
      "waits": "owner",
      "ref": "MD18",
@@ -12256,6 +12265,11 @@ window.EDGE_STATUS = {
      "what": "Say what the Search and Filter rule asks of a view alone in its container, where VS Code draws no header line (EDGEmods' Mods view, REDsave's too; EDGEweb asks it on the results page): the panel's own lit boxes, each with its Clear (EDGEmods has them), or a line above the rows. Hand test 10 waits on it for its steps 2 and 5 to 7 (docs/testing.md, test 10). The owner, 2026-12-25: \"The panel's own lit boxes, each with its Clear, are enough there.\"",
      "since": "2026-12-21",
      "done": "2026-12-25"
+    },
+    {
+     "ref": "MD19",
+     "what": "Try upkeep without a release (docs/testing.md, test 14): on a test mod of yours on EDGEmods, Edit the page, change the summary and a word and delete a picture, Save; check GitHub shows one commit and no new release; then let an assistant fix the page through VS Code",
+     "since": "2027-01-01"
     },
     {
      "ref": "MD18",
