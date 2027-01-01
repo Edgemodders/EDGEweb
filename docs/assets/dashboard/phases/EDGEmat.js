@@ -1,12 +1,12 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEmat"] = {
- "checkedBy": "EDGEmat session, 2026-12-31",
+ "checkedBy": "EDGEmat session, 2027-01-01",
  "phases": {
   "M4": {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
-   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed.",
+   "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), Make a Surface from a Picture (for a material the game does not have), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed.",
    "left": [
-    "A new surface when no game surface fits (step T3): the game draws one (2027-01-01). Its buttons and its MCP tool are being built",
+    "The owner's look at a surface made from a picture (EM24). It does not hold 0.6.0",
     "Match a Picture as a REDnode service for other apps (step T4): built, and passed outside the game. Its run in the game waits on the owner (EM23)",
     "The phase's own test: a Blender model with a generated and a game material, in two looks, in the game, once in the UI and once by asking Claude"
    ],
@@ -38,6 +38,117 @@ window.EDGE_PHASES["EDGEmat"] = {
    ],
    "updated": "2027-01-01",
    "tests": [
+    {
+     "name": "Make a Surface from a Picture (SF1 to SF9)",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "about 5 minutes",
+     "cost": "nothing",
+     "what": "A picture becomes a surface like the game's own, goes on a part, and travels into a project with its textures.",
+     "needs": [
+      "EDGEmat main 97abe4e or newer (`dist\\vscode\\edgemat-main-97abe4e.vsix`)",
+      "REDcode"
+     ],
+     "before": "Open VS Code with both and the game folder set. For SF7 to SF9 open a copy of the project EDGEmat_PropParts. The game is not needed.",
+     "steps": [
+      {
+       "n": "SF1",
+       "do": "EDGEmat's side bar › **Game Items** › the magnifier › `medium_dumpster_a`, Enter. On the line `medium_dumpster_a.mesh`, its **+**. On the **Desk**, open that line, then the look `default`",
+       "expect": "The dumpster's materials; the body is `ml_medium_dumpsters_masksset_all`",
+       "done": true
+      },
+      {
+       "n": "SF2",
+       "do": "Right-click the body › **Make a Surface from a Picture...** › `E:\\Modding\\Cyberpunk 2077\\Projects\\EDGEmat_MatchTest\\planks.png` › **Satin** › **Strong** › type `old planks`, Enter",
+       "expect": "A message that the body now wears old planks, a surface made from the picture, with **Open Setup**",
+       "done": true
+      },
+      {
+       "n": "SF3",
+       "do": "Right-click `medium_dumpster_a.mesh` › **View in 3D**",
+       "expect": "**Look:** is the dumpster made of wooden boards, with dark gaps between them and the grain along them?",
+       "done": true
+      },
+      {
+       "n": "SF4",
+       "do": "Click the body. In the setup, open the layer, then its surface's **Open**",
+       "expect": "The layer wears old planks. The surface's own page shows the picture in its own colors, one color, and its ways to shine and its bumps",
+       "done": true
+      },
+      {
+       "n": "SF5",
+       "do": "Back in the setup, the layer's **Change...**",
+       "expect": "At the top **Make a surface from a picture...**, then **old planks** under **Made from pictures, here**, then the game's surfaces. Making one there puts it on the layer",
+       "done": true
+      },
+      {
+       "n": "SF6",
+       "do": "Right-click the body › **Use a Game Surface...** › **old planks**",
+       "expect": "Its colors start with **New Color...** and **The picture's own colors**",
+       "done": true
+      },
+      {
+       "n": "SF7",
+       "do": "On a part of a generated model in a project: **Match a Picture...** › **Its own texture** › **Laid out for this part**. In the list open a color",
+       "expect": "Only colors the part shows. Among its surfaces, **Make a surface from this part of the picture**",
+       "done": true
+      },
+      {
+       "n": "SF8",
+       "do": "On that part again: **Match a Picture...**",
+       "expect": "**The model's own texture** is offered",
+       "done": true
+      },
+      {
+       "n": "SF9",
+       "do": "Right-click `medium_dumpster_a.mesh` › **Add to Project...**, with a project open",
+       "expect": "The mesh, its material, and `base\\surfaces\\materials\\made\\edgemat\\old_planks_<code>` with its three textures are in the project",
+       "done": true
+      }
+     ],
+     "result": "The check outside the editor and SF1 to SF9 passed by EDGEmat's script on 2027-01-01. The game drew such a surface the same day.",
+     "source": "EDGEmat docs/testing.md, \"Make a Surface from a Picture\""
+    },
+    {
+     "name": "A surface made from a picture, the owner's look (SP1 to SP4)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in the editor",
+     "ref": "EM24",
+     "time": "about 3 minutes",
+     "cost": "nothing",
+     "what": "Does a surface made from a picture look right, also from a picture of your own?",
+     "needs": [
+      "EDGEmat main 97abe4e or newer, already built on the dev PC"
+     ],
+     "before": "Close any open F5 window. In VS Code on the EDGEmat repo, press F5 with **Run EDGEmat**, and use the window that opens. The game is not needed.",
+     "steps": [
+      {
+       "n": "SP1",
+       "do": "EDGEmat's side bar › **Game Items** › the magnifier › type `medium_dumpster_a`, Enter. On the line `medium_dumpster_a.mesh` press its **+**. On the **Desk** (top of the side bar), open that line, then the look `default`",
+       "expect": "Three materials; the body is the first, `ml_medium_dumpsters_masksset_all`"
+      },
+      {
+       "n": "SP2",
+       "do": "Right-click the body › **Make a Surface from a Picture...** › `E:\\Modding\\Cyberpunk 2077\\Projects\\EDGEmat_MatchTest\\planks.png` › **Satin** › **Strong** › type `old planks`, Enter",
+       "expect": "A message: the body now wears old planks, a surface made from the picture"
+      },
+      {
+       "n": "SP3",
+       "do": "Right-click `medium_dumpster_a.mesh` › **View in 3D**",
+       "expect": "**Look:** does the dumpster look made of wooden boards, with dark gaps between them?"
+      },
+      {
+       "n": "SP4",
+       "do": "Right-click the body › **Make a Surface from a Picture...** again, with a picture of your own: a photo of a wall, cloth or metal, taken straight on. Choose its shine and bumps",
+       "expect": "**Look:** does the dumpster now look made of that material, with no clear seam where the picture repeats?"
+      }
+     ],
+     "report": "Pass or fail for each step, on the Current Tests page or in chat.",
+     "result": "SP1 to SP3 went as expected by script on 2027-01-01. It does not hold 0.6.0.",
+     "source": "EDGEmat docs/testing.md, \"Make a Surface from a Picture\""
+    },
     {
      "name": "New material on a prop's part (NP1 to NP6)",
      "status": "passed",
