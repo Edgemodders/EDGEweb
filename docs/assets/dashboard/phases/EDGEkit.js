@@ -216,5 +216,4 @@ window.EDGE_PHASES["EDGEkit"] = {
    ]
   }
  }
-}
 };
