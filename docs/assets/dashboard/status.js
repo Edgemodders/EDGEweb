@@ -12674,7 +12674,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 21,
+   "ownerSeq": 23,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -12722,7 +12722,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: the Blackwall is built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall, which stops V, and the app's hold on saves are built and not tested in the game. The bake, the app that takes V into a level, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -12827,6 +12827,14 @@ window.EDGE_STATUS = {
      "ref": "ES17"
     },
     {
+     "name": "E6: the view goes to a model too small to see (0.1.0)",
+     "steps": 4,
+     "status": "not run",
+     "note": "EDGEspace docs/testing.md. No game needed. A model added out of view, or too small to make out, is looked at; one that can be seen leaves the view alone. Checked by script in the page on 2026-12-31",
+     "waits": "script",
+     "ref": "ES23"
+    },
+    {
      "name": "E5: the opening view, and light and points on a solid (0.1.0)",
      "steps": 6,
      "status": "passed",
@@ -12850,11 +12858,19 @@ window.EDGE_STATUS = {
      "ref": "ES11"
     },
     {
+     "name": "B6: the Blackwall stops V, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's second build)",
+     "steps": 12,
+     "status": "not run",
+     "note": "Left for the owner: the yes to put both builds in the game (through EDGEdeck, with the game closed); EDGEweb runs the steps by script. EDGEspace docs/testing.md. Built on 2026-12-31 and checked outside the game: the solid stands on all four edges, and the app locks saving at Enter, after a load inside a level, and lets go at Leave",
+     "waits": "owner",
+     "ref": "ES22"
+    },
+    {
      "name": "B5: the Blackwall (EDGEspace for REDnode 0.1.0, the level Blackwall)",
      "steps": 9,
      "status": "not run",
-     "note": "Left for the owner: the yes to put the test level in the game (through EDGEdeck, with the game closed), and which of the four looks is best; EDGEweb runs the steps by script. EDGEspace docs/testing.md. A ground 800 m a side with a wall of red points 45 m tall on each edge, each side with another look. Built on 2026-12-31 and checked outside the game: every point stands on an edge of the ground",
-     "waits": "owner",
+     "note": "In the game since 2026-12-31 (EDGEweb's deploy); EDGEweb runs the steps by script. Which of the four looks is best is the owner's to say, from its pictures. EDGEspace docs/testing.md. A ground 800 m a side with a wall of red points 45 m tall on each edge, each side with another look",
+     "waits": "script",
      "ref": "ES21"
     },
     {
@@ -12892,7 +12908,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's yes to put the test level of the Blackwall in the game (ES21)"
+    "The owner's yes to put the app pack 0.1.1 and the solid Blackwall in the game (ES22)"
    ],
    "ownerActions": [
     {
@@ -13015,7 +13031,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES21",
-     "what": "Say yes to putting the test level Blackwall in the game, through EDGEdeck, with the game closed. It is in EDGEdeck's library, switched off. EDGEweb then runs its 9 steps in the next test session you allow: four walls, each with another look. Which one looks best is yours to say, from its pictures",
+     "what": "Pick the Blackwall's look, from EDGEweb's pictures of the test level Blackwall: each of its four sides has another. EDGEweb put the level in the game on 2026-12-31 and runs its 9 steps",
+     "since": "2026-12-31"
+    },
+    {
+     "ref": "ES22",
+     "what": "Say yes to putting two test builds in the game, through EDGEdeck, with the game closed: EDGEspace for REDnode 0.1.1, which holds saves back while V is in a level, in place of 0.1.0; and the second build of the level Blackwall, whose walls stop V, in place of the first. Both are in EDGEdeck's library, switched off. EDGEweb then runs the 12 steps",
      "since": "2026-12-31"
     }
    ],
@@ -13034,9 +13055,12 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 2,
+    "steps": 13,
+    "refs": [
+     "ES21",
+     "ES23"
+    ],
     "counted": "2026-12-31"
    }
   },

@@ -263,6 +263,41 @@ window.EDGE_PHASES["EDGEspace"] = {
       }
      ],
      "result": "Run by EDGEweb on 2026-12-31 by script, all 6 steps as expected."
+    },
+    {
+     "name": "E6: the view goes to a model too small to see (0.1.0)",
+     "status": "not run",
+     "ref": "ES23",
+     "time": "about 3 minutes",
+     "what": "Whether a model added to a large level can be seen at once.",
+     "where": "in the editor",
+     "cost": "nothing",
+     "needs": [
+      "VS Code with the EDGEspace repo open, `npm install` and `npm run build` done"
+     ],
+     "before": "Pull the repo, run `npm install` and `npm run build`, and press F5 (**Run EDGEspace**). No game and no project are needed.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the Desk view, click **New Level** and make `Small Things`. In the Models view, click **Add a Model File...** and pick `box.glb` from this repo's `test/fixtures/models`.",
+       "expect": "`box.glb` is in the Models view's list."
+      },
+      {
+       "n": "2",
+       "do": "Click **Frame all**, so the whole ground shows. Click `box.glb` in the list once.",
+       "expect": "Look: does the view go to the new box, so that it can be made out?"
+      },
+      {
+       "n": "3",
+       "do": "Click `box.glb` once more, without moving the view.",
+       "expect": "The second box stands beside the first, and the view stays where it is."
+      },
+      {
+       "n": "4",
+       "do": "Click **Frame all** again and press Ctrl+Z twice.",
+       "expect": "Both boxes go, and the view stays on the whole ground."
+      }
+     ]
     }
    ]
   },
@@ -417,9 +452,10 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31 and not run in the game. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31, and since that evening it stops V and the app holds saves back while V is in a level. These have not passed in the game. Nothing is released.",
    "left": [
-    "The test of the Blackwall in the game, and the look it gets from it",
+    "The Blackwall's look, from its test in the game",
+    "The test of the solid Blackwall and of no saves in a level",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -979,7 +1015,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "what": "Whether a wall of points shows at a level's edges, from 400 m and from close by, and which of four looks is best.",
      "needs": [
       "REDnode, and EDGEspace for REDnode 0.1.0 (in the dev PC's game)",
-      "The level Blackwall, put in through EDGEdeck before the game starts (it waits for the owner's yes)"
+      "The level Blackwall (in the dev PC's game since 2026-12-31)"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle, and make a new save there. Do not save inside the level. If anything goes wrong, load your own save.",
      "steps": [
@@ -1029,10 +1065,87 @@ window.EDGE_PHASES["EDGEspace"] = {
        "expect": "V stands on the street of the start."
       }
      ]
+    },
+    {
+     "name": "B6: the Blackwall stops V, and no saves in a level (EDGEspace for REDnode 0.1.1)",
+     "where": "in the game",
+     "status": "not run",
+     "ref": "ES22",
+     "time": "about 25 minutes",
+     "cost": "nothing",
+     "what": "Whether the wall of points stops V on every side, and whether the game makes no save of any kind while V is in a level and saves again afterwards.",
+     "needs": [
+      "REDnode",
+      "EDGEspace for REDnode 0.1.1 and the second build of the level Blackwall, put in through EDGEdeck before the game starts (they wait for the owner's yes)",
+      "Autosaves on in the game's settings"
+     ],
+     "before": "Load a save, stand V on a street in Night City, out of any vehicle and out of combat, and make a new save there. Note the time. If anything goes wrong, load that save.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10 and switch on **EDGEspace** in the launcher.",
+       "expect": "Its window lists `Blackwall`."
+      },
+      {
+       "n": "2",
+       "do": "Click **Enter** beside `Blackwall`.",
+       "expect": "V stands in the level within about 15 seconds, and the window says `The game does not save while V is here. Leave first.`"
+      },
+      {
+       "n": "3",
+       "do": "Close the overlay with F10 and press the quick save key (F5).",
+       "expect": "The game does not save. Write what it says."
+      },
+      {
+       "n": "4",
+       "do": "Open the game's menu.",
+       "expect": "**Save Game** makes no save either. Write what it shows."
+      },
+      {
+       "n": "5",
+       "do": "Walk V to the middle of side 1, ahead of the arrival, past the crate and on into the red points.",
+       "expect": "V is stopped there. Sprint, dash and jump at it: V stays inside."
+      },
+      {
+       "n": "6",
+       "do": "Do the same at the middle of the other three sides, and in one corner.",
+       "expect": "As the step says."
+      },
+      {
+       "n": "7",
+       "do": "Climb a crate and jump from it at the wall.",
+       "expect": "V stays inside."
+      },
+      {
+       "n": "8",
+       "do": "Look: is V stopped at the points themselves, neither well before them nor behind them?",
+       "expect": "As the step says."
+      },
+      {
+       "n": "9",
+       "do": "Stay in the level until 15 minutes after step 2.",
+       "expect": "Open **Load Game**: no save is newer than step 2, no autosave either."
+      },
+      {
+       "n": "10",
+       "do": "Load your own save of the start, with V still in the level.",
+       "expect": "V stands on the street. Press the quick save key: the game saves."
+      },
+      {
+       "n": "11",
+       "do": "Enter the level again, then click **Leave**.",
+       "expect": "V stands on the street. Press the quick save key: the game saves."
+      },
+      {
+       "n": "12",
+       "do": "Enter the level once more and close the game from its menu.",
+       "expect": "Start it again and load your own save. The quick save key works."
+      }
+     ]
     }
    ],
    "waitsOn": [
-    "A yes from the owner to put the test level of the Blackwall in the game"
+    "A yes from the owner to put the app pack 0.1.1 and the solid Blackwall in the game"
    ]
   }
  }
