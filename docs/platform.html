@@ -58,6 +58,7 @@
       <tr><td>Effects in plain words<span class="from">EDGEfx</span></td><td>Find any of the game&rsquo;s effects and read what it plays in plain words. Make a copy and change its size, how many, how long and its colour, or give it new pictures, and play it in the running game with no restart. The first release, 0.1.0. Particle effects in the world come first; effects on the screen are not editable yet.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Animations by clicking the body<span class="from">EDGEanim</span></td><td>Start from a figure standing still or a copy of one of the game&rsquo;s animations, and pose it by clicking a part of the body and dragging, on a timeline. Put two people in one move, holding each other, and write it as files your mod plays with one call. A released preview: clips for V and for two people were played in the game. Making clips from words uses your own Uthana key.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Direct the game&rsquo;s people<span class="from">EDGEdirector</span></td><td>Lay out what the game&rsquo;s own characters do on a timeline, with animations you made in REDcode and EDGEanim and the game&rsquo;s own, and watch it in 3D with no game running. Then play the scene in the running game and adjust it where you stand. Built, not released yet: the editor passed its tests in VS Code; in the game a scene of two people has played through, and the rest is untested there.</td><td><span class="st wip">In progress</span></td></tr>
+      <tr><td>A phone for Night City<span class="from">EDGEmobile &middot; EDGEphone</span></td><td>One phone, with the game&rsquo;s clock, its own home screen and apps that modders make, shown in the game (at the side of the screen or in V&rsquo;s hand) and on your real phone at once. Your phone reaches the game through a private web address: only a phone with the QR code&rsquo;s one-time key, that you allow at the PC, gets in. A mobile app is a small web page, written once for both screens. Built, not released yet: connecting a phone, the home screen and mobile apps passed in the game and on an Android phone; iPhones are not tested.</td><td><span class="st wip">In progress</span></td></tr>
       <tr><td>Quests in plain words<span class="from">EDGEquest</span></td><td>Read any of the game&rsquo;s quests as steps and lines, and write your own as a short story with places, choices and music. EDGEquest makes the quest files. A released preview: small quests with choices and branches were played in the game. For now a quest has V alone, with subtitles only, and starts when a save loads. Phone calls, other people in a scene and voiced lines are coming.</td><td><span class="st wip">In progress</span></td></tr>
       <tr><td>HTML overlay apps with a UI kit<span class="from">REDnode</span></td><td>Build in-game windows and HUD widgets with HTML, CSS and JavaScript, styled with a ready-made UI kit. Use any web framework, browser dev tools and npm packages instead of Lua and ImGui.</td><td><span class="st on">Working</span></td></tr>
       <tr><td>Native game UI, inspected and built live<span class="from">REDnode &middot; UI Tools</span></td><td>Read the game&rsquo;s own HUD and menus as a live tree, try changes on them, and write HUD panels the game draws itself in HTML-style markup, run and exported from an editor in the game. Planned: clicks on those panels, and screens of your own.</td><td><span class="st wip">In progress</span></td></tr>
@@ -575,8 +576,38 @@
   </div>
 </section>
 
+<section id="edgemobile">
+  <h2><span class="id">20</span>Carry a phone with EDGEmobile</h2><div class="rule"></div>
+  <div class="kit">
+    <div>
+      <div class="head"><img src="assets/tools/edgemobile.png" alt=""><div><div class="name">EDGE<span>mobile</span></div><div class="role">The phone&rsquo;s OS &middot; with EDGEphone, the phone in the game</div></div></div>
+      <p>A phone operating system for Cyberpunk 2077, made of two REDnode apps. One phone, with Night City&rsquo;s clock, its own home screen and its own apps, shows in two places at once: in the game as EDGEphone, which comes with EDGEmobile, and on your real phone as a web app. Both screens show the same phone, kept on your PC. You need no account anywhere.</p>
+      <ul>
+        <li>Connect your real phone: scan the QR code in the game, check that the six-digit pairing code matches, and press Allow</li>
+        <li>A private web address your phone can reach from anywhere, through a free Cloudflare quick tunnel, with no setting on your router. Only a phone with the QR code&rsquo;s one-time key, that you allowed at the PC, gets in; after that it comes back with a key of its own</li>
+        <li>Add it to your phone&rsquo;s home screen, with Scan the code on its icon for after the game restarts</li>
+        <li>The home screen: Night City&rsquo;s clock and date, the district and the rain, app icons with badges, pages of apps</li>
+        <li>Open and switch apps with the bar at the bottom; up to three stay open as you left them</li>
+        <li>On your real phone, a dock with your phone&rsquo;s own dialer, messages, camera and browser</li>
+        <li>Two themes, Night City and Edgemodders, changed on both screens at once</li>
+        <li>EDGEphone, the phone in the game: a red phone at the side of your screen that you drag by its edges and pin to the HUD, or a phone V takes out and holds, with a key (F6) to take it out and taps on its screen</li>
+        <li>Mobile apps from other modders: small web apps in a walled-off frame, each talking only to its own REDnode package on your PC. EDGEphone&rsquo;s wiki has quickstarts, examples and a tutorial for writing one</li>
+        <li>0.2.2, not released yet: for now you build it from its source. Connecting a phone, the home screen, themes and mobile apps passed in the game (game 2.51) and on an Android phone. The phone in V&rsquo;s hand passed runs in the game, with a woman V; tapping its screen is still being tested. iPhones are not tested. Needs REDnode, and an internet connection to connect a real phone</li>
+      </ul>
+      <div class="links"><a href="wiki/edgemobile/">Wiki</a><a href="wiki/edgephone/">EDGEphone</a><a href="https://edgemodders.github.io/EDGEmobile/">Docs</a><a href="https://github.com/Edgemodders/EDGEmobile">GitHub</a></div>
+    </div>
+    <div class="shots">
+      <div class="shot"><img src="assets/shots/edgephone/index-both-ways.png" alt="Two pictures of the game: on the left, EDGEphone as a red phone at the side of the screen, showing the home screen with the district, the clock, the date and three app icons; on the right, first person, V holding a phone with the same home screen on its display." loading="lazy"></div>
+      <div class="pair">
+        <div class="shot"><img src="assets/shots/edgemobile/mobile-apps-night-city-now.png" alt="The sample app Night City Now open on EDGEphone: the district WATSON in large red letters, the time in yellow, DAY 95 and DRY, and a Home button below." loading="lazy"></div>
+        <div class="shot"><img src="assets/shots/edgemobile/os-themes.png" alt="Settings on EDGEphone: the Theme panel, marked both screens, with Night City selected and Edgemodders below it." loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="edgekit">
-  <h2><span class="id">20</span>Get it all with EDGEkit</h2><div class="rule"></div>
+  <h2><span class="id">21</span>Get it all with EDGEkit</h2><div class="rule"></div>
   <div class="kit">
     <div>
       <div class="head"><img src="assets/tools/edgekit.png" alt=""><div><div class="name">EDGE<span>kit</span></div><div class="role">The editor app</div></div></div>
@@ -601,7 +632,7 @@
 </section>
 
 <section id="join" class="join">
-  <h2><span class="id">21</span>Build it with us</h2><div class="rule"></div>
+  <h2><span class="id">22</span>Build it with us</h2><div class="rule"></div>
   <p class="big">Bring your <span>mod ideas.</span></p>
   <p>Veterans and beginners alike: try the toolkits, tell us what's missing, and help shape EDGE.</p>
   <div class="cta">
