@@ -411,7 +411,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "Make a prop and Add to project: a model becomes a prop in a WolvenKit project (EDGEfactory 0.30.0)",
@@ -553,7 +553,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       {
        "n": "3",
        "do": "**Look:** drag to turn it. Is it the thing from the block, upright, with its colours?",
-       "expect": "Yes or no"
+       "expect": "Yes or no. If it is nearly white, move **Lamp** on the panel in the game well to the left first"
       },
       {
        "n": "4",
