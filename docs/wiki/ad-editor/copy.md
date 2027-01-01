@@ -89,7 +89,8 @@ A message names what is missing, after "Not as in the game:". It can be:
 |---|---|
 | the film | The ad shows a video. Add one of your own with **Video** |
 | a mask that moves over a part: the copy is cut as it is at rest | A moving cut-out. The part is cut as it stands when nothing moves |
-| a second wipe on the same part | A layer has one wipe direction |
+| a second wipe that moves over the same part | A layer can have one wipe that moves. Wipes that stand still are cut into the picture |
+| a wipe over several slanted parts | One moving line that uncovers parts lying at an angle. They show whole in the copy |
 | a light that passes over several parts at once, a glow, a change of colors over a part | Effects the editor has no clip for |
 | the font of a text | The text uses a font the editor does not offer |
 

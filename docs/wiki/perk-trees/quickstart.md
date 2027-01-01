@@ -42,7 +42,7 @@ A line in the panel says that the game's scripts know this perk by name. Level 1
 
 Press **Apply** at the top right.
 
-**You should see** **In the project**. REDcode has written two small files under `source/resources/r6` in your project, one for TweakXL and one for redscript.
+**You should see** **In the project**. REDcode has written one small file for TweakXL under `source/resources/r6` in your project. Some changes, such as taking a perk out, also need a file for redscript, and REDcode then writes that too.
 
 ## 4. Into the game
 
