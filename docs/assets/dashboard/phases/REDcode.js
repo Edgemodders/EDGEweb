@@ -1,16 +1,272 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDcode"] = {
- "checkedBy": "REDcode session, 2026-12-31, from REDcode's docs/testing.md at main",
+ "checkedBy": "REDcode session, 2027-01-01, from REDcode's docs/testing.md at main",
  "phases": {
   "PT": {
-   "summary": "A Perk Tree editor in REDcode. It shows the game's own perk trees as the game draws them and changes them. It also draws new perk screens, circuits included, that a mod opens in the game.",
-   "built": "PT1: Open Perk Trees shows the game's six trees as the game draws them, checked against its own pictures; a click reads a perk. PT0's test mods are written and compile; they have not run in the game. The game's files and scripts are studied: all 178 links in the game's trees have a circuit ready in the screen's file, so the circuits follow when a perk is moved.",
+   "summary": "An editor in REDcode for the game's perk trees. It shows the six trees as the game draws them, changes them, puts new perks into them, and draws whole new perk screens with the game's own circuits that a mod opens in the game.",
+   "built": "All stages, PT0 to PT5, are on REDcode's main (6e90b2d), not released. **Open Perk Trees** shows the game's trees (PT1), changes them in a project (PT2), draws a screen of one's own (PT3), and Apply brings such screens (PT4) and new perks (PT5) into the game. Every test in VS Code passed. PT0's test mods passed in the game on 2026-12-31: a save keeps a new perk by its name, and a save made without the mod loses it for good.",
    "left": [
-    "PT0, three tests in the game with hand-made files.",
-    "PT2 the trees changed, PT3 a new screen drawn, PT4 a new screen in the game, PT5 new perks in the game's own trees if saves survive them."
+    "The game tests of PT2 (PG), PT4 (PO) and PT5 (PR), below.",
+    "The release. PT2 waits on PG-2 to PG-8. **New Screen...** stays hidden in a release until PO-1 to PO-13 pass, and **New Perk** until PR-1 to PR-12 pass."
    ],
    "waitsOn": [
-    "The owner's yes to putting the PT0 tests in the game (RC65)."
+    "The owner's yes to new saves for the game tests, and a deploy of each test mod."
+   ],
+   "refs": [
+    "RC65"
+   ],
+   "notes": "Each test mod goes in alone: the four EDGE Perk Test mods of PT0, EDGE Perk Edit Test, EDGE Perk Screen Test, EDGE Perk Fresh Test and EDGE Perk Fresh Test 2 are never in the game two at a time.",
+   "links": [
+    {
+     "label": "Design: Perk Trees",
+     "url": "https://edgemodders.github.io/REDcode/design/perk-trees.html"
+    },
+    {
+     "label": "The test record",
+     "url": "https://edgemodders.github.io/REDcode/testing.html#changing-the-perk-trees-pt2"
+    }
+   ],
+   "updated": "2027-01-01",
+   "tests": [
+    {
+     "name": "Perk Trees (PT2) PG-1 to PG-9: a changed tree in the game, and a save from before it",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "about 30 minutes, with two starts after the first",
+     "cost": "nothing",
+     "what": "The trees as changed in the editor show and work in the game, and a save from before the mod gets its points back for a perk that was taken out.",
+     "needs": [
+      "The game (2.51) with TweakXL and redscript",
+      "A save that may be lost",
+      "`EDGE Perk Edit Test.zip`"
+     ],
+     "before": "`node tools/probes/perk-trees/build.mjs <new folder>` in REDcode's repo, with `REDCODE_GAME_PATH` and `REDBRIDGE_EXE` set, makes the zip. Use an old save with Body between 4 and 8. None of the other EDGE Perk mods may be on. Never save over a save that matters: every save in the steps is a new one.",
+     "steps": [
+      {
+       "n": "PG-1",
+       "do": "Without the mod: load the save, open the menu, **Character**, **BODY**. Buy **Painkiller** and **Comeback Kid** if they are not bought. Write down the perk points left and V's highest health. Save as a new save, call it save P, and quit",
+       "expect": "Both are gold"
+      },
+      {
+       "n": "PG-2",
+       "do": "In EDGEdeck add and turn on **EDGE Perk Edit Test**, deploy, start the game, load save P and open **BODY**",
+       "expect": "In the bottom row: **Fly Swatter** in a large cell at the left, **Fury Road** in a small cell where **Speed Junkie** was, **Speed Junkie** in the large cell at the right, and **Comeback Kid** gone. **Army of One** has the fist of **Quake** and is called **EDGE Renamed**"
+      },
+      {
+       "n": "PG-3",
+       "do": "Read the perk points left",
+       "expect": "One more than in PG-1: Comeback Kid's came back"
+      },
+      {
+       "n": "PG-4",
+       "do": "Point at **Dorph-head**",
+       "expect": "It looks closed, not ready to buy: it needs EDGE Renamed in full now"
+      },
+      {
+       "n": "PG-5",
+       "do": "Point at **EDGE Renamed** and read its three levels. Buy it three times and write down V's highest health after each",
+       "expect": "The texts: the game's words for more health (+35), **Health +100**, and **The third level, in words of our own. Health +10%.** Highest health goes up by about 35, then 100, then a tenth"
+      },
+      {
+       "n": "PG-6",
+       "do": "Point at **Dorph-head** again, and buy it",
+       "expect": "It is ready now and can be bought"
+      },
+      {
+       "n": "PG-7",
+       "do": "Buy **Fly Swatter**",
+       "expect": "It can be bought at Body 4, and needs nothing before it"
+      },
+      {
+       "n": "PG-8",
+       "do": "Save as a new save, call it save Q, and load it",
+       "expect": "Everything as before the save, points and health too"
+      },
+      {
+       "n": "PG-9",
+       "do": "Quit, turn the mod off, deploy, start and load save Q",
+       "expect": "It loads and nothing breaks. Write down what is bought, the points left and V's highest health"
+      }
+     ],
+     "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
+     "result": "Not run in the game. The mod is written by the editor's own code and compiles with the game's own script compiler.",
+     "source": "REDcode docs/testing.md, \"Changing the perk trees (PT2)\""
+    },
+    {
+     "name": "Perk Trees (PT4) PO-1 to PO-14: a perk screen of one's own, in the game",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "about 30 minutes",
+     "cost": "nothing",
+     "what": "Perk screens drawn in the editor open from the Character screen and from a mod's script, can be bought from, and are kept by a save.",
+     "needs": [
+      "The game (2.51) with TweakXL and redscript",
+      "A save that may be lost",
+      "Codeware",
+      "`EDGE Perk Screen Test.zip`",
+      "REDnode for PO-14 only"
+     ],
+     "before": "`node tools/probes/perk-trees/build.mjs <new folder>` in REDcode's repo, with `REDCODE_GAME_PATH` and `REDBRIDGE_EXE` set, makes the zip. Add it in EDGEdeck and deploy. Use an old save with at least 3 perk points left. Never save over a save that matters.",
+     "steps": [
+      {
+       "n": "PO-1",
+       "do": "Load the save, open the menu and click **Character**",
+       "expect": "Two buttons at the right, above **SKILLS**: **EDGE SCREEN** and **EDGE REFLEXES**. No button for EDGE Hidden"
+      },
+      {
+       "n": "PO-2",
+       "do": "Click **EDGE REFLEXES**, and compare it with the game's own **REFLEXES** screen. **Look:** are the perks and circuits the same but for what is bought?",
+       "expect": "The same perks in the same places with the same circuits, on a plain background. The points at the top right are the game's perk points"
+      },
+      {
+       "n": "PO-3",
+       "do": "Close it with Esc, click **EDGE SCREEN**. **Look:** do all circuits reach their perks, with even lines and sharp plugs and corners, the long one on top and the turned one at the right too?",
+       "expect": "Five perks, a long loose circuit in green on top, a turned one in pale blue at the right, **MADE IN REDCODE**. Steel Skin and its frame look ready, the rest locked"
+      },
+      {
+       "n": "PO-4",
+       "do": "Write down the points at the top right and V's level",
+       "expect": "3 points and one more for each of V's levels after the first"
+      },
+      {
+       "n": "PO-5",
+       "do": "Point at **Steel Skin**, at the left",
+       "expect": "A box beside it with its name, **Level 0/3**, three texts (Health +50, Health +50, and the game's own words for the third) and the cost"
+      },
+      {
+       "n": "PO-6",
+       "do": "Buy Steel Skin three times. Write down V's highest health before, and after each",
+       "expect": "The count under it goes 1/3, 2/3, 3/3. Highest health goes up by 50, 50 and about 35. The points go down by one each time. After the third it is green, and the circuits to **Pay Day** and **Side Step** look ready"
+      },
+      {
+       "n": "PO-7",
+       "do": "Write down V's money, and buy **Pay Day**, the upper small one",
+       "expect": "A line on the screen names it, and V has 100 more"
+      },
+      {
+       "n": "PO-8",
+       "do": "Buy **Side Step**, then **Giant** and **Core**",
+       "expect": "Giant costs 2 and opens only after both small ones, Core only after Giant. Their circuits turn green"
+      },
+      {
+       "n": "PO-9",
+       "do": "Try to give **Giant** back (the key named **Refund** at the bottom), then **Core**, then **Giant**",
+       "expect": "Giant cannot be given back while Core is bought. Then both go, and their points come back"
+      },
+      {
+       "n": "PO-10",
+       "do": "Press Esc until you are playing. Press **F8**, then Esc, then **F7**",
+       "expect": "**EDGE HIDDEN** with one large perk, then **EDGE SCREEN**. The game slows or stops behind them, the mouse pointer shows, and after Esc V can walk and shoot as before"
+      },
+      {
+       "n": "PO-11",
+       "do": "Close it. Press **Ctrl+F7** and open EDGE SCREEN with F7",
+       "expect": "5 points more"
+      },
+      {
+       "n": "PO-12",
+       "do": "Save as a new save, quit to the main menu, load that save, and open EDGE SCREEN",
+       "expect": "The same perks are bought, the points are the same, and V's highest health is what it was"
+      },
+      {
+       "n": "PO-13",
+       "do": "Press **RESET** at the bottom left twice",
+       "expect": "It asks at the first press. Then no perk is bought, all points are back, and V's highest health is what it was before PO-6"
+      },
+      {
+       "n": "PO-14",
+       "do": "With REDnode: call the static function `Open;CName` of the class `EdgePerkScreens.edge_perk_screen_test.Perks` with `edge_screen` (its MCP tool `api_call`), then read the quest fact `edge_perk_screen_test_edge_screen_pay_day`",
+       "expect": "The screen opens; the fact is how often Pay Day is bought"
+      }
+     ],
+     "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
+     "result": "Not run in the game. The mod is written by the editor's own code and compiles with the game's own script compiler.",
+     "source": "REDcode docs/testing.md, \"A perk screen of one's own in the game (PT4)\""
+    },
+    {
+     "name": "Perk Trees (PT5) PR-1 to PR-12: new perks in the game, over saves, a reset, a save made without the mod, and the mod's next version",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "about 45 minutes, with four starts after the first",
+     "cost": "nothing",
+     "what": "New perks in the game's own trees work, and keep what was bought over saves, a reset, a save made without the mod, and the mod's next version.",
+     "needs": [
+      "The game (2.51) with TweakXL and redscript",
+      "A save that may be lost",
+      "Codeware",
+      "`EDGE Perk Fresh Test.zip` and `EDGE Perk Fresh Test 2.zip`, its next version",
+      "REDnode for PR-5 and PR-7"
+     ],
+     "before": "`node tools/probes/perk-trees/build.mjs <new folder>` in REDcode's repo, with `REDCODE_GAME_PATH` and `REDBRIDGE_EXE` set, makes the zip. Use a save with Body and Cool at 4 or more, 6 perk points or more, and 1 Relic point or more if it has Phantom Liberty. **Never both mods in the game at once.** Never save over a save that matters.",
+     "steps": [
+      {
+       "n": "PR-1",
+       "do": "Before the mod is in: load the save. Write down the perk points, the Relic points and V's highest health, and take a picture of the **Body**, **Cool** and **Relic** trees",
+       "expect": "Nothing to compare yet: this is what the later steps are held against"
+      },
+      {
+       "n": "PR-2",
+       "do": "Quit. Put **EDGE Perk Fresh Test** in, start the game and load the save. Open **Body**",
+       "expect": "Three new small perks in the bottom row: **EDGE Code** and **EDGE Second** at the left, with an empty place between them, and **EDGE First** at the right of **Fury Road**, joined to it. Everything V had is as in PR-1, points too. **Look:** do the new ones look like the game's own?"
+      },
+      {
+       "n": "PR-3",
+       "do": "Buy **Fury Road** if V lacks it, then **EDGE First**, **EDGE Second** twice and **EDGE Code**. In **Cool** buy **EDGE Cool**. Write down the highest health after each",
+       "expect": "EDGE Second opens only after EDGE First. Health goes up by 100, 50, 50, 0 and 10. Each costs 1 point a level"
+      },
+      {
+       "n": "PR-4",
+       "do": "In **Relic**, if V has points there: buy **EDGE Relic** (it needs the large one in the middle)",
+       "expect": "One of the game's Relic perks is not there, and its points are back if V had it. Health goes up by 5, for 1 Relic point"
+      },
+      {
+       "n": "PR-5",
+       "do": "With REDnode: read the quest fact `edge_perk_fresh_test_perk_2`, and call the static function `Level;CName` of the class `EdgePerks.edge_perk_fresh_test.TreePerks` with `perk_2` (its MCP tool `api_call`)",
+       "expect": "2, both times"
+      },
+      {
+       "n": "PR-6",
+       "do": "Save as a new save, **save B**. Go to the main menu and load it",
+       "expect": "The same perks are bought, with the same points and the same highest health"
+      },
+      {
+       "n": "PR-7",
+       "do": "Try to give back **EDGE First**, then one level of **EDGE Second**. Read the fact of PR-5 again, and buy the level again",
+       "expect": "EDGE First cannot be given back while EDGE Second needs it. The level's point comes back, and the fact is 1, then 2"
+      },
+      {
+       "n": "PR-8",
+       "do": "Reset all perks (the button at the bottom of the Character screen), do not save, and look at Body and Cool",
+       "expect": "All points are back, those of the new perks too. None of the new perks is bought, and health is down by what they gave"
+      },
+      {
+       "n": "PR-9",
+       "do": "Quit. Take the mod out, start the game and load **save B**. Look at the trees and the points, then save as **save C**",
+       "expect": "The new perks are not there, and the game's own are as they were. Write down anything that is bought and was not, and the points"
+      },
+      {
+       "n": "PR-10",
+       "do": "Quit. Put **EDGE Perk Fresh Test** back in, and load **save C**",
+       "expect": "The new perks are bought again, as often as in PR-6, with the points and the highest health of PR-6. No perk of the game's was lost"
+      },
+      {
+       "n": "PR-11",
+       "do": "Quit. Put **EDGE Perk Fresh Test 2** in its place, and load **save B**",
+       "expect": "**EDGE First** is gone and its point is back. **EDGE Second** has one level, bought, and the other level's point is back: 2 points more than in PR-6, and 150 less health. EDGE Code and EDGE Cool are still bought"
+      },
+      {
+       "n": "PR-12",
+       "do": "With the same mod, load **save C**",
+       "expect": "The same as PR-11"
+      }
+     ],
+     "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
+     "result": "Not run in the game. The mod is written by the editor's own code and compiles with the game's own script compiler.",
+     "source": "REDcode docs/testing.md, \"New perks in the game's trees (PT5)\""
+    }
    ]
   },
   "ST": {
