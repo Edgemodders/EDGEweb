@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEbuilder
 order: 10
 description: "What to do when EDGEbuilder's pills are red, REDbridge is missing, a search or a drop fails, keys do nothing, the camera is stuck, previews are missing, a pick or a removal goes wrong, or a bake doesn't show, isn't solid or pops in."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # Troubleshooting <span class="y">EDGEbuilder</span>
@@ -33,7 +33,7 @@ Find the part where you are stuck, then what you see in the left column. If it i
 |---|---|
 | EDGEbuilder isn't in the launcher | A new package is listed only in the Mod Manager. Press **F10**, open the launcher, switch on **Mod Manager**, click **EDGEbuilder**, and switch it on and **Pin to launcher** on. See [Open it and allow its permissions](install.html#3-open-it-and-allow-its-permissions) |
 | EDGEbuilder isn't in the Mod Manager either | It isn't in the game folder. In EDGEdeck, check that EDGEbuilder is ticked and deployed. See [Install EDGEbuilder](install.html#2-install-edgebuilder) |
-| The Mod Manager says EDGEbuilder needs a newer REDnode | EDGEbuilder 0.14.2 needs REDnode 0.81.0 or later, and 0.97.0 or later on game 2.51. Update REDnode. See [What you need](install.html#what-you-need) |
+| The Mod Manager says EDGEbuilder needs a newer REDnode | EDGEbuilder 0.14.3 needs REDnode 0.81.0 or later, and 0.97.0 or later on game 2.51. Update REDnode. See [What you need](install.html#what-you-need) |
 | First pill: **No game** | REDnode isn't connected to a running game. Searching still works, dropping doesn't. Start the game with REDnode deployed |
 | First pill: **Load a save** | EDGEbuilder works in the world, not in the main menu. Load a save |
 | First pill: **Needs Codeware 1.14+** | Add Codeware to EDGEdeck, deploy, and start the game again. In REDnode's Mod Manager, EDGEbuilder's **Requires** line shows a tick when it's right |

@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEbuilder
 order: 0
 description: "EDGEbuilder, a world builder that runs inside Cyberpunk 2077: place objects and people, arrange them into scenes, and bake scenes into the world. What it does, what it needs, and where to start."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # EDGE<span class="y">builder</span>
@@ -75,7 +75,7 @@ Two words you will meet on every page:
 
 ## Status
 
-**Released, as a public preview.** The latest is EDGEbuilder 0.14.2 (2026-12-31), for game 2.5 and 2.51, on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/36627) and [GitHub](https://github.com/Edgemodders/EDGEbuilder/releases). Everything on these pages passed its test in the game, unless a page says otherwise.
+**Released, as a public preview.** The latest is EDGEbuilder 0.14.3 (2027-01-01), for game 2.5 and 2.51, on [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/36627) and [GitHub](https://github.com/Edgemodders/EDGEbuilder/releases). Everything on these pages passed its test in the game, unless a page says otherwise.
 
 | | |
 |---|---|
