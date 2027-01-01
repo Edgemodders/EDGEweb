@@ -3,7 +3,7 @@ title: Glossary
 section: Start here
 order: 4
 description: "Plain-language definitions of the Cyberpunk 2077 modding terms and EDGE terms this wiki uses, grouped by subject, each with its own link."
-reviewed: 2026-12-22
+reviewed: 2027-01-01
 ---
 
 # <span class="y">Glossary</span>
@@ -17,6 +17,7 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | [Game and modding terms](#game-and-modding-terms) | Archive, framework, record, TweakDB, WolvenKit and the rest |
 | [EDGE terms](#edge-terms) | Words every EDGE tool shares: project, pack, deploy, the Desk, the Library, preview |
 | [In the game: REDnode](#in-the-game-rednode) | Package, overlay, launcher, HUD widget, space, Console |
+| [The phone: EDGEmobile and EDGEphone](#the-phone-edgemobile-and-edgephone) | Pairing, paired phone, the loader, mobile app, the phone in V's hand |
 | [Looks and materials](#looks-and-materials) | Mesh, appearance, layer, surface, setup, mask |
 | [Building in the world](#building-in-the-world) | Scene, bake, sector, gizmo, solid |
 | [Quickhacks](#quickhacks) | Tier, family, RAM, upload, status effect |
@@ -94,6 +95,8 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="edgeanim"></a>EDGEanim | The EDGE platform's animation tools, in three parts. [EDGEanim in VS Code](edgeanim/in-vscode.html) is a small extension that gives animations an icon of their own (Create, Desk, Project, Library, Animations); it needs REDcode. The animation editor it opens is [REDcode's animation view](edgeanim/watching.html), with its timeline and two people in one move. [EDGEanim in the game](edgeanim/game.html) is a REDnode app that makes and plays clips while you play. All three are in [EDGEanim's section](edgeanim/) of this wiki |
 | <a id="edgedirector"></a>EDGEdirector | A [director's tool](edgedirector/): scenes of the game's people on a timeline, made in VS Code. Its app in the game, a REDnode window that REDnode's Mod Manager also lists as EDGEdirector and the wiki calls the game app, plays them on real people and lets you adjust them where you stand. Named EDGEdir until 2026-12-02. Not released yet |
 | <a id="edge-library"></a>EDGE Library | One folder of your own where the EDGE tools keep finished work for good, outside any project: scenes, bakes, quickhacks, sounds and game files you set aside. Optional. See [The EDGE Library](library.html) |
+| <a id="edgemobile"></a>EDGEmobile | A [phone operating system](edgemobile/) for the game, and the server behind it, on your PC: one phone, with Night City's clock, its own home screen and its own apps, shown in the game and on your real phone. In the game it has one window, **EDGEmobile // Connect a phone**, where you connect phones and choose how the phone in the game shows. Not released yet. See [the phone's words](#the-phone-edgemobile-and-edgephone) |
+| <a id="edgephone"></a>EDGEphone | The [phone in the game](edgephone/): a red phone on your screen, or the phone in V's hand, running EDGEmobile's OS. It comes with EDGEmobile and is a second app in REDnode's Mod Manager. Its wiki section also teaches building mobile apps. Not released yet |
 | <a id="hardlink"></a>Hardlink | One file that appears in two folders at once. A deployed mod shows up in the game folder without taking extra space, because it is the very file in your library. It only works within one drive |
 | <a id="kind"></a>Kind | What is inside a mod, shown by EDGEdeck as small labels on each mod, such as framework or REDmod |
 | <a id="library-edgedeck"></a>Library (EDGEdeck's mod library) | The folder where EDGEdeck keeps your mods, outside the game folder. Not the EDGE Library |
@@ -139,6 +142,24 @@ The words this wiki uses, in plain language. Every term has its own address, so 
 | <a id="tier-code"></a>Tier 1 and Tier 2 code | REDnode's two kinds of mod code. Tier 2 runs outside the game (every mod today). Tier 1 would run inside it, for rare cases; it is planned. Not the tiers of a quickhack |
 | <a id="ui-workbench"></a>UI Workbench | The app in REDnode's optional UI Tools pack: inspect the game's own UI, try changes live, and write and export HUD panels. See [UI Tools](rednode/ui-tools.html) |
 | <a id="widget"></a>Widget | One piece of the game's own UI: a panel, a text, an image |
+
+## The phone: EDGEmobile and EDGEphone
+
+[EDGEmobile](edgemobile/) and [EDGEphone](edgephone/) are not released yet. These are the words their pages use.
+
+| Term | Meaning |
+|---|---|
+| <a id="dock"></a>Dock | The four buttons at the bottom of EDGEmobile's home screen on your real phone: your phone's own dialer, messages, camera and browser. The phone in the game has none. See [The OS](edgemobile/os.html#the-dock) |
+| <a id="home-bar"></a>Home bar | The thin bar at the bottom of an open app on EDGEmobile's phone: tap it or swipe up for home, swipe along it for the next app. See [The OS](edgemobile/os.html#opening-and-switching-apps) |
+| <a id="loader"></a>Loader | A small, fixed web page at `https://mobile.edgemodders.ai/` that your phone opens from EDGEmobile's QR code. It keeps your phone's key and shows your PC's phone page full screen. It is what you add to your phone's home screen, and its address never changes. See [How it works](edgemobile/how-it-works.html#the-loader) |
+| <a id="mobile-app"></a>Mobile app | An app for EDGEmobile's phone, made by a modder: a folder of web files, with a REDnode package beside it when it needs the game. It shows as an icon on the home screen of both screens, runs in a walled-off frame, and talks only to its own package on your PC. See [Mobile apps](edgemobile/mobile-apps.html), and [EDGEphone](edgephone/#for-modders-building-mobile-apps) to build one |
+| <a id="mobile-js"></a>`/mobile.js` | The one library every mobile app loads, for everything it asks of the phone: which screen it's on, the theme, its package on the PC, badges, sharing. See [EDGEphone's Reference](edgephone/reference.html#the-library) |
+| <a id="one-time-key"></a>One-time key | The key in the link of EDGEmobile's QR code: 128 random bits that work once, for about a minute. A new phone needs it and your **Allow** at the PC to get in. See [Pairing](#pairing) |
+| <a id="paired-phone"></a>Paired phone | A phone you allowed once. It comes back by signing a fresh challenge from your PC with a key of its own, with no new QR code key and no new Allow. **Disconnect** in EDGEmobile's window drops it. See [Connecting your phone](edgemobile/connecting.html#paired-phones-and-disconnect) |
+| <a id="pairing"></a><a id="pairing-code"></a>Pairing, pairing code | Introducing a new phone to your game: it scans the QR code, shows a six-digit pairing code, and you press **Allow** in the game after checking the code matches, or **Deny** if it doesn't. See [Connecting your phone](edgemobile/connecting.html#the-first-time) |
+| <a id="phone-in-vs-hand"></a>The phone in V's hand | EDGEphone's second way to show: V takes out a phone and holds it, in first person, with EDGEphone's screen drawn on its display. A key (**F6** unless you change it) or EDGEmobile's window takes it out and puts it away. V's animations are for a woman V so far. See [The phone in V's hand](edgephone/in-vs-hand.html) |
+| <a id="shell"></a>Shell | The phone's software itself: the home screen, Settings, and the frame apps open in. EDGEmobile serves it from your PC, and the same shell runs on both screens |
+| <a id="tunnel"></a><a id="private-web-address"></a>Tunnel, private web address | A free Cloudflare quick tunnel that gives your PC a private web address your phone can reach from anywhere, with no setting on your router. Only a phone with the QR code's one-time key, that you allowed at the PC, gets in. It gets a new address each time it starts, and stops when the game does. See [How it works](edgemobile/how-it-works.html#reaching-your-pc-from-your-phone) |
 
 ## Looks and materials
 
