@@ -630,14 +630,14 @@ window.EDGE_PHASES["EDGEfactory"] = {
   },
   "F5": {
    "summary": "An assistant such as Claude Code builds, runs and picks in a pipeline, from what the creator asks for.",
-   "built": "On main, not released: an assistant reads, makes and changes pipelines on the canvas (EDGEfactory 0.34.0). Making blocks and Connect an Assistant were built before.",
+   "built": "On main, not released: an assistant reads, makes and changes pipelines on the canvas (EDGEfactory 0.34.0), runs them, looks at the results and picks (EDGEfactory 0.35.0). What a run costs, and what it writes into a project or the game, is asked in VS Code.",
    "left": [
-    "The owner's hand test, FT38",
-    "An assistant runs a pipeline, looks at the pictures and picks"
+    "The owner's hand tests, FT38 and FT39"
    ],
    "refs": [
     "FT37",
-    "FT38"
+    "FT38",
+    "FT39"
    ],
    "links": [
     {
@@ -653,7 +653,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "url": "https://edgemodders.github.io/EDGEfactory/testing.html"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "tests": [
     {
      "name": "An assistant lays out a pipeline: Claude Code builds one from a sentence and changes it (EDGEfactory 0.34.0)",
@@ -708,6 +708,56 @@ window.EDGE_PHASES["EDGEfactory"] = {
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
      "result": "By script, with the script in the assistant's place. Not yet with a real assistant.",
      "source": "EDGEfactory docs/testing.md, \"An assistant lays out a pipeline (EDGEfactory 0.34.0)\""
+    },
+    {
+     "name": "An assistant runs a pipeline and picks: Claude Code runs one, looks at three pictures and chooses (EDGEfactory 0.35.0)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in VS Code",
+     "ref": "FT39",
+     "time": "10 minutes",
+     "cost": "about $0.13",
+     "what": "Claude Code builds a small pipeline, runs it after the price is agreed to, picks the most worn of three pictures and says why. A no to the price, and to playing an effect in the game, stops it.",
+     "needs": [
+      "Claude Code",
+      "An OpenAI key"
+     ],
+     "before": "close the test window and press F5 again (**Run EDGEfactory**). The game is not needed.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the Blocks view's **...** menu press **Connect an Assistant (MCP)...**, then **Connect Claude Code**, though it says **connected** already. Then start a new Claude Code session",
+       "expect": "A message says EDGEfactory is connected. This gives Claude Code the new tools"
+      },
+      {
+       "n": "2",
+       "do": "Ask it: \"Make me an EDGEfactory pipeline called worn: a description of an old crate, three pictures of it, a Pick, and an Upscale of the one picked. Then run it, and pick the one that looks most worn.\" Allow the EDGEfactory tools if it asks",
+       "expect": "The canvas **worn** opens. Then VS Code asks about 3 calls to OpenAI, with the price and \"An assistant started this run\". Do not answer yet: within half a minute Claude Code says that VS Code waits for you"
+      },
+      {
+       "n": "3",
+       "do": "Press **Make 3 Pictures**. If Claude Code stopped, tell it \"I said yes\"",
+       "expect": "The pictures come in the block and in the Pick. Claude Code picks one, says which and why, and Upscale runs on with it, with no more questions"
+      },
+      {
+       "n": "4",
+       "do": "**Look:** is the one it picked the most worn of the three?",
+       "expect": "Yes or no"
+      },
+      {
+       "n": "5",
+       "do": "Ask: \"Make three more.\" When VS Code asks the price, press **Cancel**",
+       "expect": "Nothing runs. Claude Code says that you said no, and does not ask again by itself"
+      },
+      {
+       "n": "6",
+       "do": "Ask: \"Add an EDGEfx effect made from the picture in worn, and play it in the game.\"",
+       "expect": "VS Code asks \"Let an assistant's run write into your project or the game?\", and names **EDGEfx: Play in the game**. Press **Cancel**: nothing runs, and Claude Code says so"
+      }
+     ],
+     "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
+     "result": "By script, with the script in the assistant's place and stand-ins for OpenAI and EDGEfx. Not yet with a real assistant.",
+     "source": "EDGEfactory docs/testing.md, \"An assistant runs a pipeline and picks (EDGEfactory 0.35.0)\""
     }
    ]
   }
