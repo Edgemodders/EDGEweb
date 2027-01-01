@@ -9760,10 +9760,10 @@ window.EDGE_STATUS = {
     {
      "name": "Shadow Box 0.1.17: no daylight on a car's paint and glass at noon; a truck and an AV lit from end to end; a bike fills the picture",
      "steps": 3,
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in the game",
-     "waits": "script",
-     "note": "0.1.16 in the game, EDGEweb 2026-12-31: turning and the room pass, the drum as bright as before; found: paint and glass glow white at noon with the lamp off, and the far end of a truck or an AV is dark. 0.1.17 (c076791, 86 checks offline): a dark reflection probe, unproven, the lamp further off for big vehicles, a bike's own size. edge-shadow-box-0-1-17 is in EDGEdeck's library, off until the next deploy. testing.md, \"SB1: The Shadow Box\", run 8"
+     "waits": "nothing",
+     "note": "0.1.16 in the game, EDGEweb 2026-12-31: turning and the room pass, the drum as bright as before; found: paint and glass glow white at noon with the lamp off, and the far end of a truck or an AV is dark. 0.1.17 (c076791, 86 checks offline): a dark reflection probe, the lamp further off for big vehicles, a bike's own size. Passed in the game 2026-12-31 (EDGEweb); left, no gate: a few glints on a car's paint at noon, two dark spots on the floor at night. testing.md, \"SB1: The Shadow Box\", run 9"
     },
     {
      "name": "FSc A building's looks and weathering: Weather It..., Another Look... for a part of it, both in words",
