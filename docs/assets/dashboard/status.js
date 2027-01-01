@@ -1397,7 +1397,7 @@ window.EDGE_STATUS = {
     "version": "0.107.4",
     "state": "gated",
     "needs": [
-     "Gathered on main: test_call runs mods' tools under the box \"Tools and assistants call mods\", window_input into iframes (MB9 passed with it), the TEST line, pkg.appsFolders (REDagent 0.4.9 puts new mods in the game's folder), world.bones' memory checks kept a second, game_input's point step for the menu cursor (mended in 0.107.1), pins hidden on loading screens (0.107.1); UI Workbench 0.4.2's To source with fit (EDGEweb's quest tracker run, 2026-12-30); a swap respawn no longer doubling a package spawn (Shadow Box); markup hAlign and vAlign with panel children starting at the start, childOrder in reads, pins hidden until the loading screen goes (0.107.2); test sessions surviving a renewed sign-in (0.107.2); the press log on a face and world.surface's lead (0.107.3); immersive mode (0.107.4); ui.toggleView (0.107.4); #83's editor read of where V stands (main, next build)",
+     "Gathered on main: test_call runs mods' tools under the box \"Tools and assistants call mods\", window_input into iframes (MB9 passed with it), the TEST line, pkg.appsFolders (REDagent 0.4.9 puts new mods in the game's folder), world.bones' memory checks kept a second, game_input's point step for the menu cursor (mended in 0.107.1), pins hidden on loading screens (0.107.1); UI Workbench 0.4.2's To source with fit (EDGEweb's quest tracker run, 2026-12-30); a swap respawn no longer doubling a package spawn (Shadow Box); markup hAlign and vAlign with panel children starting at the start, childOrder in reads, pins hidden until the loading screen goes (0.107.2); test sessions surviving a renewed sign-in (0.107.2); the press log on a face and world.surface's lead (0.107.3); immersive mode (0.107.4); ui.toggleView (0.107.4); #83's editor read of where V stands (main, next build); a swap refreshing only the worn items that use its files (main, next build)",
      "Every test of 0.107.0 to 0.107.2 has passed; one script check is still open, not a gate: a test session surviving a renewed sign-in (seen only when a session outlives a renewal). The release waits for the owner's go (with UI Tools 0.1.1 for UI Workbench 0.4.3, and REDagent 0.4.9)"
     ],
     "gates": [
@@ -2247,6 +2247,13 @@ window.EDGE_STATUS = {
      "status": "not run",
      "waits": "other",
      "note": "Built 2027-01-01 on main (917c28b), for the next build (0.107.5), not staged: EDGEweb's deploy round is closed. Waits on the next deploy; then EDGEfab's button, or a POST by script, reads V's place and the ground under the crosshair. Checks: scratchpad t107/run2.sh (the editor read). docs/overlay-apps.md"
+    },
+    {
+     "name": "An archive swap leaves alone what V wears that uses none of its files (EDGEweb: EDGEfab's items vanished after a workspot swap)",
+     "steps": 1,
+     "status": "not run",
+     "waits": "other",
+     "note": "Found 2027-01-01 by EDGEweb on 0.107.4; mended on main (6da77d0) for the next build, not staged (EDGEweb's deploy round is closed). Then EDGEweb repeats the workspot swap with EDGEfab's watch, ring and pouch on: they should stay, the log saying they were left alone. docs/world.md, 'A swap reset what V wears'"
     }
    ],
    "ownerSpotTests": [],
