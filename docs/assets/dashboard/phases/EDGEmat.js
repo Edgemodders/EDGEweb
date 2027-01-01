@@ -6,8 +6,8 @@ window.EDGE_PHASES["EDGEmat"] = {
    "summary": "Make materials for new meshes, such as a model made in EDGEfab: generate one from words or a photo, take them from the model's own textures, use the game's materials, or match a picture.",
    "built": "Released by 0.5.0: materials from a model's textures, game materials on a prop's parts, layers on a part, decals, Compose a Material. On main for 0.6.0: the Looks editor, Match a Picture (find the closest surface, or build a layered material from a picture, thin lettering included), View in Shadow Box, and part actions in REDcode's 3D view. New Material also works on a prop's part whose bumps are in the project (#37). Every test has passed.",
    "left": [
-    "A new surface when no game surface fits (step T3): its core and a check project are built. Its check in the game waits on the owner (EM23), then the UI and the MCP tool",
-    "Match a Picture as a REDnode service for other apps (step T4): built, and passed outside the game. Its run in the game waits on the owner, in the same sitting (EM23)",
+    "A new surface when no game surface fits (step T3): the game draws one (2027-01-01). Its buttons and its MCP tool are being built",
+    "Match a Picture as a REDnode service for other apps (step T4): built, and passed outside the game. Its run in the game waits on the owner (EM23)",
     "The phase's own test: a Blender model with a generated and a game material, in two looks, in the game, once in the UI and once by asking Claude"
    ],
    "waitsOn": [
@@ -99,12 +99,12 @@ window.EDGE_PHASES["EDGEmat"] = {
      "ranBy": "owner",
      "where": "in the game",
      "ref": "EM23",
-     "time": "about 10 minutes",
+     "time": "about 5 minutes",
      "cost": "nothing",
-     "what": "Does the game draw a surface made from a picture (T3), and does Match a Picture run as a REDnode service (T4)? A script runs steps 4 to 6.",
+     "what": "Does Match a Picture run as a REDnode service (T4)? A script runs step 4. The other half, a surface made from a picture (T3), passed in the game on 2027-01-01 (steps 5 and 6).",
      "needs": [
-      "The Shadow Box puts `EDGEmat_SurfaceCheck.archive` into the running game, and REDnode gets one development folder (the owner's yes, 2026-12-31); both come out afterwards",
-      "REDnode with its Shadow Box",
+      "REDnode gets one development folder (the owner's yes, 2026-12-31), which comes out afterwards",
+      "REDnode",
       "A test session for the script"
      ],
      "before": "The game running with REDnode and a save loaded. Nothing goes through EDGEdeck and nothing is deployed.",
@@ -122,7 +122,7 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "3",
        "do": "Owner: Tell EDGEweb you are ready. When the test session window opens, tick only **Tools and assistants call mods**, then press **Allow**",
-       "expect": "The launcher's **TEST** line shows the minutes left. Then the script works for a few minutes: three floor panels show in the Shadow Box and go away again"
+       "expect": "The launcher's **TEST** line shows the minutes left. Then the script works for a minute; nothing shows in the game"
       },
       {
        "n": "4",
@@ -132,12 +132,14 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "5",
        "do": "Script: Shadow Box `show` with the three panels, A at x −1.05, B at 0, C at +1.05, the archive in `files`, one lamp straight overhead; then pictures",
-       "expect": "B like A: the same browns, the L the same way round, the same number of boards. C red with a sharper highlight. No panel white or black"
+       "expect": "B like A: the same browns, the L the same way round, the same number of boards. C red with a sharper highlight. No panel white or black",
+       "done": true
       },
       {
        "n": "6",
        "do": "Script: Close the Shadow Box and end the test session",
-       "expect": "The game is back as it was"
+       "expect": "The game is back as it was",
+       "done": true
       },
       {
        "n": "7",
@@ -146,12 +148,12 @@ window.EDGE_PHASES["EDGEmat"] = {
       },
       {
        "n": "8",
-       "do": "Owner: Close the game and say so in chat",
-       "expect": "Claude deletes that one archive from the game's `archive\\pc\\mod` and says it is gone"
+       "do": "Script: When the game is next closed, delete `EDGEmat_SurfaceCheck.archive`, and only it, from the game's `archive\\pc\\mod`",
+       "expect": "It is gone; the game's other archives are as they were"
       }
      ],
-     "report": "That steps 1 to 3 are done, then that the game is closed.",
-     "result": "Both passed outside the game, 2026-12-30 and 2026-12-31. Neither holds 0.6.0.",
+     "report": "That steps 1 to 3 are done, then that the folder is removed.",
+     "result": "Steps 5 and 6 passed by EDGEweb's run, 2027-01-01. The service passed outside the game, 2026-12-31. It does not hold 0.6.0.",
      "source": "EDGEmat docs/testing.md, \"A new surface and the Match service, one sitting\""
     }
    ]
