@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDbridge"] = {
- "checkedBy": "REDbridge session (GPL borders), 2026-12-31",
+ "checkedBy": "REDbridge session (GPL borders), 2027-01-01",
  "phases": {
   "K4a": {
    "summary": "The shared key store in REDbridge. The calls keys.get, set, delete, info and list read and write the AI service keys in `%APPDATA%\\Edgemodders\\keys` with Windows' own encryption, done in .NET, so no VS Code package carries decryption code. It is off unless REDbridge is started with `--keys`. REDcode's Keys view is what uses it.",
@@ -667,18 +667,12 @@ window.EDGE_PHASES["REDbridge"] = {
   },
   "WB": {
    "summary": "Reading the game's Wwise sound banks for EDGEwave: which sounds each event plays, through which containers, and which switch, state or game parameter picks among them.",
-   "built": "On main (7c73bc2), not released.",
+   "built": "Released in 0.26.0 on 2026-12-31 (7c73bc2). EDGEwave's A4 step 3 passed in the game on 2026-12-30; #33 closed.",
    "requests": [
     33
    ],
-   "left": [
-    "A release (gated on RB5's second run and the owner's go)",
-    "EDGEwave's use in its A4 step 3; #33 closes then"
-   ],
-   "waitsOn": [
-    "The next REDbridge release",
-    "EDGEwave"
-   ],
+   "left": [],
+   "waitsOn": [],
    "notes": "Needs no game: a script covers it. For 17,625 events the sounds reached are exactly those the game's own sfx_container.opusinfo groups under them.",
    "tests": [
     {
@@ -702,7 +696,7 @@ window.EDGE_PHASES["REDbridge"] = {
      ]
     }
    ],
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   "RC": {
    "summary": "sector.build lays roads and cables: one of the game's bendable road pieces or cable tubes along a curve of world points, bent as the game bends its own, a road with collision boxes along it.",
@@ -892,6 +886,38 @@ window.EDGE_PHASES["REDbridge"] = {
    ],
    "updated": "2026-12-30",
    "waitsOn": []
+  },
+  "#38": {
+   "summary": "A copy of a game entity keeps the part numbers of its instance data, so what the sector says of its parts (a light's strength, a mesh's look, the ad on a screen) still applies in the game.",
+   "built": "On main (3b03ffa), not released.",
+   "requests": [
+    38
+   ],
+   "left": [
+    "REDcode's in-game check: its street stand with an ad, built without putting the numbers back by hand"
+   ],
+   "notes": "Cause: WolvenKit's copy of the instance data makes new chunks but not the table that gives each its number, so the writer drew new random ones. Scratchpad cruid-check.py fails without the fix and passes with it; the probe compares a copied entity's CruidDict with the game's.",
+   "updated": "2027-01-01",
+   "waitsOn": [
+    "REDcode"
+   ]
+  },
+  "#37": {
+   "summary": "The docked game window: brought in front of VS Code when docked (without taking the focus), and put back where it was, at its size, when let go.",
+   "built": "Not started.",
+   "requests": [
+    37
+   ],
+   "left": [
+    "window.dock in front",
+    "window.undock back to its place and size",
+    "an optional place carried over when REDbridge restarts while docked"
+   ],
+   "notes": "REDcode does both itself today with two PowerShell calls, and worked round Size leaving 1894x1009 while docked in its 2b87bbd.",
+   "updated": "2027-01-01",
+   "waitsOn": [
+    "the owner's order of REDbridge's queue"
+   ]
   }
  }
 };

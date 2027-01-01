@@ -4874,8 +4874,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "WB",
-      "title": "Wwise sound banks for EDGEwave's A4 (REDbridge #33): sound.banks, sound.graph (events resolved across banks down to their sounds' media, with the switch or state group a switch container follows and the children per value, and a blend container's game parameter and curves) and sound.bankObjects. REDbridge's own reader, written from the game's banks. Built on main 2026-12-22 (7c73bc2), checked by the probe and against the game's own sfx_container.opusinfo (17,625 events reach exactly its sounds); not released. Not read yet: a music switch's decision tree",
-      "status": "built, tests pending"
+      "title": "Wwise sound banks for EDGEwave's A4 (REDbridge #33): sound.banks, sound.graph and sound.bankObjects. EDGEwave's A4 step 3 passed in the game on 2026-12-30; released in 0.26.0; #33 closed",
+      "status": "done"
      },
      {
       "id": "RC",
@@ -4911,6 +4911,16 @@ window.EDGE_STATUS = {
       "id": "#36",
       "status": "done",
       "title": "project.import with layout \"template\" (the template's whole vertex layout) and a warning for a submesh with no vertex colour, for EDGEfx's 3D effects. On main (719e366, 9339633). In the game (2026-12-30) the real cause of invisible pieces was GLBs with no COLOR_0; a 20-emitter effect with 20 different imported meshes crashed with or without the layout, cause not known yet (emitters or meshes). Closed 2026-12-31 at EDGEfx's word. Ships in 0.26.0"
+     },
+     {
+      "id": "#38",
+      "status": "built, tests pending",
+      "title": "sector.build: a copied entity keeps its instance data's part numbers (CruidDict), which the game matches to the template's components, for REDcode's Ad Editor. Fixed on main on 2027-01-01 (3b03ffa), checked by the probe; REDcode's street stand with its ad is the in-game check"
+     },
+     {
+      "id": "#37",
+      "status": "planned",
+      "title": "window.dock puts the docked game window in front without the focus, window.undock puts back its place and size (REDcode saw Size leave 1894x1009), for REDcode's Game view. Accepted, not started; its order is the owner's"
      }
     ]
    },
@@ -5281,7 +5291,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2026-12-31 (0.26.0 released, run 53054217207; wiki brought to 0.26.0)",
+   "checkedBy": "REDbridge session (GPL borders), 2027-01-01 (#38 fixed on main; WB done)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
