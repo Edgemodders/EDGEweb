@@ -2138,7 +2138,7 @@ window.EDGE_STATUS = {
      "status": "not run",
      "waits": "script",
      "ref": "RN62",
-     "note": "Not seen yet: EDGEweb's 13:55 session ran 25 minutes with 95 calls and no renewal (2026-12-31). Built in REDnode 0.107.2 (7df0b75): a session moves to the renewed token when its own no longer works, and a refresh ends the access token issued with it. Waits on nothing from the owner beyond RN62's deploy: EDGEweb sees it when its next long session outlives a token renewal (the log says 'carried over to its renewed sign-in'). Checks: scratchpad t107/oauth-check.cjs (6). docs/game-tests.md, 'A test session lost at a renewed sign-in'"
+     "note": "Not seen yet: EDGEweb's sessions of 2026-12-31 ran 81 and 78 minutes with no refusal, but a renewal comes only when the access token lapses, 24 h after sign-in, so none ran in them. The sign: 'carried over to its renewed sign-in' in red4ext\\logs\\rednode-overlay.log, or a session running across the time of day its sign-in was made. Built in REDnode 0.107.2 (7df0b75): a session moves to the renewed token when its own no longer works, and a refresh ends the access token issued with it. Waits on nothing from the owner beyond RN62's deploy: EDGEweb sees it when its next long session outlives a token renewal (the log says 'carried over to its renewed sign-in'). Checks: scratchpad t107/oauth-check.cjs (6). docs/game-tests.md, 'A test session lost at a renewed sign-in'"
     },
     {
      "name": "Immersive mode: only the app's window, a click outside changes nothing, F10 or Esc end it, question windows and the TEST mark stay",
