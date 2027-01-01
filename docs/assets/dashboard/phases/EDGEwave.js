@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEwave"] = {
- "checkedBy": "EDGEwave session, 2026-12-30 (A4 written, done; from EDGEwave's docs/testing.md at main). Earlier: EDGEwave session, 2026-12-28 (#17 and #18 written, from EDGEwave's docs/testing.md at main 452260c)",
+ "checkedBy": "EDGEwave session, 2027-01-01 (A5 and A6 written; A4 released). Earlier: EDGEwave session, 2026-12-30 (A4 written, done; from EDGEwave's docs/testing.md at main)",
  "phases": {
   "#13": {
    "summary": "Other tools (REDcode's Lip Sync tab, an assistant) ask EDGEwave to speak one line for a character with ElevenLabs, and get the WAV back with the time of every letter, so a face can move its mouth to it. EDGEwave keeps one list of character voices and asks once per tool before it spends your credits.",
@@ -285,10 +285,10 @@ window.EDGE_PHASES["EDGEwave"] = {
   },
   "A4": {
    "summary": "Search all of the game's audio from the editor: voice lines by what they say, sound events by name and tags, and which recordings each event plays, built from the player's own game (nothing from SoundDB).",
-   "built": "On main, not released (0.6.0). Step 1 (2026-12-22): voice lines with their subtitles in Game Assets' Search. Step 2 (2026-12-24): the Sound Search tab and MCP sound_search. Step 3 (2026-12-30): the game's sound banks through REDbridge's sound.graph: an event's sounds and how it chooses, a music cue's tracks played in the editor, sound:<id>, Game Assets' Music rows named.",
+   "built": "Released in 0.6.0 (2026-12-31). Step 1 (2026-12-22): voice lines with their subtitles in Game Assets' Search. Step 2 (2026-12-24): the Sound Search tab and MCP sound_search. Step 3 (2026-12-30): the game's sound banks through REDbridge's sound.graph: an event's sounds and how it chooses, a music cue's tracks played in the editor, sound:<id>, Game Assets' Music rows named.",
    "left": [],
    "waitsOn": [
-    "For modders to get step 3: a REDbridge release with #33, bundled by REDcode. Until then the bank index is off and says so once; EDGEwave's release does not wait on it."
+    "For modders to get step 3: REDcode bundling a REDbridge with #33. REDbridge 0.26.0 has it (2026-12-31); REDcode 0.10.20 bundles 0.25.0. Until then the bank index is off and says so once."
    ],
    "links": [
     {
@@ -374,6 +374,44 @@ window.EDGE_PHASES["EDGEwave"] = {
      ]
     }
    ]
+  },
+  "A5": {
+   "summary": "Find the sounds of the game's things: which sounds a weapon, vehicle or door plays, and each radio station's tracks, read from the player's own game.",
+   "built": "Not built yet. Plan agreed with the owner 2026-12-31; the spike the same day: the game's audio metadata (base and ep1 cooked_metadata.audio_metadata) reads whole through REDcode, with an item's events per action (the katana's equip, block and hits) and 18 radio stations with their DJ and track events. Subtitles, scenes and V's gender, A5's first items, came with A4 (0.6.0).",
+   "left": [
+    "Step 1: Objects in Sound Search, an item by name with its events, and an event's objects",
+    "Step 2: Radios, each station with its tracks, a track played in the Hear tab",
+    "A hand test for each step"
+   ],
+   "waitsOn": [],
+   "notes": "Not checked yet: how TweakDB's 16 stations map to the metadata's names (by name, not index; HKGN has no obvious match), and which radio track events have recordings EDGEwave can play.",
+   "links": [
+    {
+     "label": "Design: A5 plan",
+     "url": "https://edgemodders.github.io/EDGEwave/design.html"
+    }
+   ],
+   "updated": "2027-01-01",
+   "tests": []
+  },
+  "A6": {
+   "summary": "EDGEwave inside the rest of the EDGE platform: assistants (MCP), playing events in the running game through REDnode, and sounds in REDnode packages.",
+   "built": "Released in parts: the MCP server and its tools (0.2.0 on), Play in the Game through REDnode's editor channel (0.2.0), Add to Project's REDnode package route (0.2.0), Connect an Assistant for seven apps (0.6.0).",
+   "left": [
+    "Effects that change in the running game (REDnode's Sound API S3)",
+    "Playing an edited sound in the game without packing (REDnode S2 to S4)"
+   ],
+   "waitsOn": [
+    "REDnode's Sound API S2 to S4 (REDnode docs/sound.md); not started there"
+   ],
+   "links": [
+    {
+     "label": "Design: phases",
+     "url": "https://edgemodders.github.io/EDGEwave/design.html#phases"
+    }
+   ],
+   "updated": "2027-01-01",
+   "tests": []
   }
  }
 };
