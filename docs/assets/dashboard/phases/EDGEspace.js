@@ -266,7 +266,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     },
     {
      "name": "E6: the view goes to a model too small to see (0.1.0)",
-     "status": "not run",
+     "status": "passed",
      "ref": "ES23",
      "time": "about 3 minutes",
      "what": "Whether a model added to a large level can be seen at once.",
@@ -297,7 +297,8 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Click **Frame all** again and press Ctrl+Z twice.",
        "expect": "Both boxes go, and the view stays on the whole ground."
       }
-     ]
+     ],
+     "result": "Run by EDGEweb on 2026-12-31 by script, all 4 steps as expected."
     }
    ]
   },
@@ -1077,7 +1078,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "what": "Whether the wall of points shows from 400 m now and which look is best, whether it stops V on every side, and whether the game makes no save of any kind while V is in a level and saves again afterwards.",
      "needs": [
       "REDnode",
-      "EDGEspace for REDnode 0.1.1 and the third build of the level Blackwall, put in through EDGEdeck before the game starts (they wait for the owner's yes)",
+      "EDGEspace for REDnode 0.1.1 and the third build of the level Blackwall (both in the dev PC's game since 2026-12-31)",
       "Autosaves on in the game's settings"
      ],
      "before": "Load a save, stand V on a street in Night City, out of any vehicle and out of combat, and make a new save there. Note the time. If anything goes wrong, load that save.",
@@ -1157,7 +1158,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     }
    ],
    "waitsOn": [
-    "A yes from the owner to put the app pack 0.1.1 and the solid Blackwall in the game"
+    "The owner's pick of the Blackwall's look, and a yes to quick saves in the owner's game for the rest of B6"
    ]
   }
  }

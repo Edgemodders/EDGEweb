@@ -12790,6 +12790,7 @@ window.EDGE_STATUS = {
      "E1 to E3: the editor, the Desk, Project view and Library, and Bake Level, passed by EDGEweb's runs on 2026-12-28",
      "E4: Show What to Know, and models side by side, passed by EDGEweb's run on 2026-12-30",
      "E5: the opening view, and light and points on a solid, passed by EDGEweb's run on 2026-12-31",
+     "E6: the view goes to an added model too small to see, passed by EDGEweb's run on 2026-12-31",
      "B1: the first visit to a level, passed by EDGEweb's runs on 2026-12-29",
      "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30",
      "B3: solid objects, passed by EDGEweb's runs on 2026-12-31",
@@ -12888,10 +12889,10 @@ window.EDGE_STATUS = {
     {
      "name": "E6: the view goes to a model too small to see (0.1.0)",
      "steps": 4,
-     "status": "not run",
-     "note": "EDGEspace docs/testing.md. No game needed. A model added out of view, or too small to make out, is looked at; one that can be seen leaves the view alone. Checked by script in the page on 2026-12-31",
-     "waits": "script",
-     "ref": "ES23"
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. All 4 steps as expected (0.1.0, 300e9ef). A model added out of view, or too small to make out, is looked at; one that can be seen leaves the view alone. Its one finding, the next model half hidden behind the last, is mended",
+     "ref": "ES23",
+     "ranBy": "EDGEweb's run by script, 2026-12-31"
     },
     {
      "name": "E5: the opening view, and light and points on a solid (0.1.0)",
@@ -12920,7 +12921,7 @@ window.EDGE_STATUS = {
      "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's third build)",
      "steps": 14,
      "status": "partly run",
-     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level, which need the app 0.1.1 in the game. Left for the owner: the yes to that, and the pick of the look",
+     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level; the app 0.1.1 is in the game for them. Left for the owner: the yes to quick saves in the owner's game, and the pick of the look",
      "waits": "owner",
      "ref": "ES22"
     },
@@ -12967,7 +12968,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The owner's pick of the Blackwall's look, and the yes to put the app pack 0.1.1 in the game (ES22)"
+    "The owner's pick of the Blackwall's look, and the yes to quick saves in the owner's game for the rest of B6 (ES22)"
    ],
    "ownerActions": [
     {
@@ -13096,13 +13097,14 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES22",
-     "what": "Two things. Pick the Blackwall's look from EDGEweb's pictures of 2026-12-31 (four sides, each with another). And say yes to putting EDGEspace for REDnode 0.1.1 (no saves while V is in a level) and the level Blackwall, third build, in the game through EDGEdeck with the game closed, and to EDGEweb making quick saves in your game for the six steps that are left",
+     "what": "Two things. Pick the Blackwall's look from EDGEweb's pictures of 2026-12-31 (four sides, each with another). And say yes to EDGEweb making quick saves in your game, for the six steps left of B6: no saves while V is in a level. The app 0.1.1 and the level are in the game",
      "since": "2026-12-31"
     },
     {
      "ref": "ES23",
      "what": "Nothing needed: test E6, the editor's view goes to an added model too small to see (4 steps, no game). EDGEweb can run it by script, or run it yourself from the Current Tests page",
-     "since": "2026-12-31"
+     "since": "2026-12-31",
+     "done": "2026-12-31"
     }
    ],
    "risks": [
@@ -13120,11 +13122,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 4,
-    "refs": [
-     "ES23"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2026-12-31"
    }
   },
