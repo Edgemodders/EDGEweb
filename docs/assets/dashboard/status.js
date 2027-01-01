@@ -6824,7 +6824,7 @@ window.EDGE_STATUS = {
      {
       "id": "#20",
       "title": "Declare the game files EDGEwave opens (edgemodders.opens: .wem), for REDcode's Open In... and EDGEdb",
-      "status": "built, tests pending"
+      "status": "done"
      }
     ]
    },
@@ -6833,7 +6833,7 @@ window.EDGE_STATUS = {
     "state": "gated",
     "needs": [
      "A5: objects and radios in Sound Search (passed by EDGEweb's run 2027-01-01)",
-     "#20: Open In... a game .wem (built 2027-01-01, test to run)",
+     "#20: Open In... a game .wem (passed by EDGEweb's run 2027-01-01)",
      "The bank index's output names REDbridge 0.26.0"
     ],
     "gates": [
@@ -6842,7 +6842,8 @@ window.EDGE_STATUS = {
       "done": "2027-01-01"
      },
      {
-      "what": "EDGEweb's run of Open In... a game .wem (#20)"
+      "what": "EDGEweb's run of Open In... a game .wem (#20): passed 2027-01-01 on 958bc17",
+      "done": "2027-01-01"
      },
      {
       "what": "The smoke test whole on main, on a quiet PC"
@@ -6853,7 +6854,8 @@ window.EDGE_STATUS = {
      }
     ],
     "byRun": [
-     "Objects and radios (A5), all 7 steps, passed by EDGEweb's run on 2027-01-01 (EDGEwave main e29632a)"
+     "Objects and radios (A5), all 7 steps, passed by EDGEweb's run on 2027-01-01 (EDGEwave main e29632a)",
+     "Open In... a game .wem (#20), all 3 steps, passed by EDGEweb's run on 2027-01-01 (EDGEwave main 958bc17, REDcode c44dfc9)"
     ],
     "gatesBy": "EDGEwave, 2027-01-01"
    },
@@ -7013,9 +7015,10 @@ window.EDGE_STATUS = {
     {
      "name": "Open In... a game .wem (#20)",
      "steps": 3,
-     "status": "not run",
-     "waits": "script",
-     "note": "Built 2027-01-01 (main eb76590): edgemodders.opens claims .wem for edgewave.openSound (arg path, label Open in EDGEwave), REDcode #70's shape; openSound takes a plain path too. Needs REDcode main 6efd63b or later beside it."
+     "status": "passed",
+     "waits": "nothing",
+     "note": "Passed by EDGEweb's run 2027-01-01 on main 958bc17 beside REDcode c44dfc9, all 3 steps. Closes #20 with EDGEwave's next release.",
+     "ranBy": "script"
     }
    ],
    "ownerSpotTests": [],
@@ -7130,7 +7133,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2027-01-01 (A5 done by EDGEweb's run; #20 built, its test waits on the script; 0.6.0's Open VSX waits on EW17). Earlier: EDGEwave session, 2027-01-01 (A5 built, its test waits on EDGEweb's script; 0.6.0's Open VSX waits on EW17)",
+   "checkedBy": "EDGEwave session, 2027-01-01 (#20 passed by EDGEweb's run; 0.7.0 waits on the smoke test and the owner's go; 0.6.0's Open VSX on EW17). Earlier: EDGEwave session, 2027-01-01 (A5 done by EDGEweb's run; #20 built, its test waits on the script; 0.6.0's Open VSX waits on EW17)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,

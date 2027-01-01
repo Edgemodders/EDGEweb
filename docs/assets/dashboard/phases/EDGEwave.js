@@ -473,7 +473,6 @@ window.EDGE_PHASES["EDGEwave"] = {
    "summary": "Other EDGE tools that show game files (REDcode's Game Assets, EDGEdb) offer Open in EDGEwave on a .wem, found the same way for every tool.",
    "built": "On main (eb76590, 2027-01-01), not released: package.json's edgemodders.opens claims .wem for edgewave.openSound, arg path, label Open in EDGEwave; openSound takes a plain path too. REDcode's Open In... is on its main (6efd63b), after 0.10.20.",
    "left": [
-    "Its test, by EDGEweb's script",
     "Close #20 with EDGEwave's next release"
    ],
    "requests": [
@@ -483,12 +482,12 @@ window.EDGE_PHASES["EDGEwave"] = {
    "tests": [
     {
      "name": "Open In... a game .wem (#20)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "time": "5 minutes",
      "cost": "nothing",
-     "what": "REDcode's Open In... on a game .wem lists Open in EDGEwave, which opens it.",
+     "what": "REDcode's Open In... on a game .wem lists Open in EDGEwave, which opens it. Passed by EDGEweb's run 2027-01-01 on 958bc17.",
      "needs": [
       "EDGEwave main eb76590 or later, F5",
       "REDcode main 6efd63b or later beside it",
@@ -498,17 +497,20 @@ window.EDGE_PHASES["EDGEwave"] = {
       {
        "n": 1,
        "do": "REDcode's Game Assets: right-click a voice line's .wem (base\\localization\\en-us\\vo), Open In...",
-       "expect": "Open in EDGEwave, then Open in REDcode last"
+       "expect": "Open in EDGEwave, then Open in REDcode last",
+       "done": true
       },
       {
        "n": 2,
        "do": "Pick Open in EDGEwave",
-       "expect": "EDGEwave opens the line as a new sound; Output > EDGEwave has Open sound: {\"path\":...}"
+       "expect": "EDGEwave opens the line as a new sound; Output > EDGEwave has Open sound: {\"path\":...}",
+       "done": true
       },
       {
        "n": 3,
        "do": "Run edgewave.openSound with a plain game path (a string)",
-       "expect": "The same"
+       "expect": "The same",
+       "done": true
       }
      ]
     }
