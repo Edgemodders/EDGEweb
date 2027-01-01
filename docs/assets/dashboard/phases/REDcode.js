@@ -95,7 +95,7 @@ window.EDGE_PHASES["REDcode"] = {
     },
     {
      "name": "Perk Trees (PT4) PO-1 to PO-14: a perk screen of one's own, in the game",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
      "where": "in the game",
      "time": "about 30 minutes",
@@ -152,7 +152,7 @@ window.EDGE_PHASES["REDcode"] = {
       },
       {
        "n": "PO-9",
-       "do": "Try to give **Giant** back (the key named **Refund** at the bottom), then **Core**, then **Giant**",
+       "do": "Try to give **Giant** back (R or the middle mouse button; the key is named at the bottom right), then **Core**, then **Giant**",
        "expect": "Giant cannot be given back while Core is bought. Then both go, and their points come back"
       },
       {
@@ -182,7 +182,7 @@ window.EDGE_PHASES["REDcode"] = {
       }
      ],
      "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
-     "result": "Not run in the game. The mod is written by the editor's own code and compiles with the game's own script compiler.",
+     "result": "Partly run, 2027-01-01 (EDGEweb): PO-1, PO-4, PO-6 to PO-8 and PO-11 as expected, the others in part. Seven faults in how the screen shows and opens, all mended the same day (117d830) and compiled, not seen in the game since. To run again: PO-2, PO-3, PO-5, PO-9, PO-10 and PO-12 to PO-14.",
      "source": "REDcode docs/testing.md, \"A perk screen of one's own in the game (PT4)\""
     },
     {
