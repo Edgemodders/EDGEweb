@@ -1,6 +1,6 @@
 // The EDGE dashboard's data. See CLAUDE.md, Dashboard. Plain JSON after the equals sign.
 window.EDGE_STATUS = {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "releaseDecisions": {
   "url": "https://claude.ai/artifact/4XtjAT3w2U53cTpkDJwMCW"
  },
@@ -239,16 +239,6 @@ window.EDGE_STATUS = {
    "updated": "2026-12-03"
   },
   {
-   "repo": "EDGEbuilder",
-   "number": 15,
-   "title": "Request from REDcode: a removals command for Remove in REDcode's sector view",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-13",
-   "updated": "2026-12-31"
-  },
-  {
    "repo": "EDGEchat",
    "number": 9,
    "title": "Linux: POSIX launchers for the MCP servers and a Node.js check (for EDGEkit's Linux test, EDGEkit#11)",
@@ -286,7 +276,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-29",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEdeck",
@@ -297,6 +287,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "repo": "EDGEdeck",
+   "number": 24,
+   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "repo": "EDGEdirector",
@@ -357,6 +357,66 @@ window.EDGE_STATUS = {
    "updated": "2026-12-25"
   },
   {
+   "repo": "EDGEfab",
+   "number": 15,
+   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2027-01-01"
+  },
+  {
+   "repo": "EDGEfab",
+   "number": 16,
+   "title": "Declare the game meshes EDGEfab opens (edgemodders.opens files entries), for EDGEdb and the other tools",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "repo": "EDGEfx",
+   "number": 2,
+   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "repo": "EDGEfx",
+   "number": 3,
+   "title": "Declare the game effects EDGEfx opens (edgemodders.opens files entries), for EDGEdb and the other tools",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "repo": "EDGEhack",
+   "number": 7,
+   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "repo": "EDGEhack",
+   "number": 8,
+   "title": "Declare EDGEhack's quickhack records in edgemodders.opens (tweakdb entries), for REDcode's and EDGEdb's Open In...",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "repo": "EDGEkit",
    "number": 1,
    "title": "EDGE extensions: status",
@@ -364,7 +424,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   {
    "repo": "EDGEkit",
@@ -382,7 +442,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-09",
-   "updated": "2026-12-10"
+   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEkit",
@@ -403,6 +463,36 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-15",
    "updated": "2026-12-18"
+  },
+  {
+   "repo": "EDGEmat",
+   "number": 38,
+   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "repo": "EDGEmat",
+   "number": 39,
+   "title": "Declare the game files EDGEmat opens (edgemodders.opens files entries), for EDGEdb and the other tools",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "repo": "EDGEnpc",
+   "number": 1,
+   "title": "Placing accessories on the body is EDGEfab's (NC); the Wardrobe lists the wearables EDGEfab makes",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEquest",
@@ -463,6 +553,26 @@ window.EDGE_STATUS = {
    "updated": "2026-12-23"
   },
   {
+   "repo": "EDGEquest",
+   "number": 14,
+   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "repo": "EDGEquest",
+   "number": 15,
+   "title": "Declare the game quests and scenes EDGEquest opens (edgemodders.opens files entries), for EDGEdb and the other tools",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "repo": "EDGEspace",
    "number": 1,
    "title": "VR levels: what a level holds for REDnode's VR calls (from REDnode's VR design draft 1)",
@@ -474,13 +584,13 @@ window.EDGE_STATUS = {
   },
   {
    "repo": "EDGEwave",
-   "number": 19,
-   "title": "API: warmUp(), so the first quiet playEvent is not seconds late (from EDGEdirector)",
+   "number": 20,
+   "title": "Declare the game sounds EDGEwave opens (edgemodders.opens files entries), for EDGEdb and the other tools",
    "labels": [
     "request"
    ],
-   "created": "2026-12-29",
-   "updated": "2026-12-30"
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEweb",
@@ -551,6 +661,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-30",
    "updated": "2026-12-31"
+  },
+  {
+   "repo": "REDbridge",
+   "number": 38,
+   "title": "sector.build: a copy keeps its parts' numbers (CruidDict), or the game ignores what the sector says of them (from REDcode)",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "repo": "REDcode",
@@ -751,6 +871,16 @@ window.EDGE_STATUS = {
    "updated": "2026-12-30"
   },
   {
+   "repo": "REDcode",
+   "number": 70,
+   "title": "edgemodders.opens: read \"files\" entries, so every EDGE tool can claim the game files it opens (for EDGEdb)",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "repo": "REDnode",
    "number": 46,
    "title": "A written .workspot for an actor's clips, timed jumps, and setting the weather (a spike for EDGEdir's D0)",
@@ -789,6 +919,26 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-28",
    "updated": "2026-12-28"
+  },
+  {
+   "repo": "REDnode",
+   "number": 82,
+   "title": "Move a spawned entity along timed keys on the game's thread (EDGEdirector's moving camera)",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2027-01-01"
+  },
+  {
+   "repo": "REDnode",
+   "number": 83,
+   "title": "Editor channel: where V stands (and looks), for EDGEfab's Place in the City",
+   "labels": [
+    "request"
+   ],
+   "created": "2026-12-31",
+   "updated": "2026-12-31"
   }
  ],
  "tools": [
@@ -1000,8 +1150,8 @@ window.EDGE_STATUS = {
    "version": "0.106.3",
    "lastTag": "v0.106.3",
    "lastTagDate": "2026-12-30",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 13,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 31,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2613,8 +2763,8 @@ window.EDGE_STATUS = {
    "version": "0.10.20",
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 138,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 194,
    "sessions": [
     "REDcode"
    ],
@@ -4578,10 +4728,10 @@ window.EDGE_STATUS = {
    "role": "The engine host: WolvenKit's libraries behind JSON-RPC for REDcode, EDGEdeck, REDnode and the rest (GPL-3.0)",
    "stage": "released",
    "version": "0.26.0",
-   "lastTag": "v0.25.0",
-   "lastTagDate": "2026-12-22",
+   "lastTag": "v0.26.0",
+   "lastTagDate": "2026-12-31",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 23,
+   "commitsSinceTag": 1,
    "sessions": [
     "REDbridge (GPL borders)"
    ],
@@ -5143,8 +5293,8 @@ window.EDGE_STATUS = {
    "version": "0.37.1",
    "lastTag": "v0.37.1",
    "lastTagDate": "2026-12-31",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 24,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 33,
    "sessions": [
     "EDGEdeck"
    ],
@@ -5688,11 +5838,11 @@ window.EDGE_STATUS = {
    "group": "Specialist toolkits",
    "role": "World builder on REDnode: pick game or mod assets, place them in the running game, bake scenes into the world",
    "stage": "released",
-   "version": "0.14.2",
-   "lastTag": "v0.14.1",
-   "lastTagDate": "2026-12-30",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 6,
+   "version": "0.14.3",
+   "lastTag": "v0.14.2",
+   "lastTagDate": "2026-12-31",
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 3,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -6487,16 +6637,19 @@ window.EDGE_STATUS = {
     {
      "ref": "EB27",
      "what": "Deploy EDGEbuilder 0.14.2 test 51 and the R1 test's first bake, with the game closed: done, EDGEweb ran R1 step 12 on it at 14:57",
+     "since": "2027-01-01",
      "done": "2026-12-31"
     },
     {
      "ref": "EB29",
      "what": "Deploy EDGEbuilder 0.14.2 test 54 with the game closed and take R1's second bake out: done; EDGEweb ran checks C11 to C13 on it at 17:20",
+     "since": "2027-01-01",
      "done": "2026-12-31"
     },
     {
      "ref": "EB28",
      "what": "Deploy EDGEbuilder 0.14.2 test 53 and the R1 test's second bake, with the game closed: done, deployed by EDGEweb at 15:28 and 15:29 (the first bake taken out)",
+     "since": "2027-01-01",
      "done": "2026-12-31"
     },
     {
@@ -6517,15 +6670,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEwave",
    "code": "EW",
-   "ownerSeq": 16,
+   "ownerSeq": 17,
    "group": "Specialist toolkits",
    "role": "Sound studio: edit, mix and re-voice game sounds into a mod, with voice tools, an API and an MCP server",
    "stage": "released",
-   "version": "0.5.0",
-   "lastTag": "v0.5.0",
-   "lastTagDate": "2026-12-20",
+   "version": "0.6.0",
+   "lastTag": "v0.6.0",
+   "lastTagDate": "2026-12-31",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 56,
+   "commitsSinceTag": 3,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -6906,7 +7059,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 89,
+   "commitsSinceTag": 90,
    "sessions": [
     "EDGEmat"
    ],
@@ -7696,8 +7849,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 121,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 128,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -8303,15 +8456,15 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEhack",
    "code": "EH",
-   "ownerSeq": 13,
+   "ownerSeq": 14,
    "group": "Specialist toolkits",
    "role": "Quickhack editor: edits and creates quickhacks as TweakXL and ArchiveXL files",
    "stage": "released",
    "version": "0.1.7",
-   "lastTag": "v0.1.5",
-   "lastTagDate": "2026-12-17",
+   "lastTag": "v0.1.7",
+   "lastTagDate": "2026-12-31",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 49,
+   "commitsSinceTag": 2,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -8664,7 +8817,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEkit",
    "code": "EK",
-   "ownerSeq": 9,
+   "ownerSeq": 10,
    "group": "Specialist toolkits",
    "role": "The Edgemodders editor: a branded Code - OSS build with the EDGE extensions built in, and an extension pack",
    "stage": "released",
@@ -8672,7 +8825,7 @@ window.EDGE_STATUS = {
    "lastTag": "v1.143.4",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 18,
+   "commitsSinceTag": 21,
    "sessions": [],
    "wiki": "wiki/edgekit/",
    "plan": {
@@ -9501,8 +9654,8 @@ window.EDGE_STATUS = {
    "version": "0.2.1",
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 255,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 283,
    "sessions": [
     "EDGEfab"
    ],
@@ -10374,7 +10527,7 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-31",
+   "lastCommit": "2027-01-01",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEnpc"
@@ -10620,10 +10773,10 @@ window.EDGE_STATUS = {
    "group": "In development",
    "role": "Animation director: timelines that put the game's animations onto actors, as sequences and scenes",
    "stage": "early build",
-   "version": "0.0.97",
+   "version": "0.0.99",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-31",
+   "lastCommit": "2027-01-01",
    "commitsSinceTag": 0,
    "sessions": [
     "edgedir-49"
@@ -11384,7 +11537,7 @@ window.EDGE_STATUS = {
    "version": "0.2.2",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-31",
+   "lastCommit": "2027-01-01",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmobile"
@@ -11724,7 +11877,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-31",
+   "lastCommit": "2027-01-01",
    "commitsSinceTag": 0,
    "sessions": [],
    "plan": {
@@ -12530,7 +12683,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.0",
    "lastTagDate": "2026-12-13",
    "lastCommit": "2026-12-31",
-   "commitsSinceTag": 46,
+   "commitsSinceTag": 47,
    "sessions": [],
    "checkedBy": "EDGEmap session, 2026-12-30, 19:30 (MP13 passed, all 14 steps; MP11 next; 2 tests, 4 steps left for the owner, MP12). Before, 2026-12-30, evening (MP13 partly run: EDGEweb's script passed 7 of its 14 steps on the released build and frameworks; the seven map clicks are the owner's, the only Hong Kong steps on the Current Tests page; hong-kong-roads-6 is in EDGEdeck's library switched off until MP13 is done). Before, EDGEmap session, 2026-12-30 (MP13 deployed at the owner's yes, the released Hong Kong zip on the official frameworks; ready, a script's but step 7). Before, EDGEmap session, 2026-12-22: the Current Tests page rebuilt in the shared look at the owner's ask, with one sitting for the owner (MP12: steps 14 to 16 of the 16-step test, steps 3a and 4 of the wiki book test). The wiki book in the side bar's top header (df714ef) and the books opening in an editor tab (cffa1f8, 1a08075); its other steps wait on EDGEkit's next release. Before it, 2026-12-20/21: EDGEmap 0.2.1 on main, Filter and Search, EDGEfx's button states, Connect an Assistant, the rows' open state after a filter; its 16-step editor test partly run by script (1 to 13 as expected). MP9 and MP11 left for the owner",
    "plan": {
@@ -12902,7 +13055,7 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-31",
+   "lastCommit": "2027-01-01",
    "commitsSinceTag": 0,
    "sessions": [
     "Tool build and maintenance ownership"
@@ -13382,8 +13535,8 @@ window.EDGE_STATUS = {
    "version": "0.1.1",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 82,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 94,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -14273,8 +14426,8 @@ window.EDGE_STATUS = {
    "version": "0.1.0",
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 2715,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 2884,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
@@ -15017,7 +15170,7 @@ window.EDGE_STATUS = {
    "version": null,
    "lastTag": null,
    "lastTagDate": null,
-   "lastCommit": "2026-12-28",
+   "lastCommit": "2027-01-01",
    "commitsSinceTag": 0,
    "sessions": [
     "EDGEmods"
