@@ -260,7 +260,8 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "8",
        "do": "Script: When the game is next closed, delete `EDGEmat_SurfaceCheck.archive`, and only it, from the game's `archive\\pc\\mod`",
-       "expect": "It is gone; the game's other archives are as they were"
+       "expect": "It is gone; the game's other archives are as they were",
+       "done": true
       }
      ],
      "report": "That steps 1 to 3 are done, then that the folder is removed.",
