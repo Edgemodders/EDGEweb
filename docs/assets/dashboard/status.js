@@ -289,26 +289,6 @@ window.EDGE_STATUS = {
    "updated": "2026-12-30"
   },
   {
-   "repo": "EDGEdeck",
-   "number": 24,
-   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-31",
-   "updated": "2026-12-31"
-  },
-  {
-   "repo": "EDGEdirector",
-   "number": 3,
-   "title": "Moving shots in D6c, able to take REDcode's Shot keys (cutscenes through a moving camera)",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-06",
-   "updated": "2026-12-31"
-  },
-  {
    "repo": "EDGEdirector",
    "number": 4,
    "title": "Lines with lips: scenes baked into the mod, swapped in on edit (from REDnode #69)",
@@ -370,26 +350,6 @@ window.EDGE_STATUS = {
    "repo": "EDGEfab",
    "number": 16,
    "title": "Declare the game meshes EDGEfab opens (edgemodders.opens files entries), for EDGEdb and the other tools",
-   "labels": [
-    "request"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01"
-  },
-  {
-   "repo": "EDGEfx",
-   "number": 2,
-   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-31",
-   "updated": "2026-12-31"
-  },
-  {
-   "repo": "EDGEfx",
-   "number": 3,
-   "title": "Declare the game effects EDGEfx opens (edgemodders.opens files entries), for EDGEdb and the other tools",
    "labels": [
     "request"
    ],
@@ -463,26 +423,6 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-15",
    "updated": "2026-12-18"
-  },
-  {
-   "repo": "EDGEmat",
-   "number": 38,
-   "title": "End an unused REDbridge, and answer REDcode's Stop REDbridge",
-   "labels": [
-    "request"
-   ],
-   "created": "2026-12-31",
-   "updated": "2026-12-31"
-  },
-  {
-   "repo": "EDGEmat",
-   "number": 39,
-   "title": "Declare the game files EDGEmat opens (edgemodders.opens files entries), for EDGEdb and the other tools",
-   "labels": [
-    "request"
-   ],
-   "created": "2027-01-01",
-   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEnpc",
@@ -560,7 +500,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEquest",
@@ -680,7 +620,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-11-23",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "repo": "REDcode",
@@ -938,7 +878,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   }
  ],
  "tools": [
@@ -1151,7 +1091,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.106.3",
    "lastTagDate": "2026-12-30",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 31,
+   "commitsSinceTag": 32,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2771,7 +2711,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 194,
+   "commitsSinceTag": 199,
    "sessions": [
     "REDcode"
    ],
@@ -4772,8 +4712,8 @@ window.EDGE_STATUS = {
    "version": "0.26.0",
    "lastTag": "v0.26.0",
    "lastTagDate": "2026-12-31",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 1,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 2,
    "sessions": [
     "REDbridge (GPL borders)"
    ],
@@ -5346,7 +5286,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.37.1",
    "lastTagDate": "2026-12-31",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 33,
+   "commitsSinceTag": 36,
    "sessions": [
     "EDGEdeck"
    ],
@@ -6747,8 +6687,8 @@ window.EDGE_STATUS = {
    "version": "0.6.0",
    "lastTag": "v0.6.0",
    "lastTagDate": "2026-12-31",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 3,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 10,
    "sessions": [],
    "wiki": "wiki/edgewave/",
    "plan": {
@@ -7173,8 +7113,8 @@ window.EDGE_STATUS = {
    "version": "0.5.0",
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 90,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 93,
    "sessions": [
     "EDGEmat"
    ],
@@ -7991,7 +7931,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.1",
    "lastTagDate": "2026-11-06",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 128,
+   "commitsSinceTag": 132,
    "sessions": [],
    "wiki": "wiki/edgequest/",
    "plan": {
@@ -9810,7 +9750,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 283,
+   "commitsSinceTag": 288,
    "sessions": [
     "EDGEfab"
    ],
@@ -13738,7 +13678,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 94,
+   "commitsSinceTag": 101,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -14655,7 +14595,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 2884,
+   "commitsSinceTag": 2940,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
