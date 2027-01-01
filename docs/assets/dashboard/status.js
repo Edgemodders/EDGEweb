@@ -13579,7 +13579,9 @@ window.EDGE_STATUS = {
     }
    ],
    "ownerSpotTests": [],
-   "waitingOn": [],
+   "waitingOn": [
+    "A test session in the game for EDGEweb: the wall whose glyphs scramble (ES25)"
+   ],
    "ownerActions": [
     {
      "ref": "ES1",
@@ -13725,9 +13727,8 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES25",
-     "what": "The test level Glyph Wall, walls of small glyphs that should scramble and settle by themselves: in the game since 2027-01-01, on your yes. EDGEweb runs its 9 steps in the next test session you allow",
-     "since": "2027-01-01",
-     "done": "2027-01-01"
+     "what": "Allow EDGEweb a test session in the game for test B7 (9 steps): walls of small glyphs that should scramble and settle by themselves. The test level Glyph Wall is in the game since 2027-01-01, on your yes. Then pick the look you like from the pictures",
+     "since": "2027-01-01"
     }
    ],
    "risks": [
