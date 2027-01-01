@@ -231,11 +231,46 @@ window.EDGE_PHASES["EDGEdb"] = {
   },
   "DB5": {
    "summary": "The web version's visualizations (graph, heatmap, explorer) in VS Code tabs, with every game path in them a link to its tool (the owner's example: a file's Known names opening REDcode's 3D view), and MCP tools so an assistant can ask EDGEdb.",
-   "built": "Not started. The owner's go on 2027-01-01, after DB6a.",
+   "built": "First half built 2027-01-01 with the owner's go: the explorer, map, heatmap and docs in one VS Code tab, the same files as the website's, through a bridge that passes their calls to the extension (the pass never enters the page) and keeps their links in the tab; every plain game path is a link to its tool. 19 core tests; checked in headless Chrome against a PC's API on the full copy.",
    "left": [
-    "Building it: the pages in tabs through the bridge, then the links, then the MCP server (its pass is an open point)"
+    "Test 4, EDGEweb's script, below",
+    "The MCP server with Connect an Assistant; how its separate process gets a pass is the owner's open point"
    ],
-   "updated": "2027-01-01"
+   "links": [
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEdb/testing.html#4-the-websites-pages-in-a-tab"
+    }
+   ],
+   "updated": "2027-01-01",
+   "tests": [
+    {
+     "name": "The website's pages in a VS Code tab (explorer, map, heatmap, docs), their game paths as links to the tools, links kept in the tab (DB5, first half)",
+     "status": "not run",
+     "ranBy": null,
+     "where": "in a scratch VS Code profile on the dev PC",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "The website's pages in a tab, the same pictures as on edgemods.ai/edgedb, with their game paths opening in the tools.",
+     "needs": [
+      "Test 3's profile, with the extension's build from EDGEdb main (d0ada39 or later)"
+     ],
+     "steps": [
+      { "n": "1", "do": "Open `prx8.mesh`'s tab, then **Open in the Explorer**", "expect": "A tab **EDGEdb Explorer** with the file's page as on the website: no EDGEmods header row, the green **DATABASE** bar, the numbers filled in" },
+      { "n": "2", "do": "Click the game path under the name", "expect": "REDcode's 3D view of `prx8.mesh`" },
+      { "n": "3", "do": "In **Known names**, right-click a path", "expect": "**Open in Its Tool** and **Open In...**" },
+      { "n": "4", "do": "**Files** in the Database bar, search `judy` in the page's search box", "expect": "The results in the same tab" },
+      { "n": "5", "do": "**Graph** in the Database bar", "expect": "The same tab, now **EDGEdb Map**, drawing the families" },
+      { "n": "6", "do": "Click a family, then **Open in Explorer** on a file in its panel", "expect": "The Explorer at that file's page, in the same tab" },
+      { "n": "7", "do": "On a file's page, **Key JSON**", "expect": "The answer as JSON in an editor beside the tab" },
+      { "n": "8", "do": "The view's **...** menu, **Open the Heatmap**, then click a table", "expect": "The heatmap, then that table's page in the Explorer" },
+      { "n": "9", "do": "**Open the Docs**, a word in its search, Enter", "expect": "The Explorer's search with that word" },
+      { "n": "10", "do": "The footer's **EDGEMODDERS.AI**", "expect": "VS Code asks to open https://edgemodders.ai in the browser" }
+     ],
+     "report": "The step that went otherwise, with a picture in the HUD theme, and the EDGEdb output channel's lines.",
+     "source": "EDGEdb docs/testing.md, test 4"
+    }
+   ]
   },
   "DB6": {
    "summary": "A game file opens in the EDGE tool made for it, else in REDcode: a .mesh in REDcode's 3D view, a material setup in EDGEmat, a sound or voice line in EDGEwave, an animation in EDGEanim, an effect in EDGEfx, a quest or scene in EDGEquest, anything else in REDcode's CR2W editor. The tools say what they open in their own package.json (REDcode's edgemodders.opens contract).",

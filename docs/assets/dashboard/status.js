@@ -14989,7 +14989,7 @@ window.EDGE_STATUS = {
      {
       "id": "DB5",
       "title": "The web version's visualizations in VS Code tabs, and the MCP tools",
-      "status": "planned"
+      "status": "in progress"
      },
      {
       "id": "DB6",
@@ -15032,6 +15032,14 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Left for the owner: nothing. Left for EDGEweb's script: all ten steps, on the dev PC, in a scratch profile in the HUD theme with the extension's build from EDGEdb main (7a9a15c or later), REDcode with its game folder, EDGEmat, EDGEwave and EDGEanim (not EDGEfab), and edgedb.url at a PC's own EDGEdb API on the full copy. Built 2027-01-01 with the owner's go: 15 core tests, the webviews checked in headless Chrome with stand-in messages. The tools' own declarations are asked in REDcode#70 and six issues (DB6b); until then EDGEdb calls each tool's command as it is today"
+    },
+    {
+     "name": "The website's pages in a VS Code tab (explorer, map, heatmap, docs), their game paths as links to the tools, links kept in the tab (DB5, first half)",
+     "waits": "script",
+     "steps": "docs/testing.md, test 4",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Left for the owner: nothing. Left for EDGEweb's script: all ten steps, in test 3's profile, with the extension's build from EDGEdb main (d0ada39 or later). Built 2027-01-01 with the owner's go: 19 core tests; the bridge checked in headless Chrome against a PC's own API on the full copy (the file's page drawn, five paths marked as links, a #/ link kept in the page, Graph handed to the extension). The MCP server, DB5's second half, is next; how its separate process gets a pass is the owner's open point"
     }
    ],
    "ownerSpotTests": [],
