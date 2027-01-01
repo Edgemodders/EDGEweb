@@ -21,6 +21,7 @@ To get here, open the Theme Editor (`Ctrl+Shift+P`, type `Open Theme Editor`, En
 | [Pick by a click on the preview](#pick-by-a-click-on-the-preview) | "What color is this?" |
 | [One color by itself](#one-color-by-itself) | All colors, Filter, Reset |
 | [Start from a set or a picture](#start-from-a-set-or-a-picture) | |
+| [Versions, and Try in Game](#versions-and-try-in-game) | Keep several, compare them in the running game |
 | [What follows your colors](#what-follows-your-colors) | Red pictures, screens with colors of their own, the map |
 | [What keeps the game's colors](#what-keeps-the-games-colors) | And what was seen to stay red |
 | [Lines under the preview](#lines-under-the-preview) | Hard to read, too much alike |
@@ -117,6 +118,32 @@ What **From a Picture...** looks for: the strongest color becomes **Main**, and 
 > **A set replaces all your colors**, also those you set by themselves. The top bar says so, and `Ctrl+Z` brings them back.
 
 A set does not change the background. Most sets have a background with the same name: click **Background** at the top left and pick it there.
+
+## Versions, and Try in Game
+
+Not sure between two sets? Keep both.
+
+| Button | What it does |
+|---|---|
+| **Keep** | Keeps the colors as they are now as a version, up to eight. Click its name to change it |
+| A version's colors | Brings that version back |
+| **Update** | Gives the version you clicked last the colors as they are now |
+| **×** | Deletes the version. `Ctrl+Z` brings it back |
+
+Versions are only for you. They stay in the project, and players get the theme that **Apply** wrote.
+
+With **Try in Game** you look at them in the real menus, without a start of the game for each. It needs REDnode in your game. Your players do not need it.
+
+1. Keep two versions or more.
+2. Click **Try in Game**, and **Try in Game** again in the question. REDcode applies the theme, packs it and installs it.
+3. Start the game and load a save. Open a menu, such as the inventory.
+4. Back in REDcode, click a version's colors.
+
+**You should see** the open menu change at once, and under the versions the line "The game shows ..." with the version's name. **Game's Own** under **Start from** shows the game's own colors.
+
+- Only the colors of the list switch. The red pictures, the menu background, the fonts and the city on the map stay as they were when the game started.
+- A **!** beside a version: you changed it, or kept it, after it went into the game. Click **Apply**, then **Pack and Install**, and start the game again.
+- **Stop Trying** takes the versions out of the project. Then **Pack and Install** once more. Do this before you share your mod.
 
 ## What follows your colors
 

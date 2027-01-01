@@ -68,7 +68,7 @@ Find what you see, and do what the row says.
 | You see | Why | Do this |
 |---|---|---|
 | Nothing changed at all | The mod is not in the game, or another mod wins | Go through [My mod doesn't show in the game](../redcode/troubleshooting.html#my-mod-doesnt-show-in-the-game). Was **Apply** pressed before you packed? |
-| I changed a color while the game ran, and it does not show | The game reads its colors once, when it starts | Close the game, **Pack and Install**, start it again. **Pack and Play** does not help with colors |
+| I changed a color while the game ran, and it does not show | The game reads its colors once, when it starts. To compare sets without a new start for each, use [Try in Game](colors.html#versions-and-try-in-game) | Close the game, **Pack and Install**, start it again. **Pack and Play** does not help with colors |
 | Everything changed but one scene | In Johnny's scenes and a few story scenes the game uses other colors | Nothing. They are the game's |
 | No colors of mine at all, but the font is there | A color-blind setting is on in the game | Turn it off in the game's settings, if you do not need it |
 | Some places are still red | A few things keep their color | See [What keeps the game's colors](colors.html#what-keeps-the-games-colors) |
