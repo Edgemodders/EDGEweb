@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEwave"] = {
- "checkedBy": "EDGEwave session, 2027-01-01 (A5 built, its test written). Earlier: EDGEwave session, 2027-01-01 (A5 and A6 written; A4 released)",
+ "checkedBy": "EDGEwave session, 2027-01-01 (A5 passed; #20 written). Earlier: EDGEwave session, 2027-01-01 (A5 built, its test written)",
  "phases": {
   "#13": {
    "summary": "Other tools (REDcode's Lip Sync tab, an assistant) ask EDGEwave to speak one line for a character with ElevenLabs, and get the WAV back with the time of every letter, so a face can move its mouth to it. EDGEwave keeps one list of character voices and asks once per tool before it spends your credits.",
@@ -379,8 +379,7 @@ window.EDGE_PHASES["EDGEwave"] = {
    "summary": "Find the sounds of the game's things: which sounds a weapon, vehicle or door plays, and each radio station's tracks, read from the player's own game.",
    "built": "On main, not released (e29632a, 2027-01-01): Sound Search's object: (the events a weapon, vehicle, door or other thing plays, by its audio entry's name) and radio: (a station's tracks), and an event's Used by list; MCP sound_search the same. From the game's audio metadata (base and ep1 cooked_metadata.audio_metadata) through REDcode. Subtitles, scenes and V's gender came with A4 (0.6.0).",
    "left": [
-    "Its test, by EDGEweb's script",
-    "Later: TweakDB item names beside the audio entries, browse lists, a station's track list played"
+    "Later, not planned yet: TweakDB item names beside the audio entries, browse lists, a station's track list played"
    ],
    "waitsOn": [],
    "notes": "Not checked yet: how TweakDB's 16 stations map to the metadata's names (by name, not index; HKGN has no obvious match), and which radio track events have recordings EDGEwave can play.",
@@ -394,12 +393,12 @@ window.EDGE_PHASES["EDGEwave"] = {
    "tests": [
     {
      "name": "Objects and radios (A5)",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "time": "10 minutes",
      "cost": "nothing",
-     "what": "Sound Search finds an item's sounds and a station's tracks, and says who plays an event.",
+     "what": "Sound Search finds an item's sounds and a station's tracks, and says who plays an event. Passed by EDGEweb's run 2027-01-01 on e29632a.",
      "needs": [
       "EDGEwave main e29632a or later, F5",
       "A REDcode project open; any REDbridge REDcode bundles"
@@ -408,37 +407,44 @@ window.EDGE_PHASES["EDGEwave"] = {
       {
        "n": 1,
        "do": "Open Sound Search, search object:katana",
-       "expect": "The first time, a notice reading which sounds the game's things and radio stations play; then w_melee_katana_equip, _impact_block, _impact_basic and more"
+       "expect": "The first time, a notice reading which sounds the game's things and radio stations play; then w_melee_katana_equip, _impact_block, _impact_basic and more",
+       "done": true
       },
       {
        "n": 2,
        "do": "Pick w_melee_katana_equip",
-       "expect": "Used by lists the katana's audio entries, each melee weapon configuration: equip sound"
+       "expect": "Used by lists the katana's audio entries, each melee weapon configuration: equip sound",
+       "done": true
       },
       {
        "n": 3,
        "do": "Click audio_melee_metadata_katana in Used by",
-       "expect": "The search becomes object:audio_melee_metadata_katana: the katana's 19 events"
+       "expect": "The search becomes object:audio_melee_metadata_katana: the katana's 19 events",
+       "done": true
       },
       {
        "n": 4,
        "do": "Search radio:att_rock",
-       "expect": "The station's 15 tracks, such as mus_radio_01_att_rock_chippin_in"
+       "expect": "The station's 15 tracks, such as mus_radio_01_att_rock_chippin_in",
+       "done": true
       },
       {
        "n": 5,
        "do": "Pick mus_radio_01_att_rock_chippin_in",
-       "expect": "Used by starts with Radio radio_station_01_att_rock (a track), then the playlists that play it, such as radio_playlist_afterlife_default"
+       "expect": "Used by starts with Radio radio_station_01_att_rock (a track), then the playlists that play it, such as radio_playlist_afterlife_default",
+       "done": true
       },
       {
        "n": 6,
        "do": "Search object:att_rock",
-       "expect": "Nothing: a station is radio:"
+       "expect": "Nothing: a station is radio:",
+       "done": true
       },
       {
        "n": 7,
        "do": "MCP sound_search with object:katana",
-       "expect": "The same events, each with usedBy and usedCount"
+       "expect": "The same events, each with usedBy and usedCount",
+       "done": true
       }
      ]
     }
@@ -462,6 +468,51 @@ window.EDGE_PHASES["EDGEwave"] = {
    ],
    "updated": "2027-01-01",
    "tests": []
+  },
+  "#20": {
+   "summary": "Other EDGE tools that show game files (REDcode's Game Assets, EDGEdb) offer Open in EDGEwave on a .wem, found the same way for every tool.",
+   "built": "On main (eb76590, 2027-01-01), not released: package.json's edgemodders.opens claims .wem for edgewave.openSound, arg path, label Open in EDGEwave; openSound takes a plain path too. REDcode's Open In... is on its main (6efd63b), after 0.10.20.",
+   "left": [
+    "Its test, by EDGEweb's script",
+    "Close #20 with EDGEwave's next release"
+   ],
+   "requests": [
+    20
+   ],
+   "updated": "2027-01-01",
+   "tests": [
+    {
+     "name": "Open In... a game .wem (#20)",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "5 minutes",
+     "cost": "nothing",
+     "what": "REDcode's Open In... on a game .wem lists Open in EDGEwave, which opens it.",
+     "needs": [
+      "EDGEwave main eb76590 or later, F5",
+      "REDcode main 6efd63b or later beside it",
+      "A REDcode project open"
+     ],
+     "steps": [
+      {
+       "n": 1,
+       "do": "REDcode's Game Assets: right-click a voice line's .wem (base\\localization\\en-us\\vo), Open In...",
+       "expect": "Open in EDGEwave, then Open in REDcode last"
+      },
+      {
+       "n": 2,
+       "do": "Pick Open in EDGEwave",
+       "expect": "EDGEwave opens the line as a new sound; Output > EDGEwave has Open sound: {\"path\":...}"
+      },
+      {
+       "n": 3,
+       "do": "Run edgewave.openSound with a plain game path (a string)",
+       "expect": "The same"
+      }
+     ]
+    }
+   ]
   }
  }
 };

@@ -6804,26 +6804,36 @@ window.EDGE_STATUS = {
      },
      {
       "id": "A5",
-      "title": "Voices and objects: subtitles, scenes and V's gender came with A4; objects and radios built 2027-01-01 as a first cut (Sound Search's object:, radio:, Used by, from the game's audio metadata), its test to run",
-      "status": "built, tests pending"
+      "title": "Voices and objects: subtitles, scenes and V's gender came with A4; objects and radios in Sound Search (object:, radio:, Used by), from the game's audio metadata, done 2027-01-01",
+      "status": "done"
      },
      {
       "id": "A6",
       "title": "EDGE: in game, MCP, REDnode",
       "status": "in progress"
+     },
+     {
+      "id": "#20",
+      "title": "Declare the game files EDGEwave opens (edgemodders.opens: .wem), for REDcode's Open In... and EDGEdb",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
     "version": "0.7.0",
-    "state": "building",
+    "state": "gated",
     "needs": [
-     "A5: objects and radios in Sound Search (built 2027-01-01, test to run)",
+     "A5: objects and radios in Sound Search (passed by EDGEweb's run 2027-01-01)",
+     "#20: Open In... a game .wem (built 2027-01-01, test to run)",
      "The bank index's output names REDbridge 0.26.0"
     ],
     "gates": [
      {
-      "what": "EDGEweb's run of Objects and radios (A5)"
+      "what": "EDGEweb's run of Objects and radios (A5): passed 2027-01-01 on e29632a",
+      "done": "2027-01-01"
+     },
+     {
+      "what": "EDGEweb's run of Open In... a game .wem (#20)"
      },
      {
       "what": "The smoke test whole on main, on a quiet PC"
@@ -6833,7 +6843,9 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "byRun": [],
+    "byRun": [
+     "Objects and radios (A5), all 7 steps, passed by EDGEweb's run on 2027-01-01 (EDGEwave main e29632a)"
+    ],
     "gatesBy": "EDGEwave, 2027-01-01"
    },
    "handTests": [
@@ -6984,9 +6996,17 @@ window.EDGE_STATUS = {
     {
      "name": "Objects and radios (A5)",
      "steps": 7,
+     "status": "passed",
+     "waits": "nothing",
+     "note": "Passed by EDGEweb's run 2027-01-01 on main e29632a, all 7 steps (object:katana 27 events, radio:att_rock 15 tracks, MCP sound_search with usedBy). Its look, long names breaking inside a word, fixed the same day (eb76590).",
+     "ranBy": "script"
+    },
+    {
+     "name": "Open In... a game .wem (#20)",
+     "steps": 3,
      "status": "not run",
      "waits": "script",
-     "note": "Built 2027-01-01 (main e29632a): Sound Search's object: and radio: and an event's Used by, from the game's audio metadata; MCP sound_search the same. Unit tests pass; the index checked by script on game 2.51 (8,130 events used by 2,426 things and 18 stations). Any REDbridge REDcode bundles will do."
+     "note": "Built 2027-01-01 (main eb76590): edgemodders.opens claims .wem for edgewave.openSound (arg path, label Open in EDGEwave), REDcode #70's shape; openSound takes a plain path too. Needs REDcode main 6efd63b or later beside it."
     }
    ],
    "ownerSpotTests": [],
@@ -7101,7 +7121,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2027-01-01 (A5 built, its test waits on EDGEweb's script; 0.6.0's Open VSX waits on EW17). Earlier: EDGEwave session, 2026-12-31 (0.6.0 released: Marketplace, GitHub, Nexus; Open VSX refused until the publisher agreement, EW17; A5 in progress)",
+   "checkedBy": "EDGEwave session, 2027-01-01 (A5 done by EDGEweb's run; #20 built, its test waits on the script; 0.6.0's Open VSX waits on EW17). Earlier: EDGEwave session, 2027-01-01 (A5 built, its test waits on EDGEweb's script; 0.6.0's Open VSX waits on EW17)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,
