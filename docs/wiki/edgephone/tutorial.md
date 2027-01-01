@@ -78,7 +78,7 @@ The `id` is the folder's name. `package` names the REDnode package you'll write 
 
 Make an empty `index.html` for now, since an app must have its entry page. Look at EDGEphone: **Street Log** is on the home screen already. EDGEmobile notices a new app folder within a second.
 
-{% include shot.html src="/assets/shots/edgephone/tutorial-step2-icon.png" caption="Step 2: Street Log's icon on the home screen" shows="The phone's home screen (EDGEphone in the game, or a test harness at phone size) with the Street Log icon, a cyan page with yellow lines on the dark cut-corner tile, labelled STREET LOG, beside the other apps and Settings." %}
+{% include shot.html src="/assets/shots/edgephone/tutorial-step2-icon.png" alt="EDGEphone's home screen with the time 21:02 and six app icons, Street Log's cyan page with yellow lines among them" caption="Step 2: Street Log's icon on the home screen" shows="The phone's home screen (EDGEphone in the game, or a test harness at phone size) with the Street Log icon, a cyan page with yellow lines on the dark cut-corner tile, labelled STREET LOG, beside the other apps and Settings." %}
 
 ## Step 3: The page
 
@@ -137,7 +137,7 @@ textarea:focus { outline: 2px solid var(--cyan); outline-offset: -2px; }
 
 Make an empty `app.js` too. The phone keeps an app open once you've opened it, so to see your page change, [load it afresh](quickstarts.html#hello-in-five-minutes): switch EDGEphone off and on in the Mod Manager, or on a real phone, close the EDGEmobile app and open it again. Open Street Log.
 
-{% include shot.html src="/assets/shots/edgephone/tutorial-step3-page.png" caption="Step 3: the page, in the phone's style" shows="Street Log open on the phone: the eyebrow '// STREET LOG', a hero panel titled NEW NOTE with an empty text box ('What happened?') and a full-width red ADD TO THE LOG button, and below it 'No notes yet.'" %}
+{% include shot.html src="/assets/shots/edgephone/tutorial-step3-page.png" alt="Street Log open on EDGEphone: a New note panel with an empty text box and a red Add to the log button, and No notes yet below it" caption="Step 3: the page, in the phone's style" shows="Street Log open on the phone: the eyebrow '// STREET LOG', a hero panel titled NEW NOTE with an empty text box ('What happened?') and a full-width red ADD TO THE LOG button, and below it 'No notes yet.'" %}
 
 ## Step 4: The package
 
@@ -221,7 +221,7 @@ export async function mobile(request) {
 
 Now press **F10**, open the **Mod Manager**, find **Street Log** and switch it on. The notes will be in `%APPDATA%\@rednode\overlay\packages\street-log\notes.json`, outside the game folder, so an update of your package never loses them.
 
-{% include shot.html src="/assets/shots/edgephone/tutorial-step4-mod-manager.png" caption="Step 4: the package in the Mod Manager" shows="REDnode's Mod Manager in the game with Street Log selected and switched on, its details showing its service file and that it requires EDGEmobile." %}
+{% include shot.html src="/assets/shots/edgephone/tutorial-step4-mod-manager.png" alt="REDnode's Mod Manager with Street Log selected and running; its details list REDnode and EDGEmobile under Requires, and its service" caption="Step 4: the package in the Mod Manager" shows="REDnode's Mod Manager in the game with Street Log selected and switched on, its details showing its service file and that it requires EDGEmobile." %}
 
 ## Step 5: The script
 
@@ -294,7 +294,7 @@ Load the app afresh and write a note. It goes to the package, which keeps it and
 
 Switch the package off in the Mod Manager and try to add a note: the app shows why it can't. That's what a player sees too.
 
-{% include shot.html src="/assets/shots/edgephone/tutorial-step5-first-note.png" caption="Step 5: the first note" shows="Street Log on the phone with one note in the list under the New note panel: a small cyan line 'no time · from the game' and under it the note's text, such as 'Met a fixer at Lizzie's. Owes me one.'" %}
+{% include shot.html src="/assets/shots/edgephone/tutorial-step5-first-note.png" alt="Street Log with one note under the New note panel, marked no time, from the game: Met a fixer at Lizzie's. Owes me one." caption="Step 5: the first note" shows="Street Log on the phone with one note in the list under the New note panel: a small cyan line 'no time · from the game' and under it the note's text, such as 'Met a fixer at Lizzie's. Owes me one.'" %}
 
 ## Step 6: Night City's time on each note
 
@@ -338,7 +338,7 @@ and in `add`, use it:
 
 Save. With Hot reload on, the package restarts. Load a save if you haven't, write a note, and it carries Night City's time and day.
 
-{% include shot.html src="/assets/shots/edgephone/tutorial-step6-time.png" caption="Step 6: Night City's time on each note" shows="Street Log on the phone with two notes: the newest marked '14:58 · day 94 · from the game' in small cyan type above its text, the older one 'no time · from the game'." %}
+{% include shot.html src="/assets/shots/edgephone/tutorial-step6-time.png" alt="Street Log with two notes: the newest marked 21:02, day 94, from the game, the older one marked no time" caption="Step 6: Night City's time on each note" shows="Street Log on the phone with two notes: the newest marked '14:58 · day 94 · from the game' in small cyan type above its text, the older one 'no time · from the game'." %}
 
 ## Step 7: Live on both screens
 
@@ -433,7 +433,7 @@ EDGEmobile keeps a badge only while it runs. After a restart the icon starts wit
 
 **Long notes.** The text box stops at 280 characters, and the package cuts anything longer anyway: never trust the page alone.
 
-{% include shot.html src="/assets/shots/edgephone/tutorial-step9-themes.png" caption="Step 9: Street Log in the Edgemodders theme" shows="Street Log on the phone in the Edgemodders theme: the eyebrow in cyan, the panel title NEW NOTE and the full-width ADD TO THE LOG button in yellow, and a note in the list marked 'before a save was loaded'." %}
+{% include shot.html src="/assets/shots/edgephone/tutorial-step9-themes.png" alt="Street Log in the Edgemodders theme, its title and Add to the log button yellow; one of its two notes is marked before a save was loaded, from the game" caption="Step 9: Street Log in the Edgemodders theme" shows="Street Log on the phone in the Edgemodders theme: the eyebrow in cyan, the panel title NEW NOTE and the full-width ADD TO THE LOG button in yellow, and a note in the list marked 'before a save was loaded'." %}
 
 ## Step 10: Zip it and share it
 

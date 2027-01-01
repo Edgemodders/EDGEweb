@@ -65,7 +65,7 @@ Passed on an Android phone in October 2026.
 
 The swipes work on the bar only, so an app that scrolls sideways (a gallery, a map) still scrolls as it should.
 
-{% include shot.html src="/assets/shots/edgemobile/os-home-bar.png" caption="An open app and its home bar" shows="A real phone with the sample app Night City Now open full screen, and the thin home bar at the very bottom of the screen, under the app." %}
+{% include shot.html src="/assets/shots/edgemobile/os-home-bar.png" alt="EDGEphone in the game with the sample app Night City Now open, and a thin bar at the very bottom of its screen" caption="An open app and its home bar, here on EDGEphone in the game" shows="EDGEphone with the sample app Night City Now open full screen, and the thin home bar at the very bottom of the screen, under the app." %}
 
 **Apps stay open.** Going home, or to another app, doesn't close an app: it keeps running behind, and comes back exactly as you left it, scrolled to the same place, with no loading. The phone keeps up to **three** apps open. Open a fourth, and the one you used longest ago closes; it starts afresh next time.
 
@@ -86,7 +86,7 @@ The rest of EDGEmobile's settings are in its window in the game: see [Settings](
 | **Night City** (the default) | The look of Night City's own phones: red titles, cyan for what you can tap, yellow for attention, on near-black |
 | **Edgemodders** | The Edgemodders house style: yellow titles, cyan for what you can tap, red for attention, a fine cyan grid behind, and corner brackets round the clock |
 
-{% include shot.html src="/assets/shots/edgemobile/os-themes.png" caption="Settings, with the two themes" shows="Settings on a real phone: the Theme panel marked 'both screens', with Night City (red, cyan and yellow swatches, 'Red titles, cyan selection. The default.') and Edgemodders (yellow, cyan and green swatches) as two choices, Night City selected." %}
+{% include shot.html src="/assets/shots/edgemobile/os-themes.png" alt="Settings on EDGEphone: the Theme panel, marked both screens, with Night City selected and Edgemodders below it" caption="Settings, with the two themes, here on EDGEphone in the game" shows="Settings on EDGEphone: the Theme panel marked 'both screens', with Night City (red, cyan and yellow swatches, 'Red titles, cyan selection. The default.') and Edgemodders (yellow, cyan and green swatches) as two choices, Night City selected." %}
 
 The theme is kept on your PC. Change it on either screen and every connected screen switches at once, apps included: apps that use the phone's own colours follow the theme.
 

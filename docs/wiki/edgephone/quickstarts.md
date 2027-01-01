@@ -108,7 +108,7 @@ The **Hello** icon is already on EDGEphone's home screen: EDGEmobile notices a n
 
 On your real phone, the same app is there too, and says so.
 
-{% include shot.html src="/assets/shots/edgephone/quickstarts-hello.png" caption="Hello, on the phone" shows="The phone (EDGEphone in the game, or a test harness at phone size) showing the Hello app: the eyebrow '// HELLO', a hero panel titled HELLO, NIGHT CITY with 'You are on the phone in the game.' under it, and a cyan Home button." %}
+{% include shot.html src="/assets/shots/edgephone/quickstarts-hello.png" alt="EDGEphone showing the Hello app: a panel titled Hello, Night City with the line You are on the phone in the game, and a Home button under it" caption="Hello, on the phone" shows="The phone (EDGEphone in the game, or a test harness at phone size) showing the Hello app: the eyebrow '// HELLO', a hero panel titled HELLO, NIGHT CITY with 'You are on the phone in the game.' under it, and a cyan Home button." %}
 
 **Seeing your changes.** EDGEmobile serves your files fresh each time an app opens, but the phone keeps up to three apps open, and an open app is not reloaded. To see an edit: on a real phone, close the EDGEmobile app or tab and open it again; in the game, switch EDGEphone off and on in the Mod Manager and open it again (it should load afresh; not tried as a working loop). A new or removed app folder shows at once.
 
@@ -284,7 +284,7 @@ mobile.on('clock', showClock);
 
 Switch **Ping** off and on in the Mod Manager, so its new `main` runs (or turn on REDnode's [Hot reload](../rednode/making-mods.html#the-working-loop), which restarts a package when you save its files). Reload the app as in [Seeing your changes](#hello-in-five-minutes). Load a save: the time shows, and moves on by itself. Go to the main menu: "Load a save".
 
-{% include shot.html src="/assets/shots/edgephone/quickstarts-clock.png" caption="Ping, with Night City's time" shows="The phone showing the Ping app: the Ping the PC button, the line 'Pong number 1, on the game screen', and below it Night City's time and day, such as '14:58, day 94'." %}
+{% include shot.html src="/assets/shots/edgephone/quickstarts-clock.png" alt="EDGEphone showing the Ping app: the Ping the PC button, then Pong number 1, on the game screen, and 21:02, day 94" caption="Ping, with Night City's time" shows="The phone showing the Ping app: the Ping the PC button, the line 'Pong number 1, on the game screen', and below it Night City's time and day, such as '14:58, day 94'." %}
 
 ### The rules for reading the game
 
