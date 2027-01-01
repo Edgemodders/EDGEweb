@@ -14894,7 +14894,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEmods session, 2027-01-01 later (DB4 built at EDGEdb 64cc4e4 with the owner's go: the extension edgemodders.edgedb, 9 automated tests against the real API on the sample database; hand test 1 for EDGEweb's script, test 2 the owner's (GD10); GD8 and GD9 done; releases to the Marketplace and Open VSX, no Nexus page), EDGEmods session, 2027-01-01 (DB3 done by the server session with the owner's yes: recovery-v1 loaded, the service and nginx, every check passed, live at edgemods.ai/edgedb/ behind the sign-in; GD5 done; GD7 the owner's first look, GD8 the start-up preparation at EDGEdb 0f78e32 and nginx's longer wait, for the server with the owner's word), EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2027-01-01 latest (the owner: open to everyone signed in, live by the server session with the owner's yes: EDGEMODS_EDGEDB_ACCESS=signed-in; the pages wear EDGEmods' header at EDGEdb 444382e; Database in the website's main row at EDGEmods 18c9415), EDGEmods session, 2027-01-01 later (DB4 built at EDGEdb 64cc4e4 with the owner's go: the extension edgemodders.edgedb, 9 automated tests against the real API on the sample database; hand test 1 for EDGEweb's script, test 2 the owner's (GD10); GD8 and GD9 done; releases to the Marketplace and Open VSX, no Nexus page), EDGEmods session, 2027-01-01 (DB3 done by the server session with the owner's yes: recovery-v1 loaded, the service and nginx, every check passed, live at edgemods.ai/edgedb/ behind the sign-in; GD5 done; GD7 the owner's first look, GD8 the start-up preparation at EDGEdb 0f78e32 and nginx's longer wait, for the server with the owner's word), EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
     "source": "docs/design.md (draft 0.2, 2026-12-24; DB1 started with the owner's go, the later slices are proposed)",
@@ -14956,7 +14956,7 @@ window.EDGE_STATUS = {
      "steps": "docs/testing.md, test 2",
      "status": "not run",
      "ranBy": null,
-     "note": "Left for the owner: all three steps, with their own account (EDGEdb is open to admins and its allow list): search from EDGEdb with the EDGEmods extension signed in to edgemods.ai, allow VS Code's question once, open a file, and a look at the words. Left for EDGEweb's script: nothing (a real account)"
+     "note": "Left for the owner: all three steps, with their own account (EDGEdb is open to everyone signed in to edgemods.ai since 2027-01-01): search from EDGEdb with the EDGEmods extension signed in to edgemods.ai, allow VS Code's question once, open a file, and a look at the words. Left for EDGEweb's script: nothing (a real account)"
     }
    ],
    "ownerSpotTests": [],
@@ -14998,7 +14998,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "GD7",
-     "what": "Sign in on edgemods.ai, open the account menu's EDGEdb link (https://edgemods.ai/edgedb/) and look: the overview's counts, the database map, the heatmap and a search. It is the 2.51 database (recovery-v1), the same pages as on the dev PC",
+     "what": "Sign in on edgemods.ai, open Database in the website's top row (https://edgemods.ai/edgedb/) and look: the overview's counts, the database map, the heatmap and a search. It is the 2.51 database (recovery-v1), the same pages as on the dev PC",
      "since": "2027-01-01"
     },
     {
@@ -15027,7 +15027,7 @@ window.EDGE_STATUS = {
    ],
    "risks": [
     "Publishing data read from the game's files waits on CD PROJEKT RED's answer",
-    "The server has 4 GB of memory for now, and the database is about 30 GB (the owner is moving it to a larger machine, 2026-12-24)"
+    "The database is about 30 GB on a server with 16 GB of memory (r7i.large since 2027-01-01); the family views are warmed at start-up so the map opens at once"
    ]
   }
  ]
