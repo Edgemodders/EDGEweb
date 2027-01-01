@@ -13482,7 +13482,7 @@ window.EDGE_STATUS = {
      "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's third build)",
      "steps": 14,
      "status": "passed",
-     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level; the app 0.1.1 is in the game for them. Left for the owner: the yes to quick saves in the owner's game, and the pick of the look. Passed by EDGEweb's runs, all 14 steps: every side shows as a wall from 400 m and stops V (2026-12-31); and on 2027-01-01, with the app 0.1.1, no quick save, no save by the menu and no autosave while V is in a level, and a new save works after a load, after Leave and after the game was ended in the level and started again. The owner picked two looks that day, sides 3 and 4",
+     "note": "EDGEspace docs/testing.md. Passed by EDGEweb's runs, all 14 steps: every side shows as a wall from 400 m and stops V (2026-12-31); and on 2027-01-01, with the app 0.1.1, no quick save, no save by the menu and no autosave while V is in a level, and a new save works after a load, after Leave and after the game was ended in the level and started again. The owner picked two looks that day, sides 3 and 4",
      "ref": "ES22",
      "ranBy": "EDGEweb's runs in the game, 2026-12-31 and 2027-01-01"
     },
