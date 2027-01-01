@@ -13645,6 +13645,14 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "The assistants' REDbridge, ended when not used: at REDcode's Stop REDbridge and after 15 idle minutes (EDGEfx #2)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "script",
+     "ref": "FX37",
+     "note": "Built 2027-01-01 (49ae071), for REDcode's ask (EDGEfx #2, closed). By script: unit tests against a stand-in REDbridge; npm run smoke:mcp. Waits on EDGEweb's run with a real assistant and REDcode's Stop REDbridge; no game needed. docs/testing.md, The assistants' REDbridge, ended when not used"
+    },
+    {
      "name": "Shatter: a shape broken into burning pieces, in Create and fx_shatter (EDGEfx 0.1.1, the first slice of 3D effects)",
      "steps": 10,
      "status": "passed",
@@ -14158,7 +14166,7 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2026-12-30",
+   "checkedBy": "EDGEfx session (Claude), 2027-01-01",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
     "tests": 3,
