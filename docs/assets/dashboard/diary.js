@@ -2,18 +2,28 @@ window.EDGE_DIARY = {
   "about": "The Dev Diary (docs/diary.html): what the EDGE tools got done, day by day, newest first. One day is one calendar day on the owner's clock. At most 10 bullets a day, each of at most 3 short sentences, in plain words for players and modders. Written by the EDGEweb session from the night's results and the day's commits: python tools/dashboard/diary.py <date> lists them, and python tools/dashboard/diary.py --check checks this file. A day still running has soFar: true.",
   "days": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "soFar": true,
       "bullets": [
-        { "tools": ["EDGEdirector"], "text": "A shot can travel along a path in the set, or take its moves from an animation's own camera. Both passed their editor tests after small mends in the night." },
-        { "tools": ["REDcode"], "text": "Other tools can now draw their own things in the 3D view of the city. It held 60 frames a second with 5,000 chairs. The part that reads the game's files also closes after 30 quiet minutes, which frees memory." },
-        { "tools": ["EDGEmap"], "text": "The terrain editor passed its test: brushes for shaping the ground, water, and real-world heights brought in from a file." },
-        { "tools": ["EDGEmat"], "text": "A picture can become a new material on just one part of a prop. Two faults turned up in testing and were mended the same night." },
-        { "tools": ["REDbridge"], "text": "Built: terrain with a surface you can see. It is the second step, after ground that V can stand on." },
-        { "tools": ["EDGEfx"], "text": "Found a strong lead on a crash with bursts of flying pieces. None of the game's own particle systems has more than 15 emitters, and both bursts that crashed had 20." },
-        { "tools": ["EDGEwave"], "text": "The packaged 0.6.0 passed its last check before release." },
-        { "tools": ["REDnode", "EDGEbuilder", "EDGEdirector", "EDGEmobile", "EDGEspace", "EDGEfab", "HongKong"], "text": "Eight new builds went into the game here, ready for the next round of tests there. REDnode 0.107.1 is the largest." },
-        { "tools": ["EDGEweb"], "text": "This Dev Diary started. On the dashboard, each test that has not passed now links to the page where it can be run." }
+        { "tools": ["EDGEfab"], "text": "A watch and a ring made in EDGEfab now show on V's own hand in first person, on both bodies. A mended test mod did it after six rounds in the game." },
+        { "tools": ["EDGEdirector"], "text": "The newest build of its game app passed in the game: clicking a clip in the strip cuts to the right shot, and scenes start without a stall." },
+        { "tools": ["EDGEdb"], "text": "Built: the website's explorer, map and heatmap inside VS Code, where every game file opens in its own tool. Its test comes next." },
+        { "tools": ["EDGEmods"], "text": "An assistant can prepare and publish a modder's own repositories, asking twice before it does. Built, its test is still open." }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "bullets": [
+        { "tools": ["REDbridge", "EDGEbuilder", "EDGEwave", "EDGEhack"], "text": "Four releases: REDbridge 0.26.0, EDGEbuilder 0.14.2, EDGEwave 0.6.0 and EDGEhack 0.1.7. EDGEbuilder can now take a game object out of the city together with its collision and what stands on it." },
+        { "tools": ["REDcode"], "text": "Three new editors for the game's own look: ads in the city, the start of the game and its main menu, and the colors and fonts of its menus. Most of their tests passed the same day." },
+        { "tools": ["REDcode"], "text": "The game's perk trees can be changed: move, swap and link perks, or draw a whole new perk screen. The editor half passed its tests. New perks in the game's own trees are built and wait for theirs." },
+        { "tools": ["EDGEfab"], "text": "Buildings are done: one made in EDGEfab stood in the real city, solid enough to stop a car. Fit on Body also arrived, which puts a prop on V's body as something to wear." },
+        { "tools": ["EDGEspace"], "text": "Cyberspace levels gained solid objects, objects V can walk on, and a Blackwall that stops V. The first two passed in the game, the Blackwall in part." },
+        { "tools": ["EDGEfx"], "text": "Shatter breaks a shape into burning pieces that burst, fall or drift. It passed all ten steps. The crash behind it is understood too: one particle system holds 15 pieces safely and crashed at 20." },
+        { "tools": ["EDGEmobile", "REDnode"], "text": "V's phone works by hand in the game: one key takes it out, and its screen takes clicks. REDnode's new immersive mode shows only the phone while it is in use. The last looks are still open." },
+        { "tools": ["EDGEdirector"], "text": "A shot can travel along a path in the set, or take its moves from an animation's own camera. Both passed their tests in the editor." },
+        { "tools": ["EDGEdb", "EDGEdeck", "EDGEmap", "EDGEquest"], "text": "Passed: EDGEdb's first look in VS Code, EDGEmobile's phone apps as mods in EDGEdeck, EDGEmap's terrain editor, and a quest sound that waits for its radio to load." },
+        { "tools": ["EDGEweb"], "text": "This Dev Diary started. The wiki gained sections for EDGEmobile and EDGEphone, still drafts, and a good dozen new pictures." }
       ]
     },
     {
