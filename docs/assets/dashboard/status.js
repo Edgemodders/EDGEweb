@@ -2813,7 +2813,7 @@ window.EDGE_STATUS = {
      "Built 2026-12-31 (b8862c9): Open Theme Editor (TH1). The background step of TH0 passed in the game 2026-12-31",
      "Built 2026-12-31 (1e1bc66, 59db8e7): On This Screen in the Ad Editor (AD5). In the game a billboard and a street ad passed; not to be released before the street stand of AD-5 passes too. It needs REDbridge 0.25.0 and says so",
      "Built 2026-12-31 (4a455c0): the main menu's own video in the Startup Editor (SU2); SU-8 of RC68 passed in the game the same day, so it may go out",
-     "Built 2026-12-31 (25beabc): the main menu's music in the Startup Editor (SU3); not to be released before SU-9 to SU-11's silence and SU-13 of RC68 pass in the game",
+     "Built 2026-12-31 (4165619): the main menu's music in the Startup Editor (SU3); not to be released before SU-9 to SU-11's silence and SU-13 of RC68 pass in the game",
      "Built 2026-12-31 (d0cbe2a): the Theme Editor's colors (TH2)",
      "Built 2026-12-31 (822b07d, 009f6aa, 085ee03): the Theme Editor's red pictures, four more screens and the city on the map (TH3)",
      "Built 2026-12-31 (fc1dc9c): the Theme Editor's fonts (TH3b)"
@@ -3922,7 +3922,7 @@ window.EDGE_STATUS = {
      "steps": 10,
      "status": "not run",
      "waits": "script",
-     "note": "Built 2026-12-31 (25beabc); seen on the page in Chrome with the sound off. No game needed. Whether the join is smooth to hear is a person's to say. docs/testing.md, Startup Editor: the main menu's music"
+     "note": "Built 2026-12-31 (4165619); seen on the page in Chrome with the sound off. No game needed. Whether the join is smooth to hear is a person's to say. docs/testing.md, Startup Editor: the main menu's music"
     },
     {
      "name": "Theme Editor (TH1) TE-1 to TE-12: the tab that makes the pause screens' background",
