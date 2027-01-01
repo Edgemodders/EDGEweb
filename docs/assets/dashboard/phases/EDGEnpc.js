@@ -249,7 +249,7 @@ window.EDGE_PHASES["EDGEnpc"] = {
        "expect": "**Look:** are the pieces, the colors and the bodies what the mod's page says?"
       }
      ],
-     "result": "Left for the owner: step 10, their own look at one of the two mods they downloaded; both read the same as CyberTrim shows them, 2026-12-30. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30. Step 2 again, and both mods added in VS Code, as expected, 2026-12-31, on 20a4348. The reader changed after that (b23435f): a script's run again is asked for.",
+     "result": "Left for the owner: step 10, their own look at one of the two mods they downloaded; both read the same as CyberTrim shows them, 2026-12-30. Steps 1 to 9 passed by EDGEweb's run, 2026-12-29, on ca72919; 1, 2, 4 and 8 again on d4df72e, 2026-12-30. Step 2 again, and both mods added in VS Code, as expected, 2026-12-31, on 20a4348. Steps 1 to 9 again on 71a9fe9, 2027-01-01, after a change to the reader.",
      "source": "EDGEnpc docs/testing.md, \"NMa: Read a clothing mod\"",
      "ref": "NP3"
     }
