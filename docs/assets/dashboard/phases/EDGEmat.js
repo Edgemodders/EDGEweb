@@ -251,7 +251,6 @@ window.EDGE_PHASES["EDGEmat"] = {
    "built": "Done early: the VS Code Marketplace, Open VSX, Nexus and npm, the wiki, and an MCP server that comes with the extension. On main for 0.6.0: Connect an Assistant finds seven assistants, and a REDbridge that is not used ends, which frees about 1 GB (#38); other EDGE tools list EDGEmat for the game files it opens (#39). A first Linux build is made but has not run on Linux.",
    "left": [
     "CA4, the owner's last test before 0.6.0",
-    "Three steps each of An unused REDbridge ends and Open In... from other tools, for a script",
     "The Linux test",
     "The phase's own test: someone who does not code recolors an item from the docs alone, in the UI and by asking an assistant"
    ],
@@ -319,7 +318,7 @@ window.EDGE_PHASES["EDGEmat"] = {
     },
     {
      "name": "An unused REDbridge ends (UR1 to UR3)",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "time": "about 5 minutes",
@@ -334,25 +333,28 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "UR1",
        "do": "Open EDGEmat's side bar and wait until **Game Materials** is built",
-       "expect": "The output **EDGEmat** says **Starting REDbridge from ...** once, and the editor has one `REDbridge.exe`"
+       "expect": "The output **EDGEmat** says **Starting REDbridge from ...** once, and the editor has one `REDbridge.exe`",
+       "done": true
       },
       {
        "n": "UR2",
        "do": "Ten seconds later make the folder `free\\ur-1` in that `REDcode` folder, then write `free-request.json` there: `{ \"id\": \"ur-1\", \"at\": \"<now>\", \"pid\": 1 }`",
-       "expect": "Within a second `free\\ur-1\\<process id>.json` says `\"tool\":\"EDGEmat\"`, the open folder's name in `where`, and `\"result\":\"freed\"`. That `REDbridge.exe` is gone"
+       "expect": "Within a second `free\\ur-1\\<process id>.json` says `\"tool\":\"EDGEmat\"`, the open folder's name in `where`, and `\"result\":\"freed\"`. That `REDbridge.exe` is gone",
+       "done": true
       },
       {
        "n": "UR3",
        "do": "In **Game Items** search `medium_dumpster_a` and open a setup of it",
-       "expect": "It opens as always, a few seconds later. The output says **Starting REDbridge again.**"
+       "expect": "It opens as always, a few seconds later. The output says **Starting REDbridge again.**",
+       "done": true
       }
      ],
-     "result": "The check outside the editor passed on 2027-01-01, with the real REDbridge. The steps in the editor are left.",
+     "result": "The check outside the editor passed on 2027-01-01, with the real REDbridge. UR1 to UR3 passed by EDGEweb's script the same day.",
      "source": "EDGEmat docs/testing.md, \"An unused REDbridge ends\""
     },
     {
      "name": "Open In... from other tools (OE1 to OE3)",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the editor",
      "time": "about 3 minutes",
@@ -367,20 +369,23 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "OE1",
        "do": "In REDcode's **Game Assets** search `medium_dumpster`, right-click an `.mlsetup` of the hits › **Open In...**",
-       "expect": "The list has **Open in EDGEmat** first and **Open in REDcode** last"
+       "expect": "The list has **Open in EDGEmat** first and **Open in REDcode** last",
+       "done": true
       },
       {
        "n": "OE2",
        "do": "Pick **Open in EDGEmat**",
-       "expect": "The setup is on the **Desk** and opens in the setup editor"
+       "expect": "The setup is on the **Desk** and opens in the setup editor",
+       "done": true
       },
       {
        "n": "OE3",
        "do": "The same with `medium_dumpster_a.mesh`, then with the `.mltemplate` of any surface (search `iron_cast_painted`)",
-       "expect": "The mesh goes to the **Desk** with its looks; the surface's page opens"
+       "expect": "The mesh goes to the **Desk** with its looks; the surface's page opens",
+       "done": true
       }
      ],
-     "result": "The check outside the editor passed on 2027-01-01. The steps in the editor are left.",
+     "result": "The check outside the editor passed on 2027-01-01. OE1 to OE3 passed by EDGEweb's script the same day.",
      "source": "EDGEmat docs/testing.md, \"Open In... from other tools\""
     },
     {
