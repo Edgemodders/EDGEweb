@@ -91,7 +91,7 @@ Not built yet: packing a scene into a mod other players install, and V acting in
 
 ## Status
 
-**Version 0.0.97 with the game app 0.14.2, not released (2026-12-31).** The camera track is new in it; shots that move are its newest part and are not tested yet. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.98 with the game app 0.14.3, not released (2027-01-01).** The camera track is new in it; shots that move are its newest part and are not tested yet. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|

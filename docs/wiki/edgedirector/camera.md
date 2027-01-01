@@ -94,7 +94,7 @@ A change is always made at a key: between keys a moved view changes nothing unti
 
 In the game the game app moves the camera itself, a step at a time. Pause holds it where it is.
 
-**How smooth it is in the game:** measured on 2026-12-31, the camera took about 50 steps a second while the game drew about 60 frames, and once or twice in a move it stood still for 3 to 6 frames. So a moving shot can show small hitches in the game that the preview does not have. Cuts and glides are not affected. A way to move the camera with every frame is asked of REDnode.
+**How smooth it is in the game:** measured twice on 2026-12-31, the camera took about 50 steps a second in one run and about 30 to 35 in another, while the game drew about 60 frames, and once or twice in a move it stood still for 3 to 6 frames. So a moving shot can show small hitches in the game that the preview does not have. Cuts and glides are not affected. A way to move the camera with every frame is asked of REDnode.
 
 ### Along a path
 
