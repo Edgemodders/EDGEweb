@@ -1181,8 +1181,9 @@ window.EDGE_PHASES["EDGEmods"] = {
    "tests": [
     {
      "name": "The Project view, and publishing the open project: REDcode's project in EDGEmods' side bar, Pack, and Publish with the form filled in from the project and the pack zipped (PV1)",
-     "status": "not run",
-     "ranBy": "owner",
+     "status": "partly run",
+     "ranBy": "script",
+     "result": "Steps 1 to 3 passed by EDGEweb's script on 2027-01-01 on 3c74d7c. Step 4 half: nothing was picked in REDcode's Project view (revealInProject answers false for the .cpmodproj); Open in REDcode reveals the project's source/archive since (6d5e245): step 4 to run again. Also: Pack with nothing to pack now says so. Steps 5 to 12 are the owner's.",
      "where": "on this PC, in VS Code with REDcode",
      "ref": "MD20",
      "time": "about 20 minutes",

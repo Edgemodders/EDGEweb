@@ -280,7 +280,7 @@ window.EDGE_PHASES["EDGEdb"] = {
    "summary": "A game file opens in the EDGE tool made for it, else in REDcode: a .mesh in REDcode's 3D view, a material setup in EDGEmat, a sound or voice line in EDGEwave, an animation in EDGEanim, an effect in EDGEfx, a quest or scene in EDGEquest, anything else in REDcode's CR2W editor. The tools say what they open in their own package.json (REDcode's edgemodders.opens contract).",
    "built": "DB6a built 2027-01-01 with the owner's go: a file's tab has its game path as a link, Open in ... and Open In...; a right-click on a file opens its tools; a record goes to REDcode's Open In...; a missing tool is offered as a link. 15 core tests. DB6b's requests filed the same day: REDcode#70 (the contract's files entries), EDGEmat#39, EDGEwave#20, EDGEfx#3, EDGEquest#15, EDGEfab#16, EDGEhack#8.",
    "left": [
-    "Test 3, partly run by EDGEweb's script on 2027-01-01: steps 4, 5 and 9 to run again after their change (798095c), below",
+    "Test 3 passed by EDGEweb's runs on 2027-01-01, below; the search fix waits for the owner's yes to deploy",
     "The tools' own declarations (DB6b), each tool's to do; EDGEdb works without them",
     "DB6c: Open in VS Code from edgemods.ai, and an MCP tool that hands the opening to VS Code"
    ],
@@ -298,9 +298,9 @@ window.EDGE_PHASES["EDGEdb"] = {
    "tests": [
     {
      "name": "A game file in its tool from the EDGEdb extension: the side bar's right-click, a file's tab (its path as a link, Open in ..., Open In...), a record through REDcode, and the words without REDcode (DB6a)",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "result": "Partly run by EDGEweb's script on 2027-01-01 (d0ada39; step 10 on 9dd9a07): steps 1 to 3, 6, 7, 8 and 10 as expected. Step 5 went otherwise (REDcode's CR2W editor only brought the 3D view's tab forward) and step 9 (the record came through a list of one); both changed at 798095c, with step 4: the CR2W choice is left out beside REDcode's own views, and a record opens at once unless a tool claims records. Step 10 says EDGEmat off too. Also found: embedded copies listed as extra rows of one path, folded in the search since. Steps 4, 5 and 9 to run again.",
+     "result": "Passed by EDGEweb's runs on 2027-01-01: steps 1 to 3, 6, 7, 8 and 10 on d0ada39 and 9dd9a07; step 5 (REDcode's CR2W editor only brought the 3D view's tab forward) and step 9 (a list of one) went otherwise and changed at 798095c, with step 4; steps 4, 5 and 9 then passed again on 798095c. Also found and folded: embedded copies listed as extra rows of one path (a search for prx8 now gives 15 rows, no path twice).",
      "where": "in a scratch VS Code profile on the dev PC",
      "time": "about 15 minutes",
      "cost": "nothing",
