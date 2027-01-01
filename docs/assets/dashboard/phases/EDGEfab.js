@@ -66,7 +66,7 @@ window.EDGE_PHASES["EDGEfab"] = {
    "built": "On main, not released. Weathering on a part (FMa), decals on a part (FMb), weathering recipes in the Library (FMc), a game prop on the Desk, weathered and added to a project as a copy (FMd), and the Shadow Box (what FMe became): a dark room in the running game for one object. Then game materials on a made prop's parts: by hand or by an assistant (GM1 to GM4), all parts at one press (GM6 Match Materials), each part's material edited in EDGEmat (GM7), and what is painted on a part told from the surface under it (GM8). The phase test passed in the game on 2026-12-30.",
    "left": [
     "GM1's one step in a project in the game (EF15, the owner's).",
-    "Keep as Painted (one thing on a part keeps its painted look under a game material), built 2027-01-01: its steps in VS Code and its look in the game.",
+    "Keep as Painted (one thing on a part keeps its painted look under a game material), built 2027-01-01, its steps in VS Code passed the same day: its look in the game.",
     "EDGEfab's offer to install the Shadow Box when it is first needed (settled 2027-01-01)."
    ],
    "waitsOn": [
