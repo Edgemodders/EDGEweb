@@ -13796,10 +13796,8 @@ window.EDGE_STATUS = {
       ]
      },
      {
-      "what": "A game effect opened from REDcode's Open In... and EDGEdb (EDGEfx #3)",
-      "refs": [
-       "FX38"
-      ]
+      "what": "A game effect opened from REDcode's Open In... and EDGEdb (EDGEfx #3): passed by EDGEweb's script on 2027-01-01 (FX38)",
+      "done": "2027-01-01"
      },
      {
       "what": "The owner's go",
@@ -13808,6 +13806,7 @@ window.EDGE_STATUS = {
     ],
     "gatesBy": "EDGEfx session (Claude), 2026-12-28",
     "byRun": [
+     "A game effect opened from REDcode's Open In... and EDGEdb (FX38): passed by EDGEweb's script, 2027-01-01 (7a0a167)",
      "Shatter, a shape broken into burning pieces, in Create and fx_shatter (FX36): passed by EDGEweb's runs in the game, 2026-12-31 (893620f and 9654012)",
      "Parts on a copy's page, all 7 steps with fx_parts (FX30 test 1): passed by EDGEweb's runs in the game, 2026-12-28 to 30 (step 7 on 92bc695)",
      "EDGEfx's app 0.2.3, play, stop and swap as assistants' tools in a granted test session (FX34): passed by EDGEweb's run in the game on 2026-12-30 (92bc695, REDnode 0.107.0)",
@@ -13821,18 +13820,18 @@ window.EDGE_STATUS = {
     {
      "name": "Opened from another EDGE tool: REDcode's Open In... and EDGEdb open a game effect on its EDGEfx page (EDGEfx #3)",
      "steps": 3,
-     "status": "not run",
-     "waits": "script",
+     "status": "passed",
+     "ranBy": "script",
      "ref": "FX38",
-     "note": "Built 2027-01-01 (9aedf0b), for EDGEmods' ask (EDGEfx #3, closed) on REDcode #70's settled shape: edgemodders.opens declares .effect for edgefx.openEffect, which takes a plain game path. By script: a manifest test. Waits on EDGEweb's run with REDcode at 6efd63b or later and EDGEdb; no game needed. docs/testing.md, Opened from another EDGE tool"
+     "note": "Passed by EDGEweb's script, all three steps, 2027-01-01 on 7a0a167: Open In... lists Open in EDGEfx then Open in REDcode; the lib_fire_medium page opens; EDGEdb's Open in EDGEfx opens the same page. Built 2027-01-01 (9aedf0b), for EDGEmods' ask (EDGEfx #3, closed) on REDcode #70's settled shape: edgemodders.opens declares .effect for edgefx.openEffect, which takes a plain game path. By script: a manifest test. Waits on EDGEweb's run with REDcode at 6efd63b or later and EDGEdb; no game needed. docs/testing.md, Opened from another EDGE tool"
     },
     {
      "name": "The assistants' REDbridge, ended when not used: at REDcode's Stop REDbridge and after 15 idle minutes (EDGEfx #2)",
      "steps": 4,
-     "status": "not run",
+     "status": "partly run",
      "waits": "script",
      "ref": "FX37",
-     "note": "Built 2027-01-01 (49ae071), for REDcode's ask (EDGEfx #2, closed). By script: unit tests against a stand-in REDbridge; npm run smoke:mcp. Waits on EDGEweb's run with a real assistant and REDcode's Stop REDbridge; no game needed. docs/testing.md, The assistants' REDbridge, ended when not used"
+     "note": "Steps 1 to 3 passed by EDGEweb's script, 2027-01-01 on 49ae071 (freed at Stop REDbridge, busy within 5 s of a call, started again at the next call in 6.2 s); step 4, 15 idle minutes, being watched. Built 2027-01-01 (49ae071), for REDcode's ask (EDGEfx #2, closed). By script: unit tests against a stand-in REDbridge; npm run smoke:mcp. Waits on EDGEweb's run with a real assistant and REDcode's Stop REDbridge; no game needed. docs/testing.md, The assistants' REDbridge, ended when not used"
     },
     {
      "name": "Shatter: a shape broken into burning pieces, in Create and fx_shatter (EDGEfx 0.1.1, the first slice of 3D effects)",
