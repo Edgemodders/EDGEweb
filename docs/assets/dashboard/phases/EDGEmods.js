@@ -1157,6 +1157,61 @@ window.EDGE_PHASES["EDGEmods"] = {
      "source": "EDGEmods docs/testing.md, test 11"
     }
    ]
+  },
+  "PV1": {
+   "summary": "The Project view: the REDcode project open now, in EDGEmods' side bar, with Pack, Publish the Project... and Open in REDcode, so a modder need not go back and forth to REDcode. Publishing it fills the form in from the project, zips the pack as the release file, and lists what stays out of the repository before it goes to GitHub.",
+   "built": "Asked by the owner on 2027-01-01 and built that day on main (3c74d7c): the view through REDcode's API, the project read from its folder (the project file, README, LICENSE, CHANGELOG, the pack, a card picture), the left-out list written into `.gitignore` on the modder's yes, the pack zipped laid out as the game folder, the form filled only where it has nothing better, and `mods_project` for assistants. Tested with 15 automated tests and by script on a real project (EDGEhack_Test1), read and its pack zipped.",
+   "left": [
+    "Hand test 15 in VS Code with REDcode and a small test project (MD20)"
+   ],
+   "refs": [
+    "MD20"
+   ],
+   "links": [
+    {
+     "label": "The design",
+     "url": "https://edgemodders.github.io/EDGEmods/design.html#three-more-ways-onto-edgemods-decided-2027-01-01"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEmods/testing.html#15-the-project-view-and-publishing-the-open-project"
+    }
+   ],
+   "updated": "2027-01-01",
+   "tests": [
+    {
+     "name": "The Project view, and publishing the open project: REDcode's project in EDGEmods' side bar, Pack, and Publish with the form filled in from the project and the pack zipped (PV1)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "on this PC, in VS Code with REDcode",
+     "ref": "MD20",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "EDGEmods shows the REDcode project you have open, packs it, and publishes it with the form filled in from the project.",
+     "needs": [
+      "The EDGEmods extension built from main, and REDcode",
+      "A small test project of yours that is not on GitHub yet, with a README and a LICENSE",
+      "Signed in to EDGEmods with GitHub connected (test 7 or 11). Step 6 makes a public repository under your GitHub account: stop at step 9 if you do not want that"
+     ],
+     "before": "Close any project in REDcode, then open EDGEmods in the activity bar.",
+     "steps": [
+      { "n": "1", "do": "Look at the **Project** view under Mods", "expect": "No project open, with **New Project...** and **Open REDcode**" },
+      { "n": "2", "do": "Open the test project in REDcode", "expect": "The view fills: project, version, folder, last pack (or Not packed yet), what it looks like, On GitHub: Not yet, On EDGEmods: Not yet, and Left out when published (at least `source/raw/`)" },
+      { "n": "3", "do": "**Pack** (the package icon) in the view's title", "expect": "REDcode packs; Last pack shows the time, files, size and the archive's name" },
+      { "n": "4", "do": "**Open in REDcode**", "expect": "REDcode's Project view, with the project picked" },
+      { "n": "5", "do": "Save a file in the project's `source/archive` again, then **Publish the Project...** (the cloud icon)", "expect": "After the sign-in and folder steps, a question listing what stays out of the repository (`source/raw/`, `packed/`, any log), each with why" },
+      { "n": "6", "do": "**Leave them out**, then VS Code's Publish to GitHub with a public repository", "expect": "`.gitignore` gains those lines under a comment; the repository on GitHub" },
+      { "n": "7", "do": "Go on through the App step as in test 11", "expect": "\"… has changed since its last pack\" with **Pack** and **Use the last pack**. Press **Pack**" },
+      { "n": "8", "do": "Look at the Publish tab", "expect": "A message \"Filled in from the project:\" naming the fields and where each came from; in Files, the first line \"Zipped from the pack\" with `<ModName>-<version>.zip`" },
+      { "n": "9", "do": "Check the fields; **Add** on the zipped pack; open the zip from the GitHub draft release", "expect": "`archive/pc/mod/...` at its top, nothing from `source`" },
+      { "n": "10", "do": "Ask an assistant connected to EDGEmods: \"What project do I have open?\"", "expect": "It calls `mods_project` and names the project, its version, its last pack and what is left out" },
+      { "n": "11", "do": "**Discard** the draft, or **Publish** it as a test mod", "expect": "After a publish: On GitHub shows the repository and, after **Refresh**, On EDGEmods shows **As <id>**" },
+      { "n": "12", "do": "**Look:** is the Project view enough that you did not need to go back to REDcode to publish?", "expect": "Yes or no, and what it lacks" }
+     ],
+     "report": "The step that went otherwise, with the EDGEmods output channel's lines (they name the zip and its size).",
+     "source": "EDGEmods docs/testing.md, test 15"
+    }
+   ]
   }
  }
 };
