@@ -393,9 +393,9 @@ window.EDGE_PHASES["REDcode"] = {
   },
   "GV": {
    "summary": "The game runs inside a VS Code tab, beside the code. **REDcode: Run Game in Tab** starts it windowed at the tab's size and keeps its window over the tab. The tab has a **Size** list and a release key, Ctrl+Alt+Backspace, that gives the mouse back to VS Code.",
-   "built": "Released in REDcode 0.10.20 on 2026-12-20, over REDbridge's `window.*` in place of the helper script, with `REDcodeApi.gameTab` for other tools such as EDGEfx (#58). Its test on the real game passed the same day (the owner, GT-1 to GT-10 and the retests: RC50, RC51). Before that, on the script, G2 passed (the owner, 2026-11-23, steps 1 to 8; its retests R1 and R2 passed on 2026-11-29). The Size list, which goes through the `redcode` REDnode package 0.3.0, passed S1 to S5 and the retest R6 on 2026-11-29.",
-   "left": ["GT-R7 and GT-R8, the retest of a size picked in the tab (fixed 2026-12-30, 2b87bbd: the game is let out of the tab for each pick and taken back at the new size)."],
-   "waitsOn": ["The owner's yes for EDGEweb's test editor to use the real REDcode folder (RC66); a script then runs both."],
+   "built": "Released in REDcode 0.10.20 on 2026-12-20, over REDbridge's `window.*` in place of the helper script, with `REDcodeApi.gameTab` for other tools such as EDGEfx (#58). Its test on the real game passed the same day (the owner, GT-1 to GT-10 and the retests: RC50, RC51). Before that, on the script, G2 passed (the owner, 2026-11-23, steps 1 to 8; its retests R1 and R2 passed on 2026-11-29). The Size list, which goes through the `redcode` REDnode package 0.3.0, passed S1 to S5 and the retest R6 on 2026-11-29. Since then a size picked in the tab always fits (2b87bbd: the game is let out of the tab for each pick and taken back at the new size); GT-R7 and GT-R8 passed by EDGEweb's run on 2027-01-01. That goes out with the next release.",
+   "left": [],
+   "waitsOn": [],
    "notes": "Closing the tab leaves the game running: the owner chose to keep it so on 2026-11-29. Never test the helper on another program's windows: a Notepad stand-in was left hung on 2026-11-22.",
    "links": [
     { "label": "Design: the game in an editor tab", "url": "https://edgemodders.github.io/REDcode/design/game-view.html" },
