@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEwave"] = {
- "checkedBy": "EDGEwave session, 2027-01-01 (A5 and A6 written; A4 released). Earlier: EDGEwave session, 2026-12-30 (A4 written, done; from EDGEwave's docs/testing.md at main)",
+ "checkedBy": "EDGEwave session, 2027-01-01 (A5 built, its test written). Earlier: EDGEwave session, 2027-01-01 (A5 and A6 written; A4 released)",
  "phases": {
   "#13": {
    "summary": "Other tools (REDcode's Lip Sync tab, an assistant) ask EDGEwave to speak one line for a character with ElevenLabs, and get the WAV back with the time of every letter, so a face can move its mouth to it. EDGEwave keeps one list of character voices and asks once per tool before it spends your credits.",
@@ -377,11 +377,10 @@ window.EDGE_PHASES["EDGEwave"] = {
   },
   "A5": {
    "summary": "Find the sounds of the game's things: which sounds a weapon, vehicle or door plays, and each radio station's tracks, read from the player's own game.",
-   "built": "Not built yet. Plan agreed with the owner 2026-12-31; the spike the same day: the game's audio metadata (base and ep1 cooked_metadata.audio_metadata) reads whole through REDcode, with an item's events per action (the katana's equip, block and hits) and 18 radio stations with their DJ and track events. Subtitles, scenes and V's gender, A5's first items, came with A4 (0.6.0).",
+   "built": "On main, not released (e29632a, 2027-01-01): Sound Search's object: (the events a weapon, vehicle, door or other thing plays, by its audio entry's name) and radio: (a station's tracks), and an event's Used by list; MCP sound_search the same. From the game's audio metadata (base and ep1 cooked_metadata.audio_metadata) through REDcode. Subtitles, scenes and V's gender came with A4 (0.6.0).",
    "left": [
-    "Step 1: Objects in Sound Search, an item by name with its events, and an event's objects",
-    "Step 2: Radios, each station with its tracks, a track played in the Hear tab",
-    "A hand test for each step"
+    "Its test, by EDGEweb's script",
+    "Later: TweakDB item names beside the audio entries, browse lists, a station's track list played"
    ],
    "waitsOn": [],
    "notes": "Not checked yet: how TweakDB's 16 stations map to the metadata's names (by name, not index; HKGN has no obvious match), and which radio track events have recordings EDGEwave can play.",
@@ -392,7 +391,58 @@ window.EDGE_PHASES["EDGEwave"] = {
     }
    ],
    "updated": "2027-01-01",
-   "tests": []
+   "tests": [
+    {
+     "name": "Objects and radios (A5)",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "10 minutes",
+     "cost": "nothing",
+     "what": "Sound Search finds an item's sounds and a station's tracks, and says who plays an event.",
+     "needs": [
+      "EDGEwave main e29632a or later, F5",
+      "A REDcode project open; any REDbridge REDcode bundles"
+     ],
+     "steps": [
+      {
+       "n": 1,
+       "do": "Open Sound Search, search object:katana",
+       "expect": "The first time, a notice reading which sounds the game's things and radio stations play; then w_melee_katana_equip, _impact_block, _impact_basic and more"
+      },
+      {
+       "n": 2,
+       "do": "Pick w_melee_katana_equip",
+       "expect": "Used by lists the katana's audio entries, each melee weapon configuration: equip sound"
+      },
+      {
+       "n": 3,
+       "do": "Click audio_melee_metadata_katana in Used by",
+       "expect": "The search becomes object:audio_melee_metadata_katana: the katana's 19 events"
+      },
+      {
+       "n": 4,
+       "do": "Search radio:att_rock",
+       "expect": "The station's 15 tracks, such as mus_radio_01_att_rock_chippin_in"
+      },
+      {
+       "n": 5,
+       "do": "Pick mus_radio_01_att_rock_chippin_in",
+       "expect": "Used by starts with Radio radio_station_01_att_rock (a track), then the playlists that play it, such as radio_playlist_afterlife_default"
+      },
+      {
+       "n": 6,
+       "do": "Search object:att_rock",
+       "expect": "Nothing: a station is radio:"
+      },
+      {
+       "n": 7,
+       "do": "MCP sound_search with object:katana",
+       "expect": "The same events, each with usedBy and usedCount"
+      }
+     ]
+    }
+   ]
   },
   "A6": {
    "summary": "EDGEwave inside the rest of the EDGE platform: assistants (MCP), playing events in the running game through REDnode, and sounds in REDnode packages.",

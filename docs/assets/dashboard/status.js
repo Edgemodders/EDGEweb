@@ -6787,8 +6787,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "A5",
-      "title": "Voices and objects: subtitles, scenes and V's gender came with A4; left, objects (an item's sounds) and radios (a station's tracks), from the game's audio metadata (plan agreed 2026-12-31, spike done)",
-      "status": "in progress"
+      "title": "Voices and objects: subtitles, scenes and V's gender came with A4; objects and radios built 2027-01-01 as a first cut (Sound Search's object:, radio:, Used by, from the game's audio metadata), its test to run",
+      "status": "built, tests pending"
      },
      {
       "id": "A6",
@@ -6798,12 +6798,26 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.6.1",
-    "state": "nothing gathered",
-    "needs": [],
-    "gates": [],
+    "version": "0.7.0",
+    "state": "building",
+    "needs": [
+     "A5: objects and radios in Sound Search (built 2027-01-01, test to run)",
+     "The bank index's output names REDbridge 0.26.0"
+    ],
+    "gates": [
+     {
+      "what": "EDGEweb's run of Objects and radios (A5)"
+     },
+     {
+      "what": "The smoke test whole on main, on a quiet PC"
+     },
+     {
+      "what": "The packaged test on the release's .vsix, and the owner's go",
+      "go": true
+     }
+    ],
     "byRun": [],
-    "gatesBy": "EDGEwave, 2026-12-31 (0.6.0 released the same day; its Open VSX upload waits on EW17)"
+    "gatesBy": "EDGEwave, 2027-01-01"
    },
    "handTests": [
     {
@@ -6949,6 +6963,13 @@ window.EDGE_STATUS = {
      "waits": "nothing",
      "note": "Passed by EDGEweb's run 2026-12-30 evening, all 7 steps (b0a61c9's .vsix in a trial EDGEkit, REDcode main 385fd3f, a REDbridge built from main; step 7 with REDbridge 0.25.0: off, said once). Sounds played in the editor, counted by their clocks; nobody listened. The bank index itself works once REDcode bundles a REDbridge with #33.",
      "ranBy": "script"
+    },
+    {
+     "name": "Objects and radios (A5)",
+     "steps": 7,
+     "status": "not run",
+     "waits": "script",
+     "note": "Built 2027-01-01 (main e29632a): Sound Search's object: and radio: and an event's Used by, from the game's audio metadata; MCP sound_search the same. Unit tests pass; the index checked by script on game 2.51 (8,130 events used by 2,426 things and 18 stations). Any REDbridge REDcode bundles will do."
     }
    ],
    "ownerSpotTests": [],
@@ -7063,7 +7084,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2026-12-31 (0.6.0 released: Marketplace, GitHub, Nexus; Open VSX refused until the publisher agreement, EW17; A5 in progress). Earlier: EDGEwave session, 2026-12-31 (packaged pre-check passed by EDGEweb's run; 0.6.0 waits only on the owner's go). Earlier: EDGEwave session, 2026-12-30 evening (the sound banks passed by EDGEweb's run; 0.6.0 waits only on the packaged test and the owner's go)",
+   "checkedBy": "EDGEwave session, 2027-01-01 (A5 built, its test waits on EDGEweb's script; 0.6.0's Open VSX waits on EW17). Earlier: EDGEwave session, 2026-12-31 (0.6.0 released: Marketplace, GitHub, Nexus; Open VSX refused until the publisher agreement, EW17; A5 in progress)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,
