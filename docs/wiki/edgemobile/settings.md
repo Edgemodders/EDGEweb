@@ -4,7 +4,7 @@ nav_title: Settings
 section: EDGEmobile
 order: 7
 description: "Every EDGEmobile setting and button: Settings on the phone, the Connect window's tunnel buttons, Paired phones, Start the tunnel when the game starts, The phone in the game with its sliders, EDGEphone's key and permission in REDnode's Mod Manager, and where each is kept."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # <span class="y">Settings</span>
@@ -79,7 +79,8 @@ With **In V's hand** chosen, more appears:
 | Switch **EDGEphone** on | Its row | The phone in the game. It needs EDGEmobile on |
 | **Pin to HUD** for EDGEphone | EDGEphone's details | Keeps the phone on screen while you play, with the overlay closed. See [Using the phone in the game](../edgephone/using.html#keep-it-on-screen-while-you-play) |
 | **Key** for EDGEphone: **Take out or put away the phone in V's hand** | EDGEphone's details, under **Keys EDGEphone listens for while you play** (not **Key ... Set a key**, REDnode's key for opening EDGEphone's window) | **F6** by default. Change, remove or reset it there. Only with **In V's hand** chosen |
-| **Solo mode** permission for EDGEphone | EDGEphone's details, **Permissions** | Lets you tap the screen of the phone in V's hand. While V holds the phone, EDGEphone shows only its own windows. Off, the phone in V's hand is to look at only |
+| **Immersive mode** permission for EDGEphone | EDGEphone's details, **Permissions** | Lets you tap the screen of the phone in V's hand with only the phone in view (REDnode 0.107.4 or later) |
+| **Solo mode** permission for EDGEphone | EDGEphone's details, **Permissions** | With a REDnode older than 0.107.4: lets you tap the screen of the phone in V's hand. While V holds the phone, EDGEphone shows only its own windows. Off, the phone in V's hand is to look at only |
 
 ## Where it is all kept
 

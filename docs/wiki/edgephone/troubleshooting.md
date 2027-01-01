@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEphone
 order: 7
 description: "What to do when EDGEphone says it needs EDGEmobile, doesn't take clicks, the phone in V's hand doesn't come out or shows no screen, the key F6 does nothing, and, for modders, when an app's icon is missing, its page is blank, a call fails, news doesn't arrive or a change doesn't show."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # Troubleshooting <span class="y">EDGEphone</span>
@@ -44,9 +44,10 @@ Find what you see in the left column. For connecting a real phone, see [EDGEmobi
 | V takes the phone out but no screen shows on it | EDGEphone's window must be open: open EDGEphone and switch on its **Pin to HUD**. Also check EDGEphone is switched on |
 | The screen is turned, flipped, too big or beside the phone's display | Open **The screen's place on the phone** in EDGEmobile's window and move the sliders, or press **Back to the measured place**. See [The screen's place](in-vs-hand.html#the-screens-place-on-the-phone) |
 | **F6** does nothing | The key works only with **Show the phone** set to **In V's hand**, the overlay closed, a save loaded and no menu open. Check the key in EDGEmobile's window: it says which key it is, or why there is none (for example, another app has F6). Change it in the Mod Manager, in EDGEphone's details under **Keys EDGEphone listens for while you play**, the row **Take out or put away the phone in V's hand** (not **Key ... Set a key** above it, which is REDnode's key for opening EDGEphone's window). Not run in the game yet |
-| No cursor once the phone is out | Allow EDGEphone's **solo mode** in the Mod Manager (EDGEphone, **Permissions**). EDGEmobile's window says so too. Not run in the game yet |
+| No cursor once the phone is out | Allow EDGEphone's **immersive mode** in the Mod Manager (EDGEphone, **Permissions**; REDnode 0.107.4 or later), or its **solo mode** with an older REDnode. EDGEmobile's window says which. Not run in the game yet |
 | Taps on the phone's screen don't reach an app | Not tested in the game yet. Try tapping the home screen's icons first, and please [report](https://github.com/Edgemodders/EDGEmobile/issues) what happens |
-| Other apps' windows vanish while V holds the phone | That is solo mode, which comes with the cursor. They come back when the phone is put away |
+| Other apps' windows vanish while V holds the phone | That is immersive mode (or solo mode), which comes with the cursor. They come back when the phone is put away |
+| Taps land beside where you click | Switch on **Show where taps land** in EDGEmobile's window and see where the rings fall; please [report](https://github.com/Edgemodders/EDGEmobile/issues) which way and how far. Being looked into |
 | The cursor went, but the phone is still out | You pressed **F10** or clicked away, which gives the mouse back. Press **F6** to put the phone away |
 | A man V | Not supported yet: V's animations are made for a woman V. Use **On screen** |
 | V can't draw a weapon or turn the view | Normal while V holds the phone. Put it away |

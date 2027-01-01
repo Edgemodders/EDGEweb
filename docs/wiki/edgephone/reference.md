@@ -4,7 +4,7 @@ nav_title: Reference
 section: EDGEphone
 order: 6
 description: "A summary of everything a mobile app for EDGEmobile can use: the folders, every mobile-app.json field, every /mobile.js call and event, the phone's styles, the package's mobile function and its news, media addresses, and the limits and rules, with links to the full guide for modders."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # Mobile app <span class="y">reference</span>
@@ -45,7 +45,7 @@ The phone lists every folder in `mobile-apps/` whose `mobile-app.json` it can re
 | `icon` | No | A 64 × 64 picture inside the folder (SVG, PNG or WebP). Without one, or if the file is missing, the icon is blank. The phone's icons have a cut top-right corner |
 | `package` | No | The id of the REDnode package that answers the app. Without it, `mobile.call` fails with "… has no package on the PC." |
 | `version`, `author`, `description` | No | Read and kept, not shown to players yet |
-| `requires` | No | The EDGEmobile version the app needs, such as `{ "edgemobile": ">=0.2.0" }`. EDGEmobile 0.2.1 doesn't check it yet: write it for players and for later versions |
+| `requires` | No | The EDGEmobile version the app needs, such as `{ "edgemobile": ">=0.2.0" }`. EDGEmobile 0.2.2 doesn't check it yet: write it for players and for later versions |
 
 File names inside the app may use letters, digits, `-`, `_`, `.` and `/` only.
 
@@ -156,5 +156,6 @@ A paired phone reaches the PC through the private web address, which only phones
 | between 0.1.0 and 0.2.0 | `mobile.share` and `mobile.canShare` |
 | 0.2.0 | `mobile.dial`, `mobile.message`, `mobile.open`, the `visible` event; apps kept open; Esc; the home bar; pages |
 | 0.2.1 | Nothing new for apps (the key and taps in V's hand) |
+| 0.2.2 | Nothing new for apps (the key F6, immersive mode, the key on screen) |
 
 None of these is released yet: the first release will carry all of them.

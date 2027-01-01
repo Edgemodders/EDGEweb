@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEmobile
 order: 1
 description: "What EDGEmobile needs, how to build its zip while it is not released, what goes where in the game folder, switching it on in REDnode's Mod Manager, the first fetch of the tunnel program, where it keeps things, updating and removing."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # Install and set up <span class="y">EDGEmobile</span>
@@ -75,7 +75,7 @@ Nothing of the game's own is changed.
 
 To keep the phone on screen while you play, use **Pin to HUD** on EDGEphone in the Mod Manager: see [Using the phone in the game](../edgephone/using.html).
 
-EDGEphone asks for one permission, **solo mode**. It is only for tapping the phone's screen while V holds it, and you can leave it off until you try that: see [The phone in V's hand](../edgephone/in-vs-hand.html#tapping-its-screen).
+EDGEphone asks for two permissions, **immersive mode** (REDnode 0.107.4 or later) and **solo mode** (for an older REDnode). They are only for tapping the phone's screen while V holds it, and you can leave it off until you try that: see [The phone in V's hand](../edgephone/in-vs-hand.html#tapping-its-screen).
 
 ## Get cloudflared
 

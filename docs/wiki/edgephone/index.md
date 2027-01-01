@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEphone
 order: 0
 description: "EDGEphone, the phone in Cyberpunk 2077 that runs EDGEmobile's OS: on your screen or in V's hand. And the place to start building mobile apps for it, with quickstarts, coding examples and a tutorial."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # EDGE<span class="y">phone</span>
@@ -54,14 +54,14 @@ You need to know a little HTML and JavaScript. For the package side, REDnode's [
 
 ## Status
 
-**0.2.1, with EDGEmobile 0.2.1, not released (2026-12-30).** EDGEphone asks for REDnode 0.105.1 or later and EDGEmobile 0.2.1 or later.
+**0.2.2, with EDGEmobile 0.2.2, not released (2026-12-31).** EDGEphone asks for REDnode 0.105.1 or later and EDGEmobile 0.2.1 or later; immersive mode and the key on screen need REDnode 0.107.4.
 
 | Part | Built | Tested |
 |---|---|---|
 | The phone on screen: the red frame, dragging it by its edges, Pin to HUD, clicks and typing on its screen | Yes | Passed in the game (October and November 2026) |
 | The home bar, apps kept open, Esc | Yes (0.2.0) | Passed in the game by a scripted run (2026-12-30) |
 | The phone in V's hand, taken out from EDGEmobile's window, its screen on the phone, the screen's place | Yes (0.2.0) | Passed by scripted runs in the game (2026-12-28 and 29), with a woman V |
-| The key **F6**, tapping the screen in V's hand, Esc to put it away | Yes (0.2.1, 2026-12-30; F6 since 0.2.2) | Checked outside the game; **not run in the game yet** |
+| The key **F6**, tapping the screen in V's hand in immersive mode, Esc to put it away | Yes (0.2.2, 2026-12-31) | **Passed** in the game on 2026-12-31, but for taps landing exactly where you click and the key on screen |
 | A man V | No | V's animations are for a woman V so far |
 | Mobile apps: the manifest, the frame, `/mobile.js`, the bridge to a package | Yes | The parts from 0.1.0 passed in the game and on Android (2026-11-10). `dial`, `message`, `open` and the `visible` event (0.2.0) passed checks outside the game in a browser; `open` and `visible` also as part of the in-game run. `share` passed on Android with another app (2026-11-21) |
 
