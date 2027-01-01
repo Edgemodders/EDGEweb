@@ -364,7 +364,7 @@ window.EDGE_STATUS = {
     "request"
    ],
    "created": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEhack",
@@ -384,7 +384,7 @@ window.EDGE_STATUS = {
     "watch"
    ],
    "created": "2026-10-15",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "repo": "EDGEkit",
@@ -879,6 +879,16 @@ window.EDGE_STATUS = {
    ],
    "created": "2026-12-31",
    "updated": "2027-01-01"
+  },
+  {
+   "repo": "REDnode",
+   "number": 84,
+   "title": "A stop for V's workspot that gives V back at once (today about 2.5 s after the call)",
+   "labels": [
+    "request"
+   ],
+   "created": "2027-01-01",
+   "updated": "2027-01-01"
   }
  ],
  "tools": [
@@ -1091,7 +1101,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.106.3",
    "lastTagDate": "2026-12-30",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 32,
+   "commitsSinceTag": 43,
    "sessions": [
     "REDnode, EDGEHack & REDagent",
     "rednode-95"
@@ -2725,7 +2735,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.10.20",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 199,
+   "commitsSinceTag": 207,
    "sessions": [
     "REDcode"
    ],
@@ -5317,11 +5327,11 @@ window.EDGE_STATUS = {
    "group": "Core toolkits",
    "role": "Mod manager: a library of mods outside the game folder, deployed with hardlinks; extension, command line and MCP server",
    "stage": "released",
-   "version": "0.37.1",
+   "version": "0.38.0",
    "lastTag": "v0.37.1",
    "lastTagDate": "2026-12-31",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 36,
+   "commitsSinceTag": 40,
    "sessions": [
     "EDGEdeck"
    ],
@@ -5887,7 +5897,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.14.2",
    "lastTagDate": "2026-12-31",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 3,
+   "commitsSinceTag": 4,
    "sessions": [
     "EDGEbuilder"
    ],
@@ -7147,7 +7157,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.5.0",
    "lastTagDate": "2026-12-20",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 93,
+   "commitsSinceTag": 98,
    "sessions": [
     "EDGEmat"
    ],
@@ -8615,11 +8625,11 @@ window.EDGE_STATUS = {
    "group": "Specialist toolkits",
    "role": "Quickhack editor: edits and creates quickhacks as TweakXL and ArchiveXL files",
    "stage": "released",
-   "version": "0.1.7",
+   "version": "0.1.8",
    "lastTag": "v0.1.7",
    "lastTagDate": "2026-12-31",
-   "lastCommit": "2026-12-31",
-   "commitsSinceTag": 2,
+   "lastCommit": "2027-01-01",
+   "commitsSinceTag": 5,
    "sessions": [
     "REDnode, EDGEHack & REDagent"
    ],
@@ -9838,7 +9848,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.2.1",
    "lastTagDate": "2026-11-26",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 288,
+   "commitsSinceTag": 300,
    "sessions": [
     "EDGEfab"
    ],
@@ -14720,7 +14730,7 @@ window.EDGE_STATUS = {
    "lastTag": "v0.1.0",
    "lastTagDate": "2026-11-12",
    "lastCommit": "2027-01-01",
-   "commitsSinceTag": 2940,
+   "commitsSinceTag": 2980,
    "sessions": [
     "EDGEweb",
     "edgeweb-6c"
