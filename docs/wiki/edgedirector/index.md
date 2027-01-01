@@ -91,7 +91,7 @@ Not built yet: packing a scene into a mod other players install, and V acting in
 
 ## Status
 
-**Version 0.0.101 with the game app 0.15.0, not released (2027-01-01).** The camera track is new in it, with shots that move (tested in the editor and in the game on 2026-12-31). Its newest part, [V as an actor](actors.html#actors), is built and tested by script in the editor, not in the game yet. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
+**Version 0.0.102 with the game app 0.15.1, not released (2027-01-01).** The camera track is new in it, with shots that move (tested in the editor and in the game on 2026-12-31). Its newest part, [V as an actor](actors.html#actors), is built and tested by script in the editor and in the game (2027-01-01): it works, and the game gives V back about two seconds after Stop. Its tests in the game ran on game 2.51 on 2026-12-28, with REDnode 0.105.3 and the game app 0.12.1; the table says what each showed. The tool was named EDGEdir until 2026-12-02, and its app in the game "EDGE Director" until 2026-11-30: scenes, settings and the Desk made under the old name are described under [Troubleshooting](troubleshooting.html#the-old-name).
 
 | Part | Built | Tested |
 |---|---|---|
