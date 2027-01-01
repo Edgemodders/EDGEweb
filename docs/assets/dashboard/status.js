@@ -13038,6 +13038,11 @@ window.EDGE_STATUS = {
      "ref": "ES22",
      "what": "Say yes to putting two test builds in the game, through EDGEdeck, with the game closed: EDGEspace for REDnode 0.1.1, which holds saves back while V is in a level, in place of 0.1.0; and the second build of the level Blackwall, whose walls stop V, in place of the first. Both are in EDGEdeck's library, switched off. EDGEweb then runs the 12 steps",
      "since": "2026-12-31"
+    },
+    {
+     "ref": "ES23",
+     "what": "Nothing needed: test E6, the editor's view goes to an added model too small to see (4 steps, no game). EDGEweb can run it by script, or run it yourself from the Current Tests page",
+     "since": "2026-12-31"
     }
    ],
    "risks": [
