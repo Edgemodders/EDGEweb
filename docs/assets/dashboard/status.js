@@ -5169,7 +5169,10 @@ window.EDGE_STATUS = {
     "needs": [
      "installRelease and releaseMod in EDGEdeck's API, so EDGEanim installs and updates its app through EDGEdeck, and a one-mod deploy takes out what only an older version had (merged 13d55df; test 69 passed by EDGEweb's run)",
      "Connect an Assistant also connects Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file (merged 9f7d01f; test 68: Claude Desktop and the Look left for the owner, the other four skipped, the owner has none)",
-      "An EDGEmobile phone app is a REDnode app under Mods, not a framework; Switch version... in the details and the right-click menu (main ec93f95 to e8cd0a7; test 74 by EDGEweb's script)"
+     "A changed file of a mod that is off: Keep leaves it in the game, no longer EDGEdeck's; the question offers Take it out; Pending says it changed (main e3c9cb4; test 72 by EDGEweb's script)",
+     "REDbridge ends after 5 minutes without an archive read (about 1 GB a window before), and \"1 file\" for \"1 files\" (main 11a9315, 0f1dc66; test 73 by EDGEweb's script)",
+     "The game's version read from Cyberpunk2077.exe in JavaScript, not PowerShell: about 2 s sooner (main 81de688; the first piece of the Linux work, #21; smoke)",
+     "An EDGEmobile phone app is a REDnode app under Mods, not a framework; Switch version... in the details and the right-click menu (main ec93f95 to e8cd0a7; test 74 by EDGEweb's script)"
     ],
     "state": "gated",
     "gates": [
