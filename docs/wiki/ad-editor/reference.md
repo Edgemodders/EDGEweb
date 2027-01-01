@@ -80,6 +80,7 @@ Pictures go into the game at up to twice the size they are drawn at. So a pictur
 | **Not applied yet** | The game's files have not been made from it |
 | **In the project** | The files are there and up to date. They reach the game with [Pack and Install](../redcode/pack-install.html) |
 | **Changed since Apply** | You changed the ad afterwards. Press **Apply** again |
+| **Game updated** | The game was updated since, and the ad has a screen under **On This Screen**. Press **Apply** again |
 | **Making** | It is writing the files |
 
 | Button | What it does |

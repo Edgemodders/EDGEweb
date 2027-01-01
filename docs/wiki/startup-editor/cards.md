@@ -61,7 +61,7 @@ Every layer also has **Opacity**, its **Place** and its **Time**, and the button
 - **Fill Screen** makes a picture as large as the screen. What does not fit is cut off.
 - **Own Size** shows one pixel of the picture as one pixel of a 4K screen (3840 x 2160). A picture that is drawn larger than that gets soft. For a picture over the whole screen, 3840 x 2160 is best and 1920 x 1080 is good on most screens.
 - A picture with see-through parts (a PNG) keeps them.
-- Add pictures with the **Picture** button. A picture dropped on a card is refused, since this page takes dropped files as videos.
+- Add pictures with the **Picture** button, or drag one from Windows Explorer onto the page while the card is picked, hold `Shift` and let go.
 
 **Fonts.** A text uses one of the game's own fonts: Rajdhani, Orbitron, Industry, Blender, Arame, Digital Readout, Arial, Rajdhani Cyrillic or Mgen+ (Japanese). A letter that the font does not have shows here in another font, and may be missing in the game. For Cyrillic pick **Rajdhani Cyrillic**, for Japanese **Mgen+ (Japanese)**. Your texts are not translated: every player sees what you typed.
 
@@ -75,7 +75,7 @@ For exact places, type into the numbers under **Place**. A card is **1024 wide a
 |---|---|---|
 | **Across** | The layer's middle, from the left edge | `512` |
 | **Down** | The layer's middle, from the top | `288` |
-| **Width**, **Height** | Its size. A text keeps its form, and its letters grow with it. Any other layer stretches | The whole card is `1024` by `576` |
+| **Width**, **Height** | Its size. A text and a picture keep their form: type one, and the other follows. A text's letters grow with it. Boxes and gradients take any size | The whole card is `1024` by `576` |
 | **Turn** | In degrees | `0` is upright |
 
 The line "Larger than the screen: its ends are cut off." means a text is too wide. Make **Size** smaller, or begin a new line in **Words**.

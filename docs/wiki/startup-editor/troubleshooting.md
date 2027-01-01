@@ -44,7 +44,8 @@ For videos see also [What the editor says](videos.html#what-the-editor-says) on 
 |---|---|
 | `Ctrl+Z` takes back only letters in a box | The cursor is in that box. Press Enter to leave it, or click the picture, and press `Ctrl+Z` again |
 | A dropped file opens in a tab of its own | Hold `Shift` while you let go of it |
-| "... is not a video that can be added. Drop an MP4 or a .bk2." for a picture | A picture can be dropped only while **Menu Panel** or **Menu Logo** is picked. For a card use the **Picture** button under the card's picture |
+| "... is not a video that can be added. Drop an MP4 or a .bk2, or pick a card first." | A picture goes onto a card, or in the place of **Menu Panel** or **Menu Logo**. Click one of those in the list first, then drop it |
+| It says "Game updated" | The game was updated since your last **Apply**, and your files hold parts of the older one. Press **Apply**, then pack and install again |
 | **Alt+Up** and **Alt+Down** move a layer, not the row | The cursor is in the card. Click the row's name in the list first, or use **Up** and **Down** in the card's settings |
 | A letter shows in another font | The font you picked does not have it, and the game may show nothing there. Pick another font. For Cyrillic and Japanese there are fonts of their own |
 | The preview of a `.bk2` is empty | This page cannot play Bink. The game can |

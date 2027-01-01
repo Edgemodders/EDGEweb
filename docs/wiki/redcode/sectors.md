@@ -95,6 +95,7 @@ Under the picked line, **Links** names everything the picked thing is tied to. C
 | **Transform** | For one copy of an instanced mesh: its own transform |
 | **2 placements** | When more than one entry places the same node, such as a fan placed twice: selects them all |
 | The files | The mesh and the other files it uses. Each opens in REDcode, the mesh in its 3D view |
+| **Show My Ad** | For an ad screen: asks which of your project's ads this one screen shows, and opens it in the [Ad Editor](../ad-editor/where.html#from-a-sectors-3d-view) |
 | **Open Its Sector** | For a [layer's](#overlaps-the-sectors-that-reach-in) thing: opens its own sector in a tab, with it picked |
 
 It works the other way too: in the tree, right-click a node or one of its inner records and pick **Select Placements in 3D**. The view goes to 3D with every entry that places it selected.

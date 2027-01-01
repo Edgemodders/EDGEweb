@@ -39,7 +39,7 @@ White lines on black, yellow for what is picked. Project: `high_contrast`.
    | **Good** | `#7dff9b` | 100% | 16.6 to 1 |
    | **Text** | `#ffffff` | 100% | 21.0 to 1 |
 
-2. Click **Background**, then **Gradient**. On the right, click the first color box and type red 20, green 22, blue 26. Click the second and type 0, 0, 0.
+2. Click **Background**, then **Gradient**. On the right, type `#14161a` into the first color's text field and `#000000` into the second's, and press Enter after each.
 3. Drag **Game's lines** to 0%.
 4. Click **Fonts**, then **Main**, and drag **Size** to 105%.
 

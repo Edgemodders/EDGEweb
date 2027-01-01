@@ -69,13 +69,13 @@ The preview shows no subtitle, so you see this one in the game.
 
 1. At the top left, click **Background**.
 2. Under **Start from**, click **Harbor**. It has three colors.
-3. On the right, click the first color box. A color window opens. Type the numbers of the first row in its boxes for red, green and blue, and close it with OK. Do the same for the other two.
+3. On the right, each color has a box and a text field. Type these into the three fields, and press Enter after each.
 
-   | Color | Red | Green | Blue |
-   |---|---|---|---|
-   | 1, at the start | 22 | 52 | 74 |
-   | 2, in the middle | 12 | 26 | 40 |
-   | 3, at the end | 4 | 7 | 12 |
+   | Color | Type |
+   |---|---|
+   | 1, at the start | `#16344a` |
+   | 2, in the middle | `#0c1a28` |
+   | 3, at the end | `#04070c` |
 
 4. Under **Over it**, drag **Game's lines** to 0%. The background is now smooth.
 5. Drag **Dark edges** to 25%.

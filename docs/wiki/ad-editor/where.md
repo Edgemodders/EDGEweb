@@ -91,7 +91,7 @@ Want the ad on this screen only? Press **None** under **In the City**.
 **What happens in the game.** The mod takes the game's screen out and puts an exact copy in its place, with your ad named on it. So:
 
 - Two mods that want the same screen get in each other's way. So does a mod that replaces that whole piece of the city.
-- After a game update, REDcode finds the screen again by its place when you press **Apply**. If the screen is gone, a message asks you to take it out of the list and pick another.
+- After a game update the top bar says **Game updated**. Press **Apply**: REDcode finds the screen again by its place. If the screen is gone, a message asks you to take it out of the list and pick another.
 
 Some screens cannot be picked:
 

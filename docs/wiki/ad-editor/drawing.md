@@ -60,7 +60,7 @@ The exact numbers are at the right, under **Place in 16:9**:
 | Number | Means |
 |---|---|
 | **Across**, **Down** | The middle of the layer, from the left edge and from the top |
-| **Width**, **Height** | Its size |
+| **Width**, **Height** | Its size. Pictures, videos and texts keep their form: type one, and the other follows |
 | **Turn** | In degrees |
 
 An ad is measured in its own pixels. A 16:9 screen is 1024 across and 576 down, so its middle is `512` and `288`. The game draws it larger on a large screen: the numbers are for placing things, not for sharpness.
@@ -137,6 +137,7 @@ You draw in one of them, the **ad's own shape**. For a new ad that is 16:9. The 
 |---|---|
 | A picture or video that fills the screen | Fills that one too, and loses what does not fit. It is never squeezed |
 | A box or gradient that fills the screen | Is stretched to fill that one |
+| A box or gradient from one edge to the other, such as a band behind words | Reaches both edges there too |
 | Everything else | Keeps about its size, and is made smaller where it would be wider than 94% of the screen. It stays as far from the nearest edge as it was, or in the middle if it was in the middle |
 
 Look at them with **All Shapes**. A click on one opens it.
@@ -153,8 +154,6 @@ That layer now has a place of its own in this shape: "Placed by hand in this sha
 To leave a layer out of one shape, pick the layer and untick **Show in 9:16** further down at the right. A long line of small print is a good thing to leave out of **1:3.3**.
 
 What you change in any shape besides places (words, colors, opacity, the order) changes in all of them. So does adding a layer.
-
-**A band as wide as the screen** does not reach the edges in the other shapes, because of the 94%. Widen it by hand in those you care about: in **9:16** the screen is 576 across, so type `576` into **Width** and `288` into **Across**.
 
 ### Leave shapes out
 

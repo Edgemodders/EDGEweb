@@ -41,7 +41,7 @@ Try it with a blue one:
 1. Under **Start from**, click **Harbor**.
 2. On the preview there is a dashed line with a large circle at each end. Drag the upper circle into the top right corner, and the lower one into the bottom left corner.
 3. On the right, under **Gradient**, click **Round**, and look. Then click **Straight** again.
-4. On the right, click the first color box. A color window opens. Give it red 22, green 52, blue 74.
+4. On the right, click in the text field beside the first color box, type `#16344a` and press Enter.
 
 **You should see** the gradient follow each step.
 
@@ -53,7 +53,8 @@ Try it with a blue one:
 | **Round** | The colors run outwards: the first circle is the middle, the second is the edge |
 | A large circle on the preview | Moves an end of the line |
 | A small square on the line | A color between the ends. Drag it along the line |
-| The color box on the right | Changes the color |
+| The color box on the right | Opens a color window |
+| The text field beside it | Takes a color as `#16344a`, or in short as `#3bd` |
 | The slider beside it | Moves the color along the line. It stops at its neighbors |
 | **Remove** | Takes the color out. Two always stay |
 | **Add Color** | Adds one in the widest gap, up to five |

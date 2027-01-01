@@ -62,7 +62,7 @@ The editor copies the file into your project, into `source/raw/startup`. Your ow
 
 | | Before the menu | Behind the menu |
 |---|---|---|
-| Shape | 16:9, the screen's. How the game shows another shape here has not been tried, so add black bars in your video editor if you need them | Any. **Fill** or **Fit** decides: see [Fill or Fit](main-menu.html#fill-or-fit) |
+| Shape | 16:9, the screen's. Another shape is shown whole, in the middle, with black beside it. That part has not been tried in the game yet | Any. **Fill** or **Fit** decides: see [Fill or Fit](main-menu.html#fill-or-fit) |
 | Size | 1920 x 1080 is good. 3840 x 2160 is as much as the start can show | The same. An MP4 larger than the menu is made smaller by itself |
 | Length | Short: 3 to 10 seconds | 10 to 60 seconds. It begins again at its end, so let the last picture be like the first |
 | At most | 10 minutes | 10 minutes |

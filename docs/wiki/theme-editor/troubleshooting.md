@@ -57,7 +57,7 @@ Find what you see, and do what the row says.
 
 | You see | Why | Do this |
 |---|---|---|
-| **Apply** is grey, and it says "In the project" | The project holds this theme already | Nothing. To write it once more, click **Back to the Game's**, **Take Out**, then **Apply** |
+| **Apply** is grey, and it says "In the project" | The project holds this theme already | Nothing. If you delete one of its files, **Apply** can be clicked again when the editor is opened anew |
 | **Apply** is grey, and it says "The game's own" | Nothing is changed yet | Change something |
 | "The project already has its own version of a file of the game's colors, fonts and menu background. Replace it?" | You, or another tool, put such a file into the project | Read the names in the question. **Replace** writes over them. Choose **Cancel** if the file is work you want to keep, and copy it somewhere first |
 | It takes more than a minute | The first time the editor reads and repaints some of the game's pictures. Later it writes only what changed | Wait. You can go on working in the editor |
@@ -99,9 +99,11 @@ Do you want the colors of one and the background of another? If you made both, s
 Your theme holds copies of the game's files with your colors in them. When an update changes those files, your copies are the old ones.
 
 1. Close the Theme Editor's tab, open it again and wait until the preview shows. It reads the new game.
-2. Click **Back to the Game's**, then **Take Out**.
-3. Click **Apply**.
-4. **Pack and Install**, and look at the game.
+
+   **You should see** "Game updated" in the top bar.
+
+2. Click **Apply**. It makes all the files again, so it takes as long as the first time.
+3. **Pack and Install**, and look at the game.
 
 Your settings stay all the while. If you share the mod, upload the new file.
 

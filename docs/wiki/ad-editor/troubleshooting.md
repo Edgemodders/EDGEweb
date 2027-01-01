@@ -40,7 +40,7 @@ To be sure that the mod itself works, give the ad one screen of its own with [On
 | **Glitch**, **Light** or **Blur** looks different | The editor draws its own version of them. See [Effects](effects-video.html#effects) |
 | Far away, a billboard shows something else | The largest ones show a still picture of the game's own beyond some distance. See [From far away](where.html#from-far-away) |
 | Parts are missing at the sides of a tall screen | The picture fills the screen and loses its sides there. Press that shape in the editor and [move the picture](drawing.html#change-one-shape-by-hand) |
-| A band ends before the edge of some screens | In the other shapes it is made a little narrower than the screen. Type the screen's width into **Width** for that shape: [the sizes](reference.html#the-shapes-and-their-sizes) |
+| A band ends before the edge of some screens | It does not reach both edges in the ad's own shape. In 16:9 set **Across** `512` and **Width** `1024`: then it reaches them in every shape |
 | A letter is missing | The game's font does not have it. Take Rajdhani Cyrillic or Mgen+, or make the words a picture |
 
 ## Taking an ad out again
@@ -106,6 +106,7 @@ Files of an ad that you changed by hand after **Apply** are kept, and REDcode na
 | "The game did not say where V is." | Start the game with [REDnode](../rednode/), load a save, and press **Pick a Screen** again. Or pick the screen in [a sector's 3D view](where.html#from-a-sectors-3d-view) |
 | "There is no ad screen near V" | Go nearer: the list goes out to 80 metres. Without the world index only the piece of the city V stands in is searched. Run **REDcode: Build World Index** |
 | The screen shows the game's ads still | Is ArchiveXL there? Does another mod change the same screen or replace that piece of the city? |
+| The top bar says "Game updated" | The game was updated since your last **Apply**, and the files hold a copy of the game's older screen. Press **Apply**, then pack and install again |
 | A screen "is not in the game any more." | A game update changed it. Press **Remove** beside it, and pick it again |
 
 Something else? [REDcode's log](../redcode/troubleshooting.html#start-with-the-log) often says more, and we are on [Discord]({{ site.discord }}).

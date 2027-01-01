@@ -114,7 +114,7 @@ Under **Start from**:
 
 What **From a Picture...** looks for: the strongest color becomes **Main**, and the next ones that differ enough become **Second** and **Highlight**. They are made light enough to read. **Dark** gets the tint of the picture's dark parts. **Good** is always a green. See [Tutorial: colors out of a picture](tutorial-picture.html).
 
-> **A set replaces all your colors**, also those you set by themselves. Did you click one by mistake? Press `Ctrl+Z`.
+> **A set replaces all your colors**, also those you set by themselves. The top bar says so, and `Ctrl+Z` brings them back.
 
 A set does not change the background. Most sets have a background with the same name: click **Background** at the top left and pick it there.
 

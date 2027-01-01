@@ -38,6 +38,7 @@ The command is **REDcode: Open Startup Editor**. One tab is open at a time, for 
 |---|---|
 | **Not applied yet** | The editor has changes that are not in the project's game files |
 | **Writing** | Apply is at work |
+| **Game updated** | The game was updated since the last **Apply**. Press it again: the files are made from the new game |
 | **In the project** | The project has what you see. Pack and install it |
 | **The game's own** | Nothing is changed, so there is nothing to write |
 

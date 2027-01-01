@@ -29,6 +29,7 @@ Short lists to look things up. The other pages explain them.
 | **Not applied yet** | You changed something since the last **Apply** |
 | **Painting** | **Apply** is at work |
 | **In the project** | The project's files hold this theme |
+| **Game updated** | The game was updated since the last **Apply**. Press it again: the files are made from the new game |
 | **Before** | Hold it to see the game's own look |
 | **Back to the Game's** | Takes the theme's files out of the project. The theme stays in the editor |
 | **Apply** | Writes the theme's files into the project |
@@ -135,8 +136,8 @@ To use a theme again, or to give it to another modder:
 1. In the new project, close the Theme Editor's tab.
 2. Copy `source/theme.json` from the old project into the new project's `source` folder.
 3. Copy the folder `source/raw/theme` into the new project's `source/raw` folder, if the old project has one.
-4. Open the Theme Editor in the new project. It may say "In the project", although the game files are not there yet.
-5. Click **Back to the Game's**, then **Take Out**, then **Apply**.
+4. Open the Theme Editor in the new project. It shows the theme, and says "Not applied yet".
+5. Click **Apply**.
 
 **You should see** the same theme, and its files under **Archive**.
 
