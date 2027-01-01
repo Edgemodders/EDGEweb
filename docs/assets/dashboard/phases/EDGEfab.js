@@ -358,10 +358,10 @@ window.EDGE_PHASES["EDGEfab"] = {
    "summary": "A prop worn by V: a watch, glasses, a pouch. It is placed on the game's female and male bodies in EDGEfab, and becomes an item V equips, with Equipment-EX or without.",
    "built": "On main, not released: Fit on Body... (FW1) and the item (FW2) passed 2026-12-31. In the game V wears all five test things on both bodies, in first and third person (FW3), and a script gives V each item once (passed 2027-01-01).",
    "left": [
-    "FW3's last step in the game: V walking, seen from outside."
+    "To see again in the game: the ring kept in first person when the glasses' look is reset."
    ],
    "waitsOn": [
-    "EDGEweb: FW3's last step, with the game open"
+    "EDGEweb: one look at the ring, with the game open"
    ],
    "links": [
     {
@@ -389,9 +389,9 @@ window.EDGE_PHASES["EDGEfab"] = {
     },
     {
      "name": "FW3 Worn in the game: a watch, pouch, glasses, hat and ring on V, both bodies",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script (EDGEweb), in the game",
-     "result": "FW's phase test. V wears all five things, on both bodies, in first and third person (EDGEweb, runs 1 to 6). The pictures (1) and the save, loaded after a restart too (8), pass (runs 7 and 9, edgefab-worn-things-test-3). Left: V walking, seen from outside (4). testing.md, \"FW3: Worn in the game\""
+     "result": "FW's phase test. V wears all five things, on both bodies, in first and third person (EDGEweb, runs 1 to 6). The pictures (1) and the save, loaded after a restart too (8), pass (runs 7 and 9, edgefab-worn-things-test-3). V in a stride and a run passes in photo mode (4, run 10). testing.md, \"FW3: Worn in the game\""
     }
    ]
   },
