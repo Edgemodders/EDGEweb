@@ -13307,6 +13307,7 @@ window.EDGE_STATUS = {
      "E4: Show What to Know, and models side by side, passed by EDGEweb's run on 2026-12-30",
      "E5: the opening view, and light and points on a solid, passed by EDGEweb's run on 2026-12-31",
      "E6: the view goes to an added model too small to see, passed by EDGEweb's run on 2026-12-31",
+     "E7: the Blackwall's two styles in the editor, passed by EDGEweb's runs on 2027-01-01",
      "B1: the first visit to a level, passed by EDGEweb's runs on 2026-12-29",
      "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30",
      "B3: solid objects, passed by EDGEweb's runs on 2026-12-31",
@@ -13317,10 +13318,10 @@ window.EDGE_STATUS = {
     {
      "name": "E7: the Blackwall's two styles in the editor (EDGEspace 0.1.0)",
      "steps": 6,
-     "status": "not run",
-     "waits": "script",
-     "note": "EDGEspace docs/testing.md. Built on 2027-01-01: the author picks columns or rows of dots, the editor draws the points the game gets, and counts them. No game needed. Checked so far by unit tests and the editor's page outside VS Code",
-     "ref": "ES24"
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. The author picks columns or rows of dots, the editor draws the points the game gets, and counts them. Passed by EDGEweb's runs on 2027-01-01: steps 1 to 5 at 5719eb1; step 6 at b7a81f3, after the dots' colour without the Cyberspace look was mended, and VS Code's menu on a right-button pan with it",
+     "ref": "ES24",
+     "ranBy": "EDGEweb's runs in VS Code, 2027-01-01"
     },
     {
      "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1, the level Glyph Wall)",
@@ -13453,7 +13454,7 @@ window.EDGE_STATUS = {
      "name": "B6: the solid Blackwall and its second looks, and no saves in a level (EDGEspace for REDnode 0.1.1, the level Blackwall's third build)",
      "steps": 14,
      "status": "partly run",
-     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level; the app 0.1.1 is in the game for them. Left for the owner: the yes to quick saves in the owner's game, and the pick of the look. The owner's answers of 2027-01-01, through EDGEweb: sides 3 and 4 stay, as two styles; and yes to steps 3, 4 and 11 to 14, with new saves only, so 12 to 14 make a new save with Save Game and never press the quick save key",
+     "note": "EDGEspace docs/testing.md. Steps 1, 2 and 5 to 10 as expected in EDGEweb's run on 2026-12-31: every side shows as a wall from 400 m, and V is stopped at all four. Open: 3, 4 and 11 to 14, no saves in a level; the app 0.1.1 is in the game for them. Left for the owner: the yes to quick saves in the owner's game, and the pick of the look. The owner's answers of 2027-01-01, through EDGEweb: sides 3 and 4 stay, as two styles; and yes to steps 3, 4 and 11 to 14, with new saves only, so 12 to 14 make a new save with Save Game and never press the quick save key. Steps 3 and 4 passed by EDGEweb's run on 2027-01-01: the quick save key and Save Game both say \"You can't save right now.\" in a level, and no save is written. Open: 11 to 14",
      "waits": "script",
      "ref": "ES22"
     },
@@ -13641,8 +13642,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES24",
-     "what": "Nothing needed: test E7, the Blackwall's two styles in the editor (6 steps, no game). EDGEweb can run it by script, or run it yourself from the Current Tests page",
-     "since": "2027-01-01"
+     "what": "The Blackwall's two styles in the editor (E7): passed by EDGEweb's runs on 2027-01-01",
+     "since": "2027-01-01",
+     "done": "2027-01-01"
     },
     {
      "ref": "ES25",
@@ -13665,11 +13667,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 6,
-    "refs": [
-     "ES24"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2027-01-01"
    }
   },

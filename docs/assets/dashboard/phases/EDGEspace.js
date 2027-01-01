@@ -44,7 +44,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "E7: the Blackwall's two styles (0.1.0)",
      "where": "in the editor",
-     "status": "not run",
+     "status": "passed",
      "ref": "ES24",
      "time": "about 5 minutes",
      "cost": "nothing",
@@ -84,7 +84,9 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Switch **Cyberspace look** off.",
        "expect": "Look: does the wall still show red?"
       }
-     ]
+     ],
+     "ranBy": "script",
+     "result": "Passed by EDGEweb's runs on 2027-01-01, all 6 steps."
     },
     {
      "name": "E1: the level editor (0.1.0)",
@@ -1228,12 +1230,14 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "3",
        "do": "Only when step 2's line about saves is there: close the overlay with F10 and press the quick save key (F5).",
-       "expect": "The game does not save. Write what it says. Without that line, leave the key alone: the step has failed."
+       "expect": "The game does not save. Write what it says. Without that line, leave the key alone: the step has failed.",
+       "done": true
       },
       {
        "n": "4",
        "do": "Open the game's menu.",
-       "expect": "**Save Game** makes no save either. Write what it shows. Never pick a save that is there already."
+       "expect": "**Save Game** makes no save either. Write what it shows. Never pick a save that is there already.",
+       "done": true
       },
       {
        "n": "5",
