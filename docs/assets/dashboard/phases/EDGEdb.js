@@ -234,7 +234,7 @@ window.EDGE_PHASES["EDGEdb"] = {
    "built": "First half built 2027-01-01 with the owner's go: the explorer, map, heatmap and docs in one VS Code tab, the same files as the website's, through a bridge that passes their calls to the extension (the pass never enters the page) and keeps their links in the tab; every plain game path is a link to its tool. 19 core tests; checked in headless Chrome against a PC's API on the full copy.",
    "left": [
     "Test 4, EDGEweb's script, below",
-    "The MCP server with Connect an Assistant; how its separate process gets a pass is the owner's open point"
+    "Test 5, EDGEweb's script: the MCP server, built 2027-01-01 (9dd9a07) with the owner's go: five tools, Connect an Assistant, and a broker on 127.0.0.1 through which the server asks the extension, so the pass never leaves VS Code"
    ],
    "links": [
     {

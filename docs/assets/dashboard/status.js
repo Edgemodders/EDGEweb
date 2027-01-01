@@ -12132,6 +12132,15 @@ window.EDGE_STATUS = {
      "note": "Left for the owner: the EDGEmods GitHub App first (as test 7, MD13), then all of test 11: a folder not on GitHub goes there with VS Code's Publish to GitHub under their account, then the Publish tab and Publish. Left for EDGEweb's script: nothing until the App exists. Built 2026-12-26 at c41184c (the owner's go and choice that day). Tested against stand-ins for GitHub and Auth0: packages/server 212 (publish-api 8), extension 73; by script the extension's client against the server's real code (card, a 300 KB zip and a page picture as multipart, Publish's commit and release, a second start refused) and the Publish tab in headless Chrome (12 checks). Needs the EDGEmods GitHub App first (MD13), as test 7 does"
     },
     {
+     "name": "An assistant publishes your repositories: mods_publish_status, _prepare and _confirm with your sign-in, VS Code asking twice (Publishing through an assistant)",
+     "waits": "owner",
+     "ref": "MD13",
+     "steps": "docs/testing.md, test 13",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Left for the owner: the EDGEmods GitHub App first (MD13), then all of test 13: an assistant prepares a test repository of yours, you press Cancel then Prepare, then Publish, and say whether the two questions were plain enough. Left for EDGEweb's script: nothing (it publishes under the owner's account). Built 2027-01-01 at b8eef27 (the owner: point an assistant at my repos and it publishes them under my sign-in with their edgemods.json): the MCP server asks the extension through a broker on 127.0.0.1 and never holds a token; VS Code asks before anything is prepared and sent, and again before Publish. Extension tests 88"
+    },
+    {
      "name": "Connect an Assistant: each assistant this PC has, Claude Code and Codex through their commands, the five apps by an entry in their own settings file (R4d)",
      "waits": "owner",
      "ref": "MD18",
@@ -15004,7 +15013,7 @@ window.EDGE_STATUS = {
      {
       "id": "DB5",
       "title": "The web version's visualizations in VS Code tabs, and the MCP tools",
-      "status": "in progress"
+      "status": "built, tests pending"
      },
      {
       "id": "DB6",
@@ -15055,6 +15064,14 @@ window.EDGE_STATUS = {
      "status": "not run",
      "ranBy": null,
      "note": "Left for the owner: nothing. Left for EDGEweb's script: all ten steps, in test 3's profile, with the extension's build from EDGEdb main (d0ada39 or later). Built 2027-01-01 with the owner's go: 19 core tests; the bridge checked in headless Chrome against a PC's own API on the full copy (the file's page drawn, five paths marked as links, a #/ link kept in the page, Graph handed to the extension). The MCP server, DB5's second half, is next; how its separate process gets a pass is the owner's open point"
+    },
+    {
+     "name": "An assistant asks EDGEdb: the MCP server through the extension's broker (search, a file, paths, open in its tool), Connect an Assistant, and 'open VS Code' without it (DB5, second half)",
+     "waits": "script",
+     "steps": "docs/testing.md, test 5",
+     "status": "not run",
+     "ranBy": null,
+     "note": "Left for the owner: nothing. Left for EDGEweb's script: all seven steps, in test 3's profile with the extension's build from EDGEdb main (9dd9a07 or later), VS Code started with EDGEDB_CONNECT_HOME on a scratch home, and a scratch Claude Code session with the server added for that session only (never Connect Claude Code on the real settings). Built 2027-01-01 with the owner's go: the server asks the extension through a broker on 127.0.0.1 (a token new at each start), so the pass never leaves VS Code; 28 extension tests, 9 new (the broker's guards, every tool against the sample database, straight and through a broker)"
     }
    ],
    "ownerSpotTests": [],
