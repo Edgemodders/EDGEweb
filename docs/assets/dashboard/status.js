@@ -14840,7 +14840,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEdb",
    "code": "GD",
-   "ownerSeq": 6,
+   "ownerSeq": 8,
    "group": "In development",
    "role": "A read-only database of the shipped game files (2.5 and 2.51): which files reference which, names, TweakDB records, materials, scenes, world sectors and quests. An API on the edgemods.ai server behind the EDGEmods sign-in, and an extension for VS Code and EDGEkit with a graph, a heatmap and MCP tools",
    "stage": "in development",
@@ -14852,7 +14852,7 @@ window.EDGE_STATUS = {
    "sessions": [
     "EDGEmods"
    ],
-   "checkedBy": "EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
+   "checkedBy": "EDGEmods session, 2027-01-01 (DB3 done by the server session with the owner's yes: recovery-v1 loaded, the service and nginx, every check passed, live at edgemods.ai/edgedb/ behind the sign-in; GD5 done; GD7 the owner's first look, GD8 the start-up preparation at EDGEdb 0f78e32 and nginx's longer wait, for the server with the owner's word), EDGEmods session, 2026-12-28 (DB3 in progress with the owner's yes: the install steps in docs/install-database.md with the server session, which waits for the owner's go in its own session (GD5); the team member's pages on the site built at EDGEdb 9b050fa, 58 automated tests pass on the PC and in GitHub's Tests run; GD4 done), EDGEmods session, 2026-12-24 (DB2 built: EDGEdb 1526399 and EDGEmods bc4c3ad, automated tests pass, including the nginx snippet in a real nginx on the PC and on GitHub; the hand sign-ins wait for DB3 and DB4; GD3 done, GD4 asked; the original carries MIT since b87011f, no longer waited on; DB1 done at dc5b05c: the API built, 36 automated tests pass on the PC and in GitHub's Tests run; GD1 given, GD2 put off by the owner), EDGEweb session (Claude), 2026-12-24, first pass from the repo's CLAUDE.md and docs/design.md and the EDGEmods session's report; the EDGEmods session looks after EDGEdb for now",
    "plan": {
     "name": "The API first, then the sign-in, the server and the extension",
     "source": "docs/design.md (draft 0.2, 2026-12-24; DB1 started with the owner's go, the later slices are proposed)",
@@ -14875,7 +14875,7 @@ window.EDGE_STATUS = {
      {
       "id": "DB3",
       "title": "On the server: the database, the service, its read-only login, nginx, and the pages (explorer, graph, heatmap, console)",
-      "status": "in progress"
+      "status": "done"
      },
      {
       "id": "DB4",
@@ -14892,7 +14892,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The API (DB1), the sign-in gate (DB2) and the pages on the site are built; the server install (DB3) is under way and the extension is not built. There is no release plan. The site with the database stays private to the owner and the database admin while it is built and tested (the owner, 2026-12-24 and 2026-12-26)"
+     "The API (DB1), the sign-in gate (DB2) and the pages are built, and EDGEdb is on edgemods.ai since 2027-01-01 (DB3, behind the EDGEmods sign-in); the extension is not built. There is no release plan. The site with the database stays private to the owner and the database admin while it is built and tested (the owner, 2026-12-24 and 2026-12-26)"
     ],
     "state": "no release planned",
     "gates": [],
@@ -14901,8 +14901,9 @@ window.EDGE_STATUS = {
    "handTests": [],
    "ownerSpotTests": [],
    "waitingOn": [
-    "The server session starts the install (docs/install-database.md, Parts A to C) once the owner says go in its own session (GD5); its read-only checks passed on 2026-12-28",
-    "Signing in from VS Code is tried with the EDGEdb extension (DB4); from a browser, once EDGEdb is on the server (DB3)"
+    "The owner's first look at EDGEdb on edgemods.ai, signed in (GD7)",
+    "The start-up preparation (EDGEdb 0f78e32) and nginx's longer wait on the server, with the owner's word (GD8)",
+    "Signing in from VS Code is tried with the EDGEdb extension (DB4)"
    ],
    "ownerActions": [
     {
@@ -14932,7 +14933,18 @@ window.EDGE_STATUS = {
     {
      "ref": "GD5",
      "what": "Tell the Lost Realms Server Monitor session, in that session, to go ahead with the EDGEdb install (docs/install-database.md, Parts A to C: the team member's recovery-v1 database, PostgreSQL's contrib package, the edgedb service, the nginx include, EDGEmods updated). It asks for your go there because it adds a service and changes nginx. It also asks whether to make the nightly database dump weekly plus after each load",
-     "since": "2026-12-28"
+     "since": "2026-12-28",
+     "done": "2027-01-01"
+    },
+    {
+     "ref": "GD7",
+     "what": "Sign in on edgemods.ai, open the account menu's EDGEdb link (https://edgemods.ai/edgedb/) and look: the overview's counts, the database map, the heatmap and a search. It is the 2.51 database (recovery-v1), the same pages as on the dev PC",
+     "since": "2027-01-01"
+    },
+    {
+     "ref": "GD8",
+     "what": "Tell the Lost Realms Server Monitor session to update EDGEdb to 0f78e32 or later (a pull, a new release folder, a restart) and to copy the new deploy/nginx/edgedb.locations.conf (nginx waits 130 s instead of 30) and reload nginx. The first database map after a restart took 26.5 s there, near nginx's 30 s; with this the map and every family view are ready a minute or two after a start",
+     "since": "2027-01-01"
     },
     {
      "ref": "GD6",
