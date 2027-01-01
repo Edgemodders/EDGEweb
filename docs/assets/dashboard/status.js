@@ -13766,6 +13766,12 @@ window.EDGE_STATUS = {
       ]
      },
      {
+      "what": "A game effect opened from REDcode's Open In... and EDGEdb (EDGEfx #3)",
+      "refs": [
+       "FX38"
+      ]
+     },
+     {
       "what": "The owner's go",
       "go": true
      }
@@ -13782,6 +13788,14 @@ window.EDGE_STATUS = {
     ]
    },
    "handTests": [
+    {
+     "name": "Opened from another EDGE tool: REDcode's Open In... and EDGEdb open a game effect on its EDGEfx page (EDGEfx #3)",
+     "steps": 3,
+     "status": "not run",
+     "waits": "script",
+     "ref": "FX38",
+     "note": "Built 2027-01-01 (9aedf0b), for EDGEmods' ask (EDGEfx #3, closed) on REDcode #70's settled shape: edgemodders.opens declares .effect for edgefx.openEffect, which takes a plain game path. By script: a manifest test. Waits on EDGEweb's run with REDcode at 6efd63b or later and EDGEdb; no game needed. docs/testing.md, Opened from another EDGE tool"
+    },
     {
      "name": "The assistants' REDbridge, ended when not used: at REDcode's Stop REDbridge and after 15 idle minutes (EDGEfx #2)",
      "steps": 4,
