@@ -1,7 +1,31 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEspace"] = {
- "checkedBy": "EDGEspace session (Claude), 2026-12-30",
+ "checkedBy": "EDGEspace session (Claude), 2027-01-01",
  "phases": {
+  "S0": {
+   "summary": "The repo itself: the extension's frame, the docs site, the checks that run on every push, and the brand pictures.",
+   "built": "Done on 2026-12-13, on main. Nothing is released.",
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://edgemodders.github.io/EDGEspace/"
+    }
+   ]
+  },
+  "SP": {
+   "summary": "The tries in the game that the tool rests on: does a cloud of our own points show, can V sit in a netrunner chair, can V be taken to a landscape of our own and back.",
+   "built": "Run in the game many times from 2026-12-13 to 2026-12-29, and passed. The files are in the repo's spike folder; none of it is meant for players.",
+   "links": [
+    {
+     "label": "What it found",
+     "url": "https://edgemodders.github.io/EDGEspace/design.html"
+    },
+    {
+     "label": "The spike's files",
+     "url": "https://github.com/Edgemodders/EDGEspace/tree/main/spike"
+    }
+   ]
+  },
   "E1": {
    "summary": "The level editor: a VS Code extension where you build a cyberspace level. You start with an empty plane, add 3D models, and they show as glowing clouds of points, with a sky and a sun you set yourself.",
    "built": "Built on 2026-12-13 in EDGEspace 0.1.0, on main. Not released: there is nothing to install yet, so the test runs from the repo with F5.",
@@ -1086,12 +1110,14 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "1",
        "do": "Press F10 and switch on **EDGEspace** in the launcher.",
-       "expect": "Its window lists `Blackwall`."
+       "expect": "Its window lists `Blackwall`.",
+       "done": true
       },
       {
        "n": "2",
        "do": "Click **Enter** beside `Blackwall`.",
-       "expect": "V stands in the level within about 15 seconds, and the window says `The game does not save while V is here. Leave first.`"
+       "expect": "V stands in the level within about 15 seconds, and the window says `The game does not save while V is here. Leave first.`",
+       "done": true
       },
       {
        "n": "3",
@@ -1106,32 +1132,38 @@ window.EDGE_PHASES["EDGEspace"] = {
       {
        "n": "5",
        "do": "From the arrival, 400 m from each side, take a picture of all four.",
-       "expect": "Look: which of them read as a wall from here, whole from corner to corner?"
+       "expect": "Look: which of them read as a wall from here, whole from corner to corner?",
+       "done": true
       },
       {
        "n": "6",
        "do": "Go 50 m before each side's crate and take a picture with the crate and the wall in it.",
-       "expect": "Look: which side looks most like a Blackwall from here? Write how they differ, and whether the red stays red."
+       "expect": "Look: which side looks most like a Blackwall from here? Write how they differ, and whether the red stays red.",
+       "done": true
       },
       {
        "n": "7",
        "do": "Walk V to the middle of side 1, past the crate and on into the red points.",
-       "expect": "V is stopped there. Sprint, dash and jump at it: V stays inside."
+       "expect": "V is stopped there. Sprint, dash and jump at it: V stays inside.",
+       "done": true
       },
       {
        "n": "8",
        "do": "Do the same at the middle of the other three sides, and in one corner. Take a picture of each side from right before it.",
-       "expect": "Look: do the points still look good from there?"
+       "expect": "Look: do the points still look good from there?",
+       "done": true
       },
       {
        "n": "9",
        "do": "Climb a crate and jump from it at the wall.",
-       "expect": "V stays inside."
+       "expect": "V stays inside.",
+       "done": true
       },
       {
        "n": "10",
        "do": "Look where V is stopped.",
-       "expect": "Look: is V stopped at the points themselves, neither well before them nor behind them?"
+       "expect": "Look: is V stopped at the points themselves, neither well before them nor behind them?",
+       "done": true
       },
       {
        "n": "11",
