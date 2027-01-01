@@ -248,10 +248,10 @@ window.EDGE_PHASES["EDGEmat"] = {
   },
   "M7": {
    "summary": "A person who does not code can install EDGEmat and recolor an item from the docs alone.",
-   "built": "Done early: the VS Code Marketplace, Open VSX, Nexus and npm, the wiki, and an MCP server that comes with the extension. On main for 0.6.0: Connect an Assistant finds seven assistants, and a REDbridge that is not used ends, which frees about 1 GB (#38). A first Linux build is made but has not run on Linux.",
+   "built": "Done early: the VS Code Marketplace, Open VSX, Nexus and npm, the wiki, and an MCP server that comes with the extension. On main for 0.6.0: Connect an Assistant finds seven assistants, and a REDbridge that is not used ends, which frees about 1 GB (#38); other EDGE tools list EDGEmat for the game files it opens (#39). A first Linux build is made but has not run on Linux.",
    "left": [
     "CA4, the owner's last test before 0.6.0",
-    "Three steps of An unused REDbridge ends, for a script",
+    "Three steps each of An unused REDbridge ends and Open In... from other tools, for a script",
     "The Linux test",
     "The phase's own test: someone who does not code recolors an item from the docs alone, in the UI and by asking an assistant"
    ],
@@ -349,6 +349,39 @@ window.EDGE_PHASES["EDGEmat"] = {
      ],
      "result": "The check outside the editor passed on 2027-01-01, with the real REDbridge. The steps in the editor are left.",
      "source": "EDGEmat docs/testing.md, \"An unused REDbridge ends\""
+    },
+    {
+     "name": "Open In... from other tools (OE1 to OE3)",
+     "status": "partly run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "about 3 minutes",
+     "cost": "nothing",
+     "what": "REDcode's Game Assets offers EDGEmat for a layered setup, a surface and a mesh.",
+     "needs": [
+      "`dist\\edgemat-main-556e681.vsix`",
+      "REDcode's main 6efd63b or newer"
+     ],
+     "before": "Open VS Code with both. The game is not needed.",
+     "steps": [
+      {
+       "n": "OE1",
+       "do": "In REDcode's **Game Assets** search `medium_dumpster`, right-click an `.mlsetup` of the hits › **Open In...**",
+       "expect": "The list has **Open in EDGEmat** first and **Open in REDcode** last"
+      },
+      {
+       "n": "OE2",
+       "do": "Pick **Open in EDGEmat**",
+       "expect": "The setup is on the **Desk** and opens in the setup editor"
+      },
+      {
+       "n": "OE3",
+       "do": "The same with `medium_dumpster_a.mesh`, then with the `.mltemplate` of any surface (search `iron_cast_painted`)",
+       "expect": "The mesh goes to the **Desk** with its looks; the surface's page opens"
+      }
+     ],
+     "result": "The check outside the editor passed on 2027-01-01. The steps in the editor are left.",
+     "source": "EDGEmat docs/testing.md, \"Open In... from other tools\""
     },
     {
      "name": "EDGEmat on Linux",
