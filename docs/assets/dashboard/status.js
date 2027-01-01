@@ -11304,10 +11304,10 @@ window.EDGE_STATUS = {
     {
      "name": "V as an actor",
      "steps": 16,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "Round 1 by EDGEweb's script on 2027-01-01 (0.0.100, the stand-in at 0.15.0): 13 of 14 as expected, the Look among them (V's body plays a clip made for V's skeleton with no torn limbs); step 10's editor line only counted the one note. 0.0.101 says a single left-out thing itself (step 15) and breaks long words in the inspector's notes (step 16): those two are to run. New in 0.0.100 with the game app 0.15.0 (2027-01-01): V's track takes animations on V's own skeleton, an NPC's animation on it is marked unfit, the cue sheet carries V, and the game app takes the real V at V's first clip and gives V back after V's last. For a script in the editor with the game's files and the stand-in (it prints use-player, jump, free, teleport; --body ma for the other V). Step 5 is a Look: V's body playing a clip made for V's skeleton, which nobody has seen yet. docs/testing.md, V as an actor",
-     "waits": "script"
+     "note": "Passed by EDGEweb's runs: steps 15 and 16 as expected on 0.0.101 the same day. Round 1 by EDGEweb's script on 2027-01-01 (0.0.100, the stand-in at 0.15.0): 13 of 14 as expected, the Look among them (V's body plays a clip made for V's skeleton with no torn limbs); step 10's editor line only counted the one note. 0.0.101 says a single left-out thing itself (step 15) and breaks long words in the inspector's notes (step 16): those two are to run. New in 0.0.100 with the game app 0.15.0 (2027-01-01): V's track takes animations on V's own skeleton, an NPC's animation on it is marked unfit, the cue sheet carries V, and the game app takes the real V at V's first clip and gives V back after V's last. For a script in the editor with the game's files and the stand-in (it prints use-player, jump, free, teleport; --body ma for the other V). Step 5 is a Look: V's body playing a clip made for V's skeleton, which was seen in round 1. docs/testing.md, V as an actor",
+     "waits": "nothing"
     },
     {
      "name": "Shot from the Clip",
