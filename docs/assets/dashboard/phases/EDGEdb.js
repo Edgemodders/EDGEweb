@@ -312,7 +312,7 @@ window.EDGE_PHASES["EDGEdb"] = {
       { "n": "5", "do": "Pick **Open in REDcode (CR2W editor)**", "expect": "The file in REDcode's CR2W editor, read-only" },
       { "n": "6", "do": "Click the game path under the name", "expect": "REDcode's 3D view again" },
       { "n": "7", "do": "In **Uses**, right-click a `.mi` or `.mt` file, then **Open in Its Tool**", "expect": "REDcode's CR2W editor on that file" },
-      { "n": "8", "do": "**Search...** `judy`, **Filter...** `sound`, right-click a `.wem` row, **Open in Its Tool**", "expect": "EDGEwave opens the sound" },
+      { "n": "8", "do": "**Search...** `judy_q`, right-click a `.wem` row, **Open in Its Tool**", "expect": "EDGEwave opens the sound" },
       { "n": "9", "do": "**Search...** `Preset_Katana`, click the row under **TweakDB records**", "expect": "REDcode opens the record, or its **Open In...** when a tool claims it" },
       { "n": "10", "do": "Disable REDcode, reload, open `prx8.mesh`'s tab", "expect": "\"Opening game files needs REDcode...\" with **Get REDcode**, which opens REDcode's page" }
      ],
