@@ -12231,7 +12231,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MD13",
-     "what": "Make the EDGEmods GitHub App in the Edgemodders organisation and put its lines in .env (docs/github-app-setup.md, steps 1 to 3), then run hand test 7, Add a mod, with a test repository of yours (docs/testing.md, test 7), and hand test 11, Publish a mod from VS Code (docs/testing.md, test 11)",
+     "what": "Make the EDGEmods GitHub App in one step since 2027-01-01: signed in on edgemods.ai, Admin › GitHub App › Make it under Edgemodders, then Create GitHub App on GitHub's page; the site keeps its keys (docs/github-app-setup.md, the one-step way), and the server session restarts the site with your yes. For this PC's hand tests, the same on the PC's site makes EDGEmods Dev. Then hand test 7 (Add a mod), 11 (Publish from VS Code) and 13 (an assistant publishes your repositories), each with a test repository of yours",
      "since": "2026-12-07"
     },
     {
