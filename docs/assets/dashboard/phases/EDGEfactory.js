@@ -376,7 +376,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
    "summary": "From a 3D model to an object in the game: a prop, a project, a packed mod, and the Shadow Box to look at it in.",
    "built": "On main, not released: Make a prop and Add to project (EDGEfactory 0.30.0), Project: Pack (0.31.0), the Shadow Box (0.32.0), and Material picture and New material (0.33.0).",
    "left": [
-    "The owner's steps of two hand tests, in the game: FT35 and FT36",
+    "One step of a hand test, the owner's: FT36, a picture of about 5 cents",
     "Game materials, which waits for releases of EDGEfab and EDGEmat"
    ],
    "refs": [
@@ -526,7 +526,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
     },
     {
      "name": "Shadow Box: a prop from the pipeline in the running game (EDGEfactory 0.32.0)",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "in the game",
      "ref": "FT35",
@@ -572,7 +572,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "Left for the owner: steps 1 to 5, in the running game: the Shadow Box block writes edgefactory_preview.archive into the game, which only the owner does, and its first use opens an Allow window there. By script with a stand-in for the game, and packed with the real REDbridge. Not yet seen in the game. Step 6 passed by EDGEweb's run on 2026-12-30.",
+     "result": "Passed by EDGEweb's run: with no game on 2026-12-30, and in the running game on 2027-01-01 (0.34.0). The game's question to allow EDGEfactory did not come.",
      "source": "EDGEfactory docs/testing.md, \"Shadow Box (EDGEfactory 0.32.0)\""
     },
     {
@@ -623,7 +623,7 @@ window.EDGE_PHASES["EDGEfactory"] = {
       }
      ],
      "report": "Pass or Fail at each step on the Current Tests page, then tell the EDGEfactory session",
-     "result": "Left for the owner: steps 1, 3 and 6 (1: about 5 cents for one picture; 3 and 6: the Shadow Box in the running game), with step 2 on the way to 3. By script with stand-ins, and with the real REDbridge on a prop of six parts. Not yet seen in the game. Steps 2, 4 and 5 passed by EDGEweb's run on 2026-12-30.",
+     "result": "Steps 2 to 6 passed by EDGEweb's run, 2026-12-30 and 2027-01-01, with a picture from a file, 3 and 6 in the running game. Left: step 1, the owner's.",
      "source": "EDGEfactory docs/testing.md, \"New material (EDGEfactory 0.33.0)\""
     }
    ]
