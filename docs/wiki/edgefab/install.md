@@ -59,7 +59,7 @@ Click the **EF** icon in the activity bar, the strip of icons at the far left. F
 | **Library** | **Set Up the Library...**, if no EDGE tool has set the Library up on this PC yet. The Library is optional |
 | **Game Assets** | The game's own meshes: see [Game Assets](game-things.html#the-game-assets-view) |
 
-{% include shot.html caption="EDGEfab's views at the first start" shows="The EDGEfab side bar at the first start: an empty Desk with the Import a Model and Generate from Words buttons, and the Project, Library and Game Assets views below it." %}
+{% include shot.html caption="EDGEfab's views at the first start" src="/assets/shots/edgefab/install-the-views-at-the-first-start.png" alt="The EDGEfab side bar: an empty Desk with the Import a Model... and Generate from Words... buttons, and the Project, Library and Game Assets views below it." shows="The EDGEfab side bar at the first start: an empty Desk with the Import a Model and Generate from Words buttons, and the Project, Library and Game Assets views below it." %}
 
 Nothing is asked until you make something. To check the install without a key, right-click any `.glb` file in VS Code's Explorer and choose **Make a Prop (EDGEfab)**: it appears on the Desk in under a minute.
 

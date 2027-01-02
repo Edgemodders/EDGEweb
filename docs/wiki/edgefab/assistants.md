@@ -61,7 +61,7 @@ The server comes with the EDGEfab extension. You need Claude Code installed.
 | After step 2 | "EDGEfab is connected to Claude Code. Start a new Claude Code session and ask it to make a prop." |
 | After step 3 | Ask "Which EDGEfab tools do you have?": Claude lists tools whose names start with `fab_`. Or run `claude mcp list` in a terminal: `edgefab` shows as connected |
 
-{% include shot.html caption="Connect an Assistant" shows="The Connect an Assistant (MCP) list in VS Code: a row for each assistant found on the PC, with whether EDGEfab is connected, and the rows to copy a command or a JSON entry." %}
+{% include shot.html caption="Connect an Assistant" src="/assets/shots/edgefab/assistants-connect-an-assistant.png" alt="The Connect an Assistant (MCP) list in VS Code: Connect Claude Code, Connect Codex, a row to copy each one&#39;s command, Copy a JSON entry for other MCP clients, and Reveal the server file." shows="The Connect an Assistant (MCP) list in VS Code: a row for each assistant found on the PC, with whether EDGEfab is connected, and the rows to copy a command or a JSON entry." %}
 
 This connects EDGEfab for every Claude Code session on your PC, whichever folder you start it in. Connecting again replaces the earlier connection. You don't need to install anything else: without [Node.js](https://nodejs.org/) 20 or later, the server runs with the copy built into VS Code.
 

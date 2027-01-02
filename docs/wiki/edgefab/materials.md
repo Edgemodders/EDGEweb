@@ -13,7 +13,7 @@ A model made from words wears flat pictures: the rust, the shine and the shadows
 
 Your choices stay on the Desk until you are happy with them. **Add to Project**, **Add to Library** and **View in Shadow Box** carry them into the game.
 
-{% include shot.html caption="Match Materials" shows="REDcode's 3D view of a vending machine with the Match Materials tab beside it: a row for each part with its painted picture, what it wears now, and the Match, Edit and Lock buttons." %}
+{% include shot.html caption="Match Materials" src="/assets/shots/edgefab/materials-match-materials.png" alt="REDcode&#39;s 3D view of a lit vending machine with the Match Materials tab beside it: 3 of 6 parts wear game materials, and each part has a row with its painted picture, what it wears now, and buttons such as Match, Edit and Lock. The back is chosen and outlined in the 3D view." shows="REDcode's 3D view of a vending machine with the Match Materials tab beside it: a row for each part with its painted picture, what it wears now, and the Match, Edit and Lock buttons." %}
 
 | On this page | |
 |---|---|

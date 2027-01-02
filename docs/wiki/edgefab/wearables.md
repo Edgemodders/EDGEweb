@@ -13,7 +13,7 @@ A prop can be something V puts on: a watch, a ring, glasses, a hat, a pouch on t
 
 Clothes that bend with the body, such as a jacket, come in a later version.
 
-{% include shot.html caption="Fit on Body" shows="The Fit on Body tab: V's body from the game with a watch on the left wrist, the handles to move it, and the panel with the spots, the numbers and In the game." %}
+{% include shot.html caption="Fit on Body" src="/assets/shots/edgefab/wearables-fit-on-body.png" alt="The Fit on Body tab: V&#39;s body with a plain gold watch on the left wrist and the colored handles to move it, and the panel with Worn on: Left wrist, the small steps, the numbers and In the game." shows="The Fit on Body tab: V's body from the game with a watch on the left wrist, the handles to move it, and the panel with the spots, the numbers and In the game." %}
 
 | On this page | |
 |---|---|

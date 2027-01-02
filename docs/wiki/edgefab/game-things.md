@@ -44,7 +44,7 @@ REDcode's own views offer **Open in EDGEfab** on a mesh too.
 
 **Open a Game Car...** finds a car by its name in the game, such as `Type-66 Jen Rowley`, and puts it on the Desk with every look the game has for it. One look is drawn whole in 3D. **Switch Look...** shows another.
 
-{% include shot.html caption="A game car on the Desk" shows="A Quadra Type-66 opened on the Desk with its looks and parts listed, and the whole car in REDcode's 3D view." %}
+{% include shot.html caption="A game car on the Desk" src="/assets/shots/edgefab/game-things-a-game-car-on-the-desk.png" alt="The Quadra Type-66 &quot;Jen Rowley&quot; on the Desk, opened to the look shown, 27 looks in the game, and its body, glass, wheels, lights, interior and stickers, and the whole orange car in REDcode&#39;s 3D view." shows="A Quadra Type-66 opened on the Desk with its looks and parts listed, and the whole car in REDcode's 3D view." %}
 
 The first car on a PC takes about half a minute more, while the library of the game's paints is built.
 

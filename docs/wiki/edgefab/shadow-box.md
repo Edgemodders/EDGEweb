@@ -11,7 +11,7 @@ reviewed: 2027-01-02
 
 The Shadow Box is a black room in the running game, with one lamp and time stopped. One object stands in it, drawn by the game itself, so you see how it really looks before it goes into a mod.
 
-{% include shot.html caption="The Shadow Box" shows="A vending machine alone in the black room, lit by one lamp, with the box's small panel beside it." %}
+{% include shot.html caption="The Shadow Box" src="/assets/shots/edgefab/shadow-box-the-shadow-box.png" alt="A vending machine alone in the black room, its shelves and screen lit in blue, with the box&#39;s small panel at the right: the lamp&#39;s slider, Let time run, Reset View and Close." shows="A vending machine alone in the black room, lit by one lamp, with the box's small panel beside it." %}
 
 ## Use it
 

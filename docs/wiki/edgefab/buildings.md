@@ -11,7 +11,7 @@ reviewed: 2027-01-02
 
 Say what you want and EDGEfab puts a building's outside together from the city's own walls, windows, balconies and roofs, in any of 22 styles, from Kabuki's to the Badlands'. Free, and it needs no AI service.
 
-{% include shot.html caption="A building from words" shows="A four-storey Kabuki building with balconies in REDcode's 3D view, and the building on the Desk." %}
+{% include shot.html caption="A building from words" src="/assets/shots/edgefab/buildings-a-building-from-words.png" alt="A Kabuki building of five storeys in REDcode&#39;s 3D view: a green ground floor with a shop front, pink walls with wide windows above it, and a painted tin edge round the roof. The building is the first row on the Desk at the left, with other buildings below it." shows="A four-storey Kabuki building with balconies in REDcode's 3D view, and the building on the Desk." %}
 
 | On this page | |
 |---|---|

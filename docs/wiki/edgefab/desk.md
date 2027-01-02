@@ -77,7 +77,7 @@ EDGEfab prepares it the same way as a generated one and puts it on the Desk. It 
 
 Right-click a prop. The icons at the right of its line are the ones you'll use most, such as **Open in 3D**, **Add to Project** and **View in Shadow Box**.
 
-{% include shot.html caption="A prop's menu" shows="The right-click menu on a prop on the Desk, with every action listed." %}
+{% include shot.html caption="A prop's menu" src="/assets/shots/edgefab/desk-a-props-menu.png" alt="The right-click menu on a vending machine on the Desk, from Generate 3D Model..., Edit Picture... and Open the Pictures, through Add to Project, Open in 3D, View in Shadow Box, Match Materials and Fit on Body..., to Rename... and Delete." shows="The right-click menu on a prop on the Desk, with every action listed." %}
 
 | Action | Does | More |
 |---|---|---|
