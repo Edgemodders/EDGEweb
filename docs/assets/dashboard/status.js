@@ -13976,10 +13976,8 @@ window.EDGE_STATUS = {
       "done": "2026-12-28"
      },
      {
-      "what": "Connect an Assistant: a Connect row for each assistant found, connecting through their own commands and settings files",
-      "refs": [
-       "FX32"
-      ]
+      "what": "Connect an Assistant: a Connect row for each assistant found, connecting through their own commands and settings files: passed on 2027-01-02, the owner's run of Claude Code and Claude Desktop (FX32)",
+      "done": "2027-01-02"
      },
      {
       "what": "Shatter in Create and fx_shatter, in the game: passed by EDGEweb's runs on 2026-12-31 (FX36)",
@@ -14063,11 +14061,10 @@ window.EDGE_STATUS = {
     {
      "name": "Connect an Assistant: a Connect row for each assistant found, seven of them (EDGEfx 0.1.1)",
      "steps": 8,
-     "status": "partly run",
-     "waits": "owner",
+     "status": "passed",
      "ref": "FX32",
      "ranBy": "script",
-     "note": "Left for the owner: steps 4 and 6, Connect Claude Code and Connect Claude Desktop (they write their real settings). Step 1, the list, passed by EDGEweb's run on 0.1.1, 2026-12-30 (rows also for the assistants they do not use, whose commands or folders are still on the PC). 2026-12-30: steps 2, 3, 5, 7 and 8 skipped, not tried: the owner has none of Codex, Gemini CLI, Cursor, Windsurf and OpenCode (their words on REDcode's Current Tests page, relayed by EDGEweb). Left for the owner: steps 1, 4 and 6 (Claude Code and Claude Desktop). Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
+     "note": "Passed, 2027-01-02: steps 4 and 6 by the owner (Connect Claude Code; Connect Claude Desktop lists effects and stays connected after it quits), step 1 by EDGEweb's run; steps 2, 3, 5, 7 and 8 skipped, not tried (assistants the owner does not use). Step 1, the list, passed by EDGEweb's run on 0.1.1, 2026-12-30 (rows also for the assistants they do not use, whose commands or folders are still on the PC). 2026-12-30: steps 2, 3, 5, 7 and 8 skipped, not tried: the owner has none of Codex, Gemini CLI, Cursor, Windsurf and OpenCode (their words on REDcode's Current Tests page, relayed by EDGEweb). Left for the owner: steps 1, 4 and 6 (Claude Code and Claude Desktop). Built 2026-12-26 (b7c91aa to e7bebd5), the owner's yes for every EDGE tool with EDGEfx as the pattern: Claude Code and Codex through their own commands; Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode by an entry in their own settings file after a backup; what the EDGE plugin already brings is said. By script: unit tests with a scratch home (144), and npm run smoke reads the list (passed on e7bebd5). Steps 2 and 4 to 8 write the owner's real settings, so they are the owner's. docs/testing.md, Connect an Assistant"
     },
     {
      "name": "Signs in the air: the owner's clip on V's fingertip (probe, edgefx-finger 0.1.4)",
@@ -14533,8 +14530,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "FX32",
-     "what": "In the F5 window: Connect an Assistant, then Connect Claude Code and Claude Desktop, and ask Claude Desktop to find blue sparks (2 steps; they write your real settings, Claude Desktop's after a backup; on the Current Tests page)",
-     "since": "2026-12-27"
+     "what": "In the F5 window: Connect an Assistant, then Connect Claude Code and Claude Desktop, and ask Claude Desktop to find blue sparks (2 steps; they write your real settings, Claude Desktop's after a backup): passed, 2027-01-02",
+     "since": "2026-12-27",
+     "done": "2027-01-02"
     }
    ],
    "risks": [
@@ -14542,16 +14540,15 @@ window.EDGE_STATUS = {
     "An effect can be aimed and stopped only where the game's own script operation plays it; its handle is lost at once when REDnode calls the effects system directly",
     "NCWE is GPL: only REDbridge's own session reads it, and only plain facts about the game's formats may reach this MIT tool"
    ],
-   "checkedBy": "EDGEfx session (Claude), 2027-01-01",
+   "checkedBy": "EDGEfx session (Claude), 2027-01-02",
    "currentTests": "https://claude.ai/artifact/Py54CMswwh26En5kER4GpM#edgefx",
    "currentTestCount": {
-    "tests": 3,
-    "steps": 8,
+    "tests": 2,
+    "steps": 6,
     "refs": [
-     "FX32",
      "FX33"
     ],
-    "counted": "2027-01-01"
+    "counted": "2027-01-02"
    }
   },
   {
