@@ -6131,7 +6131,7 @@ window.EDGE_STATUS = {
      "steps": 4,
      "status": "not run",
      "waits": "other",
-     "note": "Built 2027-01-02 (6dda4e3): answers L-3, the frame rate of 200, 1,000 and 5,000 piles as plain nodes, entities and entities with forceLODLevel 0 (12,400 objects in nine sectors, 400 m up over the Badlands, seen with EDGEbuilder's camera). The mod folder: I:\\ClaudeTemp\\claude\\s\\556825606206\\scratchpad\\lod-probe-3\\mod (a temp folder; node scripts/lod-probe-3.mjs <new folder> makes it again). Sent to EDGEweb for its 21:30 deploy; a script can run every step. docs/testing.md, \"B4-4 Level-of-detail probe, round 3: the cost\""
+     "note": "Built 2027-01-02 (6dda4e3): answers L-3, the frame rate of 200, 1,000 and 5,000 piles as plain nodes, entities and entities with forceLODLevel 0 (12,400 objects in nine sectors, 400 m up over the Badlands, seen with EDGEbuilder's camera). The mod folder: I:\\ClaudeTemp\\claude\\s\\556825606206\\scratchpad\\lod-probe-3\\mod (a temp folder; node scripts/lod-probe-3.mjs <new folder> makes it again). In the game since EDGEweb's deploy of 2027-01-01 21:30; a script can run every step once a test session is allowed. docs/testing.md, \"B4-4 Level-of-detail probe, round 3: the cost\""
     },
     {
      "name": "B4-4 Level-of-detail probe, round 2 (in game)",
