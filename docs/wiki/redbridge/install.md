@@ -4,7 +4,7 @@ nav_title: Install and update
 section: REDbridge
 order: 1
 description: "How EDGEdeck, REDcode and REDnode get REDbridge for you, which copy each tool uses, which version you need, updating, the .NET 10 runtime, installing it by hand and removing it."
-reviewed: 2026-12-31
+reviewed: 2027-01-02
 ---
 
 # Install and update <span class="y">REDbridge</span>
@@ -90,7 +90,7 @@ A copy that a tool fetched some time ago can be too old for another tool that sh
 | Tool | Needs REDbridge |
 |---|---|
 | [EDGEbuilder](../edgebuilder/install.html) 0.14.3 | 0.12.1 or later. An older copy still lists the game's models, but leaves parts out of a bake, and the Bake tab warns about it. 0.16.0 or later to bake removals, and 0.25.0 or later to bake one copy of many or collision pieces: an older one is refused, with the reason |
-| [REDcode](../redcode/) 0.10.19 | 0.24.0 or later. If yours is older, REDcode says so and offers **Update REDbridge** |
+| [REDcode](../redcode/) 0.10.21 | 0.26.0 or later. If yours is older, REDcode says so and offers **Update REDbridge** |
 | [EDGEchat](../edgechat/install.html) | 0.11.0 or later |
 | [EDGEmat](../edgemat/install.html) | 0.8.0 or later |
 | EDGEdeck | Any release it fetched |
