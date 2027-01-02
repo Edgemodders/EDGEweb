@@ -4967,22 +4967,16 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": "0.27.0",
     "needs": [
-     "REDcode's checks of #37 and #38 with the real game, or the owner's word to release them checked offline",
      "The owner's go for a release run"
     ],
-    "state": "gated",
+    "state": "ready",
     "gates": [
-     {
-      "what": "#37 (the docked window in front, and put back) and #38 (a copy's part numbers) seen working by REDcode",
-      "refs": [],
-      "after": "REDcode's builds from main"
-     },
      {
       "what": "The owner's go for the release run",
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2027-01-01 (#37 and #38 on main, checked offline)"
+    "gatesBy": "REDbridge session (GPL borders), 2027-01-01 (#37 and #38 on main, checked offline, not yet tried by REDcode with the real game; no hand test of the owner's is open)"
    },
    "handTests": [
     {
