@@ -6840,7 +6840,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "A5",
-      "title": "Voices and objects: subtitles, scenes and V's gender came with A4; objects and radios in Sound Search (object:, radio:, Used by), from the game's audio metadata, done 2027-01-01",
+      "title": "Voices and objects: subtitles, scenes and V's gender came with A4; objects and radios in Sound Search (object:, radio:, Used by), from the game's audio metadata, done 2027-01-01 (released in 0.7.0)",
       "status": "done"
      },
      {
@@ -6850,42 +6850,18 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#20",
-      "title": "Declare the game files EDGEwave opens (edgemodders.opens: .wem), for REDcode's Open In... and EDGEdb",
+      "title": "Declare the game files EDGEwave opens (edgemodders.opens: .wem), for REDcode's Open In... and EDGEdb (released in 0.7.0)",
       "status": "done"
      }
     ]
    },
    "nextRelease": {
-    "version": "0.7.0",
-    "state": "ready",
-    "needs": [
-     "A5: objects and radios in Sound Search (passed by EDGEweb's run 2027-01-01)",
-     "#20: Open In... a game .wem (passed by EDGEweb's run 2027-01-01)",
-     "The bank index's output names REDbridge 0.26.0"
-    ],
-    "gates": [
-     {
-      "what": "EDGEweb's run of Objects and radios (A5): passed 2027-01-01 on e29632a",
-      "done": "2027-01-01"
-     },
-     {
-      "what": "EDGEweb's run of Open In... a game .wem (#20): passed 2027-01-01 on 958bc17",
-      "done": "2027-01-01"
-     },
-     {
-      "what": "The smoke test whole on main: passed on ba21ef4, 2027-01-01",
-      "done": "2027-01-01"
-     },
-     {
-      "what": "The packaged test on the release's .vsix, and the owner's go",
-      "go": true
-     }
-    ],
-    "byRun": [
-     "Objects and radios (A5), all 7 steps, passed by EDGEweb's run on 2027-01-01 (EDGEwave main e29632a)",
-     "Open In... a game .wem (#20), all 3 steps, passed by EDGEweb's run on 2027-01-01 (EDGEwave main 958bc17, REDcode c44dfc9)"
-    ],
-    "gatesBy": "EDGEwave, 2027-01-01"
+    "version": "0.7.1",
+    "state": "nothing gathered",
+    "needs": [],
+    "gates": [],
+    "byRun": [],
+    "gatesBy": "EDGEwave, 2027-01-01 (0.7.0 released the same day; its Open VSX upload waits on EW17)"
    },
    "handTests": [
     {
@@ -7156,12 +7132,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW17",
-     "what": "Open VSX refused EDGEwave 0.6.0: \"You must log in with Eclipse and sign the publisher agreement before publishing any extension\" (new on Open VSX). Only you can do it, with the account that owns the org's OVSX_PAT: log in at https://open-vsx.org with Eclipse and sign the agreement (https://github.com/eclipse/openvsx/wiki/Publishing-Extensions). Then tell EDGEwave's session, which runs Publish with Open VSX only = 0.6.0. Until then EDGEkit, which gets extensions from Open VSX, has EDGEwave 0.5.0. Other tools publishing to Open VSX will likely hit the same. On 2027-01-01 the owner found Open VSX in maintenance: neither releases nor the agreement can be done there until it is back",
+     "what": "Open VSX refused EDGEwave 0.6.0: \"You must log in with Eclipse and sign the publisher agreement before publishing any extension\" (new on Open VSX). Only you can do it, with the account that owns the org's OVSX_PAT: log in at https://open-vsx.org with Eclipse and sign the agreement (https://github.com/eclipse/openvsx/wiki/Publishing-Extensions). Then tell EDGEwave's session, which runs Publish with Open VSX only = 0.6.0. Until then EDGEkit, which gets extensions from Open VSX, has EDGEwave 0.5.0. Other tools publishing to Open VSX will likely hit the same. On 2027-01-01 the owner found Open VSX in maintenance: neither releases nor the agreement can be done there until it is back. 0.7.0 (2027-01-01) was released without Open VSX at the owner's word; once Open VSX is back, one Open VSX only run with 0.7.0 is enough",
      "since": "2026-12-31"
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2027-01-01 (EW17 waits on Open VSX's maintenance). Earlier: EDGEwave session, 2027-01-01 (smoke passed on ba21ef4; 0.7.0 ready, waits on the owner's go; 0.6.0's Open VSX on EW17)",
+   "checkedBy": "EDGEwave session, 2027-01-01 (0.7.0 released: Marketplace, GitHub, Nexus; Open VSX waits on its maintenance and EW17). Earlier: EDGEwave session, 2027-01-01 (EW17 waits on Open VSX's maintenance)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,

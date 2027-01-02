@@ -377,7 +377,7 @@ window.EDGE_PHASES["EDGEwave"] = {
   },
   "A5": {
    "summary": "Find the sounds of the game's things: which sounds a weapon, vehicle or door plays, and each radio station's tracks, read from the player's own game.",
-   "built": "On main, not released (e29632a, 2027-01-01): Sound Search's object: (the events a weapon, vehicle, door or other thing plays, by its audio entry's name) and radio: (a station's tracks), and an event's Used by list; MCP sound_search the same. From the game's audio metadata (base and ep1 cooked_metadata.audio_metadata) through REDcode. Subtitles, scenes and V's gender came with A4 (0.6.0).",
+   "built": "Released in 0.7.0 (2027-01-01; built e29632a): Sound Search's object: (the events a weapon, vehicle, door or other thing plays, by its audio entry's name) and radio: (a station's tracks), and an event's Used by list; MCP sound_search the same. From the game's audio metadata (base and ep1 cooked_metadata.audio_metadata) through REDcode. Subtitles, scenes and V's gender came with A4 (0.6.0).",
    "left": [
     "Later, not planned yet: TweakDB item names beside the audio entries, browse lists, a station's track list played"
    ],
@@ -471,10 +471,8 @@ window.EDGE_PHASES["EDGEwave"] = {
   },
   "#20": {
    "summary": "Other EDGE tools that show game files (REDcode's Game Assets, EDGEdb) offer Open in EDGEwave on a .wem, found the same way for every tool.",
-   "built": "On main (eb76590, 2027-01-01), not released: package.json's edgemodders.opens claims .wem for edgewave.openSound, arg path, label Open in EDGEwave; openSound takes a plain path too. REDcode's Open In... is on its main (6efd63b), after 0.10.20.",
-   "left": [
-    "Close #20 with EDGEwave's next release"
-   ],
+   "built": "Released in 0.7.0 (2027-01-01; built eb76590): package.json's edgemodders.opens claims .wem for edgewave.openSound, arg path, label Open in EDGEwave; openSound takes a plain path too. REDcode's Open In... is on its main (6efd63b), after 0.10.20.",
+   "left": [],
    "requests": [
     20
    ],
