@@ -12102,7 +12102,7 @@ window.EDGE_STATUS = {
      "steps": 2,
      "status": "not run",
      "ranBy": "owner",
-     "note": "Left for the owner: 1) the word to run tools/chooms/compare-images.mjs --yes (six photo posts from the dossiers through Nano Banana 3, Nano Banana Pro and GPT Image 2.6 with the owner's own keys, both set on the PC; about $1 to $2), which the EDGEmobile session then runs; 2) the look at its page: which model keeps each person looking like themselves, for the default. Nothing has been sent to Google or OpenAI yet. docs/design.md, \"C4: built\""
+     "note": "Left for the owner: 1) the word to run tools/chooms/compare-images.mjs --yes (six photo posts from the dossiers through Nano Banana 3, Nano Banana Pro and GPT Image 2.6 with the owner's own keys, both set on the PC; about $1 to $2), which the EDGEmobile session then runs; 2) the look at its page: which model keeps each person looking like themselves, for the default. Nothing has been sent to Google or OpenAI yet. docs/design.md, \"C4: built\"; Current Tests #MB11"
     },
     {
      "name": "The phone in V's hand, key and taps test (F6 takes the phone out, taps on its screen, Esc puts it away)",
@@ -12258,7 +12258,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "MB11",
-     "what": "C4 (Chooms! photos): say go for the image comparison (about $1 to $2 on your Google and OpenAI keys; the EDGEmobile session runs it), then look at its page and pick the model that keeps people looking like themselves",
+     "what": "C4 (Chooms! photos): say go for the image comparison (about $1 to $2 on your Google and OpenAI keys; the EDGEmobile session runs it), then look at its page and pick the model that keeps people looking like themselves. On the Current Tests page (#MB11)",
      "since": "2027-01-02"
     },
     {
@@ -12296,14 +12296,15 @@ window.EDGE_STATUS = {
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
    "checkedBy": "EDGEmobile session, 2027-01-02 (the C3 run's small things mended; C4 planned with the owner and built, Chooms! 0.3.0, against a stand-in only; MB11 the comparison's go and look)",
    "currentTestCount": {
-    "tests": 3,
-    "steps": 16,
+    "tests": 4,
+    "steps": 18,
     "refs": [
      "MB7",
      "MB9",
-     "MB10"
+     "MB10",
+     "MB11"
     ],
-    "counted": "2027-01-01"
+    "counted": "2027-01-02"
    }
   },
   {
