@@ -4,7 +4,7 @@ nav_title: EDGEanim in VS Code
 section: EDGEanim
 order: 3
 description: "EDGEanim for VS Code gives animations an icon of their own: start a figure standing still, import a GLB, copy one of the game's animations, or describe a movement; keep it on the Desk while you work, then put it in your mod. Its five views, their buttons and Filter."
-reviewed: 2026-12-24
+reviewed: 2027-01-02
 ---
 
 # EDGE<span class="y">anim</span> in VS Code
@@ -72,7 +72,8 @@ Every command is listed in [Settings and commands](settings.html).
 
 ## Good to know
 
-- **Free, except words.** Posing, the game's animations, GLB files, pairs and packing cost nothing. **Make** from a description uses [Uthana](https://uthana.com) with a key of your own, and it says its price before you press it. See [Making a clip](making.html#making-a-clip).
+- **Free, except words.** Posing, the game's animations, GLB files, pairs and packing cost nothing. **Make** from a description uses [Uthana](https://uthana.com) with a key of your own, and it says its price before you press it. See [Making an animation](making.html#making-a-clip).
 - **Files on disk:** the Desk is a folder of its own, `%LOCALAPPDATA%\EDGEanim\desk`. Uninstalling the extension leaves it there.
 - **An older REDcode:** Create says so when REDcode is older than 0.10.20. Update it in the Extensions view.
-- **Into the game:** use **Pack and Play** in REDcode's Project view, as for any mod. See [Pack and install](../redcode/pack-install.html).
+- **New things in the editor come with REDcode.** The editor is REDcode's, so [several views at once](watching.html#two-or-four-views-at-once), [positions in numbers](timeline.html#a-bones-position-in-numbers) and the rest need REDcode 0.10.21, not a new EDGEanim.
+- **Into the game:** add the animation to your project, then use **Pack and Play** in REDcode's Project view, as for any mod. If an animation has changes you haven't applied, it asks: **Apply First**, or **Pack Without Them**. See [Pack and install](../redcode/pack-install.html).

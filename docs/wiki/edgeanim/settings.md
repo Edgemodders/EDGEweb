@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEanim
 order: 11
 description: "Every command of EDGEanim for VS Code (version 0.1.1): in the Command Palette, on its views' title bars and on their rows; where its settings and keys live; and the animation commands REDcode adds."
-reviewed: 2026-12-24
+reviewed: 2027-01-02
 ---
 
 # Settings and <span class="y">commands</span>
@@ -74,24 +74,27 @@ REDcode's animation view also uses one of EDGEanim's commands, **Copy a Game Ani
 
 ## REDcode's animation commands
 
-The editor EDGEanim opens is REDcode's, and so are its commands: **Generate an Animation from Words**, **Add a Clip from GLB**, **Replace a Game Clip** and **Find Workspots...**, in the REDcode category. They're listed with REDcode's commands, in [Animations](../redcode/settings.html#animations).
+The editor EDGEanim opens is REDcode's, and so are its commands: **Generate an Animation from Words**, **Add an Animation from GLB**, **Replace a Game Animation** and **Find Workspots...**, in the REDcode category. Before REDcode 0.10.21 the second and third were called Add a Clip from GLB and Replace a Game Clip. They're listed with REDcode's commands, in [Animations](../redcode/settings.html#animations).
 
 ## Keyboard shortcuts
 
-EDGEanim adds no shortcuts of its own. In the animation editor:
+EDGEanim adds no shortcuts of its own. These are the animation editor's. `Ctrl+Z`, `Ctrl+Y`, `H` and `Esc` also work right after you press a button, tick a box or drag a slider. While you type in a box, the letter keys type:
 
 | Key | Where | Does |
 |---|---|---|
-| `Space`, arrow keys, `Home`, `End` | The 3D view, after a click on it | Play or stop; step a frame; jump to the beginning or the end |
-| `W`, `E`, `Esc` | A grabbed bone | **Move**, **Turn**, **Let Go**. See [Grabbing a joint](timeline.html#grabbing-a-joint) |
-| `S`, `Delete` | The timeline | Split the block at the playhead; delete the selected block |
-| `Ctrl+C`, `Ctrl+V` | The timeline | Copy and paste, across clips too. See [Copying from one clip to another](timeline.html#copying-from-one-clip-to-another) |
+| `Ctrl+S` | The animation's tab | Applies the changes waiting on the timeline and in the Edit tab, as **Apply** does |
 | `Ctrl+Z`, `Ctrl+Y` | The timeline, or the Pair tab after a click in it | Undo and redo |
-| `[`, `]` | The timeline | Go from block to block |
-| `B` | The timeline | Play one block round and round |
+| `Space`, arrow keys, `Home`, `End` | The 3D view | Play or stop; step a frame; jump to the beginning or the end |
+| `P` | The 3D view or its panel | Hides or shows [the panel beside it](watching.html#the-animation-view) |
+| `H` | The timeline | Hides or shows its tracks, for more room. While they're hidden, the keys that change clips do nothing |
+| `W`, `E`, `Esc` | A grabbed bone | **Move**, **Turn**, **Let Go**. See [Grabbing a joint](timeline.html#grabbing-a-joint) |
+| `S`, `Delete` | The timeline | Split the clip at the time marker; delete the selected clip |
+| `Ctrl+C`, `Ctrl+V` | The timeline | Copy and paste, across animations too. See [Copying from one animation to another](timeline.html#copying-from-one-clip-to-another) |
+| `[`, `]` | The timeline | Go from clip to clip |
+| `B` | The timeline | Play one clip round and round |
 | `I`, `O` | The timeline | Mark the start and the end of a range to copy |
 | `Alt` while dragging | The timeline | Drag without snapping |
 | `Ctrl`+wheel, `Shift`+wheel | The timeline | Zoom; scroll time |
-| `Ctrl+S` | Blender, with **Edit in Blender** | Each save comes back to REDcode as the clip's new start. See [Edit in Blender](editing.html#edit-in-blender) |
+| `Ctrl+S` | Blender, with **Edit in Blender** | Each save comes back to REDcode as the animation's new start. See [Edit in Blender](editing.html#edit-in-blender) |
 
 To give a command your own shortcut, open VS Code's **Keyboard Shortcuts** (`Ctrl+K` then `Ctrl+S`) and search for `EDGEanim`.
