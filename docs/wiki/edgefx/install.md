@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEfx
 order: 1
 description: "What EDGEfx needs, what each feature needs, installing it in VS Code, the first read of the game's effects, setting up Play Live with REDnode, Game Tab, an OpenAI key for pictures from words, updating and uninstalling."
-reviewed: 2026-12-29
+reviewed: 2027-01-02
 ---
 
 # Install and set up <span class="y">EDGEfx</span>
@@ -31,8 +31,8 @@ Only the first part of this page is needed to find, read, make and change effect
 | You need | Notes |
 |---|---|
 | Windows | EDGEfx reads the game's files through REDbridge, which is Windows 64-bit only |
-| Cyberpunk 2077 | Steam, GOG or Epic. EDGEfx 0.1.0 was tested on game 2.51, which has 4,382 effects |
-| [VS Code](https://code.visualstudio.com/) 1.90 or later | Or an editor built on it that uses the Open VSX store, such as VSCodium |
+| Cyberpunk 2077 | Steam, GOG or Epic. EDGEfx 0.1.1 was tested on game 2.51, which has 4,382 effects |
+| [VS Code](https://code.visualstudio.com/) 1.90 or later | Or an editor built on it that uses the Open VSX store, such as VSCodium. Open VSX still has EDGEfx 0.1.0 |
 | [REDcode for Cyberpunk 2077](../redcode/) | Reads the game's files for EDGEfx. VS Code installs it with EDGEfx, so you don't fetch it yourself |
 
 That is all EDGEfx needs to find and read the game's effects, make new ones, make copies, change them, give them other pictures, check them, and add them to a project. The game does not have to be running for any of that.
@@ -41,14 +41,14 @@ That is all EDGEfx needs to find and read the game's effects, make new ones, mak
 
 | To do this | You need |
 |---|---|
-| Find and read effects, **Create**, **Clone to the Desk**, **Change...**, **Colour...**, **Picture...** with a game sheet or your own image, **Check the Packed Copy** and **Fix** | Nothing more |
+| Find and read effects, **Create** and its **Shatter**, **Clone to the Desk**, **Change...**, **Colour...**, **Add Part...** (all but **From Words...**) and **Add Light...**, **Picture...** with a game sheet or your own image, **Check the Packed Copy** and **Fix** | Nothing more |
 | **Add to Project**, **Replace the Game's Own in the Project...** | A project open in [REDcode](../redcode/projects.html) |
 | **Add to Library** | Nothing more. The first time, EDGEfx asks where the [EDGE Library](../library.html) should go, if no EDGE tool has made one yet |
 | Put your project in the game as a mod | [REDcode's Pack and Install](../redcode/pack-install.html), and [EDGEdeck](../edgedeck/) if you use other mods |
 | **Play Live** of the game's own effects, in front of V or **Where V looks** | [REDnode](../rednode/) 0.78.1 or later in the game, with [Codeware](https://github.com/psiberx/cp2077-codeware) 1.14 or later, and EDGEfx's small app for REDnode. See [Set up Play Live](#set-up-play-live) |
 | **Play Live** of a copy of your own, and **Play This** | The same, and EDGEfx's app allowed to swap archives in REDnode's Mod Manager |
 | **Game Tab** | REDcode 0.10.20 or later, besides what Play Live needs. See [Game Tab](#game-tab) |
-| **Generate** in Create, and **Generate** under **From Words...** on a Picture page | An OpenAI key of your own, in REDcode's [Keys view](../redcode/settings.html#the-keys-view). OpenAI charges your account for each picture. See [Pictures from words](#pictures-from-words-your-openai-key) |
+| **Generate** in Create (for a plain start or for Shatter), **Generate** under **From Words...** on a Picture page, and **Add Part...**, **From Words...** | An OpenAI key of your own, in REDcode's [Keys view](../redcode/settings.html#the-keys-view). OpenAI charges your account for each picture. See [Pictures from words](#pictures-from-words-your-openai-key) |
 | Work with an AI assistant | Claude Code or another MCP client, and Node 20 or later or VS Code to run the server. See [Assistants](assistants.html) |
 
 Nothing else in EDGEfx costs money.
@@ -72,7 +72,7 @@ Don't install EDGEfx with Vortex, EDGEdeck or another mod manager. It is not a g
 
 | Way | When | How |
 |---|---|---|
-| **Open VSX** | Editors built on VS Code that use the Open VSX store, such as VSCodium | Search for `EDGEfx` in the editor's Extensions view, or see [EDGEfx on Open VSX](https://open-vsx.org/extension/edgemodders/edgefx) |
+| **Open VSX** | Editors built on VS Code that use the Open VSX store, such as VSCodium, and the EDGEkit app | Search for `EDGEfx` in the editor's Extensions view, or see [EDGEfx on Open VSX](https://open-vsx.org/extension/edgemodders/edgefx). **Open VSX still has 0.1.0**: 0.1.1 comes there later. For 0.1.1 now, install its `.vsix` from GitHub (below) |
 | **From the web** | You like to read the listing first | [EDGEfx on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgefx) |
 | **A terminal** | You prefer typing | `code --install-extension edgemodders.edgefx` |
 | **A `.vsix` file** | No store access, or you want one exact version | Download `edgefx-<version>.vsix` from the [releases page](https://github.com/Edgemodders/EDGEfx/releases). In the Extensions view, press the **`...`** menu at the top right, choose **Install from VSIX...** and pick the file. If REDcode is not installed yet, install it first, from the store or from its own [releases page](https://github.com/Edgemodders/REDcode/releases) |
@@ -212,9 +212,10 @@ This passed in the owner's run, on their laptop, with a colour change saved and 
 
 | You press | It draws | OpenAI charges about |
 |---|---|---|
-| **Generate**, in Create | A sheet of 64 pictures, then makes the effect | $0.11 |
+| **Generate**, in Create | A sheet of 64 pictures, then makes the effect, or the shattered shape ([Shatter](shatter.html)) | $0.11 |
 | **Generate** under **From Words...**, with **Make** set to a sheet of 64 pictures | A sheet for one emitter | $0.11 |
 | **Generate** under **From Words...**, with **Make** set to one picture | A single picture for one emitter | $0.05 |
+| **Add Part...**, **From Words...** | A sheet of 64 pictures for a new part ([Parts](parts.html)) | $0.11 |
 
 The prices are near, not exact. Each **Generate** button's tooltip says its price. EDGEfx spends only when you press one of those buttons, and one at a time: a second press while a picture is being made does not spend twice. A sheet takes about a minute, one picture about 10 seconds. An AI assistant connected to EDGEfx can draw pictures too, on the same key and at the same price: see [Assistants](assistants.html).
 

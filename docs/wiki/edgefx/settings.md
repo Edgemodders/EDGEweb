@@ -4,12 +4,12 @@ nav_title: Settings and commands
 section: EDGEfx
 order: 12
 description: "Every EDGEfx command with where you find it (command palette, a view's title bar, a row, a page), the one keyboard shortcut, what EDGEfx takes from REDcode in place of settings, and where it keeps your effects."
-reviewed: 2026-12-20
+reviewed: 2027-01-02
 ---
 
 # Settings and <span class="y">commands</span>
 
-A reference page for EDGEfx 0.1.0. You don't need to learn it: each button is explained on the page where you use it. Come here when you know what you want and not where it is.
+A reference page for EDGEfx 0.1.1. You don't need to learn it: each button is explained on the page where you use it. Come here when you know what you want and not where it is.
 
 | On this page | |
 |---|---|
@@ -86,16 +86,19 @@ Commands that act on one effect pick it from where you are: the row you clicked,
 
 | Command | What it does | More |
 |---|---|---|
-| **Connect an Assistant (MCP)...** | Registers EDGEfx's MCP server with Claude Code, or copies the command or a JSON entry for another assistant, or shows the server file | [Assistants](assistants.html) |
-| **Open the Docs** | Opens EDGEfx's docs site in your browser | |
+| **Connect an Assistant (MCP)...** | Registers EDGEfx's MCP server with an assistant found on your PC (Claude Code, Codex, Claude Desktop, Gemini CLI, Cursor, Windsurf or OpenCode), or copies the command or an entry to do it yourself, or shows the server file | [Assistants](assistants.html) |
+| **Open the EDGEfx Wiki** | Opens this wiki's EDGEfx section. In EDGEkit it is also the book at the top of EDGEfx's side bar, in an EDGEkit release after 1.143.4 with EDGEfx 0.1.1 from Open VSX | |
+| **Open the Docs** | Opens EDGEfx's docs site | |
 | **Open Create in the Docs** | The docs site's page on Create | |
 | **Open the Desk in the Docs** | The docs site's part on the Desk | |
 | **Open the Project View in the Docs** | The docs site's part on the Project view | |
 | **Open the Library in the Wiki** | This wiki's page on [the EDGE Library](../library.html) | |
 
-**Not in the palette.** These act on a row or on a page, so they are only there: **Change...**, **Picture...**, **Recolour as a Group...**, **Replace the Game's Own in the Project...**, **Rename...**, **Duplicate...**, **Move to Folder...**, **Remove from the Desk...**, **Add to Project**, **Add to Library**, **Refresh from Library**, **Remove from Project...**, **Copy to the Desk**, **Remove from Library**, **Reveal in File Explorer**, **Refresh**, and **Fix the Copy the Game Plays** (the **Fix** button on a report). One more, **Refresh the Page**, is in no menu: EDGEfx uses it to bring an effect's page up to date after a picture is saved.
+Since 0.1.1, every book button and docs command opens its page in a tab of the editor, which has its own **Open in External Browser**. An editor with no browser of its own opens the system browser.
 
-EDGEfx 0.1.0 has no command to add or remove an effect's parts. A later version adds them.
+**Not in the palette.** These act on a row or on a page, so they are only there: **Change...**, **Picture...**, **Add Part...**, **Add Light...**, **Remove Part...**, **Move Part** (the **Starts at** box), **Filter...** (each view's funnel), **Recolour as a Group...**, **Replace the Game's Own in the Project...**, **Rename...**, **Duplicate...**, **Move to Folder...**, **Remove from the Desk...**, **Add to Project**, **Add to Library**, **Refresh from Library**, **Remove from Project...**, **Copy to the Desk**, **Remove from Library**, **Reveal in File Explorer**, **Refresh**, and **Fix the Copy the Game Plays** (the **Fix** button on a report). One more, **Refresh the Page**, is in no menu: EDGEfx uses it to bring an effect's page up to date after a picture is saved.
+
+**New in 0.1.1:** the **Parts** buttons on a copy's page ([Parts](parts.html)), and **Shatter** in the Create view ([Shatter](shatter.html)), which has no command of its own.
 
 ## In the side bar
 
@@ -230,12 +233,14 @@ These have no command of their own. Each is explained on the page where you use 
 | **Check the Packed Copy**, **Copy the Path**, **Open in REDcode** | Always | As the commands | |
 | **Play This** | On each emitter, when the effect has more than one | Plays that emitter alone. Nothing in the effect changes | [Play in the game](play.html) |
 | **Picture...** | On each emitter of a copy of your own that draws a picture | Opens the Picture page for that emitter | [Pictures](pictures.html) |
+| **Add Part...**, **Add Light...** | Under **Parts**, on a copy of your own | Adds a part (from words, from one of the game's effects, plain, or all of one of the game's) or a light | [Parts](parts.html) |
+| **Starts at**, **Remove** | On each part's card, and on each row of the **Timeline**, on a copy of your own | When it starts, from 0 to 120 s; take it out, after asking | [Parts](parts.html) |
 
 **The colour wheel** (from **Colour...**): the wheel, **Brightness**, **As a number**, nine colours by name, **For** (every part that has a colour and the light, only the light, or one emitter), then **Save and Play**, **Save** or **Cancel**. See [Changing an effect](changing.html).
 
 **The Picture page** (from **Picture...**): **Columns**, **Rows**, **Plays** (over its life, so many a second, or one picture at random), **Save and Play**, **Save**, **Use an Image of Your Own...**, **From Words...** (with **Generate**), **Made from your words**, and **Sheets of the game that fit** with **Find**. **Generate** costs money on your own OpenAI key, and its tooltip says how much. See [Pictures](pictures.html).
 
-<a id="create-view"></a>**The Create view**: **Describe it**, **Start from**, **Colour**, **Metres across** and **Seconds** (for the plain starts), **Name**, then **Generate** (draws a picture from your words, on your own OpenAI key; the tooltip says the price) or **Create** (free, no picture drawn). See [Create](create.html).
+<a id="create-view"></a>**The Create view**: **Describe it**, **Start from**, **Colour**, **Metres across** and **Seconds** (for the plain starts), **Motion**, **Strength**, **Metres across** and **Seconds** (for the Shatter starts: [Shatter](shatter.html)), **Name**, then **Generate** (draws a picture from your words, on your own OpenAI key; the tooltip says the price) or **Create** (free, no picture drawn). See [Create](create.html).
 
 **The key notice**, on the Create view and under **From Words...**, when EDGEfx cannot use an OpenAI key: **Add Key...** (no key yet), **Show Keys** (you told REDcode that EDGEfx may not use it) or **Show REDcode** (REDcode is too old for shared keys).
 
@@ -255,7 +260,7 @@ EDGEfx sets no other shortcut. Add your own in VS Code's Keyboard Shortcuts (`Ct
 
 | What | Where |
 |---|---|
-| The Desk | `%LOCALAPPDATA%\EDGEfx\desk`. Each effect is a folder named after it, in small letters with underscores, such as `my_blue_fire.effect.asset`, with the effect and any pictures of its own inside. A Desk folder is a folder there |
+| The Desk | `%LOCALAPPDATA%\EDGEfx\desk`. Each effect is a folder named after it, in small letters with underscores, such as `my_blue_fire.effect.asset`, with the effect and any pictures of its own inside, and a shattered shape's piece meshes. A Desk folder is a folder there |
 | Pictures drawn from your words | `%LOCALAPPDATA%\EDGEfx\made`, as they came and made ready, with the words. They are kept because they were paid for, and **Made from your words** offers them again for free |
 | The EDGE Library | The folder you picked the first time, named in `%APPDATA%\EDGE\library.json`. Suggested: `Documents\EDGE Library` |
 | An effect added to a project | The project's `source\archive`, at its game path. An effect from the Desk goes under the mod's own name, `<mod>\fx\`, so two mods never ship the same path. One put in place of the game's goes at the game's own path |

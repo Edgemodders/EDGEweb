@@ -3,8 +3,8 @@ title: Troubleshooting EDGEfx
 nav_title: Troubleshooting
 section: EDGEfx
 order: 13
-description: "What to do when EDGEfx's list of effects is not read, Play Live says the app is not running, nothing shows in the game, Game Tab or pictures from words are missing, OpenAI refuses, the check's report says Fix cannot, or Claude Code can't see EDGEfx's tools."
-reviewed: 2026-12-29
+description: "What to do when EDGEfx's list of effects is not read, Play Live says the app is not running, nothing shows in the game, Game Tab or pictures from words are missing, OpenAI refuses, the check's report says Fix cannot, a part or a shattered shape does not do what you expect, a filter hides rows, or an assistant can't see EDGEfx's tools."
+reviewed: 2027-01-02
 ---
 
 # Troubleshooting <span class="y">EDGEfx</span>
@@ -19,6 +19,7 @@ Find what you see in the left column. Most of EDGEfx's messages say what to do, 
 | [Game Tab](#game-tab) | No button, or an older REDcode |
 | [Pictures from words](#pictures-from-words) | No key, a REDcode too old for keys, OpenAI refused |
 | [Changing an effect and pictures](#changing-an-effect-and-pictures) | "Left as it is", a picture that won't load |
+| [Parts and Shatter](#parts-and-shatter) | A part that won't move, a GLB refused |
 | [Check and Fix](#check-and-fix) | No Fix button, "Fix cannot do ... yet" |
 | [Desk, Project and Library](#desk-project-and-library) | No project, Replace the Game's Own |
 | [Assistants](#assistants) | Claude Code can't see EDGEfx's tools |
@@ -192,6 +193,22 @@ Every picture drawn is kept in `%LOCALAPPDATA%\EDGEfx\made`, since you paid for 
 | "An image of your own needs a newer REDcode. Update it in the Extensions view." | Update REDcode |
 | "Pick the image again." | Press **Use an Image of Your Own...** and pick it again |
 | "This game's files are not as EDGEfx expects (...), so it cannot make a new effect. Clone one of the game's instead." | A plain start in **Create** is built from one small effect of the game's, and that one was not found as expected. Start from one of the game's ten in **Create**, or clone an effect |
+
+## Parts and Shatter
+
+Both are new in 0.1.1. [Parts](parts.html) and [Shatter](shatter.html) list every message in full.
+
+| You see | What it means, and what to do |
+|---|---|
+| No **Add Part...**, **Add Light...**, **Starts at** or **Remove** on a page | The page is one of the game's own effects. **Clone to the Desk** first, and open the copy |
+| "It can start from ... to ... s in, so that it ends by the time this effect starts over ..." | The effect loops, and the part would run past the loop's end. Pick a start in that range. Nothing was moved |
+| "It is the only part of this effect. Remove the effect from the Desk instead." | The last part cannot be removed |
+| "... carries no particles of its own." | **From One of the Game's Effects...** can take parts only from an effect that keeps its particles inside its own file. Pick another effect |
+| A part from the game's effects seems not to play | It comes as the game has it, and some are tiny or short: a small hit's sparks are a few millimetres across and live under 0.2 s. Try **Play This** on it, up close, or pick a bigger part |
+| "The shape has ... triangles, and Shatter breaks up to 90. ..." | Make the GLB simpler (in Blender: **Decimate**), or use a sphere, cube or plane |
+| "It is not a GLB file. Save the model as binary glTF (.glb)." | Export the model again as one `.glb` file |
+| "Shatter needs a newer REDcode, which makes meshes. Update it in the Extensions view." | Update REDcode |
+| A shattered plane is only a thin line | A played effect keeps its direction in the world: the plane faces north and south. Turn V to face north or south and play it again |
 
 ## Check and Fix
 

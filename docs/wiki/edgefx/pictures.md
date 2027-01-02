@@ -4,7 +4,7 @@ nav_title: Pictures
 section: EDGEfx
 order: 7
 description: "Give a particle effect another picture in EDGEfx: what a picture sheet is, the Picture page, a sheet of the game's, an image of your own, a sheet drawn from your words, what that costs, and how the game plays a sheet."
-reviewed: 2026-12-29
+reviewed: 2027-01-02
 ---
 
 # Pictures for your <span class="y">particles</span>
@@ -233,12 +233,14 @@ Use **fire_lick** for this, not **fire_area_sucked**: that one draws its picture
 
 An AI assistant can do the same through EDGEfx's MCP server, with the tool `fx_picture`: a game sheet, an image, or a picture from words ([Assistants](assistants.html)). Asked "Give Fast Sparks' first emitter the flame picture I made before, and play it", Claude Code found the picture, asked first, drew no new one, and the effect changed in the game.
 
-## Not in 0.1.0
+## Not in 0.1.1
 
 - **Adding an animation to an emitter that plays none.** Such an emitter shows the first picture of a sheet, and **Plays** is not offered. It can take one picture from words, not a sheet.
 - **What a particle shows past the last picture** is not known yet (see [How a sheet plays](#how-a-sheet-plays)).
 
 Materials for effects made in [EDGEmat](../edgemat/) are not part of this version.
+
+A new part with its own picture drawn from words can be added with **Add Part...**, **From Words...** ([Parts](parts.html)), and a [shattered](shatter.html) shape's pieces can carry a picture drawn with **Generate**. Both came in 0.1.1.
 
 ## Next
 

@@ -4,7 +4,7 @@ nav_title: Play in the game
 section: EDGEfx
 order: 9
 description: "EDGEfx's Play Live: playing an effect in the running Cyberpunk 2077, in front of V or where V looks, Stop, Play This for one part alone, Try in Game for copies of your own, Install App, Game Tab, effects that need a character or a wall, and what to do when nothing plays."
-reviewed: 2026-12-29
+reviewed: 2027-01-02
 ---
 
 # Play in the <span class="y">game</span>
@@ -76,7 +76,7 @@ You do this the first time only. After that, **Play Live** just plays.
 | REDnode is not in the game folder | "REDnode is not in the game's folder. Install it first, then press Play Live again." Nothing is written |
 | To remove the app | Delete its folder, `red4ext\plugins\REDnode\apps\edgefx` |
 
-The app does only what EDGEfx asks: it plays an effect, stops it, and swaps in EDGEfx's own archive. It has no window. Its messages are in REDnode's log, `red4ext\logs\rednode-mods.log`.
+The app does only what EDGEfx asks: it plays an effect, stops it, and swaps in EDGEfx's own archive. It has no window. Its messages are in REDnode's log, `red4ext\logs\rednode-mods.log`. EDGEfx 0.1.1 comes with the app 0.2.3, which also offers its play, stop and swap to AI assistants through REDnode; REDnode asks in the game before each, except in a test session you granted ([Assistants](assistants.html#playing-while-you-are-away)). EDGEfx 0.1.1 still plays through the app 0.2.2, so an app you installed before keeps working.
 
 **For REDnode developers:** each EDGEfx also keeps a copy of the app in `%LOCALAPPDATA%\EDGEfx\rednode`, up to date. You can add that folder to REDnode's [Development folders](../rednode/settings.html#development-folders) (**F10**, the **REDNODE** tab, the gear, with **Developer mode** on). That copy then runs in place of the installed one, marked **DEV** in the Mod Manager. Take it out again when you want the installed app back. Players never need this.
 
@@ -86,7 +86,7 @@ At the top of every effect's page:
 
 | Button | What it does |
 |---|---|
-| **Play Live** | Plays the effect in the game. While it plays, the status bar says **Stop** and its name |
+| **Play Live** | Plays the effect in the game. While it plays, the status bar says **Stop** and its name, and **Play Live** has a yellow ring round it, set off by a dark gap, so it reads as lit in every colour theme (since 0.1.1; before, in the REDnode HUD theme, a lit **Play Live** looked like an unlit one) |
 | **Stop** | Stops what plays |
 | **Game Tab** | Runs the game in a tab beside the page. Shown only when your REDcode can: see [Game Tab](#game-tab) |
 | **Where** | **In front of V** (the default) or **Where V looks** |
@@ -148,7 +148,7 @@ A copy of your own, on the Desk, in a project or in the Library, is in none of t
 2. EDGEfx's app has [REDswap](../rednode/redswap.html) copy that archive into the game's `archive\pc\mod` and swap it into the running game. A swap took about 0.14 s in EDGEfx's first test.
 3. The app plays it.
 
-Effects you made in [Create](create.html) are copies of your own too, and play the same way. The first time, a notice says what the archive is.
+Effects you made in [Create](create.html) are copies of your own too, and play the same way. The first time, a notice says what the archive is. A [shattered](shatter.html) shape's piece meshes are packed into the archive with it.
 
 | | |
 |---|---|
@@ -165,7 +165,7 @@ Your copy plays where you ask, under EDGEfx's own path. For the game to play you
 
 An effect is made of emitters, each making one part: the flames, the heat shimmer, the sparks. **Play This**, on an emitter of a page, plays that part alone, so you see what it adds.
 
-It plays a copy of the effect in which every other emitter makes no particles, packed into EDGEfx's archive as above. So it needs the archives permission, even on one of the game's own effects. Only particles are silenced: the rest of the effect, such as its light, still plays.
+It plays a copy of the effect in which every other emitter makes no particles, packed into EDGEfx's archive as above. So it needs the archives permission, even on one of the game's own effects. Only particles are silenced: the rest of the effect, its lights and sounds, still plays with the part, and since 0.1.1 the page says so.
 
 | | |
 |---|---|

@@ -3,15 +3,15 @@ title: Changing an effect
 nav_title: Changing an effect
 section: EDGEfx
 order: 6
-description: "Changing an effect in EDGEfx 0.1.0: Change... (bigger, more, longer, faster), the colour wheel, what fire, sparks and lightning do with a colour, the light, Recolour as a Group, Replace the Game's Own, Rename and Duplicate."
-reviewed: 2026-12-29
+description: "Changing an effect in EDGEfx 0.1.1: Change... (bigger, more, longer, faster), the colour wheel, what fire, sparks and lightning do with a colour, the light, Recolour as a Group, Replace the Game's Own, Rename and Duplicate."
+reviewed: 2027-01-02
 ---
 
 # Changing an <span class="y">effect</span>
 
-This page covers everything EDGEfx 0.1.0 can change about an effect of your own: its size, how many particles it makes, how long they live, how fast they go, and its colour. It also covers giving many effects one colour at once, putting your copy in place of the game's own, and renaming and duplicating what is on your Desk.
+This page covers what EDGEfx 0.1.1 can change about an effect of your own: its size, how many particles it makes, how long they live, how fast they go, and its colour. It also covers giving many effects one colour at once, putting your copy in place of the game's own, and renaming and duplicating what is on your Desk.
 
-Another picture for an emitter has [its own page](pictures.html). Playing what you changed in the game is on [Play in the game](play.html).
+Another picture for an emitter has [its own page](pictures.html). Adding and removing parts and lights, and when each starts, is on [Parts](parts.html). Playing what you changed in the game is on [Play in the game](play.html).
 
 | On this page | |
 |---|---|
@@ -23,7 +23,7 @@ Another picture for an emitter has [its own page](pictures.html). Playing what y
 | [Rename and Duplicate](#rename-and-duplicate) | On the Desk |
 | [What happens to the file](#what-happens-to-the-file) | Saved at once, both copies of each setting |
 | [Try it](#try-it) | Five short runs, each passed in the game |
-| [Not in 0.1.0](#not-in-010) | |
+| [Not in 0.1.1](#not-in-011) | |
 
 ## Before you start
 
@@ -95,13 +95,15 @@ What that means for you:
 
 | You pick | You get |
 |---|---|
-| A full colour, such as green, blue or red | Flames, sparks or bolts in that colour. Green came out green and red came out red in the owner's run of 2026-12-19 |
+| A full colour, such as green, blue or red | Flames, sparks or bolts in that colour. Green came out green and red came out red in the owner's run of 2026-12-19. Blue flames can show pale pink to violet in their hottest patches, like a flame's core |
 | A pale or dark version of a colour | The same colour as a full one: the fire's brightness and paleness stay its own. A very pale one counts as white |
 | White, grey or black | Nothing, for these parts. A colour from heat can be turned to another colour but not to white or grey. The message says the emitter "was left as it is" and why |
 
 The pale and dark rows are read from EDGEfx's code; only full colours were tried in the game.
 
 Picking a colour again starts from the heat's own colour each time, so colours never pile up on one another. The game's own red fires work the same way: it is how the game makes them red.
+
+**Fixed in 0.1.1.** In 0.1.0 a picked colour could go a little too far round the wheel on these parts: a red fire could play pink, and a blue one cyan. EDGEfx 0.1.1 turns the heat by points measured in the game, so red plays red and blue plays blue. Both were seen in EDGEweb's runs in the game (2026-12-28 and 2026-12-29), on a medium fire coloured through EDGEfactory's Change effect, which uses EDGEfx's own colour code. Colours between those points are worked out from them; green's point is a guess.
 
 ### Other materials: their own colour
 
@@ -279,13 +281,14 @@ You also need a REDcode project for a test mod, and V with any pistol.
 
 [Things to try](examples.html) has more, and [Desk, Project and Library](desk-project-library.html) has a group that goes into a Desk folder first, then into a project.
 
-## Not in 0.1.0
+## Not in 0.1.1
 
 | Not yet | So for now |
 |---|---|
 | Changes over a particle's life, such as a colour that fades or a size that grows | A change multiplies what each particle starts with; how it changes over its life stays as it was |
-| A Properties view, to set each setting by hand | Use **Change...** and the colour wheel, or open the file in [REDcode](../redcode/editing.html) |
-| Adding or removing parts of an effect | A later version adds parts |
+| A Properties view, to set each setting by hand, or **Detail...** on each part | Use **Change...** and the colour wheel, or open the file in [REDcode](../redcode/editing.html) |
 | Recolour as a Group, Replace the Game's Own and Rename for assistants | An assistant can change size, how many, life, speed and colour with `fx_change`: see [Assistants](assistants.html) |
+
+Adding and removing parts came in 0.1.1: see [Parts](parts.html).
 
 Something not doing what this page says? See [Troubleshooting](troubleshooting.html).

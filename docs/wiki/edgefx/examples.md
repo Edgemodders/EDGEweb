@@ -3,13 +3,13 @@ title: Things to try with EDGEfx
 nav_title: Things to try
 section: EDGEfx
 order: 3
-description: "Ten short recipes for EDGEfx 0.1.0: a blue fire, faster sparks, magic from your words, new effects for free, green muzzle flashes, the Blackwall in another colour, your own picture, Fix, Play This and Claude Code."
-reviewed: 2026-12-29
+description: "Twelve short recipes for EDGEfx 0.1.1: a blue fire, faster sparks, magic from your words, new effects for free, green muzzle flashes, the Blackwall in another colour, your own picture, Fix, Play This, Claude Code, a burst in layers and a sphere that shatters."
+reviewed: 2027-01-02
 ---
 
 # Things to <span class="y">try</span>
 
-Ten short recipes, each a few minutes long. Each one shows one thing EDGEfx 0.1.0 can do, with an effect of the game's that shows it well. The main steps of every recipe passed a hand test before the release, in the game where it says so. Where a part was not seen in the game, the recipe says so.
+Twelve short recipes, each a few minutes long. Each one shows one thing EDGEfx 0.1.1 can do, with an effect of the game's that shows it well. The main steps of every recipe passed a hand test before the release that brought it, in the game where it says so. Where a part was not seen in the game, the recipe says so.
 
 Do them in any order. If you have never used EDGEfx, do [Your first effect](first-effect.html) first: it shows the side bar, an effect's page and the Desk step by step.
 
@@ -26,6 +26,8 @@ Do them in any order. If you have never used EDGEfx, do [Your first effect](firs
 | [8. Fix an effect the game plays wrong](#8-fix-an-effect-the-game-plays-wrong) | Check the Packed Copy and Fix | No | Free |
 | [9. One part alone, with Play This](#9-one-part-alone-with-play-this) | Play This, Where V looks, Stop | Yes | Free |
 | [10. Let Claude Code do it](#10-let-claude-code-do-it) | The MCP server's tools | For playing | Free, but for pictures from words |
+| [11. A burst in layers](#11-a-burst-in-layers) | Parts: Add Part..., Add Light..., Starts at, Remove | Yes | Free |
+| [12. A sphere that shatters](#12-a-sphere-that-shatters) | Shatter, in Create | Yes | Free |
 | [Where next](#where-next) | | | |
 
 ---
@@ -483,17 +485,72 @@ Claude Code asks you first before it clones, adds, changes, creates, shatters, a
 
 ---
 
+## 11. A burst in layers
+
+A plain burst, with sparks flying out of it, smoke that rises a second later, and a purple light. New in 0.1.1.
+
+| | |
+|---|---|
+| **Time** | Ten minutes |
+| **You learn** | Add Part..., Add Light..., Starts at, Remove |
+| **Needs** | The game running, with EDGEfx's app allowed to swap archives |
+
+1. In **Create**, pick **One burst** and **Purple**, and press **Create**. Its page opens.
+2. Under **Parts**, press **Add Part...**, **From One of the Game's Effects...**, pick `lib_sparks_welding_big_01`, then its **sparks_long_lifetime**, and start at `0`. Press **Play Live**.
+
+**You should see** bright orange sparks fly up and out of the burst each time it plays.
+
+3. **Add Part...**, **Rising, again and again**, **White**, start at `1`. **Play Live**.
+4. **Add Light...**, **Purple**, `0`. **Play Live**.
+
+**You should see** smoke rise a second after the burst, and purple light on what is around it.
+
+5. Type `2` in the smoke's **Starts at**, and **Play Live**. The smoke comes later.
+6. Press **Remove** on the smoke, then **Remove** in the question. **Play Live**.
+
+**You should see** the burst with its sparks and light, and no smoke.
+
+**Good to know:** a part taken from the game's effects comes as the game has it. Some are tiny: the sparks of a small hit are a few millimetres across. [Parts](parts.html) has the rest, with what happens in an effect that loops. These steps follow EDGEfx's test "Parts, on the page", passed by EDGEweb's runs in the game.
+
+---
+
+## 12. A sphere that shatters
+
+A ball of fire that bursts into burning pieces. New in 0.1.1.
+
+| | |
+|---|---|
+| **Time** | Five minutes |
+| **You learn** | Shatter, in Create |
+| **Needs** | The game running, with EDGEfx's app allowed to swap archives. Somewhere open, with ground in front of V |
+
+1. In **Create**, open **Start from** and pick **Sphere, 20 pieces**, in the **Shatter** group. Leave **Motion** on **Burst**, and press **Create**.
+
+**You should see** a notification count the pieces, then "Sphere burst is on the Desk, in 20 pieces". Its page has 20 parts, `piece_01` to `piece_20`.
+
+2. Press **Play Live**.
+
+**You should see** a ball of fire about 1 m wide burst into burning pieces that turn, fly out and burn away in about 4 s.
+
+3. Back in **Create**, pick **Cube, 12 pieces** and **Fall**, press **Create**, then **Play Live**.
+
+**You should see** the burning pieces tumble down, land on the ground and burn out where they lie.
+
+**Good to know:** a played effect keeps its direction in the world, so **Plane, 32 pieces** can look like a thin line from one side: turn V and play it again. A shape of your own is a GLB of up to 90 triangles. [Shatter](shatter.html) has every field. These steps follow EDGEfx's test "Shatter", passed by EDGEweb's runs in the game.
+
+---
+
 ## Where next
 
 | To | Read |
 |---|---|
 | Find effects by words, and read their pages | [Finding and reading effects](finding.html) |
 | Every way to start a new effect | [Create](create.html) |
+| A shape that breaks into pieces | [Shatter](shatter.html) |
+| An effect in layers | [Parts](parts.html) |
 | Every change, and colour for a group | [Changing an effect](changing.html) |
 | Picture sheets in depth | [Pictures](pictures.html) |
 | What the report says, and how far to trust it | [Check and Fix](check.html) |
 | Setting up Play Live, and what it does | [Play in the game](play.html) |
 | Folders, projects and the [EDGE Library](../library.html) | [Desk, Project and Library](desk-project-library.html) |
 | Something did not work | [Troubleshooting](troubleshooting.html) |
-
-**Coming later:** adding parts to an effect and taking them away. It was tried in the game before this release and comes in a later version.

@@ -4,7 +4,7 @@ nav_title: Your first effect
 section: EDGEfx
 order: 2
 description: "A walk-through of EDGEfx: find the game's medium fire, read its page, play it in front of V, clone it, turn it blue, play your copy live, add it to a REDcode project, then pack a mod and see your colours in the game."
-reviewed: 2026-12-29
+reviewed: 2027-01-02
 ---
 
 # Your first <span class="y">effect</span>

@@ -3,8 +3,8 @@ title: Desk, Project and Library
 nav_title: Desk, Project and Library
 section: EDGEfx
 order: 10
-description: "EDGEfx's Desk, Project and Library views: copies you work on, the effects in your REDcode project, and the EDGE Library. Folders, Add to Project, Replace the Game's Own, the game path an effect gets in each place, Add to Library, Refresh from Library, and removing."
-reviewed: 2026-12-29
+description: "EDGEfx's Desk, Project and Library views: copies you work on, the effects in your REDcode project, and the EDGE Library. Folders, Add to Project, Replace the Game's Own, the game path an effect gets in each place, Add to Library, Refresh from Library, removing, and Filter on every view."
+reviewed: 2027-01-02
 ---
 
 # Desk, Project and <span class="y">Library</span>
@@ -47,7 +47,7 @@ On any effect in the three views:
 | Right-click, **Change...** | [Changes it](changing.html): bigger or smaller, more or fewer, live longer or shorter, faster or slower, or its colour |
 | Right-click, **Check the Packed Copy** | [Checks it](check.html), and offers **Fix** when the game would play something other than what the editor shows |
 
-Its page has **Change...**, **Colour...** (when it has a colour to change), **Check the Packed Copy**, **Copy the Path** and **Open in REDcode**, and a **Picture...** button on each emitter that draws a picture sheet: see [Pictures](pictures.html).
+Its page has **Change...**, **Colour...** (when it has a colour to change), **Check the Packed Copy**, **Copy the Path** and **Open in REDcode**, a **Picture...** button on each emitter that draws a picture sheet (see [Pictures](pictures.html)), and, under **Parts**, **Add Part...**, **Add Light...**, and a **Starts at** box and **Remove** on each part (see [Parts](parts.html)).
 
 A change is saved into that copy, and only that one. The same effect on the Desk, in a project and in the Library are three separate copies: changing one does not change the others.
 
@@ -73,11 +73,11 @@ The Desk is EDGEfx's own place for work in hand. It lasts across restarts of VS 
 | Way | Where |
 |---|---|
 | **Clone to the Desk** | The plus beside a game effect in **Effects**, its right-click menu, the button on its page, or the plus at the top of the Desk, which asks which of the game's effects |
-| **Create** | Every new effect from the [Create](create.html) view goes on the Desk |
+| **Create** | Every new effect from the [Create](create.html) view goes on the Desk, a [shattered](shatter.html) shape too |
 | **Recolour as a Group...** | Can put the recoloured copies in a folder on the Desk: see [Recolour as a Group](changing.html#recolour-as-a-group) |
 | **Copy to the Desk** | On an effect in the Library: see [The Library](#the-library) |
 | **Duplicate...** | On an effect already on the Desk |
-| An assistant | `fx_clone` and `fx_create`: see [Assistants](assistants.html) |
+| An assistant | `fx_clone`, `fx_create` and `fx_shatter`: see [Assistants](assistants.html) |
 
 **Clone to the Desk** asks for a name, offering the effect's own name with "copy" after it. Type your own, such as `My Blue Fire`, and press Enter. Your copy goes on the Desk and its page opens. The game's own file is not touched, and your copy does not replace it in the game.
 
@@ -159,7 +159,7 @@ The Project view is about effects. What else the project holds is in REDcode's o
 
 It does not replace anything of the game's: your effect has its own path, under your mod's name. To use it in the game, something has to play it, such as your mod's script or a REDnode app. To make the game use your version everywhere it used its own, use [Replace the Game's Own](#replace-the-games-own) instead.
 
-An effect with a picture of your own, from **Picture...** or **From Words...**, takes its picture with it.
+An effect with a picture of your own, from **Picture...** or **From Words...**, takes its picture with it. A [shattered](shatter.html) shape takes its piece meshes with it, renamed for its new path: `sphere_burst.effect` has `sphere_burst_piece01.mesh` and on beside it. **Add to Library** does the same.
 
 Then pack and install the project as any other, with REDcode's **Pack and Install**: see [Pack, install and run](../redcode/pack-install.html).
 
@@ -268,7 +268,7 @@ Removing never deletes for good. It always asks first, and the file goes to Wind
 | Remove from | What goes | What is kept |
 |---|---|---|
 | **The Desk** | The effect, or a folder and everything in it | Copies in projects and the Library |
-| **The Project** | The file, with the pictures of its own beside it, and its line in `source\library.json` | The Desk's and the Library's copies |
+| **The Project** | The file, with the pictures and piece meshes of its own beside it, and its line in `source\library.json` | The Desk's and the Library's copies |
 | **The Library** | The effect | Copies in projects, and on the Desk |
 
 **Remove from the Desk...** and **Remove from Project...** take several rows picked with Ctrl or Shift, with one question for all. **Remove from Library** takes one at a time. The bin is on each row.
