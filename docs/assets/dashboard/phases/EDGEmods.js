@@ -21,7 +21,27 @@ window.EDGE_PHASES["EDGEmods"] = {
      "url": "https://edgemodders.github.io/EDGEmods/design.html"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2027-01-01",
+   "tests": [
+    {
+     "name": "The owner's review of the edgemods.json format (part of MD1)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in a browser, the docs site",
+     "ref": "MD1",
+     "time": "about 20 minutes",
+     "cost": "nothing",
+     "what": "The owner reads the small file every mod's repository carries, and agrees it or says what to change. Until then the format stays \"proposed\".",
+     "needs": ["Nothing installed: the format page and the example mod on GitHub"],
+     "steps": [
+      { "n": "1", "do": "Open **The format** (docs/manifest.md, linked above)", "expect": "Each field of edgemods.json in plain words, with what is required, and which values come from the latest commit and which from a release" },
+      { "n": "2", "do": "Open the example, `examples/example-mod/edgemods.json`, in the EDGEmods repository", "expect": "A whole mod's file: name, summary, type, tags, files with their roles, requirements, links" },
+      { "n": "3", "do": "**Look:** is anything missing, or asked that a modder should not have to give? (Agreed, or what to change)", "expect": "Your answer, to the EDGEmods session" }
+     ],
+     "report": "Agreed, or the fields to add, drop or rename.",
+     "source": "EDGEmods docs/manifest.md"
+    }
+   ]
   },
   "R2": {
    "summary": "The registry and its checks: the list of mods on EDGEmods, and the checks (its files, its metadata, a malware scan) every release passes before its files are offered. Since 2026-12-07 the list lives in the website's database and the checks run as the release check.",
@@ -58,15 +78,34 @@ window.EDGE_PHASES["EDGEmods"] = {
      "source": "EDGEmods docs/registry.md, \"The release check\""
     },
     {
-     "name": "Merge checks ask the server's blocklist (POST /api/v1/blocklist/check) before merging",
-     "status": "not run",
+     "name": "The release check asks the server's blocklist (POST /api/v1/blocklist/check) and records its result on the live site",
+     "status": "passed",
+     "ranBy": "script",
      "where": "on GitHub, with the live site",
-     "what": "Runs by itself on each publish once the repository has the site and its secret.",
-     "result": "Connected 2026-11-22; waits for the deploy.",
+     "what": "Runs by itself for each release the site has no result for.",
+     "result": "Passed on edgemods.ai on 2026-12-19 (deploy step 7): the release checks for both test mods (runs 50463666246 and 50463663774) asked the site's registry and blocklist, ClamAV clean, and their passing results were recorded; both mods then showed with checking false. (The merge checks became the release check on 2026-12-07.)",
      "source": "EDGEmods docs/deploy.md, step 7"
+    },
+    {
+     "name": "The owner's review of how the registry works (part of MD1)",
+     "status": "not run",
+     "ranBy": "owner",
+     "where": "in a browser, the docs site",
+     "ref": "MD1",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "The owner reads how a mod gets on EDGEmods and stays safe, and agrees it or says what to change.",
+     "needs": ["Nothing installed: the registry page on the docs site"],
+     "steps": [
+      { "n": "1", "do": "Open **The registry** (docs/registry.md, linked above)", "expect": "How a mod joins EDGEmods (Add a mod, publishing from VS Code, an assistant), the registry in the website's database, and the release check" },
+      { "n": "2", "do": "Read **The release check**", "expect": "What every release passes before its files are offered: its files, its edgemods.json, the blocklist and a malware scan, with the result recorded on the site" },
+      { "n": "3", "do": "**Look:** is this how EDGEmods should let mods in? (Agreed, or what to change)", "expect": "Your answer, to the EDGEmods session" }
+     ],
+     "report": "Agreed, or the points to change.",
+     "source": "EDGEmods docs/registry.md"
     }
    ],
-   "updated": "2026-12-07"
+   "updated": "2027-01-01"
   },
   "R3d": {
    "summary": "Downloads on the website: signed in, anyone downloads any file of a mod. Each download counts once per person, file and day; mods show their counts; the Account page lists what you downloaded and says when a newer version is out.",

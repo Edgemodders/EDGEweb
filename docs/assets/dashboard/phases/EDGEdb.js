@@ -280,9 +280,12 @@ window.EDGE_PHASES["EDGEdb"] = {
    "summary": "A game file opens in the EDGE tool made for it, else in REDcode: a .mesh in REDcode's 3D view, a material setup in EDGEmat, a sound or voice line in EDGEwave, an animation in EDGEanim, an effect in EDGEfx, a quest or scene in EDGEquest, anything else in REDcode's CR2W editor. The tools say what they open in their own package.json (REDcode's edgemodders.opens contract).",
    "built": "DB6a built 2027-01-01 with the owner's go: a file's tab has its game path as a link, Open in ... and Open In...; a right-click on a file opens its tools; a record goes to REDcode's Open In...; a missing tool is offered as a link. 15 core tests. DB6b's requests filed the same day: REDcode#70 (the contract's files entries), EDGEmat#39, EDGEwave#20, EDGEfx#3, EDGEquest#15, EDGEfab#16, EDGEhack#8.",
    "left": [
-    "Test 3 passed by EDGEweb's runs on 2027-01-01, below; the search fix waits for the owner's yes to deploy",
+    "Test 3 passed by EDGEweb's runs on 2027-01-01, below",
     "The tools' own declarations (DB6b), each tool's to do; EDGEdb works without them",
-    "DB6c: Open in VS Code from edgemods.ai, and an MCP tool that hands the opening to VS Code"
+    "DB6c built and live 2027-01-01 (c3107aa): test 6, steps 1 to 4 for EDGEweb's script, 5 to 8 the owner's (GD12)"
+   ],
+   "refs": [
+    "GD12"
    ],
    "links": [
     {
@@ -323,6 +326,32 @@ window.EDGE_PHASES["EDGEdb"] = {
      ],
      "report": "The step that went otherwise, with a picture in the HUD theme, and the EDGEdb output channel's lines.",
      "source": "EDGEdb docs/testing.md, test 3"
+    },
+    {
+     "name": "Open a page's file in its tool: Open in <tool> on the pages in VS Code's tab, and Open in VS Code or EDGEkit on edgemods.ai (DB6c)",
+     "status": "not run",
+     "ranBy": null,
+     "ref": "GD12",
+     "where": "in a scratch VS Code profile on the dev PC (steps 1 to 4), then edgemods.ai in the owner's browser (steps 5 to 8)",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "A file's page opens the file in the EDGE tool that edits it, in VS Code's tab and from the website.",
+     "needs": [
+      "The EDGEdb and EDGEmods extensions from main (c3107aa or later), REDcode with its game folder, EDGEmat",
+      "For steps 5 to 7: signed in on edgemods.ai, and EDGEkit with the same extensions for step 7"
+     ],
+     "steps": [
+      { "n": "1", "do": "**Open the Explorer** (the browser button in EDGEdb's title bar), search `always_loaded`, open the world sector `always_loaded_0.streamingsector`", "expect": "**Open in REDcode (sector view)** first in the buttons under the key" },
+      { "n": "2", "do": "Press it", "expect": "REDcode's sector view of it" },
+      { "n": "3", "do": "Open `prx8.mesh`'s file page", "expect": "**Open in REDcode (3D view)** and **Open In...**, which lists EDGEmat too" },
+      { "n": "4", "do": "Open a record's page (search `Preset_Katana`)", "expect": "**Open in REDcode**, which opens REDcode's record page" },
+      { "n": "5", "do": "On edgemods.ai, signed in, **Database**, the same world sector", "expect": "**Open in VS Code** and **Open in EDGEkit** first in its buttons" },
+      { "n": "6", "do": "**Open in VS Code**", "expect": "The browser asks to open VS Code; then REDcode's sector view of it" },
+      { "n": "7", "do": "**Open in EDGEkit**", "expect": "The same in EDGEkit" },
+      { "n": "8", "do": "**Look:** is it clear which button opens the file and which the dossier?", "expect": "Yes or no, and what to change" }
+     ],
+     "report": "The step that went otherwise, and the EDGEdb output channel's lines (a link shows as \"Link: /open ...\").",
+     "source": "EDGEdb docs/testing.md, test 6"
     }
    ]
   }
