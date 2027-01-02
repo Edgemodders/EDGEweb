@@ -823,6 +823,28 @@ window.EDGE_PHASES["REDbridge"] = {
        "done": true
       }
      ]
+    },
+    {
+     "name": "surface-check.py and the probe: the terrain surface",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "no game (the game's files read only)",
+     "time": "about a minute",
+     "cost": "nothing",
+     "what": "Meshes on the game's terrain layout, every vertex on the ground, the textures written, the UVs inside them, a 16-layer mask, layer 0 refused",
+     "needs": [
+      "REDbridge built from main 0c4a1d8 or later",
+      "The game installed (read only)"
+     ],
+     "before": "Build REDbridge (Release).",
+     "steps": [
+      {
+       "n": 1,
+       "do": "python -I tools/surface-check.py <REDbridge.exe> \"<game folder>\" <a new scratch folder>",
+       "expect": "FAILED: none (or All passed)",
+       "done": true
+      }
+     ]
     }
    ],
    "updated": "2026-12-31"
@@ -900,6 +922,58 @@ window.EDGE_PHASES["REDbridge"] = {
    "updated": "2027-01-01",
    "waitsOn": [
     "REDcode"
+   ],
+   "tests": [
+    {
+     "name": "cruid-check.py and the probe: a copy's part numbers",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "no game (the game's files read only)",
+     "time": "about a minute",
+     "cost": "nothing",
+     "what": "Two entities copied from a game sector keep their CruidDict; the check fails without the fix",
+     "needs": [
+      "REDbridge built from main 3b03ffa or later",
+      "The game installed (read only)"
+     ],
+     "before": "Build REDbridge (Release).",
+     "steps": [
+      {
+       "n": 1,
+       "do": "python -I tools/cruid-check.py <REDbridge.exe> \"<game folder>\" <a new scratch folder>",
+       "expect": "FAILED: none (or All passed)",
+       "done": true
+      }
+     ]
+    },
+    {
+     "name": "REDcode's street stand with its ad, in the game",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "REDcode's check of #38 (docs/testing.md, #38)",
+     "needs": [
+      "REDcode's Ad Editor on REDbridge from main 3b03ffa or later, or 0.27.0",
+      "A deploy of REDcode's test project, with the owner's yes"
+     ],
+     "before": "Build the copy without REDcode putting the part numbers back by hand.",
+     "steps": [
+      {
+       "n": 1,
+       "do": "Copy a street stand with REDcode's ad in its instance data through sector.build.",
+       "expect": "The copy's CruidDict is the original's",
+       "done": false
+      },
+      {
+       "n": 2,
+       "do": "Pack, deploy, and look at the copy in the game.",
+       "expect": "It shows REDcode's ad, not its template's",
+       "done": false
+      }
+     ]
+    }
    ]
   },
   "#37": {
@@ -915,6 +989,65 @@ window.EDGE_PHASES["REDbridge"] = {
    "updated": "2027-01-01",
    "waitsOn": [
     "REDcode"
+   ],
+   "tests": [
+    {
+     "name": "window-check.mjs: the docked window in front and back in place",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "the desktop, no game",
+     "time": "about 30 seconds",
+     "cost": "nothing",
+     "what": "window.* against two Electron stand-ins; its windows show for about 10 seconds and it presses two key chords",
+     "needs": [
+      "REDbridge built from main 4843039 or later",
+      "An Electron, such as REDnode's node_modules/electron/dist/electron.exe",
+      "Nobody using the desktop meanwhile"
+     ],
+     "before": "Build REDbridge (Release).",
+     "steps": [
+      {
+       "n": 1,
+       "do": "node tools/window-check.mjs <REDbridge.exe> <electron.exe>",
+       "expect": "All passed, with 'docking puts the target in front of its owner (#37)' and 'undocking puts the window back where it was before docking (#37)'",
+       "done": true
+      }
+     ]
+    },
+    {
+     "name": "REDcode's Game view with the real game",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "REDcode's check of #37 with the real game (docs/testing.md, #37)",
+     "needs": [
+      "Game 2.51 in windowed mode",
+      "REDcode's Game view on REDbridge from main 4843039 or later, or 0.27.0, with REDcode's own bring-to-front call taken out"
+     ],
+     "before": "Start the game windowed and click VS Code so the game is behind it; note where the game window is.",
+     "steps": [
+      {
+       "n": 1,
+       "do": "Open REDcode's Game view (Run Game in Tab).",
+       "expect": "The game shows in the tab at once, not a black tab; VS Code keeps the focus",
+       "done": false
+      },
+      {
+       "n": 2,
+       "do": "Close the Game view tab (undock).",
+       "expect": "The game window goes back to where it was, at its size; restored is 'place and size'",
+       "done": false
+      },
+      {
+       "n": 3,
+       "do": "Dock again, change the game's resolution, then undock.",
+       "expect": "The window goes back to the old top-left corner at its new size, on screen; restored starts with 'place ('",
+       "done": false
+      }
+     ]
+    }
    ]
   }
  }
