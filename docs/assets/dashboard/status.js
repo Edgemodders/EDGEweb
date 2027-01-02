@@ -12118,9 +12118,9 @@ window.EDGE_STATUS = {
      "waits": "owner",
      "ref": "MB11",
      "steps": 2,
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: 1) the word to run tools/chooms/compare-images.mjs --yes (six photo posts from the dossiers through Nano Banana 3, Nano Banana Pro and GPT Image 2.6 with the owner's own keys, both set on the PC; about $1 to $2), which the EDGEmobile session then runs; 2) the look at its page: which model keeps each person looking like themselves, for the default. Nothing has been sent to Google or OpenAI yet. docs/design.md, \"C4: built\"; Current Tests #MB11"
+     "note": "Left for the owner: step 2, the look at the comparison's page (tests/.out/compare/index.html on the PC, also sent as a picture) and the pick of Chooms!'s default model. Step 1 ran on 2027-01-02 at the owner's yes: 17 of 18 pictures, $1.489 (Nano Banana 3 about $0.04 a picture, Nano Banana Pro $0.15, GPT Image 2.6 $0.05 to $0.08); OpenAI's safety system refused Judy's selfie. docs/design.md, \"C4: built\"; Current Tests #MB11"
     },
     {
      "name": "The phone in V's hand, key and taps test (F6 takes the phone out, taps on its screen, Esc puts it away)",
@@ -12276,7 +12276,7 @@ window.EDGE_STATUS = {
    "ownerActions": [
     {
      "ref": "MB11",
-     "what": "C4 (Chooms! photos): say go for the image comparison (about $1 to $2 on your Google and OpenAI keys; the EDGEmobile session runs it), then look at its page and pick the model that keeps people looking like themselves. On the Current Tests page (#MB11)",
+     "what": "C4 (Chooms! photos): look at the image comparison's page (ran 2027-01-02, $1.489) and pick the model that keeps people looking like themselves, for the default. On the Current Tests page (#MB11)",
      "since": "2027-01-02"
     },
     {
@@ -12312,10 +12312,10 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2027-01-02 (the C3 run's small things mended; C4 planned with the owner and built, Chooms! 0.3.0, against a stand-in only; MB11 the comparison's go and look)",
+   "checkedBy": "EDGEmobile session, 2027-01-02 (C4 built, Chooms! 0.3.0; the comparison ran at the owner's yes, MB11's pick left)",
    "currentTestCount": {
     "tests": 4,
-    "steps": 18,
+    "steps": 17,
     "refs": [
      "MB7",
      "MB9",
