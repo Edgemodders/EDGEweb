@@ -90,7 +90,7 @@ window.EDGE_PHASES["EDGEmat"] = {
       },
       {
        "n": "SF7",
-       "do": "On a part of a generated model in a project: **Match a Picture...** › **Its own texture** › **Laid out for this part**. In the list open a color",
+       "do": "On a part of a generated model in a project: **Match a Picture...** › **Its own texture** › in the words box type `metal painted`, Enter. In the list open a color",
        "expect": "Only colors the part shows. Among its surfaces, **Make a surface from this part of the picture**",
        "done": true
       },
