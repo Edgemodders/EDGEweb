@@ -4966,7 +4966,7 @@ window.EDGE_STATUS = {
      {
       "id": "WC",
       "status": "built, tests pending",
-      "title": "window.capture (REDbridge #35, for EDGEfactory's Game block): live JPEG pictures of a window as window.picture notifications, window.captureStop and window.captureEnded, through Windows.Graphics.Capture; the build now targets net10.0-windows. Built on main on 2027-01-02 (d2c2ded), checked with capture-check.mjs against a stand-in; EDGEfactory's first run with the game is left"
+      "title": "window.capture (REDbridge #35, for EDGEfactory's Game block): live JPEG pictures of a window as window.picture notifications, window.captureStop and window.captureEnded, through Windows.Graphics.Capture; through the Windows SDK's projection assemblies; the build stays plain net10.0 (a Windows target made it need the desktop runtime, found by EDGEspace and fixed in 8a1c0e6). Built on main on 2027-01-02 (d2c2ded), checked with capture-check.mjs against a stand-in; EDGEfactory's first run with the game is left"
      },
      {
       "id": "#36",
@@ -4997,7 +4997,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2027-01-02 (#35, #37 and #38 on main, checked offline, not yet tried with the game by EDGEfactory or REDcode; the build target is now net10.0-windows; no hand test of the owner's is open)"
+    "gatesBy": "REDbridge session (GPL borders), 2027-01-02 (#35, #37 and #38 on main, checked offline, not yet tried with the game by EDGEfactory or REDcode; the build stays plain net10.0, needing only the base .NET; no hand test of the owner's is open)"
    },
    "handTests": [
     {

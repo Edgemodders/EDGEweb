@@ -1052,7 +1052,7 @@ window.EDGE_PHASES["REDbridge"] = {
   },
   "WC": {
    "summary": "Live pictures of the game's window for EDGEfactory's Game block, sent as notifications.",
-   "built": "On main (d2c2ded, 15f61f6), not released. The build targets net10.0-windows10.0.22000.0 (Windows 10 1809 and later), output folder unchanged.",
+   "built": "On main (d2c2ded, 15f61f6), not released. The build stays plain net10.0: window.capture reaches Windows.Graphics.Capture through the Windows SDK's projection assemblies (8a1c0e6), after a Windows target made REDbridge need the desktop runtime (EDGEspace's finding, 2027-01-02).",
    "requests": [
     35
    ],
