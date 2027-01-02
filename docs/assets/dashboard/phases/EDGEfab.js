@@ -64,11 +64,8 @@ window.EDGE_PHASES["EDGEfab"] = {
   "FM": {
    "summary": "Looks and weathering: pick a part of a game mesh or of a Desk prop, give it a game material, and weather it (rust, dirt, cracks) as a new look, the original kept, watched on a copy in the running game.",
    "built": "On main, not released. Weathering on a part (FMa), decals on a part (FMb), weathering recipes in the Library (FMc), a game prop on the Desk, weathered and added to a project as a copy (FMd), and the Shadow Box (what FMe became): a dark room in the running game for one object, which EDGEfab offers to install when it is first needed (passed 2027-01-01). Then game materials on a made prop's parts: by hand or by an assistant (GM1 to GM4), all parts at one press (GM6 Match Materials), each part's material edited in EDGEmat (GM7), and what is painted on a part told from the surface under it (GM8), one thing on it kept as painted where wanted (GM8d, passed in the game 2027-01-01). The phase test passed in the game on 2026-12-30.",
-   "left": [
-    "GM1's one step in a project in the game (EF15, the owner's)."
-   ],
+   "left": [],
    "waitsOn": [
-    "The owner: EF15",
     "EDGEmat's next release: Match Materials needs edgemat-core 0.6 on npm"
    ],
    "notes": "A Desk look's preview tints the part's own colors where each kind goes, and shows decals uncolored; the game's look comes from the surfaces (rust_thick, grime_film, dust_light, steel_old_scraped) and the decals' own materials.",
@@ -173,10 +170,10 @@ window.EDGE_PHASES["EDGEfab"] = {
     },
     {
      "name": "GM1 and GM4 Game materials on a Desk prop, in the game (a part's game surface in the Shadow Box, then in a project; an assistant matching the vending machine's parts; with and without them side by side)",
-     "status": "partly run",
-     "ranBy": "the owner in the game, with Claude for step 3",
+     "status": "passed",
+     "ranBy": "script (EDGEweb), in the game; steps 3 and 4 the owner, from pictures",
      "ref": "EF15",
-     "result": "Left for the owner: step 2, with you at the game and the Shadow Box installed. In VS Code with a REDcode project open, right-click a Desk prop that wears a game material, Add to Project, then Pack and Play; in the game press F10 and Allow for REDcode; spawn the prop and say whether it looks the same as in the Shadow Box. 2026-12-30: 3 and 4 pass, the owner's \"Yes\" on the Overnight Results page (the matched machine looks as good as, or better than, the one as made). 2026-12-29, EDGEweb's runs in the game: step 1 as expected; 3 and 4 work, and which looks better is the owner's to say from the pictures on the Overnight Results page; 2 needs Pack and Play again and one Allow, with the owner at the game (REDcode's request lapsed unanswered). Part C in testing.md 'GM1 and GM4: Game materials on a Desk prop'. Needs the Shadow Box installed (EF14) and part B's prop"
+     "result": "Passed 2027-01-01, step 2 by EDGEweb's run in the game on the 0.2.2 build with EDGEmat's 0.6.0: the matched vending machine, added to a project, packed and swapped into the running game, stands whole on the plaza; body, back and base wear the game's dark enamelled metal with a soft sheen and light wear, the front its own picture, as in the Shadow Box. So every step has passed. Before it, left for the owner: step 2, with you at the game and the Shadow Box installed. In VS Code with a REDcode project open, right-click a Desk prop that wears a game material, Add to Project, then Pack and Play; in the game press F10 and Allow for REDcode; spawn the prop and say whether it looks the same as in the Shadow Box. 2026-12-30: 3 and 4 pass, the owner's \"Yes\" on the Overnight Results page (the matched machine looks as good as, or better than, the one as made). 2026-12-29, EDGEweb's runs in the game: step 1 as expected; 3 and 4 work, and which looks better is the owner's to say from the pictures on the Overnight Results page; 2 needs Pack and Play again and one Allow, with the owner at the game (REDcode's request lapsed unanswered). Part C in testing.md 'GM1 and GM4: Game materials on a Desk prop'. Needs the Shadow Box installed (EF14) and part B's prop"
     },
     {
      "name": "GM6 Match Materials (one press: each part of a made prop matched to the game's own materials, one after another, with progress, cancel and undo; Replace All and Lock), watched in REDcode's 3D view; step 10 in the Shadow Box, steps 11 to 13 Edit (GM7)",
