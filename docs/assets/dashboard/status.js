@@ -13370,7 +13370,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 25,
+   "ownerSeq": 26,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -13418,7 +13418,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: the Blackwall shows and stops V in the game, in two looks to choose from; a third, whose glyphs scramble, is built and not seen in the game. The bake, the app that takes V into a level and holds saves back there, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall shows and stops V in the game, in two looks to choose from; a third, whose glyphs scramble, works in the game in a test level and waits on its second build and the owner's pick. The bake, the app that takes V into a level and holds saves back there, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -13433,7 +13433,8 @@ window.EDGE_STATUS = {
      "B2: a level of many objects, passed by EDGEweb's runs on 2026-12-30",
      "B3: solid objects, passed by EDGEweb's runs on 2026-12-31",
      "B4: walkable objects, passed by EDGEweb's run on 2026-12-31",
-     "B6: the solid Blackwall, and no saves in a level, passed by EDGEweb's runs on 2026-12-31 and 2027-01-01"
+     "B6: the solid Blackwall, and no saves in a level, passed by EDGEweb's runs on 2026-12-31 and 2027-01-01",
+     "B7: a Blackwall whose glyphs scramble, run by EDGEweb on 2027-01-01"
     ]
    },
    "handTests": [
@@ -13448,10 +13449,18 @@ window.EDGE_STATUS = {
     {
      "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1, the level Glyph Wall)",
      "steps": 9,
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. Run by EDGEweb on 2027-01-01, all 9 steps: the glyphs scramble, each at its own time, and settle; the walls show from 400 m and stop V. Two answers were no: the panes behind the glyphs are not see-through (mended, test B8), and a point of the other walls cannot carry a picture",
+     "ref": "ES25",
+     "ranBy": "EDGEweb's run in the game, 2027-01-01"
+    },
+    {
+     "name": "B8: the glyph wall, see-through between the strokes (the level Glyph Wall, second build)",
+     "steps": 10,
      "status": "not run",
-     "waits": "script",
-     "note": "EDGEspace docs/testing.md. Built on 2027-01-01, the owner's wish of that day. Three walls of small glyphs that change by themselves, each tried another way, and one of points with a picture on each. Its files were read back as they should be; nobody has seen it in the game. The level is in the dev PC's game since 2027-01-01, on the owner's yes; EDGEweb runs the steps in the next test session the owner allows",
-     "ref": "ES25"
+     "waits": "owner",
+     "note": "EDGEspace docs/testing.md. Built on 2027-01-01: the cause of the dark panes found and mended, and the fine red lines at some panes' edges. Read back from its files; nobody has seen it in the game. It waits on the owner's yes to go in the game in place of the first build",
+     "ref": "ES26"
     },
     {
      "name": "The cyberspace spike in the game",
@@ -13623,7 +13632,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "A test session in the game for EDGEweb: the wall whose glyphs scramble (ES25)"
+    "A yes to the second build of the glyph wall going in the game (ES26)"
    ],
    "ownerActions": [
     {
@@ -13770,7 +13779,13 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES25",
-     "what": "Allow EDGEweb a test session in the game for test B7 (9 steps): walls of small glyphs that should scramble and settle by themselves. The test level Glyph Wall is in the game since 2027-01-01, on your yes. Then pick the look you like from the pictures",
+     "what": "The wall of small glyphs in the game (B7): run by EDGEweb on 2027-01-01. The glyphs scramble",
+     "since": "2027-01-01",
+     "done": "2027-01-01"
+    },
+    {
+     "ref": "ES26",
+     "what": "Say yes to the second build of the test level Glyph Wall going in the game, in place of the first: its glyphs should be see-through between the strokes. Then test B8 (10 steps, EDGEweb can run it), and pick the look you like",
      "since": "2027-01-01"
     }
    ],
@@ -13789,11 +13804,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 9,
-    "refs": [
-     "ES25"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2027-01-01"
    }
   },

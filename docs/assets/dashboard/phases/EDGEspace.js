@@ -524,10 +524,10 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31, and since that evening it stops V and the app holds saves back while V is in a level. These have not passed in the game. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31, and since that evening it stops V and the app holds saves back while V is in a level. Both passed in the game on 2027-01-01, and so did a test level of glyphs that scramble. Its second build is next. Nothing is released.",
    "left": [
-    "The test of no saves in a level (six steps of B6)",
-    "The Blackwall's look, picked by the owner, and the same wall in the editor",
+    "The glyph wall's second build in the game (B8), and the owner's pick",
+    "Glyphs that scramble as the Blackwall's third style, in the editor and in Bake Level",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -543,9 +543,75 @@ window.EDGE_PHASES["EDGEspace"] = {
    "updated": "2027-01-01",
    "tests": [
     {
-     "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1)",
+     "name": "B8: the glyph wall, see-through between the strokes (EDGEspace for REDnode 0.1.1)",
      "where": "in the game",
      "status": "not run",
+     "ref": "ES26",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "Whether the sky shows between a glyph's strokes, whether the wall still shows from afar, and which side looks best.",
+     "needs": [
+      "REDnode, and EDGEspace for REDnode 0.1.1 (in the dev PC's game)",
+      "The second build of the level Glyph Wall (not in the game yet)"
+     ],
+     "before": "Load a save, V on a street in Night City, out of any vehicle and out of combat.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Press F10, open **EDGEspace**, and click **Enter** beside `Glyph Wall`.",
+       "expect": "V stands in the level within about 15 seconds."
+      },
+      {
+       "n": "2",
+       "do": "From the arrival, take a picture of each side.",
+       "expect": "Look: does each read as a wall from 400 m? Write if one is fainter than side 4, has holes, or is gone."
+      },
+      {
+       "n": "3",
+       "do": "Go to 15 m before side 1. Take a picture.",
+       "expect": "Look: does the sky show between the strokes of a glyph?"
+      },
+      {
+       "n": "4",
+       "do": "The same at side 2.",
+       "expect": "Look: are its strokes cleaner or more ragged than side 1's?"
+      },
+      {
+       "n": "5",
+       "do": "The same at side 3.",
+       "expect": "As at side 1, with glyphs everywhere."
+      },
+      {
+       "n": "6",
+       "do": "The same at side 4.",
+       "expect": "Here each glyph stands on a dark pane."
+      },
+      {
+       "n": "7",
+       "do": "At sides 1 and 4, film about 10 seconds.",
+       "expect": "Look: do the glyphs scramble, and is there any fine red line along a pane's edge?"
+      },
+      {
+       "n": "8",
+       "do": "Walk from side 1 back to the arrival, looking at it.",
+       "expect": "Look: does it flicker, or do its glyphs come and go on the way?"
+      },
+      {
+       "n": "9",
+       "do": "Look: which side looks best, near and from 400 m?",
+       "expect": "Name a side, and what you would change: brightness, pace, distance between columns."
+      },
+      {
+       "n": "10",
+       "do": "Click **Leave**.",
+       "expect": "V stands on the street."
+      }
+     ]
+    },
+    {
+     "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1)",
+     "where": "in the game",
+     "status": "passed",
      "ref": "ES25",
      "time": "about 15 minutes",
      "cost": "nothing",
@@ -601,7 +667,10 @@ window.EDGE_PHASES["EDGEspace"] = {
        "do": "Click **Leave**.",
        "expect": "V stands on the street."
       }
-     ]
+     ],
+     "ranBy": "script",
+     "result": "Run by EDGEweb on 2027-01-01, all 9 steps. The glyphs scramble and settle. Not see-through (step 4), and no picture on a point (step 6).",
+     "source": "EDGEspace docs/testing.md, \"B7\""
     },
     {
      "name": "E3: Bake Level (0.1.0)",
