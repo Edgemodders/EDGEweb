@@ -7169,12 +7169,12 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "EW17",
-     "what": "Open VSX refused EDGEwave 0.6.0: \"You must log in with Eclipse and sign the publisher agreement before publishing any extension\" (new on Open VSX). Only you can do it, with the account that owns the org's OVSX_PAT: log in at https://open-vsx.org with Eclipse and sign the agreement (https://github.com/eclipse/openvsx/wiki/Publishing-Extensions). Then tell EDGEwave's session, which runs Publish with Open VSX only = 0.6.0. Until then EDGEkit, which gets extensions from Open VSX, has EDGEwave 0.5.0. Other tools publishing to Open VSX will likely hit the same",
+     "what": "Open VSX refused EDGEwave 0.6.0: \"You must log in with Eclipse and sign the publisher agreement before publishing any extension\" (new on Open VSX). Only you can do it, with the account that owns the org's OVSX_PAT: log in at https://open-vsx.org with Eclipse and sign the agreement (https://github.com/eclipse/openvsx/wiki/Publishing-Extensions). Then tell EDGEwave's session, which runs Publish with Open VSX only = 0.6.0. Until then EDGEkit, which gets extensions from Open VSX, has EDGEwave 0.5.0. Other tools publishing to Open VSX will likely hit the same. On 2027-01-01 the owner found Open VSX in maintenance: neither releases nor the agreement can be done there until it is back",
      "since": "2026-12-31"
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2027-01-01 (smoke passed on ba21ef4; 0.7.0 ready, waits on the owner's go; 0.6.0's Open VSX on EW17). Earlier: EDGEwave session, 2027-01-01 (#20 passed by EDGEweb's run; 0.7.0 waits on the smoke test and the owner's go; 0.6.0's Open VSX on EW17)",
+   "checkedBy": "EDGEwave session, 2027-01-01 (EW17 waits on Open VSX's maintenance). Earlier: EDGEwave session, 2027-01-01 (smoke passed on ba21ef4; 0.7.0 ready, waits on the owner's go; 0.6.0's Open VSX on EW17)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,
