@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEdeck
 order: 15
 description: "What to do when EDGEdeck can't find the game, a deploy stops, Vortex is in the way, Nexus downloads or updates fail, a mod doesn't show in the game, or the game won't start."
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 ---
 
 # Troubleshooting <span class="y">EDGEdeck</span>
@@ -29,7 +29,7 @@ EDGEdeck updates itself, and many problems are fixed in a newer version. If some
 | No EDGEdeck icon in the activity bar after installing | Press `Ctrl+Shift+P`, type `Developer: Reload Window` and press Enter. Still missing: right-click the activity bar and check that **EDGEdeck** is ticked. EDGEdeck runs on Windows only |
 | **No mods yet**, and no Set up group | Normal for an empty list. The set-up steps are the buttons under the text, and **Get the frameworks...** is in the **`...`** menu. See [The Set up steps](install.html#the-set-up-steps) |
 | `EDGEdeck: game not found` in the status bar | EDGEdeck couldn't find Cyberpunk 2077 through Steam, GOG or Epic. Click the status bar, or **Find the game folder**, and pick the folder that contains `bin`, `archive` and `r6`. If the game *is* in a Steam library the [log](#anything-else) lists, please [report it](https://github.com/Edgemodders/EDGEdeck/issues) with those lines. `Cyberpunk 2077, version unknown` (0.34.4 and later) means the folder is right but the game's version couldn't be read: deploys still work |
-| <a id="no-conflicts-inside-archives"></a>No conflicts inside archives | Those need REDbridge. Look at the EDGEdeck page's footer. A **green dot** and a REDbridge version: it's running, and you may simply have no such conflicts. A **Get REDbridge** button: press it. It also installs the .NET 10 runtime REDbridge needs, for your Windows user |
+| <a id="no-conflicts-inside-archives"></a>No conflicts inside archives | Those need REDbridge. Look at the EDGEdeck page's footer. A **green dot** and a REDbridge version: EDGEdeck has it, and you may simply have no such conflicts (since 0.38.0 REDbridge ends when idle and starts again at the next archive read, so it isn't always running). A **Get REDbridge** button: press it. It also installs the .NET 10 runtime REDbridge needs, for your Windows user |
 | VS Code stalls for many seconds while EDGEdeck starts, and you have a large Vortex mods folder | Update EDGEdeck. Since 0.37.1 it counts Vortex's mods in the background |
 | Deploy copies files instead of using hardlinks | Your library is on a different drive from the game. Use **Move library...**, or the **Move the library to the game's drive** step, then deploy once. See [Moving the library](library.html#moving-the-library) |
 

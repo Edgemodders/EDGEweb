@@ -4,7 +4,7 @@ nav_title: Nexus Mods
 section: EDGEdeck
 order: 7
 description: "Sign EDGEdeck in to Nexus Mods with a personal API key, send Mod manager download to EDGEdeck, watch and cancel downloads, check for updates, update everything at once, and keep several files from one page."
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 ---
 
 # Nexus <span class="y">Mods</span>
@@ -166,7 +166,7 @@ Each file's own row works like any mod's. Moving a file changes its place among 
 
 ## Switching versions
 
-When your library holds more than one version of a mod, you can switch between them. In the Mods view, hover the mod's row and press **Switch version...**. On the EDGEdeck page, the mod's version is a dropdown: pick a version, or **Get x.y from Nexus** when Nexus has a newer one. Deploy afterwards. More in [Versions](adding-mods.html#versions).
+When your library holds more than one version of a mod, you can switch between them. In the Mods view, hover the mod's row and press **Switch version...**; since 0.38.0 it is also in the mod's right-click menu and a button in its detail panel. On the EDGEdeck page, the mod's version is a dropdown: pick a version, or **Get x.y from Nexus** when Nexus has a newer one. Deploy afterwards. More in [Versions](adding-mods.html#versions).
 
 ## Open on Nexus
 

@@ -3,7 +3,7 @@ title: Deploying and undo
 section: EDGEdeck
 order: 5
 description: "What EDGEdeck's Deploy does, why the game must be closed, one deploy at a time, Run game, deploying one mod, hardlinks and copies, files changed outside EDGEdeck, files not from EDGEdeck, deploy reports and Undo deploy."
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 ---
 
 # Deploying and <span class="y">undo</span>
@@ -92,6 +92,7 @@ Sometimes you want one mod in or out of the game now, without the rest of your w
 Good to know:
 
 - Every other mod's changes keep waiting for the next full Deploy. The message says how many.
+- Since 0.38.0 it also takes out files that only an older version of the same mod had, so after an update nothing of the old version stays in the game.
 - Deploying or undeploying one mod also ticks or unticks it in your list, so a later full Deploy doesn't reverse what you did.
 - Like a full Deploy, it waits until the game is closed, and it asks about files changed in the game folder.
 - If another mod wins some of this mod's files, the message says so and offers **Let ... win**. See [Conflicts and who wins](conflicts.html).
@@ -130,6 +131,15 @@ At the next deploy it asks **one question per file**. When several files changed
 | **Put the mod's file back** | The game gets the mod's own file again |
 
 Two cases need no question. If a deployed file has gone missing, deploy puts it back. If a file was replaced by an identical copy, EDGEdeck quietly puts its own file back.
+
+**A changed file of a mod that is off.** When you turned the mod off, the deploy would take its files out. For a file that changed in the game folder, the question offers instead:
+
+| Answer | What happens |
+|---|---|
+| **Keep the changed file** | Since 0.38.0, the changed file stays in the game. It is no longer EDGEdeck's, so it shows as [not from EDGEdeck](#files-not-from-edgedeck). Before 0.38.0 this answer deleted it all the same |
+| **Take it out** | The file leaves the game, like the mod's other files |
+
+**Show pending changes** says of such a file that it changed in the game folder, not only that it will be removed. This passed the developer's runs.
 
 ### Files in the way
 

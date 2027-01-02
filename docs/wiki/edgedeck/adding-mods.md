@@ -4,7 +4,7 @@ nav_title: Adding and removing mods
 section: EDGEdeck
 order: 4
 description: "Add mods to EDGEdeck from zip, 7z and rar files, single mod files, folders, Nexus Mods and Vortex; pick a FOMOD installer's options; keep several versions; remove a mod; and how EDGEdeck decides where each file goes."
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 ---
 
 # Adding and removing <span class="y">mods</span>
@@ -99,7 +99,7 @@ EDGEdeck can keep several versions of one mod. The list still shows one row for 
 | **Add a version you already have** | Nothing is added twice |
 | **Where the version comes from** | From Nexus, or from the end of the file name: `REDnode-0.40.1.zip` becomes REDnode, version 0.40.1 |
 
-To switch, hover the mod's row in the Mods view and press **Switch version...**, or use the version dropdown on the EDGEdeck page. Then deploy.
+To switch, hover the mod's row in the Mods view and press **Switch version...**, or use the version dropdown on the EDGEdeck page. Since 0.38.0 **Switch version...** is also in the mod's right-click menu, and a button in its detail panel when it has two or more versions; the detail panel lists the versions too. The list shows the day each version was added, by your PC's own clock (before 0.38.0 it went by UTC, a day ahead late in the evening in the Americas). Then deploy.
 
 **An example.** You have Cool Jacket 1.0, switched on. You add Cool Jacket 1.1. The row now reads 1.1 `(+1)` and waits for a deploy. Deploy, play, and the new version turns out to be broken. Press **Switch version...**, pick 1.0, and deploy: you are back on 1.0, and 1.1 stays in the library until you remove it.
 
@@ -129,6 +129,7 @@ Mod downloads from Nexus aren't consistent. Some are laid out from the game fold
 | `r6/tweaks/` or TweakXL `.yaml` files | `tweak` | `r6/tweaks/<mod name>/` |
 | `init.lua` or a `cyber_engine_tweaks/mods/` folder | `cet` | `bin/x64/plugins/cyber_engine_tweaks/mods/<mod name>/` |
 | A `rednode-app.json` (a REDnode app or mod) | `rednode` | `red4ext/plugins/REDnode/apps/<id>/` |
+| A `mobile-app.json` (an [EDGEmobile](../edgemobile/) phone app's page; since 0.38.0) | `rednode` | `red4ext/plugins/REDnode/mobile-apps/<id>/` |
 | `red4ext/plugins/`, or a `.dll` with no `.exe` beside it | `red4ext` | `red4ext/plugins/<mod name>/` |
 | `r6/audioware/`, `r6/input/`, `r6/config/`, `r6/storages/`, `engine/config/` or `.asi` files | `audioware`, `input`, `config`, `asi` | The same path in the game folder |
 | Any other folder under `r6/`, except the game's own `r6/cache/` and `r6/logs/` (since 0.34.4) | `other` | The same path in the game folder |
@@ -155,8 +156,19 @@ Each mod shows **kind** chips that say what's inside it. A mod can be several ki
 | `cet` | A Cyber Engine Tweaks Lua mod |
 | `red4ext` | A RED4ext plugin |
 | `redmod` | A package in CD PROJEKT RED's own REDmod format |
-| `rednode` | A [REDnode](../rednode/) app or mod |
+| `rednode` | A [REDnode](../rednode/) app or mod, or an [EDGEmobile](../edgemobile/) phone app (since 0.38.0) |
 | `audioware`, `input`, `config`, `asi` | Sound packs, key bindings, settings overrides, ASI plugins |
 | `framework` | One of the [frameworks](frameworks.html) other mods build on |
 
 A mod from a [FOMOD installer](#mods-with-an-installer-fomod) also shows a `fomod` tag after its kinds. It isn't a kind: it says how the mod came in.
+
+### EDGEmobile phone apps
+
+An [EDGEmobile](../edgemobile/) phone app is a REDnode app with a phone page. Its REDnode part goes to `red4ext/plugins/REDnode/apps/<id>/` and its phone page to `red4ext/plugins/REDnode/mobile-apps/<id>/`. Since 0.38.0:
+
+- It is added as a `rednode` mod under **Mods**, named and versioned from its manifest. Before, it was added as a framework and listed under **Frameworks**.
+- A zip with only the phone page joins the same app, as another version of it.
+- When a new version lacks one of the two halves the earlier version had, a warning says so: that half leaves the game at the next deploy.
+- A phone app you added before 0.38.0 keeps its old kind until you add it again.
+
+This passed the developer's runs.

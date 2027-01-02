@@ -4,7 +4,7 @@ nav_title: The Mods view and page
 section: EDGEdeck
 order: 9
 description: "Find your way around EDGEdeck: a short tour of the Mods view and the wide EDGEdeck page, then a reference for every status, button, column, filter and section control."
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 ---
 
 # The Mods view and the <span class="y">EDGEdeck page</span>
@@ -124,7 +124,8 @@ Click a mod's name for its detail panel, which opens in the middle of the window
 | The mod's files | Folder by folder, with sizes, as they will sit in the game |
 | Its conflicts | By file path and inside archives. See [Conflicts and who wins](conflicts.html) |
 | Its Nexus page | And, for a file from a page with several files in your library, the other files |
-| Buttons | Turn on or off, deploy or undeploy this mod alone, move up or down, open its folder, rename, open on Nexus, update, remove. While the game holds files of this mod that EDGEdeck didn't put there, a button takes them out: see [Files not from EDGEdeck](deploying.html#files-not-from-edgedeck) |
+| Its versions | Since 0.38.0, when the library holds two or more versions of the mod: a line lists them and marks the one shown |
+| Buttons | Turn on or off, deploy or undeploy this mod alone, move up or down, open its folder, rename, open on Nexus, update, remove. Since 0.38.0, **Switch version...** when the mod has two or more versions: see [Versions](adding-mods.html#versions). While the game holds files of this mod that EDGEdeck didn't put there, a button takes them out: see [Files not from EDGEdeck](deploying.html#files-not-from-edgedeck) |
 
 ## What the status means
 
@@ -204,6 +205,7 @@ Right-click a mod for:
 | **Open on Nexus Mods** | Opens the mod's Nexus page |
 | **Reveal in File Explorer** | Opens the mod's copy in the library |
 | **Reveal in File Explorer (Game Folder)** | Shows where the mod sits in the game. Works on a folder or a file too |
+| **Switch version...** | Since 0.38.0 (before, only the row's button). Picks the version of the mod to use. See [Versions](adding-mods.html#versions) |
 | **Check requirements** | For a mod from Nexus: asks Nexus what it needs and offers to get what's missing. See [Requirements](nexus.html#requirements) |
 | **Add to REDcode project** | For mod makers, when a REDcode project is open. See [EDGEdeck and REDcode](redcode.html) |
 | **Rename...** | A name of your own for the mod |

@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEdeck
 order: 1
 description: "What EDGEdeck needs, installing it in VS Code or getting it with EDGEkit, the Set up steps, where it keeps your mods, updating and uninstalling."
-reviewed: 2026-12-10
+reviewed: 2027-01-01
 ---
 
 # Install and set up <span class="y">EDGEdeck</span>
@@ -92,7 +92,9 @@ The command palette calls the same step **Pick the game folder...**. Use it to p
 
 [REDbridge](../redbridge/) is the EDGE tool that reads inside game archives. **Get REDbridge** asks once, saying what it will download, then fetches the latest REDbridge (about 70 MB) into EDGEdeck's own folder. REDbridge needs .NET 10, a free Microsoft component. If your PC doesn't have it, EDGEdeck installs it for your Windows user only. Nothing else needs configuring.
 
-After that, EDGEdeck checks once a day for a newer REDbridge and offers it. **Update REDbridge** in the command palette checks straight away. To see that it's running, open the EDGEdeck page (the first button in the Mods view's title bar): its footer names the REDbridge in use, with a green dot.
+After that, EDGEdeck checks once a day for a newer REDbridge and offers it. **Update REDbridge** in the command palette checks straight away. To see that EDGEdeck has it, open the EDGEdeck page (the first button in the Mods view's title bar): its footer names the REDbridge in use, with a green dot.
+
+REDbridge runs only while EDGEdeck needs it. Since 0.38.0 it ends after 5 minutes without reading an archive, and starts again at the next read, which takes a second or two. It also ends when REDcode's **Stop REDbridge** command asks, unless it read an archive in the last 5 seconds. Before, each editor window kept one running, about 1 GB, for as long as the window was open. Since 0.38.1, after a change to the library only the window you are looking at starts one; the others wait until you look at them. This passed the developer's runs.
 
 ## Where EDGEdeck keeps things
 

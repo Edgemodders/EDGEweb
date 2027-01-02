@@ -4,7 +4,7 @@ nav_title: Assistants and command line
 section: EDGEdeck
 order: 13
 description: "Let Claude or another AI assistant manage your mods through EDGEdeck: what you can ask, what it can and can't do, how to connect it with EDGEchat or by hand, and the edgedeck command line."
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 ---
 
 # Assistants and the <span class="y">command line</span>
@@ -61,6 +61,7 @@ Assistants reach EDGEdeck through **MCP**, the standard way AI assistants use to
 | **Agents built into VS Code** (VS Code 1.101 or later) | Nothing. They see EDGEdeck's tools as soon as EDGEdeck is installed |
 | **Claude Code without EDGEchat** | Run **Connect an Assistant (MCP)...** and pick **Connect Claude Code**. See [The Connect list](#the-connect-list) below |
 | **Codex** | The same command, **Connect Codex**. Not tried by the developer, who has no Codex |
+| **Claude Desktop, Gemini CLI, Cursor, Windsurf or OpenCode** | Since 0.38.0, the same command: **Connect Claude Desktop** and so on. It writes EDGEdeck's entry into that app's own settings file. See [Apps connected by their settings file](#apps-connected-by-their-settings-file) |
 | **Another assistant that speaks MCP** | The same command can copy a settings entry for it |
 | **No VS Code at all** | EDGEdeck's tools are also on npm: `claude mcp add edgedeck -- npx -y @edgemodders/edgedeck-mcp` adds them to Claude Code. They use the same library as the extension |
 
@@ -75,7 +76,9 @@ Assistants reach EDGEdeck through **MCP**, the standard way AI assistants use to
 | Row | What it does |
 |---|---|
 | **Connect Claude Code**, **Connect Codex** | One row for each of the two that EDGEdeck finds on your PC, saying how EDGEdeck reaches it now (table below). Picking it runs that assistant's own `mcp add` command for you, after removing an older EDGEdeck entry of yours. The next session has the tools |
+| **Connect Claude Desktop**, **Connect Gemini CLI**, **Connect Cursor**, **Connect Windsurf**, **Connect OpenCode** | Since 0.38.0. One row for each of these apps whose settings folder is on your PC. Picking it writes EDGEdeck's entry, with your library, into the app's own settings file (below) |
 | **Copy the ... command** | The same command, to paste in a terminal yourself. Not for an assistant the EDGE plugin already connects |
+| **Copy the ... entry** | For each of the five apps: EDGEdeck's entry, to paste into the app's settings file yourself |
 | **Copy a JSON entry** | For any other assistant that speaks MCP: an entry for its settings file |
 | **Reveal the server file** | Shows the server file in File Explorer |
 
@@ -92,6 +95,30 @@ What a Connect row can say:
 Since 0.37.1 the server is copied to `%LOCALAPPDATA%\EDGEdeck\server`, and refreshed each time EDGEdeck starts. So updating EDGEdeck no longer leaves an assistant pointing at a folder that is gone. Without [Node.js](https://nodejs.org/) 20 or newer, the entry runs the server with the editor's own program.
 
 Connect Claude Code, its server files and its copied command passed the developer's test. The **connected twice** line passed the developer's runs.
+
+### Apps connected by their settings file
+
+Since 0.38.0. Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode have no `mcp add` command for EDGEdeck to run. So their **Connect** row writes EDGEdeck's entry into the app's own settings file:
+
+| App | Settings file | Entry |
+|---|---|---|
+| Claude Desktop | `%APPDATA%\Claude\claude_desktop_config.json` | `mcpServers.edgedeck` |
+| Gemini CLI | `%USERPROFILE%\.gemini\settings.json` | `mcpServers.edgedeck` |
+| Cursor | `%USERPROFILE%\.cursor\mcp.json` | `mcpServers.edgedeck` |
+| Windsurf | `%USERPROFILE%\.codeium\windsurf\mcp_config.json` | `mcpServers.edgedeck` |
+| OpenCode | `%USERPROFILE%\.config\opencode\opencode.json` | `mcp.edgedeck` |
+
+When you pick the row, EDGEdeck:
+
+1. keeps a copy of the file as it was, beside it: `<file>.<time>.edgedeck-backup`;
+2. sets only EDGEdeck's own entry. Every other entry in the file stays as it was;
+3. says what to do next (for Claude Desktop: quit it from its icon by the clock and start it again), where the entry is, and the name of the copy.
+
+To undo it, put the kept copy back, or delete the `edgedeck` entry from the file.
+
+A file that isn't plain JSON, for example a `.jsonc` with comments in it, is left untouched. EDGEdeck then offers **Copy the Entry**, so you can add it yourself.
+
+Tested: Claude Desktop by the developer (after a restart it lists the mods). The writing of the file for all five passed by script. Gemini CLI, Cursor, Windsurf and OpenCode themselves were not tried: the developer has none of them.
 
 The routes outside VS Code (`npx` and the npm package) need Node.js 20 or newer. If a copied command fails because `node` or `npx` isn't found, install it.
 

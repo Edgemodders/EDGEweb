@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEdeck
 order: 14
 description: "Every EDGEdeck setting with its default and when to change it, every EDGEdeck command, and the buttons that exist only on the EDGEdeck page."
-reviewed: 2026-12-30
+reviewed: 2027-01-01
 ---
 
 # Settings and <span class="y">commands</span>
@@ -73,7 +73,7 @@ Commands that act on one mod aren't in the command palette. They are on the mod'
 | Deploy this mod | Turns the mod on and puts only its files in the game. Other changes keep waiting |
 | Undeploy | Turns the mod off and takes only its files out of the game |
 | Move up (wins conflicts), Move down | Changes its place in the order. See [Who wins](conflicts.html#who-wins) |
-| Switch version... | Makes another version of the mod the one in use. This one is in the command palette too |
+| Switch version... | Makes another version of the mod the one in use. On the row, since 0.38.0 also in the right-click menu and a button in the detail panel (when the mod has two or more versions). This one is in the command palette too. Its list shows the day each version was added by your PC's clock (by UTC before 0.38.0) |
 | Check for updates | For a mod from Nexus: asks Nexus whether it has a newer file of this mod |
 | Update | For a mod from Nexus: checks, and when there is a newer file, downloads it in the mod's place |
 | Check requirements | For a mod from Nexus: asks Nexus what it needs and offers to get what's missing. See [Requirements](nexus.html#requirements) |
@@ -119,7 +119,7 @@ Commands that act on one mod aren't in the command palette. They are on the mod'
 | Reveal Library in File Explorer | Opens the library in File Explorer |
 | Move library... | Moves the library to a folder you pick and sets `edgedeck.libraryPath`. Won't start while the game runs |
 | Show log | Opens EDGEdeck's log |
-| Connect an Assistant (MCP)... | Also at the end of the Mods view's `...` menu. Since 0.37.1 a **Connect** row for Claude Code and for Codex when they're on your PC, each saying whether EDGEdeck is connected already, then the command to copy, a JSON entry for any other assistant, and the server file. See [The Connect list](assistants.html#the-connect-list) |
+| Connect an Assistant (MCP)... | Also at the end of the Mods view's `...` menu. Since 0.37.1 a **Connect** row for Claude Code and for Codex when they're on your PC, each saying whether EDGEdeck is connected already, then the command to copy, a JSON entry for any other assistant, and the server file. Since 0.38.0 also a **Connect** row and a **Copy the ... entry** row for Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode when their settings folder is on your PC. See [The Connect list](assistants.html#the-connect-list) |
 | Suggest the HUD theme | Offers REDnode HUD, the colour theme EDGEdeck's pages are drawn for. EDGEdeck offers it once by itself |
 
 ## Buttons on the EDGEdeck page only
