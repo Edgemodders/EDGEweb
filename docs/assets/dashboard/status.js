@@ -146,7 +146,7 @@ window.EDGE_STATUS = {
   }
  },
  "shots": {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "dossier": "https://claude.ai/artifact/4vDocr9pddxgabrHEfL6Ru",
   "taken": 498,
   "missing": 24,
