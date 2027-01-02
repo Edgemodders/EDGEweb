@@ -39,8 +39,64 @@ window.EDGE_PHASES["EDGEspace"] = {
      "url": "https://edgemodders.github.io/EDGEspace/design.html"
     }
    ],
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "tests": [
+    {
+     "name": "E8: the Blackwall's glyphs (0.1.0)",
+     "where": "in the editor",
+     "status": "not run",
+     "ref": "ES27",
+     "time": "about 5 minutes",
+     "cost": "nothing",
+     "what": "A level's Blackwall is set to glyphs that scramble, and the editor shows them moving.",
+     "needs": [
+      "VS Code with the EDGEspace repo open, `npm install` and `npm run build` done"
+     ],
+     "before": "Get the repo https://github.com/Edgemodders/EDGEspace (clone it, or pull if you have it). In its folder run `npm install`, then `npm run build`. Open the folder in VS Code and press F5 (**Run EDGEspace**): a second VS Code window opens, and every step happens there. The test models are in the repo's `test/fixtures/models`. Use the REDnode HUD colour theme if you take pictures.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "In the Desk view, click **New Level** and make `Glyph Edge`. In the Level view, click **Boundary**, and set **Its look** to `Columns of glyphs that scramble`.",
+       "expect": "The row in the Level view says `Blackwall, glyphs`, and the status strip says 0 points: this wall has none."
+      },
+      {
+       "n": "2",
+       "do": "Go near one edge from inside, so the wall fills the view.",
+       "expect": "Look: are there columns of small red glyphs on dark panes, with the sky between the columns?"
+      },
+      {
+       "n": "3",
+       "do": "Watch for about 10 seconds without touching anything.",
+       "expect": "Look: do single glyphs change, each at its own time, and then stay for a moment?"
+      },
+      {
+       "n": "4",
+       "do": "Click **Motion** in the tool bar, so it is off. Click it again.",
+       "expect": "Off, the glyphs stand still. On, they go on."
+      },
+      {
+       "n": "5",
+       "do": "Go outside the level and look at it over the wall.",
+       "expect": "Look: can you see the ground through the near wall, between the glyphs?"
+      },
+      {
+       "n": "6",
+       "do": "Switch **Cyberspace look** off, then on again.",
+       "expect": "The glyphs show red both ways."
+      },
+      {
+       "n": "7",
+       "do": "Press Ctrl+Z, then Ctrl+Y. Save, close the tab and open the level.",
+       "expect": "Ctrl+Z gives columns of points, and the status strip counts points again. Ctrl+Y gives the glyphs. They are there when the level opens again."
+      },
+      {
+       "n": "8",
+       "do": "Set the ground's size to `300` by `300` (click **Ground** in the Level view), and go near an edge.",
+       "expect": "Look: are the glyphs smaller and closer together than in step 2?"
+      }
+     ],
+     "after": "The level `Glyph Edge` can be deleted."
+    },
     {
      "name": "E7: the Blackwall's two styles (0.1.0)",
      "where": "in the editor",
@@ -524,10 +580,9 @@ window.EDGE_PHASES["EDGEspace"] = {
   },
   "B1": {
    "summary": "From the editor into the game: Bake Level turns a level into game files in a mod project, and an app for REDnode takes V into the level and back.",
-   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31, and since that evening it stops V and the app holds saves back while V is in a level. Both passed in the game on 2027-01-01, and so did a test level of glyphs that scramble. Its second build is next. Nothing is released.",
+   "built": "Bake Level and the app are built on main since 2026-12-28 and checked outside the game on real game files. V visited a first level in the game on 2026-12-29, and the test passed. Bake Level takes every object of a level since 2026-12-29, and a level of many objects passed on 2026-12-30. Solid objects are built since 2026-12-30, and passed on 2026-12-31. Objects V can walk on are built and passed in the game on 2026-12-31. The Blackwall is built since 2026-12-31, and since that evening it stops V and the app holds saves back while V is in a level. Both passed in the game on 2027-01-01, and so did a test level of glyphs that scramble. Its second build is next. The same glyphs are the Blackwall's third style in the editor and in Bake Level since that day. Nothing is released.",
    "left": [
     "The glyph wall's second build in the game (B8), and the owner's pick",
-    "Glyphs that scramble as the Blackwall's third style, in the editor and in Bake Level",
     "A way in through a chair or an ice bath, markers that set quest facts, and maps"
    ],
    "links": [
@@ -540,7 +595,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "url": "https://edgemodders.github.io/EDGEspace/design.html"
     }
    ],
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "tests": [
     {
      "name": "B8: the glyph wall, see-through between the strokes (EDGEspace for REDnode 0.1.1)",

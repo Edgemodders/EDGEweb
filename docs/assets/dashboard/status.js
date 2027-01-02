@@ -13392,7 +13392,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEspace",
    "code": "ES",
-   "ownerSeq": 26,
+   "ownerSeq": 27,
    "currentTests": "https://claude.ai/artifact/7qDrBQymmGfkzdWKp71rzT",
    "group": "In development",
    "role": "Cyberspace world building: a VS Code extension that turns models into point clouds in the look of the game's cyberspace scenes, with a sky dome and a sun of the author's own, and bakes the level into a mod; and an in-game half for REDnode that takes V into a level and back",
@@ -13440,7 +13440,7 @@ window.EDGE_STATUS = {
    "nextRelease": {
     "version": null,
     "needs": [
-     "The rest of a level: the Blackwall shows and stops V in the game, in two looks to choose from; a third, whose glyphs scramble, works in the game in a test level and waits on its second build and the owner's pick. The bake, the app that takes V into a level and holds saves back there, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
+     "The rest of a level: the Blackwall shows and stops V in the game, in two looks to choose from; a third, whose glyphs scramble, worked in the game in a test level and is built in the editor and Bake Level; its see-through form waits on a test (B8) and the owner's pick. The bake, the app that takes V into a level and holds saves back there, many objects, solid ones and walkable ones have passed in the game. There is no release plan"
     ],
     "state": "no release planned",
     "gates": [],
@@ -13467,6 +13467,14 @@ window.EDGE_STATUS = {
      "note": "EDGEspace docs/testing.md. The author picks columns or rows of dots, the editor draws the points the game gets, and counts them. Passed by EDGEweb's runs on 2027-01-01: steps 1 to 5 at 5719eb1; step 6 at b7a81f3, after the dots' colour without the Cyberspace look was mended, and VS Code's menu on a right-button pan with it",
      "ref": "ES24",
      "ranBy": "EDGEweb's runs in VS Code, 2027-01-01"
+    },
+    {
+     "name": "E8: the Blackwall's glyphs in the editor (EDGEspace 0.1.0)",
+     "steps": 8,
+     "status": "not run",
+     "waits": "script",
+     "note": "EDGEspace docs/testing.md. Built on 2027-01-01. The Blackwall's third look, columns of glyphs that scramble, drawn and moving in the editor; Bake Level makes it too. EDGEweb can run it by script; it needs no game",
+     "ref": "ES27"
     },
     {
      "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1, the level Glyph Wall)",
@@ -13809,6 +13817,11 @@ window.EDGE_STATUS = {
      "ref": "ES26",
      "what": "Say yes to the second build of the test level Glyph Wall going in the game, in place of the first: its glyphs should be see-through between the strokes. Then test B8 (10 steps, EDGEweb can run it), and pick the look you like",
      "since": "2027-01-01"
+    },
+    {
+     "ref": "ES27",
+     "what": "Nothing needed: test E8, the Blackwall's glyphs in the editor (8 steps, no game). EDGEweb can run it by script, or run it yourself from the Current Tests page",
+     "since": "2027-01-02"
     }
    ],
    "risks": [
@@ -13826,10 +13839,12 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
-    "counted": "2027-01-01"
+    "tests": 1,
+    "steps": 8,
+    "refs": [
+     "ES27"
+    ],
+    "counted": "2027-01-02"
    }
   },
   {
