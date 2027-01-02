@@ -230,7 +230,7 @@ Fix saves the file in place. Keep a copy first if you want the old one. To ask f
 
 ## Assistants
 
-EDGEfx's MCP server gives an assistant such as Claude Code 11 tools for effects. [Assistants](assistants.html) connects it.
+EDGEfx's MCP server gives an assistant such as Claude Code 14 tools for effects. [Assistants](assistants.html) connects it.
 
 | You see | Do this |
 |---|---|
@@ -238,6 +238,10 @@ EDGEfx's MCP server gives an assistant such as Claude Code 11 tools for effects.
 | "EDGEfx: Claude Code's claude command isn't on the PATH..." | Press **Copy the Command**, and run it in a terminal where Claude Code works. Then start a new session |
 | "EDGEfx: Claude Code didn't take the server: ..." | Press **Show Log**: EDGEfx's output has Claude Code's whole answer. Or choose **Copy the Claude Code command** in **Connect an Assistant (MCP)...**, and run it yourself in a terminal |
 | "EDGEfx: the MCP server file is missing. Reinstall EDGEfx, then try again." | Uninstall EDGEfx, install it again, then connect again |
+| Another assistant (Codex, Claude Desktop, Gemini CLI, Cursor, Windsurf, OpenCode) has no EDGEfx tools | Use its **Connect ...** row in **Connect an Assistant (MCP)...**, then start a new session of it. Claude Desktop: quit it from its icon by the clock before you connect, then start it again |
+| EDGEfx says an app's settings file is not plain JSON | The file has comments or another shape EDGEfx does not write into, so it was left as it is. Use **Copy the Entry** and paste it into the file yourself |
+| Every EDGEfx tool runs twice in Claude Code | EDGEfx is registered twice, by the EDGE plugin and by an entry of its own. Claude Code's row then says **connected twice**: pick it for **Copy the Remove Command** |
+| A tool takes a few seconds longer than before | After 15 minutes without a call, the server ends its REDbridge to free about 1 GB of memory. The next call starts it again. Expected |
 | A tool says "REDbridge.exe was not found..." | The server could not find REDbridge. Start REDcode in VS Code once, so it fetches REDbridge. Or give its place with `--bridge`: see [Assistants](assistants.html) |
 | A tool says "The Cyberpunk 2077 folder was not found. Pass --game or set EDGEFX_GAME_PATH." | The server finds Steam's game, or the one REDcode or EDGEdeck is set to. For GOG or Epic, set REDcode's game folder, or give `--game` |
 | "No WolvenKit project: name one (project), or start the server in one." | Start Claude Code in your project's folder (the one with the `.cpmodproj` file), or name the project in your request |

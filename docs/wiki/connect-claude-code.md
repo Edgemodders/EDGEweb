@@ -21,7 +21,7 @@ Go to [Install and connect](edgechat/install.html). It has every step, with what
 
 ## What connects, and how
 
-Eight EDGE tools offer a connection. EDGEchat 0.2.1 sets up seven of them. EDGEwave you add by hand today, and it works beside EDGEchat.
+Nine EDGE tools offer a connection. EDGEchat 0.2.1 sets up seven of them. EDGEwave and EDGEfx you add by hand today, and they work beside EDGEchat.
 
 | Tool | Gives Claude | With EDGEchat | By hand |
 |---|---|---|---|
@@ -33,12 +33,13 @@ Eight EDGE tools offer a connection. EDGEchat 0.2.1 sets up seven of them. EDGEw
 | [EDGEquest](edgequest/) | Quests: read the game's quests, write and check a quest | Included | [For assistants](edgequest/assistants.html#connect-it) |
 | [EDGEhack](edgehack/) | Quickhacks: find, make, change and pack them | Included | [Assistants](edgehack/assistants.html#connect-claude-code) |
 | [EDGEwave](edgewave/) | Sound: search sound events, make a sound into a new event, voice lines | Not yet | [Assistants](edgewave/assistants.html#connect-claude-code) |
+| [EDGEfx](edgefx/) | Effects: find and read the game's effects, check them, clone, create, shatter, build in parts, change, picture and play them in the running game | Not yet | [Assistants](edgefx/assistants.html#connect-an-assistant) |
 
 > **Connect each tool one way only.** If you have EDGEchat, don't also add REDnode, REDcode, EDGEdeck, EDGEmat, EDGEfab, EDGEquest or EDGEhack by hand: Claude would see every one of that tool's abilities twice. If that has happened, run `/edge:setup`. It finds the copies you added by hand and explains how to remove them.
 
 ## Connecting by hand
 
-Use this for EDGEwave, or for any tool if you don't want the plugin. If you connected EDGEfab, EDGEquest or EDGEhack by hand before EDGEchat 0.2.1, remove that copy now: `/edge:setup` explains how. Each tool's own page, linked in the table above, has the full steps, what the connection needs and what you should see. In short:
+Use this for EDGEwave and EDGEfx, or for any tool if you don't want the plugin. If you connected EDGEfab, EDGEquest or EDGEhack by hand before EDGEchat 0.2.1, remove that copy now: `/edge:setup` explains how. Each tool's own page, linked in the table above, has the full steps, what the connection needs and what you should see. In short:
 
 | Tool | What you do |
 |---|---|
@@ -50,6 +51,7 @@ Use this for EDGEwave, or for any tool if you don't want the plugin. If you conn
 | EDGEquest | In a terminal, run `claude mcp add edgequest -- npx -y @edgemodders/edgequest-mcp` once |
 | EDGEhack | In EDGEhack's **Desk** view, press **`...`** and choose **Connect an Assistant (MCP)...**, then **Connect Claude Code** |
 | EDGEwave | Press **Ctrl+Shift+P** and run **EDGEwave: Connect an Assistant (MCP)...**, then choose **Connect Claude Code** |
+| EDGEfx | In EDGEfx's **Effects** or **Desk** view, press **`...`** and choose **Connect an Assistant (MCP)...**, then **Connect Claude Code** |
 
 After adding a connection, start a **new** Claude Code session. A session that was already open doesn't see the new tools.
 

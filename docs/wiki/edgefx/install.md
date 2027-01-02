@@ -242,7 +242,7 @@ The same notice shows in the Picture page's **From Words...**. [Pictures](pictur
 
 ## Assistants
 
-EDGEfx comes with an MCP server, so an AI assistant such as Claude Code can find, make, change and play effects for you. **Connect an Assistant (MCP)...**, in the **`...`** menu of the Effects or Desk view, offers **Connect Claude Code**, or the server's entry to copy for another assistant. Nothing to set up unless you want it: see [Assistants](assistants.html).
+EDGEfx comes with an MCP server, so an AI assistant such as Claude Code can find, make, change and play effects for you. **Connect an Assistant (MCP)...**, in the **`...`** menu of the Effects or Desk view, has a **Connect ...** row for each assistant EDGEfx finds on your PC (Claude Code, Codex, Claude Desktop, Gemini CLI, Cursor, Windsurf and OpenCode), and the server's entry to copy for any other. Nothing to set up unless you want it: see [Assistants](assistants.html).
 
 ## Updating
 
@@ -265,3 +265,4 @@ In the Extensions view, find **EDGEfx**, click the gear and choose **Uninstall**
 | EDGEfx's copies of its app and its MCP server, and the server's own files | `%LOCALAPPDATA%\EDGEfx\rednode`, `%LOCALAPPDATA%\EDGEfx\server` and `%LOCALAPPDATA%\EDGEfx\mcp` | Delete them |
 | Your OpenAI key | REDcode's [Keys view](../redcode/settings.html#the-keys-view) | Shared with every EDGE tool. **Remove Key...** there, if no tool needs it |
 | The connection to Claude Code, if you made one | Claude Code's settings | Run `claude mcp remove --scope user edgefx` in a terminal |
+| The connection to another assistant, if you made one | Codex: its own settings. Claude Desktop, Gemini CLI, Cursor, Windsurf, OpenCode: the `edgefx` entry in their settings file, with EDGEfx's backup of the file beside it (`.edgefx-backup`) | Codex: `codex mcp remove edgefx`. The others: delete the `edgefx` entry from the file |

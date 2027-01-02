@@ -453,7 +453,7 @@ More in [Play in the game](play.html).
 
 ## 10. Let Claude Code do it
 
-EDGEfx has an MCP server with eleven tools, so Claude Code can find, read, change and play effects with you.
+EDGEfx has an MCP server with fourteen tools, so Claude Code can find, read, make, change and play effects with you.
 
 | | |
 |---|---|
@@ -464,10 +464,10 @@ EDGEfx has an MCP server with eleven tools, so Claude Code can find, read, chang
 
 **Connect it**
 
-1. In EDGEfx's **Effects** view, open the `...` menu, pick **Connect an Assistant (MCP)...**, then **Connect Claude Code**.
-2. Start a new Claude Code session and type `/mcp`.
+1. In EDGEfx's **Effects** view, open the `...` menu, pick **Connect an Assistant (MCP)...**, then **Connect Claude Code**. (The list has a row for each assistant EDGEfx finds on your PC, such as Codex or Claude Desktop: [Assistants](assistants.html#connect-an-assistant).)
+2. Start a new Claude Code session, in your project's folder (the one with the `.cpmodproj` file), and type `/mcp`.
 
-**You should see** `edgefx` with eleven tools. More on Claude Code: [Connect Claude Code](../connect-claude-code.html).
+**You should see** `edgefx` with fourteen tools. More on Claude Code: [Connect Claude Code](../connect-claude-code.html).
 
 **Things to ask**, one at a time:
 
@@ -479,7 +479,7 @@ EDGEfx has an MCP server with eleven tools, so Claude Code can find, read, chang
 | "Create a new effect for my Cyberpunk mod: a burst of orange magic with curling sparks, 2 metres wide. Draw its picture." | It names the price and asks you first. After about a minute the effect is on your Desk |
 | "Give Fast Sparks' first emitter the flame picture I made before, and play it." | It finds the picture you made in [recipe 3](#3-magic-from-your-words), asks you first, and draws no new one. The sparks change |
 
-Claude Code asks you first before it clones, adds, changes, creates, gives a picture or plays anything. Finding, describing, checking, listing and stopping need no yes. That it asks in every permission mode is from the code only, not tried by hand: unverified. The full list: [Assistants](assistants.html).
+Claude Code asks you first before it clones, adds, changes, creates, shatters, adds or removes a part, gives a picture or plays anything. Finding, describing, checking, listing, packing into EDGEfx's own folder and stopping need no yes. That it asks in every permission mode is from the code only, not tried by hand: unverified. The full list: [Assistants](assistants.html).
 
 ---
 
