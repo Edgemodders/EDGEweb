@@ -3,7 +3,7 @@ title: Editing game files
 section: REDcode
 order: 6
 description: "Change game files in REDcode's CR2W editor: reading the tree, the property grid, search and going to a path, the table and atlas views, a sector's nodeData, instanced copies and positions in metres, the Properties view, undo and save, and editing as JSON."
-reviewed: 2026-12-17
+reviewed: 2027-01-02
 ---
 
 # Editing game <span class="y">files</span>
@@ -52,7 +52,7 @@ Select a node in the tree, and its properties show in the grid. Every kind of va
 | Value | How you edit it |
 |---|---|
 | Numbers | Type the new number and press Enter. It's stored as the game stores it (see [Why a value looks different after saving](#why-a-value-looks-different-after-saving)) |
-| Names and paths | Edit the text |
+| Names and paths | Edit the text. Beside a mesh's path, **Every copy** lists [every sector that places that mesh](sectors.html#find-every-copy) |
 | A fixed list of choices (an enum) | Pick from a dropdown |
 | On or off | A checkbox |
 | Lists (arrays) | Add, remove, and move items up and down |
@@ -91,7 +91,7 @@ Paths are written as in WolvenKit's JSON, dotted from the top, which is how assi
 
 This changes the reach of a light the game uses in photo mode. It needs a project open ([make one](projects.html#make-a-new-project) if you have none).
 
-1. In **Game Assets**, press **Filter Game Assets** and type `photomode_arealight`.
+1. In **Game Assets**, press **Filter...** (the funnel) and type `photomode_arealight`.
 2. On `base\entities\lights\photomode_arealight.ent`, press **Add to Project**.
 3. In the Project view, click the file under **Archive**. It opens in the CR2W editor.
 4. In the tree, open `components` and click the first component.

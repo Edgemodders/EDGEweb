@@ -2,33 +2,35 @@
 title: The sector view
 section: REDcode
 order: 7.3
-description: "A piece of the game's world in 3D in REDcode: moving round, picking a thing, its copies, links and materials (with EDGEmat's live edits), selecting many things, searching, the sectors that reach into this one as layers, changing what the selection shares at once, sector scripts, the tree beside the view, and the running game: Open Sector Here and Show in Game."
-reviewed: 2026-12-18
+description: "A piece of the game's world in 3D in REDcode: moving round, picking a thing, its copies, links and materials (with EDGEmat's live edits), finding every copy of a mesh in the city, selecting many things, searching, the sectors that reach into this one as layers, changing what the selection shares at once, what other tools and an assistant draw there, sector scripts, and the running game: Open Sector Here and Show in Game."
+reviewed: 2027-01-02
 ---
 
 # The sector <span class="y">view</span>
 
 The game's world is cut into **streaming [sectors](../glossary.html#sector)** (`.streamingsector` files), each a list of what stands in one piece of the map: buildings, props, decals, lights. A sector from the game or your project opens on a **3D view**, with every mesh drawn where the sector places it. **Tree** shows the file's data in the [CR2W editor](editing.html#sectors-nodedata-and-instanced-meshes); **3D** goes back, as you left it. To see both at once, put the [tree in its own tab](#the-tree-beside-the-view).
 
-The view draws the sector; it does not move things. To change values, use the [Properties tab](#changing-many-at-once-the-properties-tab), a [script](#sector-scripts) or the tree, on your project's copy of the sector.
+The view draws the sector; it does not move things. To change values, use the [Properties tab](#changing-many-at-once-the-properties-tab), a [script](#sector-scripts) or the tree, on your project's copy of the sector. To add, move or take out things without changing the game's sector files, ask [an assistant](#an-assistant-builds-there), or use [EDGEbuilder](../edgebuilder/) in the game.
 
 | On this page | |
 |---|---|
 | [Moving round](#moving-round) | The mouse, the keys and the camera row |
 | [Picking a thing and its materials](#picking-a-thing-and-its-materials) | What a thing is, how it really looks, and [changing its look live with EDGEmat](#changing-its-look-with-edgemat) |
 | [Copies of an instanced mesh](#copies-of-an-instanced-mesh) | One entry, many copies |
+| [Find Every Copy](#find-every-copy) | Every sector of the city that places a mesh |
 | [Links](#links) | A thing's other entries, its node and its files |
 | [More in the toolbar](#more-in-the-toolbar) | Markers, By material, Streamed, Coarser levels |
 | [Selecting many things](#selecting-many-things) | Ctrl+click, a box, a Volume, the list, Only, Back and Forward |
 | [Search](#search) | Select what a word finds |
 | [Overlaps: the sectors that reach in](#overlaps-the-sectors-that-reach-in) | Other sectors in the same place, as layers, why each is listed, and [the world index](#the-world-index) that makes it quick |
 | [Changing many at once: the Properties tab](#changing-many-at-once-the-properties-tab) | What the selection shares, set on all of it |
+| [What other tools draw: the Tools tab](#what-other-tools-draw-the-tools-tab) | Another tool's places and things over the sector, [what an assistant shows you](#an-assistant-shows-you-a-place), and [what it can build](#an-assistant-builds-there) |
 | [Sector scripts](#sector-scripts) | Small JavaScript files that find, select or change nodes, here and in layers |
 | [The tree beside the view](#the-tree-beside-the-view) | To Tab, and the Sector tab in the bottom panel |
 | [In the game](#in-the-game) | Open the sector where V stands; show a thing in the running game |
 | [Old copies after a game update](#old-copies-after-a-game-update) | Finding and updating them |
 
-**Try it.** Search game files for `exterior_-22_7_0_0.streamingsector` and open it: about 105 meshes drawn nearly 9,000 times, and 202 markers. Click the cardboard and bottles on the street, then turn on **Materials**: the cardboard is drawn with its own texture. Then Shift+drag a box over part of the street, and the list fills.
+**Try it.** In Game Assets, press **Search...**, type `exterior_-22_7_0_0.streamingsector` and open it: about 105 meshes drawn nearly 9,000 times, and 202 markers. Click the cardboard and bottles on the street, then turn on **Materials**: the cardboard is drawn with its own texture. Then Shift+drag a box over part of the street, and the list fills.
 
 {% include shot.html caption="A streaming sector in 3D" src="/assets/shots/redcode/viewers-sector.png" alt="A streaming sector open on the 3D view: two blocks of buildings and a piece of street seen from above, the toolbar with Frame, Coarser levels, Streamed, Markers, By mesh, Materials, Volume, Touching, Scripts and Light, the camera row under it, four things in the selected list on the right, and the line below naming the picked mesh with Show in Tree, Open Mesh, Open in EDGEmat and Add Mesh to Project." shows="A streaming sector open on the 3D view: buildings and street seen from above, a few things selected and one outlined in the accent colour, the toolbar with Markers, By material, Materials, Streamed, Coarser levels, Volume, Scripts and Light, the camera row under it, the Selections, Overlaps and Properties tabs on the right, and the line below naming the picked mesh." %}
 
@@ -47,6 +49,8 @@ Shift makes any move faster, and Ctrl slower. Once you have clicked in the view,
 
 The **camera row** under the toolbar does the same with buttons, for a touchpad, or when you'd rather click. **Zoom**, **Move** (forward, back, left and right), **Pan**, **Height** and **Orbit** move the camera while a button is held. **Speed** sets the fly speed (shown as ×1.0). **Top** looks down from above, on the picked thing or the sector, and **Reset** goes back to the view the sector opened with. **?** shows a line naming the mouse and keys.
 
+The panel on the right is a drawer: the arrow on its divider, **P**, or a drag to the edge hides it, and the view takes its space. A strip with the tabs' names stays at the edge. Click a name to open the panel there.
+
 ## Picking a thing and its materials
 
 Click a thing to pick it. It is outlined, and the Properties view shows its entry. The line under the view names its id, its mesh's file name, the appearance it uses and its materials; hover that line for the mesh's path and the material of each part. For a stand-in mesh the game draws only from far away (a proxy), the line ends with when the game hides it, such as "hidden closer than 102 m, farther than 348 m" (with REDbridge 0.21.0 or later). Beside it:
@@ -58,6 +62,7 @@ Click a thing to pick it. It is outlined, and the Properties view shows its entr
 | **View in 3D** | Opens its mesh on its own in the [3D mesh view](viewers.html#meshes-in-3d), on the appearance it has here |
 | **Open in EDGEmat** | Puts the mesh on [EDGEmat](../edgemat/)'s Desk, at the appearance this thing uses |
 | **Add Mesh to Project** | Copies the mesh into your project. It asks first, because a change to the mesh then shows everywhere the game uses it |
+| **Find Every Copy** | Lists every sector of the city that places the mesh. See [below](#find-every-copy) |
 
 **Materials**, in the toolbar, draws the picked thing with its own materials, textures included. With EDGEmat installed, EDGEmat renders them; without it, REDcode does, with EDGEmat's renderer. A note says which. Like the mesh view's colours, it is approximate. Parts whose material can't be drawn show plain grey. With EDGEmat 0.4.0 or later installed, the world's **multilayered** materials (most buildings and the pavement), glass, glowing signs, graffiti and stickers are drawn too; with an older EDGEmat the layered ones come out a flat grey.
 
@@ -84,6 +89,34 @@ Some entries place one mesh many times, such as the panels of a canopy or the po
 
 **Try it.** Open `exterior_-6_4_0_2.streamingsector`, type `tech_canopy_a_underside` in the search box and press Enter: the canopy's pieces are selected. Press **Frame All**, then click one piece: its id ends `.<number>`, and its entry's other pieces turn pale round it. Press **Transform**: the tree shows that piece's place in metres.
 
+## Find Every Copy
+
+A change to a mesh shows everywhere the game uses it. **Find Every Copy** tells you where that is: every sector of the city that places the mesh, and how many copies stand in each. You find it:
+
+- on the picked line in the sector view;
+- in the right-click menu of a `.mesh` in Game Assets, and of one under **Archive** in the Project view;
+- as the link **Every copy** beside a mesh's path in a file's tree;
+- as **REDcode: Find Every Copy** in the Command Palette, for the mesh in the tab you are in, or one whose game path you paste.
+
+**Try it.**
+
+1. In Game Assets, press **Search...** and type `soda_can_f_trash.mesh`.
+2. Right-click the mesh and pick **Find Every Copy**. The first time, REDcode needs the [world index](#the-world-index) and offers to build it, which takes about half an hour.
+3. The list opens, titled with the count: in game 2.51, this can has 66,125 copies in 4,043 sectors. Type part of a sector's name to narrow it.
+4. Press Enter on a row.
+
+**You should see** that sector open in 3D, its cans selected and the camera at the nearest.
+
+- From a picked thing, the nearest sectors come first, each with its distance. Otherwise the ones with the most copies do.
+- Your project's own sectors count as you have them now, in place of the game's.
+- **Copy path** on a row copies the sector's path.
+- A mesh inside an entity, such as a door, a character or a device, isn't found: the sector places the entity, and the entity draws the mesh. REDcode says so when no sector places it.
+- The very first search gets the index ready, which takes about 10 seconds more.
+
+Tested by script.
+
+{% include shot.html caption="Every copy of one can" shows="The Find Every Copy list over a sector's 3D view with one soda can picked: the title with the mesh's name, its number of copies and sectors, and rows of sectors, the first marked as this sector, the next with their number of copies, distance in metres and level, and the Copy path button on the highlighted row." %}
+
 ## Links
 
 Under the picked line, **Links** names everything the picked thing is tied to. Click one to go there.
@@ -107,12 +140,13 @@ It works the other way too: in the tree, right-click a node or one of its inner 
 - **Streamed** shows only what the game would draw from where the camera is. Fly closer and more appears. With REDbridge 0.21.0 or later it also goes by each mesh's hide distances: a stand-in for far away goes when you come close, as in the game, and a mesh goes when you fly farther away than the game shows it.
 - **Coarser levels** adds the sectors that hold what is seen from far away over this one. There can be hundreds, so a bar over the view counts them as they are read, then as their meshes export. On a big street that can take several minutes the first time: click **Coarser levels** again to stop it and take them away. Hover the counts under the view to see each sector's own things, so you can tell whether one sector is drawn whole.
 - **Light** and **Fixed light** work as in the [mesh view](viewers.html#the-light).
+- When another EDGE tool adds buttons of its own, they are on the bar too. See [the Tools tab](#what-other-tools-draw-the-tools-tab).
 - The first time, each mesh is exported, which takes a few seconds for a busy sector (Coarser levels can take minutes). After that a sector opens at once.
 - After a window reload, the view comes back where you left it: the camera, what you had selected, and **Materials**.
 
 ## Selecting many things
 
-The side panel has three tabs: **Selections**, **Overlaps** and **Properties**. **Selections** lists what is selected. Empty, it says how to select.
+The side panel has three tabs: **Selections**, **Overlaps** and **Properties**. A fourth, [**Tools**](#what-other-tools-draw-the-tools-tab), comes when another tool draws something. **Selections** lists what is selected. Empty, it says how to select.
 
 | To | Do |
 |---|---|
@@ -132,6 +166,7 @@ In the list, click a row to fly to it and make it the current one. Hover a row f
 | **Fly To** | Flies the camera to it |
 | **Show in Tree** | Goes to its entry in the file |
 | **Only** | Keeps just the selected things that draw this row's mesh |
+| **All Copies** | Selects everything drawn here with this row's mesh too |
 | **View in 3D**, **Open in EDGEmat**, **Add Mesh to Project** | As on the [picked line](#picking-a-thing-and-its-materials) |
 | **Take Out** | Takes it out of the selection |
 
@@ -146,7 +181,9 @@ The buttons above the list act on the whole selection. They are icons too:
 | **Copy** | Copies one line per thing, its id and its mesh, to paste anywhere |
 | **Clear** | Empties the selection. **Back** brings it back |
 
-**Try it: every copy of one mesh.** Select one soda can, then press **Scripts** and pick **Every copy of these meshes**: every can in the sector is selected. Press **Isolate** to see only them. **Back** returns to the one can. With several things selected, **Only** on one row first narrows the selection to that mesh.
+### All Copies
+
+**Try it: every copy of one mesh here.** Click one soda can. In **Selections**, hover its row and press **All Copies**: every can drawn in the view with that mesh is selected. Press **Isolate** to see only them. **Back** returns to the one can. With several things selected, **Only** on one row first narrows the selection to that mesh. For the copies in the rest of the city, use [Find Every Copy](#find-every-copy).
 
 {% include shot.html caption="A volume in a sector" src="/assets/shots/redcode/viewers-volume.png" alt="A see-through Volume box drawn on a street in a sector's 3D view, with a handle on each face and a round one above, 58 things selected and listed on the right, and Isolate on: what is outside the selection is drawn as faint red outlines." shows="A see-through Volume box drawn on a street in a sector's 3D view, with a handle on each face and the round one above, the things inside it selected and listed on the right, and Isolate on so everything else is ghostly." %}
 
@@ -191,7 +228,7 @@ A box that is plainly wrong, such as an occluder placed at the world's origin, i
 
 ### The world index
 
-**REDcode: Build World Index** reads every sector of the game once, and writes down what stands where. It takes about half an hour and about 900 MB on your PC. After that, Overlaps answers in a second or two anywhere in the city, and it also finds things that reach out past their own sector.
+**REDcode: Build World Index** reads every sector of the game once, and writes down what stands where. It takes about half an hour and about 900 MB on your PC. After that, Overlaps answers in a second or two anywhere in the city, and it also finds things that reach out past their own sector. [Find Every Copy](#find-every-copy) needs it.
 
 - A notification shows how far it is. You can keep working, and **Cancel** it: the next build goes on from where it stopped.
 - The first time you search without it, REDcode asks whether to build it, once per session. **Build World Index** also stays in the Overlaps tab.
@@ -258,6 +295,59 @@ Several placements can share one node, such as the copies of an instanced mesh: 
 Tested by REDcode's developer and by script.
 
 {% include shot.html caption="The Properties tab" src="/assets/shots/redcode/sectors-the-properties-tab.png" alt="A project's copy of a sector in the 3D view with four soda cans selected and the Properties tab open: the Node data and Node sections with their values, several reading mixed, streamingPriority set to 5, and the question saying the change would set 4 values, with Apply, Show List and Cancel." shows="A sector's 3D view with soda cans selected and the Properties tab open: the heading naming how many node data entries and nodes are selected, the Node data and Node sections with their values, one reading mixed, and the question after a change: how many values change, with Apply and Show List." %}
+
+## What other tools draw: the Tools tab
+
+Another EDGE tool that supports it can draw its own things over the sector you have open: the places and areas of a quest, where people stand in a scene, what a camera sees, or whole meshes standing in the street. So can [an assistant](#an-assistant-shows-you-a-place). None of it is written to the sector: it is there to look at and work with. It works since REDcode 0.10.21, and each tool adds its own side in its own time; its pages say when it does.
+
+**Tools**, the side panel's fourth tab, comes when something is drawn. It lists what each tool shows, under the tool's name:
+
+| You can | How |
+|---|---|
+| Show or hide a group | The checkbox on its row |
+| Fly to it | Click the row, or **Fly To** |
+| Work on one thing | Click it in the view. The tool is told which, and can put its own buttons on the line under the view |
+| Move a thing that the tool lets you move | Pick it, then **Move**, **Turn** or **Scale**, and drag a handle. Several at once works. Hold Ctrl for even steps, and press Esc before you let go to put it back |
+| Give a tool a place | When it asks, click the spot in the street. Esc stops |
+| See what is missing | A row says how many of its things could not be drawn or found |
+
+What you move belongs to the tool, so undo it there: `Ctrl+Z` in the sector view takes back the sector's own changes.
+
+A tool can also make the sector's own things see-through, hide them or light them up, and show another material on every copy of a mesh. Its checkbox in **Tools** shows the sector as it is again.
+
+### An assistant shows you a place
+
+An [assistant](assistants.html) connected to REDcode can draw in the sector view too, so you see what it means before anything is made.
+
+**Try it.** Connect an assistant, keep VS Code open with REDcode 0.10.21 or later, and ask: *"Show me in REDcode's sector view where you would put a street lamp near this bench"*, with the id from the picked line, such as `exterior_-22_7_0_0#455.2`.
+
+1. The sector opens, or comes forward, and the camera goes to the place. You see a mark with a name, or a box the size of the lamp. It can draw the lamp itself too.
+2. **Tools** lists it under **Assistant**. Hide it with its checkbox.
+3. Ask for changes in words: *"two metres to the left, and turn it to the road"*. It draws the new place instead.
+4. When it's right, ask it to [build it](#an-assistant-builds-there), or press **Take Away**.
+
+Closing the tab takes the drawing away too. Nothing is written until you ask for it to be built.
+
+{% include shot.html caption="An assistant shows where a lamp would stand" shows="A sector's 3D view with an assistant's drawing over it: a named mark and a box where a street lamp would stand beside a bench, the bench lit up, and the Tools tab open on the right with the rows under Assistant, their checkboxes and the Take Away button." %}
+
+### An assistant builds there
+
+With REDbridge 0.25.0 or later, which REDcode 0.10.21 brings, an assistant can put new things into the world and change the game's own, without replacing one of the game's sector files. It writes a small sector of your own into your project, and a file beside it, ending `.archive.xl`, which tells [ArchiveXL](../glossary.html#game-and-modding-terms) what to add, move or take out. Your mod then needs ArchiveXL in the game.
+
+| You ask | What happens |
+|---|---|
+| *"Put a street lamp where you showed me, one I can't walk through"* | It finds a lamp among the game's meshes and adds it, with a collision box fitted to it. Without one, V walks through a placed mesh |
+| *"Copy this light and this bench to the other side of the street"* | It finds both in their sector and adds copies of them, as the game has them, at the new places |
+| *"Move the parked car two metres back, and take out the bin"* | It finds their entries in the game's sector, and writes one as moved and the other as removed |
+| *"Take out just the third piece of this fence"* | The fence is one entry with many [copies](#copies-of-an-instanced-mesh). Only that copy goes. The rest stays |
+
+Give it the id from the line under the view, and it knows exactly which thing you mean.
+
+- Nothing changes in the game until the project is packed and installed and the game has started again. Then it applies to everyone who installs your mod.
+- It writes only into your project. If something in the request doesn't fit, it writes nothing and says everything that is wrong.
+- A copied **entity**, such as a device put together from several parts, can lose what the sector said about its parts, such as how bright its light is. A copied light or mesh keeps everything.
+
+[Assistants and MCP](assistants.html#building-in-the-world) goes through one from start to finish.
 
 ## Sector scripts
 
@@ -347,8 +437,10 @@ With the game running with [REDnode](../rednode/) and a save loaded, REDcode and
 | Command or button | Does | Needs |
 |---|---|---|
 | **REDcode: Open Sector Here**, in the Command Palette | Opens the sector V stands in, in the sector view, with the thing nearest V picked: the interior when V is inside one, else the street's level 0 sector. Your project's copy when the project has one | REDnode |
-| **Show in Game**, on the picked line and on each selected row | [EDGEbuilder](../edgebuilder/) flies its camera to the thing in the running game, with Edit on. A thing too far away says it's not streamed in yet. If EDGEbuilder is closed in the game, **Open EDGEbuilder** opens it first | REDnode with its MCP server on, and EDGEbuilder 0.13.2 or later in the game |
-| A pick in REDcode | EDGEbuilder's Sector drawer picks the same thing | The same |
+| **Show in Game**, on the picked line and on each selected row | [EDGEbuilder](../edgebuilder/) flies its camera to the thing in the running game, with Edit on. A thing too far away says it's not streamed in yet. If EDGEbuilder is closed in the game, REDcode asks you to open it first | REDnode 0.101.0 or later, and EDGEbuilder 0.13.2 or later in the game. An older REDnode needs its MCP server on |
+| A pick in REDcode | EDGEbuilder's Sector drawer picks the same thing | The same, after the first **Show in Game** you allowed |
+
+**The first time in each game session, the game asks.** Press **F10** in the game for the mouse, and **Allow** REDcode. After that it goes straight through until you close the game.
 
 **Change it and see it live.** Show in Game is also how you see a changed material without restarting: change it in EDGEmat, switch EDGEbuilder's Edit off, press Pack and Play, and press Show in Game again. [Live editing](../live-editing.html#the-camera-loop) has the steps.
 
@@ -360,7 +452,7 @@ If the game isn't running, **Show in Game** says so and offers **Run Game**. Whe
 
 1. Start the game with REDnode and load a save. Stand V in a street.
 2. In VS Code, open the Command Palette (`Ctrl+Shift+P`) and run **REDcode: Open Sector Here**. The street's sector opens, with a thing near V picked.
-3. With EDGEbuilder in the game, press **Show in Game** on the picked line. In the game, EDGEbuilder's camera flies to it.
+3. With EDGEbuilder in the game, press **Show in Game** on the picked line, and press **F10** and **Allow** in the game if it asks. EDGEbuilder's camera flies to the thing.
 4. Pick something else in REDcode: EDGEbuilder picks it too.
 
 ## Old copies after a game update

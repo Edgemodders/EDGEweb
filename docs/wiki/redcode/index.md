@@ -4,7 +4,7 @@ nav_title: Overview
 section: REDcode
 order: 0
 description: "REDcode, the EDGE platform's Cyberpunk 2077 modding workspace in VS Code: what it is, what it's for, why you might want it, and where to start."
-reviewed: 2026-12-22
+reviewed: 2027-01-02
 ---
 
 # RED<span class="y">code</span>
@@ -25,13 +25,13 @@ A Cyberpunk 2077 mod is mostly game files that have been changed. Those files li
 - **keep your work in a project**, the same `.cpmodproj` project WolvenKit uses;
 - **edit game files** in a tree and property grid, or as readable JSON text;
 - **look and listen**: textures, atlases, 3D meshes, animations on a body, pieces of the world in 3D with their materials, voice lines and the game's sound effects;
-- **work with spoken lines**: a character's lines played on their own head, with the mouth's curves under the voice, and new lines an NPC says in the game;
-- **work on the world**: see the sectors that add to one place as layers, change what many things share at once, and run small scripts that find, select or fix nodes;
+- **work with spoken lines**: a character's lines played on their own head, with the mouth's curves under the voice, and new lines an NPC says in the game, their lips made from the letters or from the voice, and corrected by hand;
+- **work on the world**: find every copy of a mesh in the city, see the sectors that add to one place as layers, change what many things share at once, and run small scripts that find, select or fix nodes;
 - **find clothing by its name in the game**, find the items that wear a mesh, and open a mesh in EDGEmat to change its materials;
 - **make new files**: a texture from an image, an atlas, a material and more;
 - **make animations from words** with Uthana, an AI service, on your own key, or from a GLB made in Blender, and **edit them**: pin a sliding foot, turn a bone, give a hand one of the game's own poses, loop or freeze it, put a phone in V's hand and say where V looks, or reshape it in Blender;
 - **put two people in one animation**, holding each other, film it with the Action Camera, and write it for the game as files your mod plays with one call (animations have a section of their own, [EDGEanim](../edgeanim/));
-- **change the perk trees**, or make a perk screen of your own, in [Perk Trees](../perk-trees/);
+- **change the perk trees** in [Perk Trees](../perk-trees/): move perks, wire them differently, and change what they do;
 - **make ads for the city's billboards**, with moves, effects and video, in the [Ad Editor](../ad-editor/);
 - **change what plays when the game starts**, and the main menu, in the [Startup Editor](../startup-editor/);
 - **change the colors, fonts and background of the menus and HUD** in the [Theme Editor](../theme-editor/);
@@ -53,13 +53,14 @@ A Cyberpunk 2077 mod is mostly game files that have been changed. Those files li
 | Change how something looks | [Finding what you want to change](finding.html), then [Export and import](export-import.html), or [EDGEmat](../edgemat/) for colours |
 | Change a price or a stat | [TweakDB and tweaks](tweakdb.html) |
 | Replace a sound | [Replacing a sound](viewers.html#replacing-a-sound) |
-| Make or change an animation, put two people in one move, or play a clip in the game | [EDGEanim](../edgeanim/), which has a section of its own: REDcode's animation view is its editor. Start with [Try it](../edgeanim/try-it.html) |
-| Move a perk, or make one | [Perk Trees](../perk-trees/), which has a section of its own, as the next three do. Start with its [Quickstart](../perk-trees/quickstart.html) |
+| Make or change an animation, put two people in one move, or play one in the game | [EDGEanim](../edgeanim/), which has a section of its own: REDcode's animation view is its editor. Start with [Try it](../edgeanim/try-it.html) |
+| Move a perk, or change what it does | [Perk Trees](../perk-trees/), which has a section of its own, as the next three do. Start with its [Quickstart](../perk-trees/quickstart.html) |
 | Put an ad of your own on a billboard | [Ad Editor](../ad-editor/quickstart.html) |
 | Skip the logos at the start, or give the main menu your own video | [Startup Editor](../startup-editor/quickstart.html) |
 | Give the menus and the HUD other colors | [Theme Editor](../theme-editor/quickstart.html) |
 | Play the game beside your files | [The game in a tab](viewers.html#the-game-in-a-tab) |
-| See how a character's lines are lip synced | [The Lip Sync editor](lipsync.html) |
+| See how a character's lines are lip synced, or make a new one | [The Lip Sync editor](lipsync.html) |
+| Find every place in the city where a mesh stands | [Find Every Copy](sectors.html#find-every-copy) |
 | Change many things in a piece of the world at once | [The sector view](sectors.html): its Properties tab and sector scripts |
 | Have an assistant do it | [Assistants and MCP](assistants.html) |
 | Carry on from WolvenKit | [Projects](projects.html) and [Working with other tools](other-tools.html#wolvenkit) |
@@ -83,9 +84,9 @@ REDcode is the **Create** stage of the [EDGE platform](../index.html). It works 
 |---|---|
 | [REDbridge](../redbridge/) | Needed. It runs WolvenKit's engine. REDcode downloads and updates it for you |
 | [EDGEdeck](../edgedeck/) | Install goes through EDGEdeck, with its record of every file and its undo. EDGEdeck can also copy files from installed mods into your project |
-| Claude Code and other assistants | `redcode-mcp` lets an assistant browse the archives, read and change game files, query TweakDB, export, import and pack, make and edit animations, read lip sync, and find and change a sector's nodes, with your sector scripts. Connect it with [EDGEchat](../edgechat/), or with **Connect an Assistant (MCP)...** in the Project view's **`...`** menu: see [Assistants and MCP](assistants.html) |
+| Claude Code and other assistants | `redcode-mcp` lets an assistant browse the archives, read and change game files, query TweakDB, export, import and pack, make and edit animations, make spoken lines, find, change and add things in the world, and run your sector scripts. VS Code's own chat sees it by itself. Connect any other with [EDGEchat](../edgechat/), or with **Connect an Assistant (MCP)...** in the Project view's **`...`** menu: see [Assistants and MCP](assistants.html) |
 | [EDGEanim in VS Code](../edgeanim/in-vscode.html) | An icon of its own for animations: a figure to start from, a Desk, your project's animations, the Library's and the game's, all opening REDcode's animation view. **Edit a Copy** on a game animation puts the copy on its Desk |
-| [EDGEwave](../edgewave/) | **Open in EDGEwave** hands a sound to the EDGE sound studio. In the Lip Sync editor, EDGEwave speaks a new line in the character's voice |
+| [EDGEwave](../edgewave/) | **Open in EDGEwave** hands a sound to the EDGE sound studio. In the Lip Sync editor, EDGEwave speaks a new line in the character's voice, and makes its voice file for the game |
 | [EDGEmat](../edgemat/) | The 3D view shows a mesh's materials as EDGEmat renders them, approximately: since EDGEmat 0.4.0 with shine, bumps, glass, glow, car paint, decals, hair, skin and eyes, and layered materials drawn live as you edit them. The sector view's **Materials** draws a picked thing with EDGEmat's rendering. **Open in EDGEmat** puts the mesh on EDGEmat's Desk. The two share the list of clothing names |
 | EDGE tools that use an AI service | They ask REDcode for your keys, from the [Keys view](settings.html#the-keys-view), and REDcode asks you the first time each tool wants one |
 | [EDGEdirector](../edgedirector/) and [EDGEfab](../edgefab/) | They read the record REDcode keeps beside each animation it makes. The Lip Sync editor and animation editing began in EDGEfab and are REDcode's now |
@@ -96,27 +97,32 @@ REDcode is the **Create** stage of the [EDGE platform](../index.html). It works 
 
 ## Status
 
-REDcode **0.10.20** is the latest release (20 December 2026). It is on the **VS Code Marketplace**, as a Preview, and on **Open VSX**, under the id `edgemodders.redcode-cyberpunk`, and on [GitHub](https://github.com/Edgemodders/REDcode/releases). [EDGEkit](../edgekit/) has it built in. It runs on Windows and needs REDbridge 0.24.0 or later, as 0.10.19 did, which it offers to fetch for you. Its companion for assistants, `redcode-mcp`, is at 0.10.0 on npm, and [EDGEanim in VS Code](../edgeanim/in-vscode.html), an icon of its own for animations, came out at 0.1.0. All three came out the same day. [EDGEanim in the game](../edgeanim/game.html), the REDnode app, is at 0.2.0.
+REDcode **0.10.21** is the latest release (2 January 2027). It is on the **VS Code Marketplace**, as a Preview, and on **Open VSX**, under the id `edgemodders.redcode-cyberpunk`, and on [GitHub](https://github.com/Edgemodders/REDcode/releases). [EDGEkit](../edgekit/) has it built in. It runs on Windows and needs REDbridge 0.26.0 or later, which it offers to fetch for you. Its companion for assistants, `redcode-mcp`, came out with it, at 0.11.0 on npm. [EDGEanim in VS Code](../edgeanim/in-vscode.html), an icon of its own for animations, and [EDGEanim in the game](../edgeanim/game.html), the REDnode app, have versions of their own, on their pages.
 
-New in 0.10.20:
+New in 0.10.21:
 
 | Where | What |
 |---|---|
-| The game | [Run Game in Tab](viewers.html#the-game-in-a-tab): the game in an editor tab, beside your files, with `Ctrl+Alt+Backspace` to get the mouse back, and a **Size** list with REDnode |
-| [Animations](../edgeanim/pairs.html) | Two people in one animation, in the new **Pair** tab: **Add a Person**, placing them, both on one clock, **Hold Together**, **End as It Began** and **Marks**. **Make for Game** writes the pair as files your mod plays with one call, with Codeware in the game, and replaces nothing of the game's. **Add a Body** makes the same move for the big man |
-| [Animations](../edgeanim/vs-eyes.html#the-action-camera) | The **Action Camera**: **Key Camera** films a move from outside V's eyes, gliding out of them and back in; the **Action** view plays it as the game will, and **Make for Game** puts it into the pair's script |
-| [Animations](../edgeanim/) | Bodies with heads; click any part of a body to pose it; [**Edit a Copy**](../edgeanim/watching.html#edit-a-copy) on a game animation; clips for the big man; **Hide** at the right end of the timeline's bar |
-| [Assistants](assistants.html#connect-it-from-redcode) | **Connect an Assistant (MCP)...** in the Project view's **`...`** menu, with nothing else to install |
-| The sidebar | The **Library** view is right under Project, above Game Assets |
-| Fixes | Undo after a save from Blender, **Keep Both** with a long name, an exit clip writing over another clip, **Install REDbridge** while it is in use, and a warning when REDmod's files are older than the game |
+| Four new editors | [Perk Trees](../perk-trees/), the [Ad Editor](../ad-editor/), the [Startup Editor](../startup-editor/) and the [Theme Editor](../theme-editor/), each with a section of its own |
+| The world | [**Find Every Copy**](sectors.html#find-every-copy): every sector that places a mesh, with the number of copies in each. [**All Copies**](sectors.html#all-copies) in the sector view's list |
+| The world, with other tools | A [**Tools** tab](sectors.html#what-other-tools-draw-the-tools-tab) in the sector view, for what a tool that supports it draws there, and for [what an assistant shows you](sectors.html#an-assistant-shows-you-a-place) |
+| The sidebar | [**Search...** and **Filter...**](game-assets.html#search) work the same way in every view. Game Assets' search puts its hits in the view itself, and LocKeys and the Library have a filter |
+| [Lip Sync](lipsync.html) | The voice file for the game made for you; [lips made from the voice itself](lipsync.html#lips-from-the-voice), on your own PC; and [**Edit**](lipsync.html#changing-the-lips-by-hand), to correct them by hand |
+| [3D views](viewers.html#meshes-in-3d) | Click a part to select it, **Colour only**, and a panel that folds away with **P**. An open mesh follows its file |
+| [Animations](../edgeanim/) | Two or four views at once, a bone's position in numbers, **Hold Here** and **Auto Key**. The **Clip** tab is now **Make** |
+| [Pack and Play](pack-install.html#pack-and-play-into-the-running-game) | It no longer needs REDnode's MCP server, with REDnode 0.101.0 or later. **Show in Game** neither |
+| [Assistants](assistants.html#connect-it-from-redcode) | A **Connect** row for each assistant on your PC. VS Code's own chat sees REDcode's tools by itself. New tools build in the world |
+| REDbridge | It frees its memory, about 1 GB, after 30 minutes without use, and starts again by itself. [**Stop REDbridge**](troubleshooting.html#redbridge-and-memory) does it at once |
 
 [Live editing](../live-editing.html) shows the loop that puts a change in the running game without a restart.
 
-New in 0.10.19: [workspots](../edgeanim/watching.html#workspots) and **Make for V**; [V's eyes, where V looks, and a phone in V's hand](../edgeanim/vs-eyes.html); [loops, freezes and exit clips](../edgeanim/editing.html#how-a-clip-ends); the game's own [hand poses](../edgeanim/timeline.html#grabbing-a-joint) and [copying between clips](../edgeanim/timeline.html#copying-from-one-clip-to-another). In [Lip Sync](lipsync.html), [a new line into your mod](lipsync.html#into-your-mod-and-into-the-game), and someone in the game saying it. In the [sector view](sectors.html), [the world index](sectors.html#the-world-index), [old copies found after a game update](sectors.html#old-copies-after-a-game-update), and **View in 3D**. In the 3D views, [Room or Outdoors](viewers.html#the-light), and car paint, decals, hair and live materials with EDGEmat 0.4.0. **Run Game** in the status bar, and a book button that opens this guide at the right page.
+New in 0.10.20: [Run Game in Tab](viewers.html#the-game-in-a-tab); [two people in one animation](../edgeanim/pairs.html), held together and written for the game; the [Action Camera](../edgeanim/vs-eyes.html#the-action-camera); bodies with heads, posed by a click on any part; [**Edit a Copy**](../edgeanim/watching.html#edit-a-copy) on a game animation; and **Connect an Assistant (MCP)...**.
 
-New in 0.10.18: the [Animation Timeline](../edgeanim/timeline.html) (grab a joint, make a fist, lay a game clip found by words on a hand), [clips for V](../edgeanim/making.html#making-a-clip), muscles on the bodies, made clips in the EDGE Library, and [EDGEanim](../edgeanim/game.html), a REDnode app to make and play clips in the game. In the [sector view](sectors.html): [Open Sector Here and Show in Game](sectors.html#in-the-game), overlaps matched [thing to thing with Why](sectors.html#why-a-sector-is-listed), layers that draw only what matched, scripts over layers, [Links](sectors.html#links), [an instanced mesh's copies](sectors.html#copies-of-an-instanced-mesh) and positions in metres, the [tree beside the view](sectors.html#the-tree-beside-the-view), and [EDGEmat's edits drawn live](sectors.html#changing-its-look-with-edgemat).
+New in 0.10.19: [workspots](../edgeanim/watching.html#workspots) and **Make for V**; [V's eyes, where V looks, and a phone in V's hand](../edgeanim/vs-eyes.html); [loops, freezes and exit animations](../edgeanim/editing.html#how-a-clip-ends); the game's own [hand poses](../edgeanim/timeline.html#grabbing-a-joint) and [copying between animations](../edgeanim/timeline.html#copying-from-one-clip-to-another). In [Lip Sync](lipsync.html), [a new line into your mod](lipsync.html#into-your-mod-and-into-the-game), and someone in the game saying it. In the [sector view](sectors.html), [the world index](sectors.html#the-world-index), [old copies found after a game update](sectors.html#old-copies-after-a-game-update), and **View in 3D**. In the 3D views, [Room or Outdoors](viewers.html#the-light), and car paint, decals, hair and live materials with EDGEmat 0.4.0. **Run Game** in the status bar, and a book button that opens this guide at the right page.
 
-New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](../edgeanim/editing.html#editing-a-made-clip) in REDcode and in Blender, the animation view's Clip, Edit and Animations tabs and its media buttons, and in the [sector view](sectors.html) the Overlaps and Properties tabs, search that selects, Back and Forward, and sector scripts. In the CR2W editor, a sector's nodeData entry shows the node and instance it names, and the search box goes to a pasted path.
+New in 0.10.18: the [Animation Timeline](../edgeanim/timeline.html) (grab a joint, make a fist, lay a game animation found by words on a hand), [animations for V](../edgeanim/making.html#making-a-clip), muscles on the bodies, made animations in the EDGE Library, and [EDGEanim](../edgeanim/game.html), a REDnode app to make and play animations in the game. In the [sector view](sectors.html): [Open Sector Here and Show in Game](sectors.html#in-the-game), overlaps matched [thing to thing with Why](sectors.html#why-a-sector-is-listed), layers that draw only what matched, scripts over layers, [Links](sectors.html#links), [an instanced mesh's copies](sectors.html#copies-of-an-instanced-mesh) and positions in metres, the [tree beside the view](sectors.html#the-tree-beside-the-view), and [EDGEmat's edits drawn live](sectors.html#changing-its-look-with-edgemat).
+
+New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](../edgeanim/editing.html#editing-a-made-clip) in REDcode and in Blender, the animation view's tabs and its media buttons, and in the [sector view](sectors.html) the Overlaps and Properties tabs, search that selects, Back and Forward, and sector scripts. In the CR2W editor, a sector's nodeData entry shows the node and instance it names, and the search box goes to a pasted path.
 
 "Tested" below means tested by hand by REDcode's developer, on game 2.5 with Phantom Liberty.
 
@@ -127,20 +133,21 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](.
 | | The CR2W editor: tree, property grid, search, the table view for texts, the atlas view, the Properties view, and editing as JSON |
 | | The texture viewer, the 3D mesh viewer, the audio player and the game sound list. Game meshes show a colour per material, not their textures |
 | | The CR2W editor on a sector: a nodeData entry's node and instance, instanced mesh buffers as a tree, and going to a pasted path |
-| | Animations: an `.anims` file plays on its rig, on the game's base body or a character's meshes, with root motion, and a synced set plays together; the Clip, Edit and Animations tabs and the media buttons |
-| | Making animations: the Make panel and its commands, from words with Uthana or from a GLB, as a new clip or in place of a game clip. A replaced clip played in the game, and an In place clip kept its feet still there |
-| | Editing made clips: pins, keys, layers, trim and loop, with Undo and Redo, and Edit in Blender. An assistant's edits played in the game |
-| | The Animation Timeline: moves posed by grabbing a joint, blends, game clips found by words, Use, Apply, and the result played in the game. Hand poses from the game, chosen bones, and copy and paste across clips |
-| | Workspots opened and played through, Make for V, Eyes, the Camera track, an item in V's hand, Loop, Freeze and Exit Clip, and a phone clip with all of them played on V in the game |
-| | The world index, built on the whole game, and Overlaps from it |
+| | Animations: an `.anims` file plays on its rig, on the game's base body or a character's meshes, with root motion, and a synced set plays together; the Make, Edit and Animations tabs and the media buttons |
+| | Making animations: the Make tab and its commands, from words with Uthana or from a GLB, as a new animation or in place of a game animation. A replaced one played in the game, and an In place one kept its feet still there |
+| | Editing made animations: pins, keys, layers, trim and loop, with Undo and Redo, and Edit in Blender. An assistant's edits played in the game |
+| | The Animation Timeline: moves posed by grabbing a joint, blends, game animations found by words, Use, Apply, and the result played in the game. Hand poses from the game, chosen bones, and copy and paste across animations |
+| | Workspots opened and played through, Make for V, Eyes, the Camera track, an item in V's hand, Loop, Freeze and Exit Animation, and a phone animation with all of them played on V in the game |
+| | The world index, built on the whole game, and Overlaps from it. Find Every Copy, its list and All Copies, checked by script |
+| | The sector view's Tools tab, with a test tool and with an assistant's tools: marks, boxes, areas, meshes, handles and a clicked place, checked by script |
 | | Old sector copies found and updated, and a material changed in the running game |
-| | A made line said by a stand-in in the game, with its voice and moving lips |
+| | A made line said by a stand-in in the game, with its voice and moving lips, its voice file made by EDGEwave. Lips made from the voice, on one graphics card (an RTX 4090), and changing lips by hand, checked by script |
 | | Car paint, decals, glass and glow, hair and live materials in the 3D views, beside the same things in the game, with a test version of EDGEmat before its 0.4.0 |
 | | Run Game in Tab: starting the game in its tab, the release key, sizes through REDnode, hiding, splitting and moving the tab, Undock, docking a game that already ran, and closing VS Code with the game in its tab |
 | | Two people in one animation: placing them, Hold Together and Make for Game, played in the game from a mod's script; heads, marks, the big man and the Action Camera, in the view and in the game |
 | | EDGEanim in VS Code: its five views, New, Import a GLB, a copy of a game animation on the Desk, and Add to Project, Add to Library and Remove from the Desk. Make, from a description, was not tried, as it spends credit |
-| | Connect an Assistant: the menu, **Copy the Claude Code command** and **Copy a JSON entry**, checked by script, and the server it places answering with its tools. **Connect Claude Code** itself was not tried, as it changes your Claude Code settings |
-| | Clips for V: made on V's skeleton, shown with V's arms, and played on V in the game through EDGEanim's game app. The app itself: spawn, Generate, Custom animations and Play |
+| | Connect an Assistant: the menu, **Copy the Claude Code command** and **Copy a JSON entry**, checked by script, and the server it places answering with its tools. Not every assistant's own **Connect** row has been tried for real |
+| | Animations for V: made on V's skeleton, shown with V's arms, and played on V in the game through EDGEanim's game app. The app itself: spawn, Generate, Custom animations and Play |
 | | The Lip Sync editor: a character's lines, played on their head with the curves, and its links from the audio player and the animation view |
 | | Streaming sectors in 3D, with Coarser levels and Show in Tree, Materials on a picked thing, the camera row and controls, and selecting many things (Ctrl+click, a box, a Volume, Isolate, Only, Back and Forward, Add Meshes to Project, Copy) |
 | | The sector view's Overlaps (the sectors that reach in, as layers) and Properties (changing what the selection shares), its search box selecting what it finds, and sector scripts, Debug included |
@@ -160,12 +167,11 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](.
 | | The game reading each kind of file New File makes |
 | | A new mesh from a template with a different number of parts than the model |
 | | TweakDB on a game without Phantom Liberty |
-| | A made clip that travels across the floor (**In place** off) |
+| | A made animation that travels across the floor (**In place** off) |
 | | Speaking a brand-new line in the Lip Sync editor: its steps were tested with takes spoken earlier, so no credits were spent |
 | **Planned** | Importing voice lines |
-| | Lip sync: editing a line's curves, another head, and making a line's `.wem` from a take |
-| | Animations: joining clips |
-| | Sectors: finding every copy of a mesh across the city |
+| | Lip sync: another head |
+| | Animations: joining animations |
 | | Editing and debugging a REDnode mod from REDcode |
 | | A preview of the game's interface widgets, and a branded REDcode app. Graph views for quests and scenes are in [EDGEquest](../edgequest/) instead |
 
@@ -180,8 +186,8 @@ New in 0.10.17: the [Lip Sync editor](lipsync.html), [editing made animations](.
 | [Finding what you want to change](finding.html) | From an item you know in the game to the files and records behind it |
 | [Editing game files](editing.html) | The CR2W editor, the Properties view, and editing as JSON |
 | [Textures, meshes and sounds](viewers.html) | The texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's sound effects and replacing one, and the game in a tab |
-| [The sector view](sectors.html) | A piece of the world in 3D: moving round, materials, copies and links, selecting many things, search, Overlaps, the Properties tab, sector scripts, and the running game |
-| [Animations, in EDGEanim's section](../edgeanim/) | REDcode's animation view and the rest of EDGEanim have a section of their own: play a clip on a body, make and edit clips on the Animation Timeline, V's camera, two people in one animation, EDGEanim in VS Code and EDGEanim in the game |
+| [The sector view](sectors.html) | A piece of the world in 3D: moving round, materials, copies and links, Find Every Copy, selecting many things, search, Overlaps, the Properties and Tools tabs, sector scripts, and the running game |
+| [Animations, in EDGEanim's section](../edgeanim/) | REDcode's animation view and the rest of EDGEanim have a section of their own: play an animation on a body, make and edit one on the Animation Timeline, V's camera, two people in one animation, EDGEanim in VS Code and EDGEanim in the game |
 | [The Lip Sync editor](lipsync.html) | A character's lip synced lines on their head, and new lines through EDGEwave, into your mod and into the game |
 | [TweakDB and tweaks](tweakdb.html) | Looking up records, starting a tweak from one, and `.tweak` files |
 | [Export and import](export-import.html) | Out to PNG, glTF and Ogg, and back into the game's formats; Blender |

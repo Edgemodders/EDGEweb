@@ -3,7 +3,7 @@ title: Game Assets
 section: REDcode
 order: 4
 description: "Browse the game's archives in REDcode's Game Assets view, filter and search them, open any file read-only, add files to your project, and find the game's texts in the LocKeys view."
-reviewed: 2026-12-20
+reviewed: 2027-01-02
 ---
 
 # Game <span class="y">Assets</span>
@@ -15,7 +15,7 @@ The game keeps its files in **archives**: `.archive` files, each a package of th
 | [Browsing](#browsing) | Open any game file, read-only |
 | [Add to Project](#add-to-project) | Take a file into your mod |
 | [Right-click menu](#right-click-menu) | Everything a row can do |
-| [Filter](#filter) and [Search](#search) | Find a file by its path, or clothing by its name in the game |
+| [Search](#search) and [Filter](#filter) | Find a file by its path, or clothing by its name in the game, and narrow what a view shows |
 | [Sounds, TweakDB and texts](#sounds-tweakdb-and-texts) | The other ways into the game's data |
 | [The LocKeys view](#the-lockeys-view) | The game's on-screen texts, with a [Try it](#try-it-find-a-text) |
 
@@ -58,7 +58,7 @@ A file that takes a moment to open says what it is waiting on, with a spinner.
 | **Add the Others** | For a folder: adds only the files not in the project yet, and leaves yours as they are |
 | **Replace All** | For a folder: replaces every file, yours included |
 
-Closing the question changes nothing. The same question comes from Search game files, the editor's header and the sector view. Before REDcode 0.10.16, Add to Project replaced your copy without asking.
+Closing the question changes nothing. The same question comes from the editor's header and the sector view. Before REDcode 0.10.16, Add to Project replaced your copy without asking.
 
 Only add the files you mean to change. Every file in `source/archive` goes into your mod and replaces the game's copy.
 
@@ -71,40 +71,52 @@ Only add the files you mean to change. Every file in `source/archive` goes into 
 | Add to Library... | Saves the file, with the files it needs, as one item in the [EDGE Library](../library.html), the store the EDGE tools share. See [The EDGE Library](other-tools.html#the-edge-library) |
 | Open Texture | On a texture: opens it in the texture viewer, as a click does |
 | Open in Editor | Opens the file read-only in its editor or viewer, as a click does |
+| Open In... | Only on a file type that an EDGE tool you have says it opens: picks between those tools and REDcode. A click on the file still opens REDcode's own view |
+| Find Every Copy | On a mesh: lists every sector of the city that places it. See [Find Every Copy](sectors.html#find-every-copy) |
 | Open as JSON | Opens a copy of the file as WolvenKit JSON text, for reading. Changes to that copy go nowhere: to change the file, add it to your project. See [Editing as JSON](editing.html#editing-as-json) |
 | Copy Game Path | Copies the path inside the game, such as `base\gameplay\...`. Also a hover button. The status bar shows what was copied |
 
 ## Filter
 
-The **Filter Game Assets** button (the funnel) in the view's title bar narrows the tree to matching files while you type.
+**Filter...** (the funnel) in the view's title bar narrows what the view shows while you type: the whole tree, or a search's hits.
 
-- A pattern is **words separated by spaces**, and a file must match all of them. A plain word matches anywhere in the path, so `osprey mesh` finds the Nokota Osprey's meshes.
+- A filter is **words separated by spaces**, in any order, and a file must match all of them. A plain word matches anywhere in the path, so `osprey mesh` finds the Nokota Osprey's meshes.
 - `*` and `?` are wildcards: `ep1\weapons\*.xbm` or `*.inkatlas`. `/` works as well as `\`, and case doesn't matter.
-- The folders on the way to the matches open by themselves, and a chain of single folders shows as one row.
-- **Enter** keeps the filter. The message above the tree shows the pattern and how many files match. **Clear the Game Assets Filter**, the button next to it, brings the full tree back.
+- The folders on the way to the matches open by themselves, and a chain of single folders shows as one row. A folder you fold stays folded as you type on.
+- **Enter**, or a click away, keeps the filter. The funnel is filled in while it is on, and the line above the tree shows it with how many files match. **Clear the Filter**, the button next to it, takes it off.
 - Game Assets shows at most 5,000 matches, and says so when there are more. Add words to narrow it down.
 - **Add to Project** on a folder in a filtered tree takes only the matching files under it.
 
-The filter matches **file paths**, not the names you see in the game. The Osprey works because its files happen to carry its name; many don't. See [Finding what you want to change](finding.html).
+Every view in REDcode's sidebar that lists things has the same **Filter...**: Project, Library, Game Assets, TweakDB and LocKeys. The box opens on the words you typed last, and an empty box clears the filter.
+
+On file rows the filter matches **file paths**, not the names you see in the game. The Osprey works because its files happen to carry its name; many don't. See [Finding what you want to change](finding.html).
 
 {% include shot.html caption="A filtered tree" src="/assets/shots/redcode/game-assets-filtered.png" alt="Game Assets with the line Filter osprey mesh: 38 files above the tree, and the Osprey rifle folder opened to its textures and mesh files." shows="Game Assets filtered with a pattern such as osprey mesh, the message above the tree showing the pattern and match count, and the matching mesh files with their folders opened." %}
 
 ## Search
 
-The **Search game files** button (the magnifier) opens a search box that finds, as you type:
+**Search...** (the magnifier) in the view's title bar opens a box at the top of the window. As you type, the view itself shows what it finds:
 
-- **files** across all archives, by file name or path;
-- **clothing**, by its name in the game or its TweakDB id: `comfy rocker` lists the Comfy rocker aramid-weave slim-fits. Picking an item lists the meshes it wears, for each body.
+- **files** across all archives, with every word somewhere in their path, in their folders;
+- **clothing**, by its name in the game or its TweakDB id: `comfy rocker` lists the Comfy rocker aramid-weave slim-fits. Open an item to see the meshes it wears, for each body.
 
-Pick a file to open it, as a click in Game Assets does: a mesh on its 3D view, a sector in 3D. The buttons on each row do the rest: **Add to project** (the **+**), **Copy path** and **Open as JSON**.
+The hits are rows like any other in Game Assets, so everything works on them: a click opens a file, and **Add to Project** and the right-click menu are there. They stay in the view while you work, until **Clear the Search**, the button that appears in the title bar. The magnifier is filled in while a search is on.
 
 The first search for clothing after a game update loads the item names in the background, which takes about 15 seconds; file results wait for it that once. [EDGEmat](../edgemat/) shares that list, so whichever tool runs first spares the other the wait.
 
-**REDcode: Open game file as JSON**, from the command palette, is the same search, and opens the file you pick as JSON straight away.
+**REDcode: Open game file as JSON**, from the command palette, finds a file in the same way in a box of its own, and opens the one you pick as JSON straight away.
 
-Filter or search? The filter keeps you in the tree, so you can see where files sit and add whole folders. Search is quicker when you know part of a file's name, or the item's name in the game.
+### Both at once
 
-{% include shot.html caption="Search game files" src="/assets/shots/redcode/game-assets-search.png" alt="The Search game files box with badge typed in, reading 4 items, 86 files: four clothing items by their in-game names, then file results with their archive and size, one row showing its Add to project, Copy path and Open as JSON buttons." shows="The Search game files box with comfy rocker typed in: clothing items by their in-game names, and under them file results, each row with its Add to project, Copy path and Open as JSON buttons." %}
+**Search decides what is in the view. Filter narrows whatever it shows.** So you can search for `jacket`, then filter the hits by `leather`. The line above the rows always tells you where you are:
+
+```text
+Search: "jacket" (42 found) · Filter: "leather"
+```
+
+When the list is empty, it says which of the two emptied it. One Clear button shows at a time: **Clear the Filter** first, then **Clear the Search**. To drop the search and keep the filter, use **REDcode: Clear the Game Assets Search** in the command palette. Folders you opened by hand are open again afterwards.
+
+{% include shot.html caption="A search in REDcode 0.10.20, where the hits were in the box. Since 0.10.21 they are in the view" src="/assets/shots/redcode/game-assets-search.png" alt="The Search game files box with badge typed in, reading 4 items, 86 files: four clothing items by their in-game names, then file results with their archive and size, one row showing its Add to project, Copy path and Open as JSON buttons." shows="The Game Assets view after Search... with jacket and Filter... with leather: both the magnifier and the funnel filled in, the line above the rows reading Search: jacket (N found), Filter: leather, one clothing item opened to its meshes, and some file hits in their folders." %}
 
 ## Sounds, TweakDB and texts
 
@@ -120,9 +132,10 @@ The game doesn't store its texts where they're used. An item's name, for example
 
 | Button | Does |
 |---|---|
-| **Search LocKeys...** (the magnifier) | Finds texts. Type words that must all be in the text, or a key such as `LocKey#12345`, or just its number. Some entries also carry a name, called a secondary key, and that works too |
+| **Search...** (the magnifier) | Finds texts. Type words that must all be in the text, or a key such as `LocKey#12345`, or just its number. Some entries also carry a name, called a secondary key, and that works too |
+| **Filter...** (the funnel) | Narrows what the search found, by the LocKey, the secondary key or the text |
 | **LocKey Language...** (the globe) | Picks one of the game's 19 languages. The setting is `redcode.loc.language` (default `en-us`) |
-| **Clear LocKey Search** | Empties the view |
+| **Clear the Filter**, then **Clear the Search** | Take the filter off, then empty the view |
 
 On each entry:
 
@@ -141,7 +154,7 @@ Hover over `LocKey#...` in a tweak, YAML, JSON, Lua or redscript file to see its
 
 ### Try it: find a text
 
-1. In the LocKeys view, press **Search LocKeys...** and type `johnny silverhand`.
+1. In the LocKeys view, press **Search...** and type `johnny silverhand`.
 2. Click one of the entries.
 
 **You should see** the game's own text file open as a table, on that entry's row, read-only. To change a text and see it in the game, follow [Your first mod](first-mod.html): it renames an item this way.

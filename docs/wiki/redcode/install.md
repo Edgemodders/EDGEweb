@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: REDcode
 order: 1
 description: "Install REDcode from the VS Code Marketplace or Open VSX, let it find the game and fetch REDbridge, add the REDnode HUD theme, and keep everything updated."
-reviewed: 2026-12-20
+reviewed: 2027-01-02
 ---
 
 # Install and set up <span class="y">REDcode</span>
@@ -29,7 +29,7 @@ There are two things to do: install the extension, and answer two questions the 
 | Cyberpunk 2077 | Steam, GOG or Epic. REDcode finds all three on its own |
 | [VS Code](https://code.visualstudio.com/) 1.70 or later | REDcode is a VS Code extension. It's also on Open VSX, the store editors such as VSCodium use |
 | The .NET 10 runtime | A free Microsoft component REDbridge runs on. If it's missing, REDcode says so and offers to install it |
-| REDbridge 0.24.0 or later | The helper program that reads the game's files. REDcode downloads the newest for you on first start, and offers the update when it needs a newer one |
+| REDbridge 0.26.0 or later | The helper program that reads the game's files. REDcode downloads the newest for you on first start, and offers the update when it needs a newer one |
 | Optional: [EDGEdeck](../edgedeck/) | So Install puts your mod in the game through EDGEdeck, with its undo. Recommended if you use any other mods |
 | Optional: [Blender](https://www.blender.org/) | Only for **Edit in Blender**. REDcode finds it in Program Files or a Steam library |
 | Optional: Node.js 20 or later | Only for `redcode-mcp` from npm, the server for AI assistants. REDcode's own **Connect an Assistant** needs none. See [Assistants and MCP](assistants.html) |
@@ -115,6 +115,8 @@ A theme can't set fonts. To match the EDGE docs, install [JetBrains Mono](https:
 **REDcode** updates itself from the Marketplace or Open VSX, like any extension. The [changelog](https://github.com/Edgemodders/REDcode/blob/main/extensions/redcode/CHANGELOG.md) says what changed.
 
 **REDbridge** updates separately. Once per session REDcode asks GitHub whether a newer REDbridge exists and offers **Update REDbridge**. You can also run **REDcode: Update REDbridge** yourself. It stops the bridge, downloads the new one, and starts it again. If that version is already installed and in use, by another VS Code window or an assistant, it says to close that first, and the installed REDbridge stays whole; so it does when a download fails. If a REDcode update needs a newer bridge than you have, the status bar says so and offers the update.
+
+REDbridge holds about 1 GB of memory while it runs. It ends by itself after 30 minutes without use and starts again when something needs it, which takes about 7 seconds. See [REDbridge and memory](troubleshooting.html#redbridge-and-memory).
 
 ## Uninstalling
 

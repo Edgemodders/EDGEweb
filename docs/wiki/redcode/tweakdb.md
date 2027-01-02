@@ -3,7 +3,7 @@ title: TweakDB and tweaks
 section: REDcode
 order: 8
 description: "Look up the game's TweakDB records in REDcode, start a TweakXL tweak from any record, see what the tweak file looks like, and write .tweak and YAML tweak files with help from the editor."
-reviewed: 2026-11-29
+reviewed: 2027-01-02
 ---
 
 # TweakDB and <span class="y">tweaks</span>
@@ -25,11 +25,13 @@ REDcode lets you look up any record, follow its links, and start a tweak from it
 The **TweakDB** view in the REDcode sidebar lists the record types, such as `Clothing`, with how many records each has. Open a type to see its records, grouped by the first part of their path when there are many.
 
 - The **first use loads TweakDB**, which takes about 12 seconds. The view says so while it loads. After that, lookups are quick.
-- **Filter TweakDB**, the funnel, finds records by words of their path, for example `quadra type66`. **Clear TweakDB Filter** goes back to the types.
-- **Open TweakDB Record...**, the magnifier, searches as you type and opens the record you pick. It's in the command palette too.
+- **Filter...**, the funnel, finds records by words of their path, for example `quadra type66`. The funnel is filled in while it is on. **Clear the Filter** goes back to the types.
+- **Open TweakDB Record...**, the page with an arrow, searches as you type and opens the record you pick. It's in the command palette too.
 - Click a record to open its **record page**. Hover buttons on a record: **Copy Record Path** and **New Tweak from This Record...**.
 
 Records are found by their path, not by the name you see in the game. [Finding what you want to change](finding.html#from-a-name-to-its-record) has tips.
+
+The view's **`...`** menu has **Open Perk Trees**: the game's perk screens, drawn from these records, to read and to change. See [Perk Trees](../perk-trees/).
 
 Another EDGE tool can claim the records it is made for, as [EDGEhack](../edgehack/) does for quickhacks: a click on such a record then opens it in that tool. **Open TweakDB Record...** in the right-click menu still opens REDcode's own page, and **Open In...** lists every tool that can open the record.
 
@@ -98,7 +100,7 @@ To try a cloned item in the game, give it to V by its record path: with REDnode,
 
 This makes every pair of casual shoes three times as expensive. You need a project open, and TweakXL in the game.
 
-1. In the TweakDB view, press **Open TweakDB Record...** (the magnifier), type `price casualshoes` and pick `Price.CasualShoes`.
+1. In the TweakDB view, press **Open TweakDB Record...** (the page with an arrow), type `price casualshoes` and pick `Price.CasualShoes`.
 2. On the record page, press **New Tweak from This Record...** and choose **Change this record**.
 3. In the file that opens, change `  # value: 1` to `  value: 3`, as shown above. Save with `Ctrl+S`.
 4. Close the game if it's running, and press **Pack and Install** (the rocket) in the Project view.

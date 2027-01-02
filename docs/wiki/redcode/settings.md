@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: REDcode
 order: 13
 description: "Every REDcode setting with its default and when to change it, the Keys view for the AI service keys the EDGE tools share, every REDcode command with its icon, the keyboard shortcuts, and the editors it adds to Open With."
-reviewed: 2026-12-22
+reviewed: 2027-01-02
 ---
 
 # Settings and <span class="y">commands</span>
@@ -66,6 +66,7 @@ For [Run Game in Tab](viewers.html#the-game-in-a-tab).
 | `redcode.export.meshLods` | off | Exports every level of detail (LOD) of a mesh, each named `_LOD_1`, `_LOD_2` and so on, not only the most detailed one | You want to edit the simpler copies the game shows at a distance too |
 | `redcode.import.keepSettings` | on | Import keeps the settings of the file it replaces: a texture's format, compression and flags, a mesh's materials | You want WolvenKit's defaults instead |
 | `redcode.blenderPath` | empty | `blender.exe`, or its folder, for Edit in Blender. REDcode fills it in when it finds Blender | REDcode can't find your Blender |
+| `redcode.radVideoToolsPath` | empty | `radvideo64.exe` of the free RAD Video Tools, or its folder. The [Startup Editor](../startup-editor/) and the [Ad Editor](../ad-editor/) make the game's videos from your MP4 files with it. REDcode fills it in when it finds them | You installed RAD Video Tools somewhere else |
 
 ## The Keys view
 
@@ -100,13 +101,17 @@ The keys are the same ones REDnode's [Keys panel](../rednode/settings.html#share
 
 ## Commands
 
-Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most are also buttons or right-click items in the REDcode sidebar, whose views are, from the top: Project, Library, Game Assets, TweakDB, LocKeys, Keys (folded at first) and Properties; the Icon column shows the button's picture where there is one. Commands marked *menu only* act on the row you clicked, so they don't appear in the palette. Some palette commands show only when they can work, for example once a project is open or the game is loaded.
+Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most are also buttons or right-click items in the REDcode sidebar, whose views are, from the top: Project, Library, Game Assets, TweakDB, LocKeys, Keys (folded at first) and Properties; the Icon column shows the button's picture where there is one. Commands marked *menu only* act on the row you clicked, so they don't appear in the palette.
+
+**Search and Filter.** A view's own buttons are called **Search...** (a magnifier) and **Filter...** (a funnel), filled in while they are on, and **Clear the Filter** or **Clear the Search** (crossed-out lines) show beside them. In the palette they have longer names, given below, which work from anywhere. How they work together is under [Both at once](game-assets.html#both-at-once).
+
+Some palette commands show only when they can work, for example once a project is open or the game is loaded.
 
 ### Projects
 
 | Command | Icon | Does |
 |---|---|---|
-| New Project | A folder with a plus | Asks for a name and a folder, creates a WolvenKit project and opens it, after a reminder to trust the folder if VS Code asks |
+| New Project... | A folder with a plus | Asks for a name and a folder, creates a WolvenKit project and opens it, after a reminder to trust the folder if VS Code asks |
 | New File... | A page with a plus | Makes a new game or text file in the project: a texture from an image, an atlas, a material instance and more. Also a hover button on folders, the roots and the project, and in the **`...`** menu |
 | Pack | A package | Builds the project's `packed` folder. Also `Ctrl+Shift+B` |
 | Pack and Install | A rocket | Packs, then installs |
@@ -118,8 +123,7 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 | Close Project | | Closes the project's folder; the Project view goes back to New Project. In the **`...`** menu |
 | Connect an Assistant (MCP)... | A plug | Gives Claude Code or another AI assistant REDcode's tools. In the **`...`** menu, in a group of its own at the end. See [Connect it from REDcode](assistants.html#connect-it-from-redcode) |
 | Refresh Project | A circling arrow | Re-reads the project folder |
-| Filter the Project | A funnel | Narrows the Project view to matching files |
-| Clear the Project Filter | Crossed-out lines | Shows the whole project again |
+| Filter the Project... | A funnel | Narrows the Project view to matching files. An empty box shows the whole project again |
 
 ### Project view items (menu only)
 
@@ -129,7 +133,8 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 | Export to Raw | An arrow out of a box | Converts a game file to PNG, glTF, Ogg and so on under Raw |
 | Import from Raw | An arrow into a screen | Converts it back into the game's format under Archive. Also takes sound effect WAVs named after their hash |
 | Edit in Blender | A pencil | On a `.mesh` under Archive or a `.glb`/`.gltf` under Raw: opens it in Blender and imports each save |
-| Add a Clip from GLB | | On a `.glb` with an animation on the game's rig: makes an animation clip from it on the game's rig, in a set of its own. See [Making a clip](../edgeanim/making.html#making-a-clip) |
+| Add an Animation from GLB | | On a `.glb` with an animation on the game's rig: makes an animation from it for your mod, in a set of its own. See [Making an animation](../edgeanim/making.html#making-a-clip) |
+| Find Every Copy | A list with branches | On a `.mesh` under Archive: lists every sector of the city that places it. See [Find Every Copy](sectors.html#find-every-copy) |
 | Add to Library... | Books | On a file under Archive: saves it with the files it needs as an item in the EDGE Library |
 | Open as JSON | | Opens the game file as WolvenKit JSON |
 | Open in CR2W Editor | | On a texture: opens it in the CR2W editor |
@@ -140,11 +145,12 @@ Open the command palette (`Ctrl+Shift+P`) and type `REDcode` to see them. Most a
 
 ### Library
 
-The **Library** view sits right under Project, above Game Assets, since REDcode 0.10.20. If you moved REDcode's views yourself, your order stays.
+The **Library** view sits right under Project, above Game Assets, since REDcode 0.10.20. If you moved REDcode's views yourself, your order stays. In the palette these are under **REDcode Library**.
 
 | Command | Icon | Does |
 |---|---|---|
 | Refresh | A circling arrow | Reads the Library again |
+| Filter the Library... | A funnel | Narrows the view to items with every word in their name or path |
 | Set Up the Library... | | Makes a Library, or picks one you have. Shown when there is none |
 | Refresh Project from Library | Two circling arrows | Brings in the project's Library items that have a newer version |
 | Add to Project *(menu only)* | A plus | Copies the item, with the files it needs, into the project. Asks before replacing the project's own files |
@@ -156,11 +162,13 @@ The **Library** view sits right under Project, above Game Assets, since REDcode 
 | Command | Icon | Does |
 |---|---|---|
 | Open game file as JSON | | Searches the game as you type and opens the file you pick as JSON |
-| Search game files | A magnifier | Finds files by name or path, and clothing by its name in the game or TweakDB id. A pick opens the file; Add to project, Copy path and Open as JSON are buttons on each row |
+| Search Game Files... | A magnifier | Shows in the view the files with every word in their path, and clothing by its name in the game or TweakDB id |
+| Clear the Game Assets Search | Crossed-out lines | Takes the search off, and leaves a filter on |
 | Browse Game Sounds | A speaker | Opens the game's sound effects as a list to filter and play. In the view's **`...`** menu |
 | Refresh Game Assets | A circling arrow | Re-reads the tree |
-| Filter Game Assets | A funnel | Narrows the tree to matching files |
-| Clear the Game Assets Filter | Crossed-out lines | Shows the whole tree again |
+| Filter Game Assets... | A funnel | Narrows the tree, or what the search found |
+| Open In... *(menu only)* | | On a file type an EDGE tool you have opens: picks that tool or REDcode |
+| Find Every Copy *(menu, and the palette)* | A list with branches | On a mesh: lists every sector of the city that places it. From the palette, for the mesh in the tab you are in, or one you name. See [Find Every Copy](sectors.html#find-every-copy) |
 | Add to Project *(menu only)* | A page with a plus | Copies the file or folder into the project |
 | Extract to... *(menu only)* | | Copies the file or folder to a folder you choose |
 | Add to Library... *(menu only)* | Books | Saves the file with the files it needs as an item in the EDGE Library |
@@ -173,20 +181,20 @@ The **Library** view sits right under Project, above Game Assets, since REDcode 
 
 | Command | Icon | Does |
 |---|---|---|
-| Open TweakDB Record... | A magnifier | Searches records as you type and opens the one you pick |
+| Open TweakDB Record... | A page with an arrow | Searches records as you type and opens the one you pick |
 | Open In... *(menu only)* | | On a record another EDGE tool can open: lists the tools to open it in |
 | New Tweak from This Record... | A page with a plus | Writes a TweakXL YAML file into the project that clones or changes the record. Needs a project |
 | Copy Record Path *(menu only)* | Two pages | Copies the record's path |
-| Filter TweakDB | A funnel | Narrows the TweakDB view to records matching your words |
-| Clear TweakDB Filter | Crossed-out lines | Shows the record types again |
+| Filter TweakDB... | A funnel | Narrows the TweakDB view to records matching your words. An empty box shows the record types again |
 
 ### LocKeys
 
 | Command | Icon | Does |
 |---|---|---|
 | Search LocKeys... | A magnifier | Finds the game's texts by words, by key or by secondary key |
+| Filter LocKeys... | A funnel | Narrows what the search found, by key, secondary key or text |
 | LocKey Language... | A globe | Picks the language of the texts |
-| Clear LocKey Search | Crossed-out lines | Empties the LocKeys view. A button in the view's title bar |
+| Clear the LocKeys Search | Crossed-out lines | Empties the LocKeys view |
 | Add to Project Onscreens *(menu only)* | A page with a plus | Copies the entry into the project's own text file. Needs a project |
 | Copy LocKey *(menu only)* | Two pages | Copies the entry's key |
 | Copy Text *(menu only)* | | Copies the entry's text |
@@ -207,12 +215,12 @@ The **Library** view sits right under Project, above Game Assets, since REDcode 
 
 | Command | Icon | Does |
 |---|---|---|
-| Generate an Animation from Words | A sparkle | Asks the rig, the words and the length, makes the clip with Uthana and opens it. Paid, with your own key. Needs a project. See [Making a clip](../edgeanim/making.html#making-a-clip) |
-| Add a Clip from GLB | | Makes a clip from a `.glb` on the game's rig, in a set of its own. Needs a project. Also on a `.glb` in the Project view |
-| Replace a Game Clip | | Puts a clip from Uthana or a `.glb` in place of one of the game's clips, in a copy of its set. Needs a project |
+| Generate an Animation from Words | A sparkle | Asks the rig, the words and the length, makes the animation with Uthana and opens it. Paid, with your own key. Needs a project. See [Making an animation](../edgeanim/making.html#making-a-clip) |
+| Add an Animation from GLB | | Makes an animation from a `.glb` on the game's rig, in a set of its own. Needs a project. Also on a `.glb` in the Project view. It was called Add a Clip from GLB before 0.10.21 |
+| Replace a Game Animation | | Puts an animation from Uthana or a `.glb` in place of one of the game's, in a copy of its set. Needs a project. It was called Replace a Game Clip before 0.10.21 |
 | Find Workspots... | | Searches the game's workspots by words and opens one on its animations. See [Workspots](../edgeanim/watching.html#workspots) |
 
-The **Make** panel, in the animation view's **Clip** tab, does all three with buttons. Editing a made clip is in its **Edit** tab: see [Editing a made clip](../edgeanim/editing.html#editing-a-made-clip). On one of the game's animations, **Edit a Copy** in the animation view makes a copy of your own to edit: on [EDGEanim](../edgeanim/in-vscode.html)'s Desk when you have it, else in your project. Two people in one animation are in its **Pair** tab: see [Two people: the Pair tab](../edgeanim/pairs.html). EDGEanim's own commands are in [its Settings and commands](../edgeanim/settings.html).
+The animation view's **Make** tab does all three with buttons. Editing an animation you made is in its **Edit** tab: see [Editing a made animation](../edgeanim/editing.html#editing-a-made-clip). On one of the game's animations, **Edit a Copy** in the animation view makes a copy of your own to edit: on [EDGEanim](../edgeanim/in-vscode.html)'s Desk when you have it, else in your project. Two people in one animation are in its **Pair** tab: see [Two people: the Pair tab](../edgeanim/pairs.html). EDGEanim's own commands are in [its Settings and commands](../edgeanim/settings.html).
 
 ### Lip Sync
 
@@ -224,7 +232,7 @@ The **Make** panel, in the animation view's **Clip** tab, does all three with bu
 
 | Command | Does |
 |---|---|
-| Open Perk Trees | The game's perk trees, and perk screens of your own. Also in the TweakDB view's **`...`** menu. See [Perk Trees](../perk-trees/) |
+| Open Perk Trees | The game's perk trees, to look at and to change. Also in the TweakDB view's **`...`** menu. See [Perk Trees](../perk-trees/) |
 | Open Ad Editor | The city's billboard ads, and ads of your own. See [Ad Editor](../ad-editor/) |
 | Open Startup Editor | What plays when the game starts, and the main menu. See [Startup Editor](../startup-editor/) |
 | Open Theme Editor | The colors, fonts and background of the menus and the HUD. See [Theme Editor](../theme-editor/) |
@@ -244,15 +252,16 @@ The **Make** panel, in the animation view's **Clip** tab, does all three with bu
 | Install REDbridge | Downloads the latest REDbridge and points REDcode at it |
 | Update REDbridge | Checks for a newer REDbridge and installs it |
 | Restart REDbridge | Stops and starts REDbridge |
+| Stop REDbridge | Frees the memory of every REDbridge that isn't in use, about 1 GB each, in every window and for your assistants. Each starts again by itself when needed. See [REDbridge and memory](troubleshooting.html#redbridge-and-memory) |
 | Show REDbridge log | Opens REDcode's log. Clicking the status bar item does the same |
-| Open the Wiki | Opens this guide in an editor tab. The **book** button on a view's title bar, or on one of REDcode's editor tabs, opens the page about that view or tab. A view's buttons show when the pointer is over it |
+| Open the Wiki | Opens this guide in the editor's own browser, in a tab. The **book** button on a view's title bar, or on one of REDcode's editor tabs, opens the page about that view or tab. A view's buttons show when the pointer is over it |
 
 ### The world
 
 | Command | Does |
 |---|---|
 | Open Sector Here | Opens the sector V stands in. See [In the game](sectors.html#in-the-game) |
-| Build World Index | Reads every sector of the game once, so overlaps answer in a second or two. See [The world index](sectors.html#the-world-index) |
+| Build World Index | Reads every sector of the game once, so overlaps answer in a second or two and Find Every Copy works. See [The world index](sectors.html#the-world-index) |
 | Rebuild World Index | Starts the index again from nothing |
 | Check Sector Copies | Looks for sectors in your project copied before a game update. See [Old copies after a game update](sectors.html#old-copies-after-a-game-update) |
 
@@ -276,9 +285,13 @@ REDcode adds no global shortcuts of its own. These work in its views:
 | `W`, `A`, `S`, `D`, `Q`, `E` | A sector's 3D view, while the right button is held or after a click on it | Fly the camera; with `Shift`, faster, with `Ctrl`, slower |
 | `F` | A sector's 3D view | Frame the picked thing |
 | `Ctrl+A`, `Esc` | A sector's 3D view, after a click in it | Select everything shown; select nothing, and take away the volume and Isolate |
+| `P` | A mesh's, an animation's or a sector's 3D view | Hide or show the panel beside it |
+| Arrow keys, `Space`, `Esc` | The Submeshes list of a mesh's 3D view | Select the next or previous part; show or hide it; select nothing |
+| `Ctrl+S` | An animation's 3D view | Applies the changes on its timeline and in its Edit tab. More keys are in [EDGEanim's settings and commands](../edgeanim/settings.html#keyboard-shortcuts) |
 | `Space` | The audio player | Play and pause |
 | `Space`, arrow keys, `Home`, `End` | An animation's 3D view, after a click on it | Play or stop; step a frame; jump to the beginning or the end |
-| `Space`, arrow keys, `Home` | The Lip Sync editor | Play or stop; step a frame; back to the start |
+| `Space`, arrow keys, `Home`, `End` | The Lip Sync editor | Play or stop; step a frame; to the start or the end |
+| `Ctrl+Z`, `Ctrl+Y` | The Lip Sync editor, with **Edit** on | Undo and redo a change to the lips |
 | Arrow keys | The game sound list | Step through the sounds, playing each |
 | `Ctrl+Alt+Backspace` | The game in a tab, while you play | Gives the mouse and keyboard back to VS Code. `redcode.gameView.releaseKey` changes it |
 | `Ctrl+/` | A tweak file | Comment a line in or out |

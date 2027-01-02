@@ -4,7 +4,7 @@ nav_title: Projects
 section: REDcode
 order: 3
 description: "Make or open a WolvenKit project in REDcode, find your way around the Project view and its buttons, make new game files with New File, and learn what goes in each folder."
-reviewed: 2026-11-29
+reviewed: 2027-01-02
 ---
 
 # <span class="y">Projects</span>
@@ -97,10 +97,12 @@ The view's title bar holds the buttons you use most. Hover over one to see its n
 | A rocket | **Pack and Install** | Packs, then puts the mod in the game |
 | A flame | **Pack and Play** | Packs, then swaps the mod into the running game through REDnode |
 | A play triangle | **Run Game** | Starts Cyberpunk 2077 |
-| A folder with a plus | **New Project** | Makes a new project |
+| A folder with a plus | **New Project...** | Makes a new project. With a project open, it is in the **`...`** menu |
 | A circling arrow | **Refresh Project** | Reads the project folder again |
-| A funnel | **Filter the Project** | Narrows the tree as you type |
-| **`...`** | The menu | **New File...**, **Install**, **Uninstall** and **Close Project** |
+| A funnel | **Filter...** | Narrows the tree as you type. See [Filter the project](#filter-the-project) |
+| **`...`** | The menu | **New File...**, **New Project...**, **Install**, **Uninstall**, **Close Project** and [**Connect an Assistant (MCP)...**](assistants.html#connect-it-from-redcode) |
+
+**Pack and Install** and **Pack and Play** ask first when an [animation](../edgeanim/) has changes you haven't applied yet, since the game gets it as you last applied it: **Apply First**, or **Pack Without Them**.
 
 What each of the first four does, and when to use which, is on [Pack, install and run](pack-install.html#which-button).
 
@@ -113,7 +115,8 @@ Hover over a file or folder and more buttons appear on the right of its row: **E
 | New File... | On a folder, a root or the project: makes a new file there. See [New File](#new-file) |
 | Export to Raw, Import from Raw | Convert between game formats and editable ones. Shown only on files and folders that can be converted. See [Export and import](export-import.html) |
 | Edit in Blender | On a `.glb`, `.gltf` or `.mesh`: opens the model in Blender, and imports it back each time you save there. See [Edit in Blender](export-import.html#edit-in-blender) |
-| Add a Clip from GLB | On a `.glb` with an animation on the game's rig: makes it a clip in a set of its own. See [Making a clip](../edgeanim/making.html#making-a-clip) |
+| Add an Animation from GLB | On a `.glb` with an animation on the game's rig: makes it an animation for your mod, in a set of its own. See [Making an animation](../edgeanim/making.html#making-a-clip) |
+| Find Every Copy | On a `.mesh` under Archive: lists every sector of the city that places it. Look before you change a mesh the whole city uses. See [Find Every Copy](sectors.html#find-every-copy) |
 | Add to Library... | On a file under Archive: saves it, with the files it needs, as one item in the [EDGE Library](../library.html), the store the EDGE tools share. See [The EDGE Library](other-tools.html#the-edge-library) |
 | Open as JSON | Opens the game file as WolvenKit JSON text. See [Editing as JSON](editing.html#editing-as-json) |
 | Open in CR2W Editor | On a texture: opens it in the CR2W editor, with its image above the property grid |
@@ -124,7 +127,7 @@ Hover over a file or folder and more buttons appear on the right of its row: **E
 
 ## Filter the project
 
-**Filter the Project**, the funnel in the title bar, narrows the tree to matching files as you type. It works the same as the Game Assets filter: see [Filter](game-assets.html#filter). **Clear the Project Filter** brings the whole tree back.
+**Filter...**, the funnel in the title bar, narrows the tree to matching files as you type. It works the same as the Game Assets filter: see [Filter](game-assets.html#filter). The funnel is filled in while it is on, and **Clear the Filter**, beside it, brings the whole tree back.
 
 ## New File
 
@@ -153,8 +156,8 @@ These files were made, opened and packed in REDcode's tests. Whether the game ta
 | From | How |
 |---|---|
 | Nothing | **New File...** on a folder. See [New File](#new-file) |
-| The game | **Add to Project** in [Game Assets](game-assets.html#add-to-project), in Search game files, in the editor's header on a game file you are looking at, or **Add Mesh to Project** in a [sector's 3D view](sectors.html#picking-a-thing-and-its-materials). The file lands under Archive at its game path. If the project has it already, REDcode asks before it replaces it |
-| Words, or a GLB from Blender | A new animation clip, with the **Make** panel in the animation view. See [Making a clip](../edgeanim/making.html#making-a-clip) |
+| The game | **Add to Project** in [Game Assets](game-assets.html#add-to-project), in the editor's header on a game file you are looking at, or **Add Mesh to Project** in a [sector's 3D view](sectors.html#picking-a-thing-and-its-materials). The file lands under Archive at its game path. If the project has it already, REDcode asks before it replaces it |
+| Words, or a GLB from Blender | A new animation, with the **Make** tab in the animation view. See [Making an animation](../edgeanim/making.html#making-a-clip) |
 | The EDGE Library | **Add to Project** in the [Library view](other-tools.html#the-edge-library) |
 | The game's texts | **Add to Project Onscreens** in the [LocKeys view](game-assets.html#the-lockeys-view) |
 | A mod you have installed in EDGEdeck | EDGEdeck's **Add to Project**. See [EDGEdeck and REDcode](../edgedeck/redcode.html) |

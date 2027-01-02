@@ -4,7 +4,7 @@ nav_title: Your first mod
 section: REDcode
 order: 2
 description: "Make a working Cyberpunk 2077 mod in REDcode without writing code: rename an item, from a new project to the name showing in the game, and take it out again."
-reviewed: 2026-12-29
+reviewed: 2027-01-02
 ---
 
 # Your first mod with <span class="y">REDcode</span>
@@ -49,7 +49,7 @@ VS Code opens the new folder. If it asks whether you trust the authors of the fi
 The game doesn't keep an item's name with the item. The name is a numbered text called a **LocKey** (such as `LocKey#4123`), and the item only refers to the number. The **LocKeys** view, lower down in the REDcode sidebar, finds texts by their words.
 
 1. Pick an item V owns and remember its name. This page uses the shoes "Sunny Ammo synthetic high-tops"; yours can be anything.
-2. In the **LocKeys** view's title bar, press **Search LocKeys...** (the magnifier).
+2. In the **LocKeys** view's title bar, press **Search...** (the magnifier).
 3. Type a few words of the name, such as `sunny ammo high-tops`, and press Enter.
 
 **You should see** a short list of entries, each with its text and its LocKey number. The first search takes a second or two.

@@ -3,7 +3,7 @@ title: Pack, install and run
 section: REDcode
 order: 10
 description: "Turn a REDcode project into a mod with Pack, put it in the game through EDGEdeck or directly, swap it into the running game with Pack and Play, take it out again, start the game, and share the mod."
-reviewed: 2026-11-21
+reviewed: 2027-01-02
 ---
 
 # Pack, install and <span class="y">run</span>
@@ -122,15 +122,19 @@ Your project is untouched. Pack and Install puts the mod back.
 
 **Set it up once:**
 
-1. Install [REDnode](../rednode/install.html) 0.41.0 or later in the game.
-2. In the game, press **F10** to show REDnode's launcher, open its **Settings** drawer, and switch on **MCP server**. That switch lets programs outside the game, such as REDcode, send requests to REDnode. It has nothing else to do with AI here.
-3. Install your mod the normal way once, with **Pack and Install**. Then the swap replaces a file your mod manager knows about.
+1. Install [REDnode](../rednode/install.html) 0.101.0 or later in the game.
+2. Install your mod the normal way once, with **Pack and Install**. Then the swap replaces a file your mod manager knows about.
+
+With a REDnode from 0.41.0 to 0.100, one switch more: in the game, press **F10** to show REDnode's launcher, open its **Settings** drawer, and switch on **MCP server**. Newer ones don't need it for this.
 
 **Each time:**
 
 1. Have the game running with a save loaded. Swaps don't work at the main menu.
 2. Change something in your project and press **Pack and Play**.
-3. Look at the change in the game.
+3. The first time in each game session, the game asks. Press **F10** there for the mouse, and **Allow** REDcode. Later swaps go straight in, until you close the game.
+4. Look at the change in the game.
+
+If an [animation](../edgeanim/) in the project has changes you haven't applied yet, REDcode asks first: **Apply First** puts them in, **Pack Without Them** packs it as you last applied it. Pack and Install asks the same.
 
 **You should see** a notification in VS Code: *REDnode swapped my_jacket.archive into the running game*, with the time it took.
 
@@ -151,11 +155,11 @@ You will do this often, so it has its own page: [Live editing](../live-editing.h
 
 | Situation | What happens |
 |---|---|
-| The game is closed, or runs without REDnode, or REDnode's MCP server is off | **Pack and Install**, with a note to restart the game. If the game is still running, EDGEdeck asks you to quit it first |
+| The game is closed, or runs without REDnode, or with a REDnode older than 0.101.0 whose MCP server is off | **Pack and Install**, with a note to restart the game. If the game is still running, EDGEdeck asks you to quit it first |
 | The mod has no archive, only tweaks or scripts | Pack and Install, and a note that there was nothing to swap |
 | REDnode refuses, for example with no save loaded | An error that says why. Nothing is installed |
 
-A swap is not temporary: the archive stays in the game's `archive\pc\mod` folder. That is why step 3 of the setup matters. See [A swap is not temporary](../rednode/redswap.html#a-swap-is-not-temporary).
+A swap is not temporary: the archive stays in the game's `archive\pc\mod` folder. That is why step 2 of the setup matters. See [A swap is not temporary](../rednode/redswap.html#a-swap-is-not-temporary).
 
 ### Sound mods
 

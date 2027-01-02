@@ -3,8 +3,8 @@ title: Troubleshooting REDcode
 nav_title: Troubleshooting
 section: REDcode
 order: 14
-description: "What to do when REDcode can't find REDbridge or the game, a view is empty, an edit vanishes, a clip won't make or edit, a sector script asks before it runs, lip sync shows no head, a tool gets no key, an import isn't offered, a mod doesn't show in the game, Pack and Play installs instead of swapping, or the game in a tab misbehaves."
-reviewed: 2026-12-22
+description: "What to do when REDcode can't find REDbridge or the game, a view is empty, REDbridge takes much memory, an edit vanishes, a sector script asks before it runs, lip sync shows no head, lips from the voice won't start, a tool gets no key, an import isn't offered, a mod doesn't show in the game, Pack and Play installs instead of swapping, or the game in a tab misbehaves."
+reviewed: 2027-01-02
 ---
 
 # Troubleshooting <span class="y">REDcode</span>
@@ -14,7 +14,8 @@ Find what you see in the left column of the group where you're stuck. If it isn'
 | Where you're stuck | |
 |---|---|
 | [Setting up](#setting-up) | Installing, REDbridge, .NET, an empty Game Assets view |
-| [Browsing and viewing](#browsing-and-viewing) | TweakDB, the 3D views, Find Items, animations, sectors, sector scripts, sounds, lip sync |
+| [REDbridge and memory](#redbridge-and-memory) | What holds about 1 GB, and **Stop REDbridge** |
+| [Browsing and viewing](#browsing-and-viewing) | Search and Filter, TweakDB, the 3D views, Find Items, animations, sectors, sector scripts, sounds, lip sync |
 | [Making animations](#making-animations) | In [EDGEanim's troubleshooting](../edgeanim/troubleshooting.html) now |
 | [Keys](#keys) | The Keys view, a tool that gets no key |
 | [Editing, export and import](#editing-export-and-import) | Edits that vanish, a question before Add to Project, imports that aren't offered, Blender |
@@ -40,10 +41,30 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | Install REDbridge says that version "is installed already and in use" | Another VS Code window or an assistant is using it. Close that and try again. The installed REDbridge stays whole: since REDcode 0.10.20 a failed install or download no longer damages it |
 | The REDcode sidebar is empty or REDcode's tools can't see the project, and VS Code says **Restricted Mode** | VS Code doesn't trust the folder yet, and REDcode stays off until it does. Click **Restricted Mode** in the status bar and choose to trust the folder. New Project reminds you of this before it opens a new one |
 
+### REDbridge and memory
+
+REDbridge keeps the list of the game's files in memory, which takes about 1 GB. Each VS Code window has its own, and so has each assistant. Since REDcode 0.10.21 it frees that memory when nobody uses it:
+
+- In a window, it ends after **30 minutes** without use. An assistant's ends after **15 minutes**.
+- It starts again by itself at the next thing that needs it, which then takes about **7 seconds** longer.
+- With several windows open, only the one in front starts its REDbridge.
+- A game or project file open in the CR2W editor keeps it running.
+
+To free the memory at once, such as before you play, run **REDcode: Stop REDbridge** from the command palette. It ends every REDbridge that isn't in use, in all windows and for your assistants, and says how much it freed.
+
+| You see | Do this |
+|---|---|
+| The first click after a break takes some seconds | Normal: REDbridge is starting again |
+| Stop REDbridge names a window or an assistant "In use" | It has game files open, or is in the middle of something. Close those files, or wait, and run it again |
+| Stop REDbridge says some "did not answer" | They belong to another tool, or to an older REDcode or `redcode-mcp`. Close that tool, or update it |
+
 ## Browsing and viewing
 
 | You see | Do this |
 |---|---|
+| A view looks empty, or shows less than it should | A search or a filter is on: read the line above the rows. Press **Clear the Filter**, and then **Clear the Search**, in the view's title bar. See [Both at once](game-assets.html#both-at-once) |
+| **Find Every Copy** says no sector places the mesh | An entity, such as a door or a character, may still draw it. Find the `.ent` that uses the mesh, and look for that in a sector with [Search](sectors.html#search) |
+| **Find Every Copy** asks to build the world index | It needs the index. **Build World Index** takes about half an hour, once. See [The world index](sectors.html#the-world-index) |
 | I can't find the file for an item | Files and records go by internal names. See [Finding what you want to change](finding.html) |
 | TweakDB takes a while the first time | Normal. Loading TweakDB takes about 12 seconds, once per session; the view says so while it loads |
 | TweakDB doesn't load, on a game without Phantom Liberty | TweakDB hasn't been checked without Phantom Liberty. Please [tell us](https://github.com/Edgemodders/REDcode/issues) what the log says |
@@ -59,14 +80,15 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | Shift+drag in a sector no longer pans | Shift+drag now selects in a box. Pan with the middle button, or with the left and Ctrl held |
 | **Overlaps** takes about a minute | Normal the first time at a place, without the [world index](sectors.html#the-world-index): REDcode reads every sector that might reach in. Build the index once, and every place answers in a second or two |
 | REDcode says a sector in my project was copied from another version of the game | The game's update changed that sector. Press **Review and Update...**: it keeps your old copy as a backup. See [Old copies after a game update](sectors.html#old-copies-after-a-game-update) |
-| **Show in Game** says to open EDGEbuilder | EDGEbuilder is in the game but closed. Press **Open EDGEbuilder**, and it opens and flies to the thing |
+| **Show in Game** says to open EDGEbuilder | EDGEbuilder is in the game but closed. Press **Open EDGEbuilder** if the message has it. If not, press **F10** in the game, click its icon in the launcher, and press **Show in Game** again |
+| **Show in Game** waits for the game | The game asks you once in each session. Press **F10** there and **Allow** REDcode |
 | Car paint looks like a mirror, or too plain | It reflects what's round it. Pick **Outdoors** or **Room** beside the light. See [The light](viewers.html#the-light) |
 | The **Game Assets** filter says the search stopped | Too many files match. Type more letters in a row |
 | REDcode says REDbridge stopped, and starts it again | REDbridge crashed. REDcode starts it again by itself; do the same thing once more. If it keeps happening, press **Show REDbridge log** and [tell us](https://github.com/Edgemodders/REDcode/issues) |
-| A change in the **Properties** tab leaves a layer's things alone | Normal for now: the Properties tab and scripts change only the opened sector's own things. Open the layer's sector with the open icon on its row, and change it there |
+| A change in the **Properties** tab leaves a layer's things alone | Normal: the Properties tab changes only the opened sector's own things. Open the layer's sector with the open icon on its row and change it there, or run a [script](sectors.html#sector-scripts) on **This Sector and Its Layers On** |
 | The **Properties** tab shows **mixed** | The selected things have different values there. A value you set goes on all of them |
 | A value I want to change isn't in the **Properties** tab | It shows only when every selected thing has it, as a plain value. Select fewer kinds of thing, or change it in the tree or with a [script](sectors.html#sector-scripts). `nodeIdx` and `instanceIndex` are left out on purpose |
-| A sector script asks "It has not run on this computer before" | Normal for a script REDcode didn't make, such as one you copied or an assistant wrote. Read it in the tab beside, then press **Run**. It asks once per file |
+| A sector script asks "It has not run on this computer before" | Normal for a script REDcode didn't make, such as one you copied or an assistant wrote. Read it in the tab beside, then press **Run**. It asks again only when the script was changed outside REDcode |
 | Sector scripts don't run, and VS Code says **Restricted Mode** | Scripts run only in a trusted folder. Trust the folder (VS Code asks, or use **Manage Workspace Trust**) |
 | A script seems to change nothing | It shows its changes first and makes them only on **Apply**, and only in a project's copy of the sector. Read the line under the view: it says what the script selected and changed |
 | `Ctrl+A` or `F` does nothing in a sector | Click in the view first (the 3D view, the list or the line below it), so the view has the keys |
@@ -75,15 +97,21 @@ Click REDcode's item in the status bar, at the bottom of VS Code, or run **REDco
 | A voice line has no **Lip Sync** button | The game has no lip sync for that line, or the sound is no voice line. The button shows a moment after the sound loads |
 | The Lip Sync tab shows a sketch of a mouth, not a head | The head is still loading. It takes a few seconds |
 | A line I opened from elsewhere isn't in the Lip Sync tab's list | The scene filter holds that line's scene. Clear the box to see every scene |
+| **Voice**, in the Lip Sync tab's **Lips** row, doesn't work | It needs Docker Desktop, installed and started, and an NVIDIA RTX graphics card with about 6 GB of its memory free: close the game or other programs that use the card. **Letters** needs none of it. See [Lips from the voice](lipsync.html#lips-from-the-voice) |
+| The first lips from a voice take a minute | Normal: NVIDIA's program is starting. The next ones take about 6 to 11 seconds, until it has been idle for 5 minutes |
+| A made line has no **Try in Game**, or it is grey | Add the line to your project first. If you changed its lips since, press **Update Line** |
+| **Add to Project** in the Lip Sync tab says what is missing for the voice file | It needs [EDGEwave](../edgewave/) 0.5.0 or later and Wwise 2023.1.14. Install what it names, or press **Pick a .wem** and choose one you have |
 | No sound plays after a game update, or EDGEwave says "could not read sound" | An old REDcode kept sound files from before the update. Update REDcode: it now empties that cache when the game changes |
 
 ## Making animations
 
-Animations have a section of their own in this wiki: see [EDGEanim's troubleshooting](../edgeanim/troubleshooting.html) for the Make panel, Uthana, the Edit tab, the timeline, two people and Blender.
+Animations have a section of their own in this wiki: see [EDGEanim's troubleshooting](../edgeanim/troubleshooting.html) for the Make tab, Uthana, the Edit tab, the timeline, two people and Blender.
 
 | You see | Do this |
 |---|---|
 | **Try in Game** says the speaking slots were installed in this run | Quit and start the game once. It's needed only the first time |
+| **Try in Game** says a file of the speaking slots is missing | The game was installed again or cleaned. Press **Install Slots**, then quit and start the game once |
+| Pack and Play says an animation has changes not applied yet | The game gets it as you last applied it. **Apply First** puts your changes in and then packs. **Pack Without Them** packs it as it was |
 
 ## Keys
 
@@ -124,7 +152,8 @@ Animations have a section of their own in this wiki: see [EDGEanim's troubleshoo
 | EDGEdeck asks about a mod with the same name | EDGEdeck already has a different mod called what your project is called. Cancel: nothing is installed. Then decide in EDGEdeck which mod keeps the name, and remove or rename the other |
 | EDGEdeck asks me to quit the game | The game keeps mod files open, so a mod can't be put in while it runs. Quit the game, then answer. To change a mod while the game runs, use [Pack and Play](pack-install.html#pack-and-play-into-the-running-game) |
 | The game doesn't start, or crashes, after I installed my mod | Take the mod out: **Uninstall** in the Project view's **`...`** menu, then start the game again. If that fixes it, the last file you changed is the likely cause: undo that change, or delete the file from your project and add it again from Game Assets. A missing framework can also do this: see step 3 of the checklist |
-| Pack and Play installs instead of swapping | It swaps only into a running game, through REDnode. In the game, press **F10**, open the launcher's **Settings** drawer and switch on **MCP server**: that is what lets REDcode reach REDnode. Then press Pack and Play again. REDnode's answer is in REDcode's log |
+| Pack and Play installs instead of swapping | It swaps only into a running game, through REDnode. With REDnode 0.101.0 or later nothing has to be switched on. With an older one, update REDnode; or press **F10** in the game, open the launcher's **Settings** drawer and switch on **MCP server**. Then press Pack and Play again. REDnode's answer is in REDcode's log |
+| Pack and Play waits, and says the game may ask | Press **F10** in the game and **Allow** REDcode. It asks once in each game session |
 | "REDnode did not swap the archive: ..." | REDnode refused, and the message says why. The usual reason is that no save is loaded: swaps don't work at the main menu. See [When a swap does not show](../rednode/redswap.html#when-a-swap-does-not-show) |
 | Pack and Play swapped, but says part of the mod is "not in the game yet" | A swap carries the archive only. Tweaks, scripts and `.xl` files are read when the game starts. Press **Install for Next Start** and restart the game |
 | Pack and Play swapped, but nothing changed | The game still shows the copy it loaded before. Unequip and equip the item, or walk away and come back. See [Pack and Play](pack-install.html#pack-and-play-into-the-running-game) |
@@ -172,6 +201,8 @@ For [Run Game in Tab](viewers.html#the-game-in-a-tab).
 | A package called REDcode is in REDnode's Mod Manager | REDcode put it there. It tells REDnode mods which project is open. See [REDnode](other-tools.html#rednode) |
 | An assistant's `redcode__projects` lists only one window, or the REDcode package in the game goes back to an older version | A window runs a REDcode older than 0.10.15, which puts its own older package back. Update REDcode in every window |
 | An assistant has REDcode's tools twice | `redcode-mcp` is connected both by hand, or from REDcode's **Connect an Assistant**, and through EDGEchat. Run `/edge:setup` in Claude Code. See [Assistants and MCP](assistants.html#connect-it-the-easy-way) |
+| **Connect an Assistant** says an assistant is "connected twice" | The EDGE plugin and REDcode's own entry are both there, so every tool runs twice. Press **Copy the Remove Command** and run that line in a terminal |
+| **Connect an Assistant** leaves an assistant's settings file as it is | The file has comments, or isn't plain JSON. Pick that assistant's **Copy** row and add the entry yourself |
 | **Connect an Assistant** says Claude Code's `claude` command was not found | Press **Copy the Command** and run it in a terminal where Claude Code works, then start a new Claude Code session. See [Connect it from REDcode](assistants.html#connect-it-from-redcode) |
 | After **Connect Claude Code**, REDcode says it doesn't know your game folder | Run **REDcode: Set Game Folder**, then start a new Claude Code session |
 

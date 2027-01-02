@@ -3,7 +3,7 @@ title: Export and import
 section: REDcode
 order: 9
 description: "Export game files from a REDcode project to PNG, glTF and Ogg, edit them in other tools, and import them back with their settings kept. With Edit in Blender and a texture to try."
-reviewed: 2026-11-22
+reviewed: 2027-01-02
 ---
 
 # Export and <span class="y">import</span>
@@ -35,7 +35,7 @@ Export and Import only show on files that can be converted. Both work on a folde
 
 You need a project open and any image editor that saves PNG files.
 
-1. In **Game Assets**, press **Filter Game Assets** and type `xbm` and a word for something you know, such as a brand or a weapon. Click a few textures until you find one you'd recognise in the game.
+1. In **Game Assets**, press **Filter...** (the funnel) and type `xbm` and a word for something you know, such as a brand or a weapon. Click a few textures until you find one you'd recognise in the game.
 2. Press **Add to Project** on it.
 3. In the Project view, hover over the texture under **Archive** and press **Export to Raw**.
 4. Right-click the PNG under **Raw**, choose **Reveal in File Explorer**, and open the PNG in your image editor. Paint something obvious on it, and save it under the same name.

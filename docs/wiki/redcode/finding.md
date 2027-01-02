@@ -4,7 +4,7 @@ nav_title: Finding things
 section: REDcode
 order: 5
 description: "How to get from something you know in Cyberpunk 2077, such as an item's name, to the text, the TweakDB record and the game files behind it, with REDcode's LocKeys view, TweakDB view, Game Assets filter and Find Items."
-reviewed: 2026-11-21
+reviewed: 2027-01-02
 ---
 
 # Finding what you want to <span class="y">change</span>
@@ -17,7 +17,7 @@ You know the thing from the game: a jacket, a gun, a name on a menu. The game's 
 | [The pieces of an item](#the-pieces-of-an-item) | Text, record, files |
 | [From a name to its text](#from-a-name-to-its-text) | The LocKeys view |
 | [From a name to its record](#from-a-name-to-its-record) | The TweakDB view |
-| [From a name to its files: clothing](#from-a-name-to-its-files-clothing) | Search game files, by the name in the game |
+| [From a name to its files: clothing](#from-a-name-to-its-files-clothing) | Search in Game Assets, by the name in the game |
 | [From a guess to its files](#from-a-guess-to-its-files) | The Game Assets filter, and Find Items to check |
 | [From a record to its files](#from-a-record-to-its-files) | The long way, and the assistant's way |
 | [The file types you'll meet](#the-file-types-youll-meet) | One line each |
@@ -28,9 +28,9 @@ You know the thing from the game: a jacket, a gun, a name on a menu. The game's 
 |---|---|---|
 | A name, a description, any text on screen | The game's texts (LocKeys) | [The LocKeys view](#from-a-name-to-its-text) |
 | A price, damage, a stat, what a shop sells | TweakDB, the game's database | [The TweakDB view](#from-a-name-to-its-record) |
-| How a piece of clothing looks | Game files: meshes, materials, textures | [Search game files, by its name](#from-a-name-to-its-files-clothing) |
+| How a piece of clothing looks | Game files: meshes, materials, textures | [Search in Game Assets, by its name](#from-a-name-to-its-files-clothing) |
 | How anything else looks: shape, colour, texture | Game files: meshes, materials, textures | [The Game Assets filter](#from-a-guess-to-its-files), then Find Items |
-| Where things stand in the world | Streaming sectors (`.streamingsector`) | Game Assets, then [the sector's 3D view](sectors.html) |
+| Where things stand in the world | Streaming sectors (`.streamingsector`) | Game Assets, then [the sector's 3D view](sectors.html). For one mesh, [Find Every Copy](sectors.html#find-every-copy) lists every sector it stands in |
 | A sound effect | The game's sound packs | [The game sound list](viewers.html#the-games-sound-effects) |
 | An icon or a piece of the interface | Atlases (`.inkatlas`) and their textures | The Game Assets filter, with `*.inkatlas` |
 
@@ -48,7 +48,7 @@ The record is the middle: it points at the texts (a LocKey) and, through a few s
 
 ## From a name to its text
 
-1. Open the **LocKeys** view and press **Search LocKeys...** (the magnifier).
+1. Open the **LocKeys** view and press **Search...** (the magnifier).
 2. Type words of the name as the game shows it, such as `sunny ammo high-tops`.
 
 **You should see** the matching texts with their LocKey numbers. To change one, press **Add to Project Onscreens** on it. [Your first mod](first-mod.html) does exactly this, start to finish. More on [the LocKeys view](game-assets.html#the-lockeys-view).
@@ -58,7 +58,7 @@ The record is the middle: it points at the texts (a LocKey) and, through a few s
 Records are found by their **path**, the internal name, not by the name on screen. Paths are in English and often close to the real name, so guessing works more often than not.
 
 1. Open the **TweakDB** view. The first time, it loads for about 12 seconds.
-2. Press **Filter TweakDB** (the funnel) and type words you expect in the path: `jacket`, `quadra type66`, `preset yinglong`.
+2. Press **Filter...** (the funnel) and type words you expect in the path: `jacket`, `quadra type66`, `preset yinglong`.
 3. Click a record to open its page. A LocKey on the page, such as the `displayName`, shows its text beside it, so you can check you have the right item.
 
 | If the filter finds | Do this |
@@ -69,15 +69,15 @@ Records are found by their **path**, the internal name, not by the name on scree
 
 If you have the item in the game, [REDnode's Console](../rednode/overlay.html#finding-an-items-id) can tell you its record path directly.
 
-For **clothing**, [Search game files](game-assets.html#search) goes from the on-screen name to the record: type `sunny ammo` and it lists the items by their names in the game, with their TweakDB ids. For anything else, an assistant can do it for you: "find the TweakDB record of the Quadra Type-66" (see [Assistants and MCP](assistants.html)).
+For **clothing**, [Search in Game Assets](game-assets.html#search) goes from the on-screen name to the record: type `sunny ammo` and it lists the items by their names in the game, with their TweakDB ids. For anything else, an assistant can do it for you: "find the TweakDB record of the Quadra Type-66" (see [Assistants and MCP](assistants.html)).
 
 ## From a name to its files: clothing
 
 For clothing, you can skip the guessing.
 
-1. Press **Search game files** (the magnifier, in Game Assets' title bar).
+1. Press **Search...** (the magnifier, in Game Assets' title bar).
 2. Type words of the item's name as the game shows it, such as `comfy rocker`, or its TweakDB id.
-3. Pick the item. **You should see** the meshes it wears, for each body. Pick one to open it in 3D.
+3. Press Enter. **You should see** the items in the view, each with its meshes under it, for each body. Click a mesh to open it in 3D.
 
 The first such search after a game update takes about 15 seconds, while the item names load. It covers clothing only; for weapons, vehicles and the rest, guess the path as below.
 
@@ -85,7 +85,7 @@ The first such search after a game update takes about 15 seconds, while the item
 
 Files are found by words of their **path** too.
 
-1. In **Game Assets**, press **Filter Game Assets** (the funnel).
+1. In **Game Assets**, press **Filter...** (the funnel).
 2. Type a word for the thing and the kind of file: `converse mesh` or `osprey mesh`.
 3. Click a `.mesh` to see it in 3D.
 
@@ -100,6 +100,8 @@ Where things usually are:
 | The game's texts | `base\localization\<language>` |
 
 **Check with Find Items.** For clothing, the 3D view can tell you which items a mesh belongs to. Open the mesh, pick a look in the **Appearance** list, and press **Find Items**. It lists the items that show that look, by their name in the game. See [Which items use a mesh](viewers.html#which-items-use-a-mesh). It doesn't cover weapons.
+
+**Where does it stand?** For a thing in the city, such as a bench, right-click its `.mesh` and choose **Find Every Copy**: it lists every sector that places it, the ones with the most copies first. See [Find Every Copy](sectors.html#find-every-copy).
 
 {% include shot.html caption="From a mesh to its items" src="/assets/shots/redcode/viewers-find-items.png" alt="The shoe mesh in the 3D view with the red_yellow_graphic appearance, and the Find Items list over it: three records under Shows red_yellow_graphic, named Sunny Ammo synthetic high-tops, then the other appearances of the mesh." shows="A shoe mesh in the 3D view with the Appearance list open, and Find Items listing the items that show the chosen appearance, with their names in the game." %}
 

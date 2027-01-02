@@ -3,7 +3,7 @@ title: Textures, meshes and sounds
 section: REDcode
 order: 7
 description: "See and hear what a mod is made of in REDcode: the texture viewer, the 3D mesh viewer and Find Items, the audio player, the game's 73,000 sound effects, and replacing one. And the game itself in an editor tab, with Run Game in Tab. Animations and streaming sectors have their own pages."
-reviewed: 2026-12-22
+reviewed: 2027-01-02
 ---
 
 # Textures, meshes and <span class="y">sounds</span>
@@ -13,8 +13,8 @@ REDcode shows game files the way they look and sound, not only as data. Each vie
 | On this page | |
 |---|---|
 | [Textures](#textures) | The texture viewer |
-| [Meshes in 3D](#meshes-in-3d) | The 3D view, [its light](#the-light), and [which items use a mesh](#which-items-use-a-mesh) |
-| [Animations](#animations) | In a section of their own, [EDGEanim](../edgeanim/): play, make and edit clips, with the Animation Timeline |
+| [Meshes in 3D](#meshes-in-3d) | The 3D view, [picking a part](#picking-a-part), [its light](#the-light), [models other tools open](#models-other-tools-open), and [which items use a mesh](#which-items-use-a-mesh) |
+| [Animations](#animations) | In a section of their own, [EDGEanim](../edgeanim/): play, make and edit animations, with the Animation Timeline |
 | [Streaming sectors](#streaming-sectors) | A piece of the game's world in 3D: on its own page, [The sector view](sectors.html) |
 | [Sounds](#sounds) | The audio player, and its link to the [Lip Sync editor](lipsync.html) |
 | [The game's sound effects](#the-games-sound-effects) | Browse and play all 73,000, and [replace one](#replacing-a-sound) |
@@ -50,12 +50,13 @@ A mesh (`.mesh`) is a 3D shape. It opens on a **3D view** inside the CR2W editor
 Two words first. A mesh is made of parts, called **submeshes**, and each part has a material. An **appearance** is one set of materials for those parts: the same jacket shape in black leather, in red, with a logo. One mesh usually has several.
 
 - The **Appearance** list switches between the mesh's appearances. Each submesh then shows the material that appearance gives it.
-- The list on the right turns each **submesh** on and off, with its material name and triangle count.
+- The **Submeshes** list on the right shows every part, with its material name and triangle count. Its checkbox shows or hides the part. When all the names begin the same way, the list leaves that beginning out; hover a row for the whole name.
 - The toolbar picks the **LOD**, the level of detail: the game keeps simpler copies of a shape to draw at a distance. The most detailed comes first.
 - It also turns on and off the **wireframe**, the **bounding box** and the **ground grid**, and shows the triangle count and the size in metres.
 - **Find Items** lists the items in the game that wear this mesh. See [Which items use a mesh](#which-items-use-a-mesh).
 - **Open in EDGEmat** puts the mesh on [EDGEmat](../edgemat/)'s Desk with the appearance shown open, to change its materials.
 - Drag the **splitter** between the 3D view and the list to widen the list for long names. Double-click it for the default width. The width is kept for the window, and the animation view shares it.
+- The panel is a **drawer**: the small arrow on the splitter, **P**, or a drag to the edge hides it, and the model gets its space. A narrow strip with the tab's name stays at the edge. Click the name to open it again.
 - **Tree** and back to **3D** keeps the view as you left it: the camera, and in the other 3D views the animation and the sectors loaded.
 
 {% include shot.html caption="The 3D mesh viewer" src="/assets/shots/redcode/viewers-mesh.png" alt="The Nokota Osprey rifle in the 3D view in flat colours on a ground grid: the LOD and appearance pickers, Wireframe, Bounds, Grid, Frame, Find Items and Open in EDGEmat in the toolbar, the triangle and size line, and the submesh list on the right." shows="A vehicle or weapon mesh from the game in the 3D view: the model coloured by material, the LOD picker and toggles in the toolbar, and the submesh list on the right." %}
@@ -68,7 +69,23 @@ Good to know:
 - The view comes back on the appearance you were looking at after a window reload.
 - Another tool can open the view on a given look, or switch an open tab to it, such as EDGEmat's **View in 3D** on a look's row.
 - The view shows the **saved** file. Save to see your edits.
+- An open mesh follows its file. When another tool changes it, such as EDGEmat adding a look, the tab reads it again by itself, with the camera and the hidden parts where you left them. A mesh with changes you haven't saved is left alone.
+- A file that is open already comes forward where it is, also when another EDGE tool opens it.
 - `.glb` and `.gltf` files, such as a mesh you exported to Raw, open in the same viewer. A model that carries its own materials and textures, such as one from Blender, shows them; **Shading** switches to flat colours.
+
+### Picking a part
+
+Click a part of the model to select it. It is outlined, fainter where other parts stand in front of it, and its row in **Submeshes** is marked. A click on a row does the same.
+
+| To | Do |
+|---|---|
+| Bring the camera to a part | Double-click its row |
+| Go to the next or the one before | The arrow keys, in the list |
+| Show or hide the selected part | `Space`, or its checkbox |
+| Show or hide every part | **Select All** and **De-select All**, the icons above the list |
+| Select nothing | `Esc`, or click beside the model |
+
+A click goes through what you can't see: through the gap in a fence, or an invisible part in front of graffiti, to the part you see behind it.
 
 ### The light
 
@@ -79,8 +96,24 @@ The mesh, animation and sector views light a model more like the game does. Ther
 | **Light** | Sets the brightness, from 0.5× to 2.5×. A dark material is easier to read at 1.5× or more |
 | **Fixed light** | Keeps the light still while you turn the model, to see how shine moves over it |
 | **Room** or **Outdoors** | What shiny things reflect: a soft white room, or a street with sky, towers and ground. Polished car paint only looks polished with something to reflect, so it starts in **Outdoors**. Everything else starts in **Room**, until you pick |
+| **Colour only** | On a mesh or a model: the colours exactly as the textures have them, with no light, shine, shadow or glow. Use it to compare a colour with another picture. The light controls do nothing while it is on |
 
 The light you pick is the one the next 3D view opens with, in the same window.
+
+{% include shot.html caption="Lit, and Colour only" shows="The same mesh in two REDcode 3D views side by side, with EDGEmat's materials: on the left lit as usual, on the right with Colour only on, the light controls faded. A jacket with a coloured print shows the difference well." %}
+
+### Models other tools open
+
+Another EDGE tool can open a model of its own in this view, such as a prop you are making. REDcode 0.10.21 lets such a tool do more here. Each tool adds its side in its own time, and its pages say when it has.
+
+| In the view of a tool that supports it | |
+|---|---|
+| **Right-click a part** | A small menu opens at the cursor: the part's material, then what the tool can do with that part. Dragging with the right button still pans |
+| **A tab beside Submeshes** | The tool shows its work there, a row per part: waiting, working, done. Each part changes on the model as it is done, and the one being worked on has a pulsing outline. **Before** and **After** switch between the model's own materials and the new ones |
+| **Motion** | A part that will spin, swing, bob or slide in the game does so here. **Pause** stops it, such as to click a part, and **Play** goes on |
+| **After a window reload** | The model keeps its tab, its camera and its hidden parts |
+
+A model you open yourself, from the Explorer or a project, has no such menu.
 
 ### Which items use a mesh
 
@@ -106,11 +139,11 @@ It works for clothing and similar items: shoes, jackets, outfit sets, glasses, h
 
 ## Animations
 
-An animation file (`.anims`) opens on a 3D view of a body playing it. Animations have a section of their own in this wiki, [EDGEanim](../edgeanim/), starting with [the animation view](../edgeanim/watching.html): playing a clip on a body with its muscles, synced sets, making clips from words for an average man or woman, a big man or V, two people in one animation, editing them in steps or on the Animation Timeline, Edit in Blender, and keeping them in the EDGE Library.
+An animation file (`.anims`) opens on a 3D view of a body playing it. Animations have a section of their own in this wiki, [EDGEanim](../edgeanim/), starting with [the animation view](../edgeanim/watching.html): playing an animation on a body with its muscles, two or four views at once, synced sets, making animations from words for an average man or woman, a big man or V, two people in one animation, editing them in steps or on the Animation Timeline, Edit in Blender, and keeping them in the EDGE Library.
 
 ## Streaming sectors
 
-A streaming sector (`.streamingsector`), a piece of the game's world, opens on a 3D view with every mesh drawn where the game puts it. It has its own page: [The sector view](sectors.html), with moving round, picking a thing and its materials, selecting many things, the sectors that reach in as layers, changing many things at once, and sector scripts.
+A streaming sector (`.streamingsector`), a piece of the game's world, opens on a 3D view with every mesh drawn where the game puts it. It has its own page: [The sector view](sectors.html), with moving round, picking a thing and its materials, finding every copy of a mesh in the city, selecting many things, the sectors that reach in as layers, changing many things at once, and sector scripts.
 
 ## Sounds
 
@@ -167,13 +200,13 @@ Good to know:
 - Every mod that replaces sounds carries its own copy of the game's one sound index. Two such mods can't both win: the game uses one index.
 - With REDnode in the game, **Pack and Play** can swap a sound mod into the running game. See [Sound mods](pack-install.html#sound-mods).
 
-**Voice lines** (`.wem`) can be exported to Ogg to listen to or edit elsewhere, but not imported back yet. See [Export and import](export-import.html#what-converts).
+**Voice lines** (`.wem`) can be exported to Ogg to listen to or edit elsewhere, but not imported back yet. See [Export and import](export-import.html#what-converts). A **new** line, with a voice and moving lips, is made in the [Lip Sync editor](lipsync.html#adding-a-line).
 
 [EDGEwave](../edgewave/), the EDGE sound studio, builds on this to edit and mix sounds.
 
 ## The game in a tab
 
-**Run Game in Tab** puts Cyberpunk 2077 itself in an editor tab, beside your files: change something, swap it in with [Pack and Play](pack-install.html#pack-and-play-into-the-running-game), and look, without leaving VS Code. It is new in REDcode 0.10.20 and works on Windows only. It needs REDbridge running, as everything in REDcode does.
+**Run Game in Tab** puts Cyberpunk 2077 itself in an editor tab, beside your files: change something, swap it in with [Pack and Play](pack-install.html#pack-and-play-into-the-running-game), and look, without leaving VS Code. It works on Windows only. It needs REDbridge running, as everything in REDcode does.
 
 1. Open the command palette (`Ctrl+Shift+P`) and run **REDcode: Run Game in Tab**.
 2. A tab named **Cyberpunk 2077** opens, black at first. If the game isn't running, REDcode starts it in Windowed mode at a size that fits the tab. If it is running, REDcode takes its window; with REDnode it first sets the game to a size that fits the tab.
@@ -186,9 +219,9 @@ The line at the bottom of the tab:
 
 | Part | Does |
 |---|---|
-| The status | Says what is happening: starting the game, waiting for its window, **Playing.** while the game has the mouse, **Click the game to play.** when VS Code has it |
-| **Size** | Changes the game's size while it runs. It needs [REDnode](../rednode/) in the game, and fills a little after the main menu shows. Without REDnode it stays greyed out |
-| **Undock** | Lets the game go: the tab closes and the game runs on as an ordinary window. With REDnode it is back at your own window mode and size within a few seconds; without it, those come back after the game ends. Closing the tab does the same |
+| The status | Says what is happening: starting the game, waiting for its window, **Playing.** while the game has the mouse, **Click the game to play.** when VS Code has it. It also says so when the tab is smaller than the game |
+| **Size** | Changes the game's size while it runs. The game leaves the tab for about two seconds and comes back at the new size. It needs [REDnode](../rednode/) in the game, and fills a little after the main menu shows. Without REDnode it stays greyed out |
+| **Undock** | Lets the game go: the tab closes and the game runs on as an ordinary window. With REDnode it is back at your own window mode, size and place within a few seconds; without it, those come back after the game ends. Closing the tab does the same |
 | The key | Reminds you which key gives VS Code the mouse back: `Ctrl+Alt+Backspace`, or the one you set |
 
 The tab behaves like any other:
