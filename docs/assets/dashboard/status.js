@@ -6196,7 +6196,7 @@ window.EDGE_STATUS = {
      "steps": 3,
      "status": "not run",
      "waits": "other",
-     "note": "Built 2027-01-02 (42b8933) from EDGEweb's find of 2026-12-31: the new path's instruction stayed through two points, Edit off and other picks. Build 0.14.4 test 57 at E:\\Modding\\Cyberpunk 2077\\EDGEbuilder\\dist\\EDGEbuilder-0.14.4-test-57.zip, not in EDGEdeck's library, not deployed; a script can run it. docs/testing.md, \"A new path's message\""
+     "note": "Built 2027-01-02 (42b8933) from EDGEweb's find of 2026-12-31: the new path's instruction stayed through two points, Edit off and other picks. Build 0.14.4 test 57 at E:\\Modding\\Cyberpunk 2077\\EDGEbuilder\\dist\\EDGEbuilder-0.14.4-test-57.zip, in the game since EDGEweb's deploy of 2027-01-02 06:06 (library id edgebuilder-0-14-4); a script can run it in EDGEweb's next test session. docs/testing.md, \"A new path's message\""
     },
     {
      "name": "B4-4 Level-of-detail probe, round 3: the cost (in game)",
