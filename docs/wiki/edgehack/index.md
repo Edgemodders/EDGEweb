@@ -4,7 +4,7 @@ nav_title: Overview
 section: EDGEhack
 order: 0
 description: "EDGEhack, a quickhack editor for Cyberpunk 2077 in VS Code: what it is, what it can do, the words you'll meet, what it needs from the other EDGE tools, and where it stands."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # EDGE<span class="y">hack</span>
@@ -107,7 +107,7 @@ EDGEhack ships no game data. It reads the quickhacks from your own game each tim
 
 ## Status
 
-**A preview, released.** The latest is EDGEhack 0.1.7 (2026-12-31), for game 2.5 and 2.51, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgehack), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/37293) and [GitHub](https://github.com/Edgemodders/EDGEhack/releases); [Open VSX](https://open-vsx.org/extension/edgemodders/edgehack) still has 0.1.5 for now. Windows only. New in 0.1.7: [Visuals](editor.html#visuals), an effect made in EDGEfx played on the enemy when your quickhack lands; [Search and Filter](desk-library.html#search-and-filter) in every view; and [Connect an Assistant](assistants.html#connect-claude-code) for Claude Code, Claude Desktop and other assistants. It needs REDcode 0.10.16 or later. A mod with a visual needs REDnode 0.105.1 or later in the player's game.
+**A preview, released.** The latest is EDGEhack 0.1.8 (2027-01-01), for game 2.5 and 2.51, on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=edgemodders.edgehack), [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/37293) and [GitHub](https://github.com/Edgemodders/EDGEhack/releases); [Open VSX](https://open-vsx.org/extension/edgemodders/edgehack) still has 0.1.5 for now. Windows only. New in 0.1.8: the [assistant server](assistants.html#what-the-server-needs) frees its REDbridge when idle, and REDcode's TweakDB view opens a quickhack's records in EDGEhack with a click. New in 0.1.7: [Visuals](editor.html#visuals), an effect made in EDGEfx played on the enemy when your quickhack lands; [Search and Filter](desk-library.html#search-and-filter) in every view; and [Connect an Assistant](assistants.html#connect-claude-code) for Claude Code, Claude Desktop and other assistants. It needs REDcode 0.10.16 or later. A mod with a visual needs REDnode 0.105.1 or later in the player's game.
 
 | | |
 |---|---|

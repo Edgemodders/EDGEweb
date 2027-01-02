@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEhack
 order: 8
 description: "Ask Claude Code or another assistant to find, make and change quickhacks with EDGEhack: what an assistant can do, which assistants work today, how to connect one, and what it asks before changing anything."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # EDGEhack with <span class="y">assistants</span>
@@ -108,6 +108,8 @@ Then start a new Claude Code session in your project's folder. Quickhacks made t
 | [REDbridge](../redbridge/) and .NET 10 | They read the game's files. REDcode fetches both, and so does REDnode's Mod Manager. The server finds the newest copy |
 | A project | For mod files. Without one, new quickhacks go on the Desk |
 | [REDnode](../rednode/install.html) in the game | Only for `hack_try`, and for scripts to run |
+
+Run outside VS Code, the server starts a REDbridge of its own, which holds about 1 GB. From EDGEhack 0.1.8 it ends it after 15 minutes without a call, and when REDcode's **Stop REDbridge** asks, and starts it again at the next call (which then takes a few seconds longer). Inside VS Code, EDGEhack uses REDcode's REDbridge.
 
 ## REDagent in the game
 
