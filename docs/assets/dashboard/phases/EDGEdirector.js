@@ -1369,7 +1369,7 @@ window.EDGE_PHASES["EDGEdirector"] = {
    "summary": "V can be one of a scene's actors in the game: your own V plays clips made for V's skeleton, in time with the others. V is free until V's first clip, held from there to the end of V's last (no walking, no weapon; looking round works), and given back after, at Stop, and when anything fails.",
    "built": "The plan was agreed by the owner on 2027-01-01 and parts VA1 to VA4 were built that day as EDGEdirector 0.0.100 with the game app 0.15.0 (which asks for REDnode 0.81.0). V's track takes animations on V's own skeleton and marks an NPC's animation as not fitting; the cue sheet carries V; the game app checks V's body, takes V at V's first clip, jumps V from clip to clip and gives V back. The round by script in the editor passed that day, 16 of 16. In the game, EDGEweb's script ran Test O the same day: 12 of 13 as expected, V never stayed held. The one fault, V given back about 2.5 seconds after Stop, was mended that day in REDnode 0.107.5 (#84) and the game app 0.15.2, and the second run passed: V walks 0.7 to 0.9 seconds after Stop, with no jump of the view. Test O has passed in full.",
    "left": [
-    "V's clip starts about 0.8 to 1 second after its time, and in a gap between two of V's clips V plays the first one again",
+    "V's clip started about 0.8 to 1 second after its time: the game app 0.15.4 takes V that much early (the owner's yes of 2027-01-01; step O16, not run in the game). In a gap between two of V's clips V plays the first one again",
     "V speaking a line, V walking to a mark, V seen with a head from a shot"
    ],
    "waitsOn": [],
