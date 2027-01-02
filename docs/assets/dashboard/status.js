@@ -11120,7 +11120,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "VA",
-      "title": "V as an actor: V's track plays on the real V, with animations on V's own skeleton (the game's and REDcode's clips for V), held at scene tier 3 from V's first clip to V's last, in first person until the camera track. The plan was written on 2026-12-09 (docs/v-as-an-actor.md, parts VA1 to VA5, questions V1 to V7); agreed by the owner on 2027-01-01, and VA1 to VA4 built the same day as 0.0.100 with the game app 0.15.0: passed by EDGEweb's script in the editor (16 of 16) and in the game (Test O's O1 to O15) that day; the early take of V (0.15.4 and 0.15.5) has one step each still to run, O17 in the game and step 17 in the editor",
+      "title": "V as an actor: V's track plays on the real V, with animations on V's own skeleton (the game's and REDcode's clips for V), held at scene tier 3 from V's first clip to V's last, in first person until the camera track. The plan was written on 2026-12-09 (docs/v-as-an-actor.md, parts VA1 to VA5, questions V1 to V7); agreed by the owner on 2027-01-01, and VA1 to VA4 built the same day as 0.0.100 with the game app 0.15.0: passed by EDGEweb's script in the editor (16 of 16) and in the game (Test O's O1 to O15) that day; the early take of V (0.15.4 and 0.15.5) passed its editor step (17) that night and has one step still to run, O17 in the game",
       "status": "built, tests pending"
      },
      {
@@ -11404,10 +11404,10 @@ window.EDGE_STATUS = {
     {
      "name": "V as an actor",
      "steps": 17,
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
-     "note": "Step 17 is new in 0.0.106 and to run (the stand-in at 0.15.5: V taken 0.9 s early, with the no-movement restriction in the call). Steps 1 to 16 passed by EDGEweb's runs: steps 15 and 16 as expected on 0.0.101 the same day. Round 1 by EDGEweb's script on 2027-01-01 (0.0.100, the stand-in at 0.15.0): 13 of 14 as expected, the Look among them (V's body plays a clip made for V's skeleton with no torn limbs); step 10's editor line only counted the one note. 0.0.101 says a single left-out thing itself (step 15) and breaks long words in the inspector's notes (step 16): those two are to run. New in 0.0.100 with the game app 0.15.0 (2027-01-01): V's track takes animations on V's own skeleton, an NPC's animation on it is marked unfit, the cue sheet carries V, and the game app takes the real V at V's first clip and gives V back after V's last. For a script in the editor with the game's files and the stand-in (it prints use-player, jump, free, teleport; --body ma for the other V). Step 5 is a Look: V's body playing a clip made for V's skeleton, which was seen in round 1. docs/testing.md, V as an actor",
-     "waits": "script"
+     "note": "All 17 steps passed by EDGEweb's runs. Step 17 (0.0.106, the stand-in at 0.15.5: V taken about 0.9 s early, with the no-movement restriction in the call) as expected on 2027-01-01, 23:52. Steps 1 to 16 passed by EDGEweb's runs: steps 15 and 16 as expected on 0.0.101 the same day. Round 1 by EDGEweb's script on 2027-01-01 (0.0.100, the stand-in at 0.15.0): 13 of 14 as expected, the Look among them (V's body plays a clip made for V's skeleton with no torn limbs); step 10's editor line only counted the one note. 0.0.101 says a single left-out thing itself (step 15) and breaks long words in the inspector's notes (step 16): those two are to run. New in 0.0.100 with the game app 0.15.0 (2027-01-01): V's track takes animations on V's own skeleton, an NPC's animation on it is marked unfit, the cue sheet carries V, and the game app takes the real V at V's first clip and gives V back after V's last. For a script in the editor with the game's files and the stand-in (it prints use-player, jump, free, teleport; --body ma for the other V). Step 5 is a Look: V's body playing a clip made for V's skeleton, which was seen in round 1. docs/testing.md, V as an actor",
+     "waits": "nothing"
     },
     {
      "name": "Shot from the Clip",
