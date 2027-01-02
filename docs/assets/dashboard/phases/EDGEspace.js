@@ -610,7 +610,7 @@ window.EDGE_PHASES["EDGEspace"] = {
      "what": "Whether the sky shows between a glyph's strokes, whether the wall still shows from afar, and which side looks best.",
      "needs": [
       "REDnode, and EDGEspace for REDnode 0.1.1 (in the dev PC's game)",
-      "The second build of the level Glyph Wall (not in the game yet)"
+      "The second build of the level Glyph Wall (in the dev PC's game since 2027-01-02)"
      ],
      "before": "Load a save, V on a street in Night City, out of any vehicle and out of combat.",
      "steps": [

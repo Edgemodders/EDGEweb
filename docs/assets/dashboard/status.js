@@ -13598,8 +13598,8 @@ window.EDGE_STATUS = {
      "name": "B8: the glyph wall, see-through between the strokes (the level Glyph Wall, second build)",
      "steps": 10,
      "status": "not run",
-     "waits": "owner",
-     "note": "EDGEspace docs/testing.md. Built on 2027-01-01: the cause of the dark panes found and mended, and the fine red lines at some panes' edges. Read back from its files; nobody has seen it in the game. It waits on the owner's yes to go in the game in place of the first build",
+     "waits": "script",
+     "note": "EDGEspace docs/testing.md. Built on 2027-01-01: the cause of the dark panes found and mended, and the fine red lines at some panes' edges. Read back from its files; nobody has seen it in the game. In the dev PC's game since 2027-01-02, on the owner's yes, in place of the first build; EDGEweb runs the steps in the next test session the owner allows",
      "ref": "ES26"
     },
     {
@@ -13772,7 +13772,7 @@ window.EDGE_STATUS = {
    ],
    "ownerSpotTests": [],
    "waitingOn": [
-    "A yes to the second build of the glyph wall going in the game (ES26)"
+    "A test session in the game for EDGEweb: the see-through glyph wall (ES26)"
    ],
    "ownerActions": [
     {
@@ -13925,7 +13925,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES26",
-     "what": "Say yes to the second build of the test level Glyph Wall going in the game, in place of the first: its glyphs should be see-through between the strokes. Then test B8 (10 steps, EDGEweb can run it), and pick the look you like",
+     "what": "Allow EDGEweb a test session in the game for test B8 (10 steps): the glyph wall, see-through between the strokes. Its second build is in the game since 2027-01-02, on your yes. Then pick the look you like from the pictures: glyphs with the dark panes or without",
      "since": "2027-01-01"
     },
     {
@@ -13950,9 +13950,11 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 0,
-    "steps": 0,
-    "refs": [],
+    "tests": 1,
+    "steps": 10,
+    "refs": [
+     "ES26"
+    ],
     "counted": "2027-01-02"
    }
   },
