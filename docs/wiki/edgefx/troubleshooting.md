@@ -45,7 +45,10 @@ When the list can't be read, the **Effects** view shows one row with an info ico
 | The list is read again, after a game update | Expected. EDGEfx keeps the list until the game's archives change, then reads it once more |
 | Not 4,382 effects | 4,382 is what game 2.51 has. Another game version can have another number. If the number looks far too small, choose **Read the Game's Effects Again** |
 | An effect's tooltip says "Plays once, 0 s; 0 emitters", and opening it says it "could not be read" | REDbridge could not read that one file. It stays in the list by its name. Read the list again. If it stays, report it with the effect's path (**Copy the Path**) |
-| "No effect has all those words. Try fewer, such as "steam"." | **Find an Effect** keeps only effects that have every word you type. Use fewer words, or press **Show All Effects** (the icon beside the magnifier) |
+| "Clear the Search: no effect has all those words. Or search with fewer, such as "steam"." | **Search...** keeps only effects that have every word you type. Use fewer words, or press **Clear the Search** (the clear-all icon beside the funnel) |
+| "No effect has "..." in its name or path. Clear the Filter to see them all." | **Filter...** keeps only rows with every word, as you typed it, in their name or path. Check the spelling, or press **Clear the Filter** |
+| A view shows fewer rows than it should, and its funnel is filled | A filter is on. The line above the rows says what it keeps. Press **Clear the Filter** (the clear-all icon beside the funnel) |
+| A kind or folder stays folded over a filter's hits | You folded it by hand while a filter was on: it stays folded until a new filter finds something in it. Click it to open it |
 
 ## Play Live
 
@@ -177,7 +180,7 @@ Every picture drawn is kept in `%LOCALAPPDATA%\EDGEfx\made`, since you paid for 
 | "Nothing it has fits that change." | No emitter has what that change works on, such as a colour |
 | "... was left as it is: its colour comes from heat, so it can be turned to another colour but not to white or grey." | Expected for fire, sparks and lightning. Pick a colour with more strength on the wheel |
 | "... was left as it is: it is in a format EDGEfx cannot write exactly, or has a module it cannot pack yet." | EDGEfx changes only what it can write into both copies of the settings. The other emitters were changed. **Check the Packed Copy** says more about that emitter |
-| "Pick some effects first: find them, or hold Ctrl and click several." | **Recolour as a Group...** needs effects. Find them with **Find an Effect**, or select several rows with `Ctrl` |
+| "Pick some effects first: find them, or hold Ctrl and click several." | **Recolour as a Group...** needs effects. Find them with **Search...**, or select several rows with `Ctrl` |
 | "Tick at least one effect." | Tick the effects to recolour on the group's page |
 | "This emitter draws no picture." | Choose another emitter. Not every emitter draws from a picture sheet |
 | "This emitter plays no pictures one after another, and EDGEfx cannot add that yet. It shows the first one." | Expected. A new sheet on this emitter shows only its first picture |

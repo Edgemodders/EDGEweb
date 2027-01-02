@@ -127,7 +127,7 @@ Click EDGEfx's icon in the activity bar. Its side bar has five views, from the t
 | **Desk** | The effects you work on, your own copies, in folders if you like. Kept in EDGEfx's own folder, not in a project. **Add to Project** copies one into your project |
 | **Project** | The effects in the project open in REDcode. Empty until you open one there |
 | **Library** | The effects you keep for good, in the [EDGE Library](../library.html) every EDGE tool shares |
-| **Effects** | The game's own effects, by kind and by where they belong. The magnifying glass is **Find an Effect** |
+| **Effects** | The game's own effects, by kind and by where they belong. The magnifying glass is **Search...**, and the funnel **Filter...** |
 
 An effect's page opens as an editor tab, like a file. [Desk, Project and Library](desk-project-library.html) explains the three middle views.
 

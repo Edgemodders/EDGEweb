@@ -3,8 +3,8 @@ title: Finding and reading effects
 nav_title: Finding and reading
 section: EDGEfx
 order: 4
-description: "Find any of Cyberpunk 2077's 4,382 effects in EDGEfx: the Effects view by kind and place, Find an Effect and the words it understands, an effect's page in plain words (summary, timeline, emitters, picture sheets), Copy the Path, Open in REDcode, and Play Live on the game's own effects."
-reviewed: 2026-12-29
+description: "Find any of Cyberpunk 2077's 4,382 effects in EDGEfx: the Effects view by kind and place, Search... and the words it understands, Filter..., an effect's page in plain words (summary, timeline, parts, picture sheets), Copy the Path, Open in REDcode, opening an effect from another EDGE tool, and Play Live on the game's own effects."
+reviewed: 2027-01-02
 ---
 
 # Finding and <span class="y">reading effects</span>
@@ -17,10 +17,11 @@ Nothing on this page changes the game's files. To change an effect, you first ma
 |---|---|
 | [The Effects view](#the-effects-view) | Kinds, places, rows and their buttons |
 | [The first reading](#the-first-reading) | What happens the first time, and after a game update |
-| [Find an Effect](#find-an-effect) | Which words work, and how the list narrows |
+| [Search...](#search) | Which words work, and how the list narrows |
+| [Filter...](#filter) | Narrow what the view shows, by words in a name or path |
 | [An effect's page](#an-effects-page) | The top, the summary, the buttons |
 | [The timeline](#the-timeline) | What plays when |
-| [Emitters, in plain words](#emitters-in-plain-words) | The sentences, the facts and the curves |
+| [Parts, in plain words](#parts-in-plain-words) | The sentences, the facts and the curves |
 | [Picture sheets](#picture-sheets) | The pictures particles are drawn from |
 | [Copy the Path and Open in REDcode](#copy-the-path-and-open-in-redcode) | |
 | [Play Live on the game's own](#play-live-on-the-games-own) | Seeing an effect in the game |
@@ -107,16 +108,19 @@ The right-click menu has **Play Live**, **Stop What Plays in the Game**, **Clone
 
 | Button | What it does |
 |---|---|
-| **Find an Effect** (the magnifying glass) | Narrows the list to the effects with the words you type |
-| **Show All Effects** | Shown while a search is on. Brings back the whole list |
+| **Search...** (the magnifying glass) | Asks for loose words, and leaves in the view the effects that have them all: see [Search...](#search). Filled while a search is on |
+| **Filter...** (the funnel) | Asks for words, and narrows what the view shows now, the whole list or the search's hits, to the effects with those words in their name or path: see [Filter...](#filter). Filled while a filter is on |
+| **Clear the Filter** or **Clear the Search** (the clear-all icon) | One button, right of the funnel, shown while a filter or a search is on. With both on it clears the filter first, then the search |
 | **Stop What Plays in the Game** (the square) | Stops whatever EDGEfx plays in the game |
 | **Recolour All Found as a Group...** | Shown while a search is on. One colour for every effect the search left: see [Changing an effect](changing.html) |
-| **Open the Docs** (the book) | EDGEfx's docs site |
+| **Open the Docs** (the book) | EDGEfx's docs site, in a tab of the editor |
 | **Collapse All** | Closes every kind |
 
 The **...** menu has **Read the Game's Effects Again**, **Check an Effect File...** (see [Check and Fix](check.html)), **Connect an Assistant (MCP)...** (see [Assistants](assistants.html)) and **Install App in the Game...** (see [Play in the game](play.html)).
 
-The number beside **Effects** counts what the list shows: `4382`, or `4 with "lib fire medium"` while a search is on.
+The header beside **Effects** shows the number of effects, `4382`, while nothing narrows the list. While a search or a filter is on it says so in a word, `search`, `filter` or `search · filter`, and a line above the rows gives the whole state, such as `Search "lib fire medium": 4 found · Filter "badlands": 1 of 4`. In a narrow side bar the line wraps. With many buttons on the title bar, the header can be cut while the pointer is on the view; the line above the rows still shows it all.
+
+In EDGEkit, a book at the top of EDGEfx's side bar, beside its name, opens this wiki. It comes only with the copy of EDGEfx that EDGEkit installs from Open VSX, and needs an EDGEkit release after 1.143.4. Open VSX still has EDGEfx 0.1.0, so the book is not there yet.
 
 ### Open an Effect, from the Command Palette
 
@@ -132,11 +136,11 @@ To read it again by hand, use **Read the Game's Effects Again** in the Effects v
 
 The reading needs REDcode, which knows where your game is. If an effect cannot be read, it stays in the list by its name alone.
 
-## Find an Effect
+## Search...
 
-Press the magnifying glass at the top of the Effects view. A box asks for "Words it should have, such as: steam, blue sparks, looping fire with sound". Type a few words and press `Enter`.
+Press the magnifying glass, **Search...**, at the top of the Effects view. A box titled **Search the Effects** asks for "Loose words an effect should have, such as: steam, blue sparks, looping fire with sound". Type a few words and press `Enter`. (Before 0.1.1 this was called **Find an Effect**, and **Clear the Search** was **Show All Effects**.)
 
-{% include shot.html src="/assets/shots/edgefx/find.webp" caption="Find an Effect" alt="The Find an Effect box at the top of VS Code with lib fire medium typed, and the Effects view's list of kinds in the side bar." shows="The Find an Effect input box with 'lib fire medium' typed." %}
+{% include shot.html src="/assets/shots/edgefx/find.webp" caption="The search box, as it looked in 0.1.0, when it was called Find an Effect. In 0.1.1 its title is Search the Effects" alt="The Find an Effect box at the top of VS Code with lib fire medium typed, and the Effects view's list of kinds in the side bar." shows="The Search the Effects box with 'lib fire medium' typed." %}
 
 The list keeps only the effects that have **every** word you typed, still sorted by kind. When 60 or fewer are left, every kind and place opens, so you see them all at once.
 
@@ -162,14 +166,39 @@ How the words are matched:
 - Small words are left out: a, an, the, of, from, in, on, at, to, with, and, some, like, effect, effects. So `looping steam with sound` asks for "looping", "steam" and "sound".
 - Capitals do not matter.
 
-If nothing has all your words, the list says: "No effect has all those words. Try fewer, such as "steam"."
+If nothing has all your words, the list says: "Clear the Search: no effect has all those words. Or search with fewer, such as "steam"."
 
-**Show All Effects**, beside the magnifying glass, brings the whole list back. Pressing the magnifying glass again shows your last words, so you can change them.
+While a search is on, the magnifying glass is filled, and the line above the rows says what it found, such as `Search "lib fire medium": 4 found`. **Clear the Search** (the clear-all icon, beside the funnel) brings the whole list back. Pressing the magnifying glass again shows your last words, so you can change them.
 
 | Try typing | You get |
 |---|---|
 | `looping steam with sound` | Steam that loops and has a sound |
 | `lib fire medium` | 4 fires from the game's library: `lib_fire_medium`, `lib_fire_medium_badlands`, `lib_fire_medium_stronger` and `lib_gas_flames_medium_01` |
+
+## Filter...
+
+**Search...** decides what is in the view. **Filter...**, the funnel beside it, narrows whatever the view shows now: the whole list, or the search's hits. Every EDGE tool's side bar works this way, and every view of EDGEfx's has a funnel: **Effects**, **Desk**, **Project** and **Library**.
+
+Press the funnel. A box titled **Filter the Effects** asks for words. Type them and press `Enter`.
+
+| | Search... | Filter... |
+|---|---|---|
+| What it does | Decides which effects are in the view | Narrows what the view shows now, in place |
+| The words | Loose: a word can be the start of one, a kind, a place, "loops", "light" | As you typed them: each word must be somewhere in the effect's name or path, in any order. Capitals do not matter |
+| Adds rows | It can, when you search again with other words | Never |
+| Kinds and places | Opens them when 60 or fewer are left | Keeps the kinds and places the rows are in, and opens them when few are left |
+| While it is on | The magnifying glass is filled | The funnel is filled |
+| Clear it | **Clear the Search** | **Clear the Filter** |
+
+So to find the medium fires of the Badlands: **Search...** `lib fire medium` leaves 4; then **Filter...** `badlands` leaves 1 of those 4, `lib_fire_medium_badlands`, still under **Fire**. The line above the rows says `Search "lib fire medium": 4 found · Filter "badlands": 1 of 4`, and the header says `search · filter`.
+
+**One Clear button.** The view shows one Clear button at a time, with the clear-all icon, right of the funnel. With a filter and a search both on it is **Clear the Filter**: press it, and the search's hits are back. Press it again, now **Clear the Search**, and the whole list is back. In the Command Palette, **EDGEfx: Clear the Search** clears the search alone and leaves the filter on.
+
+**Folded rows.** A kind or place you fold by hand while a filter is on stays folded, even when you change the filter's words or clear it, until a new filter finds something inside it. A row you did not touch goes back to how it was.
+
+If the filter leaves nothing, the list says so, such as: "No effect has "..." in its name or path. Clear the Filter to see them all." With a search on, it says no effect the search found has them.
+
+The **Desk**, **Project** and **Library** have the same funnel: see [Desk, Project and Library](desk-project-library.html#filter-on-every-view).
 
 ## An effect's page
 
@@ -230,9 +259,9 @@ An effect is a small timeline. The **Timeline** section shows one row for each t
 
 `lib_fire_medium`, for example, has two rows the whole 2 s long: a light ("red 249, green 126, blue 36; reaches 10 m") and its particles.
 
-## Emitters, in plain words
+## Parts, in plain words
 
-The **Emitters** section has a card for each emitter. An emitter makes one part of the effect: the flames, the heat shimmer, the sparks, the smoke. Each card has a number and a name, a few sentences, a list of facts, and, where the emitter has a picture, its picture sheet.
+The **Parts** section has a card for each emitter. (Before 0.1.1 it was headed **Emitters**.) An emitter makes one part of the effect: the flames, the heat shimmer, the sparks, the smoke. Each card has a number and a name, a few sentences, a list of facts, and, where the emitter has a picture, its picture sheet. On a copy of your own, the section also has **Add Part...** and **Add Light...**, and each card a **Starts at** box and **Remove**: see [Parts](parts.html).
 
 An effect with more than one particle system shows each system's name above its emitters.
 
@@ -319,6 +348,15 @@ If REDcode is too old for it, EDGEfx says "Opening a file needs a newer REDcode.
 
 No hand test covers **Open in REDcode** on its own yet: it is unverified.
 
+### The other way: from another EDGE tool
+
+Since 0.1.1, EDGEfx tells the other EDGE tools that it opens `.effect` files. So a game effect opened from another tool opens on its EDGEfx page, as when you click it in the Effects view:
+
+- In REDcode's **Game Assets**, right-click an `.effect` file: **Open In...** lists **Open in EDGEfx**, then **Open in REDcode**. **Open In...** comes in a REDcode release after 0.10.20.
+- In EDGEdb, **Open in EDGEfx** on an effect does the same.
+
+Both passed by EDGEweb's script on 2027-01-01, with REDcode's coming version. The first time, EDGEfx reads the game's 4,382 effects before the page opens.
+
 ## Play Live on the game's own
 
 You can play any of the game's effects in the running game, with no restart and no change to anything. It needs the game running with [REDnode](../rednode/) and Codeware, a save loaded, and EDGEfx's small app for REDnode, which **Install App** puts there. The setup, once, is on [Play in the game](play.html).
@@ -347,15 +385,16 @@ More on all of this, and what to do when it does not play: [Play in the game](pl
 
 ## Try it
 
-These are steps from EDGEfx's own hand tests, which passed before the first release: the reading steps in a scripted run whose looks the owner judged, the playing steps in the owner's own game. They read and play the game's effects, and change nothing.
+These are steps from EDGEfx's own hand tests, which passed before the first release: the reading steps in a scripted run whose looks the owner judged, the playing steps in the owner's own game. The filter in step 3 is from the test of 0.1.1's Search and Filter, passed on screen by EDGEweb's runs. They read and play the game's effects, and change nothing.
 
 ### Find and read
 
-1. Press the magnifying glass in the Effects view, type `looping steam with sound`, and press `Enter`. Fewer effects are left, steam among them.
-2. Press **Show All Effects**. Find `lib fire medium`. Four fires are left, and **Fire** opens by itself to show them.
-3. Click `lib_fire_medium`. Its page shows a light and particles on the timeline, and 7 emitters. The first, **fire_3**, is drawn from a sheet of 8 by 8 pictures.
-4. Read the first three emitters, **fire_3**, **heat** and **fire_area_sucked**. Each says how many particles it makes, how big they are and how they move.
-5. Click two or three other effects in the list. The same page shows each in turn.
+1. Press the magnifying glass in the Effects view, **Search...**, type `looping steam with sound`, and press `Enter`. Fewer effects are left, steam among them.
+2. Press **Clear the Search**. Search for `lib fire medium`. Four fires are left, and **Fire** opens by itself to show them.
+3. Press the funnel, **Filter...**, and type `badlands`. Only `lib_fire_medium_badlands` is left, still under **Fire**, and the funnel is filled. Press **Clear the Filter**: the four are back.
+4. Click `lib_fire_medium`. Its page shows a light and particles on the timeline, and 7 emitters under **Parts**. The first, **fire_3**, is drawn from a sheet of 8 by 8 pictures.
+5. Read the first three emitters, **fire_3**, **heat** and **fire_area_sucked**. Each says how many particles it makes, how big they are and how they move.
+6. Click two or three other effects in the list. The same page shows each in turn.
 
 ### Play the game's own fire
 

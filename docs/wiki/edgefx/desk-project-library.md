@@ -51,6 +51,19 @@ Its page has **Change...**, **Colour...** (when it has a colour to change), **Ch
 
 A change is saved into that copy, and only that one. The same effect on the Desk, in a project and in the Library are three separate copies: changing one does not change the others.
 
+### Filter, on every view
+
+Since 0.1.1 each of the three views has a funnel on its title bar, **Filter...**, as **Effects** has. It narrows what the view shows to the rows with every word you type, as you typed it, in any order:
+
+| View | A row stays when the words are in |
+|---|---|
+| **Desk** and **Library** | The effect's name, its game path, the game effect it came from, or its folder. A folder stays while it holds an effect the filter keeps, or its own name has the words |
+| **Project** | The file's name or its path |
+
+While a filter is on, the funnel is filled, the header says `filter`, and a line above the rows says what it keeps, such as `Filter "badlands": 1 of 5`. **Clear the Filter**, the clear-all icon beside the funnel, takes it off; the Command Palette has it too, while a filter is on. A folder you fold by hand while a filter is on stays folded, even when the words change or the filter is cleared, until a new filter finds something in it. If the filter leaves nothing, the view says so and names **Clear the Filter**.
+
+[Filter...](finding.html#filter) on the finding page says how it works beside **Search...** in the Effects view.
+
 ## The Desk
 
 The Desk is EDGEfx's own place for work in hand. It lasts across restarts of VS Code.

@@ -217,7 +217,7 @@ These are steps the owner ran in the game, and passed. Each needs the [setup abo
 
 ### A fire in front of V
 
-1. In Effects, press the magnifier (**Find an Effect**), type `lib fire medium`, and open `lib_fire_medium`.
+1. In Effects, press the magnifier (**Search...**), type `lib fire medium`, and open `lib_fire_medium`.
 2. Press **Play Live**. **You should see:** a fire about 4 m in front of V.
 3. Press **Stop**. The fire is gone.
 4. Set **Metres ahead of V** to 8 and press **Play Live** again. The fire is farther away.

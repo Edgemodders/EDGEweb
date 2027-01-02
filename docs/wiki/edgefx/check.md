@@ -4,7 +4,7 @@ nav_title: Check and Fix
 section: EDGEfx
 order: 8
 description: "Why a Cyberpunk 2077 effect can play other values in the game than an editor such as WolvenKit shows, how Check the Packed Copy finds them, how to read its report, what Fix does and what it cannot do yet, and how to check any .effect or .particle file."
-reviewed: 2026-12-20
+reviewed: 2027-01-02
 ---
 
 # Check and <span class="y">Fix</span>
@@ -194,7 +194,7 @@ These four come from EDGEfx's tests. Examples 2 and 3 passed in the owner's own 
 
 | | Do | You should see |
 |---|---|---|
-| 1 | In **Effects**, press **Find an Effect** (the magnifier), type `lib fire medium`, and open `lib_fire_medium` | Its page |
+| 1 | In **Effects**, press **Search...** (the magnifier), type `lib fire medium`, and open `lib_fire_medium` | Its page |
 | 2 | Press **Check the Packed Copy** | The report beside the page: "The game plays what the editor shows, for all 7 emitters", and a table of the seven |
 
 That is the picture at the top of this page. No **Fix** button: nothing differs, and it is the game's own file.
@@ -203,7 +203,7 @@ That is the picture at the top of this page. No **Fix** button: nothing differs,
 
 | | Do | You should see |
 |---|---|---|
-| 1 | In **Effects**, **Find an Effect**, type `q113 fake shoots` | `q113_fake_shoots` |
+| 1 | In **Effects**, **Search...**, type `q113 fake shoots` | `q113_fake_shoots` |
 | 2 | Right-click it, **Check the Packed Copy** | "The game does not play what the editor shows, for 1 of 2 emitters" |
 | 3 | Read the table under **trails_fake** | **Life time**: 0.4 to 0.7 s in the editor, **0.5 to 1 s** in the game |
 | 4 | Read **Why** and **What to do** | "Nothing is broken." It is the game's own file, so there is no **Fix** button |

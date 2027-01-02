@@ -51,8 +51,9 @@ Commands that act on one effect pick it from where you are: the row you clicked,
 | Command | What it does | More |
 |---|---|---|
 | **Open an Effect** | Asks which of the game's effects, and opens its page | [Finding and reading effects](finding.html) |
-| **Find an Effect** | Asks for words, such as "looping steam with sound", and leaves in the **Effects** view only the effects that have every one | [Finding and reading effects](finding.html) |
-| **Show All Effects** | Clears the words, so the **Effects** view shows every effect again | |
+| **Search...** | Asks for loose words, such as "looping steam with sound", and leaves in the **Effects** view only the effects that have every one. Called **Find an Effect** before 0.1.1 | [Finding and reading effects](finding.html#search) |
+| **Clear the Search** | Clears the words, so the **Effects** view shows every effect again. A filter stays on. Called **Show All Effects** before 0.1.1 | |
+| **Clear the Filter** | Only while a view's filter is on. Takes the filter off, and the view shows what it showed before. Each view's has the same name | [Finding and reading effects](finding.html#filter) |
 | **Read the Game's Effects Again** | Forgets the list of the game's effects and reads it again from the game (about 20 seconds). EDGEfx does this by itself after a game update | |
 | **Copy the Path** | Puts the effect's game path on the clipboard | |
 | **Open in REDcode** | Opens the effect's file in REDcode's editor | [REDcode](../redcode/) |
@@ -116,6 +117,8 @@ On a row, the buttons show when you point at it. A right-click opens the row's m
 | Where | Action | What it does |
 |---|---|---|
 | Title bar, while something plays | **Stop What Plays in the Game** (square) | Stops it |
+| Title bar | **Filter...** (funnel) | Keeps the effects with every word, as typed, in their name, game path, the effect they came from, or their folder, and the folders that hold them. Filled while a filter is on |
+| Title bar, while a filter is on | **Clear the Filter** (clear-all icon) | Takes the filter off |
 | Title bar | **Clone to the Desk...** (+) | Asks which of the game's effects, then a name |
 | Title bar, when REDcode can | **Run Game in a Tab** | The game in a tab |
 | Title bar | **Open the Desk in the Docs** (book) | |
@@ -148,6 +151,7 @@ The **Project** view shows the effects and particle systems in the project open 
 | Where | Action | What it does |
 |---|---|---|
 | Title bar, while something plays | **Stop What Plays in the Game** | |
+| Title bar | **Filter...** (funnel), and **Clear the Filter** while one is on | Keeps the files with every word, as typed, in their name or path |
 | Title bar | **Refresh** | Reads the Desk, the project and the Library again |
 | Title bar | **Open the Project View in the Docs** (book) | |
 | No project open | **Open REDcode's Side Bar** | To open one there |
@@ -168,6 +172,7 @@ The **Library** view shows the effects in the [EDGE Library](../library.html), t
 | Where | Action | What it does |
 |---|---|---|
 | Title bar, while something plays | **Stop What Plays in the Game** | |
+| Title bar | **Filter...** (funnel), and **Clear the Filter** while one is on | Keeps the effects with every word, as typed, in their name, game path, the effect they came from, or their folder, and the folders that hold them |
 | Title bar | **Refresh** | Reads the views again |
 | Title bar | **Open the Library in the Wiki** (book) | This wiki's [Library page](../library.html) |
 | The empty Library | **About the EDGE Library** | The same page |
@@ -180,17 +185,18 @@ The **Library** view shows the effects in the [EDGE Library](../library.html), t
 
 ### Effects
 
-The **Effects** view lists the game's effects by kind, with how many of each: 4,382 in game 2.51. While a search is on, the words beside the view's title say how many it found and for which words, such as `4 with "lib fire medium"`.
+The **Effects** view lists the game's effects by kind, with how many of each: 4,382 in game 2.51. While a search or a filter is on, the header says `search`, `filter` or `search · filter`, and a line above the rows gives the whole state, such as `Search "lib fire medium": 4 found · Filter "badlands": 1 of 4`.
 
-{% include shot.html src="/assets/shots/edgefx/play-controls.webp" caption="The Effects view while a search is on, and Stop in the status bar" alt="EDGEfx's side bar. The Effects view says 4 with lib fire medium, and the row lib_fire_medium pointed at, with Stop, Play Live and a plus. The page of My Blue Fire is open, and the status bar at the bottom left says Stop My Blue Fire. On the right, the report for lib_fire_medium.effect." shows="The Effects view while a search is on: the words beside its title, a row with Stop, Play Live and Clone to the Desk; and Stop My Blue Fire in the status bar." %}
+{% include shot.html src="/assets/shots/edgefx/play-controls.webp" caption="The Effects view while a search is on, and Stop in the status bar. The picture is from 0.1.0: in 0.1.1 the header says search, and a line above the rows says what the search found" alt="EDGEfx's side bar. The Effects view says 4 with lib fire medium, and the row lib_fire_medium pointed at, with Stop, Play Live and a plus. The page of My Blue Fire is open, and the status bar at the bottom left says Stop My Blue Fire. On the right, the report for lib_fire_medium.effect." shows="The Effects view while a search is on: the words beside its title, a row with Stop, Play Live and Clone to the Desk; and Stop My Blue Fire in the status bar." %}
 
 | Where | Action | What it does |
 |---|---|---|
-| Title bar | **Find an Effect** (magnifier) | Asks for words. The view keeps the effects that have all of them |
-| Title bar, while a search is on | **Show All Effects** | Clears the search |
+| Title bar | **Search...** (magnifier) | Asks for loose words. The view keeps the effects that have all of them. Filled while a search is on |
+| Title bar | **Filter...** (funnel) | Asks for words. The view keeps the effects with all of them, as typed, in their name or path, from the whole list or the search's hits. Filled while a filter is on |
+| Title bar, while a filter or a search is on | **Clear the Filter**, or **Clear the Search** (clear-all icon) | One button. With both on, it clears the filter first, then the search |
 | Title bar | **Stop What Plays in the Game** (square) | |
 | Title bar, while a search is on | **Recolour All Found as a Group...** (palette) | Every effect the search left, on **Recolour a group** |
-| Title bar | **Open the Docs** (book) | |
+| Title bar | **Open the Docs** (book) | EDGEfx's docs site, in a tab of the editor |
 | Title bar | **Collapse All** | VS Code's own: closes every kind |
 | Title bar, **`...`** menu | **Read the Game's Effects Again**, **Check an Effect File...**, **Connect an Assistant (MCP)...**, **Install App in the Game...** | As in the palette |
 | An effect | Click | Opens its page |

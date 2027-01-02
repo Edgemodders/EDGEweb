@@ -66,7 +66,7 @@ The game's medium fire, in blue, with its light blue too.
 
 **Find it and clone it**
 
-1. In EDGEfx's side bar, open **Effects**. Press the magnifying glass (**Find an Effect**), type `lib fire medium` and press Enter.
+1. In EDGEfx's side bar, open **Effects**. Press the magnifying glass (**Search...**), type `lib fire medium` and press Enter.
 2. Click `lib_fire_medium`. Its page opens: a light and particles on the timeline, and 7 emitters.
 3. Press **Clone to the Desk**. Type `My Blue Fire` and press Enter.
 

@@ -11,7 +11,7 @@ reviewed: 2026-12-29
 
 A walk-through, start to finish. You find one of the game's fires, read what it is made of, and play it in the running game. Then you make a copy of your own, turn it blue, and play the copy with no restart. Last, you put effects in a REDcode project, pack it into a mod, and see your colour in the game.
 
-Each part follows hand tests that passed before EDGEfx 0.1.0 was released. Each step says what you should see.
+Each part follows hand tests that passed before EDGEfx 0.1.0 was released, with the names of EDGEfx 0.1.1's buttons. Each step says what you should see.
 
 | | |
 |---|---|
@@ -63,14 +63,14 @@ After this, the list shows at once. EDGEfx reads the effects again by itself aft
 
 ## 2. Find the fire
 
-1. In the Effects view's title bar, press the magnifying glass, **Find an Effect**.
+1. In the Effects view's title bar, press the magnifying glass, **Search...**.
 2. Type `lib fire medium` and press Enter.
 
-{% include shot.html src="/assets/shots/edgefx/find.webp" caption="Find an Effect" alt="The Find an Effect box at the top of VS Code, with lib fire medium typed, and its hint: words it should have, such as steam, blue sparks, looping fire with sound." shows="The Find an Effect box with &quot;lib fire medium&quot; typed." %}
+{% include shot.html src="/assets/shots/edgefx/find.webp" caption="The search box, as it looked in 0.1.0, when it was called Find an Effect. In 0.1.1 its title is Search the Effects" alt="The Find an Effect box at the top of VS Code, with lib fire medium typed, and its hint: words it should have, such as steam, blue sparks, looping fire with sound." shows="The Search the Effects box with &quot;lib fire medium&quot; typed." %}
 
-**You should see** only the effects that have every word you typed, four of them, with their groups open. `lib_fire_medium` is one of them.
+**You should see** only the effects that have every word you typed, four of them, with their groups open. `lib_fire_medium` is one of them. A line above the rows says `Search "lib fire medium": 4 found`.
 
-Find takes plain words too, not only names: try `looping steam with sound` another time. To see every effect again, press **Show All Effects**, the icon beside the magnifying glass.
+Search takes plain words too, not only names: try `looping steam with sound` another time. To see every effect again, press **Clear the Search**, the clear-all icon beside the funnel. The funnel itself, **Filter...**, narrows what the view shows by words in a name or path: see [Filter...](finding.html#filter).
 
 ## 3. Read its page
 
@@ -85,7 +85,7 @@ Click `lib_fire_medium`.
 | The summary | What it plays, in a sentence |
 | **Clone to the Desk**, **Check the Packed Copy**, **Copy the Path**, **Open in REDcode** | What you can do with it |
 | **Timeline** | What the effect starts, and when. This fire has a light and particles |
-| **Emitters** | Seven of them. Each makes one part of the fire, and says in plain words what it does. Each has **Play This**, which plays that part alone |
+| **Parts** | Seven emitters. Each makes one part of the fire, and says in plain words what it does. Each has **Play This**, which plays that part alone. (The screenshot is from 0.1.0, when this heading said **Emitters**) |
 
 {% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="The page of lib_fire_medium" alt="The page of the game's lib_fire_medium: Play Live, Stop, Where and Metres ahead of V at the top, its summary, the buttons Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode, the Timeline with a light and particles, and the emitters, each with Play This and its facts." shows="The page of the game's lib_fire_medium: Play Live, Stop, Where, Metres ahead of V; its summary; Clone to the Desk, Check the Packed Copy, Copy the Path, Open in REDcode; the Timeline (a light, particles); emitters with Play This and their facts." %}
 
@@ -212,7 +212,7 @@ Here you give every pistol's muzzle flash one colour at once, put them in your p
 
 ### Recolour the flashes
 
-1. In the Effects view, press **Find an Effect** and type `w pistol muzzle`.
+1. In the Effects view, press **Search...** and type `w pistol muzzle`.
 2. Press the palette in the Effects view's title bar, **Recolour All Found as a Group...**. A page opens, **Recolour a group**, with a colour wheel and the 52 effects found, all ticked. (If a **Recolour a group** page is open already, close it first: found effects are added to the open page.)
 3. Press the green square, then **Recolour**. The button shows how many are ticked: **Recolour 52...**.
 4. It asks "Where should the new ones go?". Pick **In *your project*, in place of the game's own**.
