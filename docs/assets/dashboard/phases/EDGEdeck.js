@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEdeck"] = {
- "checkedBy": "EDGEdeck session, 2027-01-01 (M6 brought up to date: 45, 46, 47 and 49 passed, 48 left; M7 Linux and M8 Parts added)",
+ "checkedBy": "EDGEdeck session, 2027-01-02 (M7: L3 and L5 built)",
  "phases": {
   "M6": {
    "summary": "Setup, the part of EDGEdeck that gets a new player going: moving the library, getting the frameworks, and now requirements. Requirements means EDGEdeck knows which other mods a mod needs, says so in red on its row, and offers to get them.",
@@ -244,12 +244,10 @@ window.EDGE_PHASES["EDGEdeck"] = {
   },
   "M7": {
    "summary": "EDGEdeck on Linux, for players who run the game through Steam's Proton: the same library, deploy and undo, with no PowerShell and Linux's own folders. Step 1 gets EDGEdeck itself running; download links and REDbridge come after.",
-   "built": "Begun on main after 0.37.1: the game's version read from Cyberpunk2077.exe in JavaScript (L4, 81de688; also about 2 s sooner on Windows), and one place for EDGEdeck's own folders with Linux's XDG folders (L2 begun, ccbc0a6).",
+   "built": "On main after 0.38.1, not tried on Linux yet: the game's version read from Cyberpunk2077.exe in JavaScript (L4, 81de688; released in 0.38.0 for Windows, about 2 s sooner), one place for EDGEdeck's own folders with Linux's XDG folders (L2 begun, ccbc0a6), Steam's folders on Linux, native and Flatpak (L3, 7210a6e), and pgrep for a running game (L5, 7210a6e).",
    "left": [
     "L1 a linux-x64 VSIX beside the Windows one",
     "L2 the rest of EDGEdeck's folders",
-    "L3 finding the Steam game on Linux, Flatpak Steam included",
-    "L5 is the game running",
     "L6 7-Zip on Linux",
     "L7 letter case: deploy into the game's existing folders",
     "L9 Run game through Steam's link",
@@ -270,7 +268,7 @@ window.EDGE_PHASES["EDGEdeck"] = {
      "url": "https://edgemodders.github.io/EDGEdeck/linux-plan.html"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   "M8": {
    "summary": "Leave out parts of a mod: a clothing mod's pieces, colors and body refits the player doesn't want stay in the library but not in the game, which gets a smaller copy. A Parts... window with the sizes before and after, and Pick your bodies for many mods at once.",

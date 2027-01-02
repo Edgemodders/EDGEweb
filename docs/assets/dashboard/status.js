@@ -5424,7 +5424,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "M7",
-      "title": "Linux (#21): step 1, EDGEdeck running on Linux against the Proton game; L4 built, L2 begun",
+      "title": "Linux (#21): step 1, EDGEdeck running on Linux against the Proton game; L3, L4 and L5 built, L2 begun, none tried on Linux yet",
       "status": "in progress"
      },
      {
