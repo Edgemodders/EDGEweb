@@ -4959,17 +4959,30 @@ window.EDGE_STATUS = {
      },
      {
       "id": "#37",
-      "status": "planned",
-      "title": "window.dock puts the docked game window in front without the focus, window.undock puts back its place and size (REDcode saw Size leave 1894x1009), for REDcode's Game view. Accepted, not started; its order is the owner's"
+      "status": "built, tests pending",
+      "title": "window.dock puts the docked game window in front of its owner without the focus; window.undock puts it back at its place (and size when unchanged); before, restored and a place to carry over, for REDcode's Game view. Built on main on 2027-01-01 (4843039), checked with window-check.mjs against Electron stand-ins; REDcode's check with the real game is left"
      }
     ]
    },
    "nextRelease": {
-    "version": null,
-    "needs": [],
-    "state": "nothing gathered",
-    "gates": [],
-    "gatesBy": "REDbridge session (GPL borders), 2026-12-31 (0.26.0 released at the owner's yes; nothing new on main yet for players)"
+    "version": "0.27.0",
+    "needs": [
+     "REDcode's checks of #37 and #38 with the real game, or the owner's word to release them checked offline",
+     "The owner's go for a release run"
+    ],
+    "state": "gated",
+    "gates": [
+     {
+      "what": "#37 (the docked window in front, and put back) and #38 (a copy's part numbers) seen working by REDcode",
+      "refs": [],
+      "after": "REDcode's builds from main"
+     },
+     {
+      "what": "The owner's go for the release run",
+      "go": true
+     }
+    ],
+    "gatesBy": "REDbridge session (GPL borders), 2027-01-01 (#37 and #38 on main, checked offline)"
    },
    "handTests": [
     {
@@ -5331,7 +5344,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2027-01-01 (#38 fixed on main; WB done)",
+   "checkedBy": "REDbridge session (GPL borders), 2027-01-01 (#37 built on main)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,

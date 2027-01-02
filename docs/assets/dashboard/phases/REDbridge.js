@@ -904,19 +904,17 @@ window.EDGE_PHASES["REDbridge"] = {
   },
   "#37": {
    "summary": "The docked game window: brought in front of VS Code when docked (without taking the focus), and put back where it was, at its size, when let go.",
-   "built": "Not started.",
+   "built": "On main (4843039), not released.",
    "requests": [
     37
    ],
    "left": [
-    "window.dock in front",
-    "window.undock back to its place and size",
-    "an optional place carried over when REDbridge restarts while docked"
+    "REDcode's check with the real game, then its two PowerShell calls go"
    ],
-   "notes": "REDcode does both itself today with two PowerShell calls, and worked round Size leaving 1894x1009 while docked in its 2b87bbd.",
+   "notes": "window-check.mjs (all pass): a target sent to the bottom comes in front of its owner at dock, is back at its exact place at undock, a given place is kept, a place with no width is refused. When the client size changed while docked, only the top-left corner goes back, kept on a monitor. REDcode saw Size leave 1894x1009 and worked round it in its 2b87bbd.",
    "updated": "2027-01-01",
    "waitsOn": [
-    "the owner's order of REDbridge's queue"
+    "REDcode"
    ]
   }
  }
