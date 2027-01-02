@@ -11955,7 +11955,7 @@ window.EDGE_STATUS = {
   {
    "name": "EDGEmobile",
    "code": "MB",
-   "ownerSeq": 10,
+   "ownerSeq": 11,
    "group": "In development",
    "role": "A phone OS for the game as REDnode apps, in game and on the player's real phone; includes the Chooms! social app",
    "stage": "in development",
@@ -12018,8 +12018,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "C4",
-      "title": "Chooms!: images",
-      "status": "planned"
+      "title": "Chooms!: images (plan agreed 2027-01-02: three models compared, Nano Banana 3, Nano Banana Pro and GPT Image 2.6, with the player's own key, one cap for text and images; built the same day, Chooms! 0.3.0, against a stand-in only: 235 checks in the apps mode)",
+      "status": "built, tests pending"
      },
      {
       "id": "C5",
@@ -12096,6 +12096,15 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "C4 comparison (the three image models side by side, Chooms!)",
+     "waits": "owner",
+     "ref": "MB11",
+     "steps": 2,
+     "status": "not run",
+     "ranBy": "owner",
+     "note": "Left for the owner: 1) the word to run tools/chooms/compare-images.mjs --yes (six photo posts from the dossiers through Nano Banana 3, Nano Banana Pro and GPT Image 2.6 with the owner's own keys, both set on the PC; about $1 to $2), which the EDGEmobile session then runs; 2) the look at its page: which model keeps each person looking like themselves, for the default. Nothing has been sent to Google or OpenAI yet. docs/design.md, \"C4: built\""
+    },
+    {
      "name": "The phone in V's hand, key and taps test (F6 takes the phone out, taps on its screen, Esc puts it away)",
      "waits": "owner",
      "steps": 10,
@@ -12134,7 +12143,7 @@ window.EDGE_STATUS = {
      "steps": 19,
      "status": "passed",
      "ranBy": "EDGEweb's run",
-     "note": "Passed by EDGEweb's runs in the game, on the owner's word of 2026-12-30 to finish what does not need them: steps 2 to 14 and 16 on 2026-12-30 (about $0.33); step 15 failed (Johnny's replies), was fixed (188b9f7) and passed on 2026-12-31 ($0.083); step 1 on 2026-12-31; steps 17 to 19 on 2026-12-31 on the drawn marks build (c74cd4e: the Scavengers and Kang Tao, the owner's choice), 13 of 13. Smaller things seen are in docs/design.md, C3 test"
+     "note": "Passed by EDGEweb's runs in the game, on the owner's word of 2026-12-30 to finish what does not need them: steps 2 to 14 and 16 on 2026-12-30 (about $0.33); step 15 failed (Johnny's replies), was fixed (188b9f7) and passed on 2026-12-31 ($0.083); step 1 on 2026-12-31; steps 17 to 19 on 2026-12-31 on the drawn marks build (c74cd4e: the Scavengers and Kang Tao, the owner's choice), 13 of 13. Smaller things seen are in docs/design.md, C3 test. The smaller things the run saw, mended 2027-01-02 (f9fcef0): the seed feed follows the save's story (no Laguna Bend dive before that quest, nothing of Jackie's dated after his death), the district follows V between checks, REDagent's reason under Post now"
     },
     {
      "name": "C2 cards test (the Story tab's knowledge cards)",
@@ -12248,6 +12257,11 @@ window.EDGE_STATUS = {
    ],
    "ownerActions": [
     {
+     "ref": "MB11",
+     "what": "C4 (Chooms! photos): say go for the image comparison (about $1 to $2 on your Google and OpenAI keys; the EDGEmobile session runs it), then look at its page and pick the model that keeps people looking like themselves",
+     "since": "2027-01-02"
+    },
+    {
      "ref": "MB10",
      "what": "Two steps of the phone in V's hand, key and taps test, with your own keyboard and mouse: step 3's look with Show where taps land on (do the yellow rings sit under the cursor?), and step 10 (On screen: your key shows EDGEphone, then hides it). About 5 minutes. On the Current Tests page (#MB10)",
      "since": "2026-12-31"
@@ -12280,7 +12294,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2027-01-01 night (EDGEweb's night run: the roadmaps brought up to date; the Current Tests page's versions corrected to 0.2.2 and REDnode 0.107.6; MB10's name says F6; the Docs phase in progress; the Nexus page's source drafted, MB1's text ready; the release workflow set for the platform alone)",
+   "checkedBy": "EDGEmobile session, 2027-01-02 (the C3 run's small things mended; C4 planned with the owner and built, Chooms! 0.3.0, against a stand-in only; MB11 the comparison's go and look)",
    "currentTestCount": {
     "tests": 3,
     "steps": 16,

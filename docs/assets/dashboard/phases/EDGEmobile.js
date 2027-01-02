@@ -262,6 +262,59 @@ window.EDGE_PHASES["EDGEmobile"] = {
      "source": "EDGEmobile docs/design.md, \"C3 test\", steps 1 to 19"
     }
    ]
+  },
+  "C4": {
+   "summary": "Chooms!'s photo posts get their pictures: a selfie at one of the person's places, a photo of them doing something there, or Delamain's face, made from their portrait, body image and place with the post's scene line, by Nano Banana 3, Nano Banana Pro or GPT Image 2.6 with the player's own key. Each picture costs a few cents against the same daily cap; one that cannot be made leaves the post as text.",
+   "built": "Planned with the owner and built on 2027-01-02, Chooms! 0.3.0 on main (c94f078), not released and not in the game. 235 checks in the apps mode, all against a stand-in for Google and OpenAI on this PC: nothing has been sent to either yet.",
+   "left": [
+    "The owner's go for the comparison, then the look at its page to pick the default model (MB11, below).",
+    "Then the C4 test in the game and on the phone (written once the default is picked), and a deploy for it."
+   ],
+   "waitsOn": [
+    "The owner: the word to spend about $1 to $2 on the comparison, and the look"
+   ],
+   "notes": "Unverified until the comparison: the real answers' shapes, the prices against real token counts, how long a picture takes.",
+   "links": [
+    {
+     "label": "C4 plan (design)",
+     "url": "https://github.com/Edgemodders/EDGEmobile/blob/main/docs/design.md#c4-plan"
+    },
+    {
+     "label": "C4: built (design)",
+     "url": "https://github.com/Edgemodders/EDGEmobile/blob/main/docs/design.md#c4-built-the-code-2027-01-02"
+    }
+   ],
+   "updated": "2027-01-02",
+   "tests": [
+    {
+     "name": "C4 comparison (the three image models side by side, Chooms!)",
+     "where": "on the PC, no game",
+     "status": "not run",
+     "ranBy": "owner",
+     "ref": "MB11",
+     "time": "about 5 minutes to run, then a few to look",
+     "cost": "About $1 to $2 on your own Google Gemini and OpenAI keys (both set on the PC): six pictures from each of the three models.",
+     "what": "Which model keeps each person looking like themselves, for Chooms!'s default.",
+     "needs": [
+      "Your Google Gemini and OpenAI keys in REDnode's shared keys (both are set)"
+     ],
+     "before": "Nothing in the game. The pictures and the page stay on the PC, in a folder git ignores.",
+     "steps": [
+      {
+       "n": "1",
+       "do": "Tell the EDGEmobile session to run the comparison",
+       "expect": "It runs `node tools/chooms/compare-images.mjs --yes` and gives you the page: six posts (Judy twice, Panam twice, Vik, Delamain's face), each with its inputs and one picture per model, with its cost"
+      },
+      {
+       "n": "2",
+       "do": "Look at the page",
+       "expect": "**Look:** which model keeps each person looking like themselves? Say which should be the default"
+      }
+     ],
+     "report": "Your pick for the default, and anything that looked wrong (a face changed, a place ignored, text in a picture).",
+     "source": "EDGEmobile docs/design.md, \"C4: built\""
+    }
+   ]
   }
  }
 };
