@@ -1252,6 +1252,60 @@ window.EDGE_PHASES["EDGEmods"] = {
      "source": "EDGEmods docs/testing.md, test 15"
     }
    ]
+  },
+  "NW1": {
+   "summary": "News and Trending on the home page: 03 News, the five newest stories, and 04 Trending, the ten mods downloaded most in the last 7 days, below Recently updated. News in the header row opens a page of story cards, each with its own story page. Admins write stories in Admin › News.",
+   "built": "Asked by the owner on 2027-01-02 and built that day on main (0cc1869): stories in site.db (migration 16) with drafts, a picture and the admin log; the News page and story pages; Trending from the site's own download counts; `GET /api/v1/news` and `/api/v1/trending`; `mods_news` and `mods_trending` for assistants. 7 automated tests. Live on edgemods.ai the same day (the server session, under the private-testing approval).",
+   "left": [
+    "Hand test 16 on edgemods.ai as an admin (MD22)",
+    "A daily backup of the news pictures, the owner's yes (docs/deploy.md, step 5)"
+   ],
+   "refs": [
+    "MD22"
+   ],
+   "links": [
+    {
+     "label": "The design",
+     "url": "https://edgemodders.github.io/EDGEmods/design.html#news-and-trending-the-owner-2027-01-02-built-the-same-day"
+    },
+    {
+     "label": "Hand tests",
+     "url": "https://edgemodders.github.io/EDGEmods/testing.html#16-news-and-trending"
+    }
+   ],
+   "updated": "2027-01-02",
+   "tests": [
+    {
+     "name": "News and Trending: an admin writes a story with a picture, publishes it, and it shows on the News page, its own page and the home page beside Trending",
+     "status": "not run",
+     "ranBy": null,
+     "result": null,
+     "where": "on edgemods.ai, signed in as an admin",
+     "ref": "MD22",
+     "time": "about 10 minutes",
+     "cost": "nothing",
+     "what": "An admin writes a story, publishes it, and it shows on the News page, on its own page and on the home page beside Trending.",
+     "needs": [
+      "Signed in on edgemods.ai as an admin",
+      "A picture for the story (PNG, JPEG or WebP, about 1280 × 640)",
+      "A published story is seen by everyone who reaches the site: use Back to a draft or Delete afterwards if it was a test"
+     ],
+     "before": "Sign in on edgemods.ai and open Admin.",
+     "steps": [
+      { "n": "1", "do": "**Admin › News**, then **New story**. Give a title, a summary and a few lines of markdown (a `##` heading, **bold**, a link), **Save as a draft**", "expect": "\"The story is saved as a draft\", and its address once published" },
+      { "n": "2", "do": "**look at it now**", "expect": "The story, marked \"A draft: only admins see it\"" },
+      { "n": "3", "do": "Open the same address in a private window (signed out)", "expect": "Not found" },
+      { "n": "4", "do": "Back in the editor: **Upload** the picture", "expect": "\"The picture is saved\" and the picture shown" },
+      { "n": "5", "do": "**Publish**", "expect": "\"The story is published\"" },
+      { "n": "6", "do": "**News** in the header row", "expect": "The story's card with its picture, date, title and summary; **Read the story** opens its page" },
+      { "n": "7", "do": "The home page", "expect": "After Recently updated, **03 News** with the story's date and title, and **04 Trending** with the mods most downloaded in the last 7 days (or \"No downloads in the last 7 days yet\"); Recently reviewed is **05**" },
+      { "n": "8", "do": "Change the summary and **Save**", "expect": "The new words on the card; the story's address is the same" },
+      { "n": "9", "do": "**Look:** do the two home columns read well side by side, and on a phone one under the other?", "expect": "Yes or no, and what to change" }
+     ],
+     "report": "The step that went otherwise, and a screenshot.",
+     "source": "EDGEmods docs/testing.md, test 16"
+    }
+   ]
   }
  }
 };
