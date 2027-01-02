@@ -3,23 +3,26 @@ title: Create
 nav_title: Create
 section: EDGEfx
 order: 5
-description: "EDGEfx's Create view: a new effect from a plain start, from one of ten of the game's effects, or from a description that OpenAI draws a picture for. Every start, the colour, size and length, the name, what Generate costs, your key, and where pictures are kept."
-reviewed: 2026-12-20
+description: "EDGEfx's Create view: a new effect from a plain start, from one of ten of the game's effects, from a shape that shatters, or from a description that OpenAI draws a picture for. Every start, the colour, size and length, the name, what Generate costs, your key, and where pictures are kept."
+reviewed: 2027-01-02
 ---
 
 # <span class="y">Create</span>
 
 **Create** makes a new effect. It is the form at the top of EDGEfx's side bar. You pick how the effect plays, give it a colour, and press one button. The new effect lands on your **Desk** and its page opens, ready to play in the game, change and colour.
 
-There are three ways to start:
+There are four ways to start:
 
 | Start from | What you get | Costs |
 |---|---|---|
 | **A plain start** | A new effect with one part and one picture, playing one of four ways: one burst, one spot again and again, many at once, or rising | Free |
 | **A copy of the game's** | One of ten of the game's own effects (fires, smoke, steam, dust, sparks, electricity, an explosion), as your own copy | Free |
-| **Your words**, with **Generate** | A plain start with a picture sheet drawn from your description by OpenAI, on your own key | About $0.11 a press |
+| **Shatter** (new in 0.1.1) | A 3D effect: a sphere, cube or plane, or a GLB shape of your own, breaks into burning pieces that burst, fall or drift apart. It has [its own page](shatter.html) | Free |
+| **Your words**, with **Generate** | A plain start, or a shattered shape, with a picture sheet drawn from your description by OpenAI, on your own key | About $0.11 a press |
 
-You don't need an OpenAI key, or any money, for the first two. Everything on this page except **Generate** is free.
+You don't need an OpenAI key, or any money, for the first three. Everything on this page except **Generate** is free.
+
+Once an effect is made, you can build on it in layers: add parts and lights, and set when each starts. See [Parts](parts.html).
 
 {% include shot.html src="/assets/shots/edgefx/create-filled.webp" caption="Create, filled in from a description" alt="The Create view with &quot;green smoke rising from a vent&quot; described: Start from has turned to Rising, again and again, and Colour to Green, by themselves. Below them the Generate and Create buttons" shows="The Create view with &quot;green smoke rising from a vent&quot; described: Start from has turned to Rising, again and again, and Colour to Green, by themselves. Below them the Generate and Create buttons" %}
 
@@ -51,7 +54,7 @@ Create is the first view in EDGEfx's side bar, above **Desk**, **Project**, **Li
 
 - **Folded?** Click its title to open it. **Short?** Drag its lower edge down. When the side bar first opens, Create may show only **Describe it** and **Start from**.
 - **EDGEfx: New Effect**, in the Command Palette (`Ctrl+Shift+P`), opens Create and puts the cursor in **Describe it**.
-- The book button on Create's title bar, **Open Create in the Docs**, opens the page on Create in EDGEfx's docs site.
+- The book button on Create's title bar, **Open Create in the Docs**, opens the page on Create in EDGEfx's docs site, in a tab of the editor. The tab has its own **Open in External Browser**.
 - What you type is kept while VS Code is open. Fold the view, or switch to another side bar, and the form is as you left it when you come back.
 
 {% include shot.html src="/assets/shots/edgefx/create-add-key.webp" caption="Create before an OpenAI key is set" alt="The Create view before an OpenAI key is set: Describe it, Start from, Colour, Metres across, Seconds, Name, the notice with Add Key..., and Create" shows="The Create view before an OpenAI key is set: Describe it, Start from, Colour, Metres across, Seconds, Name, the notice with Add Key..., and Create" %}
@@ -61,7 +64,7 @@ Create is the first view in EDGEfx's side bar, above **Desk**, **Project**, **Li
 | Field | What it is | Range, and what it starts at |
 |---|---|---|
 | **Describe it** | What the effect looks like, in your own words, such as `a burst of blue magic with curling sparks`. **Start from** and **Colour** follow what you type ([below](#describe-it)). **Generate** draws from these words | Empty |
-| **Start from** | How it plays, in two groups: **Plain, with one picture** and **A copy of the game's** | **One burst** |
+| **Start from** | How it plays, in groups: **Plain, with one picture**, **A copy of the game's**, and **Shatter** ([its own page](shatter.html)) | **One burst** |
 | **Colour** | **As it is**, or one of eight colours | **As it is** |
 | **Metres across** | How wide it is. Plain starts only | 0.01 to 50 m. Starts at 1.5 |
 | **Seconds** | How long each picture plays, from its start to its end. Plain starts only | 0.1 to 60 s. Starts at 2 |
@@ -70,6 +73,8 @@ Create is the first view in EDGEfx's side bar, above **Desk**, **Project**, **Li
 | **Create** | Makes the effect at once, with no picture drawn. Free | Always there |
 
 Pick one of the game's ten under **Start from** and the form changes: **Metres across**, **Seconds** and **Generate** go, and a note says the effect comes with the game's pictures. See [Start from: ten of the game's](#start-from-ten-of-the-games).
+
+Pick one of the **Shatter** starts and the form shows **Motion** and **Strength**, with a **Metres across** and **Seconds** of their own. See [Shatter a shape](shatter.html).
 
 After an effect is made, **Name** is emptied, since a name is for one effect. Your words and every other choice stay, so you can make another one straight away.
 
@@ -289,6 +294,7 @@ The new effect is on your Desk, the newest one first, and its page opens: the sa
 | Make it bigger, more, longer or faster | **Change...** | Its page | [Changing an effect](changing.html) |
 | Give it any colour | **Colour...** | Its page | [Changing an effect](changing.html) |
 | Give a part another picture | **Picture...** | Each emitter on its page | [Pictures](pictures.html) |
+| Add a part or a light, or set when a part starts | **Add Part...**, **Add Light...**, **Starts at** | Under **Parts** on its page | [Parts](parts.html) |
 | Check the game plays what the page shows | **Check the Packed Copy** | Its page | [Check and Fix](check.html) |
 | Put it in your mod, or keep it for good in [the EDGE Library](../library.html) | **Add to Project**, **Add to Library** | Its row on the Desk | [Desk, Project and Library](desk-project-library.html) |
 
@@ -344,7 +350,7 @@ More in [Troubleshooting](troubleshooting.html).
 
 ## Not in this version
 
-- **Adding or taking away parts.** Create makes a plain effect with one part, or a copy of the game's with the parts it has. A later version adds parts.
+- **More than one part at once.** Create makes a plain effect with one part, a copy of the game's with the parts it has, or a shattered shape with a part for each piece. Since 0.1.1, **Add Part...** on the new effect's page adds more: see [Parts](parts.html).
 - **Screen effects.** Create makes effects in the world only.
 - **Pictures from words for a copy of the game's in Create.** Make the copy, then use **Picture...** and **From Words...** on the part you want.
 - **Other image services.** Pictures from words are drawn by OpenAI only.
