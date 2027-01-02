@@ -182,7 +182,7 @@ window.EDGE_PHASES["REDcode"] = {
       }
      ],
      "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
-     "result": "Partly run, 2027-01-01 (EDGEweb, twice): all as expected but two things, both mended since (057ea4c) and not seen in the game yet: the box behind the text beside a perk (PO-5), and a screen asked for on a loading screen (PO-14).",
+     "result": "Partly run, 2027-01-01 (EDGEweb, three times): all as expected, the box of PO-5 and the loading screen of PO-14 too. One new fault in the third run: V could not walk once the screen had closed (PO-10's end). Mended the same day (f7078a0), not seen in the game yet.",
      "source": "REDcode docs/testing.md, \"A perk screen of one's own in the game (PT4)\""
     },
     {
@@ -264,7 +264,7 @@ window.EDGE_PHASES["REDcode"] = {
       }
      ],
      "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
-     "result": "Partly run, 2027-01-01 (EDGEweb): PR-2 passed, PR-3 for Body. In PR-5 the quest facts were 0 and asking for a perk's level from REDnode ended the game; both mended since (fed5fc8), not seen in the game yet. To run again from PR-3 on.",
+     "result": "Partly run, 2027-01-01 (EDGEweb, twice): PR-2 to PR-8 passed, after two faults mended the same day (fed5fc8). Left: PR-9 to PR-12.",
      "source": "REDcode docs/testing.md, \"New perks in the game's trees (PT5)\""
     }
    ]
