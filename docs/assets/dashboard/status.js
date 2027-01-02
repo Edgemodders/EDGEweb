@@ -11940,7 +11940,7 @@ window.EDGE_STATUS = {
      },
      {
       "id": "Release",
-      "title": "Zips, Nexus pages, changelog (tooling built 2026-11-10, never run)",
+      "title": "Zips, the Nexus page, changelog (tooling built 2026-11-10, never run; since 2027-01-01 a release carries EDGEmobile's zip alone, with the Nexus words check; the Nexus page's source drafted in nexus/)",
       "status": "planned"
      }
     ]
@@ -11973,14 +11973,14 @@ window.EDGE_STATUS = {
       "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone: written 2026-12-31 and the shared pages 2027-01-01 (each marked not released); the screenshots left, the owner's"
      },
      {
-      "what": "EDGEmobile's Nexus page, the platform only (Chooms! has none: it needs paid services)",
+      "what": "EDGEmobile's Nexus page, the platform only (Chooms! has none: it needs paid services). Its source drafted 2027-01-01 in nexus/; the page is the owner's to create",
       "refs": [
        "MB1"
       ],
       "go": true
      },
      {
-      "what": "A first run of the release workflow; README status line and badge"
+      "what": "A first run of the release workflow (set on 2027-01-01 to carry EDGEmobile's zip alone and to check the Nexus words); README status line and badge"
      },
      {
       "what": "Pairing and the installed loader checked on an iPhone (only Android tested so far)",
@@ -12171,7 +12171,7 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "MB1",
-     "what": "Create EDGEmobile's Nexus page, the platform only (Chooms! gets none since 2026-12-18: it needs paid services, which stay off Nexus)",
+     "what": "Create EDGEmobile's Nexus page, the platform only (Chooms! gets none since 2026-12-18: it needs paid services, which stay off Nexus). The text is ready in the repo since 2027-01-01: nexus/description.bbcode (paste it whole; four screenshot placeholders for your pictures) and the form's fields in nexus/README.md. Once the page exists, the EDGEmobile session pulls nexus.json",
      "since": "2026-11-16"
     },
     {
@@ -12187,7 +12187,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2027-01-01 night (EDGEweb's night run: the roadmaps in docs/design.md and docs/index.md brought up to date; the Current Tests page's versions corrected to 0.2.2 and REDnode 0.107.6; MB10's name says F6; the Docs phase in progress)",
+   "checkedBy": "EDGEmobile session, 2027-01-01 night (EDGEweb's night run: the roadmaps brought up to date; the Current Tests page's versions corrected to 0.2.2 and REDnode 0.107.6; MB10's name says F6; the Docs phase in progress; the Nexus page's source drafted, MB1's text ready; the release workflow set for the platform alone)",
    "currentTestCount": {
     "tests": 3,
     "steps": 16,
