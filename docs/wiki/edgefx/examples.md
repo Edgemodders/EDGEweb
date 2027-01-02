@@ -418,7 +418,7 @@ See what each part of an effect adds, and play it on a wall where V looks.
 | **You learn** | Play This, Where, Metres ahead of V, Stop |
 | **Needs** | The game running, V near a wall |
 
-{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="An effect's page" alt="The page of lib_fire_medium: Play Live, Stop, Where, Metres ahead of V, its summary, Clone to the Desk, Check the Packed Copy, Copy the Path, Open in REDcode, the Timeline, and emitters with Play This" shows="The page of the game's lib_fire_medium: Play Live, Stop, Where, Metres ahead of V; its summary; Clone to the Desk, Check the Packed Copy, Copy the Path, Open in REDcode; the Timeline with a light and particles; the emitters, each with Play This and its facts." %}
+{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="An effect's page" alt="The page of the game's lib_fire_medium: Play Live, Stop, Game Tab, Where and Metres ahead of V at the top; the summary that it plays on until it is stopped, with 7 emitters and 1 light; Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode; the Timeline with a light and particles; and under Parts the first part, fire_3, in plain sentences with Play This. The game's own picture is left blank in this screenshot." shows="The page of the game's lib_fire_medium: Play Live, Stop, Game Tab, Where and Metres ahead of V at the top; the summary that it plays on until it is stopped, with 7 emitters and 1 light; Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode; the Timeline with a light and particles; and under Parts the first part, fire_3, in plain sentences with Play This." %}
 
 1. Open `lib_fire_medium`'s page and press **Play Live**.
 

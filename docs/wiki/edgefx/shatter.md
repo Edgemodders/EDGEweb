@@ -13,7 +13,7 @@ reviewed: 2027-01-02
 
 It is new in EDGEfx 0.1.1, and it is part of [Create](create.html). The new effect goes on your **Desk** and its page opens, as any new effect does. Pressing **Create** costs nothing. Only **Generate**, which draws a picture for the pieces from your words, costs money.
 
-{% include shot.html src="/assets/shots/edgefx/shatter-form.png" caption="Shatter in the Create view" shows="The Create view with Sphere, 20 pieces picked under Start from, in its Shatter group: Motion set to Burst, Strength 3, Metres across 1, Seconds 4, Colour As it is, and the Generate and Create buttons." %}
+{% include shot.html src="/assets/shots/edgefx/shatter-form.png" caption="Shatter in the Create view" alt="The Create view with Sphere, 20 pieces under Start from: Colour As it is, Motion Burst: pushed out from inside, Strength 3, Metres across 1, Seconds 4, a note that each triangle of the shape is a piece, up to 90, a note that pictures from words need an OpenAI key with Add Key..., and the Create button." shows="The Create view with Sphere, 20 pieces picked under Start from: Motion set to Burst, Strength 3, Metres across 1, Seconds 4, Colour As it is. No key is added here, so it shows Add Key... and Create; with a key there is Generate too." %}
 
 | On this page | |
 |---|---|

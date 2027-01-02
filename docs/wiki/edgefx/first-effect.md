@@ -66,7 +66,7 @@ After this, the list shows at once. EDGEfx reads the effects again by itself aft
 1. In the Effects view's title bar, press the magnifying glass, **Search...**.
 2. Type `lib fire medium` and press Enter.
 
-{% include shot.html src="/assets/shots/edgefx/find.webp" caption="The search box, as it looked in 0.1.0, when it was called Find an Effect. In 0.1.1 its title is Search the Effects" alt="The Find an Effect box at the top of VS Code, with lib fire medium typed, and its hint: words it should have, such as steam, blue sparks, looping fire with sound." shows="The Search the Effects box with &quot;lib fire medium&quot; typed." %}
+{% include shot.html src="/assets/shots/edgefx/find.webp" caption="The search box" alt="The Search the Effects box at the top of VS Code with lib fire medium typed, and its hint: loose words an effect should have, such as steam, blue sparks, looping fire with sound. The Effects view in the side bar lists its kinds." shows="The Search the Effects box with &quot;lib fire medium&quot; typed." %}
 
 **You should see** only the effects that have every word you typed, four of them, with their groups open. `lib_fire_medium` is one of them. A line above the rows says `Search "lib fire medium": 4 found`.
 
@@ -87,7 +87,7 @@ Click `lib_fire_medium`.
 | **Timeline** | What the effect starts, and when. This fire has a light and particles |
 | **Parts** | Seven emitters. Each makes one part of the fire, and says in plain words what it does. Each has **Play This**, which plays that part alone. (The screenshot is from 0.1.0, when this heading said **Emitters**) |
 
-{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="The page of lib_fire_medium" alt="The page of the game's lib_fire_medium: Play Live, Stop, Where and Metres ahead of V at the top, its summary, the buttons Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode, the Timeline with a light and particles, and the emitters, each with Play This and its facts." shows="The page of the game's lib_fire_medium: Play Live, Stop, Where, Metres ahead of V; its summary; Clone to the Desk, Check the Packed Copy, Copy the Path, Open in REDcode; the Timeline (a light, particles); emitters with Play This and their facts." %}
+{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="The page of lib_fire_medium" alt="The page of the game's lib_fire_medium: Play Live, Stop, Game Tab, Where and Metres ahead of V at the top; the summary that it plays on until it is stopped, with 7 emitters and 1 light; Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode; the Timeline with a light and particles; and under Parts the first part, fire_3, in plain sentences with Play This. The game's own picture is left blank in this screenshot." shows="The page of the game's lib_fire_medium: Play Live, Stop, Game Tab, Where and Metres ahead of V at the top; the summary that it plays on until it is stopped, with 7 emitters and 1 light; Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode; the Timeline with a light and particles; and under Parts the first part, fire_3, in plain sentences with Play This." %}
 
 The pictures on an emitter are its **picture sheet**, the images its particles are drawn from. For most materials they are data, such as where the fire is and how thick, so their colours are not the colours you see in the game. (In these screenshots the game's textures are blanked, so the picture areas look empty.)
 

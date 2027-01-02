@@ -60,7 +60,7 @@ You need an assistant that speaks MCP, such as [Claude Code](https://claude.com/
 
 **Check that it worked:** ask "Find a looping steam effect with sound". The assistant should answer with effects of the game. The first search reads every effect of your game, which takes about 20 seconds. After that the list is kept until the game updates.
 
-{% include shot.html caption="Connect an Assistant (MCP)..., as it looked in 0.1.0 with only Claude Code. In 0.1.1 there is a Connect row for each assistant found, and each says whether EDGEfx is connected already" src="/assets/shots/edgefx/assistants-connect-an-assistant-mcp.png" alt="EDGEfx's Connect an Assistant (MCP) list in 0.1.0: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file, each with a line on what it does." shows="The list Connect an Assistant (MCP)... opens in VS Code: a Connect row for each assistant found, each saying whether EDGEfx is connected, its copy row, then Copy a JSON entry and Reveal the server file." %}
+{% include shot.html caption="Connect an Assistant (MCP)..., on a PC with Claude Code and Codex" src="/assets/shots/edgefx/assistants-connect-an-assistant-mcp.png" alt="EDGEfx's Connect an Assistant (MCP) list: Connect Claude Code, Connect Codex, Copy the Claude Code command, Copy the Codex command, Copy a JSON entry and Reveal the server file, each with a line on what it does." shows="The list Connect an Assistant (MCP)... opens in VS Code: a Connect row for each assistant found, each saying whether EDGEfx is connected, its copy row, then Copy a JSON entry and Reveal the server file." %}
 
 ### The rows
 
@@ -253,7 +253,7 @@ What the assistant puts on the Desk, in a project or in the Library shows in EDG
 
 `fx_describe` says an effect in the words of its page in EDGEfx.
 
-{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="An effect's page" alt="The page of the game's lib_fire_medium in EDGEfx: Play Live, Stop, Where and Metres ahead of V; its summary; Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode; the timeline with a light and particles; and its emitters in plain sentences, each with Play This." shows="The page of lib_fire_medium. fx_describe gives the assistant the same words: the summary, the timeline and each emitter." %}
+{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="An effect's page" alt="The page of the game's lib_fire_medium: Play Live, Stop, Game Tab, Where and Metres ahead of V at the top; the summary that it plays on until it is stopped, with 7 emitters and 1 light; Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode; the Timeline with a light and particles; and under Parts the first part, fire_3, in plain sentences with Play This. The game's own picture is left blank in this screenshot." shows="The page of lib_fire_medium. fx_describe gives the assistant the same words: the summary, the timeline and each part." %}
 
 `fx_check` gives the same report as **Check the Packed Copy**, as text the assistant shows you.
 

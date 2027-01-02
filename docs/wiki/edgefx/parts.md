@@ -13,7 +13,7 @@ Most of the game's effects are made in layers. A fire has seven parts: flames, h
 
 It works on your own copies only: an effect on the Desk, in your project or in the Library. The game's own effects are never changed. To start from one of them, press **Clone to the Desk** first ([Desk, Project and Library](desk-project-library.html)).
 
-{% include shot.html src="/assets/shots/edgefx/parts-on-the-page.png" caption="Parts on the page of a copy of your own" shows="The page of a purple burst made in Create, after two parts and a light were added: the Timeline with the light and a Starts at box on each row, and under Parts the buttons Add Part... and Add Light..., then each part's card with Play This, Picture..., its own Starts at and Remove." %}
+{% include shot.html src="/assets/shots/edgefx/parts-on-the-page.png" caption="Parts on the page of a copy of your own" alt="The page of Purple Burst, a copy on the Desk: it plays once for 3 s with 3 emitters and 1 light. The Timeline has the light, with Starts at and Remove, and three rows of particles, the last of which starts at 1 s. Under Parts are Add Part... and Add Light..., then the first card with Play This, Picture..., Remove and Starts at 0. The game's own picture is left blank in this screenshot." shows="The page of a purple burst made in Create, after two parts and a light were added: the Timeline with the light and a Starts at box on each row, and under Parts the buttons Add Part... and Add Light..., then each part's card with Play This, Picture..., its own Starts at and Remove." %}
 
 | On this page | |
 |---|---|

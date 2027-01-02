@@ -140,7 +140,7 @@ The reading needs REDcode, which knows where your game is. If an effect cannot b
 
 Press the magnifying glass, **Search...**, at the top of the Effects view. A box titled **Search the Effects** asks for "Loose words an effect should have, such as: steam, blue sparks, looping fire with sound". Type a few words and press `Enter`. (Before 0.1.1 this was called **Find an Effect**, and **Clear the Search** was **Show All Effects**.)
 
-{% include shot.html src="/assets/shots/edgefx/find.webp" caption="The search box, as it looked in 0.1.0, when it was called Find an Effect. In 0.1.1 its title is Search the Effects" alt="The Find an Effect box at the top of VS Code with lib fire medium typed, and the Effects view's list of kinds in the side bar." shows="The Search the Effects box with 'lib fire medium' typed." %}
+{% include shot.html src="/assets/shots/edgefx/find.webp" caption="The search box" alt="The Search the Effects box at the top of VS Code with lib fire medium typed, and its hint: loose words an effect should have, such as steam, blue sparks, looping fire with sound. The Effects view in the side bar lists its kinds." shows="The Search the Effects box with 'lib fire medium' typed." %}
 
 The list keeps only the effects that have **every** word you typed, still sorted by kind. When 60 or fewer are left, every kind and place opens, so you see them all at once.
 
@@ -204,7 +204,7 @@ The **Desk**, **Project** and **Library** have the same funnel: see [Desk, Proje
 
 Click an effect to open its page. There is one page: clicking another effect shows that one in the same tab, so browsing does not pile up tabs. The page comes back if you reload the window.
 
-{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="The page of the game's lib_fire_medium" alt="The page of lib_fire_medium: Fire, The game's effect library, its path; Play Live, Stop, Where In front of V, Metres ahead of V 8; the summary; Clone to the Desk, Check the Packed Copy, Copy the Path, Open in REDcode; a timeline with a light and particles; and the first emitters, fire_3 and heat, each with Play This and its facts. The game's pictures are left blank in this screenshot." shows="An effect's page with its play controls, summary, buttons, timeline and the first emitters." %}
+{% include shot.html src="/assets/shots/edgefx/effect-page.webp" caption="The page of the game's lib_fire_medium" alt="The page of the game's lib_fire_medium: Play Live, Stop, Game Tab, Where and Metres ahead of V at the top; the summary that it plays on until it is stopped, with 7 emitters and 1 light; Clone to the Desk, Check the Packed Copy, Copy the Path and Open in REDcode; the Timeline with a light and particles; and under Parts the first part, fire_3, in plain sentences with Play This. The game's own picture is left blank in this screenshot." shows="An effect's page with its play controls, summary, buttons, timeline and the first part." %}
 
 The game's own pictures are left blank in these screenshots. In VS Code you see them.
 
