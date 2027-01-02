@@ -182,12 +182,12 @@ window.EDGE_PHASES["REDcode"] = {
       }
      ],
      "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
-     "result": "Partly run, 2027-01-01 (EDGEweb): PO-1, PO-4, PO-6 to PO-8 and PO-11 as expected, the others in part. Seven faults in how the screen shows and opens, all mended the same day (117d830) and compiled, not seen in the game since. To run again: PO-2, PO-3, PO-5, PO-9, PO-10 and PO-12 to PO-14.",
+     "result": "Partly run, 2027-01-01 (EDGEweb, twice): all as expected but two things, both mended since (057ea4c) and not seen in the game yet: the box behind the text beside a perk (PO-5), and a screen asked for on a loading screen (PO-14).",
      "source": "REDcode docs/testing.md, \"A perk screen of one's own in the game (PT4)\""
     },
     {
      "name": "Perk Trees (PT5) PR-1 to PR-12: new perks in the game, over saves, a reset, a save made without the mod, and the mod's next version",
-     "status": "not run",
+     "status": "partly run",
      "ranBy": "script",
      "where": "in the game",
      "time": "about 45 minutes, with four starts after the first",
@@ -210,7 +210,7 @@ window.EDGE_PHASES["REDcode"] = {
       {
        "n": "PR-2",
        "do": "Quit. Put **EDGE Perk Fresh Test** in, start the game and load the save. Open **Body**",
-       "expect": "Three new small perks in the bottom row: **EDGE Code** and **EDGE Second** at the left, with an empty place between them, and **EDGE First** at the right of **Fury Road**, joined to it. Everything V had is as in PR-1, points too. **Look:** do the new ones look like the game's own?"
+       "expect": "Three new small perks in the bottom row: **EDGE Code** and **EDGE Second** at the left, with an empty place between them, and **EDGE First** at the left of **Fury Road**, the large one at the right, joined to it. Everything V had is as in PR-1, points too. **Look:** do the new ones look like the game's own?"
       },
       {
        "n": "PR-3",
@@ -264,7 +264,7 @@ window.EDGE_PHASES["REDcode"] = {
       }
      ],
      "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
-     "result": "Not run in the game. The mod is written by the editor's own code and compiles with the game's own script compiler.",
+     "result": "Partly run, 2027-01-01 (EDGEweb): PR-2 passed, PR-3 for Body. In PR-5 the quest facts were 0 and asking for a perk's level from REDnode ended the game; both mended since (fed5fc8), not seen in the game yet. To run again from PR-3 on.",
      "source": "REDcode docs/testing.md, \"New perks in the game's trees (PT5)\""
     }
    ]
