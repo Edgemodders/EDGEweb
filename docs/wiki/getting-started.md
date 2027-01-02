@@ -38,7 +38,7 @@ REDagent and EDGEchat are both AI assistants. The difference is where they are a
 | Get the editor tools in one install | [EDGEkit](edgekit/) | The app: [Install the app](edgekit/install.html). Already use VS Code: [Install the extension pack](edgekit/install-pack.html) |
 | Recolor clothes, or make a new material from my words | [EDGEmat](edgemat/) | [Install EDGEmat](edgemat/install.html), then [Tutorial: recolor a jacket](edgemat/tutorial-recolor.html) |
 | Change one of the game's quickhacks, or make a new one | [EDGEhack](edgehack/) | [Install and set up EDGEhack](edgehack/install.html), then [Change a game quickhack](edgehack/edit-quickhack.html) |
-| Turn a 3D model, or my own words, into a prop for the game | [EDGEfab](edgefab/) | [Install and set up EDGEfab](edgefab/install.html), then [Your first prop](edgefab/first-prop.html) |
+| Turn a 3D model, or my own words, into a prop for the game, or make a building, a car look or something V wears | [EDGEfab](edgefab/) | [Install and set up EDGEfab](edgefab/install.html), then [Your first prop](edgefab/first-prop.html) |
 | Change one of the game's effects: a fire, sparks, smoke | [EDGEfx](edgefx/) | [Install and set up EDGEfx](edgefx/install.html), then [Your first effect](edgefx/first-effect.html) |
 | Change or make an animation | [EDGEanim](edgeanim/) | [Install and set up EDGEanim](edgeanim/install.html), then [Try it](edgeanim/try-it.html) |
 | Change how something in the game sounds | [EDGEwave](edgewave/) | [Install and set up EDGEwave](edgewave/install.html), then [Tutorial: your first sound mod](edgewave/tutorial.html) |

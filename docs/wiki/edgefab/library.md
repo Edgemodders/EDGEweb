@@ -2,9 +2,9 @@
 title: The Library in EDGEfab
 nav_title: The Library
 section: EDGEfab
-order: 7
+order: 14
 description: "Keep props in the EDGE Library for every mod you make: setting it up, Add to Library, the Library view, changing a prop and updating it, and refreshing a project."
-reviewed: 2026-11-17
+reviewed: 2027-01-02
 ---
 
 # The <span class="y">Library</span>
@@ -51,6 +51,7 @@ Then EDGEfab builds the prop's game files into the Library item, as [Add to Proj
 |---|---|
 | The prop needs a size | **Set Size** first if the Desk says the size is unknown |
 | Its name must be free | Two Library props can't share a game name. Rename one |
+| What goes in | Its game materials, looks and motion too. The game's own props, cars and buildings can't be added yet |
 | The Desk copy stays | It now shows **In the Library, version 1** |
 
 ## The Library view
@@ -59,10 +60,13 @@ Then EDGEfab builds the prop's game files into the Library item, as [Add to Proj
 |---|---|
 | **Your folders** | As they are on disk |
 | **Props** | Each opens to its version, size and parts |
+| **Weathering recipes** | Yours, for **Weather a Part**: see [Recipes](looks.html#recipes) |
 | **Other tools' items** | Scenes, quickhacks and game files set aside by other EDGE tools. EDGEfab lists them but doesn't open them |
-| **Model files** | `.glb`, `.fbx` and `.blend` files you keep to convert later. On a `.glb`: **Make a Prop** |
+| **Model files** | `.glb`, `.fbx` and `.blend` files you keep to convert later: **Make a Prop** ([Blender](blender.html) is needed for all but `.glb`) |
 
 On a prop: **Add to Project**, **Open in 3D**, **Edit on the Desk** and **Reveal in File Explorer**.
+
+**Filter...** and **Search...** work as [on the Desk](desk.html#search-and-filter).
 
 You can also manage the folder in Windows' File Explorer: move, rename and delete folders as you like. Press **Refresh the Library** afterwards.
 

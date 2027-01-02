@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEfab
 order: 1
 description: "What EDGEfab needs, how to install it, the first start, and setting up your Tripo and OpenAI keys and your Tripo plan."
-reviewed: 2026-11-22
+reviewed: 2027-01-02
 ---
 
 # Install and <span class="y">set up</span>
@@ -26,9 +26,19 @@ reviewed: 2026-11-22
 | [VS Code](https://code.visualstudio.com/) 1.70 or later, VSCodium, or the [EDGEkit app](../edgekit/) | EDGEfab runs inside the editor | |
 | [REDcode](../redcode/install.html) | Add to Project, packing the mod, the 3D view | It brings [REDbridge](../redbridge/), which writes the game's files. EDGEfab uses REDcode's game folder, so there is nothing more to set up |
 | Cyberpunk 2077, version 2.5 | Add to Project reads one game file as a starting point | |
+| [EDGEmat](../edgemat/) 0.4 or later | Weathered looks in a project, and changing a material by hand | Optional |
+| [Blender](https://www.blender.org/) | Blender, FBX and OBJ files, Fix Mesh, Edit in Blender | Optional. See [Which Blender](blender.html#which-blender) |
 | A [Tripo](https://platform.tripo3d.ai/) API key | 3D models made from words | Your own, with credits. Not needed for a model you bring yourself |
 | An [OpenAI](https://platform.openai.com/) API key | The picture drawn first | Optional, your own |
-| [EDGEbuilder](../edgebuilder/) on [REDnode](../rednode/) | Placing the prop in the game | Optional for making props, needed to place them |
+| [EDGEbuilder](../edgebuilder/) on [REDnode](../rednode/) | Placing the prop in the game | Optional for making props, needed to place them. REDnode also runs the [Shadow Box](shadow-box.html) |
+
+Some mods you make need a framework in the game too, for you and your players:
+
+| Your mod has | It needs |
+|---|---|
+| Props | Nothing more |
+| A building in the city | [ArchiveXL](https://www.nexusmods.com/cyberpunk2077/mods/4198) |
+| A car of your own, or something V wears | ArchiveXL, [TweakXL](https://www.nexusmods.com/cyberpunk2077/mods/4197) and [redscript](https://www.nexusmods.com/cyberpunk2077/mods/1511) |
 
 ## Install
 
@@ -40,14 +50,16 @@ reviewed: 2026-11-22
 
 ## The first start
 
-Click the **EF** icon in the activity bar, the strip of icons at the far left. Two views open in the side bar:
+Click the **EF** icon in the activity bar, the strip of icons at the far left. Four views open in the side bar:
 
 | View | Shows at first |
 |---|---|
-| **Desk** | Two buttons, **Import a GLB...** and **Generate from Words...**, with a line on what EDGEfab does |
+| **Desk** | Two buttons, **Import a Model...** and **Generate from Words...**, with a line on what EDGEfab does |
+| **Project** | What the project open in REDcode holds for EDGEfab: see [the Project view](add-to-project.html#the-project-view) |
 | **Library** | **Set Up the Library...**, if no EDGE tool has set the Library up on this PC yet. The Library is optional |
+| **Game Assets** | The game's own meshes: see [Game Assets](game-things.html#the-game-assets-view) |
 
-{% include shot.html caption="EDGEfab's views at the first start" src="/assets/shots/edgefab/install-first-start.png" alt="The EDGEfab side bar with an empty Desk showing the Import a GLB and Generate from Words buttons, and the Library view below it with Set Up the Library." shows="The EDGEfab side bar at the first start: an empty Desk with the Import a GLB and Generate from Words buttons, and the Library view below it." %}
+{% include shot.html caption="EDGEfab's views at the first start" shows="The EDGEfab side bar at the first start: an empty Desk with the Import a Model and Generate from Words buttons, and the Project, Library and Game Assets views below it." %}
 
 Nothing is asked until you make something. To check the install without a key, right-click any `.glb` file in VS Code's Explorer and choose **Make a Prop (EDGEfab)**: it appears on the Desk in under a minute.
 

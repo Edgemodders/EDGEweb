@@ -2,9 +2,9 @@
 title: EDGEfab and AI assistants
 nav_title: Assistants
 section: EDGEfab
-order: 8
+order: 15
 description: "Let Claude make props for you with EDGEfab: what to ask, connecting Claude Code, the keys the server needs, using it beside EDGEchat, every tool with examples, and other assistants."
-reviewed: 2026-11-25
+reviewed: 2027-01-02
 ---
 
 # EDGEfab and <span class="y">assistants</span>
@@ -20,7 +20,7 @@ It works because EDGEfab comes with an **MCP server**: a small program that offe
 | [Keys for the server](#keys-for-the-server) | Only for making things from words |
 | [EDGEfab with EDGEchat](#edgefab-with-edgechat) | The whole trip, from words to the game |
 | [A prop by chat, step by step](#a-prop-by-chat-step-by-step) | A worked example |
-| [The tools](#the-tools) | All twelve, with what they take |
+| [The tools](#the-tools) | All of them, with what they take |
 | [Other assistants](#other-assistants) | Agents in VS Code, other clients, npm |
 | [Good to know](#good-to-know) | Cost, privacy, and what it can write |
 
@@ -37,6 +37,11 @@ It works because EDGEfab comes with an **MCP server**: a small program that offe
 | "Rename it Neon vending machine and add it to my project `D:\Mods\NeonProps`." | The game files, in your project | No |
 | "Put the oil drum in my Library, under Production/Props." | A Library prop, ready for any project | No |
 | "Which props in `D:\Mods\NeonProps` are newer in the Library? Update them." | The list, then the newer ones copied in | No |
+| "Match my vending machine's parts to game materials, and tell me why you picked each." | A game material on each part that is one surface, pictures left alone | No |
+| "Weather the barrel's body as if it stood in the harbour for years." | A new look, the clean one kept | No |
+| "Make a four-storey Kabuki corner block with a shop, and stand it where V is." | A building, placed in your project. It reads V's place through REDnode | No |
+| "Give the Type-66 a dark blue look with rust on the edges, and add it to my project." | A car of its own in your mod | No |
+| "Put the watch on V's left wrist and make it an item called Night Watch." | The prop fitted on both bodies, an item at the next Add to Project | No |
 | "How many Tripo credits do I have?" | Your balance, and the plan recorded. Never the key | Tripo |
 
 Claude works on the same [Desk](desk.html) and [Library](library.html) as the extension. A picture Claude draws shows in the Pictures tab at once, and a prop you made by hand is there for Claude.
@@ -48,7 +53,7 @@ Claude works on the same [Desk](desk.html) and [Library](library.html) as the ex
 The server comes with the EDGEfab extension. You need Claude Code installed.
 
 1. In VS Code, open the command palette (`Ctrl+Shift+P`) and run **EDGEfab: Connect an Assistant (MCP)...**.
-2. Choose **Connect Claude Code**.
+2. Choose **Claude Code**. Its row says whether EDGEfab is connected already.
 3. Start a **new** Claude Code session. A session that was already open doesn't see the new tools.
 
 | What you should see | |
@@ -56,7 +61,7 @@ The server comes with the EDGEfab extension. You need Claude Code installed.
 | After step 2 | "EDGEfab is connected to Claude Code. Start a new Claude Code session and ask it to make a prop." |
 | After step 3 | Ask "Which EDGEfab tools do you have?": Claude lists tools whose names start with `fab_`. Or run `claude mcp list` in a terminal: `edgefab` shows as connected |
 
-{% include shot.html caption="Connect an Assistant" src="/assets/shots/edgefab/assistants-connect.png" alt="The Connect an Assistant (MCP) list: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file." shows="The Connect an Assistant (MCP) list in VS Code: Connect Claude Code, Copy the Claude Code command, Copy a JSON entry and Reveal the server file." %}
+{% include shot.html caption="Connect an Assistant" shows="The Connect an Assistant (MCP) list in VS Code: a row for each assistant found on the PC, with whether EDGEfab is connected, and the rows to copy a command or a JSON entry." %}
 
 This connects EDGEfab for every Claude Code session on your PC, whichever folder you start it in. Connecting again replaces the earlier connection. You don't need to install anything else: without [Node.js](https://nodejs.org/) 20 or later, the server runs with the copy built into VS Code.
 
@@ -100,7 +105,8 @@ Together they cover the whole trip from a sentence to the prop standing in the g
 |---|---|---|
 | Draw it, make it 3D, size it, glow, rename | **EDGEfab** (`fab_` tools) | EDGEchat, or Connect an Assistant |
 | Add it to the project | **EDGEfab** | EDGEchat, or Connect an Assistant |
-| Give one part a game material | [EDGEmat](../edgemat/assistants.html) (`mat_` tools) | EDGEchat |
+| Give its parts game materials, weather it | **EDGEfab** | EDGEchat, or Connect an Assistant |
+| Make a material of your own | [EDGEmat](../edgemat/assistants.html) (`mat_` tools) | EDGEchat |
 | Pack the project into a mod | [REDcode](../redcode/assistants.html) | EDGEchat |
 | Install the mod, or turn it off | [EDGEdeck](../edgedeck/assistants.html) | EDGEchat |
 | Swap it into the running game, spawn it, look at it | [REDnode](../rednode/agents.html) | EDGEchat |
@@ -114,7 +120,7 @@ REDnode asks for your OK inside the game before the first swap. To be asked befo
 | Good to know | |
 |---|---|
 | Install EDGEchat | [Install and connect](../edgechat/install.html). `/edge:setup` checks its seven connections |
-| Game materials on a part | Asked through EDGEmat's tools. Seen in the game once: [Add to Project](add-to-project.html#game-materials-on-a-part) |
+| Game materials on a part | EDGEfab's own `fab_material` does it on the Desk: [Game materials](materials.html) |
 | All EDGE connections, side by side | [Connect Claude Code](../connect-claude-code.html) |
 
 ## A prop by chat, step by step
@@ -167,11 +173,21 @@ You never have to name a tool: ask in plain words and the assistant picks.
 | Tool | Does | Same as | Key |
 |---|---|---|---|
 | `fab_picture` | Draws an object from four sides. With `prop` and `from`, changes that picture by words. With `prop` alone, draws a new one into the same prop | [Pictures](pictures.html) | OpenAI |
-| `fab_make` | Makes a prop: `from: "file"` (a `.glb`), `from: "picture"` (a picture, any of them with `take`), or `from: "tripo"` (words alone) | Import a GLB, [Generate 3D Model](models.html) | Tripo, except from a file |
+| `fab_make` | Makes a prop: `from: "file"` (a `.glb`, or a `.blend`, `.fbx` or `.obj` with Blender), `from: "picture"` (a picture, any of them with `take`), or `from: "tripo"` (words alone) | Import a Model, [Generate 3D Model](models.html) | Tripo, except from a file |
 | `fab_size` | Sets a prop's height in metres | [Set Size](models.html#size) | |
 | `fab_glow` | `paint` makes painted lights glow, `strength` sets how strongly, `off` stops it | [Glow](models.html#glow) | |
 | `fab_desk` | Lists the Desk: each prop's name, size, parts, pictures and license | [The Desk](desk.html) | |
 | `fab_rename` | Renames a prop, its files and materials too | [Rename](desk.html#rename) | |
+| `fab_fix` | Tidies a prop's shape with Blender, or undoes it | [Fix Mesh](blender.html#fix-mesh) | |
+| `fab_edit` | Opens a prop in Blender, takes its saves back, says what the last save gave, or undoes the edits | [Edit in Blender](blender.html#edit-in-blender) | |
+| `fab_material` | Shows each part, finds the game's surfaces, sets one, matches every part, sorts painted wear and drawings, keeps a spot as painted | [Game materials](materials.html) | |
+| `fab_weather`, `fab_decal` | Weathering or one of the game's decals, as a new look. Recipes too | [Looks](looks.html) | |
+| `fab_motion` | Makes a prop or a part move by itself | [Add Motion](looks.html#add-motion) | |
+| `fab_wear` | Places a prop on V's two bodies, and names the item | [Things V wears](wearables.html) | |
+| `fab_open` | Finds one of the game's own props and puts it on the Desk. Lists what a project holds | [A game prop](game-things.html#a-game-prop) | |
+| `fab_vehicle`, `fab_vehicle_look` | A game car and its looks, and a look of your own, into a project | [A game car](game-things.html#a-game-car) | |
+| `fab_building` | Kits, a building from words, its changes, and its place in the city | [Buildings](buildings.html) | |
+| `fab_shadowbox` | Shows a prop or a car in the Shadow Box. Installs the box, when you ask | [The Shadow Box](shadow-box.html) | |
 | `fab_add` | Puts a prop into a project, from the Desk or from the Library. Adding it again keeps the materials that didn't change and the parts given another material | [Add to Project](add-to-project.html) | |
 | `fab_library` | Lists a Library folder. Sets the Library's folder or your game folder, when you say where | [The Library](library.html) | |
 | `fab_library_add` | Adds a Desk prop to the Library, or updates it there | Add to Library | |
@@ -194,8 +210,9 @@ What the main tools take:
 | Assistant | How |
 |---|---|
 | Agents inside VS Code 1.101 or later | Nothing to do: VS Code lists EDGEfab among its MCP servers. For pictures and models it needs the same Windows environment variables |
-| Another MCP client | **Connect an Assistant (MCP)...**, **Copy a JSON entry**, for the client's settings file |
-| Without VS Code | From the release on, the same server is on npm as `@edgemodders/edgefab-mcp`. It needs Node.js 20 or later |
+| Codex, Claude Desktop, Gemini CLI, Cursor, Windsurf, OpenCode | **Connect an Assistant (MCP)...** has a row for each one it finds on your PC. For all but Codex it adds its entry to the app's own settings file, and keeps a copy of the file beside it. Close Claude Desktop first. Codex asks you before the tools that can cost credits |
+| Another MCP client | **Copy a JSON entry** in the same list, for the client's settings file |
+| Without VS Code | The same server is on npm as `@edgemodders/edgefab-mcp`. It needs Node.js 20 or later |
 
 The JSON entry looks like this:
 
@@ -213,7 +230,7 @@ The server file is at `%LOCALAPPDATA%\EDGEfab\mcp\edgefab-mcp.cjs`, the same pat
 ## Good to know
 
 - **It spends your credit.** `fab_picture` costs a few cents of OpenAI credit each time. `fab_make` from a picture or from words costs Tripo credits. The server tells Claude the cost, and Claude should tell you before it pays. If you want to be asked every time, say so at the start: "ask me before anything that costs credits".
-- **It never changes the game.** The server writes only onto the Desk, into the Library, and into the project you name.
+- **It doesn't change the game's own files.** The server writes onto the Desk, into the Library, and into the project you name. Only `fab_shadowbox` puts something in the game folder: the Shadow Box, when you ask for it, and a preview of what you show.
 - **No telemetry.** Its only network calls go to OpenAI and Tripo, with your keys, when you ask for a picture or a model. Claude Code talks to Claude with your own account.
 - **While it adds a prop**, the server starts its own REDbridge. That is normal.
 - Connected, but Claude doesn't see the tools, or a key isn't found? See [Troubleshooting](troubleshooting.html#assistants).

@@ -9,7 +9,7 @@ reviewed: 2026-12-29
 
 # The EDGE <span class="y">Library</span>
 
-The **EDGE Library** is one folder of your own where the EDGE tools keep your work for good, outside any single mod. Today it holds EDGEbuilder's scenes and bakes, EDGEhack's quickhacks, EDGEwave's sounds, and game files you set aside from REDcode. Props from [EDGEfab](edgefab/library.html), the asset maker, are built and come with its first release, which is not out yet.
+The **EDGE Library** is one folder of your own where the EDGE tools keep your work for good, outside any single mod. Today it holds EDGEbuilder's scenes and bakes, EDGEhack's quickhacks, EDGEwave's sounds, and game files you set aside from REDcode. [EDGEfab](edgefab/library.html), the asset maker, adds props and weathering recipes.
 
 When you make a mod, you copy what it needs out of the Library into the mod's project. Several mods can use the same item.
 
@@ -56,7 +56,7 @@ The first tool that needs the Library asks where to put it and offers **`Documen
 | **Scene** | [EDGEbuilder](edgebuilder/scenes.html) | `market_square.scene.json`: the objects you placed, where they are and their groups | Yes |
 | **Bake** | [EDGEbuilder](edgebuilder/baking.html#bakes-in-the-library) | `market_square.bake`: a folder with the game files that put one or more scenes in the world, and a note of what they were baked from | Yes |
 | **Quickhack** | [EDGEhack](edgehack/desk-library.html) | `overclock_plus.quickhack.asset`: a quickhack you made or changed, with its icons. It has no game files of its own: they are written into a project when you add it to one | Yes |
-| **Weathering recipe** | [EDGEfab](edgefab/library.html) | `rusty_harbour_metal.weathering.asset`: a weathered look you liked (rusty edges, grime in the corners, dust on top), to put on any part of any prop later. It has no game files of its own: EDGEfab makes them for each part when you use the recipe | Not yet: planned in EDGEfab |
+| **Weathering recipe** | [EDGEfab](edgefab/library.html) | `rusty_harbour_metal.weathering.asset`: a weathered look you liked (rusty edges, grime in the corners, dust on top), to put on any part of any prop later. It has no game files of its own: EDGEfab makes them for each part when you use the recipe | In EDGEfab 0.2.2 |
 | **Effect** | [EDGEfx](edgefx/desk-project-library.html), the effects editor | `blue_sparks.effect.asset`: an effect you made from one of the game's, such as a blue version of its sparks, with its game file, to take into any project later. In a project it goes under your mod's own `fx` folder, so two mods never ship the same file | Yes, since EDGEfx 0.1.0 |
 | **Character** | EDGEnpc, the character designer | `street_medic.character.asset`: a person you designed (face, hair, makeup and clothes), to add to any project later as a character the game can spawn. It has no game files of its own: EDGEnpc writes them when you add it to a project | Not yet: planned in EDGEnpc |
 | **Quest** | [EDGEquest](edgequest/index.html) | `lost_shard.quest.asset`: a quest you wrote (its story file, and its voice takes if it has some), to start other quests from or to share with other modders. It has no game files of its own: EDGEquest makes them in each project you add it to | Not yet: planned in EDGEquest |

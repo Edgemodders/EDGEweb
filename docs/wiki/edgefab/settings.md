@@ -2,18 +2,18 @@
 title: EDGEfab settings and commands
 nav_title: Settings and commands
 section: EDGEfab
-order: 9
+order: 16
 description: "Every EDGEfab setting, command, button and menu entry, the environment variables it reads, and where it keeps its files."
-reviewed: 2026-11-25
+reviewed: 2027-01-02
 ---
 
 # Settings and <span class="y">commands</span>
 
 | On this page | |
 |---|---|
-| [Settings](#settings) | Two of them |
+| [Settings](#settings) | |
 | [Commands in the palette](#commands-in-the-palette) | `Ctrl+Shift+P`, then type EDGEfab |
-| [Buttons and menus](#buttons-and-menus) | The Desk, the Pictures tab, the Library, the Explorer |
+| [Buttons and menus](#buttons-and-menus) | The views, the Pictures tab, the Explorer, REDcode |
 | [Environment variables](#environment-variables) | Keys, mostly for assistants |
 | [Where EDGEfab keeps things](#where-edgefab-keeps-things) | Folders |
 
@@ -25,6 +25,10 @@ Open VS Code's Settings (`Ctrl+,`) and search for **EDGEfab**.
 |---|---|---|---|
 | **Collision** (`edgefab.collision`) | `physical`, `box`, `none` | `physical` | How a prop added to a project is solid: see [Collision](add-to-project.html#collision) |
 | **Generate In Parts** (`edgefab.generateInParts`) | on, off | on | Generated models come in named parts, a material each. Costs Tripo 20 to 30 credits more, and EDGEfab asks the height: see [Parts](models.html#parts) |
+| **Replace All Materials** (`edgefab.replaceAllMaterials`) | on, off | off | [Match Materials](materials.html#match-materials) also changes parts that have a game material already. Locked parts never change |
+| **Unlock Cars** (`edgefab.unlockCars`) | on, off | on | A car look in a project comes with a script that makes the car V's: see [The car in your mod](game-things.html#the-car-in-your-mod) |
+| **Give Worn Items** (`edgefab.giveWornItems`) | on, off | on | Something V wears comes with a script that gives V the item once: see [Make it an item](wearables.html#make-it-an-item) |
+| **Blender Path** (`edgefab.blenderPath`) | a path | empty | Where Blender is. Empty, EDGEfab finds it: see [Which Blender](blender.html#which-blender) |
 
 In `settings.json`:
 
@@ -47,12 +51,16 @@ Three more choices are kept by EDGEfab itself, not in VS Code's settings, becaus
 
 | Command | Does |
 |---|---|
-| **EDGEfab: Import a GLB...** | A model of your own onto the Desk |
+| **EDGEfab: Import a Model...** | A model of your own onto the Desk |
 | **EDGEfab: Generate from Words...** | A picture first, or straight to 3D |
+| **EDGEfab: Open a Game Prop...**, **Open a Game Car...** | One of the game's own onto the Desk |
+| **EDGEfab: Make a Building...**, **Building Kits...** | [Buildings](buildings.html) |
+| **EDGEfab: Stop Watching Blender** | Ends [Edit in Blender](blender.html#edit-in-blender). Also on the status bar |
+| **EDGEfab: Open the Wiki** | This section, in an editor tab |
 | **EDGEfab: Set Tripo Key**, **Clear Tripo Key** | Your Tripo key, in REDcode's Keys (Clear points you to REDcode's Keys view) |
 | **EDGEfab: Set OpenAI Key**, **Clear OpenAI Key** | Your OpenAI key, the same way |
 | **EDGEfab: Set Tripo Plan (Paid or Free)** | Which plan your Tripo key is on |
-| **EDGEfab: Connect an Assistant (MCP)...** | Connects Claude Code, or copies what another assistant needs: see [Assistants](assistants.html) |
+| **EDGEfab: Connect an Assistant (MCP)...** | Connects Claude Code and the other assistants on your PC: see [Assistants](assistants.html) |
 | **EDGEfab: Set the Library Folder...** | Where the EDGE Library lives |
 | **EDGEfab: Set Your Folder in Game Paths...** | Your own folder for Library props' game files |
 | **EDGEfab: Refresh Project from Library...** | Newer Library versions into the open project |
@@ -66,9 +74,11 @@ EDGEfab has no keyboard shortcuts of its own, except `Ctrl+Enter` in the Picture
 
 | Where | Entry |
 |---|---|
-| Top of the view | **Import a GLB...**, **Generate from Words...**, **Refresh** |
-| On a model's line | **Open in 3D**, **Add to Project** |
-| A model's right-click menu | **Add to Project**, **Add to Library...**, **Open in 3D**, **Open Tripo's Preview**, **Reveal in File Explorer**, **Set Size...**, **Make the Painted Lights Glow...**, **Glow Strength...** and **Stop the Glow** (when it glows), **Rename...**, **Delete** |
+| Top of the view | **Import a Model...**, **Generate from Words...**, **Filter...**, **Search...**, **Refresh**, and the book button for the wiki. Under **`...`**: **Open a Game Prop...**, **Open a Game Car...**, **Make a Building...**, **Building Kits...**, **Connect an Assistant (MCP)...** |
+| A model's right-click menu | **Add to Project**, **Add to Library...**, **Open in 3D**, **Open Tripo's Preview**, **Reveal in File Explorer**, **Set Size...**, **Make the Painted Lights Glow...**, **Glow Strength...** and **Stop the Glow** (when it glows), **Match Materials**, **Use a Game Material...**, **Weather a Part...**, **Put a Decal On...**, **Add Motion...**, **Fit on Body...**, **Fix Mesh**, **Edit in Blender**, **View in Shadow Box**, **Rename...**, **Delete** |
+| A part's right-click menu | **Use a Game Material...**, **Edit in EDGEmat**, **Painted On...**, **Lock**, **Add Motion...** |
+| A car's right-click menu | **Switch Look...**, **Change Look...**, **Delete a Look...**, **View in Shadow Box** |
+| A building's right-click menu | **Change Building...**, **Undo Building Change**, **Place in the City...** |
 | On a picture's line | **Generate 3D Model...**, **Open the Pictures** |
 | A picture's right-click menu | **Generate 3D Model...**, **Edit Picture...**, **Open the Pictures**, **Reveal in File Explorer**, **Rename...**, **Delete** |
 
@@ -85,15 +95,29 @@ EDGEfab has no keyboard shortcuts of its own, except `Ctrl+Enter` in the Picture
 
 | Where | Entry |
 |---|---|
-| Top of the view | **Refresh Project from Library...**, **Refresh the Library**, and under **`...`**: **Set the Library Folder...**, **Set Your Folder in Game Paths...** |
+| Top of the view | **Filter...**, **Search...**, **Refresh Project from Library...**, **Refresh the Library**, and under **`...`**: **Set the Library Folder...**, **Set Your Folder in Game Paths...** |
 | A prop's right-click menu | **Add to Project**, **Open in 3D**, **Edit on the Desk**, **Reveal in File Explorer** |
-| A `.glb` file's right-click menu | **Make a Prop**, **Reveal in File Explorer** |
+| A model file's right-click menu | **Make a Prop**, **Reveal in File Explorer** |
+
+**Project and Game Assets**
+
+| Where | Entry |
+|---|---|
+| [Project view](add-to-project.html#the-project-view) | **Filter...**, and on a prop **Open in EDGEmat**, **Reveal in REDcode**, **Copy Entity Path** |
+| [Game Assets](game-things.html#the-game-assets-view) | **Filter...**, **Search...**, and on a mesh **Add to Desk**, **View in REDcode**, **Copy Game Path**, **View in Shadow Box** |
+
+**REDcode**
+
+| Where | Entry |
+|---|---|
+| The cube button on its 3D view | **Open in EDGEfab** |
+| A mesh in its Game Assets and Project views | **Open in EDGEfab** |
 
 **VS Code's Explorer**
 
 | Where | Entry |
 |---|---|
-| Right-click a `.glb` or `.gltf` file | **Make a Prop (EDGEfab)** |
+| Right-click a `.glb`, `.gltf`, `.blend`, `.fbx` or `.obj` file | **Make a Prop (EDGEfab)** |
 
 ## Environment variables
 
@@ -109,7 +133,8 @@ You don't need them: the extension and the MCP server both read REDcode's Keys. 
 
 | What | Where |
 |---|---|
-| The Desk | `%LOCALAPPDATA%\EDGEfab\desk\<name>.prop.asset` |
+| The Desk | `%LOCALAPPDATA%\EDGEfab\desk\<name>.prop.asset`. A car is a `.vehicle.asset`, a building a `.building.asset` |
+| What it made once from your game's files | `kits`, `dolls` and `preview` beside the Desk. Safe to delete: EDGEfab makes them again |
 | The MCP server | `%LOCALAPPDATA%\EDGEfab\mcp\edgefab-mcp.cjs` |
 | Your Tripo plan and your game folder name | In `%LOCALAPPDATA%\EDGEfab` |
 | Where the Library is | `%APPDATA%\EDGE\library.json`, shared by every EDGE tool |

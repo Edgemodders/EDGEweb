@@ -4,7 +4,7 @@ nav_title: 3D models
 section: EDGEfab
 order: 5
 description: "From a picture to a 3D model: Generate 3D Model, the detail choices and what they cost, parts, size, what EDGEfab does to make a model fit the game, glow, and the 3D view."
-reviewed: 2026-11-17
+reviewed: 2027-01-02
 ---
 
 # 3D <span class="y">models</span>
@@ -55,9 +55,11 @@ The first time, EDGEfab asks for your Tripo key and your plan: see [Install and 
 
 ## Parts
 
-By default a generated model comes **in parts**: a few named pieces such as `body`, `front`, `back`, `base`, `glass` and `details`, each with its own material and its own texture. That is what lets you give one part a different look later, such as car paint on the body or real glass on the shelves: see [game materials on a part](add-to-project.html#game-materials-on-a-part).
+By default a generated model comes **in parts**: a few named pieces such as `body`, `front`, `back`, `base`, `glass` and `details`, each with its own material and its own texture. That is what lets you give one part a different look later, such as car paint on the body or real glass on the shelves: see [Game materials](materials.html).
 
-Tripo sends dozens of small pieces (79 for one vending machine). EDGEfab groups them into at most ten parts, names each by where it sits, and packs each part's textures into one picture. A model you import with many pieces is grouped the same way.
+Tripo sends dozens of small pieces (79 for one vending machine). EDGEfab groups them into at most ten parts, names each by where it sits, and packs each part's textures into one picture. 
+
+A model you import keeps up to **32 pieces** with their own materials as parts, such as a building divided into parts on Tripo's site. With more, they are grouped the same way.
 
 The price of parts: about 20 credits more, and Tripo gives such models **no real size**. That is why EDGEfab asks how tall the object is.
 
@@ -84,8 +86,9 @@ Every model, generated or your own, is prepared the same way. The Desk lists wha
 | Makes **three levels of detail**: full, a half and a fifth of the triangles | The game switches to the simpler ones with distance, so the prop costs less to draw. They keep to the texture, so flat panels stay clean |
 | Simplifies a part over **65,535 vertices** | The game's limit for one part. A raw Tripo model can have 1.4 million triangles. The Desk says when it did |
 | Writes the textures out, by kind | Color, roughness and metal, and bumps, for the game materials made by Add to Project |
+| Makes a model without normals smooth, with sharp edges kept | So curved surfaces don't look faceted |
 | Groups many pieces into named **parts** | A material each, so one part can change |
-| **Turns Tripo's models a quarter** | Tripo's models face sideways. The game's props face forward |
+| **Turns it to face forward** | Tripo's models face sideways, and other models face the other way from the game's props |
 | Adds **back faces** to thin, open parts | The game draws one side of a surface, so an open shell would be see-through from behind |
 | Keeps a **glow** the model already has | A model from Blender or a store with glowing materials keeps its glow color, strength and map |
 
@@ -135,7 +138,8 @@ Click a model on the Desk, or right-click it and choose **Open in 3D**. It opens
 | Show or hide a part | To see which part is which |
 | Step through the levels of detail | To see what the game shows from far away |
 | See the glow | The lit areas show as they will in the game, roughly |
+| Right-click a part | With a REDcode newer than 0.10.20: **Use a Game Material...** and **Keep as Painted** ([Game materials](materials.html)) |
 
-The view is a preview: the game's lighting, shine and bumps differ. It needs REDcode. Without it, EDGEfab offers to install REDcode, or to open Tripo's preview picture.
+The view is a preview: the game's lighting, shine and bumps differ. To see it in the game, use the [Shadow Box](shadow-box.html). It needs REDcode. Without it, EDGEfab offers to install REDcode, or to open Tripo's preview picture.
 
-Next: [Add to Project](add-to-project.html).
+Next: [Blender](blender.html), or straight to [Add to Project](add-to-project.html).

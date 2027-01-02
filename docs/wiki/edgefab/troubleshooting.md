@@ -2,9 +2,9 @@
 title: EDGEfab troubleshooting
 nav_title: Troubleshooting
 section: EDGEfab
-order: 10
+order: 17
 description: "What you see in EDGEfab and what to do: keys, pictures and models, the 3D view, renaming, Add to Project, the prop in the game, the Library and assistants."
-reviewed: 2026-11-22
+reviewed: 2027-01-02
 ---
 
 # <span class="y">Troubleshooting</span>
@@ -15,10 +15,13 @@ Look in the log first: **EDGEfab: Show Log** in the command palette (`Ctrl+Shift
 |---|---|
 | [Keys](#keys) | |
 | [Pictures and models](#pictures-and-models) | |
+| [Blender](#blender) | |
 | [The 3D view](#the-3d-view) | |
 | [The Desk and Rename](#the-desk-and-rename) | |
 | [Add to Project](#add-to-project) | |
 | [In the game](#in-the-game) | |
+| [Cars, buildings and things V wears](#cars-buildings-and-things-v-wears) | |
+| [The Shadow Box](#the-shadow-box) | |
 | [The Library](#the-library) | |
 | [Assistants](#assistants) | |
 | [Still stuck](#still-stuck) | |
@@ -51,13 +54,22 @@ Look in the log first: **EDGEfab: Show Log** in the command palette (`Ctrl+Shift
 | The glow barely shows in the game | **Glow Strength...**, a step up. Then Add to Project again |
 | Making a model takes more than ten minutes | Tripo may be busy. The progress note's **Cancel** stops the wait |
 
+## Blender
+
+| You see | Do |
+|---|---|
+| EDGEfab can't find Blender | Install it, or set **Blender Path** in [Settings](settings.html#settings) |
+| A part is "too detailed" | Lower its Subdivision level in Blender, or give it a Decimate modifier. The message names the part |
+| A save changed nothing on the prop | EDGEfab refused it and says why. Put that right and save again |
+| An imported model is plain grey | Its material is made from nodes with no picture, or a texture file is missing. EDGEfab names which |
+
 ## The 3D view
 
 | You see | Do |
 |---|---|
 | "EDGEfab shows models in REDcode's 3D view" | Install [REDcode](../redcode/install.html), or press **Open Preview** for Tripo's picture |
 | "this prop has no model to show" | The prop is still a picture, or its model file is gone. Make it 3D |
-| The tab is named `view.glb` | That is the file the view opens. A tab that says the prop's name is asked of REDcode |
+| The tab is named `view.glb`, or a right-click on a part offers nothing | Update REDcode: both need one newer than 0.10.20 |
 | The model shows grey | The view opened the game's model, which carries no textures. Open it from the Desk, not from the file |
 
 ## The Desk and Rename
@@ -77,6 +89,7 @@ Look in the log first: **EDGEfab: Show Log** in the command palette (`Ctrl+Shift
 | REDbridge can't start, or the game isn't found | Set REDcode up first: [REDcode: install](../redcode/install.html). EDGEfab uses REDcode's game folder and REDbridge |
 | It takes minutes | Normal the first time for a prop in parts: about four textures are made for each part. Adding it again keeps the unchanged ones and is much faster |
 | A part lost the material you gave it | You pressed **Start Over...**, or the prop was renamed: a new name is a new prop in the project. Give the part its material again |
+| A weathered look stays on the Desk | Install or update [EDGEmat](../edgemat/): it needs 0.4 or later |
 | A material is listed as missing in the log | That part keeps a plain look. Say so in an issue, with the log |
 | After a rename, the project has the prop twice | The new name is a new folder. Delete the old one from the project |
 
@@ -87,10 +100,30 @@ Look in the log first: **EDGEfab: Show Log** in the command palette (`Ctrl+Shift
 | The prop isn't in EDGEbuilder's **Mods** tab | Wait a few seconds, or close and open **Assets**. Check that the mod was packed and installed, or swapped in |
 | "Restart the game to see the change" after Pack and Play | REDnode's MCP server is off, or the game isn't running with REDnode. Turn it on in REDnode's settings and press Pack and Play again |
 | V walks through the prop | The **Collision** setting is `none`. Set it to `physical` and Add to Project again |
-| The prop faces sideways | Only Tripo's models are turned. For a model of your own, turn it in your 3D program and import it again, or turn it with EDGEbuilder |
+| The prop faces the wrong way | EDGEfab takes Blender's **Front** view as the front. If your model's front is elsewhere, turn it in Blender and import it again, or turn it with EDGEbuilder |
 | Raised details look like dents | Not expected: EDGEfab writes bumps the way the game reads them. Say so in an issue |
 | The lights are dark at night | Tripo's lights are painted. Use [Make the Painted Lights Glow](models.html#glow) |
 | It sinks into the ground or floats | Move it with EDGEbuilder. EDGEfab stands the model on its lowest point |
+
+## Cars, buildings and things V wears
+
+| You see | Do |
+|---|---|
+| The car isn't in the phone's vehicle list, or V doesn't have the item | Load a save after the mod is in. Check that ArchiveXL, TweakXL and redscript are installed for your game's version, and that **Unlock Cars** or **Give Worn Items** was on |
+| V has the item, but it isn't on V | Equip it. A helmet with a visor hides what is in the face slot |
+| V sold the item and wants it back | **Copy Item Command** gives the console line |
+| V's hair is gone under a hat | The game hides it whole under a hat |
+| The building isn't there | Start the game again: buildings don't appear in a running game. Check ArchiveXL |
+| A building has no shop front or balcony you asked for | Its style has none. Try **Another Style...** |
+
+## The Shadow Box
+
+| You see | Do |
+|---|---|
+| It needs the game running | Start the game with REDnode, load a save, and view the object again |
+| EDGEfab can't find the game folder | Set REDcode's **Game Path** |
+| The mouse does nothing | Press **F10** in the game once |
+| It closed right after it opened | A menu came up, or V died. View it again when the game is quiet |
 
 ## The Library
 

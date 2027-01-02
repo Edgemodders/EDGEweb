@@ -4,7 +4,7 @@ nav_title: Pictures
 section: EDGEfab
 order: 4
 description: "Generate from Words: describe an object, get it drawn from four sides, and change the picture by words in the Pictures tab until it's right, before it is made 3D."
-reviewed: 2026-11-17
+reviewed: 2027-01-02
 ---
 
 # <span class="y">Pictures</span>
@@ -29,6 +29,7 @@ Why a picture first: a picture costs a few cents and half a minute, and a 3D mod
 1. On the Desk, press **Generate from Words...**.
 2. Describe **one object**, such as `a rusty oil drum with a hazard sticker`.
 3. Choose **Draw it first**.
+4. Choose **As described**, or **Clean** for the object as new, with no rust, dirt, stickers or lettering painted in. A clean model is easier to give [game materials](materials.html), and wear can go on later as the [game's own](looks.html).
 
 About 30 seconds later the picture opens in its own **Pictures** tab, and a new line for it appears on the Desk. EDGEfab adds a short brief to your words, so the object is drawn for a game prop: flat panels, crisp details, a plain background.
 
@@ -40,7 +41,7 @@ The first time, EDGEfab asks for your OpenAI key: see [Your keys](install.html#y
 |---|---|
 | The big picture | The one in view: the four sides in one image |
 | Under it | Its number, the date, the words that made it, and "changed from picture 2" if it came from another |
-| **Edit this picture** | The box for your words, with **Edit Picture** and **Draw Picture** |
+| **Edit this picture** | The box for your words, with **Edit Picture** and **Draw Picture**. Tick **Clean** to leave dirt and lettering out |
 | **Generate 3D Model** | At the top. It uses the picture in view: see [3D models](models.html) |
 | **History** | Every picture of this prop, newest first. Click one to view it |
 
