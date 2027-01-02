@@ -4,7 +4,7 @@ nav_title: Baking
 section: EDGEbuilder
 order: 8
 description: "Bake an EDGEbuilder scene into a mod: what baking is, what you need, the steps from scene to world, solid objects, people in a baked scene, draw distance (Seen from), changing and removing a bake, sharing it, bakes kept in the EDGE Library, and baking and editing removals from the command line."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # Baking a scene <span class="y">into the world</span>
@@ -82,6 +82,9 @@ The Bake tab lists what it found before you bake. A red check stops the bake. Th
 | Removed meshes: from far off the game may still draw them | Note | The game's far views are merged meshes of many objects, which a removal can't change (0.14.1) |
 | A removal was left out, not found after a game update | Warning | See [After a game update](doors.html#after-a-game-update) |
 | So many meshes will stop V, bullets and cars | Note | Those meshes will be solid |
+| A mesh gets one collision box of its size at the bake | Note | The scene asks for a collision box for that part (EDGEfab's buildings do), and the bake makes it: solid once baked (0.14.3). See [The Solid switch](#the-solid-switch) |
+| REDbridge makes no fitted collision box | Warning | Your REDbridge is older than 0.25.0, so those parts stay walk-through. Update it (0.14.3) |
+| So many meshes have no collision data, so they only draw | Note | V walks through them. A part asking for a collision box, or an entity with a collider, can stand in (0.14.3) |
 | So many meshes are set not solid | Note | V will walk through those. See [The Solid switch](#the-solid-switch) |
 
 ### Packing as a REDmod
@@ -147,6 +150,8 @@ A door the scene keeps open, closed or locked is **not** baked: the game's files
 Select one mesh, several or a group on the **Scene** tab and switch **Solid when baked** on or off. New meshes start solid. Previews in the world are never solid, so you can walk through them while you build.
 
 About 4 in 10 crate-sized meshes have no collision data, and those can't be made solid. The Scene tab says so under the switch: **No collision data, so this mesh can't be solid.** The Bake tab names them too. Use an entity that is already solid instead, such as `crate_red.ent`.
+
+**A part that asks for a collision box.** Some scenes give a mesh a box of its own size for collision, whatever its file holds: an unseen solid part of a building [EDGEfab](../edgefab/) placed is one. The bake makes that box (with REDbridge 0.25.0 or later), so the part is solid once baked. From 0.14.3, the Scene tab shows the switch on and greyed, with **Solid: one box of the mesh's size, made at the bake.**, and the Bake tab says **A mesh gets one collision box of its size at the bake**. Before 0.14.3 it read "can't be solid", which wasn't so.
 
 With several meshes selected, the line under the switch counts them, for example **3 of 4 solid.** The switch acts on all of them.
 

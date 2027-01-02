@@ -355,13 +355,9 @@ window.EDGE_PHASES["EDGEfab"] = {
   },
   "FW": {
    "summary": "A prop worn by V: a watch, glasses, a pouch. It is placed on the game's female and male bodies in EDGEfab, and becomes an item V equips, with Equipment-EX or without.",
-   "built": "On main, not released: Fit on Body... (FW1) and the item (FW2) passed 2026-12-31. In the game V wears all five test things on both bodies, in first and third person (FW3), and a script gives V each item once (passed 2027-01-01).",
-   "left": [
-    "To see again in the game: the ring kept in first person when the glasses' look is reset."
-   ],
-   "waitsOn": [
-    "EDGEweb: one look at the ring, with the game open"
-   ],
+   "built": "On main, not released: Fit on Body... (FW1) and the item (FW2) passed 2026-12-31. In the game V wears all five test things on both bodies, in first and third person (FW3), and a script gives V each item once. Done 2027-01-01.",
+   "left": [],
+   "waitsOn": [],
    "links": [
     {
      "label": "Plan: Wearables",
