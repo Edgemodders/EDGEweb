@@ -4,7 +4,7 @@ nav_title: New Material
 section: EDGEmat
 order: 8
 description: "Make a material from words, through an AI image service with your own key, or from a photo of your own, and put it on a garment: seamless, with bumps and shine, written into your mod project."
-reviewed: 2026-11-22
+reviewed: 2027-01-02
 ---
 
 # New <span class="y">Material</span>
@@ -28,12 +28,12 @@ Both routes were seen in the game: a worn leather and a dark green snakeskin on 
 
 | From | How | Where the material goes |
 |---|---|---|
-| A garment's material | In [Find](find.html), unfold a garment to its mesh, hover a material and press the **sparkle** at its right (or right-click › **New Material Here...**). The same button is on a material on the [Desk](desk.html) | From Find: onto that material, on the garment's mesh for both body types. From the Desk: onto that line's mesh only |
+| A garment's material | In [Game Items](game-items.html), unfold a garment to its mesh, hover a material and press the **sparkle** at its right (or right-click › **New Material Here...**). The same button is on a material on the [Desk](desk.html) | From Game Items: onto that material, on the garment's mesh for both body types. From the Desk: onto that line's mesh only |
 | Anywhere | The **sparkle** (**New Material...**) in the Game Materials title bar | Into your project only. It isn't put on anything |
 
 The top of the page, **Where it goes**, says which meshes and materials it will go on.
 
-Start from a garment's material if you want to wear the result. A material made from "anywhere" is just files in your project. To put it on a garment afterwards, ask an assistant (the tool is `mat_apply`: see [Assistants](assistants.html)), or start again from the garment in Find. **From an image file** can take the picture EDGEmat kept in the project's `source\raw\edgemat\materials` folder, so you don't pay for a new one.
+Start from a garment's material if you want to wear the result. A material made from "anywhere" is just files in your project. To put it on a garment afterwards, ask an assistant (the tool is `mat_apply`: see [Assistants](assistants.html)), or start again from the garment in Game Items. **From an image file** can take the picture EDGEmat kept in the project's `source\raw\edgemat\materials` folder, so you don't pay for a new one.
 
 ## 1. The image
 

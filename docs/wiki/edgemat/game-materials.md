@@ -4,7 +4,7 @@ nav_title: Game Materials
 section: EDGEmat
 order: 11
 description: "EDGEmat's Game Materials view: every surface (leather, denim, chrome...) and every microblend (detail pattern) in your Cyberpunk 2077, with thumbnails, filtered by plain words."
-reviewed: 2026-11-13
+reviewed: 2027-01-02
 ---
 
 # Game <span class="y">Materials</span>
@@ -39,24 +39,29 @@ The line at the top of the view counts them and says when the list was built, fo
 
 ## Filter
 
-Press the **funnel** in the view's title bar (**Filter Game Materials**) and type plain words, such as `leather`, `worn chrome` or `denim`. A row matches only if its name or path contains every word you typed.
+Press the **funnel** in the view's title bar (**Filter...**) and type plain words, such as `leather`, `worn chrome` or `denim`. A row matches only if its name or path contains every word you typed.
 
 | What you should see | |
 |---|---|
 | The list | Only the matches, with their groups opened down to each one |
-| The count at the top | The number of matches |
+| The line at the top | **Filter: "..."** with your words, and the number of matches |
+| The funnel | Filled while the filter is on. Press it again to change your words |
 
-**Clear Filter**, the icon beside the funnel, brings the full list back, folded the way you left it.
+**Clear the Filter**, the icon beside the funnel, brings the full list back, folded the way you left it.
 
-The funnel only narrows this list. To find a garment by its name, use [Find](find.html), the view below, which searches the game's clothing.
+The funnel only narrows this list. To find a garment by its name, use [Game Items](game-items.html), the view below, which searches the game's clothing.
 
 ### Try it
 
 1. Press the funnel, type `worn chrome` and press Enter.
 2. Click one of the surfaces that is left.
-3. Press **Clear Filter**.
+3. Press **Clear the Filter**.
 
 You should see a short list of chrome surfaces after step 1, and a [surface page](surfaces.html) with that chrome's colors after step 2.
+
+### When the surface you want isn't there
+
+Have a picture of it? [Match a Picture](match-a-picture.html) finds the surfaces that look most like it. If the game has none, [Make a Surface from a Picture](match-a-picture.html#make-a-surface-from-a-picture) makes one from your photo.
 
 ## The title bar
 
@@ -66,12 +71,13 @@ Hover the **GAME MATERIALS** header to see its buttons, left to right:
 |---|---|
 | **New Material...** (sparkle) | Opens the [New Material](new-material.html) page, not set to any garment |
 | **Open Setup...** (a page with an arrow) | Opens a garment's setup from the game, a file on disk, or a mod's archive. See [Opening a setup](setup-editor.html#opening-a-setup) |
-| **Filter Game Materials** (funnel) | Narrows the list by plain words |
-| **Clear Filter** | Shown while a filter is set |
+| **Filter...** (funnel) | Narrows the list by plain words |
+| **Clear the Filter** | Shown while a filter is set |
 | **Rebuild Game Materials** (refresh) | Builds the list again from the game. Rarely needed: EDGEmat rebuilds by itself after a game update. With the thumbnails already made, a rebuild takes a few seconds |
+| **`...`** › **Match a Picture...** | Finds the surfaces that look like a picture you choose: [Match a Picture](match-a-picture.html) |
 | **`...`** › **Set Game Folder** | Picks the Cyberpunk 2077 install EDGEmat reads |
 | **`...`** › **Show Log** | EDGEmat's log, in VS Code's Output panel. Start here when something looks wrong ([Troubleshooting](troubleshooting.html)) |
-| **`...`** › **Connect an Assistant (MCP)...** | Connects Claude Code to EDGEmat ([Assistants](assistants.html)) |
+| **`...`** › **Connect an Assistant (MCP)...** | Connects Claude Code, Codex or another assistant to EDGEmat ([Assistants](assistants.html)) |
 
 ## Where the list lives
 

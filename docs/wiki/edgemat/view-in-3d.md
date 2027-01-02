@@ -4,7 +4,7 @@ nav_title: View in 3D
 section: EDGEmat
 order: 6
 description: "See a garment or a prop on its mesh as the game draws it, approximately: EDGEmat's View in 3D opens REDcode's 3D viewer and gives it each material's colors, shine, bumps, glass, glow, car paint, decals, hair, skin and eyes, and follows your edits as you make them."
-reviewed: 2026-12-20
+reviewed: 2027-01-02
 ---
 
 # View in <span class="y">3D</span>
@@ -20,13 +20,15 @@ EDGEmat doesn't have a viewer of its own: REDcode shows the mesh (the garment's 
 | [How to use it](#how-to-use-it) | The eye button, on a mesh or on a look |
 | [What you see, and what you don't yet](#what-you-see-and-what-you-dont-yet) | Each kind of material, and what is still missing |
 | [Live while you edit](#live-while-you-edit) | And where the preview reaches |
+| [Change a part from the 3D view](#change-a-part-from-the-3d-view) | Right-click the part you mean |
+| [In the game's own light: the Shadow Box](#in-the-games-own-light-the-shadow-box) | The real thing, in your running game |
 | [Good to know](#good-to-know) | |
 
 {% include shot.html caption="The Sunny Ammo sneakers in 3D" src="/assets/shots/edgemat/view-in-3d-sneakers.png" alt="REDcode's 3D view of s1_055_pwa_shoe__converse.mesh with the look red_yellow_graphic picked: black soles, red trim and a yellow upper, and the note EDGEmat: approximate in the toolbar line." shows="REDcode's 3D view of s1_055_pwa_shoe__converse.mesh with the look red_yellow_graphic picked: black sole, red trim and the orange-brown upper, and the 'EDGEmat: approximate' note in the viewer's toolbar." %}
 
 ## How to use it
 
-1. In [Find](find.html), search for a garment and unfold it to a mesh. A mesh on the [Desk](desk.html) works the same way, and shows the Desk's edits.
+1. In [Game Items](game-items.html), search for a garment and unfold it to a mesh. A mesh on the [Desk](desk.html) works the same way, and shows the Desk's edits.
 2. Hover the mesh's row, or one of its look rows, and click the **eye** (or right-click › **View in 3D**).
 3. REDcode opens the mesh in a new tab, on its 3D view, on the look you clicked. A mesh can have several looks (the game's files call them appearances). Click the eye on another look of the same mesh and the open tab switches to it.
 4. Drag to turn the model. Switch looks in the viewer's **Appearance** list to compare them.
@@ -79,12 +81,47 @@ The live preview only reaches a 3D view opened from the same place as the setup:
 
 | You opened the setup from | Open View in 3D from |
 |---|---|
-| Find (a game file) | The mesh row in Find |
+| Game Items (a game file) | The mesh row in Game Items |
 | A line on the Desk | The eye on that Desk line, or on one of its looks |
 | A game `.mlsetup` in REDcode's Game Assets (**Open in EDGEmat**) | Any 3D view of a game mesh that uses it |
 | Your project | The project's copy of the mesh |
 
-A 3D view of the game's mesh, opened from Find or from REDcode's Game Assets, keeps the game's look. It does not show an edit you made on a Desk mesh.
+A 3D view of the game's mesh, opened from Game Items or from REDcode's Game Assets, keeps the game's look. It does not show an edit you made on a Desk mesh.
+
+## Change a part from the 3D view
+
+In the 3D view of a mesh on the Desk or in your project, right-click a part without dragging. The part is outlined, and a small menu with its material's name offers the same commands as its row on the Desk: **Use a Game Surface...**, **Use a Game Material...**, **Match a Picture...**, **Compose a Material...**, **Edit Looks...** and **More for This Part...**. See [A prop's parts](desk.html#a-props-parts).
+
+> **Needs a newer REDcode.** This menu comes with REDcode's next release, the one after 0.10.20. Until then a right-click moves the view, as before, and you use the part's row on the Desk.
+
+A game mesh opened from Game Items has no such menu: it is the game's own file. Put it on the Desk first (**+**).
+
+## In the game's own light: the Shadow Box
+
+The 3D view is close to the game. **View in Shadow Box** is the game: it shows a mesh, a surface or your unsaved edits in your running game, in a black room with one lamp. There is no mod to pack and no restart.
+
+What you need:
+
+| | |
+|---|---|
+| The game | Running with [REDnode](../rednode/), with a save loaded |
+| The Shadow Box | A REDnode app that [EDGEfab](../edgefab/) puts into your game, from EDGEfab 0.2.2 |
+
+| Where the button is | What you see |
+|---|---|
+| The Desk: the **half-dark circle** on a mesh line or a look | The mesh in that look's materials |
+| Game Items and the Project view: right-click a mesh | The same |
+| A setup's tab: the half-dark circle in its title bar | The garment with your changes, saved or not |
+| A [surface's page](surfaces.html#see-it-on-a-cube-in-the-game) | The surface in the color you chose, on a cube |
+
+1. Press the button. EDGEmat packs a small preview, which takes a few seconds.
+2. The first time, the game asks whether EDGEmat may do this. Press **Allow** there (F10 gives you the mouse).
+3. Drag to turn it. Press the button again after another change: it changes in place, seen from where you left it.
+4. Press Esc to leave. The game is as it was.
+
+If nothing can be shown, the message says what is missing: the game isn't running with a save loaded, or the Shadow Box isn't in the game yet.
+
+{% include shot.html caption="A mesh in the Shadow Box" shows="The game's Shadow Box: the medium dumpster in its green painted look in a black room, lit by one lamp." %}
 
 ## Good to know
 

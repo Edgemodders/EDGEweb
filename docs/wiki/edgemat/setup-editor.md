@@ -4,7 +4,7 @@ nav_title: The setup editor
 section: EDGEmat
 order: 5
 description: "Open a garment's setup (.mlsetup) from the game, a project, a file or another mod, see each layer in plain words and where it goes, change its surface, color and finish, and save it into your mod project."
-reviewed: 2026-12-20
+reviewed: 2027-01-02
 ---
 
 # The setup <span class="y">editor</span>
@@ -23,7 +23,7 @@ Each layer has:
 
 | On this page | |
 |---|---|
-| [Opening a setup](#opening-a-setup) | From Find, the Desk, the game, a file, another mod |
+| [Opening a setup](#opening-a-setup) | From Game Items, the Desk, the game, a file, another mod |
 | [The header](#the-header) | What the lines under the title say |
 | [The color map](#the-color-map) | Where each layer goes, and [zooming in](#zoom-in-on-the-map) |
 | [The layers](#the-layers) | Each layer's rows, and layers that don't show |
@@ -36,11 +36,11 @@ Each layer has:
 
 ## Opening a setup
 
-Most of the time: find the garment in [Find](find.html) and click its layered material, the one with a stacked-sheets icon. The other ways are for files you already have.
+Most of the time: find the garment in [Game Items](game-items.html) and click its layered material, the one with a stacked-sheets icon. The other ways are for files you already have.
 
 | From | How |
 |---|---|
-| A garment's name | [Find](find.html): type the name, unfold the item, and click a layered material under one of its meshes. The setup opens with the garment's own **mask set**, the images that say where each layer goes (see [The mask set](#the-mask-set)) |
+| A garment's name | [Game Items](game-items.html): type the name, unfold the item, and click a layered material under one of its meshes. The setup opens with the garment's own **mask set**, the images that say where each layer goes (see [The mask set](#the-mask-set)) |
 | The Desk | Click a layered material under a mesh on the [Desk](desk.html). `Ctrl+S` then saves on the Desk, not in a project |
 | Your project | Click a setup in EDGEmat's [Project view](desk.html#the-project-view) |
 | The game, by file name | **Open Setup...** (the icon of a page with an arrow, in the Game Materials title bar) › **From the game**. Type words from the file name, such as `s1_055 red yellow`, and pick one |
@@ -48,7 +48,7 @@ Most of the time: find the garment in [Find](find.html) and click its layered ma
 | Another mod | **Open Setup...** › **A file on disk**, pick the mod's `.archive`, then pick a setup inside it. The mod's own mask sets come along. The mod is only read, never changed |
 | VS Code's Explorer or REDcode | Click an `.mlsetup` in the Explorer: EDGEmat's setup editor is VS Code's default editor for them. If another editor has it open, right-click the file or its tab › **Open Material in EDGEmat...** (also in REDcode's Project view). Or **Reopen Editor With...** › **EDGEmat Setup Editor** |
 
-Find and the Desk are the two starting points for a recolor. Which to use: [Two ways into a project](find.html#two-ways-into-a-project).
+Game Items and the Desk are the two starting points for a recolor. Which to use: [Two ways into a project](game-items.html#two-ways-into-a-project).
 
 ## The header
 
@@ -57,8 +57,9 @@ Find and the Desk are the two starting points for a recolor. Which to use: [Two 
 | The title | The file's name, and where it came from: "game file", "project file", "from the mod ...", "on the Desk", or the garment you found it through |
 | The count | How many layers show, such as "19 of 20 layers show", and the setup's **ratio**. The ratio changes how microblends are laid onto the garment. It is 1 in almost every setup, and EDGEmat leaves it alone |
 | The edit line | "Select a layer to change it.", or "Edited, not saved yet." Then what `Ctrl+S` will do for this setup |
-| **In the game** | Only for a setup opened from Find or the Desk. Folded: click its ▸. It lists the in-game items that wear this look, and for each one the command that gives it to V, with a **Copy** button. See [Put the item on V](in-the-game.html#2-put-the-item-on-v) |
+| **In the game** | Only for a setup opened from Game Items or the Desk. Folded: click its ▸. It lists the in-game items that wear this look, and for each one the command that gives it to V, with a **Copy** button. See [Put the item on V](in-the-game.html#2-put-the-item-on-v) |
 | Top right | **Hide unused slots**, **Raw values** and the **Save to Project** button |
+| The tab's title bar | The **half-dark circle**, **View in Shadow Box**: the garment in your running game with your unsaved changes. Edit, press it again, and it changes in place ([In the game's own light](view-in-3d.html#in-the-games-own-light-the-shadow-box)) |
 
 ## The color map
 
@@ -124,7 +125,7 @@ Click a layer, then use the controls in its rows. Each change shows at once in t
 |---|---|
 | The color | Click a swatch in the **Color** row. Type in the filter box, such as `blue` or `dark red`, to narrow the grid. The grid holds the surface's own colors: see [Colors come from a list](index.html#colors-come-from-a-list). When no color is named so, words that read as a color (`red`, `dark blue`, `#a03030`) show the surface's closest colors first, and other words get a note naming the colors the surface has. Many world surfaces, such as asphalt, concrete and most metals, have greys only. `gray` finds `grey` too |
 | The color, to one the surface lacks | **New Color...**, beside the swatches: [below](#a-color-the-surface-doesnt-have) |
-| The surface | **Change...** in the **Surface** row opens a searchable list of every surface. Type `leather`, `denim` or `chrome`. A new surface resets the layer's color and finish to that surface's defaults, and a line under the header says so |
+| The surface | **Change...** in the **Surface** row opens a searchable list of every surface. Type `leather`, `denim` or `chrome`. At the top, **Make a surface from a picture...** makes one the game doesn't have ([Make a Surface](match-a-picture.html#make-a-surface-from-a-picture)), and the ones you made here follow. A new surface resets the layer's color and finish to that surface's defaults, and a line under the header says so |
 | The finish | Pick from the Roughness, Metal and Bumps drop-downs. They hold the surface's own choices, in plain words |
 | The pattern's size | Type a number in **Tiling** and press Enter, or press the arrow keys in the box, as often as you like. A higher number makes the pattern smaller |
 | The detail pattern | **Change...** in the **Microblend** row. `default` is the plain one |
@@ -138,7 +139,7 @@ Click a layer, then use the controls in its rows. Each change shows at once in t
 
 Since EDGEmat 0.5.0 a layer can wear a color its surface lacks, such as beige on painted metal.
 
-1. Open the setup from the [Desk](desk.html) or from your project. From Find, put the mesh on the Desk first: the new color needs a place to be saved.
+1. Open the setup from the [Desk](desk.html) or from your project. From Game Items, put the mesh on the Desk first: the new color needs a place to be saved.
 2. Click the layer. In its Color row, type the color you want in the filter box, such as `beige`. If the surface has none, a note says so.
 3. Press **New Color...** and press Enter. The box takes words (`beige`, `light steel blue`), a color code (`#d8c8a0`) or three numbers from 0 to 255 (`216 200 160`).
 
@@ -153,7 +154,7 @@ A very dark surface may not reach a bright color. EDGEmat then takes the brighte
 
 ### Try it: one layer, blue
 
-1. In Find, search `rocker's heart`, unfold the bomber and click its material **black_red_glossy**.
+1. In Game Items, search `rocker's heart`, unfold the bomber and click its material **black_red_glossy**.
 2. Click the layer with the longest share bar.
 3. Type `blue` in the Color row's filter box and click a strong blue swatch.
 4. Click an empty part of the page, then press `Ctrl+Z`, then `Ctrl+Y`.
@@ -180,7 +181,7 @@ Choose **As a new setup** unless you know you need another. EDGEmat saves your r
 | A message | "Saved into ... : the setup and 2 meshes pointed at it", with **Pack and Play** and **Open the Saved Setup** |
 | The tab | No unsaved dot, and a line under the header saying where the setup went |
 
-Check the list in step 3 against the mesh name [Find](find.html) showed. If your garment's mesh isn't in it, the garment borrows a setup stored with another garment: cancel and use the Desk instead ([Two ways into a project](find.html#two-ways-into-a-project)). If your project already holds meshes that use the setup, only those are ticked.
+Check the list in step 3 against the mesh name [Game Items](game-items.html) showed. If your garment's mesh isn't in it, the garment borrows a setup stored with another garment: cancel and use the Desk instead ([Two ways into a project](game-items.html#two-ways-into-a-project)). If your project already holds meshes that use the setup, only those are ticked.
 
 The three choices in full:
 
@@ -196,9 +197,12 @@ The three choices in full:
 
 | The setup was opened from | `Ctrl+S` |
 |---|---|
-| The game (through Find or Open Setup), another mod, or a file outside any project | Opens **Save to Project**, as above |
+| The game (through Game Items or Open Setup), another mod, or a file outside any project | Opens **Save to Project**, as above |
 | The Desk | Saves on its Desk line, with no questions. **Save to Project** still works from there |
 | Your project | Saves the file itself, with no questions |
+| Another EDGE tool, such as EDGEfab, for a part it is working on | Saves it for that tool. The page names the part, says what saving does, and has a **Save** button in place of **Save to Project** (needs a version of that tool that uses this) |
+
+You can go on editing while a save is being written. What you change then is kept, and the tab stays unsaved until you save again. (Before EDGEmat 0.6.0, such a change could be lost.)
 
 Once saved, the project's copy is yours: open it, change it, and `Ctrl+S` saves straight into it. If you later open the game's original again and save it as a new setup into the same project, EDGEmat overwrites the copy it made before. It does not make a second one.
 
@@ -219,7 +223,7 @@ A **mask** is a black-and-white image that says where one layer shows. A garment
 
 | The setup was opened | The mask set is |
 |---|---|
-| Through Find or the Desk | The one the mesh names: "(named by the mesh's material)". Always right. That includes a mask set your project made itself, such as a weathered prop's |
+| Through Game Items or the Desk | The one the mesh names: "(named by the mesh's material)". Always right. That includes a mask set your project made itself, such as a weathered prop's |
 | Any other way | EDGEmat's best guess, by name, beside the setup: "(found beside the setup)". Usually right. If the map looks scrambled, the guess was wrong |
 
 **Change** on the "Mask set" line under the map lists the other candidates, with a search of the game and a file on disk. Picking one redraws the map.

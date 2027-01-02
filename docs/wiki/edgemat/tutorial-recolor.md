@@ -4,7 +4,7 @@ nav_title: "Tutorial: recolor a jacket"
 section: EDGEmat
 order: 2
 description: "Step by step, by hand and with no paid key: find the Rocker's Heart bomber by its name, turn its biggest layer blue, save it into a mod project for both body types, and wear it in the game."
-reviewed: 2026-12-29
+reviewed: 2027-01-02
 ---
 
 # Tutorial: recolor a <span class="y">jacket</span>
@@ -50,18 +50,18 @@ Leave the project open. EDGEmat saves into the project REDcode has open.
 ## 2. Find the jacket
 
 1. Click EDGEmat's icon in the activity bar, the strip of icons down the left edge of VS Code.
-2. Click the **FIND** header, at the bottom of EDGEmat's sidebar, then **Find...** (or the magnifier that shows when you hover the header).
+2. Click the **GAME ITEMS** header, at the bottom of EDGEmat's sidebar, then **Search...** (or the magnifier that shows when you hover the header).
 3. Type `rocker's heart` and press Enter.
 4. Under **Items**, unfold **Rocker's Heart crystaljock bomber**. Two rows open under it, **Feminine body** and **Masculine body**, each with a mesh (the jacket's 3D shape for that body) and the mesh's materials.
 5. Under either body, click the material **black_red_glossy**. It has a stacked-sheets icon and the grey text **multilayered**.
 
 | What you should see | |
 |---|---|
-| After step 3 | A count line at the top of Find, and the jacket under **Items**. The first search takes a few seconds |
+| After step 3 | A count line at the top of Game Items, and the jacket under **Items**. The first search takes a few seconds |
 | After step 4 | The meshes `t2_084_pwa__short_sleeves.mesh` (feminine) and `t2_084_pma__short_sleeves.mesh` (masculine) |
 | After step 5 | The **setup editor** opens in a tab: a color map on the left and the list of layers on the right. Under the title it says "Select a layer to change it." |
 
-{% include shot.html caption="The bomber in Find" src="/assets/shots/edgemat/tutorial-recolor-find.png" alt="The Find view after a search for rocker's heart: the Rocker's Heart crystaljock bomber opened into Feminine body and Masculine body, each with its t2_084 mesh and the material black_red_glossy, and the setup editor open beside it." shows="The Find view after searching rocker's heart: the Rocker's Heart crystaljock bomber unfolded into Feminine body and Masculine body, each with its t2_084 mesh and the material black_red_glossy, and the setup editor open beside it." %}
+{% include shot.html caption="The bomber in Game Items (called Find in this picture)" src="/assets/shots/edgemat/tutorial-recolor-find.png" alt="The Find view after a search for rocker's heart: the Rocker's Heart crystaljock bomber opened into Feminine body and Masculine body, each with its t2_084 mesh and the material black_red_glossy, and the setup editor open beside it." shows="The Find view after searching rocker's heart: the Rocker's Heart crystaljock bomber unfolded into Feminine body and Masculine body, each with its t2_084 mesh and the material black_red_glossy, and the setup editor open beside it." %}
 
 Now find out what the game calls this jacket. Near the top of the setup editor, click the ▸ beside **In the game**. The first time, EDGEmat reads every clothing item, which takes about ten seconds. It then lists the items that wear this look, each with a command and a **Copy** button. For this jacket the command is:
 
@@ -100,7 +100,7 @@ Only the colors this surface offers are in the grid. That is how the game works:
 
 ## 5. Look at it in 3D
 
-Optional. In Find, hover the mesh row `t2_084_...__short_sleeves.mesh` and click the **eye** (**View in 3D**). REDcode opens the jacket in a new tab, on its look **black_red_glossy**. (With a REDcode older than 0.10.18 it opens on the first look, and the status bar at the bottom of VS Code names the one to pick: choose **black_red_glossy** in the viewer's **Appearance** list.) Drag to turn the jacket.
+Optional. In Game Items, hover the mesh row `t2_084_...__short_sleeves.mesh` and click the **eye** (**View in 3D**). REDcode opens the jacket in a new tab, on its look **black_red_glossy**. (With a REDcode older than 0.10.18 it opens on the first look, and the status bar at the bottom of VS Code names the one to pick: choose **black_red_glossy** in the viewer's **Appearance** list.) Drag to turn the jacket.
 
 The 3D view shows your blue before you save, and follows each further change as you make it. It shows each layer's surface, grain, shine and bumps in its color, with REDcode 0.10.19 or later. Its light is REDcode's, not the game's, so the game will look a little different. More: [View in 3D](view-in-3d.html).
 

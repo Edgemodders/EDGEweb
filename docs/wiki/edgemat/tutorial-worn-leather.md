@@ -4,14 +4,14 @@ nav_title: "Tutorial: worn leather"
 section: EDGEmat
 order: 9
 description: "Step by step: generate a worn brown leather from words with an AI image service, put it on a pair of slim-fit pants for both bodies, and wear them in the game."
-reviewed: 2026-11-22
+reviewed: 2027-01-02
 ---
 
 # Tutorial: worn <span class="y">leather</span>
 
 In this tutorial you turn the **Comfy rocker aramid-weave slim-fits** into worn brown leather pants, from one line of words, and wear them in the game. These are the exact steps EDGEmat's New Material feature was tested with. It takes about 15 minutes, most of it in the game, and costs a few cents: an AI image service draws the leather, on your own key.
 
-New to EDGEmat? Do [Tutorial: recolor a jacket](tutorial-recolor.html) first. It needs no key, and it explains projects and Find more slowly.
+New to EDGEmat? Do [Tutorial: recolor a jacket](tutorial-recolor.html) first. It needs no key, and it explains projects and Game Items more slowly.
 
 {% include shot.html caption="The result: worn leather slim-fits, front" src="/assets/shots/edgemat/tutorial-worn-leather-front.png" shows="V in the worn leather slim-fits, from the front, in an indoor garage: warm brown leather with fine creases, the pants' own folds at the knees." %}
 
@@ -35,14 +35,14 @@ New to EDGEmat? Do [Tutorial: recolor a jacket](tutorial-recolor.html) first. It
 
 ## 1. Find the pants' material
 
-1. Click EDGEmat's icon in the activity bar, then the **FIND** header (below the Desk and Game Materials) and its magnifier.
+1. Click EDGEmat's icon in the activity bar, then the **GAME ITEMS** header (below the Desk and Game Materials) and its magnifier.
 2. Type `comfy rocker` and unfold **Comfy rocker aramid-weave slim-fits**. Its record id, `Items.Pants_01_basic_01`, shows in grey beside it. That is the game's internal name for the item: you'll need it in the game.
 3. Under your V's body (**Feminine body** or **Masculine body**) is the mesh, the pants' 3D shape: `l1_012_pwa_pants__jeans_tight.mesh` for the feminine body, `l1_012_pma_...` for the masculine. Its materials are listed under it.
 4. Hover the material **leather** and press the sparkle icon at its right (**New Material Here...**).
 
 **You should see** the **New Material** page open. **Where it goes** names leather on two meshes, `l1_012_pwa_...` and `l1_012_pma_...`: one per body type, so the pants change whichever body you play.
 
-{% include shot.html caption="Find, with New Material Here on the leather material" src="/assets/shots/edgemat/tutorial-worn-leather-find.png" alt="The Find view on the Comfy rocker aramid-weave slim-fits: the item with Items.Pants_01_basic_01, both bodies, each l1_012 mesh, and the leather material with the New Material Here button, a sparkle, highlighted on its row." shows="The Find view open on the Comfy rocker slim-fits: the item with Items.Pants_01_basic_01 beside it, a body, the l1_012 mesh, and the leather material with the sparkle icon highlighted." %}
+{% include shot.html caption="Game Items (called Find in this picture), with New Material Here on the leather material" src="/assets/shots/edgemat/tutorial-worn-leather-find.png" alt="The Find view on the Comfy rocker aramid-weave slim-fits: the item with Items.Pants_01_basic_01, both bodies, each l1_012 mesh, and the leather material with the New Material Here button, a sparkle, highlighted on its row." shows="The Find view open on the Comfy rocker slim-fits: the item with Items.Pants_01_basic_01 beside it, a body, the l1_012 mesh, and the leather material with the sparkle icon highlighted." %}
 
 ## 2. Generate the leather
 

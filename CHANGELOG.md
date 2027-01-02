@@ -12,6 +12,7 @@ How to keep it:
 
 **New**
 
+- Wiki: EDGEmat's pages follow 0.6.0. New pages: the Looks editor, and Match a Picture, which builds a look from the game's own surfaces or makes a surface from a photo. Find is now Game Items, and old links go to it. View in 3D has the Shadow Box, and Assistants has Codex, Claude Desktop and four more: https://edgemodders.ai/wiki/edgemat/match-a-picture.html
 - Wiki: EDGEphone's and EDGEmobile's pages have their first pictures: the phone on the game's screen, the phone in V's hand, and both apps in the Mod Manager: https://edgemodders.ai/wiki/edgephone/
 - Wiki: sections for EDGEmobile, a phone for Cyberpunk 2077 that shows in the game and on your real phone, and EDGEphone, the phone in the game, with quickstarts, coding examples and a tutorial for building mobile apps. Both are marked as not released yet: https://edgemodders.ai/wiki/edgemobile/
 - Wiki: fifteen more pictures from the running game: Save Manager, REDagent's change card and the warning mod it writes, a red badge coat, a blue bomber, a renamed pair of shoes, green muzzle flashes, and a mod exported from the UI Workbench: https://edgemodders.ai/wiki/redagent/first-mod.html

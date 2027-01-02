@@ -4,7 +4,7 @@ nav_title: Install and set up
 section: EDGEmat
 order: 1
 description: "What EDGEmat needs, installing it from the VS Code Marketplace, the first start and the first build of Game Materials, and where EDGEmat keeps its files."
-reviewed: 2026-12-18
+reviewed: 2027-01-02
 ---
 
 # Install and set up <span class="y">EDGEmat</span>
@@ -73,7 +73,7 @@ An EDGEmat icon appears in the activity bar, the strip of icons down the far lef
 | **Desk** | Garments you are working on, with your edits, until they go into a project. Empty at first. See [The Desk](desk.html) |
 | **Project** | What the open mod project holds for EDGEmat: its meshes, setups, materials and mask sets. It says "No project open" until you open one. See [The Project view](desk.html#the-project-view) |
 | **Game Materials** | Every surface and detail pattern in your game. See [Game Materials](game-materials.html) |
-| **Find** | Garments by their in-game name. Often folded at the bottom of the sidebar: click its **FIND** header to open it. See [Find](find.html) |
+| **Game Items** | Garments by their in-game name. Often folded at the bottom of the sidebar: click its **GAME ITEMS** header to open it. See [Game Items](game-items.html) |
 
 {% include shot.html caption="EDGEmat's sidebar on first start" src="/assets/shots/edgemat/install-first-start.png" alt="EDGEmat's side bar on a first start: an empty Desk with its help text, Game Materials reading 386 surfaces, 131 microblends, and the Find view with its Find button. Here the materials list is already built." shows="The activity bar with the EDGEmat icon highlighted, the empty Desk, the Game Materials view building its list with a progress bar, and the collapsed FIND header below it." %}
 
@@ -102,7 +102,7 @@ More cases are in [Troubleshooting](troubleshooting.html#setting-up).
 
 ### Try it: look up a garment
 
-1. Click the **FIND** header, then **Find...**.
+1. Click the **GAME ITEMS** header, then **Search...**.
 2. Type `sunny ammo` and press Enter.
 3. Open **Sunny Ammo synthetic high-tops**, then click the material with a stacked-sheets icon under one of its meshes.
 

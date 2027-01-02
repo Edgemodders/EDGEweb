@@ -4,7 +4,7 @@ nav_title: Surface pages
 section: EDGEmat
 order: 12
 description: "A surface's page in EDGEmat: every color it offers as a named swatch, the closest color to one you name, its shine, metal and bumps in plain words, and its textures."
-reviewed: 2026-12-20
+reviewed: 2027-01-02
 ---
 
 # Surface <span class="y">pages</span>
@@ -15,7 +15,8 @@ A **surface** is one kind of stuff a layer can be made of, such as a leather, a 
 |---|---|
 | [What's on the page](#whats-on-the-page) | Each part |
 | [Finding the right color](#finding-the-right-color) | Filter, and Closest to |
-| [Colors on screen and in the game](#colors-on-screen-and-in-the-game) | Why a swatch can look darker |
+| [See it on a cube in the game](#see-it-on-a-cube-in-the-game) | View in Shadow Box |
+| [Colors on screen and in the game](#colors-on-screen-and-in-the-game) | What a swatch shows |
 | [Keeping a page open](#keeping-a-page-open) | One tab, or several |
 | [Raw values](#raw-values), [Microblend pages](#microblend-pages) | |
 
@@ -53,9 +54,23 @@ You should see the swatches re-sorted, with the nearest dark reds first. In the 
 
 ## Colors on screen and in the game
 
-A dark color can look darker on this page than it does in the game. EDGEmat shows each color's stored value directly on your screen, and the game may brighten some of them. This is still being checked against in-game screenshots. Until then, trust the game over the swatch for dark colors.
+A swatch shows the color as the game draws it on this surface, in plain light. That was checked in the game on 2026-12-22. The game still adds its own light, shine and wear.
 
-A few colors are brighter than a screen can show. Their swatch carries a **+** and the color panel says "brighter than shown". How those look in the game has not been checked.
+Before EDGEmat 0.6.0 the swatches were too dark, often by half, and so were the names beside them. If a color you know now looks brighter here, the page changed, not your mod.
+
+A few colors are brighter than a screen can show. Their swatch carries a **+** and the color panel says "brighter than shown".
+
+## See it on a cube in the game
+
+**View in Shadow Box**, at the top right of the page, shows the surface in the color you chose on a cube in your running game: a black room with one lamp, drawn by the game itself. Turn the cube with the mouse and watch how the light meets each side. Choose another color, press the button again, and the cube changes where it is.
+
+It needs the game running with REDnode, and the Shadow Box: [In the game's own light](view-in-3d.html#in-the-games-own-light-the-shadow-box).
+
+{% include shot.html caption="A surface on a cube in the Shadow Box" shows="The game's Shadow Box: a black room with a cube in red painted cast iron, three sides showing, each lit differently by the one lamp." %}
+
+## Surfaces you made
+
+A surface you [made from a picture](match-a-picture.html#make-a-surface-from-a-picture) has a page too. Open it from a layer that wears it: **Open** in its Surface row in the setup editor. It shows your picture in its own colors, its finishes and its bumps.
 
 ## Keeping a page open
 

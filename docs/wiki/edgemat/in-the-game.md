@@ -4,7 +4,7 @@ nav_title: Your mod in the game
 section: EDGEmat
 order: 7
 description: "From a saved recolor or new material to the game: pack and install with REDcode, keep the game running with Pack and Play, put the item on V with REDnode's Console, and what to check when the change doesn't show."
-reviewed: 2026-11-18
+reviewed: 2027-01-02
 ---
 
 # Your mod <span class="y">in the game</span>
@@ -86,10 +86,10 @@ To see your change, V has to wear the item you changed. The quickest way is the 
 
 | Where | What you get |
 |---|---|
-| The setup editor, for a setup opened from [Find](find.html) or the [Desk](desk.html) | An **In the game** section near the top, below the title. Unfold it with its ▸. It lists each item that wears the look, with its `addItem(...)` command, the body it fits, and a **Copy** button |
-| A mesh row in Find, or a look on the Desk | Hover it: the tooltip lists the items that wear it. On the Desk, the look also reads **worn by 2 items**, or **no item** |
-| Right-click an item, a mesh, a look or a material, in Find or on the Desk | **Copy REDnode Command** puts the command on the clipboard. With several items, it asks which |
-| Find | The record id, in grey beside each item's name |
+| The setup editor, for a setup opened from [Game Items](game-items.html) or the [Desk](desk.html) | An **In the game** section near the top, below the title. Unfold it with its ▸. It lists each item that wears the look, with its `addItem(...)` command, the body it fits, and a **Copy** button |
+| A mesh row in Game Items, or a look on the Desk | Hover it: the tooltip lists the items that wear it. On the Desk, the look also reads **worn by 2 items**, or **no item** |
+| Right-click an item, a mesh, a look or a material, in Game Items or on the Desk | **Copy REDnode Command** puts the command on the clipboard. With several items, it asks which |
+| Game Items | The record id, in grey beside each item's name |
 
 The first time, EDGEmat reads every clothing item to build this list. That takes about ten seconds, once per game version.
 
@@ -104,8 +104,8 @@ No REDnode? If you have Cyber Engine Tweaks, its console does the same with `Gam
 | Did the mod reach the game? | Look for `<your project>.archive` in the game's `archive\pc\mod` folder. If it isn't there, run **Pack and Install** with the game closed. If it is in `mods` instead, see [If REDmod packing is on](#if-redmod-packing-is-on) |
 | Did the game start after the install? | A mod installed while the game runs shows after a restart, unless REDnode swapped it in |
 | Is V wearing the item you edited? | Many items look alike. Give V the item with the command EDGEmat shows, and equip that one |
-| Does your V's body type have the change? | Many garments use one mesh for the feminine body and another for the masculine. A line added from the Desk changes one of them. Save for both: [Two ways into a project](find.html#two-ways-into-a-project) |
-| Is it the right look? | Some meshes have several looks that each use their own material. Edit the look your item wears: Find shows it on the mesh row |
+| Does your V's body type have the change? | Many garments use one mesh for the feminine body and another for the masculine. A line added from the Desk changes one of them. Save for both: [Two ways into a project](game-items.html#two-ways-into-a-project) |
+| Is it the right look? | Some meshes have several looks that each use their own material. Edit the look your item wears: Game Items shows it on the mesh row |
 | How did you save? | **As a new setup** works with no helper mod. **In place of the game's setup** shows only with the Material Texture Override mod (on Nexus Mods) installed |
 | Did you save the same setup both ways? | The game then shows the **new setup** version, because the project's meshes use that one. Edit the new setup, or delete it and its meshes from the project |
 | Does another mod change the same garment? | When two mods hold the same file, one wins. Switch the other mod off to check |
