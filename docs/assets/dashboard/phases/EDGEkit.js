@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEkit"] = {
- "checkedBy": "EDGEkit session, 2027-01-01",
+ "checkedBy": "EDGEkit session, 2027-01-02",
  "phases": {
   "R0": {
    "summary": "EDGEkit as a server: the same editor, with every EDGE tool, opened in a web browser on this PC. The first step of Remote control, which later reaches it from another device.",
@@ -97,12 +97,12 @@ window.EDGE_PHASES["EDGEkit"] = {
    "summary": "Open my EDGEkit on edgemods.ai/editor opens the player's own EDGEkit, served by EDGEkit Remote on their PC, in that PC's browser, after they allow it at the PC.",
    "built": "On the remote branch (2027-01-01), not released: the link edgekit-remote://open in EDGEkit Remote's tray program (asks at the PC, Deny focused; after Allow, this PC only and the browser), and EDGEkit Remote inside EDGEkit's installer (the link registered, a Start menu entry), this PC only in its first release. Build-only run 53090771852.",
    "left": [
-    "The owner's test, EK10",
+    "A link's first start shows only the question, with no main window (the owner's ask, 2027-01-02): on the remote branch, its script test to run",
     "The release after 1.143.5, from main once 1.143.5 is out and the remote branch is merged",
     "EDGEkit Remote's installer on its own"
    ],
    "waitsOn": [
-    "The owner: EK10, then the go for 1.143.5 and the release after it"
+    "The owner: the go for 1.143.5, then for the release after it"
    ],
    "requests": [
     10
@@ -121,11 +121,11 @@ window.EDGE_PHASES["EDGEkit"] = {
      "url": "https://github.com/Edgemodders/EDGEkit/issues/10#issuecomment-8273140107"
     }
    ],
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "tests": [
     {
      "name": "Open my EDGEkit (R3): edgekit-remote://open asks at the PC, and after Allow EDGEkit opens in this PC's browser; EDGEkit Remote in the Start menu, this PC only",
-     "status": "not run",
+     "status": "passed",
      "ranBy": "owner",
      "where": "on this PC, in the editor and the browser",
      "ref": "EK10",
@@ -133,7 +133,7 @@ window.EDGE_PHASES["EDGEkit"] = {
      "cost": "nothing",
      "what": "The installer puts EDGEkit Remote in; the link asks first, Deny starts nothing, Allow opens EDGEkit in the browser; Turn off ends it; EDGEmods' button does the same.",
      "needs": [
-      "The test build of run 53090771852 (E:\\Modding\\EDGEkit-build\\remote\\installer-53090771852)",
+      "The test build of run 53161153728 (E:\\Modding\\EDGEkit-build\\remote\\installer-53161153728)",
       "EDGEmods' test page on this PC, http://localhost:8800/editor"
      ],
      "before": "Close EDGEkit. The installer: E:\\Modding\\EDGEkit-build\\remote\\installer-53090771852\\EDGEkitSetup.exe (233 MB; it goes over the current test build).",
@@ -141,40 +141,48 @@ window.EDGE_PHASES["EDGEkit"] = {
       {
        "n": "10.1",
        "do": "Run the installer, then start EDGEkit.",
-       "expect": "Help, About shows commit 5170e80. The Start menu has EDGEkit Remote beside EDGEkit."
+       "expect": "Help, About shows commit 5170e80. The Start menu has EDGEkit Remote beside EDGEkit.",
+       "done": true
       },
       {
        "n": "10.2",
        "do": "Press Windows+R, type edgekit-remote://open and press Enter.",
-       "expect": "A small window: \"Open EDGEkit in this PC's browser?\" Deny has the focus, and Allow is grey for a moment."
+       "expect": "A small window: \"Open EDGEkit in this PC's browser?\" Deny has the focus, and Allow is grey for a moment.",
+       "done": true
       },
       {
        "n": "10.3",
        "do": "Press Deny.",
-       "expect": "The window goes, and nothing opens."
+       "expect": "The window goes, and nothing opens.",
+       "done": true
       },
       {
        "n": "10.4",
        "do": "Do 10.2 again, then press Allow.",
-       "expect": "Your browser opens a tab with EDGEkit, the EDGE tools down the left, in the REDnode HUD colours."
+       "expect": "Your browser opens a tab with EDGEkit, the EDGE tools down the left, in the REDnode HUD colours.",
+       "done": true
       },
       {
        "n": "10.5",
        "do": "Look: does EDGEkit in the browser look and work right? Open a file, and a view of one of the EDGE tools.",
-       "expect": "Answer yes or no; say what is wrong in a note."
+       "expect": "Answer yes or no; say what is wrong in a note.",
+       "done": true
       },
       {
        "n": "10.6",
        "do": "Open EDGEkit Remote from the Start menu, then press Turn off.",
-       "expect": "It says \"On, on this PC only\" before, and Off after; the tab stops working."
+       "expect": "It says \"On, on this PC only\" before, and Off after; the tab stops working.",
+       "done": true
       },
       {
        "n": "10.7",
        "do": "In this PC's browser, open EDGEmods' test page http://localhost:8800/editor (running on this PC until you report), press Open my EDGEkit, let the browser open EDGEkit Remote, then Allow at the PC.",
-       "expect": "EDGEkit in a tab, as in 10.4."
+       "expect": "EDGEkit in a tab, as in 10.4.",
+       "done": true
       }
      ],
-     "source": "The Current Tests page, EK10; EDGEkit's design on the remote branch, R3 as built"
+     "source": "The Current Tests page, EK10; EDGEkit's design on the remote branch, R3 as built",
+     "result": "Passed by the owner, 2027-01-02, all seven steps, on build 0ced685 (run 53161153728)"
     },
     {
      "name": "R3 by script: the tray program, the browser and the gatekeeper against the build's own server",
