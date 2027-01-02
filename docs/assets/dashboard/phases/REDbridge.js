@@ -1,6 +1,6 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["REDbridge"] = {
- "checkedBy": "REDbridge session (GPL borders), 2027-01-01",
+ "checkedBy": "REDbridge session (GPL borders), 2027-01-02",
  "phases": {
   "K4a": {
    "summary": "The shared key store in REDbridge. The calls keys.get, set, delete, info and list read and write the AI service keys in `%APPDATA%\\Edgemodders\\keys` with Windows' own encryption, done in .NET, so no VS Code package carries decryption code. It is off unless REDbridge is started with `--keys`. REDcode's Keys view is what uses it.",
@@ -1049,6 +1049,79 @@ window.EDGE_PHASES["REDbridge"] = {
      ]
     }
    ]
+  },
+  "WC": {
+   "summary": "Live pictures of the game's window for EDGEfactory's Game block, sent as notifications.",
+   "built": "On main (d2c2ded, 15f61f6), not released. The build targets net10.0-windows10.0.22000.0 (Windows 10 1809 and later), output folder unchanged.",
+   "requests": [
+    35
+   ],
+   "left": [
+    "EDGEfactory's first run with the game: a minimised game, Borderless and Fullscreen, HDR, 3840x2160, the cost at 960 wide and 30 a second"
+   ],
+   "notes": "Written fresh from EDGEfactory's trial's findings (MIT), without SharpDX: frames copied into a SoftwareBitmap and JPEG-encoded by Windows. Closed never fired (no message pump on the request thread), so a timer watches the window. A minimised stand-in could not be made from a script.",
+   "tests": [
+    {
+     "name": "capture-check.mjs: window.capture against a moving stand-in",
+     "status": "passed",
+     "ranBy": "script",
+     "where": "the desktop, no game",
+     "time": "about 20 seconds",
+     "cost": "nothing",
+     "what": "Pictures at the rate asked, JPEGs no wider than maxWidth, a resize followed, the stop and the window closing; its window shows for about 20 seconds",
+     "needs": [
+      "REDbridge built from main d2c2ded or later",
+      "An Electron, such as REDnode's node_modules/electron/dist/electron.exe"
+     ],
+     "before": "Build REDbridge (Release).",
+     "steps": [
+      {
+       "n": 1,
+       "do": "node tools/capture-check.mjs <REDbridge.exe> <electron.exe>",
+       "expect": "All passed",
+       "done": true
+      }
+     ]
+    },
+    {
+     "name": "EDGEfactory's Game block with the game",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the game",
+     "time": "about 15 minutes",
+     "cost": "nothing",
+     "what": "EDGEfactory's check of #35 with the running game",
+     "needs": [
+      "Game 2.51 running",
+      "EDGEfactory's Game block on REDbridge from main d2c2ded or later, or 0.27.0"
+     ],
+     "before": "Start the game; open EDGEfactory's Game block.",
+     "steps": [
+      {
+       "n": 1,
+       "do": "Start window.capture on the game at 960 wide, 30 a second.",
+       "expect": "Pictures of the game come, about 30 a second, with no cursor and no yellow border",
+       "done": false
+      },
+      {
+       "n": 2,
+       "do": "Minimise the game, then bring it back.",
+       "expect": "What Windows gives while minimised is noted; pictures come again after",
+       "done": false
+      },
+      {
+       "n": 3,
+       "do": "Switch the game between Windowed, Borderless and Fullscreen.",
+       "expect": "Pictures follow each mode, or the capture ends with a reason",
+       "done": false
+      }
+     ]
+    }
+   ],
+   "waitsOn": [
+    "EDGEfactory"
+   ],
+   "updated": "2027-01-02"
   }
  }
 };

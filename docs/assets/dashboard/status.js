@@ -4964,8 +4964,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "WC",
-      "status": "planned",
-      "title": "window.capture (REDbridge #35, for EDGEfactory's Game block): live JPEG pictures of the game's window as notifications, behind --windows; accepted 2026-12-28 with its shape, queued after terrain's first step"
+      "status": "built, tests pending",
+      "title": "window.capture (REDbridge #35, for EDGEfactory's Game block): live JPEG pictures of a window as window.picture notifications, window.captureStop and window.captureEnded, through Windows.Graphics.Capture; the build now targets net10.0-windows. Built on main on 2027-01-02 (d2c2ded), checked with capture-check.mjs against a stand-in; EDGEfactory's first run with the game is left"
      },
      {
       "id": "#36",
@@ -4996,7 +4996,7 @@ window.EDGE_STATUS = {
       "go": true
      }
     ],
-    "gatesBy": "REDbridge session (GPL borders), 2027-01-01 (#37 and #38 on main, checked offline, not yet tried by REDcode with the real game; no hand test of the owner's is open)"
+    "gatesBy": "REDbridge session (GPL borders), 2027-01-02 (#35, #37 and #38 on main, checked offline, not yet tried with the game by EDGEfactory or REDcode; the build target is now net10.0-windows; no hand test of the owner's is open)"
    },
    "handTests": [
     {
@@ -5358,7 +5358,7 @@ window.EDGE_STATUS = {
      "done": "2026-11-20"
     }
    ],
-   "checkedBy": "REDbridge session (GPL borders), 2027-01-01 (#37 built on main)",
+   "checkedBy": "REDbridge session (GPL borders), 2027-01-02 (#35 built on main)",
    "currentTestCount": {
     "tests": 0,
     "steps": 0,
