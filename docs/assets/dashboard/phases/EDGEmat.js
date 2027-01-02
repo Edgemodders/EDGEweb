@@ -47,7 +47,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "cost": "nothing",
      "what": "A picture becomes a surface like the game's own, goes on a part, and travels into a project with its textures.",
      "needs": [
-      "EDGEmat main 97abe4e or newer (`dist\\vscode\\edgemat-main-97abe4e.vsix`)",
+      "The packaged 0.6.0 (`dist\\0.6.0\\edgemat-0.6.0.vsix`, 591d97b)",
       "REDcode"
      ],
      "before": "Open VS Code with both and the game folder set. For SF7 to SF9 open a copy of the project EDGEmat_PropParts. The game is not needed.",
@@ -73,7 +73,7 @@ window.EDGE_PHASES["EDGEmat"] = {
       {
        "n": "SF4",
        "do": "Click the body. In the setup, open the layer, then its surface's **Open**",
-       "expect": "The layer wears old planks. The surface's own page shows the picture in its own colors, one color, and its ways to shine and its bumps",
+       "expect": "The layer wears old planks. The surface's own page shows the picture in its own colors, one color, and its ways to shine and its bumps. Its **Bumps** picture shows the boards' edges, not \"One flat tone\"",
        "done": true
       },
       {
@@ -395,7 +395,7 @@ window.EDGE_PHASES["EDGEmat"] = {
      "cost": "nothing",
      "what": "EDGEmat lists the assistants on the PC with their state, and connects one.",
      "needs": [
-      "EDGEmat main b2a13a5 or newer, already built on the dev PC",
+      "EDGEmat main, built 2027-01-01 on the dev PC (the same code as the packaged 0.6.0)",
       "Claude Desktop"
      ],
      "before": "Close any open F5 window. In VS Code on the EDGEmat repo, press F5 with **Run EDGEmat**, and use the window that opens. These steps read and write your real assistant settings.",
