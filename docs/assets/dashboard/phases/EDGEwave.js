@@ -513,6 +513,70 @@ window.EDGE_PHASES["EDGEwave"] = {
      ]
     }
    ]
+  },
+  "A5x": {
+   "summary": "A5's smaller extras: find a weapon by the name the player sees, see a gun's sounds, and browse every thing and radio station in Sound Search.",
+   "built": "On main, not released (2027-01-02): 1 (526bcba) TweakDB's weapon names in object: and Used by, and a gun's settings group gets the events of the entries it names; 2 (715ee77) object:* and radio:* and the Things and Radio buttons.",
+   "left": [
+    "Its test, by EDGEweb's script",
+    "3: a station's tracks played in order in the editor, after REDcode bundles REDbridge 0.26.0 (the bank index's .wem files; unverified that radio tracks have them)"
+   ],
+   "waitsOn": [
+    "3 only: REDcode bundling REDbridge 0.26.0"
+   ],
+   "updated": "2027-01-02",
+   "tests": [
+    {
+     "name": "A5 extras: weapon names and browsing",
+     "status": "not run",
+     "ranBy": "script",
+     "where": "in the editor",
+     "time": "10 minutes",
+     "cost": "nothing",
+     "what": "Sound Search finds weapons by their shown names, lists a gun's sounds, and browses things and stations.",
+     "needs": [
+      "EDGEwave main 715ee77 or later, F5",
+      "A REDcode project open"
+     ],
+     "steps": [
+      {
+       "n": 1,
+       "do": "Open Sound Search, search object:\"widow maker\"",
+       "expect": "The notice once (the index made again), then the Achilles' events"
+      },
+      {
+       "n": 2,
+       "do": "Pick one of them",
+       "expect": "Used by has wea_set_achilles with (M-179e Achilles, Widow Maker, ...) beside it, weapon settings group: player settings, ..."
+      },
+      {
+       "n": 3,
+       "do": "Search object:katana",
+       "expect": "As before, 27 events or more; Used by shows the katana's shown names beside audio_melee_metadata_katana"
+      },
+      {
+       "n": 4,
+       "do": "MCP sound_search object:achilles",
+       "expect": "Hits whose usedBy rows carry shown"
+      },
+      {
+       "n": 5,
+       "do": "Search radio:*",
+       "expect": "Every station's tracks; the buttons include Radio with the stations and their counts"
+      },
+      {
+       "n": 6,
+       "do": "Click a station's button",
+       "expect": "radio:<station> is added: that station's tracks"
+      },
+      {
+       "n": 7,
+       "do": "Search object:*",
+       "expect": "Every event a thing plays, a page at a time; the buttons include Things"
+      }
+     ]
+    }
+   ]
   }
  }
 };

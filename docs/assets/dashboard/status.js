@@ -6932,16 +6932,34 @@ window.EDGE_STATUS = {
       "id": "#20",
       "title": "Declare the game files EDGEwave opens (edgemodders.opens: .wem), for REDcode's Open In... and EDGEdb (released in 0.7.0)",
       "status": "done"
+     },
+     {
+      "id": "A5x",
+      "title": "A5's extras (the owner's go, 2027-01-02): weapons by their shown names and browsing in Sound Search, built; a station's tracks played in order waits on REDcode bundling REDbridge 0.26.0",
+      "status": "built, tests pending"
      }
     ]
    },
    "nextRelease": {
-    "version": "0.7.1",
-    "state": "nothing gathered",
-    "needs": [],
-    "gates": [],
+    "version": "0.8.0",
+    "state": "building",
+    "needs": [
+     "A5's extras: weapons by their shown names, browsing things and radio stations (built 2027-01-02, test to run)"
+    ],
+    "gates": [
+     {
+      "what": "EDGEweb's run of A5 extras: weapon names and browsing"
+     },
+     {
+      "what": "The smoke test whole on main, on a quiet PC"
+     },
+     {
+      "what": "The packaged test on the release's .vsix, and the owner's go",
+      "go": true
+     }
+    ],
     "byRun": [],
-    "gatesBy": "EDGEwave, 2027-01-01 (0.7.0 released the same day; its Open VSX upload waits on EW17)"
+    "gatesBy": "EDGEwave, 2027-01-02"
    },
    "handTests": [
     {
@@ -7103,6 +7121,13 @@ window.EDGE_STATUS = {
      "waits": "nothing",
      "note": "Passed by EDGEweb's run 2027-01-01 on main 958bc17 beside REDcode c44dfc9, all 3 steps. Closes #20 with EDGEwave's next release.",
      "ranBy": "script"
+    },
+    {
+     "name": "A5 extras: weapon names and browsing",
+     "steps": 7,
+     "status": "not run",
+     "waits": "script",
+     "note": "Built 2027-01-02 (main 715ee77): weapons by their shown names in object: and Used by (TweakDB), a gun's settings group with its sounds, object:* and radio:*, Things and Radio buttons. Unit tests pass. Needs the metadata index made again once (version 2)."
     }
    ],
    "ownerSpotTests": [],
@@ -7217,7 +7242,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2027-01-01 (0.7.0 released: Marketplace, GitHub, Nexus; Open VSX waits on its maintenance and EW17). Earlier: EDGEwave session, 2027-01-01 (EW17 waits on Open VSX's maintenance)",
+   "checkedBy": "EDGEwave session, 2027-01-02 (A5's extras 1 and 2 built, test waits on EDGEweb's script; Open VSX still in maintenance, EW17). Earlier: EDGEwave session, 2027-01-01 (0.7.0 released: Marketplace, GitHub, Nexus; Open VSX waits on its maintenance and EW17)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,
