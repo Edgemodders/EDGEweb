@@ -2,13 +2,25 @@ window.EDGE_DIARY = {
   "about": "The Dev Diary (docs/diary.html): what the EDGE tools got done, day by day, newest first. One day is one calendar day on the owner's clock. At most 10 bullets a day, each of at most 3 short sentences, in plain words for players and modders. Written by the EDGEweb session from the night's results and the day's commits: python tools/dashboard/diary.py <date> lists them, and python tools/dashboard/diary.py --check checks this file. A day still running has soFar: true.",
   "days": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "soFar": true,
+      "bullets": [
+        { "tools": ["REDcode"], "text": "Take game objects out of the city from REDcode's 3D view: pick one, press Remove, and it goes into a scene that EDGEbuilder packs as a mod. Seven of its nine editor steps passed, and the last two are being mended. Its packed mod is not tried in the game yet." },
+        { "tools": ["REDcode"], "text": "A new switch in the 3D view hides the rough stand-in models the game shows from far away, or draws them as ghosts. It passed all six steps, with 244,000 objects on screen at the end." },
+        { "tools": ["EDGEquest"], "text": "Happenings passed their editor test, all steps, after four small mends the same night. Two steps in the game are left." },
+        { "tools": ["EDGEdeck"], "text": "EDGEdeck warns when a mod from EDGEmods needs something that is switched off, such as Cyber Engine Tweaks, and when a deploy takes it out. Both tests passed. It goes out with the next version." },
+        { "tools": ["EDGEspace"], "text": "The Blackwall's third style passed in the editor: a wall of small glyphs that scramble." },
+        { "tools": ["EDGEdb", "EDGEmat", "EDGEwave"], "text": "Passed too: EDGEdb opens a page's file in the tool made for it, EDGEmat's two last checks for 0.6.0, and EDGEwave's sound bank pages on the released version." },
+        { "tools": ["REDnode"], "text": "REDnode 0.107.7 is built with a fix for a crash: some of the game's functions ended the game when a mod called them. It still needs its run in the game." }
+      ]
+    },
+    {
+      "date": "2027-01-01",
       "bullets": [
         { "tools": ["EDGEdeck", "EDGEhack", "EDGEwave", "EDGEfx"], "text": "Four releases: EDGEdeck 0.38.1, EDGEhack 0.1.8, EDGEwave 0.7.0 and EDGEfx 0.1.1. EDGEfx can now burst an object into shards, and shows an effect as parts you can switch off or change one by one. Most of them now free the memory their game reader held once it sits idle." },
         { "tools": ["REDcode"], "text": "New perks, moved perks, extra levels and a whole perk screen of a mod's own passed in the game: V's points and health came out right, and a save still works after the mod is taken out. Spent points on a mod's extra levels are lost then, so refund them first." },
         { "tools": ["EDGEdirector"], "text": "V can be an actor in a scene: 7,610 of the game's animations fit V. It passed in the editor and in the game, where V is given back at once after Stop. Loading a save now ends a running scene." },
-        { "tools": ["EDGEspace"], "text": "The Blackwall passed in the game, all 14 steps: it shows from 400 metres away, stops V, and saves made inside the level load again. It now comes in two styles, columns and dots." },
+        { "tools": ["EDGEspace"], "text": "The Blackwall passed in the game, all 14 steps: it shows from 400 metres away, stops V, and saves made inside the level load again. It comes in two styles, columns and dots, and a third one of scrambling glyphs passed its first try in the game." },
         { "tools": ["EDGEfab"], "text": "Keep as Painted passed: give a part one of the game's materials and keep a label on it as it was painted. A watch, a ring and a pouch made in EDGEfab now stay on V in first person when glasses change, after five tries. EDGEfab can also install the Shadow Box by itself." },
         { "tools": ["EDGEquest"], "text": "Happenings, first step: a small thing that happens when V walks by a place, such as a line V says. It passed in the game: each plays once, where and when it should." },
         { "tools": ["REDcode"], "text": "Menu themes color the world map, and their fonts work in Russian and Polish too. The game's start and Escape menus can be made without the red logo behind them. All of it passed in the game." },
