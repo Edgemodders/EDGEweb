@@ -13,7 +13,7 @@ Most of the game's effects are made in layers. A fire has seven parts: flames, h
 
 It works on your own copies only: an effect on the Desk, in your project or in the Library. The game's own effects are never changed. To start from one of them, press **Clone to the Desk** first ([Desk, Project and Library](desk-project-library.html)).
 
-{% include shot.html src="/assets/shots/edgefx/parts-on-the-page.webp" caption="Parts on the page of a copy of your own" shows="The page of a purple burst made in Create, after two parts and a light were added: the Timeline with the light and a Starts at box on each row, and under Parts the buttons Add Part... and Add Light..., then each part's card with Play This, Picture..., its own Starts at and Remove." %}
+{% include shot.html src="/assets/shots/edgefx/parts-on-the-page.png" caption="Parts on the page of a copy of your own" shows="The page of a purple burst made in Create, after two parts and a light were added: the Timeline with the light and a Starts at box on each row, and under Parts the buttons Add Part... and Add Light..., then each part's card with Play This, Picture..., its own Starts at and Remove." %}
 
 | On this page | |
 |---|---|
@@ -119,7 +119,7 @@ What the image service draws in step 4 is its own: in EDGEweb's run the ring gre
 
 Before these buttons were built, a test in the game (the owner's run, 2026-12-20) showed that the game plays parts added either way, a part that starts later, an added light, and an effect with parts taken away.
 
-{% include shot.html src="/assets/shots/edgefx/parts-a-burst-in-layers-in-the-game.webp" caption="A burst in layers, in the game" shows="In the game, in front of V: the purple burst from Try it with the welding sparks flying out of it and its purple light on the ground, after Add Part... and Add Light..." %}
+{% include shot.html src="/assets/shots/edgefx/parts-a-burst-in-layers-in-the-game.png" caption="A burst in layers, in the game" shows="In the game, in front of V: the purple burst from Try it with the welding sparks flying out of it and its purple light on the ground, after Add Part... and Add Light..." %}
 
 ## Messages you may see
 

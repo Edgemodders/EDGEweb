@@ -13,7 +13,7 @@ reviewed: 2027-01-02
 
 It is new in EDGEfx 0.1.1, and it is part of [Create](create.html). The new effect goes on your **Desk** and its page opens, as any new effect does. Pressing **Create** costs nothing. Only **Generate**, which draws a picture for the pieces from your words, costs money.
 
-{% include shot.html src="/assets/shots/edgefx/shatter-form.webp" caption="Shatter in the Create view" shows="The Create view with Sphere, 20 pieces picked under Start from, in its Shatter group: Motion set to Burst, Strength 3, Metres across 1, Seconds 4, Colour As it is, and the Generate and Create buttons." %}
+{% include shot.html src="/assets/shots/edgefx/shatter-form.png" caption="Shatter in the Create view" shows="The Create view with Sphere, 20 pieces picked under Start from, in its Shatter group: Motion set to Burst, Strength 3, Metres across 1, Seconds 4, Colour As it is, and the Generate and Create buttons." %}
 
 | On this page | |
 |---|---|
@@ -120,7 +120,7 @@ These are steps of EDGEfx's test "Shatter". All ten passed, by EDGEweb's runs in
 
 The test also shattered a standing diamond from a GLB of 8 triangles (it burst into its 8 pieces), refused a GLB of 320 triangles in words, and had an assistant make and play a falling cube with `fx_shatter`. That last step was run through EDGEfx's server by script, not typed by a person.
 
-{% include shot.html src="/assets/shots/edgefx/shatter-a-sphere-bursting-in-the-game.webp" caption="A sphere of fire bursting, in the game" shows="In the game, in front of V: the 20-piece Sphere burst from Try it, caught as its burning pieces fly out and turn." %}
+{% include shot.html src="/assets/shots/edgefx/shatter-a-sphere-bursting-in-the-game.png" caption="A sphere of fire bursting, in the game" shows="In the game, in front of V: the 20-piece Sphere burst from Try it, caught as its burning pieces fly out and turn." %}
 
 ## Messages you may see
 
