@@ -38,7 +38,7 @@ window.EDGE_PHASES["EDGEmobile"] = {
      "cost": "nothing",
      "what": "Apps switch with the bar and stay as they were left, Esc goes home, Night City Now follows V's district with a badge, and on the phone it shares a postcard.",
      "needs": [
-      "The game with EDGEmobile and EDGEphone 0.2.0 (test build from main b2007fe, deployed through EDGEdeck 2026-12-30), Chooms! 0.2.0 and Night City Now 0.1.0 (2026-12-28)",
+      "The game with EDGEmobile and EDGEphone 0.2.2 (test build from main 00e9da6, deployed through EDGEdeck 2026-12-31; steps 1 to 7 ran on 0.2.0), Chooms! with the drawn marks and Night City Now 0.1.0, REDnode 0.107.6",
       "Your Android phone, paired"
      ],
      "before": "Start the game and load a save; have the phone connected as usual for steps 8 to 11.",
@@ -145,7 +145,7 @@ window.EDGE_PHASES["EDGEmobile"] = {
      "what": "The app installs from the loader with an icon that fills its shape, opens without a scan, offers Scan on the icon, and opens even when the game cannot be reached.",
      "needs": [
       "Your Android phone, paired before or not",
-      "The game running with a save loaded, EDGEmobile 0.2.0 in it (test build from main b2007fe, deployed through EDGEdeck 2026-12-30)"
+      "The game running with a save loaded, EDGEmobile 0.2.2 in it (test build from main 00e9da6, deployed through EDGEdeck 2026-12-31)"
      ],
      "before": "Start the game and load a save. In EDGEmobile's Connect window, **Start** the tunnel.",
      "steps": [
