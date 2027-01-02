@@ -13850,10 +13850,10 @@ window.EDGE_STATUS = {
    "role": "An effects editor in VS Code: find a game effect, clone it, change it in plain terms, give its particles a picture sheet made from words, and try it in the running game. Particle effects in the world first, screen effects later",
    "stage": "released",
    "version": "0.1.1",
-   "lastTag": "v0.1.0",
-   "lastTagDate": "2026-12-20",
-   "lastCommit": "2027-01-01",
-   "commitsSinceTag": 101,
+   "lastTag": "v0.1.1",
+   "lastTagDate": "2027-01-02",
+   "lastCommit": "2027-01-02",
+   "commitsSinceTag": 1,
    "sessions": [],
    "wiki": "wiki/edgefx/",
    "plan": {
@@ -13898,54 +13898,15 @@ window.EDGE_STATUS = {
     ]
    },
    "nextRelease": {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "needs": [
-     "FX30: Parts' step 7, fx_parts with the owner's own Claude Code",
-     "FX32: Connect an Assistant's steps that write the owner's real settings"
+     "Open VSX: 0.1.1 is still to be published there, skipped for its maintenance; the owner says when it is back"
     ],
-    "state": "gated",
-    "gates": [
-     {
-      "what": "Parts on a copy's page: Add Part..., Add Light..., Starts at, Remove, and fx_parts, in the game: passed by EDGEweb's runs in the game, step 7 on 2026-12-30 (FX30)",
-      "done": "2026-12-30"
-     },
-     {
-      "what": "Play Live shows that it plays in the REDnode HUD theme, with a ring set off by a gap: passed by EDGEweb's run in the game on 589e164 (FX30 test 2)",
-      "done": "2026-12-28"
-     },
-     {
-      "what": "Connect an Assistant: a Connect row for each assistant found, connecting through their own commands and settings files: passed on 2027-01-02, the owner's run of Claude Code and Claude Desktop (FX32)",
-      "done": "2027-01-02"
-     },
-     {
-      "what": "Shatter in Create and fx_shatter, in the game: passed by EDGEweb's runs on 2026-12-31 (FX36)",
-      "done": "2026-12-31"
-     },
-     {
-      "what": "The assistants' REDbridge ended when not used (EDGEfx #2), with a real assistant: passed by EDGEweb's runs on 2027-01-01 (FX37)",
-      "done": "2027-01-01"
-     },
-     {
-      "what": "A game effect opened from REDcode's Open In... and EDGEdb (EDGEfx #3): passed by EDGEweb's script on 2027-01-01 (FX38)",
-      "done": "2027-01-01"
-     },
-     {
-      "what": "The owner's go",
-      "go": true
-     }
-    ],
-    "gatesBy": "EDGEfx session (Claude), 2026-12-28",
-    "byRun": [
-     "The assistants' REDbridge ended when not used, at Stop REDbridge and after 15 idle minutes (FX37): passed by EDGEweb's runs, 2027-01-01 (49ae071)",
-     "A game effect opened from REDcode's Open In... and EDGEdb (FX38): passed by EDGEweb's script, 2027-01-01 (7a0a167)",
-     "Shatter, a shape broken into burning pieces, in Create and fx_shatter (FX36): passed by EDGEweb's runs in the game, 2026-12-31 (893620f and 9654012)",
-     "Parts on a copy's page, all 7 steps with fx_parts (FX30 test 1): passed by EDGEweb's runs in the game, 2026-12-28 to 30 (step 7 on 92bc695)",
-     "EDGEfx's app 0.2.3, play, stop and swap as assistants' tools in a granted test session (FX34): passed by EDGEweb's run in the game on 2026-12-30 (92bc695, REDnode 0.107.0)",
-     "Search and Filter in the side bar views (filled funnel, the state line, folds by the owner's rule): passed by EDGEweb's run on 2026-12-28 (7dcf6df)",
-     "The wiki's book in the side bar's header, put in by packaging: passed by EDGEweb's run on 2026-12-24 (EDGEkit 1.143.4)",
-     "The filled magnifier while a search is on: passed by EDGEweb's run on 2026-12-28 (589e164)",
-     "Play Live lit in the REDnode HUD theme (FX30 test 2): passed by EDGEweb's run in the game on 2026-12-28 (589e164)"
-    ]
+    "state": "nothing gathered",
+    "gates": [],
+    "byRun": [],
+    "released": "0.1.1 on 2027-01-02: VS Code Marketplace, GitHub and Nexus Mods (page 41750); not Open VSX yet",
+    "gatesBy": "EDGEfx session (Claude), 2027-01-02"
    },
    "handTests": [
     {
