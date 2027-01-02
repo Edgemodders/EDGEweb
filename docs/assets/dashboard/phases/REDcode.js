@@ -10,7 +10,7 @@ window.EDGE_PHASES["REDcode"] = {
     "The release. PT2 and **New Screen...** may go out: PG-1 to PG-9 and PO-1 to PO-14 passed in the game on 2027-01-01. **New Perk** stays hidden in a release until PR-1 to PR-12 pass."
    ],
    "waitsOn": [
-    "The owner's yes to new saves for the game tests, and a deploy of each test mod."
+    "The game open with a test session allowed in it, for PR-10 to PR-12. The owner said yes to new saves on 2027-01-01."
    ],
    "refs": [
     "RC65"
