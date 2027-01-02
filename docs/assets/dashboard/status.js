@@ -6942,7 +6942,7 @@ window.EDGE_STATUS = {
    },
    "nextRelease": {
     "version": "0.8.0",
-    "state": "building",
+    "state": "ready",
     "needs": [
      "A5's extras: weapons by their shown names, browsing things and radio stations (passed by EDGEweb's run 2027-01-02)"
     ],
@@ -6952,7 +6952,8 @@ window.EDGE_STATUS = {
       "done": "2027-01-02"
      },
      {
-      "what": "The smoke test whole on main, on a quiet PC"
+      "what": "The smoke test whole on main: passed on 19be60b, 2027-01-02",
+      "done": "2027-01-02"
      },
      {
       "what": "The packaged test on the release's .vsix, and the owner's go",
@@ -7246,7 +7247,7 @@ window.EDGE_STATUS = {
     }
    ],
    "risks": [],
-   "checkedBy": "EDGEwave session, 2027-01-02 (A5 extras passed by EDGEweb's run; 0.8.0 waits on the smoke test and the owner's go; Open VSX in maintenance, EW17). Earlier: EDGEwave session, 2027-01-02 (A5's extras 1 and 2 built, test waits on EDGEweb's script; Open VSX still in maintenance, EW17)",
+   "checkedBy": "EDGEwave session, 2027-01-02 (smoke passed on 19be60b; 0.8.0 ready for the owner's go; Open VSX in maintenance, EW17). Earlier: EDGEwave session, 2027-01-02 (A5 extras passed by EDGEweb's run; 0.8.0 waits on the smoke test and the owner's go; Open VSX in maintenance, EW17)",
    "currentTests": "https://claude.ai/artifact/9znyxvmjE5kF5Jzfwv7mHJ#edgewave",
    "currentTestCount": {
     "tests": 0,
