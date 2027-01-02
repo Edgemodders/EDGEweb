@@ -1,13 +1,10 @@
 window.EDGE_PHASES = window.EDGE_PHASES || {};
 window.EDGE_PHASES["EDGEfactory"] = {
- "checkedBy": "EDGEfactory session (Claude), 2026-12-30",
+ "checkedBy": "EDGEfactory session (Claude), 2027-01-01",
  "phases": {
   "B8": {
    "summary": "EDGEfx's blocks on the canvas: make an effect from a picture, from words or from one of the game's effects, change it, and play it in the running game.",
-   "built": "On main since EDGEfactory 0.21.0, not released. Its tests have passed.",
-   "waitsOn": [
-    "EDGEfx 0.1.1, which is not released: until then the blocks need EDGEfx from its folder"
-   ],
+   "built": "On main since EDGEfactory 0.21.0, not released. Its tests have passed. It needs EDGEfx 0.1.1, released 2027-01-01.",
    "refs": [
     "FT24"
    ],
