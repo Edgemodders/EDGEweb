@@ -13457,7 +13457,8 @@ window.EDGE_STATUS = {
      "B3: solid objects, passed by EDGEweb's runs on 2026-12-31",
      "B4: walkable objects, passed by EDGEweb's run on 2026-12-31",
      "B6: the solid Blackwall, and no saves in a level, passed by EDGEweb's runs on 2026-12-31 and 2027-01-01",
-     "B7: a Blackwall whose glyphs scramble, run by EDGEweb on 2027-01-01"
+     "B7: a Blackwall whose glyphs scramble, run by EDGEweb on 2027-01-01",
+     "E8: the Blackwall's glyphs in the editor, passed by EDGEweb's run on 2027-01-02"
     ]
    },
    "handTests": [
@@ -13472,10 +13473,10 @@ window.EDGE_STATUS = {
     {
      "name": "E8: the Blackwall's glyphs in the editor (EDGEspace 0.1.0)",
      "steps": 8,
-     "status": "not run",
-     "waits": "script",
-     "note": "EDGEspace docs/testing.md. Built on 2027-01-01. The Blackwall's third look, columns of glyphs that scramble, drawn and moving in the editor; Bake Level makes it too. EDGEweb can run it by script; it needs no game",
-     "ref": "ES27"
+     "status": "passed",
+     "note": "EDGEspace docs/testing.md. The Blackwall's third look, columns of glyphs that scramble, drawn and moving in the editor; Bake Level makes it too. Passed by EDGEweb's run on 2027-01-02 at 2d3562f, all 8 steps",
+     "ref": "ES27",
+     "ranBy": "EDGEweb's run in VS Code, 2027-01-02"
     },
     {
      "name": "B7: a Blackwall whose glyphs scramble (EDGEspace for REDnode 0.1.1, the level Glyph Wall)",
@@ -13821,8 +13822,9 @@ window.EDGE_STATUS = {
     },
     {
      "ref": "ES27",
-     "what": "Nothing needed: test E8, the Blackwall's glyphs in the editor (8 steps, no game). EDGEweb can run it by script, or run it yourself from the Current Tests page",
-     "since": "2027-01-02"
+     "what": "The Blackwall's glyphs in the editor (E8): passed by EDGEweb's run on 2027-01-02",
+     "since": "2027-01-02",
+     "done": "2027-01-02"
     }
    ],
    "risks": [
@@ -13840,11 +13842,9 @@ window.EDGE_STATUS = {
     "Not known until the bake's last step runs in the game: whether a point cloud, the sun and the horizon band draw when the world places them, not an app, and how a small object looks, whose points repeat to fill the game's texture"
    ],
    "currentTestCount": {
-    "tests": 1,
-    "steps": 8,
-    "refs": [
-     "ES27"
-    ],
+    "tests": 0,
+    "steps": 0,
+    "refs": [],
     "counted": "2027-01-02"
    }
   },

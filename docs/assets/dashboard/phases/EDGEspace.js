@@ -44,7 +44,7 @@ window.EDGE_PHASES["EDGEspace"] = {
     {
      "name": "E8: the Blackwall's glyphs (0.1.0)",
      "where": "in the editor",
-     "status": "not run",
+     "status": "passed",
      "ref": "ES27",
      "time": "about 5 minutes",
      "cost": "nothing",
@@ -95,7 +95,10 @@ window.EDGE_PHASES["EDGEspace"] = {
        "expect": "Look: are the glyphs smaller and closer together than in step 2?"
       }
      ],
-     "after": "The level `Glyph Edge` can be deleted."
+     "after": "The level `Glyph Edge` can be deleted.",
+     "ranBy": "script",
+     "result": "Passed by EDGEweb's run on 2027-01-02 (commit 2d3562f), all 8 steps.",
+     "source": "EDGEspace docs/testing.md, \"E8\""
     },
     {
      "name": "E7: the Blackwall's two styles (0.1.0)",
