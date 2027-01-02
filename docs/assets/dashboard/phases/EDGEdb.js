@@ -329,8 +329,9 @@ window.EDGE_PHASES["EDGEdb"] = {
     },
     {
      "name": "Open a page's file in its tool: Open in <tool> on the pages in VS Code's tab, and Open in VS Code or EDGEkit on edgemods.ai (DB6c)",
-     "status": "not run",
-     "ranBy": null,
+     "status": "partly run",
+     "ranBy": "script",
+     "result": "Steps 1 to 4 passed by EDGEweb's run on 2027-01-02 on c3107aa: the sector in REDcode's sector view, the mesh with REDcode (3D view), EDGEmat and Get EDGEfab, the record on REDcode's record page. Two looks mended since (the Stock buttons' line; Console's row in the Database bar at 1083px). Steps 5 to 8 are the owner's (GD12).",
      "ref": "GD12",
      "where": "in a scratch VS Code profile on the dev PC (steps 1 to 4), then edgemods.ai in the owner's browser (steps 5 to 8)",
      "time": "about 10 minutes",
