@@ -53,7 +53,7 @@ Claude works on the same [Desk](desk.html) and [Library](library.html) as the ex
 The server comes with the EDGEfab extension. You need Claude Code installed.
 
 1. In VS Code, open the command palette (`Ctrl+Shift+P`) and run **EDGEfab: Connect an Assistant (MCP)...**.
-2. Choose **Claude Code**. Its row says whether EDGEfab is connected already.
+2. Choose **Connect Claude Code**. If EDGEfab is connected already, the row says "connected".
 3. Start a **new** Claude Code session. A session that was already open doesn't see the new tools.
 
 | What you should see | |
