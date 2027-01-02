@@ -5,7 +5,7 @@ window.EDGE_DIARY = {
       "date": "2027-01-02",
       "soFar": true,
       "bullets": [
-        { "tools": ["REDcode"], "text": "Take game objects out of the city from REDcode's 3D view: pick one, press Remove, and it goes into a scene that EDGEbuilder packs as a mod. Seven of its nine editor steps passed, and the last two are being mended. Its packed mod is not tried in the game yet." },
+        { "tools": ["REDcode"], "text": "Take game objects out of the city from REDcode's 3D view: pick one, press Remove, and it goes into a scene that EDGEbuilder packs as a mod. All nine of its editor steps passed. Its packed mod is not tried in the game yet." },
         { "tools": ["REDcode"], "text": "A new switch in the 3D view hides the rough stand-in models the game shows from far away, or draws them as ghosts. It passed all six steps, with 244,000 objects on screen at the end." },
         { "tools": ["EDGEquest"], "text": "Happenings passed their editor test, all steps, after four small mends the same night. Two steps in the game are left." },
         { "tools": ["EDGEdeck"], "text": "EDGEdeck warns when a mod from EDGEmods needs something that is switched off, such as Cyber Engine Tweaks, and when a deploy takes it out. Both tests passed. It goes out with the next version." },
