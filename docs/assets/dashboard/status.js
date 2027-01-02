@@ -11902,8 +11902,8 @@ window.EDGE_STATUS = {
      },
      {
       "id": "Docs",
-      "title": "The wiki and the guides: EDGEmobile and EDGEphone wiki sections (EDGEphone with quickstarts, coding examples, a tutorial), Chooms!'s pages, the modders' guide; marked not released yet until the launch",
-      "status": "planned"
+      "title": "The wiki and the guides: EDGEmobile's and EDGEphone's wiki sections (written 2026-12-31, brought to 0.2.2 on 2027-01-01; EDGEphone's with quickstarts, coding examples, a tutorial and tested sample apps), the shared wiki pages (written 2027-01-01), the modders' guide (with M4); each marked not released until the launch. Left: the screenshots (the owner's). Chooms!'s pages come with its release",
+      "status": "in progress"
      },
      {
       "id": "Release",
@@ -11937,7 +11937,7 @@ window.EDGE_STATUS = {
       "done": "2026-12-29"
      },
      {
-      "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone"
+      "what": "Wiki sections in EDGEweb for EDGEmobile and EDGEphone: written 2026-12-31 and the shared pages 2027-01-01 (each marked not released); the screenshots left, the owner's"
      },
      {
       "what": "EDGEmobile's Nexus page, the platform only (Chooms! has none: it needs paid services)",
@@ -11970,12 +11970,12 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
-     "name": "The phone in V's hand, key and taps test (P takes the phone out, taps on its screen, Esc puts it away)",
+     "name": "The phone in V's hand, key and taps test (F6 takes the phone out, taps on its screen, Esc puts it away)",
      "waits": "owner",
      "steps": 10,
      "status": "partly run",
      "ranBy": "owner",
-     "note": "Left for the owner: step 3's look with Show where taps land (do the rings sit under the cursor?) and step 10 (On screen: the phone's key shows and hides EDGEphone, REDnode 0.107.4's ui.toggleView); a scripted key does not reach REDnode's key listener. About 5 minutes. In the game since 2026-12-31 19:13: 0.2.2 from 00e9da6 with REDnode 0.107.4, the owner having allowed EDGEphone's immersive mode. EDGEweb's third run the same evening: immersive shows only the phone; the page appears only once the phone rests and goes before the put-away; Take out in the pause menu is refused; the key line comes back after EDGEmobile restarts. The owner's run: steps 2 and 4 to 9 passed. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
+     "note": "Left for the owner: step 3's look with Show where taps land (do the rings sit under the cursor?) and step 10 (On screen: the phone's key shows and hides EDGEphone, REDnode 0.107.4's ui.toggleView); a scripted key does not reach REDnode's key listener. About 5 minutes. In the game since 2026-12-31 19:13: 0.2.2 from 00e9da6 (REDnode 0.107.6 since 2027-01-01), the owner having allowed EDGEphone's immersive mode. EDGEweb's third run the same evening: immersive shows only the phone; the page appears only once the phone rests and goes before the put-away; Take out in the pause menu is refused; the key line comes back after EDGEmobile restarts. The owner's run: steps 2 and 4 to 9 passed. docs/design.md, \"The phone in V's hand, key and taps: test\"; Current Tests #MB10",
      "ref": "MB10"
     },
     {
@@ -12154,7 +12154,7 @@ window.EDGE_STATUS = {
     "A game patch that renames quest paths would need Chooms!'s story file updated"
    ],
    "currentTests": "https://claude.ai/artifact/1pMRbEztbBQ1RRvDx6kezZ#edgemobile",
-   "checkedBy": "EDGEmobile session, 2026-12-31 evening (0.2.2 with immersive mode and the key on screen in the game with REDnode 0.107.4; EDGEweb's third MB10 run as expected; steps 3's look and 10 left for the owner)",
+   "checkedBy": "EDGEmobile session, 2027-01-01 night (EDGEweb's night run: the roadmaps in docs/design.md and docs/index.md brought up to date; the Current Tests page's versions corrected to 0.2.2 and REDnode 0.107.6; MB10's name says F6; the Docs phase in progress)",
    "currentTestCount": {
     "tests": 3,
     "steps": 16,
@@ -12163,7 +12163,7 @@ window.EDGE_STATUS = {
      "MB9",
      "MB10"
     ],
-    "counted": "2026-12-31"
+    "counted": "2027-01-01"
    }
   },
   {
