@@ -35,7 +35,7 @@ Both came with EDGEmat 0.6.0. Both work on your PC from your own game: no AI ser
 
 The first time takes longer: EDGEmat looks at each of the game's surfaces once, and keeps the result.
 
-{% include shot.html caption="Surfaces like a picture" shows="The Match a Picture list for a rusty red dumpster texture with the words 'metal': regions as headings with their share and color, and five metal surfaces under each with a small picture in that color." %}
+{% include shot.html caption="Surfaces like a picture" src="/assets/shots/edgemat/match-a-picture-surfaces-like-a-picture.png" alt="The Match a Picture list for a rusty red dumpster texture: each region of the picture as a heading with its share and color, and metal surfaces under each, with a small picture in that color." shows="The Match a Picture list for a rusty red dumpster texture with the words 'metal': regions as headings with their share and color, and five metal surfaces under each with a small picture in that color." %}
 
 ## Build it on a part
 
@@ -61,7 +61,7 @@ This puts the result on a part of a mesh: a mesh on the [Desk](desk.html), or on
 | **Open Setup**, in the message | The [setup editor](setup-editor.html), with one layer for each color, to change like any other |
 | **View in 3D** on the look | The part in its new surfaces |
 
-{% include shot.html caption="The comparison" shows="Match a Picture's comparison for the dumpster: the red rusty picture on the left and the built layers on the right, the same red, rust and bare metal in the same places." %}
+{% include shot.html caption="The comparison" src="/assets/shots/edgemat/match-a-picture-the-comparison.png" alt="Match a Picture&#39;s comparison for the dumpster: the red, rusty picture on the left and the built layers on the right, with the same red in the same places and the rust and bare metal as one brown-grey." shows="Match a Picture's comparison for the dumpster: the red rusty picture on the left and the built layers on the right, the same red, rust and bare metal in the same places." %}
 
 Good to know:
 
@@ -89,7 +89,7 @@ Use a picture of a flat piece of the material, taken straight on, in even light.
 | **View in 3D** | The part in your material, with its bumps |
 | Where you pick a surface | Yours, under **Made from pictures, here**, for other parts of the same mesh or project |
 
-{% include shot.html caption="A surface made from a picture" shows="REDcode's 3D view of medium_dumpster_a.mesh with its body made of wooden planks: brown boards with dark gaps between them, made from a photo of planks." %}
+{% include shot.html caption="A surface made from a picture" src="/assets/shots/edgemat/match-a-picture-a-surface-made-from-a-picture.png" alt="REDcode&#39;s 3D view of medium_dumpster_a.mesh with its body made of wooden planks: brown boards with dark gaps between them, made from a photo of planks." shows="REDcode's 3D view of medium_dumpster_a.mesh with its body made of wooden planks: brown boards with dark gaps between them, made from a photo of planks." %}
 
 You can start from other places too:
 

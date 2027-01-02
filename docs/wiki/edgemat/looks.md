@@ -22,7 +22,7 @@ It came with EDGEmat 0.6.0. It works on a mesh on the [Desk](desk.html) and on a
 | [Hide a part](#hide-a-part), [Undo](#undo) | |
 | [Into your mod](#into-your-mod) | |
 
-{% include shot.html caption="The Looks editor" shows="EDGEmat's Looks editor on medium_dumpster_a.mesh: the list of looks at the left with the added look 'mine' chosen and marked yours, and its parts at the right, the body in red painted iron worn in this look only, with Change... and Hide, and the Hidden: not drawn box below." %}
+{% include shot.html caption="The Looks editor" src="/assets/shots/edgemat/looks-the-looks-editor.png" alt="EDGEmat&#39;s Looks editor on medium_dumpster_a.mesh: the list of looks at the left with the added look &#39;mine&#39; chosen and marked as yours, and its parts at the right, the body in red painted iron worn in this look only, with the Change... and Hide buttons." shows="EDGEmat's Looks editor on medium_dumpster_a.mesh: the list of looks at the left with the added look 'mine' chosen and marked yours, and its parts at the right, the body in red painted iron worn in this look only, with Change... and Hide, and the Hidden: not drawn box below." %}
 
 ## Open it
 

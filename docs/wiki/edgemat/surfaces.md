@@ -66,7 +66,7 @@ A few colors are brighter than a screen can show. Their swatch carries a **+** a
 
 It needs the game running with REDnode, and the Shadow Box: [In the game's own light](view-in-3d.html#in-the-games-own-light-the-shadow-box).
 
-{% include shot.html caption="A surface on a cube in the Shadow Box" shows="The game's Shadow Box: a black room with a cube in red painted cast iron, three sides showing, each lit differently by the one lamp." %}
+{% include shot.html caption="A surface on a cube in the Shadow Box" src="/assets/shots/edgemat/surfaces-a-surface-on-a-cube-in-the-shadow-box.png" alt="The game&#39;s Shadow Box: a black room with a cube in red painted cast iron, three sides showing, each lit differently by the one lamp." shows="The game's Shadow Box: a black room with a cube in red painted cast iron, three sides showing, each lit differently by the one lamp." %}
 
 ## Surfaces you made
 

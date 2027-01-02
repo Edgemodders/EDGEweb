@@ -121,7 +121,7 @@ What you need:
 
 If nothing can be shown, the message says what is missing: the game isn't running with a save loaded, or the Shadow Box isn't in the game yet.
 
-{% include shot.html caption="A mesh in the Shadow Box" shows="The game's Shadow Box: the medium dumpster in its green painted look in a black room, lit by one lamp." %}
+{% include shot.html caption="A mesh in the Shadow Box" src="/assets/shots/edgemat/view-in-3d-a-mesh-in-the-shadow-box.png" alt="The game&#39;s Shadow Box: the medium dumpster in its green painted look in a black room, lit by one lamp." shows="The game's Shadow Box: the medium dumpster in its green painted look in a black room, lit by one lamp." %}
 
 ## Good to know
 
