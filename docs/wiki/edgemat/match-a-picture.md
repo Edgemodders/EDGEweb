@@ -61,7 +61,7 @@ This puts the result on a part of a mesh: a mesh on the [Desk](desk.html), or on
 | **Open Setup**, in the message | The [setup editor](setup-editor.html), with one layer for each color, to change like any other |
 | **View in 3D** on the look | The part in its new surfaces |
 
-{% include shot.html caption="The comparison" src="/assets/shots/edgemat/match-a-picture-the-comparison.png" alt="Match a Picture&#39;s comparison for the dumpster: the red, rusty picture on the left and the built layers on the right, with the same red in the same places and the rust and bare metal as one brown-grey." shows="Match a Picture's comparison for the dumpster: the red rusty picture on the left and the built layers on the right, the same red, rust and bare metal in the same places." %}
+{% include shot.html caption="The comparison" src="/assets/shots/edgemat/match-a-picture-the-comparison.png" alt="Match a Picture&#39;s comparison for the dumpster: the red, rusty picture on the left and the built layers on the right, with the same red in the same places and the rust and bare metal as one brown-grey." shows="Match a Picture's comparison for the dumpster: the red rusty picture on the left and the built layers on the right, the same red in the same places, the rust and bare metal as one brown-grey." %}
 
 Good to know:
 
@@ -89,7 +89,7 @@ Use a picture of a flat piece of the material, taken straight on, in even light.
 | **View in 3D** | The part in your material, with its bumps |
 | Where you pick a surface | Yours, under **Made from pictures, here**, for other parts of the same mesh or project |
 
-{% include shot.html caption="A surface made from a picture" src="/assets/shots/edgemat/match-a-picture-a-surface-made-from-a-picture.png" alt="REDcode&#39;s 3D view of medium_dumpster_a.mesh with its body made of wooden planks: brown boards with dark gaps between them, made from a photo of planks." shows="REDcode's 3D view of medium_dumpster_a.mesh with its body made of wooden planks: brown boards with dark gaps between them, made from a photo of planks." %}
+{% include shot.html caption="A surface made from a picture" src="/assets/shots/edgemat/match-a-picture-a-surface-made-from-a-picture.png" alt="REDcode&#39;s 3D view of medium_dumpster_a.mesh with its body made of wooden planks: brown boards with dark gaps between them, made from a picture of planks." shows="REDcode's 3D view of medium_dumpster_a.mesh with its body made of wooden planks: brown boards with dark gaps between them, made from a picture of planks." %}
 
 You can start from other places too:
 
