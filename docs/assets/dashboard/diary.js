@@ -5,15 +5,15 @@ window.EDGE_DIARY = {
       "date": "2027-01-01",
       "soFar": true,
       "bullets": [
-        { "tools": ["REDcode"], "text": "New perks, moved perks and extra perk levels passed in the game: V's points and health came out right, and a save still works after the mod is taken out. Spent points on a mod's extra levels are lost then, so refund them first." },
+        { "tools": ["EDGEdeck", "EDGEhack", "EDGEwave", "EDGEfx"], "text": "Four releases: EDGEdeck 0.38.1, EDGEhack 0.1.8, EDGEwave 0.7.0 and EDGEfx 0.1.1. EDGEfx can now burst an object into shards, and shows an effect as parts you can switch off or change one by one. Most of them now free the memory their game reader held once it sits idle." },
+        { "tools": ["REDcode"], "text": "New perks, moved perks, extra levels and a whole perk screen of a mod's own passed in the game: V's points and health came out right, and a save still works after the mod is taken out. Spent points on a mod's extra levels are lost then, so refund them first." },
         { "tools": ["EDGEdirector"], "text": "V can be an actor in a scene: 7,610 of the game's animations fit V. It passed in the editor and in the game, where V is given back at once after Stop. Loading a save now ends a running scene." },
         { "tools": ["EDGEspace"], "text": "The Blackwall passed in the game, all 14 steps: it shows from 400 metres away, stops V, and saves made inside the level load again. It now comes in two styles, columns and dots." },
-        { "tools": ["EDGEfab"], "text": "Keep as Painted passed: give a part one of the game's materials and keep a label on it as it was painted. EDGEfab can now also install the Shadow Box by itself, in a few seconds." },
-        { "tools": ["EDGEfab"], "text": "A watch, a ring and a pouch show on V in first person, but they still hide when glasses change. Five versions of the test mod narrowed it down to a rule of the game about face clothing." },
+        { "tools": ["EDGEfab"], "text": "Keep as Painted passed: give a part one of the game's materials and keep a label on it as it was painted. A watch, a ring and a pouch made in EDGEfab now stay on V in first person when glasses change, after five tries. EDGEfab can also install the Shadow Box by itself." },
+        { "tools": ["EDGEquest"], "text": "Happenings, first step: a small thing that happens when V walks by a place, such as a line V says. It passed in the game: each plays once, where and when it should." },
         { "tools": ["REDcode"], "text": "Menu themes color the world map, and their fonts work in Russian and Polish too. The game's start and Escape menus can be made without the red logo behind them. All of it passed in the game." },
         { "tools": ["REDcode"], "text": "Other tools can now work inside REDcode's 3D view of the city: move their things with handles, show their own lists, and let an assistant point at a place. Right-click a game file, and Open In lists the EDGE tools that can open it." },
         { "tools": ["EDGEfactory", "EDGEmat"], "text": "A prop made on EDGEfactory's canvas stands in the game's Shadow Box in 11 seconds, with a new material made from a picture. EDGEmat's own surfaces look right beside the game's." },
-        { "tools": ["REDnode", "EDGEdeck", "REDcode"], "text": "Less waiting and less memory: after a file swap REDnode refreshes only the worn things that use the file, and several tools close their game reader when it is not used." },
         { "tools": ["EDGEmods", "EDGEdb", "EDGEwave"], "text": "A new Project view in EDGEmods shows the mod you have open in REDcode. EDGEdb's explorer, map and heatmap open inside VS Code. EDGEwave finds sounds by the game's own things and radio stations." }
       ]
     },
