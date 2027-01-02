@@ -6,8 +6,8 @@ window.EDGE_PHASES["REDcode"] = {
    "summary": "An editor in REDcode for the game's perk trees. It shows the six trees as the game draws them, changes them, puts new perks into them, and draws whole new perk screens with the game's own circuits that a mod opens in the game.",
    "built": "All stages, PT0 to PT5, are on REDcode's main (6e90b2d), not released. **Open Perk Trees** shows the game's trees (PT1), changes them in a project (PT2), draws a screen of one's own (PT3), and Apply brings such screens (PT4) and new perks (PT5) into the game. Every test in VS Code passed. PT0's test mods passed in the game on 2026-12-31: a save keeps a new perk by its name, and a save made without the mod loses it for good.",
    "left": [
-    "The game tests of PT2 (PG), PT4 (PO) and PT5 (PR), below.",
-    "The release. PT2 may go out: PG-1 to PG-9 passed in the game on 2027-01-01. **New Screen...** stays hidden in a release until PO-1 to PO-13 pass, and **New Perk** until PR-1 to PR-12 pass."
+    "The last of PT5's game test, PR-10 to PR-12, below.",
+    "The release. PT2 and **New Screen...** may go out: PG-1 to PG-9 and PO-1 to PO-14 passed in the game on 2027-01-01. **New Perk** stays hidden in a release until PR-1 to PR-12 pass."
    ],
    "waitsOn": [
     "The owner's yes to new saves for the game tests, and a deploy of each test mod."
@@ -95,7 +95,7 @@ window.EDGE_PHASES["REDcode"] = {
     },
     {
      "name": "Perk Trees (PT4) PO-1 to PO-14: a perk screen of one's own, in the game",
-     "status": "partly run",
+     "status": "passed",
      "ranBy": "script",
      "where": "in the game",
      "time": "about 30 minutes",
@@ -182,7 +182,7 @@ window.EDGE_PHASES["REDcode"] = {
       }
      ],
      "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
-     "result": "Partly run, 2027-01-01 (EDGEweb, three times): all as expected, the box of PO-5 and the loading screen of PO-14 too. One new fault in the third run: V could not walk once the screen had closed (PO-10's end). Mended the same day (f7078a0), not seen in the game yet.",
+     "result": "Passed, 2027-01-01 (EDGEweb's runs), after eight faults mended between them. The last one, V stuck once the screen had closed (PO-10's end), was seen right on f7078a0.",
      "source": "REDcode docs/testing.md, \"A perk screen of one's own in the game (PT4)\""
     },
     {
@@ -264,7 +264,7 @@ window.EDGE_PHASES["REDcode"] = {
       }
      ],
      "after": "Take the test mod out in EDGEdeck and deploy. The saves made in the steps may be deleted by the owner.",
-     "result": "Partly run, 2027-01-01 (EDGEweb, twice): PR-2 to PR-8 passed, after two faults mended the same day (fed5fc8). Left: PR-9 to PR-12.",
+     "result": "Partly run, 2027-01-01 (EDGEweb, three times): PR-2 to PR-9 passed, after two faults mended the same day (fed5fc8). Left: PR-10 to PR-12.",
      "source": "REDcode docs/testing.md, \"New perks in the game's trees (PT5)\""
     }
    ]
