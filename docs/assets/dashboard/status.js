@@ -14063,6 +14063,14 @@ window.EDGE_STATUS = {
    },
    "handTests": [
     {
+     "name": "Detail, the probe: a part's other textures in the game (a moving mask on fire, distortion turned on, a stronger heat haze)",
+     "steps": 4,
+     "status": "not run",
+     "waits": "script",
+     "ref": "FX39",
+     "note": "Built 2027-01-02 at the owner's yes, after Detail's survey (design, bd74485: fire, 23,853 emitters, reads a moving mask; the generic particle distortion, an alpha mask and scrolling; heat haze its pattern and strength). Four copies in the Desk folder Detail probe (tools/build-detail.mjs in the probe's folder); only material settings change. Waits on EDGEweb's run in the game, each beside the game's own. docs/testing.md, Detail, the probe"
+    },
+    {
      "name": "Opened from another EDGE tool: REDcode's Open In... and EDGEdb open a game effect on its EDGEfx page (EDGEfx #3)",
      "steps": 3,
      "status": "passed",
