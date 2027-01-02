@@ -391,14 +391,12 @@ window.EDGE_PHASES["EDGEfab"] = {
    "summary": "Reshape a game garment by words: EDGEmat's Wardrobe Designer Reshape moved into EDGEfab, fitted past one bone and to both bodies.",
    "built": "Not started. EDGEmat's Reshape is the working version until then.",
    "waitsOn": [
-    
-    "FM",
     "The owner's go"
    ],
    "requests": [
     3
    ],
-   "updated": "2026-12-04"
+   "updated": "2027-01-01"
   }
  }
 };
