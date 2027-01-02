@@ -3,8 +3,8 @@ title: Find and play sounds in EDGEwave
 nav_title: Find and play sounds
 section: EDGEwave
 order: 3
-description: "EDGEwave's Game Assets view lists the game's sound effects, voice lines and music. How to search and filter them, find a voice line by what it says, use the Sound Search tab, hear a sound, open one in the editor, start a new empty sound, play an event in the running game, and what the Desk, Project and Library views show."
-reviewed: 2026-12-31
+description: "EDGEwave's Game Assets view lists the game's sound effects, voice lines and music. How to search and filter them, find a voice line by what it says, use the Sound Search tab, find the sounds a weapon or vehicle plays and a radio station's tracks, hear a sound, open one in the editor, start a new empty sound, play an event in the running game, and what the Desk, Project and Library views show."
+reviewed: 2027-01-01
 ---
 
 # Find and play <span class="y">sounds</span>
@@ -18,9 +18,9 @@ Before you can change a sound you have to find it. EDGEwave's **Game Assets** vi
 | [Search and Filter](#search-and-filter) | Two buttons, and how they work together |
 | [Search](#search) | Loose words: sound effects by name or tag, voice lines by what they say |
 | [Filter](#filter) | Exact words or a pattern, in every view, with a Try it |
-| [Sound Search](#sound-search) | One tab over the game's voice lines and sound events, with fields such as `speaker:` |
-| [The sound banks](#the-sound-banks) | What an event plays, and a music cue's tracks: once REDbridge can read them |
-| [Open a sound in the editor](#open-a-sound-in-the-editor) | A game sound, a voice line, a file from your PC |
+| [Sound Search](#sound-search) | One tab over the game's voice lines and sound events, with fields such as `speaker:`. The sounds of a weapon, vehicle or door (`object:`), and a radio station's tracks (`radio:`) |
+| [The sound banks](#the-sound-banks) | What an event plays, and a music cue's tracks: once REDcode comes with a REDbridge that reads them |
+| [Open a sound in the editor](#open-a-sound-in-the-editor) | A game sound, a voice line, a file from your PC, a `.wem` from REDcode's Game Assets |
 | [A new, empty sound](#a-new-empty-sound) | Start from nothing |
 | [The Hear tab](#the-hear-tab) | Every recording of an event |
 | [Play in the Game](#play-in-the-game) | An event, on V, in the running game |
@@ -141,7 +141,7 @@ On the Desk, Project and Library it keeps the matching sounds in their groups an
 
 ## Sound Search
 
-**Sound Search** is a tab for finding one line or one event among thousands. It searches the game's voice lines and sound events at once, with fields such as `speaker:judy`, and shows a hit's details beside the list. It is new in EDGEwave 0.6.0.
+**Sound Search** is a tab for finding one line or one event among thousands. It searches the game's voice lines and sound events at once, with fields such as `speaker:judy`, and shows a hit's details beside the list. It is new in EDGEwave 0.6.0. Since 0.7.0 it also finds the sounds of the game's things, such as a weapon, a vehicle or a door, and a radio station's tracks: see [Things and radio stations](#things-and-radio-stations).
 
 To open it, press the **...** menu on Game Assets' title bar and choose **Open Sound Search**, or run **EDGEwave: Open Sound Search** from the command palette. With a search on in Game Assets, the tab starts with its words.
 
@@ -181,6 +181,8 @@ The arrow keys move through the list, and the details follow. Enter or a double-
 | `music:` | `music:yes` | Music cues |
 | `kind:` | `kind:line`, `kind:event` | Only lines, or only events |
 | `sound:` | `sound:854154025` | The events that play this recording or file |
+| `object:` | `object:katana` | The events a thing of the game plays, by part of its audio entry's name, such as `audio_melee_metadata_katana`. Not the name the game shows for it. Since EDGEwave 0.7.0 |
+| `radio:` | `radio:att_rock`, `radio:"att rock"` | A radio station's tracks. A station is found only with `radio:`, never with `object:`. Since EDGEwave 0.7.0 |
 
 A word with a colon that isn't a field is left out, and the tab says so: "Not a field, so left out: ...".
 
@@ -189,10 +191,10 @@ A word with a colon that isn't a field is left out, and the tab says so: "Not a 
 | For | It shows |
 |---|---|
 | A voice line | What is said; **Play**, **Open in EDGEwave**, **Copy Path**; the speaker, quest, scene, language, line id and file. A line of V's has both files, female and male, each with **Play**, and says "Female V hears: ..." or "Male V hears: ..." when the other V's words differ. Its holocall, helmet and rewinded recordings are listed too, each with **Play** |
-| A sound event | Its name; **Play**, **Open in EDGEwave**, **Copy Name**; its hash with **Copy**; its tags; each variation with **Play** and **Open** |
+| A sound event | Its name; **Play**, **Open in EDGEwave**, **Copy Name**; its hash with **Copy**; its tags; each variation with **Play** and **Open**. Since EDGEwave 0.7.0, **Used by**: the things and radio stations that play it, and what for. See [Things and radio stations](#things-and-radio-stations) |
 | A music cue, or another event with no recording | **Play in the Game**: it plays in the running game, through [REDnode](#play-in-the-game). Once EDGEwave can read [the sound banks](#the-sound-banks), a cue also gets **Play** for its tracks in the editor |
 
-The speaker, quest, scene, line id, tags and a variation's number are links. A click searches for that: the scene's lines, the speaker's, the events with that tag, the events that play that recording.
+The speaker, quest, scene, line id, tags, a variation's number and the names under **Used by** are links. A click searches for that: the scene's lines, the speaker's, the events with that tag, the events that play that recording, the other sounds of that thing or station.
 
 **Play** plays in [the Hear tab](#the-hear-tab).
 
@@ -208,6 +210,51 @@ The speaker, quest, scene, line id, tags and a variation's number are links. A c
 | After step 2 | The line plays in the Hear tab |
 | After step 3 | The search becomes `scene:` and that scene's name: every line of the scene |
 
+### Things and radio stations
+
+Since EDGEwave 0.7.0, Sound Search knows which of the game's things play each sound event. A thing is a weapon, a vehicle, a door or another object that the game gives an **audio entry**: a named list of the events it plays, and what for. The katana's entry is `audio_melee_metadata_katana`. The radio stations are listed there too, each with its tracks.
+
+| You type | It finds |
+|---|---|
+| `object:katana` | The events of every audio entry whose name has `katana` in it: the katana's equip sound, its block, its hits |
+| `object:audio_melee_metadata_katana` | The events of that one entry |
+| `radio:att_rock`, or `radio:"att rock"` | That station's tracks, such as `mus_radio_01_att_rock_chippin_in` |
+
+`object:` looks at the audio entry's name, not at the name the game shows for the item, such as its name in the inventory. Use the plain words entries are named with, such as `katana`. A radio station is found only with `radio:`: `object:att_rock` finds nothing.
+
+An event's details list the things that play it under **Used by**:
+
+| You see | Means |
+|---|---|
+| The first line | How many things play it, such as `5 things of the game`. With more than 24, "(the first 24)" |
+| A row marked **Radio** | A radio station, such as `radio_station_01_att_rock`, that plays it as "a track". Stations come first |
+| Any other row | An audio entry's name, then its kind and what for, such as "melee weapon configuration: equip sound" |
+| A click on a name | Searches `object:` with that entry, or `radio:` with that station: everything else it plays |
+
+A radio track's list also shows the playlists that play it in the world, such as `radio_playlist_afterlife_default`.
+
+EDGEwave reads this from the game's audio metadata, the files `cooked_metadata.audio_metadata` under `base\sound\metadata` and Phantom Liberty's `ep1\sound\metadata`. It reads them through REDcode once for each game version. The first time, a notice says "EDGEwave: reading which sounds the game's things and radio stations play (once for each game version)", for a second or two. It works with the REDbridge REDcode comes with today: unlike [the sound banks](#the-sound-banks), it needs nothing newer. On game 2.51 that is about 8,100 events, played by about 2,400 things and 18 radio stations.
+
+| Not there yet | |
+|---|---|
+| A weapon's shown name | Beside its audio entry, so `object:` could find it by the name you see in the game |
+| Lists to browse | All the things, or all the stations, as lists of their own |
+| A station played | Its tracks played one after another. A track is an event like any other: **Play** when EDGEwave can play its recording, else **Play in the Game**. Which tracks EDGEwave itself can play has not been checked |
+
+### Try it: a katana's sounds
+
+1. Open Sound Search, type `object:katana` and press Enter.
+2. Pick `w_melee_katana_equip` in the list.
+3. Under **Used by**, click `audio_melee_metadata_katana`.
+4. Search `radio:att_rock`, and pick `mus_radio_01_att_rock_chippin_in`.
+
+| What you should see | |
+|---|---|
+| After step 1 | The first time, the notice about reading what the game's things play. Then katana events such as `w_melee_katana_equip`, `w_melee_katana_impact_block` and `w_melee_katana_impact_basic` |
+| After step 2 | **Used by** lists the katana's audio entries, `audio_melee_metadata_katana` and its numbered kin, each "melee weapon configuration: equip sound" |
+| After step 3 | The search becomes `object:audio_melee_metadata_katana`: that entry's events, 19 on game 2.51 |
+| After step 4 | The station's tracks, 15 on game 2.51. The track's **Used by** starts with **Radio** `radio_station_01_att_rock`, "a track", then the playlists that play it in the world |
+
 [Assistants](assistants.html#the-tools) get the same search, as the tool `sound_search`.
 
 ## The sound banks
@@ -222,7 +269,7 @@ The game keeps what links an event to the sounds it plays in its **sound banks**
 | Game Assets' **Music and streamed sounds** | Each file says which event plays it, and its tooltip lists them all |
 | Game Assets' Search | Finds a music file by the name of an event that plays it |
 
-**Not yet with the released tools.** This needs a REDbridge that can read sound banks. The REDbridge that comes with REDcode today can't. It comes with a later REDbridge release, once REDcode bundles it. Until then these parts are off, the rest of EDGEwave works as before, and EDGEwave's log says once that the bank index is off and why. It was tested in VS Code with a development build of REDbridge.
+**Not yet with the released tools.** This needs a REDbridge that can read sound banks. REDbridge 0.26.0 (2026-12-31) can, but the REDbridge that comes with REDcode today can't. It comes once REDcode bundles 0.26.0 or later. Until then these parts are off, the rest of EDGEwave works as before, and EDGEwave's log says once that the bank index is off and why. Since EDGEwave 0.7.0 that line also names REDbridge 0.26.0. It was tested in VS Code with a development build of REDbridge, not with the released 0.26.0.
 
 The first time it can, EDGEwave reads the banks once for each game version, with a notice "reading the game's sound banks", for a few seconds.
 
@@ -235,10 +282,20 @@ Opening a sound makes a **sound document** for it, a `.edgewave` file in your pr
 | A game sound effect | In Game Assets, press **Open in EDGEwave** on a variation |
 | A game voice line | In Game Assets, unfold **Voice lines**, find the line (Search finds it by what it says) and press **Open in EDGEwave**. The editor marks it as a voice line, which the [voice tools](voices.html) use |
 | A hit in Sound Search | Press **Open in EDGEwave** in its details, or **Open** beside one of an event's variations |
+| A game `.wem` in REDcode's [Game Assets](../redcode/game-assets.html) | Right-click it and choose **Open In...**: the list has **Open in EDGEwave** first, then **Open in REDcode**. It comes with REDcode's release after 0.10.20, not out yet. See below |
 | A sound playing in REDcode | REDcode's sound list (**REDcode: Browse Game Sounds**) and its audio player both have an **Open in EDGEwave** button. See [The game's sound effects](../redcode/viewers.html#the-games-sound-effects) |
 | A sound file on your PC | In the **Desk** view's title bar, press the folder icon (**Open Sound in EDGEwave...**) and pick the file. Or right-click a sound file in VS Code's Explorer or REDcode's Project view and choose **Open Sound in EDGEwave...**. It takes `.wav`, `.ogg`, `.mp3`, `.flac`, `.opus` and `.wem` |
 
 To add a sound to a mix you already have open, use **+** instead: see [Tracks](editing.html#tracks).
+
+**Open In... in other tools.** Since EDGEwave 0.7.0, EDGEwave tells the other EDGE tools which game files it opens: `.wem` files, the game's voice lines and music. A tool that reads that list offers **Open in EDGEwave** for them:
+
+| Tool | Where | State |
+|---|---|---|
+| REDcode | Game Assets: right-click a `.wem`, **Open In...**. **Open in EDGEwave** comes first, **Open in REDcode** last | In REDcode's release after 0.10.20, not out yet. Tested with a development build of REDcode |
+| EDGEdb | Uses the same list | Not tested from EDGEwave's side |
+
+The file opens as a new sound, as **Open in EDGEwave** does in EDGEwave's own Game Assets. A voice line is marked as one. The game's sound effects are not on the list: they sit inside `.opuspak` files, not in files of their own.
 
 {% include shot.html caption="Open in EDGEwave, and the mix in the Project view" src="/assets/shots/edgewave/finding-open-in-edgewave.png" alt="REDcode's sound browser filtered by katana equip, w_melee_katana_equip's first variation picked, with the Open in EDGEwave button at its top right; in the side bar, EDGEwave's Desk with its sounds and Recent, and the Project view listing the project's mix and its two project sounds." shows="REDcode's sound browser with the Open in EDGEwave button, and EDGEwave's Desk and Project views in the side bar listing the project's mix." %}
 

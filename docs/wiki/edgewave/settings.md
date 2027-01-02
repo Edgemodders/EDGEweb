@@ -4,7 +4,7 @@ nav_title: Settings and commands
 section: EDGEwave
 order: 9
 description: "Every EDGEwave setting with its default and when to change it, every command and button by where it is, the editor's buttons, the keys, and the REDcode setting EDGEwave depends on."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # Settings and <span class="y">commands</span>
@@ -154,6 +154,7 @@ Up to EDGEwave 0.2.0 this was the Sounds view. See [The Desk](finding.html#the-d
 |---|---|---|
 | Open Sound in EDGEwave... | Right-click a sound file (`.wav`, `.ogg`, `.mp3`, `.flac`, `.opus`, `.wem`) in VS Code's Explorer, or in REDcode's Project view | Opens it in the editor |
 | Open in EDGEwave | REDcode's sound list (**Browse Game Sounds**) and its audio player | Hands the sound that is playing to EDGEwave. It is REDcode's button |
+| Open in EDGEwave | REDcode's Game Assets: right-click a `.wem`, **Open In...** | Opens the file as a new sound. Since EDGEwave 0.7.0, in REDcode's release after 0.10.20 (not out yet). EDGEdb uses the same list ([Open In... in other tools](finding.html#open-a-sound-in-the-editor)) |
 
 Other EDGE tools also reach EDGEwave directly. EDGEquest's sound pickers search and play sounds through it, and its Storyboard opens Voice Lines.
 
@@ -172,7 +173,7 @@ Other EDGE tools also reach EDGEwave directly. EDGEquest's sound pickers search 
 
 What each does: [Edit and mix](editing.html). **Add to Project...** has a page of its own: [Into the game](into-the-game.html).
 
-**The Sound Search tab** has the search box with **Search**, **Look in** (**All**, **Voice lines**, **Sound events**), **V** (**Female V**, **Male V**), **How to search**, buttons for the common speakers, quests and tags, **Previous** and **Next**, and in a hit's details **Play**, **Play in the Game**, **Open in EDGEwave**, **Copy Path** or **Copy Name**, and **Copy** beside a hash. See [Sound Search](finding.html#sound-search).
+**The Sound Search tab** has the search box with **Search**, **Look in** (**All**, **Voice lines**, **Sound events**), **V** (**Female V**, **Male V**), **How to search**, buttons for the common speakers, quests and tags, **Previous** and **Next**, and in a hit's details **Play**, **Play in the Game**, **Open in EDGEwave**, **Copy Path** or **Copy Name**, and **Copy** beside a hash. Since EDGEwave 0.7.0 an event's details also list **Used by**, whose names search again. See [Sound Search](finding.html#sound-search).
 
 ## Keys
 

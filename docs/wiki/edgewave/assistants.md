@@ -4,7 +4,7 @@ nav_title: Assistants
 section: EDGEwave
 order: 8
 description: "Let an AI assistant such as Claude use EDGEwave for you: search the game's voice lines and sound events, make a sound into a new event for a quest, voice a quest's lines, and speak a character's line. How to connect Claude Code, Claude Desktop and other assistants, how the server reads your ElevenLabs key, and every tool."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # EDGEwave and <span class="y">assistants</span>
@@ -30,6 +30,8 @@ The assistant gets eight tools, not the whole studio. Editing, mixing and Add to
 |---|---|
 | "Find Judy's lines in q307 where she says 'wake up'." | The lines, best first, each with its words, speaker, quest, scene and file, from `sound_search` |
 | "Which events have the tag Melee and katana in their name?" | The katana's melee events, with their tags and recordings |
+| "Which sounds does the katana play, and what for?" | The events of the katana's audio entries, from `sound_search` with `object:katana`. Each says which things play it and what for, such as "melee weapon configuration: equip sound" |
+| "Which tracks does the radio station att_rock play?" | The station's tracks, from `radio:att_rock` |
 | "Search the game's sound events for an airdrop landing." | Matching events, such as `sa_airdrop_package_land`, with their lengths and tags |
 | "Which music cues does the quest q001 have for meeting Dex?" | The `mus_q001_...` cues that start and stop that music |
 | "Which sounds does my project `C:\Mods\my_quest` already have?" | The project's own named sounds first, then the game's |
@@ -116,7 +118,7 @@ The server needs no VS Code to run. It reads EDGEwave's settings from VS Code's 
 
 | Tool | Does | Writes? |
 |---|---|---|
-| `sound_search` | The [Sound Search](finding.html#sound-search) tab's search: the game's voice lines by what they say, who says them, their quest or scene, and its sound events by name, tag or hash, with the same fields (`speaker:judy`, `quest:q307`, `tag:melee`, `music:yes`). Best first, with the most common speakers, quests and tags. Once EDGEwave can read [the sound banks](finding.html#the-sound-banks), also how an event chooses its sounds and a music cue's files | No |
+| `sound_search` | The [Sound Search](finding.html#sound-search) tab's search: the game's voice lines by what they say, who says them, their quest or scene, and its sound events by name, tag or hash, with the same fields (`speaker:judy`, `quest:q307`, `tag:melee`, `music:yes`). Best first, with the most common speakers, quests and tags. Since EDGEwave 0.7.0, also [`object:` and `radio:`](finding.html#things-and-radio-stations): the events a weapon, vehicle or door plays, and a radio station's tracks. Each event then has `usedBy`, the things and stations that play it (each with `name`, `kind` and `what`, what for), at most 24, and `usedCount`, how many in all. Once EDGEwave can read [the sound banks](finding.html#the-sound-banks), also how an event chooses its sounds and a music cue's files | No |
 | `sound_events` | Searches the game's sound events by words, tags or hash. It can keep to music cues, or to events marked for quests. With a project's folder, the project's own sounds come first | No |
 | `sound_custom` | Makes a WAV file into a new event, `edgewave_<name>`, in a project: a sound effect with a position, or music that plays the same everywhere | Yes, into the project |
 | `voice_lines` | Voices a quest's lines through ElevenLabs and saves the takes and their record. With Wwise on the PC it also makes the [`.wem` files the game plays](voice-lines.html#real-dialogue-through-wwise) | Yes, into the project. Spends credits |
@@ -130,6 +132,7 @@ The server needs no VS Code to run. It reads EDGEwave's settings from VS Code's 
 - **`voice_lines` and `voice_speak_line` do not ask first.** An assistant that decides to voice lines does so, and each new line spends ElevenLabs credits. If you want a say, tell the assistant to ask you before it voices anything.
 - **The event list comes from VS Code.** `sound_events` reads a list EDGEwave builds from your game. If the assistant says EDGEwave has not read the game's sound events yet, open VS Code with a REDcode project, click EDGEwave's icon and unfold **Sound effects** in Game Assets once. Then ask again.
 - **So do the voice lines.** `sound_search` reads the voice lines EDGEwave read from your game. If the assistant says EDGEwave has not read them yet, open VS Code with REDcode and EDGEwave and search once in Game Assets or Sound Search. Then ask again.
+- **And what the game's things play.** `object:`, `radio:` and `usedBy` come from what EDGEwave read in VS Code from the game's audio metadata. Until then `object:` and `radio:` find nothing and events have no `usedBy`. Search once in Sound Search in VS Code, then ask again.
 - **A new event needs packing.** `sound_custom` only writes into the project. The game plays the sound after you switch on [the REDmod setting](into-the-game.html#the-redmod-setting), **Pack and Install**, and start the game with **Run Game**.
 - **An open Voice Lines tab follows along.** While the assistant voices lines, each row in the tab flashes as its take changes.
 - **Privacy.** The server makes no network calls of its own. Only the voice tools reach ElevenLabs, as on [Voice tools](voices.html#cost-privacy-and-your-key). What the assistant itself sends to its maker is that assistant's business.

@@ -4,7 +4,7 @@ nav_title: Troubleshooting
 section: EDGEwave
 order: 10
 description: "What to do when EDGEwave shows no game sounds, a sound won't play, a search or filter finds nothing, Add to Project lacks a row, you hear no change in the game, ElevenLabs refuses your key, or an assistant can't see EDGEwave."
-reviewed: 2026-12-31
+reviewed: 2027-01-01
 ---
 
 # Troubleshooting <span class="y">EDGEwave</span>
@@ -55,6 +55,7 @@ EDGEwave updates itself, and many problems are fixed in a newer version. If some
 | **Play in the Game** worked, but I heard nothing | The game says nothing about an event it can't play right now. Try another event to check the link |
 | After trying many events in the game, all game sound is gone | Open the pause menu and go back. Some events change the game's own sound state |
 | A music cue won't play in VS Code | Music lives in the game's sound banks. Until REDcode bundles a REDbridge that reads them, a cue plays only in the running game, through REDnode. See [The sound banks](finding.html#the-sound-banks) |
+| REDcode's **Open In...** on a `.wem` has no **Open in EDGEwave** | It needs EDGEwave 0.7.0 or later and REDcode's release after 0.10.20, which is not out yet. Until then, open the line from EDGEwave's own Game Assets. See [Open a sound in the editor](finding.html#open-a-sound-in-the-editor) |
 
 ## Search, Filter and Sound Search
 
@@ -73,7 +74,10 @@ EDGEwave updates itself, and many problems are fixed in a newer version. If some
 | Sound Search finds nothing for `speaker:jackie` | `speaker:` and `quest:` take the whole name. Add `*` for names that start so: `speaker:jackie*` |
 | "Not a field, so left out: ..." | That word with a colon isn't one of Sound Search's fields. **How to search** in the tab lists them |
 | A Sound Search event says "Play in the Game" and has no **Play** | It has no recording EDGEwave can play: music cues and most voice events live in the game's sound banks. Start the game with REDnode to hear it there |
-| EDGEwave's log says "Bank index: off for now" | Expected with the released tools: the REDbridge that comes with REDcode can't read the sound banks yet. Everything else works. See [The sound banks](finding.html#the-sound-banks) |
+| EDGEwave's log says "Bank index: off for now" | Expected with the released tools: the REDbridge that comes with REDcode can't read the sound banks yet. Since EDGEwave 0.7.0 the line says REDbridge 0.26.0 can, once REDcode bundles it. Everything else works, [things and radio stations](finding.html#things-and-radio-stations) too. See [The sound banks](finding.html#the-sound-banks) |
+| `object:` finds nothing for a weapon I know | `object:` searches the game's audio entry names, such as `audio_melee_metadata_katana`, not the name the game shows for the item. Try a plain word from the entry's name, such as `katana`. See [Things and radio stations](finding.html#things-and-radio-stations) |
+| `object:att_rock` finds nothing | A radio station is found only with `radio:`: `radio:att_rock` or `radio:"att rock"` |
+| `object:` and `radio:` find nothing at all, and events have no **Used by** | EDGEwave could not read the game's audio metadata. Output > EDGEwave has a line starting `Metadata index:` that says why, such as REDcode's REDbridge not running. Open a REDcode project and search again |
 
 ## In the editor
 
@@ -167,6 +171,7 @@ To take a sound mod out, see [Take it out again](into-the-game.html#take-it-out-
 | Claude doesn't have EDGEwave's tools | Start a **new** Claude Code session after connecting. Check with `claude mcp list` |
 | "EDGEwave has not read the game's sound events yet" | Open VS Code with a REDcode project, click EDGEwave's icon and unfold **Sound effects** in Game Assets once. Then ask again |
 | "EDGEwave has not read the game's voice lines yet" from `sound_search` | Open VS Code with REDcode and EDGEwave, and search once in Game Assets or Sound Search. Then ask again |
+| `sound_search` finds nothing for `object:` or `radio:`, and its events have no `usedBy` | EDGEwave hasn't read the game's audio metadata in VS Code yet. Search once in Sound Search in VS Code, then ask again |
 | A Connect row says `connected twice` | The EDGE plugin for Claude Code brings EDGEwave and an entry of your own does too, so every tool runs twice. Pick the row, press **Copy the Remove Command**, and run the lines in a terminal |
 | Claude Desktop doesn't show EDGEwave after **Connect Claude Desktop** | Quit Claude Desktop from its icon by the clock, not only its window, and start it again. The Connect row asks you to close Claude Desktop first: if it was open, close it and connect again. Your settings file as it was is kept beside it, ending in `.edgewave-backup` |
 | "No ElevenLabs API key is set" from the assistant | Set the key in REDcode's Keys view (or **EDGEwave: Set ElevenLabs API Key**). With a REDcode older than 0.10.16, connect again and answer **Yes, include my ElevenLabs key**. See [The ElevenLabs key](assistants.html#the-elevenlabs-key) |
